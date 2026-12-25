@@ -148,7 +148,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "merā manu locai gur darasana tāī ॥",
-    "english": "{0:My }{1:heart }{2:yearns }{5:to }{4:see }{3:the Guru.}",
+    "english": "{0:My }{1:heart }{2:longs }{5:for }{4:the sight }{3:of the Guru.}",
     "words": [
       {
         "roman": "merā",
@@ -176,7 +176,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "darasana",
-        "gloss": "vision; blessed sight",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -224,7 +224,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "darasana",
-        "gloss": "vision; blessed sight",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -274,7 +274,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bilapa kare cātrika kī niāī ॥",
-    "english": "{0,1:It cries out }{3,4:like }{2:the pied cuckoo.}",
+    "english": "{0,1:It cries out }{3,4:like }{2:the rainbird.}",
     "words": [
       {
         "roman": "bilapa",
@@ -290,7 +290,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cātrika",
-        "gloss": "the pied cuckoo; rainbird",
+        "gloss": "rainbird; the pied cuckoo that drinks only rain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -382,7 +382,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "trikhā na utarai sānti na āvai binu darasana santa piāre jīu ॥",
-    "english": "{0:Thirst }{1,2:is not quenched }{3:and peace }{4,5:does not come }{6:without }{7:the sight }{9:of the beloved }{10:and revered }{8:Saint.}",
+    "english": "{0:The thirst }{1,2:is not quenched, }{3:peace }{4,5:does not come, }{6:without }{7:the sight }{9,10:of my dear, beloved }{8:Saint.}",
     "words": [
       {
         "roman": "trikhā",
@@ -428,7 +428,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "darasana",
-        "gloss": "the vision; sight",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -446,7 +446,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīu",
-        "gloss": "revered one; venerable",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -490,7 +490,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hau gholī jīu gholi ghumāī ॥",
-    "english": "{0,1:I offer myself in sacrifice; }{3,4:I offer }{2:my very life.}",
+    "english": "{0,1:I give myself, }{3,4:I give }{2:my very life,}",
     "words": [
       {
         "roman": "hau",
@@ -500,25 +500,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "gholī",
-        "gloss": "offer myself in sacrifice; am wholly devoted",
+        "gloss": "give myself in loving sacrifice",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jīu",
-        "gloss": "my life; soul",
+        "gloss": "my life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gholi",
-        "gloss": "offering in sacrifice",
+        "gloss": "giving in loving sacrifice",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghumāī",
-        "gloss": "give myself wholly in devotion",
+        "gloss": "give myself wholly",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -562,7 +562,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gur darasana santa piāre jīu ॥",
-    "english": "{1:For the sight }{0:of the Guru, }{3:the beloved }{4:and revered }{2:Saint.}",
+    "english": "{1:for the sight }{0:of the Guru, }{3,4:my dear, beloved }{2:Saint.}",
     "words": [
       {
         "roman": "gur",
@@ -572,7 +572,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "darasana",
-        "gloss": "vision; blessed sight",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -590,7 +590,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīu",
-        "gloss": "revered one",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -646,7 +646,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "terā mukhu suhāvā jīu sahaja dhuni bāṇī ॥",
-    "english": "{0:Your }{1:face }{2:is beautiful, }{3:O revered one; }{6:your speech is }{5:a melody }{4:of natural poise.}",
+    "english": "{0:Your }{1:face }{2:is lovely, }{3:dear one; }{6:your words are }{5:the music }{4:of deep calm.}",
     "words": [
       {
         "roman": "terā",
@@ -668,13 +668,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīu",
-        "gloss": "O revered one; venerable",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahaja",
-        "gloss": "natural spiritual poise; inner steadiness",
+        "gloss": "calm; natural ease",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -724,7 +724,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ciru hoā dekhe sāriṅgapāṇī ॥",
-    "english": "{0:A long time }{1:has passed }{2:since I saw you, }{3:O Śārṅgapāṇi.}",
+    "english": "{0:So long }{1:has it been }{2:since I saw you, }{3:Śārṅgapāṇi.}",
     "words": [
       {
         "roman": "ciru",
@@ -796,7 +796,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dhannu su desu jahā tū̃ vasiā ॥",
-    "english": "{0:Blessed is }{1:that }{2:land }{3:where }{4:you }{5:dwell,}",
+    "english": "{0:Blessed is }{1:the }{2:land }{3:where }{4:you }{5:live,}",
     "words": [
       {
         "roman": "dhannu",
@@ -874,7 +874,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mere sajaṇa mīta murāre jīu ॥",
-    "english": "{0:O my }{1:companion }{2:and friend, }{4:revered }{3:Murāri.}",
+    "english": "{0:my }{1:companion, }{2:my friend, }{4:dear }{3:Murāri.}",
     "words": [
       {
         "roman": "mere",
@@ -902,7 +902,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīu",
-        "gloss": "O revered one",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -946,7 +946,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hau gholī hau gholi ghumāī",
-    "english": "{0,1:I offer myself in sacrifice; }{2:I }{3,4:give myself wholly,}",
+    "english": "{0,1:I give myself, }{2:I }{3,4:give myself wholly}",
     "words": [
       {
         "roman": "hau",
@@ -956,7 +956,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gholī",
-        "gloss": "offer myself in sacrifice; am wholly devoted",
+        "gloss": "give myself in loving sacrifice",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -968,13 +968,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gholi",
-        "gloss": "offering in sacrifice",
+        "gloss": "giving in loving sacrifice",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghumāī",
-        "gloss": "give myself wholly in devotion",
+        "gloss": "give myself wholly",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1018,7 +1018,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gur sajaṇa mīta murāre jīu ॥",
-    "english": "{0:To the Guru, }{1:my companion }{2:and friend, }{4:revered }{3:Murāri.}",
+    "english": "{0:to the Guru, }{1:my companion, }{2:my friend, }{4:dear }{3:Murāri.}",
     "words": [
       {
         "roman": "gur",
@@ -1046,7 +1046,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīu",
-        "gloss": "revered one",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1096,7 +1096,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "merā manu locai gur darasana tāī ॥",
-    "english": "{0:My }{1:heart }{2:yearns }{5:to }{4:see }{3:the Guru.}",
+    "english": "{0:My }{1:heart }{2:longs }{5:for }{4:the sight }{3:of the Guru.}",
     "words": [
       {
         "roman": "merā",
@@ -1124,7 +1124,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "darasana",
-        "gloss": "vision; blessed sight",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1174,7 +1174,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bilapa kare cātrika kī niāī ॥",
-    "english": "{0,1:It cries out }{3,4:like }{2:the pied cuckoo.}",
+    "english": "{0,1:It cries out }{3,4:like }{2:the rainbird.}",
     "words": [
       {
         "roman": "bilapa",
@@ -1190,7 +1190,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cātrika",
-        "gloss": "the pied cuckoo; rainbird",
+        "gloss": "rainbird; the pied cuckoo that drinks only rain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1258,7 +1258,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ik ghaṛī na milte tā kalijugu hotā ॥",
-    "english": "{0,1:If for a single moment }{2,3:we do not meet, }{4:then }{6:that moment becomes }{5:the dark age.}",
+    "english": "{0:One }{1:moment }{2,3:without meeting you, }{4,6:and it becomes }{5:the dark age.}",
     "words": [
       {
         "roman": "ik",
@@ -1348,7 +1348,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "huṇi kadi milīai pria tudhu bhagavantā ॥",
-    "english": "{0:Now, }{1:when }{2:shall I meet }{4:with you, }{3:O beloved }{5:Bhagavān?}",
+    "english": "{0:Now }{1:when }{2:shall I meet }{4:you, }{3:my beloved }{5:Bhagavān?}",
     "words": [
       {
         "roman": "huṇi",
@@ -1358,13 +1358,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kadi",
-        "gloss": "when?",
+        "gloss": "when",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "milīai",
-        "gloss": "shall we meet?; is union attained?",
+        "gloss": "shall we meet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1376,7 +1376,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tudhu",
-        "gloss": "you; with you",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1438,7 +1438,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mohi raiṇi na vihāvai nīd na āvai",
-    "english": "{0:For me, }{1:the night }{2,3:does not pass }{4:and sleep }{5,6:does not come,}",
+    "english": "{0:My }{1:night }{2,3:does not pass, }{4:and sleep }{5,6:does not come,}",
     "words": [
       {
         "roman": "mohi",
@@ -1522,7 +1522,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "binu dekhe gur darabāre jīu ॥",
-    "english": "{0:Without }{1:beholding }{3:the court }{4:of the revered }{2:Guru.}",
+    "english": "{0:without }{1:seeing }{3:the court }{4:of the dear }{2:Guru.}",
     "words": [
       {
         "roman": "binu",
@@ -1532,7 +1532,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dekhe",
-        "gloss": "beholding; seeing",
+        "gloss": "seeing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1544,13 +1544,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "darabāre",
-        "gloss": "the court; divine presence",
+        "gloss": "court",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jīu",
-        "gloss": "revered one",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1594,7 +1594,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tisu sace gur darabāre jīu ॥",
-    "english": "{0:To that }{1:true }{3:court }{4:of the revered }{2:Guru.}",
+    "english": "{0:to that }{1:true }{3:court }{4:of the dear }{2:Guru.}",
     "words": [
       {
         "roman": "tisu",
@@ -1622,7 +1622,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīu",
-        "gloss": "revered one",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1666,7 +1666,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhāgu hoā guri santu milāiā ॥",
-    "english": "{0:Good fortune }{1:awoke, }{2:and the Guru }{4:united me with }{3:the holy one.}",
+    "english": "{0:Good fortune }{1:came to me: }{2:the Guru }{4:brought me to }{3:the holy one.}",
     "words": [
       {
         "roman": "bhāgu",
@@ -1682,7 +1682,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guri",
-        "gloss": "the Guru (agentive)",
+        "gloss": "the Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1738,7 +1738,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prabhu abināsī ghar mahi pāiā ॥",
-    "english": "{4:I found }{1:the imperishable }{0:Lord }{3:within }{2:my home.}",
+    "english": "{4:I found }{1:the imperishable }{0:Lord }{3:in }{2:my own home.}",
     "words": [
       {
         "roman": "prabhu",
@@ -1816,11 +1816,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sev karī palu casā na vichuṛā",
-    "english": "{0,1:I shall serve you }{4,5:and never part, }{2:not for a moment }{3:or an instant,}",
+    "english": "{0,1:I will serve you }{4,5:and never part from you, }{2:not for a moment, }{3:not for an instant.}",
     "words": [
       {
         "roman": "sev",
-        "gloss": "service; devotional attendance",
+        "gloss": "service",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1894,7 +1894,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jan nānak dās tumāre jīu ॥",
-    "english": "{0:Servant }{1:Nānak }{3:is your }{2:humble servant, }{4:O revered Lord.}",
+    "english": "{0:Servant }{1:Nānak }{3:is your }{2:own servant, }{4:dear Lord.}",
     "words": [
       {
         "roman": "jan",
@@ -1922,7 +1922,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīu",
-        "gloss": "O revered Lord",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1972,7 +1972,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gur darasana tāī merā manu locai",
-    "english": "{3:My }{4:heart }{5:yearns }{2:to }{1:see }{0:the Guru.}",
+    "english": "{2:For }{1:the sight }{0:of the Guru }{3:my }{4:heart }{5:longs.}",
     "words": [
       {
         "roman": "gur",
@@ -1982,7 +1982,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "darasana",
-        "gloss": "vision; sight",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2056,7 +2056,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "trikhā na utarai sānti na āvai",
-    "english": "{0:Thirst }{1,2:is not quenched }{3:and peace }{4,5:does not come,}",
+    "english": "{0:The thirst }{1,2:is not quenched, }{3:peace }{4,5:does not come,}",
     "words": [
       {
         "roman": "trikhā",
@@ -2134,7 +2134,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "binu darasana santa piāre jīu ॥",
-    "english": "{0:Without }{1:the sight }{3:of the beloved }{4:and revered }{2:Saint.}",
+    "english": "{0:without }{1:the sight }{3,4:of my dear, beloved }{2:Saint.}",
     "words": [
       {
         "roman": "binu",
@@ -2144,7 +2144,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "darasana",
-        "gloss": "sight; vision",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2162,7 +2162,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīu",
-        "gloss": "revered one",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2206,7 +2206,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sānti na āvai sānti na",
-    "english": "{0:Peace }{1:does not }{2:come, }{3:peace }{4:does not—}",
+    "english": "{0:Peace }{1:does not }{2:come, }{3:peace }{4:does not…}",
     "words": [
       {
         "roman": "sānti",
@@ -2362,7 +2362,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "trikhā na utarai sānti na āvai binu darasana santa piāre jīu",
-    "english": "{0:Thirst }{1,2:is not quenched }{3:and peace }{4,5:does not come }{6:without }{7:the sight }{9:of the beloved }{10:and revered }{8:Saint.}",
+    "english": "{0:The thirst }{1,2:is not quenched, }{3:peace }{4,5:does not come, }{6:without }{7:the sight }{9,10:of my dear, beloved }{8:Saint.}",
     "words": [
       {
         "roman": "trikhā",
@@ -2408,7 +2408,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "darasana",
-        "gloss": "the vision; sight",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2426,7 +2426,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīu",
-        "gloss": "revered one",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2470,7 +2470,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hau gholī jīu gholi ghumāī",
-    "english": "{0,1:I offer myself in sacrifice; }{3,4:I offer }{2:my very life.}",
+    "english": "{0,1:I give myself, }{3,4:I give }{2:my very life,}",
     "words": [
       {
         "roman": "hau",
@@ -2480,25 +2480,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "gholī",
-        "gloss": "offer myself in sacrifice; am wholly devoted",
+        "gloss": "give myself in loving sacrifice",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jīu",
-        "gloss": "my life; soul",
+        "gloss": "my life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gholi",
-        "gloss": "offering in sacrifice",
+        "gloss": "giving in loving sacrifice",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghumāī",
-        "gloss": "give myself wholly in devotion",
+        "gloss": "give myself wholly",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2542,7 +2542,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gur darasana santa piāre jīu",
-    "english": "{1:For the sight }{0:of the Guru, }{3:the beloved }{4:and revered }{2:Saint.}",
+    "english": "{1:for the sight }{0:of the Guru, }{3,4:my dear, beloved }{2:Saint.}",
     "words": [
       {
         "roman": "gur",
@@ -2552,7 +2552,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "darasana",
-        "gloss": "vision; sight",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2570,7 +2570,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīu",
-        "gloss": "revered one",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2614,7 +2614,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "antari piāsa uṭhī prabha kerī",
-    "english": "{0:Within, }{1:a thirst }{3,4:for the Lord }{2:has arisen;}",
+    "english": "{0:Within me }{1:a thirst }{3,4:for the Lord }{2:has risen;}",
     "words": [
       {
         "roman": "antari",
@@ -2692,7 +2692,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "suṇi gur bacana mani tīra lagaīā",
-    "english": "{0:Hearing }{2:the words }{1:of the Guru, }{4:an arrow }{5:has pierced }{3:my heart.}",
+    "english": "{0:I heard }{2:the words }{1:of the Guru, }{4:and an arrow }{5:struck }{3:my heart.}",
     "words": [
       {
         "roman": "suṇi",
@@ -2776,7 +2776,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mana kī birathā mana hī jāṇai",
-    "english": "{2:The agony }{0,1:of the heart, }{3:the heart }{4:alone }{5:knows;}",
+    "english": "{2:The pain }{0,1:of the heart }{3:the heart }{4:alone }{5:knows;}",
     "words": [
       {
         "roman": "mana",
@@ -2792,7 +2792,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "birathā",
-        "gloss": "the pain; ache; distress",
+        "gloss": "pain; distress",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2860,7 +2860,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "avaru ki jāṇai ko pīra paraīā",
-    "english": "{1:What }{3:can anyone }{0:else }{2:know }{5:of another's }{4:pain?}",
+    "english": "{0:who else }{1,2:can know }{4:the pain }{3,5:of another?}",
     "words": [
       {
         "roman": "avaru",
@@ -2938,7 +2938,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaise kahau mohi jīa bedanāī",
-    "english": "{0:How }{1,2:can I tell of }{4:the pain }{3:in my heart?}",
+    "english": "{0:How }{1,2:can I tell }{4:the pain }{3:in my heart?}",
     "words": [
       {
         "roman": "kaise",
@@ -2954,7 +2954,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mohi",
-        "gloss": "I; me (first-person oblique form)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3010,35 +3010,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "darasana piāsa pria prīti manohara",
-    "english": "{1:Thirst }{0:to behold, }{3:love for }{4:the heart-captivating }{2:Beloved—}",
+    "english": "{1:Thirst }{0:for the sight, }{3:love }{2:for the Beloved }{4:who steals the heart:}",
     "words": [
       {
         "roman": "darasana",
-        "gloss": "vision; sight",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "piāsa",
-        "gloss": "thirst; longing",
+        "gloss": "thirst",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pria",
-        "gloss": "beloved; the divine one who captivates the heart",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prīti",
-        "gloss": "love; here, love for the heart-captivating Beloved",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "manohara",
-        "gloss": "heart-captivating; qualifying pria, the Beloved",
+        "gloss": "heart-stealing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3070,7 +3070,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "manu na rahai",
-    "english": "{0:The heart }{1,2:does not stay still,}",
+    "english": "{0:the heart }{1,2:will not stay still,}",
     "words": [
       {
         "roman": "manu",
@@ -3136,7 +3136,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "manu na rahai bahu bidhi umakāī",
-    "english": "{0:The heart }{1,2:does not stay still; }{3:in so many }{4:ways }{5:it surges with longing.}",
+    "english": "{0:the heart }{1,2:will not stay still; }{3:in a hundred }{4:ways }{5:it leaps with longing.}",
     "words": [
       {
         "roman": "manu",
@@ -3202,7 +3202,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "panthu nihārai kāmanī",
-    "english": "{2:The longing bride }{1:watches }{0:the path,}",
+    "english": "{2:The longing woman }{1:watches }{0:the road,}",
     "words": [
       {
         "roman": "panthu",
@@ -3218,7 +3218,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāmanī",
-        "gloss": "woman; bride, here the yearning devotee",
+        "gloss": "woman; the soul longing for the Beloved",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3256,7 +3256,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "locana bharī le usāsā",
-    "english": "{0:With eyes }{1,2:brimming with tears, }she draws {3:deep sighs.}",
+    "english": "{0:her eyes }{1,2:brimming with tears, }{3:sighing deep.}",
     "words": [
       {
         "roman": "locana",
@@ -3266,13 +3266,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bharī",
-        "gloss": "with le: filled with tears; brimming",
+        "gloss": "filled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "completes bharīle: filled; brimming",
+        "gloss": "brimming",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3328,7 +3328,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ura na bhījai paga nā khisai",
-    "english": "{0:Her heart }{1,2:remains unquenched; }{3:her foot }{4:does not }{5:stir,}",
+    "english": "{0:Her heart }{1,2:is never soothed, }{3:her foot }{4:does not }{5:stir,}",
     "words": [
       {
         "roman": "ura",
@@ -3400,7 +3400,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hari darasana kī āsā",
-    "english": "{3:In the hope }{1,2:of beholding }{0:Hari.}",
+    "english": "{3:in the hope }{1,2:of seeing }{0:Hari.}",
     "words": [
       {
         "roman": "hari",
@@ -3410,7 +3410,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "darasana",
-        "gloss": "vision; sight",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3422,7 +3422,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āsā",
-        "gloss": "the hope; expectation",
+        "gloss": "hope",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3460,11 +3460,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "darasana piāsī dinasu rāti",
-    "english": "{1:Thirsty }{0:for the sight }{2:day }{3:and night,}",
+    "english": "{1:Thirsting }{0:for that sight }{2:day }{3:and night,}",
     "words": [
       {
         "roman": "darasana",
-        "gloss": "for the vision; sight",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3514,7 +3514,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "citavau anadinu nīta",
-    "english": "{0:I think of that sight }{1:day after day, }{2:unceasingly.}",
+    "english": "{0:I think of it }{1:day after day, }{2:without end.}",
     "words": [
       {
         "roman": "citavau",
@@ -3568,7 +3568,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kholi kapaṭu guri melīā",
-    "english": "{0:Throwing open }{1:the inner doors, }{2:the Guru }{3:has united me}",
+    "english": "{2:The Guru }{0:threw open }{1:the doors }{3:and united me}",
     "words": [
       {
         "roman": "kholi",
@@ -3578,13 +3578,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kapaṭu",
-        "gloss": "the shutters; doors; inner veil",
+        "gloss": "the shutters; the doors within",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guri",
-        "gloss": "the Guru (agentive)",
+        "gloss": "the Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3628,11 +3628,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nānaka hari saṅgi mīta",
-    "english": "{0:O Nānak, }{2:with }{1:Hari, }{3:the beloved Friend.}",
+    "english": "{2:with }{1:Hari, }{3:my Friend, }{0:says Nānak.}",
     "words": [
       {
         "roman": "nānaka",
-        "gloss": "O Nānak",
+        "gloss": "the poet’s signature",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3692,7 +3692,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "darasana",
-        "gloss": "vision; blessed sight",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },

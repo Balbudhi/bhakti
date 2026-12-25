@@ -42,15 +42,15 @@ window.SONG_LINES = {
   "l001": {
     "source": "ಜಗದೋದ್ಧಾರನ",
     "roman": "jagadōddhārana",
-    "english": "{1:The uplifter }{0:of the world}—",
+    "english": "{1:With him who lifts up}{0: the world}",
     "words": [
       {
         "roman": "jagad",
-        "gloss": "the world; jagat"
+        "gloss": "the world"
       },
       {
         "roman": "ōddhārana",
-        "gloss": "the uplifter; uddhāra, object of the next verb"
+        "gloss": "the one who lifts up; Kṛṣṇa"
       }
     ],
     "sourceWords": [
@@ -72,11 +72,11 @@ window.SONG_LINES = {
   "l002": {
     "source": "ಆಡಿಸಿದಳೆಶೋದಾ",
     "roman": "āḍisidaḷeśōdā",
-    "english": "{0:Yaśodā played with him}.",
+    "english": "{0:Yaśodā played.}",
     "words": [
       {
         "roman": "āḍisidaḷeśōdā",
-        "gloss": "Yaśodā played with him; āḍisidaḷu + Yaśōdā"
+        "gloss": "Yaśodā played with him"
       }
     ],
     "sourceWords": [
@@ -92,27 +92,27 @@ window.SONG_LINES = {
   "l003": {
     "source": "ಜಗದೋದ್ಧಾರನ ಮಗನೆಂದು ತಿಳಿಯುತ",
     "roman": "jagadōddhārana maganendu tiḷiyuta",
-    "english": "{4:Thinking of} {1:the uplifter }{0:of the world} {3:as }{2:her son}—",
+    "english": "{4:Taking}{1: the one who lifts up}{0: the world}{3: to be}{2: her own son,}",
     "words": [
       {
         "roman": "jagad",
-        "gloss": "the world; jagat"
+        "gloss": "the world"
       },
       {
         "roman": "ōddhārana",
-        "gloss": "the uplifter; uddhāra"
+        "gloss": "the one who lifts up; Kṛṣṇa"
       },
       {
         "roman": "magan",
-        "gloss": "[her] son; maganu"
+        "gloss": "her son"
       },
       {
         "roman": "endu",
-        "gloss": "as; so thinking"
+        "gloss": "as"
       },
       {
         "roman": "tiḷiyuta",
-        "gloss": "thinking; regarding"
+        "gloss": "thinking him"
       }
     ],
     "sourceWords": [
@@ -152,15 +152,15 @@ window.SONG_LINES = {
   "l004": {
     "source": "ಮಗುಗಳ ಮಾಣಿಕ್ಯನ ಆಡಿಸಿದಳೆಶೋದಾ",
     "roman": "magugaḷa māṇikyana āḍisidaḷeśōdā",
-    "english": "{2:Yaśodā played with} {1:the jewel} {0:among children}.",
+    "english": "{2:Yaśodā played with}{1: the jewel}{0: of children.}",
     "words": [
       {
         "roman": "magugaḷa",
-        "gloss": "among children; of children"
+        "gloss": "of children"
       },
       {
         "roman": "māṇikyana",
-        "gloss": "the jewel; the precious one"
+        "gloss": "the jewel"
       },
       {
         "roman": "āḍisidaḷeśōdā",
@@ -192,23 +192,23 @@ window.SONG_LINES = {
   "l005": {
     "source": "ಅಣೋರಣೀಯನ ಮಹತೋಮಹೀಯನ",
     "roman": "aṇōraṇīyana mahatōmahīyana",
-    "english": "{1:The one smaller }{0:than the small}, {3:greater }{2:than the great}—",
+    "english": "{1:With one smaller}{0: than the small,}{3: greater}{2: than the great,}",
     "words": [
       {
         "roman": "aṇōr",
-        "gloss": "than the small; aṇoḥ"
+        "gloss": "than the small"
       },
       {
         "roman": "aṇīyana",
-        "gloss": "the one smaller; aṇīyas, comparative"
+        "gloss": "the one smaller"
       },
       {
         "roman": "mahatō",
-        "gloss": "than the great; mahataḥ"
+        "gloss": "than the great"
       },
       {
         "roman": "mahīyana",
-        "gloss": "the one greater; mahīyas, comparative"
+        "gloss": "the one greater"
       }
     ],
     "sourceWords": [
@@ -242,7 +242,7 @@ window.SONG_LINES = {
   "l006": {
     "source": "ಅಪ್ರಮೇಯನ ಆಡಿಸಿದಳೆಶೋದಾ",
     "roman": "apramēyana āḍisidaḷeśōdā",
-    "english": "{1:Yaśodā played with} {0:the immeasurable one}.",
+    "english": "{0:one beyond all measure,}{1: Yaśodā played.}",
     "words": [
       {
         "roman": "apramēyana",
@@ -272,7 +272,7 @@ window.SONG_LINES = {
   "l007": {
     "source": "ಪರಮ ಪುರುಷನ ಪರವಾಸುದೇವನ",
     "roman": "parama puruṣana paravāsudēvana",
-    "english": "{0:The supreme} {1:person}, {2:the transcendent }{3:Vāsudēva}—",
+    "english": "{0:With the supreme}{1: Person,}{2: the transcendent}{3: Vāsudeva,}",
     "words": [
       {
         "roman": "parama",
@@ -280,15 +280,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "puruṣana",
-        "gloss": "person; object referring to the child"
+        "gloss": "Person"
       },
       {
         "roman": "para",
-        "gloss": "transcendent, supreme"
+        "gloss": "transcendent"
       },
       {
         "roman": "vāsudēvana",
-        "gloss": "son of Vasudeva; Kṛṣṇa; object"
+        "gloss": "son of Vasudeva; Kṛṣṇa"
       }
     ],
     "sourceWords": [
@@ -322,15 +322,15 @@ window.SONG_LINES = {
   "l008": {
     "source": "ಪುರಂದರ ವಿಠ್ಠಲನ ಆಡಿಸಿದಳೆಶೋದಾ",
     "roman": "purandara viṭhṭhalana āḍisidaḷeśōdā",
-    "english": "{2:Yaśodā played with} {0,1:Purandara Viṭṭhala}.",
+    "english": "{0:with Purandara}{1: Viṭṭhala,}{2: Yaśodā played.}",
     "words": [
       {
         "roman": "purandara",
-        "gloss": "destroyer of strongholds"
+        "gloss": "breaker of strongholds; Purandara Viṭṭhala, the poet’s own name for the Lord"
       },
       {
         "roman": "viṭhṭhalana",
-        "gloss": "the standing form of Kṛṣṇa worshipped at Paṇḍharpur"
+        "gloss": "Viṭṭhala; Kṛṣṇa as he stands at Paṇḍharpur"
       },
       {
         "roman": "āḍisidaḷeśōdā",

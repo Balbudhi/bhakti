@@ -84,7 +84,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ī pādamē kadā ilayella golicinadi",
-    "english": "{2:Is it not} {0:this} {1:very foot} {4:that measured} {3:the whole earth}?",
+    "english": "{0:Is this }{2:not }{1:the very foot }{4:that measured }{3:all the earth?}",
     "words": [
       {
         "roman": "ī",
@@ -92,19 +92,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pādamē",
-        "gloss": "the very foot; singular with emphasis"
+        "gloss": "the very foot"
       },
       {
         "roman": "kadā",
-        "gloss": "is it not? affirmative rhetorical question"
+        "gloss": "is it not?"
       },
       {
         "roman": "ilayella",
-        "gloss": "the whole earth; ila plus ella"
+        "gloss": "the whole earth"
       },
       {
         "roman": "golicinadi",
-        "gloss": "that measured; that spanned"
+        "gloss": "that measured"
       }
     ],
     "nameTable": false,
@@ -158,7 +158,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ī pādamē kadā indirāhastamula kītavainadi",
-    "english": "{2:Is it not} {0:this} {1:very foot} {6:that was }{5:pleasing to} {3:Indirā’s }{4:hands}?",
+    "english": "{0:Is this }{2:not }{1:the very foot }{6:that was }{5:so dear to }{3:Indirā’s }{4:hands?}",
     "words": [
       {
         "roman": "ī",
@@ -166,15 +166,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "pādamē",
-        "gloss": "the very foot; singular with emphasis"
+        "gloss": "the very foot"
       },
       {
         "roman": "kadā",
-        "gloss": "is it not? affirmative rhetorical question"
+        "gloss": "is it not?"
       },
       {
         "roman": "indirā",
-        "gloss": "beauty, splendour; Viṣṇu’s consort; Lakṣmī"
+        "gloss": "splendor; Viṣṇu’s consort; Lakṣmī"
       },
       {
         "roman": "hastamula",
@@ -182,11 +182,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kītav",
-        "gloss": "pleasing to; dative ki + itavu, liking"
+        "gloss": "dear to; to the liking of"
       },
       {
         "roman": "ainadi",
-        "gloss": "that was, that became"
+        "gloss": "that was"
       }
     ],
     "nameTable": false,
@@ -216,7 +216,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ī pādamē kadā",
-    "english": "{2:Is it not} {0:this} {1:very foot}?",
+    "english": "{0:Is this }{2:not }{1:the very foot?}",
     "words": [
       {
         "roman": "ī",
@@ -224,11 +224,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "pādamē",
-        "gloss": "the very foot; singular with emphasis"
+        "gloss": "the very foot"
       },
       {
         "roman": "kadā",
-        "gloss": "is it not? affirmative rhetorical question"
+        "gloss": "is it not?"
       }
     ],
     "nameTable": false,
@@ -270,7 +270,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ī pādamē kadā indarunu mokkiḍidi",
-    "english": "{2:Is it not} {0:this} {1:very foot} {4:to which} {3:all these people} {4:bow}?",
+    "english": "{0:Is this }{2:not }{1:the very foot }{4:to which }{3:everyone here }{4:bows?}",
     "words": [
       {
         "roman": "ī",
@@ -278,19 +278,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pādamē",
-        "gloss": "the very foot; singular with emphasis"
+        "gloss": "the very foot"
       },
       {
         "roman": "kadā",
-        "gloss": "is it not? affirmative rhetorical question"
+        "gloss": "is it not?"
       },
       {
         "roman": "indarunu",
-        "gloss": "all these people; everyone here"
+        "gloss": "all these people"
       },
       {
         "roman": "mokkiḍidi",
-        "gloss": "that they bow to; object of worship"
+        "gloss": "that they bow to"
       }
     ],
     "nameTable": false,
@@ -338,7 +338,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ī pādamē kadā ī gaganagaṅga puṭṭinadi",
-    "english": "{2:Is it not} {0:this} {1:very foot} {5:from which} {3:this} {4:celestial Gaṅgā} {5:was born}?",
+    "english": "{0:Is this }{2:not }{1:the very foot }{5:from which }{3:this }{4:Gaṅgā of the sky }{5:was born?}",
     "words": [
       {
         "roman": "ī",
@@ -346,11 +346,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "pādamē",
-        "gloss": "the very foot; singular with emphasis"
+        "gloss": "the very foot"
       },
       {
         "roman": "kadā",
-        "gloss": "is it not? affirmative rhetorical question"
+        "gloss": "is it not?"
       },
       {
         "roman": "ī",
@@ -358,11 +358,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaganagaṅga",
-        "gloss": "the celestial Gaṅgā; the river of the sky"
+        "gloss": "the heavenly river; Gaṅgā"
       },
       {
         "roman": "puṭṭinadi",
-        "gloss": "was born; arose, with the foot as source"
+        "gloss": "that gave birth; from which was born"
       }
     ],
     "nameTable": false,
@@ -404,7 +404,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ī pādamē kadā elami pempondinadi",
-    "english": "{2:Is it not} {0:this} {1:very foot} {4:that flourished} {3:in delight}?",
+    "english": "{0:Is this }{2:not }{1:the very foot }{4:that grew in glory, }{3:full of joy?}",
     "words": [
       {
         "roman": "ī",
@@ -412,19 +412,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pādamē",
-        "gloss": "the very foot; singular with emphasis"
+        "gloss": "the very foot"
       },
       {
         "roman": "kadā",
-        "gloss": "is it not? affirmative rhetorical question"
+        "gloss": "is it not?"
       },
       {
         "roman": "elami",
-        "gloss": "with delight; joyfully"
+        "gloss": "with joy"
       },
       {
         "roman": "pempondinadi",
-        "gloss": "that grew in greatness; flourished"
+        "gloss": "that grew great; that flourished"
       }
     ],
     "nameTable": false,
@@ -472,7 +472,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ī pādamē kadā inniṭikinīyekkuḍainadi",
-    "english": "{2:Is it not} {0:this} {1:very foot} {5:that }{4:surpassed }{3:all these}?",
+    "english": "{0:Is this }{2:not }{1:the very foot }{5:that is }{4:greater than }{3:them all?}",
     "words": [
       {
         "roman": "ī",
@@ -480,23 +480,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "pādamē",
-        "gloss": "the very foot; singular with emphasis"
+        "gloss": "the very foot"
       },
       {
         "roman": "kadā",
-        "gloss": "is it not? affirmative rhetorical question"
+        "gloss": "is it not?"
       },
       {
         "roman": "inniṭiki",
-        "gloss": "than all these: dative of comparison"
+        "gloss": "than all these"
       },
       {
         "roman": "nīyekkuḍ",
-        "gloss": "surpassing, greater; ekkuḍu, with the linking case ending nī"
+        "gloss": "greater"
       },
       {
         "roman": "ainadi",
-        "gloss": "that was, that became"
+        "gloss": "that is"
       }
     ],
     "nameTable": false,
@@ -538,7 +538,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ī pādamē kadā ibharāju dalacinadi",
-    "english": "{2:Is it not} {0:this} {1:very foot} {4:that} {3:the elephant king} {4:remembered}?",
+    "english": "{0:Is this }{2:not }{1:the very foot }{3:the elephant king }{4:called to mind?}",
     "words": [
       {
         "roman": "ī",
@@ -546,19 +546,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pādamē",
-        "gloss": "the very foot; singular with emphasis"
+        "gloss": "the very foot"
       },
       {
         "roman": "kadā",
-        "gloss": "is it not? affirmative rhetorical question"
+        "gloss": "is it not?"
       },
       {
         "roman": "ibharāju",
-        "gloss": "the elephant king; Gajendra"
+        "gloss": "king of elephants; Gajendra, rescued from the crocodile by Viṣṇu"
       },
       {
         "roman": "dalacinadi",
-        "gloss": "that he remembered; called to mind"
+        "gloss": "that he thought of"
       }
     ],
     "nameTable": false,
@@ -600,7 +600,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ī pādamē kadā indrādulella vedakinadi",
-    "english": "{2:Is it not} {0:this} {1:very foot} {4:that} {3:Indra and all the others} {4:sought}?",
+    "english": "{0:Is this }{2:not }{1:the very foot }{3:Indra and all the gods }{4:went searching for?}",
     "words": [
       {
         "roman": "ī",
@@ -608,19 +608,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pādamē",
-        "gloss": "the very foot; singular with emphasis"
+        "gloss": "the very foot"
       },
       {
         "roman": "kadā",
-        "gloss": "is it not? affirmative rhetorical question"
+        "gloss": "is it not?"
       },
       {
         "roman": "indrādulella",
-        "gloss": "the chief of the gods, Indra, and all the others"
+        "gloss": "Indra and all the others; the gods"
       },
       {
         "roman": "vedakinadi",
-        "gloss": "that they sought"
+        "gloss": "that they searched for"
       }
     ],
     "nameTable": false,
@@ -668,7 +668,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ī pādamē kadā ī brahma kaḍiginadi",
-    "english": "{2:Is it not} {0:this} {1:very foot} {5:that} {3:this} {4:Brahmā} {5:washed}?",
+    "english": "{0:Is this }{2:not }{1:the very foot }{3:this }{4:Brahmā }{5:washed?}",
     "words": [
       {
         "roman": "ī",
@@ -676,11 +676,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "pādamē",
-        "gloss": "the very foot; singular with emphasis"
+        "gloss": "the very foot"
       },
       {
         "roman": "kadā",
-        "gloss": "is it not? affirmative rhetorical question"
+        "gloss": "is it not?"
       },
       {
         "roman": "ī",
@@ -688,7 +688,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "brahma",
-        "gloss": "the creator deity Brahmā"
+        "gloss": "the creator god; Brahmā"
       },
       {
         "roman": "kaḍiginadi",
@@ -740,7 +740,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ī pādamē kadā egasi brahmāṇḍamaṇṭinadi",
-    "english": "{2:Is it not} {0:this} {1:very foot} {3:that rose up} and {5:touched }{4:the cosmic egg}?",
+    "english": "{0:Is this }{2:not }{1:the very foot }{3:that soared up }{5:and touched }{4:the shell of the cosmic egg?}",
     "words": [
       {
         "roman": "ī",
@@ -748,23 +748,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "pādamē",
-        "gloss": "the very foot; singular with emphasis"
+        "gloss": "the very foot"
       },
       {
         "roman": "kadā",
-        "gloss": "is it not? affirmative rhetorical question"
+        "gloss": "is it not?"
       },
       {
         "roman": "egasi",
-        "gloss": "having risen; soaring upward"
+        "gloss": "rising; soaring"
       },
       {
         "roman": "brahmāṇḍam",
-        "gloss": "the cosmic egg; the enclosing universe"
+        "gloss": "the cosmic egg; the whole universe"
       },
       {
         "roman": "aṇṭinadi",
-        "gloss": "that touched; aṇṭu, touch"
+        "gloss": "that touched"
       }
     ],
     "nameTable": false,
@@ -812,7 +812,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ī pādamē kadā ihaparamulosageḍidi",
-    "english": "{2:Is it not} {0:this} {1:very foot} {5:that bestows }{3:this world }{4:and the next}?",
+    "english": "{0:Is this }{2:not }{1:the very foot }{5:that gives }{3:this world }{4:and the next?}",
     "words": [
       {
         "roman": "ī",
@@ -820,23 +820,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "pādamē",
-        "gloss": "the very foot; singular with emphasis"
+        "gloss": "the very foot"
       },
       {
         "roman": "kadā",
-        "gloss": "is it not? affirmative rhetorical question"
+        "gloss": "is it not?"
       },
       {
         "roman": "iha",
-        "gloss": "this world; here"
+        "gloss": "this world"
       },
       {
         "roman": "paramul",
-        "gloss": "the world beyond; paramulu, plural object"
+        "gloss": "the world beyond"
       },
       {
         "roman": "osageḍidi",
-        "gloss": "that which bestows"
+        "gloss": "that gives"
       }
     ],
     "nameTable": false,
@@ -884,7 +884,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ī pādamē kadā ila nahalyaku kōrikainadi",
-    "english": "{2:Is it not} {0:this} {1:very foot} {5:that was desired} {4:by Ahalyā} {3:on earth}?",
+    "english": "{0:Is this }{2:not }{1:the very foot }{4:Ahalyā }{5:longed for }{3:on earth?}",
     "words": [
       {
         "roman": "ī",
@@ -892,23 +892,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "pādamē",
-        "gloss": "the very foot; singular with emphasis"
+        "gloss": "the very foot"
       },
       {
         "roman": "kadā",
-        "gloss": "is it not? affirmative rhetorical question"
+        "gloss": "is it not?"
       },
       {
         "roman": "ila",
-        "gloss": "on earth; in this world"
+        "gloss": "on earth"
       },
       {
         "roman": "nahalyaku",
-        "gloss": "for Ahalyā; linking n plus the name in the performed phrase"
+        "gloss": "for Ahalyā, the sage Gautama’s wife, freed from a curse by its touch"
       },
       {
         "roman": "kōrikainadi",
-        "gloss": "that was desired; the object of longing"
+        "gloss": "that was longed for"
       }
     ],
     "nameTable": false,
@@ -950,7 +950,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ī pādamē kadā īkṣimpa durlabhamu",
-    "english": "{2:Is it not} {0:this} {1:very foot} {4:that is difficult} {3:to behold}?",
+    "english": "{0:Is this }{2:not }{1:the very foot }{3:the eye }{4:can hardly win?}",
     "words": [
       {
         "roman": "ī",
@@ -958,19 +958,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pādamē",
-        "gloss": "the very foot; singular with emphasis"
+        "gloss": "the very foot"
       },
       {
         "roman": "kadā",
-        "gloss": "is it not? affirmative rhetorical question"
+        "gloss": "is it not?"
       },
       {
         "roman": "īkṣimpa",
-        "gloss": "to behold; to see"
+        "gloss": "to see"
       },
       {
         "roman": "durlabhamu",
-        "gloss": "difficult to attain; rare"
+        "gloss": "hard to win; rare"
       }
     ],
     "nameTable": false,
@@ -1018,7 +1018,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ī pādamē kadā ī vēṅkaṭādripai niravainadi",
-    "english": "{2:Is it not} {0:this} {1:very foot} {5:that has taken its place} {4:on} {3:this} {4:Veṅkaṭādri}?",
+    "english": "{0:Is this }{2:not }{1:the very foot }{5:that has made its home }{4:on }{3:this }{4:Veṅkaṭādri?}",
     "words": [
       {
         "roman": "ī",
@@ -1026,11 +1026,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "pādamē",
-        "gloss": "the very foot; singular with emphasis"
+        "gloss": "the very foot"
       },
       {
         "roman": "kadā",
-        "gloss": "is it not? affirmative rhetorical question"
+        "gloss": "is it not?"
       },
       {
         "roman": "ī",
@@ -1038,11 +1038,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "vēṅkaṭādripai",
-        "gloss": "upon Veṅkaṭādri, the sacred hill of Veṅkaṭeśvara"
+        "gloss": "on Veṅkaṭādri, the hill of Tirumala; home of Veṅkaṭeśvara"
       },
       {
         "roman": "niravainadi",
-        "gloss": "that has become established; has taken its place"
+        "gloss": "that has settled firmly"
       }
     ],
     "nameTable": false,
@@ -1254,10 +1254,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 36.7,
-    "end": 46.0
+    "end": 46
   },
   {
-    "start": 46.0,
+    "start": 46,
     "end": 58.7
   },
   {
@@ -1302,10 +1302,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 173.4,
-    "end": 182.0
+    "end": 182
   },
   {
-    "start": 182.0,
+    "start": 182,
     "end": 194.45
   },
   {

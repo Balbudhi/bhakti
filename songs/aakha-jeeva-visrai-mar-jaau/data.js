@@ -95,7 +95,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ākhā jīvā visarai mar jāu",
-    "english": "{0:Uttering the Name, }{1:I live; }{2:forgetting it, }{4:I }{3:die.}",
+    "english": "{0:When I say the Name, }{1:I live; }{2:when I forget it, }{3,4:I die.}",
     "words": [
       {
         "roman": "Ākhā",
@@ -115,7 +115,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāu",
-        "gloss": "I go; completive auxiliary"
+        "gloss": "I go"
       }
     ],
     "nameTable": false,
@@ -151,7 +151,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ākhaṇ aukhā sācā nāu",
-    "english": "{0:To utter }{2:the true }{3:Name }is {1:hard.}",
+    "english": "{1:How hard it is }{0:to say }{2:the true }{3:Name.}",
     "words": [
       {
         "roman": "Ākhaṇ",
@@ -159,7 +159,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aukhā",
-        "gloss": "difficult"
+        "gloss": "hard; difficult"
       },
       {
         "roman": "sācā",
@@ -209,7 +209,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāce nām kī lāgai bhūkh",
-    "english": "{4:Hunger }{3:arises }{2:for }{0:the true }{1:Name;}",
+    "english": "{4:When hunger }{2:for }{0:the true }{1:Name }{3:awakes,}",
     "words": [
       {
         "roman": "Sāce",
@@ -271,19 +271,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ut bhūkhai khāi calīahi dūkh",
-    "english": "{0:through that }{1:hunger, }{2:one feeds on it, }and {4:sorrows }{3:depart.}",
+    "english": "{0:that very }{1:hunger }{2:feeds, }{4:and sorrows }{3:go.}",
     "words": [
       {
         "roman": "Ut",
-        "gloss": "through that"
+        "gloss": "by that"
       },
       {
         "roman": "bhūkhai",
-        "gloss": "hunger; longing"
+        "gloss": "hunger; longing for the Name"
       },
       {
         "roman": "khāi",
-        "gloss": "having eaten; feeding on the Name"
+        "gloss": "having eaten; once fed on the Name"
       },
       {
         "roman": "calīahi",
@@ -333,11 +333,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "So kiu visarai merī māi",
-    "english": "{1:How }could {0:that One }{2:be forgotten, }{3:my }{4:mother?}",
+    "english": "{1:How }{2:could I forget }{0:him, }{3:my }{4:mother?}",
     "words": [
       {
         "roman": "So",
-        "gloss": "that One; the Lord"
+        "gloss": "him; the Lord"
       },
       {
         "roman": "kiu",
@@ -345,7 +345,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "visarai",
-        "gloss": "should be forgotten"
+        "gloss": "be forgotten"
       },
       {
         "roman": "merī",
@@ -389,7 +389,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sācā sāhib sācai nāi",
-    "english": "{0:The true }{1:Master }is known {2,3:through the true Name.}",
+    "english": "{0:True }{1:is the Master, }{3:and by his Name }{2:is he true.}",
     "words": [
       {
         "roman": "Sācā",
@@ -405,7 +405,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāi",
-        "gloss": "through the divine name"
+        "gloss": "by his Name"
       }
     ],
     "nameTable": false,
@@ -447,7 +447,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāce nām kī til vaḍiāī",
-    "english": "{3:Even a tiny part }{2:of }{0:the true }{1:Name’s }{4:greatness—}",
+    "english": "{3:To tell even a grain }{2:of }{0:the true }{1:Name’s }{4:greatness}",
     "words": [
       {
         "roman": "Sāce",
@@ -509,11 +509,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ākh thake kīmat nahī pāī",
-    "english": "{0:in telling it, }people {1:grow weary, }yet {3:have not }{4:fathomed }its {2:worth.}",
+    "english": "{0,1:they have worn themselves out, }{3:and never }{4:found }{2:its price.}",
     "words": [
       {
         "roman": "Ākh",
-        "gloss": "having spoken; telling"
+        "gloss": "telling; speaking of it"
       },
       {
         "roman": "thake",
@@ -521,7 +521,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kīmat",
-        "gloss": "worth; value"
+        "gloss": "price; worth"
       },
       {
         "roman": "nahī",
@@ -529,7 +529,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāī",
-        "gloss": "have found; have fathomed"
+        "gloss": "found"
       }
     ],
     "nameTable": false,
@@ -577,7 +577,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Je sabh mil kai ākhaṇ pāhi",
-    "english": "{0:Even if }{1:all }{2,3:gather }and {5:try }{4:to tell it,}",
+    "english": "{0:If }{1:all }{2,3:should come together }{5:and set out }{4:to tell it,}",
     "words": [
       {
         "roman": "Je",
@@ -593,7 +593,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kai",
-        "gloss": "having; conjunctive particle"
+        "gloss": "having"
       },
       {
         "roman": "ākhaṇ",
@@ -601,7 +601,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāhi",
-        "gloss": "set about; attempt"
+        "gloss": "set about; try"
       }
     ],
     "nameTable": false,
@@ -649,7 +649,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vaḍā na hovai ghāṭ na jāi",
-    "english": "he {1,2:does not become }{0:greater, }nor {4,5:does he become }{3:less.}",
+    "english": "{1,2:he would grow no }{0:greater }{4,5:and no }{3:less.}",
     "words": [
       {
         "roman": "Vaḍā",
@@ -721,7 +721,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nā oh marai na hovai sog",
-    "english": "{1:That One }{0:does not }{2:die, }nor {3,4:is there }{5:mourning.}",
+    "english": "{1:He }{0:does not }{2:die, }{3:and there is no }{5:mourning }{4:for him.}",
     "words": [
       {
         "roman": "Nā",
@@ -729,7 +729,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "oh",
-        "gloss": "that One; the Lord"
+        "gloss": "he; the Lord"
       },
       {
         "roman": "marai",
@@ -787,7 +787,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Deṃdā rahai na cūkai bhog",
-    "english": "{0,1:He keeps giving, }and {4:what is enjoyed }{2:does not }{3:run out.}",
+    "english": "{0,1:He keeps on giving, }{4:and the feast }{2,3:never runs out.}",
     "words": [
       {
         "roman": "Deṃdā",
@@ -807,7 +807,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhog",
-        "gloss": "enjoyment; the supply being enjoyed"
+        "gloss": "what he gives us to enjoy; the feast"
       }
     ],
     "nameTable": false,
@@ -849,7 +849,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Guṇ eho hor nāhī koi",
-    "english": "{1:This }{0:quality }is his alone: {3:there is no }{2:other }{4:one.}",
+    "english": "{1:This is }{0:his virtue: }{3:there is no }{2,4:other;}",
     "words": [
       {
         "roman": "Guṇ",
@@ -917,7 +917,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nā ko hoā nā ko hoi",
-    "english": "{0,1:No one else }{2:has been, }and {3,4:none }{5:will be.}",
+    "english": "{0,1:there never }{2:was one, }{3,4:and there never }{5:will be.}",
     "words": [
       {
         "roman": "Nā",
@@ -983,7 +983,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jevaḍ āp tevaḍ terī dāt",
-    "english": "{0:As great as }{1:you yourself, }{2:so great }is {3:your }{4:bounty.}",
+    "english": "{0:As great as }{1:you are, }{2:so great is }{3:your }{4:giving,}",
     "words": [
       {
         "roman": "Jevaḍ",
@@ -1003,7 +1003,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāt",
-        "gloss": "gift; bounty"
+        "gloss": "gift; giving"
       }
     ],
     "nameTable": false,
@@ -1051,7 +1051,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jin din kar kai kītī rāt",
-    "english": "{0:You who, }{2,3:having made }{1:day, }{4:made }{5:night.}",
+    "english": "{0:you who }{2,3:made }{1:the day }{4:and then made }{5:the night.}",
     "words": [
       {
         "roman": "Jin",
@@ -1067,7 +1067,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kai",
-        "gloss": "having; conjunctive particle"
+        "gloss": "having"
       },
       {
         "roman": "kītī",
@@ -1111,11 +1111,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Khasam visārahi te kamjāt",
-    "english": "{2:Those }who {1:forget }{0:the Master }are {3:base-born.}",
+    "english": "{2:Those }{1:who forget }{0:their Master }{3:are lowborn.}",
     "words": [
       {
         "roman": "Khasam",
-        "gloss": "the master; divine spouse"
+        "gloss": "master; husband"
       },
       {
         "roman": "visārahi",
@@ -1127,7 +1127,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kamjāt",
-        "gloss": "base-born; spiritually debased"
+        "gloss": "lowborn; base"
       }
     ],
     "nameTable": false,
@@ -1163,11 +1163,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nānak nāvai bājh sanāt",
-    "english": "{0:Nānak: }{2:without }{1:the Name, }one is {3:outcast.}",
+    "english": "{0:Nānak: }{2:without }{1:the Name, }{3:they are outcasts.}",
     "words": [
       {
         "roman": "Nānak",
-        "gloss": "the poet Gurū Nānak signing his hymn"
+        "gloss": "the poet Gurū Nānak, signing his hymn"
       },
       {
         "roman": "nāvai",

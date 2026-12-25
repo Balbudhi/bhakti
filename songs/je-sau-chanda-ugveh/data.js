@@ -126,7 +126,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Je sau candā ugavahi sūraj caṛahi hajār",
-    "english": "{0:Even if }{1:a hundred }{2:moons }{3:rise }and {6:a thousand }{4:suns }{5:rise,}",
+    "english": "{0:Even if }{1:a hundred }{2:moons }{3:rise }{6:and a thousand }{4:suns }{5:rise,}",
     "words": [
       {
         "roman": "Je",
@@ -208,7 +208,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ete cānaṇ hodiāṃ gur bin ghor andhār",
-    "english": "{0:with all this }{1:light, }{2:even so, }{3,4:without the spiritual teacher }there is {5:utter }{6:darkness.}",
+    "english": "{0:with all this }{1:light }{2:shining, }{4:without }{3:the Guru }{5:it is pitch }{6:darkness.}",
     "words": [
       {
         "roman": "Ete",
@@ -224,7 +224,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gur",
-        "gloss": "the spiritual teacher"
+        "gloss": "the Guru; the enlightening teacher"
       },
       {
         "roman": "bin",

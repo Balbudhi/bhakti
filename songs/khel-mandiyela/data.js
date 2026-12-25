@@ -66,7 +66,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kheḷa māṁḍīyelā vāḷavaṁṭī ghāī",
-    "english": "{0:The play }{1:has begun }{2:on the sands }{3:in a flurry of excitement,}",
+    "english": "{0:The play}{1: has begun}{2: on the river sands,}{3: fast and fervent,}",
     "words": [
       {
         "roman": "kheḷa",
@@ -76,7 +76,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṁḍīyelā",
-        "gloss": "has been set up; commenced; laid out",
+        "gloss": "has been set going",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -88,7 +88,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghāī",
-        "gloss": "in rapid rhythm; with urgent fervor; in a festive flurry",
+        "gloss": "in quick, fervent rhythm",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -125,7 +125,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nācatī vaiṣṇava bhāī re",
-    "english": "{1:the Vaishnava }{2:brethren }{0:are dancing, }{3:oh!}",
+    "english": "{0:and they dance,}{1: the Vaiṣṇava}{2: brothers,}{3: oh!}",
     "words": [
       {
         "roman": "nācatī",
@@ -147,7 +147,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "oh; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -184,29 +184,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "krodha abhimāna gelā pāvaṭaṇī",
-    "english": "{0:Anger }{1:and pride }{2:have gone }{3:underfoot,}",
+    "english": "{0:Anger}{1: and pride}{2: have gone}{3: underfoot;}",
     "words": [
       {
         "roman": "krodha",
-        "gloss": "anger; wrath",
+        "gloss": "anger",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "abhimāna",
-        "gloss": "pride; egoistic arrogance",
+        "gloss": "pride",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gelā",
-        "gloss": "went; was cast; departed",
+        "gloss": "has gone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāvaṭaṇī",
-        "gloss": "underfoot; to the stepping ground / being trampled",
+        "gloss": "underfoot",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -243,29 +243,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "eka-ekāṁ lāgatīla pāyīṁ re",
-    "english": "{1:they fall }{0:at one another’s }{2:feet, }{3:oh!}",
+    "english": "{1:they fall}{0: at one another’s}{2: feet,}{3: oh!}",
     "words": [
       {
         "roman": "eka-ekāṁ",
-        "gloss": "to one another; mutually",
+        "gloss": "to one another",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lāgatīla",
-        "gloss": "they touch; they fall at",
+        "gloss": "they fall at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāyīṁ",
-        "gloss": "at the feet [of]",
+        "gloss": "at the feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "oh; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -302,7 +302,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gopīcaṁdana uṭī tuḷasīcyā māḷā",
-    "english": "{1:With smears of }{0:sacred gopīcandana clay }{3:and garlands }{2:of holy basil,}",
+    "english": "{1:Smeared with}{0: gopīcandana clay,}{3: in beads}{2: of holy basil,}",
     "words": [
       {
         "roman": "gopīcaṁdana",
@@ -312,7 +312,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "uṭī",
-        "gloss": "paste smear; ointment",
+        "gloss": "paste smeared on the skin",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -324,7 +324,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māḷā",
-        "gloss": "garlands; bead necklaces",
+        "gloss": "strings of beads",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -355,7 +355,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hāra miravitī gaḷāṁ",
-    "english": "{1:they proudly display }{0:garlands }{2:around their necks.}",
+    "english": "{1:they show off}{0: the garlands}{2: around their necks.}",
     "words": [
       {
         "roman": "hāra",
@@ -365,13 +365,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "miravitī",
-        "gloss": "they display proudly; wear with splendor; flaunt",
+        "gloss": "they show off proudly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaḷāṁ",
-        "gloss": "around their necks; in the neck",
+        "gloss": "around their necks",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -408,29 +408,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ṭāḷa mṛdaṁga ghāī puṣpavarṣāva",
-    "english": "{2:In the rapid clash }{0:of cymbals }{1:and mridanga, }{3:a shower of flowers,}",
+    "english": "{0:Cymbals}{1: and mṛdaṅga}{2: ring out in quick time,}{3: flowers rain down:}",
     "words": [
       {
         "roman": "ṭāḷa",
-        "gloss": "cymbals; hand cymbals",
+        "gloss": "hand cymbals",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mṛdaṁga",
-        "gloss": "mridangam; double-headed drum",
+        "gloss": "mṛdaṅga, a two-headed drum",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghāī",
-        "gloss": "rhythmic clash; rapid tempo; resounding beat",
+        "gloss": "the quick beat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "puṣpavarṣāva",
-        "gloss": "shower of flowers; raining of blossoms",
+        "gloss": "a rain of flowers",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -467,29 +467,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "anupamya sukha sohaḷā re",
-    "english": "{0:an incomparable }{2:festival }{1:of joy, }{3:oh!}",
+    "english": "{0:there is no equal to this}{2: festival}{1: of joy,}{3: oh!}",
     "words": [
       {
         "roman": "anupamya",
-        "gloss": "incomparable; peerless",
+        "gloss": "without equal",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukha",
-        "gloss": "joy; bliss; happiness",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sohaḷā",
-        "gloss": "grand festival; festive celebration",
+        "gloss": "festival",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "oh; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -520,23 +520,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "varṇābhimāna visaralī yātī",
-    "english": "{2:Caste communities }{1:have forgotten }{0:pride in caste rank,}",
+    "english": "{2:The castes}{1: have forgotten}{0: the pride of rank}",
     "words": [
       {
         "roman": "varṇābhimāna",
-        "gloss": "pride in varṇa; pride in the fourfold social order",
+        "gloss": "pride in the rank of one’s caste",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "visaralī",
-        "gloss": "forgot; cast aside",
+        "gloss": "have forgotten",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yātī",
-        "gloss": "jāti communities; local birth or occupational groups",
+        "gloss": "castes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -567,23 +567,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "eka-ekāṁ loṭāṁgaṇī jātī",
-    "english": "{2:they fall }{1:in full prostrations }{0:before one another.}",
+    "english": "{2:and go down}{1: full length}{0: before one another.}",
     "words": [
       {
         "roman": "eka-ekāṁ",
-        "gloss": "to one another; mutually",
+        "gloss": "to one another",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "loṭāṁgaṇī",
-        "gloss": "in full prostration; rolling on the ground",
+        "gloss": "stretched full length on the ground",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jātī",
-        "gloss": "they go; they fall",
+        "gloss": "they go down",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -620,29 +620,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nirmaḷa citteṁ jālīṁ navanīteṁ",
-    "english": "{0:Pure }{1:hearts }{2:have become }{3:fresh butter,}",
+    "english": "{0:Pure}{1: hearts}{2: have turned to}{3: fresh butter,}",
     "words": [
       {
         "roman": "nirmaḷa",
-        "gloss": "pure; spotless; immaculate",
+        "gloss": "pure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "citteṁ",
-        "gloss": "hearts; minds; consciousnesses",
+        "gloss": "hearts",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jālīṁ",
-        "gloss": "became; turned into",
+        "gloss": "have become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "navanīteṁ",
-        "gloss": "fresh butter; soft butter",
+        "gloss": "fresh butter",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -685,35 +685,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "e nirmaḷa citteṁ jālīṁ navanīteṁ",
-    "english": "{0:O, }{1:pure }{2:hearts }{3:have become }{4:fresh butter,}",
+    "english": "{0:O,}{1: pure}{2: hearts}{3: have turned to}{4: fresh butter,}",
     "words": [
       {
         "roman": "e",
-        "gloss": "aye; behold; oh",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirmaḷa",
-        "gloss": "pure; spotless; immaculate",
+        "gloss": "pure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "citteṁ",
-        "gloss": "hearts; minds; consciousnesses",
+        "gloss": "hearts",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jālīṁ",
-        "gloss": "became; turned into",
+        "gloss": "have become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "navanīteṁ",
-        "gloss": "fresh butter; soft butter",
+        "gloss": "fresh butter",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -750,29 +750,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāṣāṇā pājhara suṭatī re",
-    "english": "{1:springs }{2:break forth }{0:from stone, }{3:oh!}",
+    "english": "{1:springs}{2: break}{0: from stone,}{3: oh!}",
     "words": [
       {
         "roman": "pāṣāṇā",
-        "gloss": "from stone; to rocks",
+        "gloss": "from stone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pājhara",
-        "gloss": "springs; oozing trickles; streams of moisture",
+        "gloss": "springs of water",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suṭatī",
-        "gloss": "break forth; flow; are released",
+        "gloss": "break out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "oh; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -809,29 +809,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hoto jayajayakāra garjata aṁbara",
-    "english": "{1:Acclamations of victory }{0:resound }{3:as the sky }{2:thunders,}",
+    "english": "{1:Shouts of victory}{0: go up,}{3: the sky}{2: thunders;}",
     "words": [
       {
         "roman": "hoto",
-        "gloss": "is occurring; resounds; takes place",
+        "gloss": "goes up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayajayakāra",
-        "gloss": "acclamations of victory; triumphant cheers",
+        "gloss": "shouts of victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "garjata",
-        "gloss": "thundering; roaring; reverberating",
+        "gloss": "thundering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṁbara",
-        "gloss": "the sky; the heavens / firmament",
+        "gloss": "the sky",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -874,11 +874,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mātale he vaiṣṇava vīra re",
-    "english": "{1:these }{2:Vaishnava }{3:warriors }{0:are intoxicated with joy, }{4:oh!}",
+    "english": "{1:these}{2: Vaiṣṇava}{3: warriors}{0: are drunk with joy,}{4: oh!}",
     "words": [
       {
         "roman": "mātale",
-        "gloss": "have become intoxicated; are impassioned; surge with power",
+        "gloss": "are drunk with joy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -896,13 +896,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vīra",
-        "gloss": "warriors; champions of faith",
+        "gloss": "warriors",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "oh; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -945,7 +945,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā mhaṇe sopī kelī pāyavāṭa",
-    "english": "{0:Tuka }{1:says, }{2:an easy }{4:footpath }{3:has been made}",
+    "english": "{0:Tukā}{1: says:}{3: they have laid}{2: an easy}{4: footpath}",
     "words": [
       {
         "roman": "tukā",
@@ -961,19 +961,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sopī",
-        "gloss": "easy; simple; accessible",
+        "gloss": "easy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kelī",
-        "gloss": "made; laid open",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāyavāṭa",
-        "gloss": "footpath; trail",
+        "gloss": "footpath",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1004,23 +1004,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "utarāvayā bhavasāgara re",
-    "english": "{0:to cross over }{1:the ocean of worldly existence, }{2:oh!}",
+    "english": "{0:for crossing}{1: the ocean of this world,}{2: oh!}",
     "words": [
       {
         "roman": "utarāvayā",
-        "gloss": "in order to cross over; to disembark; to navigate across",
+        "gloss": "to cross over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhavasāgara",
-        "gloss": "ocean of worldly existence",
+        "gloss": "ocean of this world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "oh; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }

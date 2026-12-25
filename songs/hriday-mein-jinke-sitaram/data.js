@@ -45,7 +45,7 @@ window.SONG_LINES = {
   "l01": {
     "source": "हृदय में जिनके सीताराम",
     "roman": "Hṛday meṃ jinke Sītārām",
-    "english": "{1:In }{2:whose }{0:heart dwell }{3:Sītā }{4:and Rāma}…",
+    "english": "{1:In }{2:whose }{0:heart }{3:Sītā }{4:and Rāma }{1:live…}",
     "words": [
       {
         "roman": "Hṛday",
@@ -57,15 +57,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "jinke",
-        "gloss": "whose; possessive relative pronoun"
+        "gloss": "whose"
       },
       {
         "roman": "Sītā",
-        "gloss": "furrow; Rāma’s wife; Sītā"
+        "gloss": "furrow-born; one of the pair in the heart; Sītā"
       },
       {
         "roman": "rām",
-        "gloss": "delightful; Sītā’s husband; Rāma"
+        "gloss": "delightful one; one of the pair in the heart; Rāma"
       }
     ],
     "sourceWords": [

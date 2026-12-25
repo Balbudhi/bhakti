@@ -2295,7 +2295,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nirātaṅko raṅko viharati ciraṃ koṭikanakaiḥ",
-    "english": "{2:a pauper, }{0:free of }{1:dread, }{3:roams }{4:long }{3:at his ease }{6:amid gold pieces }{5:by the ten million—}",
+    "english": "{2:a beggar, }{0:free of }{1:dread, }{3:roams }{4:long }{3:at his ease }{6:amid gold pieces }{5:by the ten million—}",
     "words": [
       {
         "roman": "nir",
@@ -2311,7 +2311,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅko",
-        "gloss": "a pauper",
+        "gloss": "a beggar",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3903,7 +3903,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karomi durge karuṇārṇaveśi",
-    "english": "{0:this I do, }{1:Durgā, }{4:sovereign }{3:of the ocean }{2:of compassion.}",
+    "english": "{0:this I do, }{1:Durgā, }{4:Queen }{3:of the ocean }{2:of compassion.}",
     "words": [
       {
         "roman": "karomi",
@@ -3931,7 +3931,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eśi",
-        "gloss": "O sovereign (īśī, joined a + ī)",
+        "gloss": "O queen (īśī, joined a + ī)",
         "concept_key": "",
         "preserve_in_english": false
       }

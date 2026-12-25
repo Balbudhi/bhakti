@@ -488,17 +488,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ekadanta gajavadana",
-    "english": "{0:One-tusked one, }{1:elephant-faced one}",
+    "english": "{0:One-Tusked One, }{1:Elephant-Faced One,}",
     "words": [
       {
         "roman": "ekadanta",
-        "gloss": "one-tusked one; Gaṇeśa",
+        "gloss": "he of the single tusk; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gajavadana",
-        "gloss": "elephant-faced one; Gaṇeśa",
+        "gloss": "he of the elephant’s face; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -542,35 +542,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vināyaka vighna vināśana he sukhadāī",
-    "english": "{0:Vināyaka, }{1,2:destroyer of obstacles, }{3:O }{4:bestower of joy}",
+    "english": "{0:Vināyaka, }{2:destroyer }{1:of obstacles, }{3:O }{4:giver of joy!}",
     "words": [
       {
         "roman": "vināyaka",
-        "gloss": "supreme leader and remover of obstacles",
+        "gloss": "the Leader; remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vighna",
-        "gloss": "obstacles; impediments",
+        "gloss": "obstacles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vināśana",
-        "gloss": "destroyer; dispeller",
+        "gloss": "destroyer",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "he",
-        "gloss": "O [vocative particle]",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukhadāī",
-        "gloss": "bestower of joy; giver of happiness",
+        "gloss": "giver of joy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -590,11 +590,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ekadanta",
-    "english": "{0:One-tusked one}",
+    "english": "{0:One-Tusked One!}",
     "words": [
       {
         "roman": "ekadanta",
-        "gloss": "one-tusked one; Gaṇeśa",
+        "gloss": "he of the single tusk; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -620,17 +620,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "laṁbodara gajānana",
-    "english": "{0:Pot-bellied one, }{1:elephant-faced one}",
+    "english": "{0:Great-Bellied One, }{1:Elephant-Faced One,}",
     "words": [
       {
         "roman": "laṁbodara",
-        "gloss": "large-bellied one; Gaṇeśa",
+        "gloss": "he of the great round belly; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gajānana",
-        "gloss": "elephant-faced one; Gaṇeśa",
+        "gloss": "he of the elephant’s face; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -639,7 +639,7 @@ window.SONG_LINES = {
     "grammarNote": "Bahuvrīhi compounds used in the vocative: lamba + udara (pot-bellied) and gaja + ānana (elephant-faced)."
   },
   "jaga-vandana-shivasuta": {
-    "source": "जग वंदन शिवसुत तू दे राज सब वरदाई",
+    "source": "जग वंदन शिवसुत ढुंढिराज सब वरदाई",
     "sourceLanguage": "hi",
     "sourceWords": [
       {
@@ -661,84 +661,60 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "तू",
+        "text": "ढुंढिराज",
         "wordIndices": [
           3
         ]
       },
       {
-        "text": "दे",
+        "text": "सब",
         "wordIndices": [
           4
         ]
       },
       {
-        "text": "राज",
+        "text": "वरदाई",
         "wordIndices": [
           5
         ]
-      },
-      {
-        "text": "सब",
-        "wordIndices": [
-          6
-        ]
-      },
-      {
-        "text": "वरदाई",
-        "wordIndices": [
-          7
-        ]
       }
     ],
-    "roman": "jaga vandana śivasuta tū de rāja saba varadāī",
-    "english": "{0,1:World-revered }{2:son of Śiva, }{3:you }{4:grant }{5:sovereignty, }{6,7:bestower of all boons}",
+    "roman": "jaga vandana śivasuta ḍhuṇḍhirāja saba varadāī",
+    "english": "{1:revered by }{0:the world, }{2:Śiva’s son, }{3:Ḍhuṇḍhirāja, }{5:granter of }{4:every boon!}",
     "words": [
       {
         "roman": "jaga",
-        "gloss": "world; cosmos",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vandana",
-        "gloss": "revered; praised",
+        "gloss": "revered by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śivasuta",
-        "gloss": "son of Śiva; Gaṇeśa",
+        "gloss": "Śiva’s son; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "tū",
-        "gloss": "you",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "de",
-        "gloss": "give; grant",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "rāja",
-        "gloss": "sovereignty; royal grace; splendor",
+        "roman": "ḍhuṇḍhirāja",
+        "gloss": "King Whom All Seek; Gaṇeśa’s name at Kāśī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saba",
-        "gloss": "all; every",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "varadāī",
-        "gloss": "boon-bestower; granter of boons",
+        "gloss": "giver of boons",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -776,11 +752,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaurī suta gaṇeśa mūṣaka",
-    "english": "{0,1:Son of Gaurī, }{2:Gaṇeśa, }{3:with the mouse}",
+    "english": "{0:Gaurī’s }{1:son, }{2:Gaṇeśa, }{3:the mouse}",
     "words": [
       {
         "roman": "gaurī",
-        "gloss": "golden one; Pārvatī",
+        "gloss": "the Fair One; Gaṇeśa’s mother; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -792,13 +768,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "master of the hosts",
+        "gloss": "Lord of the Hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mūṣaka",
-        "gloss": "mouse; rat [mount of Gaṇeśa]",
+        "gloss": "mouse",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -824,17 +800,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāhana parasadhara",
-    "english": "{0:as mount, }{1:bearer of the axe,}",
+    "english": "{0:your mount, }{1:the axe in your hand,}",
     "words": [
       {
         "roman": "vāhana",
-        "gloss": "mount; vehicle",
+        "gloss": "mount",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parasadhara",
-        "gloss": "bearer of the axe",
+        "gloss": "bearing the axe",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -890,7 +866,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaṅkara suvana riddhi siddhi nava nidhi dāī",
-    "english": "{0,1:Son of Śaṅkara, }{6:bestower of }{2:prosperity, }{3:spiritual accomplishment, }{4:and the nine }{5:treasures}",
+    "english": "{0:Śaṅkara’s }{1:son, }{6:giver of }{2:prosperity, }{3:mastery }{4:and the nine }{5:treasures!}",
     "words": [
       {
         "roman": "śaṅkara",
@@ -912,7 +888,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siddhi",
-        "gloss": "spiritual accomplishment",
+        "gloss": "perfected power",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -924,13 +900,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nidhi",
-        "gloss": "divine treasures",
+        "gloss": "treasures of Kubera",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāī",
-        "gloss": "bestower; giver",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -962,11 +938,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tānasena terī stuti",
-    "english": "{0:Tānsen }{1:your }{2:praises}",
+    "english": "{2:In praise }{1:of you }{0:Tānsen}",
     "words": [
       {
         "roman": "tānasena",
-        "gloss": "Tānsen, the poet’s own name as signature",
+        "gloss": "the poet, who signs the song; Tānsen",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -978,7 +954,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "stuti",
-        "gloss": "praise; hymn of adoration",
+        "gloss": "hymn of praise",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1046,59 +1022,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karata kāṭo kaleśa prathama vandanā karata dvaṁdva miṭa jāī",
-    "english": "{0:sings: }{1:cut away }{2:distress. }{5:At }{3:the first }{4:salutation, }{6:conflict }{7,8:is wiped away}",
+    "english": "{0:sings: }{1:cut away }{2:our distress! }{5:When we bow }{3,4:to you first of all, }{6:strife }{7,8:is wiped away.}",
     "words": [
       {
         "roman": "karata",
-        "gloss": "offers; does",
+        "gloss": "makes, sings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāṭo",
-        "gloss": "cut away; sever; destroy",
+        "gloss": "cut away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaleśa",
-        "gloss": "affliction; distress; suffering",
+        "gloss": "distress",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prathama",
-        "gloss": "first; foremost",
+        "gloss": "first",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vandanā",
-        "gloss": "salutation; prayer of veneration",
+        "gloss": "salutation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karata",
-        "gloss": "on offering; while doing",
+        "gloss": "on offering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvaṁdva",
-        "gloss": "conflict; opposing pairs; doubt",
+        "gloss": "strife, being pulled two ways",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "miṭa",
-        "gloss": "be erased; disappear",
+        "gloss": "wiped out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāī",
-        "gloss": "goes; gets wiped away",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       }

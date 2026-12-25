@@ -42,11 +42,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā...",
-    "english": "{0:Aa...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "vocalizing syllable / melodic invocation",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -89,7 +89,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gīt jaisā maiṁ hūm̐ nirāśrit",
-    "english": "{0,1:Like a song, }{2:I }{3:am }{4:shelterless}",
+    "english": "{1:Like }{0:a song }{2:I }{3:am }{4:left with nothing to lean on}",
     "words": [
       {
         "roman": "Gīt",
@@ -99,7 +99,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaisā",
-        "gloss": "like / as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -117,7 +117,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nirāśrit",
-        "gloss": "shelterless / destitute / unsupported",
+        "gloss": "without support or shelter",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -148,7 +148,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumhāre sur binā",
-    "english": "{2:Without }{0:your }{1:melody,}",
+    "english": "{2:without }{0:your }{1:melody,}",
     "words": [
       {
         "roman": "Tumhāre",
@@ -158,7 +158,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sur",
-        "gloss": "musical note / melody / tune",
+        "gloss": "melody, note",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -201,11 +201,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāīṁ tumhāre sur binā",
-    "english": "{0:Sai, }{3:without }{1:your }{2:melody.}",
+    "english": "{0:Sāī, }{3:without }{1:your }{2:melody.}",
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "Lord and spiritual Master; Sāī",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -217,7 +217,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sur",
-        "gloss": "musical note / melody / tune",
+        "gloss": "melody, note",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -266,17 +266,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prīt jaisā maiṁ hūm̐ akelā",
-    "english": "{1:Like }{0:love, }{2:I }{3:am }{4:alone}",
+    "english": "{1:Like }{0:love }{2:I }{3:am }{4:alone}",
     "words": [
       {
         "roman": "Prīt",
-        "gloss": "love / affection",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaisā",
-        "gloss": "like / as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -294,7 +294,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "akelā",
-        "gloss": "alone / solitary",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -325,7 +325,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumhāre saṅg binā",
-    "english": "{2:Without }{0:your }{1:company,}",
+    "english": "{2:without }{0:your }{1:company,}",
     "words": [
       {
         "roman": "Tumhāre",
@@ -335,7 +335,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṅg",
-        "gloss": "company / companionship / presence",
+        "gloss": "company",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -378,11 +378,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāīṁ tumhāre saṅg binā",
-    "english": "{0:Sai, }{3:without }{1:your }{2:company.}",
+    "english": "{0:Sāī, }{3:without }{1:your }{2:company.}",
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "Lord and spiritual Master; Sāī",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -394,7 +394,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṅg",
-        "gloss": "company / companionship / presence",
+        "gloss": "company",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -419,11 +419,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā...",
-    "english": "{0:Aa...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "vocalizing syllable / melodic transition",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -466,17 +466,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Man jaisā maiṁ hūm̐ khāmoś",
-    "english": "{0,1:Like the mind, }{2:I }{3:am }{4:silent}",
+    "english": "{1:Like }{0:the mind }{2:I }{3:am }{4:silent}",
     "words": [
       {
         "roman": "Man",
-        "gloss": "mind / inner heart",
+        "gloss": "mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaisā",
-        "gloss": "like / as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -494,7 +494,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khāmoś",
-        "gloss": "silent / mute / quiet",
+        "gloss": "silent",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -525,7 +525,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumhāre svapn binā",
-    "english": "{2:Without }{0:your }{1:dream,}",
+    "english": "{2:without }{0:your }{1:dream,}",
     "words": [
       {
         "roman": "Tumhāre",
@@ -535,7 +535,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svapn",
-        "gloss": "dream / vision",
+        "gloss": "dream",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -578,11 +578,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāīṁ tumhāre svapn binā",
-    "english": "{0:Sai, }{3:without }{1:your }{2:dream.}",
+    "english": "{0:Sāī, }{3:without }{1:your }{2:dream.}",
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "Lord and spiritual Master; Sāī",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -594,7 +594,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svapn",
-        "gloss": "dream / vision",
+        "gloss": "dream",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -643,17 +643,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhūle jaisā maiṁ hūm̐ diśāhīn",
-    "english": "{0,1:Like one who is lost, }{2:I }{3:am }{4:directionless}",
+    "english": "{1:Like }{0:one astray }{2:I }{3:am }{4:with no direction}",
     "words": [
       {
         "roman": "Bhūle",
-        "gloss": "one who is lost / stray traveler",
+        "gloss": "one who has lost the way",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaisā",
-        "gloss": "like / as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -671,7 +671,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "diśāhīn",
-        "gloss": "directionless / aimless",
+        "gloss": "without direction",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -702,7 +702,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumhāre saṅket binā",
-    "english": "{2:Without }{0:your }{1:sign,}",
+    "english": "{2:without }{0:your }{1:sign,}",
     "words": [
       {
         "roman": "Tumhāre",
@@ -712,7 +712,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṅket",
-        "gloss": "sign / signal / guiding indication",
+        "gloss": "sign",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -755,11 +755,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāīṁ tumhāre saṅket binā",
-    "english": "{0:Sai, }{3:without }{1:your }{2:sign.}",
+    "english": "{0:Sāī, }{3:without }{1:your }{2:sign.}",
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "Lord and spiritual Master; Sāī",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -771,7 +771,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṅket",
-        "gloss": "sign / signal / guiding indication",
+        "gloss": "sign",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -820,23 +820,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Samay jaisā vyarth hai jīvan",
-    "english": "{1:Like }{0:time, }{4:life }{3:is }{2:futile}",
+    "english": "{1:Like }{0:time, }{4:life }{3:is }{2:wasted}",
     "words": [
       {
         "roman": "Samay",
-        "gloss": "time / fleeting moment",
+        "gloss": "time",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaisā",
-        "gloss": "like / as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vyarth",
-        "gloss": "futile / vain / wasted",
+        "gloss": "wasted, in vain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -879,7 +879,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumhārī bhakti binā",
-    "english": "{2:Without }{0,1:devotion to you,}",
+    "english": "{2:without }{1:devotion }{0:to you,}",
     "words": [
       {
         "roman": "Tumhārī",
@@ -932,11 +932,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāīṁ tumhārī bhakti binā",
-    "english": "{0:Sai, }{3:without }{1,2:devotion to you.}",
+    "english": "{0:Sāī, }{3:without }{2:devotion }{1:to you.}",
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "Lord and spiritual Master; Sāī",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1003,7 +1003,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāgaz ke phūl jaisā hūm̐ maiṁ",
-    "english": "{3:Like }{0,1,2:a paper flower, }{5:I }{4:am}",
+    "english": "{3:Like }{2:a flower }{1:of }{0:paper }{4,5:am I}",
     "words": [
       {
         "roman": "Kāgaz",
@@ -1025,7 +1025,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaisā",
-        "gloss": "like / as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1068,7 +1068,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumhāre sugandh binā",
-    "english": "{2:Without }{0:your }{1:fragrance,}",
+    "english": "{2:without }{0:your }{1:fragrance,}",
     "words": [
       {
         "roman": "Tumhāre",
@@ -1078,7 +1078,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sugandh",
-        "gloss": "fragrance / scent",
+        "gloss": "fragrance",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1121,11 +1121,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāīṁ tumhāre sugandh binā",
-    "english": "{0:Sai, }{3:without }{1:your }{2:fragrance.}",
+    "english": "{0:Sāī, }{3:without }{1:your }{2:fragrance.}",
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "Lord and spiritual Master; Sāī",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1137,7 +1137,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sugandh",
-        "gloss": "fragrance / scent",
+        "gloss": "fragrance",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1174,7 +1174,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumhāre sur binā",
-    "english": "{2:Without }{0:your }{1:melody,}",
+    "english": "{2:without }{0:your }{1:melody,}",
     "words": [
       {
         "roman": "Tumhāre",
@@ -1184,7 +1184,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sur",
-        "gloss": "musical note / melody / tune",
+        "gloss": "melody, note",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1233,11 +1233,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāīṁ tumhāre sur binā ā...",
-    "english": "{0:Sai, }{3:without }{1:your }{2:melody, }{4:aa...}",
+    "english": "{0:Sāī, }{3:without }{1:your }{2:melody, }{4:ā…}",
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "Lord and spiritual Master; Sāī",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1249,7 +1249,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sur",
-        "gloss": "musical note / melody / tune",
+        "gloss": "melody, note",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1261,7 +1261,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ā...",
-        "gloss": "vocalizing syllable / melodic fade",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1476,10 +1476,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 85.1,
-    "end": 100.0
+    "end": 100
   },
   {
-    "start": 100.0,
+    "start": 100,
     "end": 114.875
   },
   {
@@ -1540,10 +1540,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 240.9,
-    "end": 250.0
+    "end": 250
   },
   {
-    "start": 250.0,
+    "start": 250,
     "end": 257.5
   },
   {

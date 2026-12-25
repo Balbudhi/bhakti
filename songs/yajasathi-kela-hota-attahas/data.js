@@ -74,7 +74,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yācasāṭhī kelā hotā aṭṭāhās",
-    "english": "{0:For this alone} {1,2:I had} {3:striven so hard}:",
+    "english": "{0:For this alone}{2: I had}{1: gone on}{3: striving so hard:}",
     "words": [
       {
         "roman": "yācasāṭhī",
@@ -82,7 +82,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kelā",
-        "gloss": "made; undertaken"
+        "gloss": "made, kept up"
       },
       {
         "roman": "hotā",
@@ -90,7 +90,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aṭṭāhās",
-        "gloss": "persistent striving; strenuous insistence"
+        "gloss": "all-out effort"
       }
     ],
     "nameTable": false,
@@ -126,7 +126,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śevaṭcā dis goḍ vhāvā",
-    "english": "{0:the final} {1:day} {3:should be} {2:sweet}.",
+    "english": "{0:that the last}{1: day}{3: might be}{2: sweet.}",
     "words": [
       {
         "roman": "śevaṭcā",
@@ -178,7 +178,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ātā niścintīne pāvalo visāvā",
-    "english": "{0:Now}, {1:free of anxiety}, {2:I have reached} {3:rest}.",
+    "english": "{0:Now,}{1: without a care,}{2: I have come}{3: to rest.}",
     "words": [
       {
         "roman": "ātā",
@@ -212,7 +212,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "visāvā",
-    "english": "{0:Rest}.",
+    "english": "{0:Rest…}",
     "words": [
       {
         "roman": "visāvā",
@@ -240,7 +240,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "khuṇṭaliyā dhāvā",
-    "english": "{1:The restless pursuits} {0:have stopped}—",
+    "english": "{1:All the running}{0: has stopped…}",
     "words": [
       {
         "roman": "khuṇṭaliyā",
@@ -278,7 +278,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "khuṇṭaliyā dhāvā tṛṣṇeciyā",
-    "english": "{1:The restless pursuits} {2:of craving} {0:have stopped}.",
+    "english": "{1:All the running}{2: of craving}{0: has stopped.}",
     "words": [
       {
         "roman": "khuṇṭaliyā",
@@ -326,7 +326,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kavatukā vāṭe jāliyā vecāce",
-    "english": "{0,1:I rejoice} {3:in all that} {2:was spent};",
+    "english": "{1:I feel}{0: only delight}{3: in all that}{2: was spent;}",
     "words": [
       {
         "roman": "kavatukā",
@@ -338,7 +338,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāliyā",
-        "gloss": "that has been made; expended"
+        "gloss": "that was made"
       },
       {
         "roman": "vecāce",
@@ -378,11 +378,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāv maṅgaḷāce teṇe guṇe",
-    "english": "{3:by virtue of} {2:it}, {0:the name is} {1:blessed}.",
+    "english": "{3:by the good}{2: of it,}{0: the name}{1: is blessed.}",
     "words": [
       {
         "roman": "nāv",
-        "gloss": "name; reputation"
+        "gloss": "the name"
       },
       {
         "roman": "maṅgaḷāce",
@@ -436,7 +436,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā mhaṇe muktī pariṇilī novarī",
-    "english": "{0:Tukā} {1:says}, {3:I have married} {2:liberation} {4:as my bride};",
+    "english": "{0:Tukā}{1: says:}{3: I have married}{2: Liberation,}{4: my bride;}",
     "words": [
       {
         "roman": "tukā",
@@ -486,7 +486,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ātā divas cārī",
-    "english": "{0:now}, {2:four} {1:days}—",
+    "english": "{0:now}{2: for four}{1: days…}",
     "words": [
       {
         "roman": "ātā",
@@ -498,7 +498,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cārī",
-        "gloss": "four"
+        "gloss": "four; a few short days"
       }
     ],
     "nameTable": false,
@@ -534,7 +534,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ātā divas cārī kheḷīmeḷī",
-    "english": "{0:now}, {2:four} {1:days} {3:in playful companionship}.",
+    "english": "{0:now}{2: for four}{1: days}{3: we play and make merry.}",
     "words": [
       {
         "roman": "ātā",
@@ -546,11 +546,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "cārī",
-        "gloss": "four"
+        "gloss": "four; a few short days"
       },
       {
         "roman": "kheḷīmeḷī",
-        "gloss": "in playful companionship"
+        "gloss": "in play and good company"
       }
     ],
     "nameTable": false,
@@ -574,7 +574,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śevaṭcā dis",
-    "english": "{0:The final} {1:day}—",
+    "english": "{0:The last}{1: day…}",
     "words": [
       {
         "roman": "śevaṭcā",
@@ -600,7 +600,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śevaṭcā",
-    "english": "{0:The final}—",
+    "english": "{0:The last…}",
     "words": [
       {
         "roman": "śevaṭcā",
@@ -622,7 +622,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "divas",
-    "english": "{0:Day}—",
+    "english": "{0:Day…}",
     "words": [
       {
         "roman": "divas",
@@ -817,10 +817,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 119.7,
-    "end": 137.0
+    "end": 137
   },
   {
-    "start": 137.0,
+    "start": 137,
     "end": 148.6
   },
   {
@@ -837,14 +837,14 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 193.4,
-    "end": 211.0
+    "end": 211
   },
   {
-    "start": 211.0,
-    "end": 221.0
+    "start": 211,
+    "end": 221
   },
   {
-    "start": 221.0,
+    "start": 221,
     "end": 242.8
   },
   {
@@ -861,10 +861,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 277.1,
-    "end": 289.0
+    "end": 289
   },
   {
-    "start": 289.0,
+    "start": 289,
     "end": 293.1
   },
   {
@@ -873,10 +873,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 315.5,
-    "end": 321.0
+    "end": 321
   },
   {
-    "start": 321.0,
+    "start": 321,
     "end": 332.1
   },
   {

@@ -39,7 +39,7 @@ window.SONG_LINES = {
   "l001": {
     "source": "ଆହେ ନୀଳ ଶଇଳ ପ୍ରବଳ ମତ୍ତ ବାରଣ",
     "roman": "āhe nīḷa śaiḷa prabaḷa matta bāraṇa",
-    "english": "{0:O} {1:Nīḷa }{2:Śaiḷa}, {3:mighty} {5:elephant} {4:in rut},",
+    "english": "{0:O}{1: Blue}{2: Mountain,}{3: mighty}{5: elephant}{4: in musth,}",
     "words": [
       {
         "roman": "āhe",
@@ -47,11 +47,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "nīḷa",
-        "gloss": "blue; with śaiḷa, the Blue Mountain, an address to Jagannātha"
+        "gloss": "blue; the Blue Mountain at Purī; Jagannātha"
       },
       {
         "roman": "śaiḷa",
-        "gloss": "mountain; with nīḷa, an address to Jagannātha"
+        "gloss": "mountain; Jagannātha, called by the name of his hill"
       },
       {
         "roman": "prabaḷa",
@@ -59,7 +59,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "matta",
-        "gloss": "in rut; describing the elephant"
+        "gloss": "in musth, wild with strength"
       },
       {
         "roman": "bāraṇa",
@@ -109,7 +109,7 @@ window.SONG_LINES = {
   "l002": {
     "source": "ମୋ ଆରତ ନଳିନୀବନକୁ କର ଦଳନ",
     "roman": "mo ārata naḷinībanaku kara daḷana",
-    "english": "{3,4:Trample} the {2:lotus grove} of {0:my} {1:distress}.",
+    "english": "{3,4:trample}{0: my}{1: sorrow’s}{2: lotus grove.}",
     "words": [
       {
         "roman": "mo",
@@ -121,11 +121,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "naḷinībanaku",
-        "gloss": "the lotus grove; marked as object"
+        "gloss": "the lotus grove"
       },
       {
         "roman": "kara",
-        "gloss": "do; imperative"
+        "gloss": "do"
       },
       {
         "roman": "daḷana",
@@ -169,7 +169,7 @@ window.SONG_LINES = {
   "l003": {
     "source": "ଆହେ ନୀଳ ଶଇଳ",
     "roman": "āhe nīḷa śaiḷa",
-    "english": "{0:O} {1:Nīḷa }{2:Śaiḷa}!",
+    "english": "{0:O}{1: Blue}{2: Mountain!}",
     "words": [
       {
         "roman": "āhe",
@@ -177,11 +177,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "nīḷa",
-        "gloss": "blue; with śaiḷa, the Blue Mountain, an address to Jagannātha"
+        "gloss": "blue; the Blue Mountain at Purī; Jagannātha"
       },
       {
         "roman": "śaiḷa",
-        "gloss": "mountain; with nīḷa, an address to Jagannātha"
+        "gloss": "mountain; Jagannātha, called by the name of his hill"
       }
     ],
     "sourceWords": [
@@ -209,7 +209,7 @@ window.SONG_LINES = {
   "l004": {
     "source": "ଗଜରାଜ ଚିନ୍ତା କଲା ଥାଇ ଘୋର ଜଳେଣ",
     "roman": "gajarāja cintā kalā thāi ghora jaḷeṇa",
-    "english": "{0:The elephant king} {1,2:thought of you}, {3:while} {5:in the} {4:terrible} {5:waters}.",
+    "english": "{0:The king of elephants}{1: called you}{2: to mind}{3: as he stood}{4: in terrible}{5: waters;}",
     "words": [
       {
         "roman": "gajarāja",
@@ -221,11 +221,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kalā",
-        "gloss": "made; with cintā, thought of"
+        "gloss": "made"
       },
       {
         "roman": "thāi",
-        "gloss": "being; while staying"
+        "gloss": "as he was"
       },
       {
         "roman": "ghora",
@@ -279,7 +279,7 @@ window.SONG_LINES = {
   "l005": {
     "source": "ଚକ୍ର ପେଶି ଗ୍ରାହ ନାଶି ଉଦ୍ଧାରିଲ ଆପଣ",
     "roman": "cakra peśi grāha nāśi uddhārila āpaṇa",
-    "english": "{1:Sending forth} the {0:discus} and {3:destroying} the {2:crocodile}, {5:you} {4:rescued him}.",
+    "english": "{1:you sent}{0: your discus,}{3: destroyed}{2: the crocodile}{4: and rescued him,}{5: you yourself.}",
     "words": [
       {
         "roman": "cakra",
@@ -303,7 +303,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āpaṇa",
-        "gloss": "you, respectful address"
+        "gloss": "you yourself"
       }
     ],
     "sourceWords": [
@@ -349,7 +349,7 @@ window.SONG_LINES = {
   "l006": {
     "source": "ଘୋରବନେ ମୃଗୁଣୀକୁ ପଡ଼ିଥିଲା କଷଣ",
     "roman": "ghorabane mṛguṇīku paṛithilā kaṣaṇa",
-    "english": "{1:The doe} {2:was caught} {3:in distress} {0:in the fearsome forest}.",
+    "english": "{0:In the dreadful forest}{1: a doe}{2: fell into}{3: distress;}",
     "words": [
       {
         "roman": "ghorabane",
@@ -357,7 +357,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mṛguṇīku",
-        "gloss": "upon the doe; feminine deer, marked as affected object"
+        "gloss": "upon the doe"
       },
       {
         "roman": "paṛithilā",
@@ -399,11 +399,11 @@ window.SONG_LINES = {
   "l007": {
     "source": "କେଡ଼େ ବଡ଼ ବିପତ୍ତିରୁ କରିଅଛ ତାରଣ",
     "roman": "keṛe baṛa bipattiru kariacha tāraṇa",
-    "english": "{3:You have }{4:rescued her }{2:from }{0,1:such great }{2:danger!}",
+    "english": "{0:from how}{1: great}{2: a danger}{3: you}{4: brought her through!}",
     "words": [
       {
         "roman": "keṛe",
-        "gloss": "how; exclamatory degree"
+        "gloss": "how"
       },
       {
         "roman": "baṛa",
@@ -459,7 +459,7 @@ window.SONG_LINES = {
   "l008": {
     "source": "କୁରୁସଭା ତଳେ ଶୁଣି ଦ୍ରୌପଦୀର ଜଣାଣ",
     "roman": "kurusabhā taḷe śuṇi draupadīra jaṇāṇa",
-    "english": "{2:Hearing} {3:Draupadī’s} {4:plea} {1:in} the {0:Kuru assembly},",
+    "english": "{1:In}{0: the Kuru hall}{2: you heard}{3: Draupadī’s}{4: plea;}",
     "words": [
       {
         "roman": "kurusabhā",
@@ -467,7 +467,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "taḷe",
-        "gloss": "in; within, literally beneath"
+        "gloss": "in"
       },
       {
         "roman": "śuṇi",
@@ -519,7 +519,7 @@ window.SONG_LINES = {
   "l009": {
     "source": "କୋଟି ବସ୍ତ୍ର ଦେଇ ହେଳେ ଲଜ୍ଜା କଲ ବାରଣ",
     "roman": "koṭi bastra dei heḷe lajjā kala bāraṇa",
-    "english": "{2:Giving} {0:ten million} {1:garments}, you {5,6:warded off} her {4:humiliation} {3:with ease}.",
+    "english": "{2:giving}{0: ten million}{1: robes,}{3: so easily}{5: you}{6: kept away}{4: her shame.}",
     "words": [
       {
         "roman": "koṭi",
@@ -599,7 +599,7 @@ window.SONG_LINES = {
   "l010": {
     "source": "କହେ ସାଲବେଗ ହୀନ ଜାତିରେ ମୁଁ ଯବନ",
     "roman": "kahe sālabega hīna jātire muṃ yabana",
-    "english": "{0:Says} {1:Sālabega}: {4:I} am {2:low} {3:in caste}, a {5:Muslim}.",
+    "english": "{1:Sālabega}{0: says:}{4: I am}{2: low}{3: by birth,}{5: a Muslim;}",
     "words": [
       {
         "roman": "kahe",
@@ -623,7 +623,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yabana",
-        "gloss": "a Muslim; the poet’s contextual use of Yavana"
+        "gloss": "a Muslim"
       }
     ],
     "sourceWords": [
@@ -669,7 +669,7 @@ window.SONG_LINES = {
   "l011": {
     "source": "ଶ୍ରୀରଙ୍ଗା ଚରଣ ତଳେ କରୁଅଛି ଜଣାଣ",
     "roman": "śrīraṅgā caraṇa taḷe karuachi jaṇāṇa",
-    "english": "{2:At} {0:Śrīraṅga’s} {1:feet}, I {3:am making} my {4:plea}.",
+    "english": "{2:at}{0: Śrīraṅga’s}{1: feet}{3: I make}{4: my plea.}",
     "words": [
       {
         "roman": "śrīraṅgā",
@@ -729,7 +729,7 @@ window.SONG_LINES = {
   "l012": {
     "source": "ପ୍ରବଳ ମତ୍ତ ବାରଣ",
     "roman": "prabaḷa matta bāraṇa",
-    "english": "{0:Mighty} {2:elephant} {1:in rut},",
+    "english": "{0:Mighty}{2: elephant}{1: in musth,}",
     "words": [
       {
         "roman": "prabaḷa",
@@ -737,7 +737,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "matta",
-        "gloss": "in rut; describing the elephant"
+        "gloss": "in musth, wild with strength"
       },
       {
         "roman": "bāraṇa",

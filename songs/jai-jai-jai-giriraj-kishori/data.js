@@ -73,35 +73,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya jaya girirāja kiśorī",
-    "english": "{0:Hail, }{1:hail, }{2:hail, }{4:youthful daughter }{3:of the mountain king!}",
+    "english": "{0:Hail, }{1:hail, }{2:hail, }{4:young daughter }{3:of the mountain king!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "girirāja",
-        "gloss": "king of mountains; Himavān",
+        "gloss": "king of mountains, Himālaya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiśorī",
-        "gloss": "youthful daughter; maiden",
+        "gloss": "young daughter",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -144,17 +144,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya mahesa mukha canda cakorī",
-    "english": "{0:Hail, }{4:partridge }{3:to the moon }{1:of the Great Lord's }{2:face!}",
+    "english": "{0:Hail, }{4:cakora bird }{3:to the moon }{1:of Maheśa’s }{2:face!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahesa",
-        "gloss": "of the Great Lord; Śiva",
+        "gloss": "great Lord; Pārvatī’s husband; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -172,7 +172,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cakorī",
-        "gloss": "female partridge (cakora bird)",
+        "gloss": "cakora bird, said to live on moonlight",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -191,11 +191,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "[Ālāp]",
-    "english": "{0:[Aalaap]}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "[Ālāp]",
-        "gloss": "unmetered vocal melodic improvisation",
+        "gloss": "a sung passage without words",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -232,11 +232,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya gajabadana ṣaḍānana mātā",
-    "english": "{0:Hail, }{3:mother }{1:of the elephant-faced }{2:and six-faced ones,}",
+    "english": "{0:Hail, }{3:mother }{1:of the elephant-faced }{2:and the six-faced,}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -297,17 +297,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jagata janani dāmini duti rātā",
-    "english": "{1:Mother }{0:of the world, }{4:glowing with }{3:the radiance }{2:of lightning,}",
+    "english": "{1:mother }{0:of the world, }{4:glowing with }{2:lightning’s }{3:light!}",
     "words": [
       {
         "roman": "Jagata",
-        "gloss": "of the world; of the cosmos",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janani",
-        "gloss": "mother; progenitor",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -319,13 +319,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "duti",
-        "gloss": "luster; radiance",
+        "gloss": "light, splendour",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rātā",
-        "gloss": "hued; glowing with radiant color",
+        "gloss": "glowing, coloured with",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -368,11 +368,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nahiṁ tava ādi madhya avasānā",
-    "english": "{0:There is no }{2:beginning, }{3:middle, }{4:or end }{1:to You,}",
+    "english": "{1:You have }{0:no }{2:beginning, }{3:no middle, }{4:no end;}",
     "words": [
       {
         "roman": "Nahiṁ",
-        "gloss": "not; there is no",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -396,7 +396,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "avasānā",
-        "gloss": "end; termination",
+        "gloss": "end",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -439,23 +439,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Amita prabhāu bedu nahiṁ jānā",
-    "english": "{2:the Veda }{3:does not }{4:know }{0:Your boundless }{1:majesty.}",
+    "english": "{0:your boundless }{1:power }{2:the Veda }{3:does not }{4:know.}",
     "words": [
       {
         "roman": "Amita",
-        "gloss": "unmeasured; boundless",
+        "gloss": "boundless, beyond measure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhāu",
-        "gloss": "power; majesty; glory",
+        "gloss": "power, majesty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bedu",
-        "gloss": "the Veda; sacred scripture",
+        "gloss": "the Veda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -467,7 +467,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jānā",
-        "gloss": "knows; comprehends",
+        "gloss": "knew",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -522,35 +522,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya jaya girirāja, jaya girirāja kiśorī",
-    "english": "{0:Hail, }{1:hail, }{2:hail, }{3:king of mountains, }{4:hail, }{6:youthful daughter }{5:of the mountain king,}",
+    "english": "{0:Hail, }{1:hail, }{2:hail, }{3:mountain king; }{4:hail, }{6:young daughter }{5:of the mountain king!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "girirāja,",
-        "gloss": "king of mountains,",
+        "gloss": "king of mountains",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -562,7 +562,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kiśorī",
-        "gloss": "youthful daughter; maiden",
+        "gloss": "young daughter",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -617,35 +617,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya jaya giri, jaya girirāja kiśorī",
-    "english": "{0:Hail, }{1:hail, }{2:hail, }{3:mountain, }{4:hail, }{6:youthful daughter }{5:of the mountain king,}",
+    "english": "{0:Hail, }{1:hail, }{2:hail, }{3:mountain; }{4:hail, }{6:young daughter }{5:of the mountain king!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giri,",
-        "gloss": "mountain,",
+        "gloss": "mountain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -657,7 +657,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kiśorī",
-        "gloss": "youthful daughter; maiden",
+        "gloss": "young daughter",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -700,35 +700,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhava bhava bibhava parābhava kārini",
-    "english": "{4:You bring about }{0:the world’s }{1:birth, }{2:prosperity }{3:and dissolution,}",
+    "english": "{4:You bring }{0:the world }{1:its birth, }{2:its flourishing }{3:and its end,}",
     "words": [
       {
         "roman": "Bhava",
-        "gloss": "worldly existence; cycle of birth",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhava",
-        "gloss": "origin; birth (or Shiva)",
+        "gloss": "birth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bibhava",
-        "gloss": "prosperity; manifestation; creation",
+        "gloss": "flourishing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parābhava",
-        "gloss": "dissolution; defeat; destruction",
+        "gloss": "end, destruction",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kārini",
-        "gloss": "female causer; maker",
+        "gloss": "one who brings about",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -765,29 +765,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bisva bimohani svabasa bihārini",
-    "english": "{1:Enchantress }{0:of the universe, }{3:playing }{2:by your own will,}",
+    "english": "{1:you enchant }{0:the whole universe, }{3:playing }{2:as you please.}",
     "words": [
       {
         "roman": "Bisva",
-        "gloss": "universe; cosmos",
+        "gloss": "universe",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bimohani",
-        "gloss": "female enchanter; one who deludes/bewitches",
+        "gloss": "enchantress",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svabasa",
-        "gloss": "self-governed; autonomous; under her own will",
+        "gloss": "by her own will",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bihārini",
-        "gloss": "playful one; female reveler/sporting goddess",
+        "gloss": "one who plays",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -860,23 +860,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya jaya girirāja kiśorī jaya mahesa mukha canda cakorī",
-    "english": "{0:Hail, }{1:hail, }{2:hail, }{4:youthful daughter }{3:of the mountain king, }{5:hail, }{9:partridge }{8:to the moon }{6:of the Great Lord's }{7:face!}",
+    "english": "{0:Hail, }{1:hail, }{2:hail, }{4:young daughter }{3:of the mountain king; }{5:hail, }{9:cakora bird }{8:to the moon }{6:of Maheśa’s }{7:face!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -888,19 +888,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kiśorī",
-        "gloss": "youthful daughter; maiden",
+        "gloss": "young daughter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahesa",
-        "gloss": "of the Great Lord; Śiva",
+        "gloss": "great Lord; Pārvatī’s husband; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -918,7 +918,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cakorī",
-        "gloss": "female partridge (cakora bird)",
+        "gloss": "cakora bird, said to live on moonlight",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -955,23 +955,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya jaya girirāja",
-    "english": "{0:Hail, }{1:hail, }{2:hail, }{3:king of mountains,}",
+    "english": "{0:Hail, }{1:hail, }{2:hail, }{3:mountain king!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },

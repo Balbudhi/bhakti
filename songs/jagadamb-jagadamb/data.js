@@ -43,11 +43,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Yā...",
-    "english": "{0:Yā...}",
+    "english": "{0:Yā…}",
     "words": [
       {
         "roman": "Yā...",
-        "gloss": "vocative or melodic syllable in ālāpa",
+        "gloss": "a sung syllable",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -90,35 +90,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jagadamba jagadamba jagadamba jagadamba jagadamba",
-    "english": "{0:Mother of the Universe, }{1:Mother of the Universe, }{2:Mother of the Universe, }{3:Mother of the Universe, }{4:Mother of the Universe}",
+    "english": "{0:Mother of the World, }{1:Mother of the World, }{2:Mother of the World, }{3:Mother of the World, }{4:Mother of the World}",
     "words": [
       {
         "roman": "Jagadamba",
-        "gloss": "Mother of the Universe (vocative)",
+        "gloss": "mother of the world; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the universe; Goddess",
+        "gloss": "mother of the world; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the universe; Goddess",
+        "gloss": "mother of the world; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the universe; Goddess",
+        "gloss": "mother of the world; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the universe; Goddess",
+        "gloss": "mother of the world; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -155,29 +155,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sura nara muni sumiranta",
-    "english": "{0:Gods, }{1:mortals, }{2:and sages }{3:remember}",
+    "english": "{0:Gods, }{1:mortals }{2:and sages }{3:hold you in mind,}",
     "words": [
       {
         "roman": "Sura",
-        "gloss": "gods / celestial beings",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nara",
-        "gloss": "mortals / humans",
+        "gloss": "human beings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muni",
-        "gloss": "sages / ascetics",
+        "gloss": "sages",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sumiranta",
-        "gloss": "remember / meditate upon",
+        "gloss": "remember with devotion",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -208,23 +208,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ṣaṇmukha stuti karanta",
-    "english": "{0:The six-faced one }{2:offers }{1:praise}",
+    "english": "{0:the six-faced one }{2:sings }{1:your praise,}",
     "words": [
       {
         "roman": "Ṣaṇmukha",
-        "gloss": "the six-faced one (Kartikeya)",
+        "gloss": "six-faced; the Goddess’s son; Kārtikeya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "stuti",
-        "gloss": "praise / hymn of praise",
+        "gloss": "praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karanta",
-        "gloss": "does / offers / sings",
+        "gloss": "makes, offers",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -255,23 +255,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sahasra sīra sāraṅga",
-    "english": "{0:The thousand-}{1:headed }{2:serpent Shesha}",
+    "english": "{0:so does the thousand-}{1:headed }{2:serpent;}",
     "words": [
       {
         "roman": "Sahasra",
-        "gloss": "thousand / myriad",
+        "gloss": "thousand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sīra",
-        "gloss": "headed / heads (tadbhava of śira)",
+        "gloss": "heads",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāraṅga",
-        "gloss": "serpent Shesha / Vishnu",
+        "gloss": "serpent; Śeṣa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -308,29 +308,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śira gaṅga hara saṅga",
-    "english": "{3:In the company of }{2:Shiva, }{1:with Ganga }{0:upon His head}",
+    "english": "{3:beside }{2:Hara, }{1:Gaṅgā }{0:on his head,}",
     "words": [
       {
         "roman": "Śira",
-        "gloss": "on the head / head",
+        "gloss": "on the head",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṅga",
-        "gloss": "sacred river; Gaṅgā",
+        "gloss": "the river goddess; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "remover, destroyer; Śiva",
+        "gloss": "remover; the Goddess’s husband; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṅga",
-        "gloss": "in the company of / along with",
+        "gloss": "together with",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -385,7 +385,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nācata śrī heramba jagadamba jagadamba jagadamba jagadamba",
-    "english": "{1:Glorious }{2:Heramba }{0:dances: }{3:Mother of the Universe, }{4:Mother of the Universe, }{5:Mother of the Universe, }{6:Mother of the Universe}",
+    "english": "{1:glorious }{2:Heramba }{0:dances. }{3:Mother of the World, }{4:Mother of the World, }{5:Mother of the World, }{6:Mother of the World}",
     "words": [
       {
         "roman": "Nācata",
@@ -395,37 +395,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrī",
-        "gloss": "glorious / venerable",
+        "gloss": "glorious, revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "heramba",
-        "gloss": "remover of obstacles; Gaṇeśa",
+        "gloss": "the Goddess’s elephant-headed son; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the universe; Goddess",
+        "gloss": "mother of the world; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the universe; Goddess",
+        "gloss": "mother of the world; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the universe; Goddess",
+        "gloss": "mother of the world; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the universe; Goddess",
+        "gloss": "mother of the world; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -450,17 +450,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vādanta nārada",
-    "english": "{1:Narada }{0:plays}",
+    "english": "{1:Nārada }{0:plays}",
     "words": [
       {
         "roman": "Vādanta",
-        "gloss": "plays (instrument) / sounds",
+        "gloss": "plays an instrument",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nārada",
-        "gloss": "sage and divine minstrel",
+        "gloss": "sage and musician of the gods; Nārada",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -491,23 +491,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vādanta nārada vīṇā",
-    "english": "{1:Narada }{0:plays }{2:the veena}",
+    "english": "{1:Nārada }{0:plays }{2:the vīṇā,}",
     "words": [
       {
         "roman": "Vādanta",
-        "gloss": "plays / sounds",
+        "gloss": "plays an instrument",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nārada",
-        "gloss": "sage and divine minstrel",
+        "gloss": "sage and musician of the gods; Nārada",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vīṇā",
-        "gloss": "veena (fretted stick zither / lute)",
+        "gloss": "long-necked lute of the sages",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -532,17 +532,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vīṇā viśārada",
-    "english": "{1:Master }{0:of the veena}",
+    "english": "{1:master }{0:of the vīṇā,}",
     "words": [
       {
         "roman": "Vīṇā",
-        "gloss": "veena",
+        "gloss": "long-necked lute of the sages",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viśārada",
-        "gloss": "expert / master",
+        "gloss": "master, expert",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -573,7 +573,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Viṣṇu so veṇu",
-    "english": "{0:Vishnu }{1:with }{2:the flute}",
+    "english": "{0:Viṣṇu }{1:is on }{2:the flute,}",
     "words": [
       {
         "roman": "Viṣṇu",
@@ -583,7 +583,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "so",
-        "gloss": "with / on (instrumental postposition)",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -620,23 +620,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aura brahmā mṛdaṅga",
-    "english": "{0:And }{1:Brahma }{2:on the mridangam}",
+    "english": "{0:and }{1:Brahmā }{2:on the mṛdaṅga.}",
     "words": [
       {
         "roman": "Aura",
-        "gloss": "and / furthermore",
+        "gloss": "and",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "brahmā",
-        "gloss": "creator deity of the cosmic triad",
+        "gloss": "creator god; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mṛdaṅga",
-        "gloss": "mridangam (two-headed drum)",
+        "gloss": "two-headed drum",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -667,23 +667,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Saba mila nirakhanta",
-    "english": "{0:All }{1:gather together }{2:and behold}",
+    "english": "{0:All }{1:gather }{2:and gaze}",
     "words": [
       {
         "roman": "Saba",
-        "gloss": "all / everyone",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mila",
-        "gloss": "gathering / joining together",
+        "gloss": "coming together",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirakhanta",
-        "gloss": "behold / gaze upon",
+        "gloss": "gaze at",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -732,17 +732,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Koṭi canda sūrya bimba jagadamba jagadamba",
-    "english": "{3:The radiant orbs }{0:of ten million }{1:moons }{2:and suns: }{4:Mother of the Universe, }{5:Mother of the Universe}",
+    "english": "{3:on the orb }{0:of ten million }{1:moons }{2:and suns, }{4:Mother of the World, }{5:Mother of the World}",
     "words": [
       {
         "roman": "Koṭi",
-        "gloss": "crores / ten million / myriad",
+        "gloss": "ten million",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "canda",
-        "gloss": "moons (tadbhava of candra)",
+        "gloss": "moons",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -754,19 +754,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bimba",
-        "gloss": "orbs / radiant discs / reflections",
+        "gloss": "shining orb, disc",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the universe; Goddess",
+        "gloss": "mother of the world; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the universe; Goddess",
+        "gloss": "mother of the world; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -927,145 +927,145 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sā",
-        "gloss": "first solfège syllable (tonic / ṣaḍja)",
+        "gloss": "first note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ni",
-        "gloss": "seventh solfège syllable (niṣāda)",
+        "gloss": "seventh note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second solfège syllable (ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga",
-        "gloss": "third solfège syllable (gāndhāra)",
+        "gloss": "third note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ma",
-        "gloss": "fourth solfège syllable (madhyama)",
+        "gloss": "fourth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dha",
-        "gloss": "sixth solfège syllable (dhaivata)",
+        "gloss": "sixth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ni",
-        "gloss": "seventh solfège syllable (niṣāda)",
+        "gloss": "seventh note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dha",
-        "gloss": "sixth solfège syllable (dhaivata)",
+        "gloss": "sixth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ni",
-        "gloss": "seventh solfège syllable (niṣāda)",
+        "gloss": "seventh note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second solfège syllable (ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dha",
-        "gloss": "sixth solfège syllable (dhaivata)",
+        "gloss": "sixth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second solfège syllable (ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga",
-        "gloss": "third solfège syllable (gāndhāra)",
+        "gloss": "third note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second solfège syllable (ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ma",
-        "gloss": "fourth solfège syllable (madhyama)",
+        "gloss": "fourth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga",
-        "gloss": "third solfège syllable (gāndhāra)",
+        "gloss": "third note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second solfège syllable (ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā",
-        "gloss": "tonic solfège syllable (ṣaḍja)",
+        "gloss": "first note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second solfège syllable (ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ni",
-        "gloss": "seventh solfège syllable (niṣāda)",
+        "gloss": "seventh note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dha",
-        "gloss": "sixth solfège syllable (dhaivata)",
+        "gloss": "sixth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ni",
-        "gloss": "seventh solfège syllable (niṣāda)",
+        "gloss": "seventh note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dha",
-        "gloss": "sixth solfège syllable (dhaivata)",
+        "gloss": "sixth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ni...",
-        "gloss": "seventh solfège syllable with melodic trail",
+        "gloss": "seventh note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       }

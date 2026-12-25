@@ -124,8 +124,8 @@
         [209, "hi"]
       ],
       "reason": "The Marathi ārati and Sanskrit prayers are punctuated by Hindi kī jaya calls, including the line beginning Śrī Nārāyaṇa Vāsudevāya. They acclaim the same guru and do not change the prayers.",
-      "sourceHash": "a5fbd86bdf7ba3e95362383779cb522ab299c78230d7f2c149bf1accbd7e4750",
-      "reviewHash": "2374c687b7274d0c6a2bd61492861d9080e9fcfb2d07beb4a3dc6265099618cc"
+      "sourceHash": "f2bda44691df5c961c6e2214c140f6f55b55561b1b2e17fa110efcfdfb11b696",
+      "reviewHash": "f9dab2deb44c3e82d53e43ba8486cc96b6cd43026423601d5a057d616c3b1e91"
     },
     "dhoop-aarti": {
       "priorLanguages": [
@@ -157,8 +157,8 @@
         [195, "hi"]
       ],
       "reason": "Tvameva and Sadā sadrūpam are Sanskrit passages alongside the late Vedic offering and the final forgiveness prayer. Marathi hymns resume at Anantā tulā and Ruso. The Hindi kī jaya calls acclaim Sāī throughout the service.",
-      "sourceHash": "3a905d0549b2784cc328b70a43c9ee6ab195cd0745437a360e7674e9af0910ff",
-      "reviewHash": "ae4f7e4732540cea9e779beefce078135f005e167f32abc3c59b734893bdf34b"
+      "sourceHash": "2b30f48a976e592167e08c40d0858f7435b6ba9333bc1bc157947ec6a291a3d1",
+      "reviewHash": "a5c7b767e65efdf81c41d0dcd550e7b3e75b773a4a870e3b93621c33d235b618"
     },
     "shej-aarti": {
       "priorLanguages": [
@@ -182,8 +182,8 @@
         [135, "hi"]
       ],
       "reason": "Marathi bedtime and prasāda hymns surround the Sanskrit Śrī Gurudeva Datta invocation. Hindi kī jaya calls open, interrupt and close the same service to Sāī.",
-      "sourceHash": "9a17536b7efaddd3b0fe964d93fc8b3732f0d7100e91842c27201d6ef547cde9",
-      "reviewHash": "4a36b1fc90c0d124fd81ca291632ba7a1740f4dbd14289f66dc837765cf86af0"
+      "sourceHash": "a90d853206ca1453e5ebb791a3c8c8b5c577735d5cd4c96bb145617a8116becd",
+      "reviewHash": "7115e4638b26448cdd9ea6962ab50191df67081a938a7303d6a01dd68471842c"
     },
     "aarti-kunj-bihari-ki": {
       "priorLanguages": [
@@ -242,8 +242,8 @@
         [13, "awa"]
       ],
       "reason": "The opening Awadhi line precedes three Sanskrit prayers, Śāntam, Nānyā spṛhā and Atulitabaladhāmam, before the Awadhi narrative resumes. Existing line codes already distinguish the invocations to Rāma and Hanumān.",
-      "sourceHash": "fe003d818beb6896fe06269b3f46e73ca2784e97b45d8fd0cedb68cbf24024f7",
-      "reviewHash": "cb527cbe2277bf2798d3dac48efe49e7299e9d58c0c6bdfd04c6d1b4450fe34b"
+      "sourceHash": "32f08b73c137ea11a5a9671825485779520abeca6ed0fec1211600cecc92d595",
+      "reviewHash": "cb6f6fd036b980d3fa07ecba8dcb4c746a318627099edcb35cbab2c891a23676"
     },
     "main-dharu-tiharo-dhyan": {
       "priorLanguages": [
@@ -379,8 +379,8 @@
         [2, "bra"]
       ],
       "reason": "Gaṇeśāya namaḥ and Jānakīvallabho vijayate are Sanskrit salutations. The title announcement introduces the Braj work on Hanumān. The opening salutation does not redirect the main prayer.",
-      "sourceHash": "57622e25064c5c29f9579df850f51c718e174bd47c80b639106469a6350c82e6",
-      "reviewHash": "331762d0c180ab728f63df9e12ab3f43c5e905a22e831572f8a36595b922ced3"
+      "sourceHash": "5dab7131b0fbb22906ffbd472758ed97c1a8b9bcd6318e7f2a9b09327008d9ae",
+      "reviewHash": "07eb0d2fe5ea0941d6ce422cee1db699f340a0aad675029bf28a201ecc645fa0"
     },
     "jai-bhole-nath": {
       "priorLanguages": [
@@ -418,8 +418,8 @@
         [216, "hi"]
       ],
       "reason": "The Awadhi Sundarakāṇḍa extract concludes at sādara sunahiṃ te tarahiṃ. Hindi acclamations and the prayer dūra karo follow, sustaining the devotion to Rāma and Hanumān.",
-      "sourceHash": "a2d7318d92c56d96f0635b5d8959581f140498fcd5f0f465a34fa2dd3bba27f7",
-      "reviewHash": "4a132b1008f27546a62943109fcdc19fccacdc8182014ffa3391bbfa3661dfb4"
+      "sourceHash": "bf47e8a95f44e2ea7f96b618da73d0d1b1aedc7268835a3fd561330a69436399",
+      "reviewHash": "b8baaf468a948f2483690aedd356b284a6b3c0d945b42af5154d8523a82da3fd"
     },
     "prem-sahit-sab-bolo-kirtan": {
       "priorLanguages": [

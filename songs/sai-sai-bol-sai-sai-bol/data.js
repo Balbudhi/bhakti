@@ -83,7 +83,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ rām bol sāīṁ śyām bol",
-    "english": "{2:Chant }{0:Sāī }{1:Rām, }{5:chant }{3:Sāī }{4:Śyām}",
+    "english": "{2:Say }{0:Sāī }{1:Rām, }{5:say }{3:Sāī }{4:Śyām.}",
     "words": [
       {
         "roman": "sāīṁ",
@@ -93,13 +93,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "delightful; prince of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -111,13 +111,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śyām",
-        "gloss": "the dark-hued Kṛṣṇa",
+        "gloss": "the dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -149,7 +149,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ sāīṁ bol",
-    "english": "{2:Chant }{0:Sāī }{1:Sāī}",
+    "english": "{2:Say }{0:Sāī, }{1:Sāī.}",
     "words": [
       {
         "roman": "sāīṁ",
@@ -165,7 +165,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -215,11 +215,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "allāh sāīṁ bol maulā sāīṁ bol",
-    "english": "{2:Chant }{0:Allāh }{1:Sāī, }{5:chant }{3:Master }{4:Sāī}",
+    "english": "{2:Say }{0:Allāh }{1:Sāī, }{5:say }{3:Maulā }{4:Sāī.}",
     "words": [
       {
         "roman": "allāh",
-        "gloss": "God; Allāh",
+        "gloss": "the one God, in Islam",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -231,13 +231,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maulā",
-        "gloss": "master or Lord, as a title of address",
+        "gloss": "master and protector; Muslim address for the Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -249,7 +249,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -299,7 +299,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "govind sāīṁ bol sāīṁ rām bol",
-    "english": "{2:Chant }{0:Govind }{1:Sāī, }{5:chant }{3:Sāī }{4:Rām}",
+    "english": "{2:Say }{0:Govind }{1:Sāī, }{5:say }{3:Sāī }{4:Rām.}",
     "words": [
       {
         "roman": "govind",
@@ -315,7 +315,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -327,13 +327,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "delightful; prince of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -383,11 +383,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rām sāīṁ bol kṛṣṇa sāīṁ bol",
-    "english": "{2:Chant }{0:Rām }{1:Sāī, }{5:chant }{3:Kṛṣṇa }{4:Sāī}",
+    "english": "{2:Say }{0:Rām }{1:Sāī, }{5:say }{3:Kṛṣṇa }{4:Sāī.}",
     "words": [
       {
         "roman": "rām",
-        "gloss": "delightful; prince of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -399,13 +399,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "dark-hued; Kṛṣṇa",
+        "gloss": "the dark one; Cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -417,7 +417,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -467,11 +467,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhal sāīṁ bol sāīṁ rām bol",
-    "english": "{2:Chant }{0:Viṭṭhal }{1:Sāī, }{5:chant }{3:Sāī }{4:Rām}",
+    "english": "{2:Say }{0:Viṭṭhal }{1:Sāī, }{5:say }{3:Sāī }{4:Rām.}",
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "the form of Kṛṣṇa worshipped at Pandharpur",
+        "gloss": "Lord of Paṇḍharpur, standing on a brick; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -483,7 +483,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -495,13 +495,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "delightful; prince of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -551,11 +551,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yeśu sāīṁ bol nānak sāīṁ bol",
-    "english": "{2:Chant }{0:Jesus }{1:Sāī, }{5:chant }{3:Nānak }{4:Sāī}",
+    "english": "{2:Say }{0:Jesus }{1:Sāī, }{5:say }{3:Nānak }{4:Sāī.}",
     "words": [
       {
         "roman": "yeśu",
-        "gloss": "Jesus; Christian teacher and saviour",
+        "gloss": "the Christian savior; Jesus",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -567,13 +567,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nānak",
-        "gloss": "Guru Nānak, founder of the Sikh tradition",
+        "gloss": "founder of the Sikh path; Guru Nānak",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -585,7 +585,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -635,11 +635,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śirḍī sāīṁ bol sāīṁ rām bol",
-    "english": "{2:Chant }{0:Śirḍī }{1:Sāī, }{5:chant }{3:Sāī }{4:Rām}",
+    "english": "{2:Say }{0:Śirḍī }{1:Sāī, }{5:say }{3:Sāī }{4:Rām.}",
     "words": [
       {
         "roman": "śirḍī",
-        "gloss": "the town where Sai Baba lived",
+        "gloss": "Sāī Bābā’s town in Maharashtra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -651,7 +651,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -663,13 +663,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "delightful; prince of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -719,7 +719,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hari sāīṁ bol śiv sāīṁ bol",
-    "english": "{2:Chant }{0:Hari }{1:Sāī, }{5:chant }{3:Śiv }{4:Sāī}",
+    "english": "{2:Say }{0:Hari }{1:Sāī, }{5:say }{3:Śiv }{4:Sāī.}",
     "words": [
       {
         "roman": "hari",
@@ -735,13 +735,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiv",
-        "gloss": "auspicious; Great Ascetic; Śiva",
+        "gloss": "the auspicious one; great ascetic; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -753,7 +753,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -803,11 +803,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "datta sāīṁ bol sāīṁ rām bol",
-    "english": "{2:Chant }{0:Datta }{1:Sāī, }{5:chant }{3:Sāī }{4:Rām}",
+    "english": "{2:Say }{0:Datta }{1:Sāī, }{5:say }{3:Sāī }{4:Rām.}",
     "words": [
       {
         "roman": "datta",
-        "gloss": "given one; Divine Teacher; Dattātreya",
+        "gloss": "the given one; divine teacher; Dattātreya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -819,7 +819,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -831,13 +831,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "delightful; prince of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -905,11 +905,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhal sāī bol sāī rām bol sāī sāī bol",
-    "english": "{2:Chant }{0:Viṭṭhal }{1:Sāī, }{5:chant }{3:Sāī }{4:Rām, }{8:chant }{6:Sāī }{7:Sāī}",
+    "english": "{2:Say }{0:Viṭṭhal }{1:Sāī, }{5:say }{3:Sāī }{4:Rām, }{8:say }{6:Sāī, }{7:Sāī.}",
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "the form of Kṛṣṇa worshipped at Pandharpur",
+        "gloss": "Lord of Paṇḍharpur, standing on a brick; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -921,7 +921,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -933,13 +933,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "delightful; prince of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -957,7 +957,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1025,11 +1025,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śirḍī sāī bol sāī rām bol sāī sāī bol",
-    "english": "{2:Chant }{0:Śirḍī }{1:Sāī, }{5:chant }{3:Sāī }{4:Rām, }{8:chant }{6:Sāī }{7:Sāī}",
+    "english": "{2:Say }{0:Śirḍī }{1:Sāī, }{5:say }{3:Sāī }{4:Rām, }{8:say }{6:Sāī, }{7:Sāī.}",
     "words": [
       {
         "roman": "śirḍī",
-        "gloss": "the town where Sai Baba lived",
+        "gloss": "Sāī Bābā’s town in Maharashtra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1041,7 +1041,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1053,13 +1053,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "delightful; prince of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1077,7 +1077,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1145,11 +1145,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "datta sāī bol sāī rām bol sāī sāī bol",
-    "english": "{2:Chant }{0:Datta }{1:Sāī, }{5:chant }{3:Sāī }{4:Rām, }{8:chant }{6:Sāī }{7:Sāī}",
+    "english": "{2:Say }{0:Datta }{1:Sāī, }{5:say }{3:Sāī }{4:Rām, }{8:say }{6:Sāī, }{7:Sāī.}",
     "words": [
       {
         "roman": "datta",
-        "gloss": "given one; Divine Teacher; Dattātreya",
+        "gloss": "the given one; divine teacher; Dattātreya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1161,7 +1161,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1173,13 +1173,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "delightful; prince of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1197,7 +1197,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1265,7 +1265,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "govind sāī bol sāī rām bol sāī sāī bol",
-    "english": "{2:Chant }{0:Govind }{1:Sāī, }{5:chant }{3:Sāī }{4:Rām, }{8:chant }{6:Sāī }{7:Sāī}",
+    "english": "{2:Say }{0:Govind }{1:Sāī, }{5:say }{3:Sāī }{4:Rām, }{8:say }{6:Sāī, }{7:Sāī.}",
     "words": [
       {
         "roman": "govind",
@@ -1281,7 +1281,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1293,13 +1293,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "delightful; prince of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1317,7 +1317,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1385,7 +1385,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "govind sāī bol sāī rām bol sāī sāī bol",
-    "english": "{2:Chant }{0:Govind }{1:Sāī, }{5:chant }{3:Sāī }{4:Rām, }{8:chant }{6:Sāī }{7:Sāī}",
+    "english": "{2:Say }{0:Govind }{1:Sāī, }{5:say }{3:Sāī }{4:Rām, }{8:say }{6:Sāī, }{7:Sāī.}",
     "words": [
       {
         "roman": "govind",
@@ -1401,7 +1401,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1413,13 +1413,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "delightful; prince of Ayodhyā; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1437,7 +1437,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "chant; imperative to utter the name",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       }

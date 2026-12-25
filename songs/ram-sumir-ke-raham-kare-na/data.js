@@ -97,7 +97,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāma sumira ke rahama kare nā, phira kaise sukha pāegā",
-    "english": "{0,1,2:Remembering Rāma, }{3,4,5:if you do not show mercy, }{6:then }{7,9:how will you obtain }{8:happiness?}",
+    "english": "{1,2:You call on }{0:Rāma }{4,5:and show no }{3:mercy: }{6:then }{7,9:how will you ever find }{8:happiness?}",
     "words": [
       {
         "roman": "Rāma",
@@ -107,25 +107,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sumira",
-        "gloss": "remembering / chanting",
+        "gloss": "remembering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having done / after",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahama",
-        "gloss": "mercy / compassion",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kare",
-        "gloss": "does / performs",
+        "gloss": "does, shows",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -137,7 +137,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "phira",
-        "gloss": "then / in that case",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -149,13 +149,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sukha",
-        "gloss": "happiness / peace",
+        "gloss": "happiness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāegā",
-        "gloss": "will obtain / will receive",
+        "gloss": "will find",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -234,7 +234,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kṛṣṇa sumira ke karma kare nā, yūm̐ hī jaga se jāegā",
-    "english": "{0,1,2:Remembering Kṛṣṇa, }{4,5:if you do not }{3:act, }{10:you will depart }{8,9:from the world }{6,7:in vain.}",
+    "english": "{1,2:You call on }{0:Kṛṣṇa }{4,5:and leave undone }{3:your deeds: }{6,7:just like that, for nothing, }{10:you will go }{9:from }{8:this world.}",
     "words": [
       {
         "roman": "Kṛṣṇa",
@@ -244,25 +244,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sumira",
-        "gloss": "remembering / chanting",
+        "gloss": "remembering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having done / after",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karma",
-        "gloss": "action; doing what is to be done",
+        "gloss": "deeds",
         "concept_key": "karma",
         "preserve_in_english": false
       },
       {
         "roman": "kare",
-        "gloss": "does / performs",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -274,13 +274,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "yūm̐",
-        "gloss": "thus / just so",
+        "gloss": "just so, for nothing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only / merely",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -298,7 +298,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāegā",
-        "gloss": "will depart / will pass away",
+        "gloss": "will depart",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -371,65 +371,65 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O Bhagavāna ko bhajane vāle, kyā Bhagavāna ko jānā hai",
-    "english": "{0:O }{4:worshiper }{3:of }{1,2:God, }{5,8,9:have you known }{6,7:God?}",
+    "english": "{0:O }{3,4:you who sing }{2:to }{1:the Lord, }{5,8,9:have you known }{6,7:the Lord?}",
     "words": [
       {
         "roman": "O",
-        "gloss": "O (vocative address)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bhagavāna",
-        "gloss": "possessing fortune and glory; Blessed Lord",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to / (accusative marker)",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhajane",
-        "gloss": "worshiping / singing praises of",
+        "gloss": "worshipping in song",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāle,",
-        "gloss": "one who does / worshiper",
+        "gloss": "one who does",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kyā",
-        "gloss": "whether / (interrogative marker)",
+        "gloss": "whether",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bhagavāna",
-        "gloss": "possessing fortune and glory; Blessed Lord",
+        "gloss": "Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to / (accusative marker)",
+        "gloss": "object marker",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jānā",
-        "gloss": "known / understood",
+        "gloss": "known",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is / have (you)",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -496,59 +496,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāsa paṛosa dukhī dīnoṁ meṁ, kyā usako pahacānā hai",
-    "english": "{0,1:In the neighborhood, }{2,4:among the suffering }{3:and destitute, }{5,7,8:have you recognized }{6:Him?}",
+    "english": "{0,1:Next door, }{4:among }{2:the grieving }{3:and the poor, }{5,7,8:did you recognize }{6:Him?}",
     "words": [
       {
         "roman": "Pāsa",
-        "gloss": "near / close",
+        "gloss": "near",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṛosa",
-        "gloss": "neighborhood / surroundings",
+        "gloss": "neighbourhood",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukhī",
-        "gloss": "suffering / distressed",
+        "gloss": "grieving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīnoṁ",
-        "gloss": "humble / poor / destitute ones",
+        "gloss": "the poor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ,",
-        "gloss": "in / among",
+        "gloss": "among",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kyā",
-        "gloss": "whether / (interrogative marker)",
+        "gloss": "whether",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "usako",
-        "gloss": "Him / that one",
+        "gloss": "him",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pahacānā",
-        "gloss": "recognized / identified",
+        "gloss": "recognized",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is / have (you)",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -585,29 +585,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kyā usako pahacānā hai",
-    "english": "{0,2,3:Have you recognized }{1:Him?}",
+    "english": "{0,2,3:Did you recognize }{1:Him?}",
     "words": [
       {
         "roman": "Kyā",
-        "gloss": "whether / (interrogative marker)",
+        "gloss": "whether",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "usako",
-        "gloss": "Him / that one",
+        "gloss": "him",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pahacānā",
-        "gloss": "recognized / identified",
+        "gloss": "recognized",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is / have (you)",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -690,7 +690,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "taka",
-        "gloss": "until / as long as",
+        "gloss": "until",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -702,7 +702,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khudī",
-        "gloss": "ego / selfhood / conceit",
+        "gloss": "ego, the “I”",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -714,19 +714,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṭūṭe,",
-        "gloss": "breaks / shatters",
+        "gloss": "breaks",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khudā",
-        "gloss": "God / the Divine",
+        "gloss": "God",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nazara",
-        "gloss": "sight / vision / appearance",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -811,7 +811,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ye saṁsāra karma kī khetī, jo boe vo hī pāe",
-    "english": "{0:This }{1:world }{4:is a field }{3:of }{2:deeds; }{5:whatever one }{6:sows, }{7,8:that alone }{9:one reaps.}",
+    "english": "{0:This }{1:world }{4:is a field }{3:of }{2:deeds: }{5:what you }{6:sow }{7,8:is just what }{9:you reap.}",
     "words": [
       {
         "roman": "Ye",
@@ -821,31 +821,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṁsāra",
-        "gloss": "world; worldly life",
+        "gloss": "world",
         "concept_key": "samsara",
         "preserve_in_english": false
       },
       {
         "roman": "karma",
-        "gloss": "deeds; actions whose results one reaps",
+        "gloss": "deeds",
         "concept_key": "karma",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of / (feminine genitive marker)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khetī,",
-        "gloss": "field / farmland / cultivation",
+        "gloss": "field under crop",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "whoever / whatever",
+        "gloss": "whatever",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -857,19 +857,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "vo",
-        "gloss": "that (person / crop)",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only / precisely",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāe",
-        "gloss": "reaps / obtains",
+        "gloss": "gets",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -912,11 +912,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jo boe vo hī pāe",
-    "english": "{0:Whatever one }{1:sows, }{2,3:that alone }{4:one reaps.}",
+    "english": "{0:What you }{1:sow }{2,3:is just what }{4:you reap.}",
     "words": [
       {
         "roman": "Jo",
-        "gloss": "whoever / whatever",
+        "gloss": "whatever",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -928,19 +928,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "vo",
-        "gloss": "that (person / crop)",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only / precisely",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāe",
-        "gloss": "reaps / obtains",
+        "gloss": "gets",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1019,35 +1019,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prema pyāra se sīñca le jīvana, ye avasara phira nā āe",
-    "english": "{3,4:Water }{5:your life }{2:with }{0:love }{1:and affection; }{6:this }{7:opportunity }{9,10:will not come }{8:again.}",
+    "english": "{3,4:Water }{5:your life }{2:with }{0:love }{1:and tenderness; }{6:this }{7:chance }{9,10:will not come }{8:again.}",
     "words": [
       {
         "roman": "Prema",
-        "gloss": "love / devotion",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pyāra",
-        "gloss": "affection / fondness",
+        "gloss": "affection",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "with / by means of",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sīñca",
-        "gloss": "irrigate / water",
+        "gloss": "water",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take / (benefactive auxiliary)",
+        "gloss": "do it, for your own good",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1065,7 +1065,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "avasara",
-        "gloss": "opportunity / moment",
+        "gloss": "chance",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1126,7 +1126,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ye avasara phira nā āe",
-    "english": "{0:This }{1:opportunity }{3,4:will not come }{2:again.}",
+    "english": "{0:This }{1:chance }{3,4:will not come }{2:again.}",
     "words": [
       {
         "roman": "Ye",
@@ -1136,7 +1136,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "avasara",
-        "gloss": "opportunity / moment",
+        "gloss": "chance",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1227,7 +1227,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Cāra dinoṁ kā jīvana hai ye, kaba taka ṭhokara khāegā",
-    "english": "{5:This }{3:life }{4:is }{0:but four }{1,2:days long—}{6,7:how long }{8,9:will you keep stumbling?}",
+    "english": "{5:This }{3:life }{4:is }{0:four }{1:days }{2:long; }{6,7:how long }{8,9:will you go on stumbling?}",
     "words": [
       {
         "roman": "Cāra",
@@ -1237,13 +1237,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dinoṁ",
-        "gloss": "days'",
+        "gloss": "days",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of / (masculine genitive marker)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1273,19 +1273,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "taka",
-        "gloss": "until / how long",
+        "gloss": "until",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭhokara",
-        "gloss": "stumble / blow / collision",
+        "gloss": "a stumble, a knock",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khāegā",
-        "gloss": "will you eat / will you suffer",
+        "gloss": "will you take",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1340,11 +1340,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Antara tere antaryāmī, roza tujhe samajhātā hai",
-    "english": "{0:Within }{1:you, }{2:the Inner Knower }{5,6:counsels }{4:you }{3:every day.}",
+    "english": "{0:Within }{1:you }{2:the Inner Knower }{5,6:counsels }{4:you }{3:every day.}",
     "words": [
       {
         "roman": "Antara",
-        "gloss": "inside / within",
+        "gloss": "within",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1356,13 +1356,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "antaryāmī,",
-        "gloss": "Inner Knower / indwelling Lord",
+        "gloss": "one who knows the heart from inside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "roza",
-        "gloss": "every day / daily",
+        "gloss": "every day",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1374,13 +1374,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "samajhātā",
-        "gloss": "explains / instructs / counsels",
+        "gloss": "counsels",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is / does",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1441,11 +1441,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhalā-burā kyā karanā tujhako, rāha tujhe dikhalātā hai",
-    "english": "{1:What is }{0:right or wrong }{3:for you }{2:to do—}{6,7:He shows }{5:you }{4:the path.}",
+    "english": "{1:What }{3:you }{2:should do, }{0:what is good and what is bad: }{6,7:he shows }{5:you }{4:the way.}",
     "words": [
       {
         "roman": "Bhalā-burā",
-        "gloss": "good and bad / right and wrong",
+        "gloss": "good and bad",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1457,19 +1457,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "karanā",
-        "gloss": "to do / to be done",
+        "gloss": "to do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tujhako,",
-        "gloss": "by you / for you",
+        "gloss": "for you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāha",
-        "gloss": "path / way",
+        "gloss": "way",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1481,13 +1481,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dikhalātā",
-        "gloss": "shows / reveals",
+        "gloss": "shows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is / does",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1524,11 +1524,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāha tujhe dikhalātā hai",
-    "english": "{2,3:He shows }{1:you }{0:the path.}",
+    "english": "{2,3:He shows }{1:you }{0:the way.}",
     "words": [
       {
         "roman": "Rāha",
-        "gloss": "path / way",
+        "gloss": "way",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1540,13 +1540,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dikhalātā",
-        "gloss": "shows / reveals",
+        "gloss": "shows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is / does",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1613,7 +1613,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mana kī kahī pe calane vāle, phira pīche pachatāegā",
-    "english": "{4,5:You who follow }{3:whatever }{0:your mind }{1,2:tells you }{8:will regret it }{6,7:afterwards.}",
+    "english": "{4,5:You who go }{3:by }{1,2:what }{0:your mind }{2:says, }{6,7:in the end }{8:you will be sorry.}",
     "words": [
       {
         "roman": "Mana",
@@ -1623,49 +1623,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of / (feminine genitive marker)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahī",
-        "gloss": "saying / bidding / promptings",
+        "gloss": "said",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pe",
-        "gloss": "on / upon / according to",
+        "gloss": "on, by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "calane",
-        "gloss": "walking / following",
+        "gloss": "going",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāle,",
-        "gloss": "O one who does / follower",
+        "gloss": "one who does",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phira",
-        "gloss": "then / later",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pīche",
-        "gloss": "afterwards / in the end",
+        "gloss": "afterwards",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pachatāegā",
-        "gloss": "will regret / will repent",
+        "gloss": "will be sorry",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1738,11 +1738,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śaraṇa gae bina jāpa hai niṣphala, niṣphala hai jīvana terā",
-    "english": "{2:Without }{1:taking }{0:refuge, }{3:chanting }{4:is }{5:fruitless; }{6:fruitless }{7:is }{9:your }{8:life.}",
+    "english": "{2:Without }{1:going }{0:for refuge, }{3:chanting }{4:is }{5:barren; }{6:barren }{7:is }{9:your }{8:life.}",
     "words": [
       {
         "roman": "Śaraṇa",
-        "gloss": "refuge / surrender / sanctuary",
+        "gloss": "refuge",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1760,7 +1760,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāpa",
-        "gloss": "chanting / repetition of a sacred name",
+        "gloss": "chanting the Name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1772,13 +1772,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "niṣphala,",
-        "gloss": "fruitless / barren",
+        "gloss": "barren",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niṣphala",
-        "gloss": "fruitless / barren",
+        "gloss": "barren",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1833,11 +1833,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Niṣphala hai jīvana terā",
-    "english": "{0:Fruitless }{1:is }{3:your }{2:life.}",
+    "english": "{0:Barren }{1:is }{3:your }{2:life.}",
     "words": [
       {
         "roman": "Niṣphala",
-        "gloss": "fruitless / barren",
+        "gloss": "barren",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1928,7 +1928,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Janama-maraṇa kī phām̐sa na chūṭe, rahe dukhoṁ se nita gherā",
-    "english": "{2:The snare }{0,1:of birth and death }{3,4:never loosens; }{5:you remain }{8:forever }{9:surrounded }{7:by }{6:sorrows.}",
+    "english": "{2:The noose }{0,1:of birth and death }{3,4:never slips; }{8:day after day }{7:sorrow }{5:keeps you }{6,9:besieged.}",
     "words": [
       {
         "roman": "Janama-maraṇa",
@@ -1938,13 +1938,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of / (feminine genitive marker)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phām̐sa",
-        "gloss": "noose / snare / trap",
+        "gloss": "noose",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1956,37 +1956,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "chūṭe,",
-        "gloss": "is released / comes loose",
+        "gloss": "comes loose",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahe",
-        "gloss": "remains / continues",
+        "gloss": "remains",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukhoṁ",
-        "gloss": "sorrows / sufferings",
+        "gloss": "sorrows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "with / by",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nita",
-        "gloss": "constantly / always",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gherā",
-        "gloss": "encirclement / siege / surrounded",
+        "gloss": "ringed round, besieged",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2029,35 +2029,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rahe dukhoṁ se nita gherā",
-    "english": "{0:You remain }{3:forever }{4:surrounded }{2:by }{1:sorrows.}",
+    "english": "{3:Day after day }{2:sorrow }{0:keeps you }{1,4:besieged.}",
     "words": [
       {
         "roman": "Rahe",
-        "gloss": "remains / continues",
+        "gloss": "remains",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukhoṁ",
-        "gloss": "sorrows / sufferings",
+        "gloss": "sorrows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "with / by",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nita",
-        "gloss": "constantly / always",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gherā",
-        "gloss": "encirclement / siege / surrounded",
+        "gloss": "ringed round, besieged",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2118,17 +2118,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāpa gaṭhariyā bhārī ho gaī, kaise bojha uṭhāegā",
-    "english": "{1:The bundle }{0:of sins }{4:has }{3:become }{2:heavy; }{5:how }{7:will you carry }{6:the burden?}",
+    "english": "{1:The bundle }{0:of sins }{3,4:has grown }{2:heavy; }{5:how }{7:will you lift }{6:the load?}",
     "words": [
       {
         "roman": "Pāpa",
-        "gloss": "sin / wrongdoing",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṭhariyā",
-        "gloss": "bundle / sack",
+        "gloss": "bundle",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2146,7 +2146,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaī,",
-        "gloss": "went / has become (completive auxiliary)",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2158,13 +2158,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bojha",
-        "gloss": "burden / load",
+        "gloss": "load",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhāegā",
-        "gloss": "will you lift / will you carry",
+        "gloss": "will you lift",
         "concept_key": "",
         "preserve_in_english": false
       }

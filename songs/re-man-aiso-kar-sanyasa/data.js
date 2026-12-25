@@ -83,7 +83,7 @@ window.SONG_LINES = {
   "l001": {
     "source": "ਗੁਰੂ ਗਰੀਬ ਨਿਵਾਜ",
     "roman": "Gurū garīb nivāj",
-    "english": "{0:Guru, }{2:cherisher }of {1:the poor.}",
+    "english": "{0:Guru, }{2:you who cherish }{1:the poor,}",
     "words": [
       {
         "roman": "Gurū",
@@ -95,7 +95,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nivāj",
-        "gloss": "cherisher; benefactor"
+        "gloss": "one who cherishes"
       }
     ],
     "sourceWords": [
@@ -123,7 +123,7 @@ window.SONG_LINES = {
   "l002": {
     "source": "ਨਿਮਾਣਿਓਂ ਕੇ ਮਾਣ ਗੁਰੂ",
     "roman": "Nimāṇiõ ke māṇ gurū",
-    "english": "{3:Guru, }{2:honor }{1:of }{0:those without honor.}",
+    "english": "{3:Guru, }{2:honor }{1:of }{0:those who have no honor,}",
     "words": [
       {
         "roman": "Nimāṇiõ",
@@ -173,11 +173,11 @@ window.SONG_LINES = {
   "l003": {
     "source": "ਨਿਤਾਣਿਓਂ ਕੇ ਤਾਣ ਗੁਰੂ",
     "roman": "Nitāṇiõ ke tāṇ gurū",
-    "english": "{3:Guru, }{2:strength }{1:of }{0:the powerless.}",
+    "english": "{3:Guru, }{2:strength }{1:of }{0:those who have no strength,}",
     "words": [
       {
         "roman": "Nitāṇiõ",
-        "gloss": "the powerless"
+        "gloss": "those without strength"
       },
       {
         "roman": "ke",
@@ -223,7 +223,7 @@ window.SONG_LINES = {
   "l004": {
     "source": "ਨਿਓਟਿਆਂ ਦੀ ਓਟ ਗੁਰੂ",
     "roman": "Nioṭiā̃ dī oṭ gurū",
-    "english": "{3:Guru, }{2:shelter }{1:of }{0:those without shelter.}",
+    "english": "{3:Guru, }{2:shelter }{1:of }{0:those who have no shelter,}",
     "words": [
       {
         "roman": "Nioṭiā̃",
@@ -235,7 +235,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "oṭ",
-        "gloss": "shelter; refuge"
+        "gloss": "shelter"
       },
       {
         "roman": "gurū",
@@ -273,11 +273,11 @@ window.SONG_LINES = {
   "l005": {
     "source": "ਨਿਆਸਰਿਆਂ ਦੇ ਆਸਰਾ ਗੁਰੂ",
     "roman": "Niāsariā̃ de āsarā gurū",
-    "english": "{3:Guru, }{2:support }{1:of }{0:the unsupported.}",
+    "english": "{3:Guru, }{2:support }{1:of }{0:those who have no support.}",
     "words": [
       {
         "roman": "Niāsariā̃",
-        "gloss": "the unsupported"
+        "gloss": "those without support"
       },
       {
         "roman": "de",
@@ -323,7 +323,7 @@ window.SONG_LINES = {
   "l006": {
     "source": "ਧੰਨ ਧੰਨ ਸ੍ਰੀ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀਓ ਮਹਾਰਾਜ",
     "roman": "Dhann dhann srī gurū Nānak Dev jīo mahārāj",
-    "english": "{0:Blessed, }{1:blessed }is the {2:revered }{3:Guru }{4,5:Nānak Dev, }{6:honored }{7:great sovereign.}",
+    "english": "{0:Blessed, }{1:blessed is }{2:the holy }{3:Guru }{4:Nānak }{5:Dev, }{6:our honored }{7:great king.}",
     "words": [
       {
         "roman": "Dhann",
@@ -335,7 +335,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "srī",
-        "gloss": "revered; honorific"
+        "gloss": "holy"
       },
       {
         "roman": "gurū",
@@ -347,15 +347,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "Dev",
-        "gloss": "divine; honorific in Gurū Nānak Dev’s name"
+        "gloss": "divine"
       },
       {
         "roman": "jīo",
-        "gloss": "honored; respectful address"
+        "gloss": "honored"
       },
       {
         "roman": "mahārāj",
-        "gloss": "great sovereign; honorific"
+        "gloss": "great king"
       }
     ],
     "sourceWords": [
@@ -413,7 +413,7 @@ window.SONG_LINES = {
   "l007": {
     "source": "ਧੰਨ ਧੰਨ ਸ੍ਰੀ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਸਾਹਿਬ ਜੀਓ ਮਹਾਰਾਜ",
     "roman": "Dhann dhann srī gurū Gobind Siṅgh sāhib jīo mahārāj",
-    "english": "{0:Blessed, }{1:blessed }is the {2:revered }{3:Guru }{4,5:Gobind Siṅgh, }{6:master, }{7:honored }{8:great sovereign.}",
+    "english": "{0:Blessed, }{1:blessed is }{2:the holy }{3:Guru }{4:Gobind }{5:Siṅgh, }{6:our master, }{7:honored }{8:great king.}",
     "words": [
       {
         "roman": "Dhann",
@@ -425,7 +425,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "srī",
-        "gloss": "revered; honorific"
+        "gloss": "holy"
       },
       {
         "roman": "gurū",
@@ -433,23 +433,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "Gobind",
-        "gloss": "finder and keeper of cattle; personal name of the tenth Sikh Gurū, Gobind Siṅgh"
+        "gloss": "finder of cattle, a name of Kṛṣṇa; the tenth Gurū; Gobind"
       },
       {
         "roman": "Siṅgh",
-        "gloss": "lion; personal name of the tenth Sikh Gurū, Gobind Siṅgh"
+        "gloss": "lion; the tenth Gurū’s name; Siṅgh"
       },
       {
         "roman": "sāhib",
-        "gloss": "master; respectful title"
+        "gloss": "master"
       },
       {
         "roman": "jīo",
-        "gloss": "honored; respectful address"
+        "gloss": "honored"
       },
       {
         "roman": "mahārāj",
-        "gloss": "great sovereign; honorific"
+        "gloss": "great king"
       }
     ],
     "sourceWords": [
@@ -513,7 +513,7 @@ window.SONG_LINES = {
   "l008": {
     "source": "ਧੰਨ ਧੰਨ ਸਾਹਿਬ ਸ੍ਰੀ ਗੁਰੂ",
     "roman": "Dhann dhann sāhib srī gurū",
-    "english": "{0:Blessed, }{1:blessed }is the {3:revered }{4:Guru, }the {2:master.}",
+    "english": "{0:Blessed, }{1:blessed is }{2:the Master, }{3:the holy }{4:Guru,}",
     "words": [
       {
         "roman": "Dhann",
@@ -529,7 +529,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "srī",
-        "gloss": "revered"
+        "gloss": "holy"
       },
       {
         "roman": "gurū",
@@ -573,7 +573,7 @@ window.SONG_LINES = {
   "l009": {
     "source": "ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀਓ ਮਹਾਰਾਜ",
     "roman": "Gurū Granth Sāhib jīo mahārāj",
-    "english": "{0,1,2:Gurū Granth Sāhib, }{3:honored }{4:great sovereign.}",
+    "english": "{0:the Guru }{1:Granth }{2:Sāhib, }{3:honored }{4:great king.}",
     "words": [
       {
         "roman": "Gurū",
@@ -581,19 +581,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "Granth",
-        "gloss": "scripture, part of the Sikh scripture’s title"
+        "gloss": "scripture"
       },
       {
         "roman": "Sāhib",
-        "gloss": "revered master, part of the scripture’s title"
+        "gloss": "master, revered one"
       },
       {
         "roman": "jīo",
-        "gloss": "honored; respectful address"
+        "gloss": "honored"
       },
       {
         "roman": "mahārāj",
-        "gloss": "great sovereign; honorific"
+        "gloss": "great king"
       }
     ],
     "sourceWords": [
@@ -633,11 +633,11 @@ window.SONG_LINES = {
   "l010": {
     "source": "ਕ੍ਰਿਪਾ ਨਿਧਾਨ ਬਖ਼ਸ਼ਣਹਾਰ ਜੀ",
     "roman": "Kripā nidhān bakhśaṇhār jī",
-    "english": "{3:Honored }{2:forgiver, }{1:treasury }of {0:grace.}",
+    "english": "{1:Treasury }{0:of grace, }{2:the one who forgives, }{3:revered one,}",
     "words": [
       {
         "roman": "Kripā",
-        "gloss": "grace; compassion"
+        "gloss": "grace"
       },
       {
         "roman": "nidhān",
@@ -645,11 +645,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bakhśaṇhār",
-        "gloss": "forgiver; one who pardons"
+        "gloss": "one who forgives"
       },
       {
         "roman": "jī",
-        "gloss": "honored; respectful address"
+        "gloss": "said with respect"
       }
     ],
     "sourceWords": [
@@ -683,15 +683,15 @@ window.SONG_LINES = {
   "l011": {
     "source": "ਡੰਡਉਤਿ ਬੰਦਨ ਅਨਿਕ ਬਾਰ ਸਰਬ ਕਲਾ ਸਮਰਥ",
     "roman": "Ḍaṇḍaut bandan anik bār sarab kalā samarath",
-    "english": "{0:Prostration }and {1:homage }{2:many }{3:times, }O one {6:mighty }in {4:all }{5:powers.}",
+    "english": "{1:I bow }{0:full length on the ground, }{2:many, }{3:many times, }{6:to you who are able }{4:in every }{5:power.}",
     "words": [
       {
         "roman": "Ḍaṇḍaut",
-        "gloss": "prostration; lying full length in reverence"
+        "gloss": "lying full length in reverence"
       },
       {
         "roman": "bandan",
-        "gloss": "homage; obeisance"
+        "gloss": "bowing"
       },
       {
         "roman": "anik",
@@ -711,7 +711,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "samarath",
-        "gloss": "capable; possessed of power"
+        "gloss": "able"
       }
     ],
     "sourceWords": [
@@ -793,7 +793,7 @@ window.SONG_LINES = {
   "l013": {
     "source": "ਡੋਲਨ ਤੇ ਰਾਖਹੁ ਪ੍ਰਭੂ",
     "roman": "Ḍolan te rākhahu prabhū",
-    "english": "{3:Lord, }{2:protect me }{1:from }{0:wavering.}",
+    "english": "{2:Keep me }{1:from }{0:wavering, }{3:Lord;}",
     "words": [
       {
         "roman": "Ḍolan",
@@ -805,7 +805,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rākhahu",
-        "gloss": "protect; keep safe"
+        "gloss": "keep, save"
       },
       {
         "roman": "prabhū",
@@ -843,11 +843,11 @@ window.SONG_LINES = {
   "l014": {
     "source": "ਰਾਖਹੁ ਪ੍ਰਭੂ ਨਾਨਕ ਦੇ ਕਰਿ ਹਥ",
     "roman": "Rākhahu prabhū Nānak de kari hath",
-    "english": "{1:Lord, }{0:protect }{2:Nānak, }{3,4:giving }your {5:hand.}",
+    "english": "{1:Lord, }{4,3:give }{2:Nānak }{5:your hand }{0:and save him.}",
     "words": [
       {
         "roman": "Rākhahu",
-        "gloss": "protect; keep safe"
+        "gloss": "save"
       },
       {
         "roman": "prabhū",
@@ -855,7 +855,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Nānak",
-        "gloss": "the signature name used by the Sikh Gurus"
+        "gloss": "the poet’s signature; Gurū Arjan"
       },
       {
         "roman": "de",
@@ -863,7 +863,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kari",
-        "gloss": "having done; with de forms having given"
+        "gloss": "having"
       },
       {
         "roman": "hath",
@@ -913,7 +913,7 @@ window.SONG_LINES = {
   "l015": {
     "source": "ਫਿਰਤ ਫਿਰਤ ਪ੍ਰਭ ਆਇਆ",
     "roman": "Phirat phirat prabh āiā",
-    "english": "{0:Wandering, }{1:wandering, }{3:I have come, }{2:Lord.}",
+    "english": "{0:Wandering, }{1:wandering, }{2:Lord, }{3:I have come}",
     "words": [
       {
         "roman": "Phirat",
@@ -921,11 +921,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "phirat",
-        "gloss": "wandering; repetition"
+        "gloss": "wandering"
       },
       {
         "roman": "prabh",
-        "gloss": "Lord; vocative"
+        "gloss": "Lord"
       },
       {
         "roman": "āiā",
@@ -963,11 +963,11 @@ window.SONG_LINES = {
   "l016": {
     "source": "ਪਰਿਆ ਤਉ ਸਰਨਾਇ",
     "roman": "Pariā tau saranāi",
-    "english": "{0:I have fallen }{2:into }{1:your }{2:refuge.}",
+    "english": "{0:and fallen }{2:into the shelter }{1:that is yours.}",
     "words": [
       {
         "roman": "Pariā",
-        "gloss": "have fallen"
+        "gloss": "fallen"
       },
       {
         "roman": "tau",
@@ -975,7 +975,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saranāi",
-        "gloss": "in refuge"
+        "gloss": "shelter"
       }
     ],
     "sourceWords": [
@@ -1003,23 +1003,23 @@ window.SONG_LINES = {
   "l017": {
     "source": "ਨਾਨਕ ਕੀ ਪ੍ਰਭ ਬੇਨਤੀ",
     "roman": "Nānak kī prabh benatī",
-    "english": "{2:Lord, }this is {0,1:Nānak’s }{3:petition:}",
+    "english": "{2:Lord, }{0,1:this is Nānak’s }{3:prayer:}",
     "words": [
       {
         "roman": "Nānak",
-        "gloss": "Guru Arjan’s signature name"
+        "gloss": "the poet’s signature; Gurū Arjan"
       },
       {
         "roman": "kī",
-        "gloss": "of; possessive"
+        "gloss": "of"
       },
       {
         "roman": "prabh",
-        "gloss": "Lord; vocative"
+        "gloss": "Lord"
       },
       {
         "roman": "benatī",
-        "gloss": "petition; prayer"
+        "gloss": "prayer, plea"
       }
     ],
     "sourceWords": [
@@ -1053,7 +1053,7 @@ window.SONG_LINES = {
   "l018": {
     "source": "ਅਪਨੀ ਭਗਤੀ ਲਾਇ",
     "roman": "Apanī bhagatī lāi",
-    "english": "{2:Engage me }in {1:devotion }to {0:you.}",
+    "english": "{2:join me }{1:in devotion }{0:to you.}",
     "words": [
       {
         "roman": "Apanī",
@@ -1065,7 +1065,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāi",
-        "gloss": "attach; engage"
+        "gloss": "join, attach"
       }
     ],
     "sourceWords": [
@@ -1093,7 +1093,7 @@ window.SONG_LINES = {
   "l019": {
     "source": "ਹੇ ਪ੍ਰਾਨ ਨਾਥ ਗੋਬਿੰਦਹ ਕ੍ਰਿਪਾ ਨਿਧਾਨ ਜਗਦ ਗੁਰੋ",
     "roman": "He prān nāth gobindah kripā nidhān jagad guro",
-    "english": "{0:O }{2:Lord }of {1:life, }{3:Gobind, }{5:treasury }of {4:grace, }{7:teacher }of the {6:world.}",
+    "english": "{0:O }{2:Lord }{1:of my life, }{3:Gobind, }{5:treasury }{4:of grace, }{7:Guru }{6:of the world,}",
     "words": [
       {
         "roman": "He",
@@ -1101,7 +1101,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prān",
-        "gloss": "life; vital breath"
+        "gloss": "life, breath"
       },
       {
         "roman": "nāth",
@@ -1109,11 +1109,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "gobindah",
-        "gloss": "finder and sustainer of the earth and its beings; Divine Lord; Govinda, Kṛṣṇa/Viṣṇu"
+        "gloss": "sustainer of the earth; the Lord; Gobind"
       },
       {
         "roman": "kripā",
-        "gloss": "grace; compassion"
+        "gloss": "grace"
       },
       {
         "roman": "nidhān",
@@ -1125,7 +1125,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guro",
-        "gloss": "teacher; Guru"
+        "gloss": "guru"
       }
     ],
     "sourceWords": [
@@ -1183,7 +1183,7 @@ window.SONG_LINES = {
   "l020": {
     "source": "ਹੇ ਸੰਸਾਰ ਤਾਪ ਹਰਣਹ ਕਰੁਣਾ ਮੈ ਸਭ ਦੁਖ ਹਰੋ",
     "roman": "He saṃsār tāp haraṇah karuṇā mai sabh dukh haro",
-    "english": "{0:O }{3:remover }of the {1:world’s }{2:burning distress, }{4,5:compassionate one, }{8:remove }{6:all }{7:sufferings.}",
+    "english": "{0:O you }{3:who take away }{1:the world’s }{2:burning, }{5:full }{4:of compassion, }{8:take away }{6:every }{7:sorrow.}",
     "words": [
       {
         "roman": "He",
@@ -1191,15 +1191,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃsār",
-        "gloss": "world; worldly existence"
+        "gloss": "world"
       },
       {
         "roman": "tāp",
-        "gloss": "burning distress"
+        "gloss": "burning pain"
       },
       {
         "roman": "haraṇah",
-        "gloss": "remover"
+        "gloss": "one who takes away"
       },
       {
         "roman": "karuṇā",
@@ -1207,7 +1207,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mai",
-        "gloss": "full of; the suffix -maya"
+        "gloss": "full of"
       },
       {
         "roman": "sabh",
@@ -1215,11 +1215,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "dukh",
-        "gloss": "sufferings"
+        "gloss": "sorrow"
       },
       {
         "roman": "haro",
-        "gloss": "remove"
+        "gloss": "take away"
       }
     ],
     "sourceWords": [
@@ -1283,7 +1283,7 @@ window.SONG_LINES = {
   "l021": {
     "source": "ਹੇ ਸਰਨਿ ਜੋਗ",
     "roman": "He sarani jog",
-    "english": "{0:O }one {2:worthy }to be our {1:refuge…}",
+    "english": "{0:O you }{2:able }{1:to give us refuge…}",
     "words": [
       {
         "roman": "He",
@@ -1295,7 +1295,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jog",
-        "gloss": "worthy; fit to provide"
+        "gloss": "able, worthy"
       }
     ],
     "sourceWords": [
@@ -1323,7 +1323,7 @@ window.SONG_LINES = {
   "l022": {
     "source": "ਹੇ ਸਰਨਿ ਜੋਗ ਦਿਆਲਹ ਦੀਨਾ ਨਾਥ ਮਇਆ ਕਰੋ",
     "roman": "He sarani jog diālah dīnā nāth maiā karo",
-    "english": "{0:O }one {2:worthy }to be our {1:refuge, }{3:abode of compassion, }{5:Lord }of {4:the lowly, }{7:show }{6:mercy.}",
+    "english": "{0:O you }{2:able }{1:to give us refuge, }{3:merciful one, }{5:Lord }{4:of the poor, }{7:have }{6:mercy,}",
     "words": [
       {
         "roman": "He",
@@ -1335,15 +1335,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "jog",
-        "gloss": "worthy; fit to provide"
+        "gloss": "able, worthy"
       },
       {
         "roman": "diālah",
-        "gloss": "abode of compassion; merciful one"
+        "gloss": "merciful one"
       },
       {
         "roman": "dīnā",
-        "gloss": "the lowly; destitute"
+        "gloss": "the poor and lowly"
       },
       {
         "roman": "nāth",
@@ -1351,11 +1351,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "maiā",
-        "gloss": "compassion; mercy"
+        "gloss": "mercy"
       },
       {
         "roman": "karo",
-        "gloss": "show; do"
+        "gloss": "do"
       }
     ],
     "sourceWords": [
@@ -1413,19 +1413,19 @@ window.SONG_LINES = {
   "l023": {
     "source": "ਮਇਆ ਕਰੋ ਦੀਨਾ ਨਾਥ ਮਇਆ ਕਰੋ",
     "roman": "Maiā karo dīnā nāth maiā karo",
-    "english": "{1:Show }{0:mercy, }{3:Lord }of {2:the lowly; }{5:show }{4:mercy.}",
+    "english": "{1:have }{0:mercy, }{3:Lord }{2:of the poor, }{5:have }{4:mercy,}",
     "words": [
       {
         "roman": "Maiā",
-        "gloss": "compassion; mercy"
+        "gloss": "mercy"
       },
       {
         "roman": "karo",
-        "gloss": "show; do"
+        "gloss": "do"
       },
       {
         "roman": "dīnā",
-        "gloss": "the lowly; destitute"
+        "gloss": "the poor and lowly"
       },
       {
         "roman": "nāth",
@@ -1433,11 +1433,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "maiā",
-        "gloss": "compassion; mercy"
+        "gloss": "mercy"
       },
       {
         "roman": "karo",
-        "gloss": "show; do"
+        "gloss": "do"
       }
     ],
     "sourceWords": [
@@ -1483,11 +1483,11 @@ window.SONG_LINES = {
   "l024": {
     "source": "ਦੀਨਾ ਨਾਥ ਮਇਆ ਕਰੋ",
     "roman": "Dīnā nāth maiā karo",
-    "english": "{1:Lord }of {0:the lowly, }{3:show }{2:mercy.}",
+    "english": "{1:Lord }{0:of the poor, }{3:have }{2:mercy.}",
     "words": [
       {
         "roman": "Dīnā",
-        "gloss": "the lowly; destitute"
+        "gloss": "the poor and lowly"
       },
       {
         "roman": "nāth",
@@ -1495,11 +1495,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "maiā",
-        "gloss": "compassion; mercy"
+        "gloss": "mercy"
       },
       {
         "roman": "karo",
-        "gloss": "show; do"
+        "gloss": "do"
       }
     ],
     "sourceWords": [
@@ -1533,7 +1533,7 @@ window.SONG_LINES = {
   "l025": {
     "source": "ਸਰੀਰ ਸ੍ਵਸਥ ਖੀਣ ਸਮੈ",
     "roman": "Sarīr svasth khīṇ samai",
-    "english": "{3:When }the {0:body }is {1:healthy }or {2:declining…}",
+    "english": "{3:When }{0:the body }{1:is well }{2:and when it fails,}",
     "words": [
       {
         "roman": "Sarīr",
@@ -1541,11 +1541,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "svasth",
-        "gloss": "healthy; sound"
+        "gloss": "well, healthy"
       },
       {
         "roman": "khīṇ",
-        "gloss": "diminished; declining"
+        "gloss": "wasted, failing"
       },
       {
         "roman": "samai",
@@ -1583,27 +1583,27 @@ window.SONG_LINES = {
   "l026": {
     "source": "ਸਿਮਰੰਤਿ ਨਾਨਕ ਰਾਮ ਦਾਮੋਦਰ ਮਾਧਵਹ",
     "roman": "Simaranti Nānak rām dāmodar mādhavah",
-    "english": "May {1:Nānak }{0:remember }{2:Rām, }{3:Dāmodar }and {4:Mādhav.}",
+    "english": "{1:Nānak }{0:remembers }{2:Rām, }{3:Dāmodar, }{4:Mādhav.}",
     "words": [
       {
         "roman": "Simaranti",
-        "gloss": "may remember; contemplate"
+        "gloss": "remembers"
       },
       {
         "roman": "Nānak",
-        "gloss": "Guru Arjan’s signature name"
+        "gloss": "the poet’s signature; Gurū Arjan"
       },
       {
         "roman": "rām",
-        "gloss": "delightful one; Divine Lord praised with Dāmodar and Mādhav; Rāma"
+        "gloss": "source of delight; the Lord; Rām"
       },
       {
         "roman": "dāmodar",
-        "gloss": "cord-bound at the belly by mother Yaśodā; Divine Lord; Kṛṣṇa"
+        "gloss": "bound at the waist by his mother’s cord; the Lord; Dāmodar"
       },
       {
         "roman": "mādhavah",
-        "gloss": "descendant of Madhu; Divine Lord; Mādhava, Kṛṣṇa/Viṣṇu"
+        "gloss": "descendant of Madhu; the Lord; Mādhav"
       }
     ],
     "sourceWords": [
@@ -1643,11 +1643,11 @@ window.SONG_LINES = {
   "l027": {
     "source": "ਆਨੰਦ ਗੁਣ ਨਿਧਾਨ ਗੁਰੂ ਗਰੀਬ ਨਿਵਾਜ",
     "roman": "Ānand guṇ nidhān gurū garīb nivāj",
-    "english": "{3:Guru, }{2:treasury }of {0:bliss }and {1:virtues, }{5:cherisher }of {4:the poor.}",
+    "english": "{3:Guru, }{2:treasury }{0:of joy }{1:and virtue, }{5:you who cherish }{4:the poor.}",
     "words": [
       {
         "roman": "Ānand",
-        "gloss": "bliss; joy"
+        "gloss": "joy"
       },
       {
         "roman": "guṇ",
@@ -1667,7 +1667,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nivāj",
-        "gloss": "cherisher; benefactor"
+        "gloss": "one who cherishes"
       }
     ],
     "sourceWords": [
@@ -1713,15 +1713,15 @@ window.SONG_LINES = {
   "l028": {
     "source": "ਰਾਗ ਰਾਮਕਲੀ",
     "roman": "Rāg rāmakalī",
-    "english": "{0:Melodic mode: }{1:Rāmakalī.}",
+    "english": "{0:In the rāga }{1:Rāmakalī.}",
     "words": [
       {
         "roman": "Rāg",
-        "gloss": "melodic mode; raga"
+        "gloss": "raga, melodic mode"
       },
       {
         "roman": "rāmakalī",
-        "gloss": "Ramkali; name of the melodic mode"
+        "gloss": "the name of this rāga"
       }
     ],
     "sourceWords": [
@@ -1743,11 +1743,11 @@ window.SONG_LINES = {
   "l029": {
     "source": "ਪਾਤਿਸਾਹੀ ਦਸਵੀਂ",
     "roman": "Pātisāhī dasavī̃",
-    "english": "The {1:tenth }{0:Guru’s composition.}",
+    "english": "{1:The tenth }{0:Guru’s own words.}",
     "words": [
       {
         "roman": "Pātisāhī",
-        "gloss": "sovereignty; reign, here the Guru’s succession"
+        "gloss": "reign, a Guru’s place in the succession"
       },
       {
         "roman": "dasavī̃",
@@ -1773,15 +1773,15 @@ window.SONG_LINES = {
   "l030": {
     "source": "ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
     "roman": "Ik-Oaṅkār satigur prasādi",
-    "english": "{0:The divine reality is One; }{2:by the grace }of {1:the True Guru.}",
+    "english": "{0:There is One; }{2:by the grace }{1:of the true Guru.}",
     "words": [
       {
         "roman": "Ik-Oaṅkār",
-        "gloss": "the One divine reality; Ik Oankar"
+        "gloss": "the One divine reality, Oaṅkār"
       },
       {
         "roman": "satigur",
-        "gloss": "the True Guru"
+        "gloss": "the true Guru"
       },
       {
         "roman": "prasādi",
@@ -1813,11 +1813,11 @@ window.SONG_LINES = {
   "l031": {
     "source": "ਰੇ ਮਨ ਐਸੋ ਕਰਿ ਸੰਨਿਆਸਾ",
     "roman": "Re man aiso kari sannyāsā",
-    "english": "{0:O }{1:mind, }{3:practice }{4:renunciation }{2:in this way.}",
+    "english": "{0:O }{1:mind, }{3:practice }{4:renunciation }{2:this way:}",
     "words": [
       {
         "roman": "Re",
-        "gloss": "O; addressing particle"
+        "gloss": "O"
       },
       {
         "roman": "man",
@@ -1829,7 +1829,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kari",
-        "gloss": "practice; undertake"
+        "gloss": "do"
       },
       {
         "roman": "sannyāsā",
@@ -1873,11 +1873,11 @@ window.SONG_LINES = {
   "l032": {
     "source": "ਰੇ ਮਨ ਐਸੋ ਕਰਿ",
     "roman": "Re man aiso kari",
-    "english": "{0:O }{1:mind, }{3:practice }{2:in this way…}",
+    "english": "{0:O }{1:mind, }{3:practice }{2:this way:}",
     "words": [
       {
         "roman": "Re",
-        "gloss": "O; addressing particle"
+        "gloss": "O"
       },
       {
         "roman": "man",
@@ -1889,7 +1889,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kari",
-        "gloss": "practice; undertake"
+        "gloss": "do"
       }
     ],
     "sourceWords": [
@@ -1923,7 +1923,7 @@ window.SONG_LINES = {
   "l033": {
     "source": "ਬਨ ਸੇ ਸਦਨ ਸਬੈ ਕਰਿ ਸਮਝਹੁ",
     "roman": "Ban se sadan sabai kari samajhahu",
-    "english": "{4,5:Regard }{3:all }{2:homes }{1:as }{0:the forest.}",
+    "english": "{4,5:look on }{3:every }{2:home }{1:as }{0:the forest,}",
     "words": [
       {
         "roman": "Ban",
@@ -1931,7 +1931,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "like"
+        "gloss": "as, like"
       },
       {
         "roman": "sadan",
@@ -1939,15 +1939,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "sabai",
-        "gloss": "all"
+        "gloss": "every"
       },
       {
         "roman": "kari",
-        "gloss": "making; regarding as"
+        "gloss": "making"
       },
       {
         "roman": "samajhahu",
-        "gloss": "understand; regard"
+        "gloss": "understand"
       }
     ],
     "sourceWords": [
@@ -1993,7 +1993,7 @@ window.SONG_LINES = {
   "l034": {
     "source": "ਬਨ ਸੇ ਸਦਨ ਸਬੈ ਕਰ ਸਮਝਹੁ",
     "roman": "Ban se sadan sabai kar samajhahu",
-    "english": "{4,5:Regard }{3:all }{2:homes }{1:as }{0:the forest.}",
+    "english": "{4,5:look on }{3:every }{2:home }{1:as }{0:the forest,}",
     "words": [
       {
         "roman": "Ban",
@@ -2001,7 +2001,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "like"
+        "gloss": "as, like"
       },
       {
         "roman": "sadan",
@@ -2009,15 +2009,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "sabai",
-        "gloss": "all"
+        "gloss": "every"
       },
       {
         "roman": "kar",
-        "gloss": "making; regarding as"
+        "gloss": "making"
       },
       {
         "roman": "samajhahu",
-        "gloss": "understand; regard"
+        "gloss": "understand"
       }
     ],
     "sourceWords": [
@@ -2063,15 +2063,15 @@ window.SONG_LINES = {
   "l035": {
     "source": "ਮਨ ਹੀ ਮਾਹਿ ਉਦਾਸਾ",
     "roman": "man hī māhi udāsā",
-    "english": "Be {3:detached }{2:within }{0,1:the mind itself.}",
+    "english": "{3:be detached }{2:within }{0:the mind }{1:itself.}",
     "words": [
       {
         "roman": "man",
-        "gloss": "the mind"
+        "gloss": "mind"
       },
       {
         "roman": "hī",
-        "gloss": "itself; emphatic"
+        "gloss": "itself"
       },
       {
         "roman": "māhi",
@@ -2117,7 +2117,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Re",
-        "gloss": "O; addressing particle"
+        "gloss": "O"
       },
       {
         "roman": "manā",
@@ -2143,7 +2143,7 @@ window.SONG_LINES = {
   "l037": {
     "source": "ਐਸੋ ਕਰਿ",
     "roman": "aiso kari",
-    "english": "{1:Practice }{0:in this way…}",
+    "english": "{1:Practice }{0:this way:}",
     "words": [
       {
         "roman": "aiso",
@@ -2151,7 +2151,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kari",
-        "gloss": "practice; undertake"
+        "gloss": "do"
       }
     ],
     "sourceWords": [
@@ -2173,7 +2173,7 @@ window.SONG_LINES = {
   "l038": {
     "source": "ਐਸੋ ਕਰਿ ਸੰਨਿਆਸਾ",
     "roman": "aiso kari sannyāsā",
-    "english": "{1:Practice }{2:renunciation }{0:in this way.}",
+    "english": "{1:practice }{2:renunciation }{0:this way.}",
     "words": [
       {
         "roman": "aiso",
@@ -2181,7 +2181,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kari",
-        "gloss": "practice; undertake"
+        "gloss": "do"
       },
       {
         "roman": "sannyāsā",
@@ -2213,11 +2213,11 @@ window.SONG_LINES = {
   "l039": {
     "source": "ਜਤ ਕੀ ਜਟਾ ਜੋਗ ਕੋ ਮਜਨੁ",
     "roman": "Jat kī jaṭā jog ko majan",
-    "english": "Let {0,1:chastity be }your {2:matted locks, }{3,4:spiritual discipline }your {5:bath.}",
+    "english": "{0,1:Let self-restraint }{2:be your matted hair, }{3,4:let yoga }{5:be your bath,}",
     "words": [
       {
         "roman": "Jat",
-        "gloss": "chastity; sexual restraint"
+        "gloss": "self-restraint, chastity"
       },
       {
         "roman": "kī",
@@ -2225,11 +2225,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaṭā",
-        "gloss": "matted locks"
+        "gloss": "an ascetic’s matted hair"
       },
       {
         "roman": "jog",
-        "gloss": "spiritual discipline"
+        "gloss": "yoga, union"
       },
       {
         "roman": "ko",
@@ -2237,7 +2237,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "majan",
-        "gloss": "bath"
+        "gloss": "bathing"
       }
     ],
     "sourceWords": [
@@ -2283,11 +2283,11 @@ window.SONG_LINES = {
   "l040": {
     "source": "ਨੇਮ ਕੇ ਨਖੁਨ ਬਢਾਓ",
     "roman": "nem ke nakhun baḍhāo",
-    "english": "{3:Grow }the {2:nails }{1:of }{0:disciplined observance.}",
+    "english": "{3:let the nails you grow }{2,1:be the nails of }{0:daily discipline,}",
     "words": [
       {
         "roman": "nem",
-        "gloss": "disciplined observance"
+        "gloss": "daily discipline"
       },
       {
         "roman": "ke",
@@ -2299,7 +2299,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baḍhāo",
-        "gloss": "grow; lengthen"
+        "gloss": "grow"
       }
     ],
     "sourceWords": [
@@ -2333,7 +2333,7 @@ window.SONG_LINES = {
   "l041": {
     "source": "ਗਿਆਨ ਗੁਰੂ ਆਤਮ ਉਪਦੇਸਹੁ",
     "roman": "Giān gurū ātam upadesahu",
-    "english": "Let {0:knowledge }be your {1:teacher; }{3:instruct }{2:yourself.}",
+    "english": "{0:let knowledge }{1:be your guru; }{3:teach }{2:your own self,}",
     "words": [
       {
         "roman": "Giān",
@@ -2341,15 +2341,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "gurū",
-        "gloss": "teacher; guru"
+        "gloss": "spiritual teacher"
       },
       {
         "roman": "ātam",
-        "gloss": "yourself"
+        "gloss": "self"
       },
       {
         "roman": "upadesahu",
-        "gloss": "instruct"
+        "gloss": "teach"
       }
     ],
     "sourceWords": [
@@ -2383,19 +2383,19 @@ window.SONG_LINES = {
   "l042": {
     "source": "ਨਾਮ ਬਿਭੂਤ ਲਗਾਓ",
     "roman": "nām bibhūt lagāo",
-    "english": "{2:Apply }{0:the divine name }as {1:ash.}",
+    "english": "{2:smear }{0:the Name }{1:on you as ash,}",
     "words": [
       {
         "roman": "nām",
-        "gloss": "the divine name"
+        "gloss": "the divine Name"
       },
       {
         "roman": "bibhūt",
-        "gloss": "ash worn by an ascetic"
+        "gloss": "sacred ash an ascetic wears"
       },
       {
         "roman": "lagāo",
-        "gloss": "apply"
+        "gloss": "put on"
       }
     ],
     "sourceWords": [
@@ -2427,7 +2427,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Re",
-        "gloss": "O; addressing particle"
+        "gloss": "O"
       },
       {
         "roman": "man",
@@ -2453,7 +2453,7 @@ window.SONG_LINES = {
   "l044": {
     "source": "ਅਲਪ ਅਹਾਰ ਸੁਲਪ ਸੀ ਨਿੰਦ੍ਰਾ",
     "roman": "Alap ahār sulap sī nindrā",
-    "english": "{0:Little }{1:food, }{3:just }{2:a little }{4:sleep.}",
+    "english": "{0:A little }{1:food, }{2:a little }{3:touch }{4:of sleep,}",
     "words": [
       {
         "roman": "Alap",
@@ -2465,11 +2465,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "sulap",
-        "gloss": "slight; little"
+        "gloss": "very little"
       },
       {
         "roman": "sī",
-        "gloss": "just; degree particle"
+        "gloss": "of that sort, just"
       },
       {
         "roman": "nindrā",
@@ -2513,11 +2513,11 @@ window.SONG_LINES = {
   "l045": {
     "source": "ਦਯਾ ਛਿਮਾ ਤਨ ਪ੍ਰੀਤਿ",
     "roman": "dayā chimā tan prīti",
-    "english": "{3:Love }{2:for }{0:compassion }and {1:forgiveness.}",
+    "english": "{3:love }{2:for }{0:mercy }{1:and forgiveness;}",
     "words": [
       {
         "roman": "dayā",
-        "gloss": "compassion"
+        "gloss": "mercy"
       },
       {
         "roman": "chimā",
@@ -2525,7 +2525,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tan",
-        "gloss": "with; toward"
+        "gloss": "toward"
       },
       {
         "roman": "prīti",
@@ -2563,11 +2563,11 @@ window.SONG_LINES = {
   "l046": {
     "source": "ਸੀਲ ਸੰਤੋਖ ਸਦਾ ਨਿਰਬਾਹਬੋ",
     "roman": "Sīl santokh sadā nirabāhabo",
-    "english": "{3:Sustain }{0:good conduct }and {1:contentment }{2:always.}",
+    "english": "{2:always }{3:keep to }{0:gentleness }{1:and contentment,}",
     "words": [
       {
         "roman": "Sīl",
-        "gloss": "good conduct; gentleness"
+        "gloss": "good and gentle conduct"
       },
       {
         "roman": "santokh",
@@ -2579,7 +2579,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nirabāhabo",
-        "gloss": "maintain; sustain"
+        "gloss": "carry through, keep up"
       }
     ],
     "sourceWords": [
@@ -2613,7 +2613,7 @@ window.SONG_LINES = {
   "l047": {
     "source": "ਹ੍ਵੈਬੋ ਤ੍ਰਿਗੁਣ ਅਤੀਤ",
     "roman": "hvaibo triguṇ atīt",
-    "english": "{0,2:Go beyond }{1:the three qualities of nature.}",
+    "english": "{0,2:and go beyond }{1:the three qualities of nature.}",
     "words": [
       {
         "roman": "hvaibo",
@@ -2653,7 +2653,7 @@ window.SONG_LINES = {
   "l048": {
     "source": "ਕਾਮ ਕ੍ਰੋਧ ਹੰਕਾਰ ਲੋਭ ਹਠ ਮੋਹ ਨ ਮਨ ਸੋ ਲ੍ਯਾਵੈ",
     "roman": "Kām krodh haṅkār lobh haṭh moh na man so lyāvai",
-    "english": "{6:Do not }{9:bring }{0:lust, }{1:anger, }{2:pride, }{3:greed, }{4:obstinacy }or {5:possessive attachment }{8:to }the {7:mind.}",
+    "english": "{0:Lust, }{1:anger, }{2:pride, }{3:greed, }{4:stubbornness, }{5:delusion: }{6,9:let none of them come }{8:into }{7:the mind.}",
     "words": [
       {
         "roman": "Kām",
@@ -2665,7 +2665,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "haṅkār",
-        "gloss": "pride; egotism"
+        "gloss": "pride, ego"
       },
       {
         "roman": "lobh",
@@ -2673,11 +2673,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "haṭh",
-        "gloss": "obstinacy"
+        "gloss": "stubbornness"
       },
       {
         "roman": "moh",
-        "gloss": "possessive attachment"
+        "gloss": "delusion"
       },
       {
         "roman": "na",
@@ -2689,7 +2689,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "so",
-        "gloss": "to; with"
+        "gloss": "to"
       },
       {
         "roman": "lyāvai",
@@ -2763,7 +2763,7 @@ window.SONG_LINES = {
   "l049": {
     "source": "ਤਬ ਹੀ ਆਤਮ ਤਤ ਕੋ ਦਰਸੈ",
     "roman": "Tab hī ātam tat ko darasai",
-    "english": "{1:Only }{0:then }does one {5:behold }{4:the }{3:true nature }of the {2:self.}",
+    "english": "{0:Then, }{1:only then, }{5:does one see }{2:the Self }{3,4:as it truly is}",
     "words": [
       {
         "roman": "Tab",
@@ -2771,23 +2771,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "only; emphatic"
+        "gloss": "only"
       },
       {
         "roman": "ātam",
-        "gloss": "self"
+        "gloss": "the Self"
       },
       {
         "roman": "tat",
-        "gloss": "essence; true nature"
+        "gloss": "true nature"
       },
       {
         "roman": "ko",
-        "gloss": "direct-object marker"
+        "gloss": "of"
       },
       {
         "roman": "darasai",
-        "gloss": "sees; beholds"
+        "gloss": "sees"
       }
     ],
     "sourceWords": [
@@ -2833,7 +2833,7 @@ window.SONG_LINES = {
   "l050": {
     "source": "ਪਰਮ ਪੁਰਖ ਕਹ ਪਾਵੈ",
     "roman": "param purakh kah pāvai",
-    "english": "And {3:attain }{2:the }{0:Supreme }{1:Being.}",
+    "english": "{2,3:and reach }{0:the Supreme }{1:Being.}",
     "words": [
       {
         "roman": "param",
@@ -2841,15 +2841,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "purakh",
-        "gloss": "being; person"
+        "gloss": "being"
       },
       {
         "roman": "kah",
-        "gloss": "to; object marker"
+        "gloss": "to"
       },
       {
         "roman": "pāvai",
-        "gloss": "attains"
+        "gloss": "reaches"
       }
     ],
     "sourceWords": [
@@ -2883,11 +2883,11 @@ window.SONG_LINES = {
   "l051": {
     "source": "ਰੇ ਮਨ ਐਸੋ",
     "roman": "Re man aiso",
-    "english": "{0:O }{1:mind, }{2:in this way…}",
+    "english": "{0:O }{1:mind, }{2:this way:}",
     "words": [
       {
         "roman": "Re",
-        "gloss": "O; addressing particle"
+        "gloss": "O"
       },
       {
         "roman": "man",
@@ -2923,7 +2923,7 @@ window.SONG_LINES = {
   "l052": {
     "source": "ਸੰਨਿਆਸਾ",
     "roman": "sannyāsā",
-    "english": "{0:Renunciation.}",
+    "english": "{0:renunciation.}",
     "words": [
       {
         "roman": "sannyāsā",
@@ -3337,7 +3337,7 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 55.0,
+    "start": 55,
     "end": 67.4
   },
   {
@@ -3350,14 +3350,14 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 88.1,
-    "end": 96.0
+    "end": 96
   },
   {
-    "start": 96.0,
-    "end": 105.0
+    "start": 96,
+    "end": 105
   },
   {
-    "start": 105.0,
+    "start": 105,
     "end": 115.8
   },
   {
@@ -3370,14 +3370,14 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 144.8,
-    "end": 160.0
+    "end": 160
   },
   {
-    "start": 160.0,
-    "end": 169.0
+    "start": 160,
+    "end": 169
   },
   {
-    "start": 169.0,
+    "start": 169,
     "end": 176.9
   },
   {
@@ -3386,10 +3386,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 189.9,
-    "end": 216.0
+    "end": 216
   },
   {
-    "start": 216.0,
+    "start": 216,
     "end": 231.5
   },
   {
@@ -3418,10 +3418,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 285.7,
-    "end": 293.0
+    "end": 293
   },
   {
-    "start": 293.0,
+    "start": 293,
     "end": 303.3
   },
   {
@@ -3430,10 +3430,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 314.8,
-    "end": 325.0
+    "end": 325
   },
   {
-    "start": 325.0,
+    "start": 325,
     "end": 342.8
   },
   {
@@ -3458,26 +3458,26 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 414.3,
-    "end": 420.0
+    "end": 420
   },
   {
-    "start": 420.0,
+    "start": 420,
     "end": 427.2
   },
   {
     "start": 427.2,
-    "end": 433.0
+    "end": 433
   },
   {
-    "start": 433.0,
+    "start": 433,
     "end": 446.8
   },
   {
     "start": 446.8,
-    "end": 461.0
+    "end": 461
   },
   {
-    "start": 461.0,
+    "start": 461,
     "end": 476.2
   },
   {
@@ -3486,10 +3486,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 482.9,
-    "end": 498.0
+    "end": 498
   },
   {
-    "start": 498.0,
+    "start": 498,
     "end": 505.3
   },
   {
@@ -3646,6 +3646,6 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 912.3,
-    "end": 925.0
+    "end": 925
   }
 ];

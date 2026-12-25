@@ -123,7 +123,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mērā chōṭā sā sansār, Sāī̃ ā jāō ik bār",
-    "english": "{4:Sai, }{5,6:come }{7,8:just once }to {0:my}{1,2: little }{3:world}",
+    "english": "{0:My }{3:world }{1,2:is such a little one; }{4:Sāī, }{5,6:come }{7,8:just once.}",
     "words": [
       {
         "roman": "Mērā",
@@ -133,37 +133,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "chōṭā",
-        "gloss": "small / little",
+        "gloss": "small",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā",
-        "gloss": "humble / modest (diminutive marker)",
+        "gloss": "little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sansār,",
-        "gloss": "world / household / life",
+        "gloss": "world, home and life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāī̃",
-        "gloss": "O revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "come (root)",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāō",
-        "gloss": "go / come (imperative auxiliary)",
+        "gloss": "do come",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -175,7 +175,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bār",
-        "gloss": "time / occasion",
+        "gloss": "time",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -224,41 +224,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāī̃ ā jāō, Bābā ā jāō",
-    "english": "{0:Sai, }{1,2:come, }{3:Baba, }{4,5:come}",
+    "english": "{0:Sāī, }{1,2:come! }{3:Bābā, }{4,5:come!}",
     "words": [
       {
         "roman": "Sāī̃",
-        "gloss": "O revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "come (root)",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāō,",
-        "gloss": "go / come (imperative auxiliary)",
+        "gloss": "do come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bābā",
-        "gloss": "O revered Father; Sāī Bābā",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "come (root)",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāō",
-        "gloss": "go / come (imperative auxiliary)",
+        "gloss": "do come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -301,11 +301,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mērī naiyā pār lagā jāō",
-    "english": "{3,4:Steer }{0:my }{1:boat }{2:across}",
+    "english": "{3,4:Come, bring }{0:my }{1:boat }{2:across.}",
     "words": [
       {
         "roman": "Mērī",
-        "gloss": "my (feminine)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -317,19 +317,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pār",
-        "gloss": "across / to the other shore",
+        "gloss": "across",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagā",
-        "gloss": "steer / bring to shore (stem)",
+        "gloss": "bringing to shore",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāō",
-        "gloss": "go (imperative auxiliary)",
+        "gloss": "do come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -372,35 +372,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rō-rō kar tumhē̃ pukārā hai",
-    "english": "{0,1:Weeping continuously, }{3,4:I have called out }{2:to you}",
+    "english": "{0,1:Weeping, weeping, }{3,4:I have called }{2:to you;}",
     "words": [
       {
         "roman": "Rō-rō",
-        "gloss": "weeping repeatedly / crying continuously",
+        "gloss": "weeping and weeping",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "doing / having done (conjunctive marker)",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumhē̃",
-        "gloss": "you (objective/dative honorific)",
+        "gloss": "to you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pukārā",
-        "gloss": "called out / invoked (perfective)",
+        "gloss": "called",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "has / is (present auxiliary)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -449,11 +449,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mērā tum bin kaun sahārā hai",
-    "english": "{2:Without }{1:you, }{3:who }{5:is }{0:my }{4:support?}",
+    "english": "{2:but }{1:for you, }{3:who }{5:is there }{0:for me }{4:to lean on?}",
     "words": [
       {
         "roman": "Mērā",
-        "gloss": "my / of me",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -471,13 +471,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaun",
-        "gloss": "who / what",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahārā",
-        "gloss": "support / refuge / prop",
+        "gloss": "someone to lean on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -532,17 +532,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mērā Sāī̃ bin kaun sahārā hai",
-    "english": "{1,2:Without Sai, }{3:who }{5:is }{0:my }{4:support?}",
+    "english": "{2:but }{1:for Sāī, }{3:who }{5:is there }{0:for me }{4:to lean on?}",
     "words": [
       {
         "roman": "Mērā",
-        "gloss": "my / of me",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāī̃",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -554,13 +554,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaun",
-        "gloss": "who / what",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahārā",
-        "gloss": "support / refuge / prop",
+        "gloss": "someone to lean on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -633,23 +633,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mērī arz karō svīkār, Sāī̃ ā jāō ik bār",
-    "english": "{2,3:Accept }{0:my }{1:humble plea, }{4:Sai, }{5,6:come }{7,8:once}",
+    "english": "{2,3:Accept }{0:my }{1:plea; }{4:Sāī, }{5,6:come }{7,8:just once.}",
     "words": [
       {
         "roman": "Mērī",
-        "gloss": "my (feminine)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "arz",
-        "gloss": "humble petition / plea",
+        "gloss": "plea",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karō",
-        "gloss": "make / do (imperative)",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -661,19 +661,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāī̃",
-        "gloss": "O revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "come (stem)",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāō",
-        "gloss": "go / come (imperative auxiliary)",
+        "gloss": "do come",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -728,35 +728,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Lākhō̃ kō daraś dikhāyā hai",
-    "english": "{3,4:You have granted }{0,1:hundreds of thousands }{2:the sight of you}",
+    "english": "{0,1:To hundreds of thousands }{3,4:you have shown }{2:yourself;}",
     "words": [
       {
         "roman": "Lākhō̃",
-        "gloss": "hundreds of thousands / lakhs",
+        "gloss": "hundreds of thousands",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kō",
-        "gloss": "to (dative marker)",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "daraś",
-        "gloss": "vision / sight of the sacred form",
+        "gloss": "sight of the holy one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dikhāyā",
-        "gloss": "shown / revealed (causative perfective)",
+        "gloss": "shown",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "has (present auxiliary)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -799,17 +799,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāī̃ mujhkō kyō̃ tarsāyā hai",
-    "english": "{0:Sai, }{2:why }{4:have you kept }{1:me }{3:yearning?}",
+    "english": "{0:Sāī, }{2:why }{3,4:have you kept }{1:me }{3:longing?}",
     "words": [
       {
         "roman": "Sāī̃",
-        "gloss": "O revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mujhkō",
-        "gloss": "to me (objective/dative)",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -821,13 +821,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tarsāyā",
-        "gloss": "kept yearning / caused to languish (causative perfective)",
+        "gloss": "kept longing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "has (present auxiliary)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -870,7 +870,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Yē kaisī tumhārī māyā hai",
-    "english": "{1:What strange }{3:beguiling power }{2:of yours }{4:is }{0:this?}",
+    "english": "{1:What kind }{3:of spell }{4:is }{0:this }{2:of yours?}",
     "words": [
       {
         "roman": "Yē",
@@ -880,19 +880,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaisī",
-        "gloss": "what kind of / what strange (feminine)",
+        "gloss": "what kind of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumhārī",
-        "gloss": "your (feminine)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māyā",
-        "gloss": "beguiling power; divine power that keeps appearances and experience hidden or changed",
+        "gloss": "spell, power to bewilder",
         "concept_key": "maya",
         "preserve_in_english": false
       },
@@ -977,17 +977,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Yahī kahtī hai ā̃suō̃ kī dhār, Bābā ā jāō ik bār",
-    "english": "{5:The stream }{4:of }{3:tears }{1,2:says }{0:only this: }{6:Baba, }{7,8:come }{9,10:once}",
+    "english": "{5:The stream }{4:of }{3:my tears }{1,2:says }{0:only this: }{6:Bābā, }{7,8:come }{9,10:just once.}",
     "words": [
       {
         "roman": "Yahī",
-        "gloss": "this very thing",
+        "gloss": "just this",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahtī",
-        "gloss": "says / speaks (feminine present participle)",
+        "gloss": "says",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -999,37 +999,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "ā̃suō̃",
-        "gloss": "of tears (oblique plural)",
+        "gloss": "tears",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhār,",
-        "gloss": "stream / torrent",
+        "gloss": "stream",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bābā",
-        "gloss": "O revered Father; Sāī Bābā",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "come (stem)",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāō",
-        "gloss": "go / come (imperative auxiliary)",
+        "gloss": "do come",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1084,35 +1084,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mujhkō bichhṛē yug bīt gayē",
-    "english": "{2:Ages }{3,4:have passed }{0:since I }{1:was separated}",
+    "english": "{2:Ages }{3,4:have gone by }{0:since I }{1:was parted from you;}",
     "words": [
       {
         "roman": "Mujhkō",
-        "gloss": "to me / for me",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bichhṛē",
-        "gloss": "having become separated / since separating",
+        "gloss": "parted",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yug",
-        "gloss": "ages / cosmic epochs",
+        "gloss": "ages",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bīt",
-        "gloss": "pass / elapse (stem)",
+        "gloss": "passing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gayē",
-        "gloss": "went / elapsed (vector verb)",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1161,7 +1161,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kyō̃ rūṭh Prabhu mērē mīt gayē",
-    "english": "{0:Why }{1,5:have you turned away displeased, }{2:Lord, }{3:my }{4:friend?}",
+    "english": "{0:why }{1,5:have you fallen out with me, }{2:Lord, }{3:my }{4:friend?}",
     "words": [
       {
         "roman": "Kyō̃",
@@ -1171,31 +1171,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "rūṭh",
-        "gloss": "having sulked / having become estranged (stem)",
+        "gloss": "falling out, hurt, with someone dear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Prabhu",
-        "gloss": "O Lord",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mērē",
-        "gloss": "my (masculine honorific)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mīt",
-        "gloss": "friend / companion",
+        "gloss": "friend",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gayē",
-        "gloss": "went / became (auxiliary)",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1244,7 +1244,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maĩ hār gayā tum jīt gayē",
-    "english": "{0:I }{1,2:have lost, }{3:you }{4,5:have won}",
+    "english": "{0:I }{1,2:have lost, }{3:you }{4,5:have won;}",
     "words": [
       {
         "roman": "Maĩ",
@@ -1254,13 +1254,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hār",
-        "gloss": "lose / be defeated (stem)",
+        "gloss": "losing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gayā",
-        "gloss": "went / became (vector verb)",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1272,13 +1272,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīt",
-        "gloss": "win / triumph (stem)",
+        "gloss": "winning",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gayē",
-        "gloss": "went / became (vector verb)",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1345,7 +1345,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ab darśan dō sākār, Bābā ā jāō ik bār",
-    "english": "{0:Now }{2:let me have }{1:sight of you }{3:in bodily form; }{4:Baba, }{5,6:come }{7,8:just once}",
+    "english": "{0:now }{2:let me }{1:see you }{3:in the flesh; }{4:Bābā, }{5,6:come }{7,8:just once.}",
     "words": [
       {
         "roman": "Ab",
@@ -1355,37 +1355,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "darśan",
-        "gloss": "sight / vision / audience",
+        "gloss": "sight of the holy one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dō",
-        "gloss": "give / grant (imperative)",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sākār,",
-        "gloss": "with tangible form / embodied",
+        "gloss": "in visible form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bābā",
-        "gloss": "O revered Father; Sāī Bābā",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "come (stem)",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāō",
-        "gloss": "go / come (imperative auxiliary)",
+        "gloss": "do come",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1440,35 +1440,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sadguru Sāīnāth Mahārāj kī jai",
-    "english": "{4:Victory }{3:to }{0:Sadguru }{1:Sainath }{2:Maharaj!}",
+    "english": "{4:Victory }{3:to }{0:the true guru, }{1:Sāīnāth }{2:Mahārāj!}",
     "words": [
       {
         "roman": "Sadguru",
-        "gloss": "true spiritual master",
+        "gloss": "the true guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāīnāth",
-        "gloss": "Lord and spiritual master; Sāī Bābā",
+        "gloss": "Sāī the Lord; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Mahārāj",
-        "gloss": "supreme king / sovereign lord",
+        "gloss": "great king",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory / triumph / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }

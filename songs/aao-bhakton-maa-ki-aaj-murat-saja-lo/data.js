@@ -150,23 +150,23 @@ window.SONG_LINES = {
   "l004": {
     "source": "आओ भक्तो माँ की आज मूरत सजा लो",
     "roman": "āo bhakto māṃ kī āj mūrat sajā lo",
-    "english": "{0:Come}, {1:devotees}, {6,7:adorn} {2,3:the Mother’s} {5:image} {4:today}.",
+    "english": "{0:Come, }{1:devotees, }{4:today }{6,7:adorn }{2,3:the Mother’s }{5:image;}",
     "words": [
       {
         "roman": "āo",
-        "gloss": "come; plural invitation"
+        "gloss": "come"
       },
       {
         "roman": "bhakto",
-        "gloss": "devotees; those being addressed"
+        "gloss": "devotees"
       },
       {
         "roman": "māṃ",
-        "gloss": "Mother; Goddess"
+        "gloss": "Mother; the Goddess"
       },
       {
         "roman": "kī",
-        "gloss": "of; linking the image to the Mother"
+        "gloss": "of"
       },
       {
         "roman": "āj",
@@ -174,15 +174,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūrat",
-        "gloss": "image; the visible devotional image of the goddess"
+        "gloss": "image"
       },
       {
         "roman": "sajā",
-        "gloss": "adorn; decorate"
+        "gloss": "adorn"
       },
       {
         "roman": "lo",
-        "gloss": "complete the adorning for yourselves; imperative auxiliary"
+        "gloss": "do it, for your own good"
       }
     ],
     "sourceWords": [
@@ -240,23 +240,23 @@ window.SONG_LINES = {
   "l005": {
     "source": "हो बिगड़ी बना लो आज बिगड़ी बना लो",
     "roman": "ho bigṛī banā lo āj bigṛī banā lo",
-    "english": "{0:Oh}, {2,3:put} {1:your troubled affairs} {2,3:right}; {6,7:put} {5:your troubled affairs} {6,7:right} {4:today}.",
+    "english": "{0:oh, }{2,3:set right }{1:what has gone wrong, }{4:today }{6,7:set right }{5:what has gone wrong.}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "Oh; an emphatic sung exclamation"
+        "gloss": "oh"
       },
       {
         "roman": "bigṛī",
-        "gloss": "troubled affairs; what has gone wrong"
+        "gloss": "what has gone wrong"
       },
       {
         "roman": "banā",
-        "gloss": "put right; remedy"
+        "gloss": "set right"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the action"
+        "gloss": "do it, for your own good"
       },
       {
         "roman": "āj",
@@ -264,15 +264,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "bigṛī",
-        "gloss": "troubled affairs; what has gone wrong"
+        "gloss": "what has gone wrong"
       },
       {
         "roman": "banā",
-        "gloss": "put right; remedy"
+        "gloss": "set right"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the action"
+        "gloss": "do it, for your own good"
       }
     ],
     "sourceWords": [
@@ -330,19 +330,19 @@ window.SONG_LINES = {
   "l006": {
     "source": "बिगड़ी बना लो आज बिगड़ी बना लो",
     "roman": "bigṛī banā lo āj bigṛī banā lo",
-    "english": "{1,2:Put} {0:your troubled affairs} {1,2:right}; {5,6:put} {4:your troubled affairs} {5,6:right} {3:today}.",
+    "english": "{1,2:Set right }{0:what has gone wrong, }{3:today }{5,6:set right }{4:what has gone wrong.}",
     "words": [
       {
         "roman": "bigṛī",
-        "gloss": "troubled affairs; what has gone wrong"
+        "gloss": "what has gone wrong"
       },
       {
         "roman": "banā",
-        "gloss": "put right; remedy"
+        "gloss": "set right"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the action"
+        "gloss": "do it, for your own good"
       },
       {
         "roman": "āj",
@@ -350,15 +350,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "bigṛī",
-        "gloss": "troubled affairs; what has gone wrong"
+        "gloss": "what has gone wrong"
       },
       {
         "roman": "banā",
-        "gloss": "put right; remedy"
+        "gloss": "set right"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the action"
+        "gloss": "do it, for your own good"
       }
     ],
     "sourceWords": [
@@ -410,23 +410,23 @@ window.SONG_LINES = {
   "l007": {
     "source": "हाँ बिगड़ी बना लो आज बिगड़ी बना लो",
     "roman": "hāṃ bigṛī banā lo āj bigṛī banā lo",
-    "english": "{0:Yes}, {2,3:put} {1:your troubled affairs} {2,3:right}; {6,7:put} {5:your troubled affairs} {6,7:right} {4:today}.",
+    "english": "{0:Yes, }{2,3:set right }{1:what has gone wrong, }{4:today }{6,7:set right }{5:what has gone wrong.}",
     "words": [
       {
         "roman": "hāṃ",
-        "gloss": "yes; an emphatic affirmation"
+        "gloss": "yes"
       },
       {
         "roman": "bigṛī",
-        "gloss": "troubled affairs; what has gone wrong"
+        "gloss": "what has gone wrong"
       },
       {
         "roman": "banā",
-        "gloss": "put right; remedy"
+        "gloss": "set right"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the action"
+        "gloss": "do it, for your own good"
       },
       {
         "roman": "āj",
@@ -434,15 +434,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "bigṛī",
-        "gloss": "troubled affairs; what has gone wrong"
+        "gloss": "what has gone wrong"
       },
       {
         "roman": "banā",
-        "gloss": "put right; remedy"
+        "gloss": "set right"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the action"
+        "gloss": "do it, for your own good"
       }
     ],
     "sourceWords": [
@@ -500,31 +500,31 @@ window.SONG_LINES = {
   "l008": {
     "source": "हो जय जय बिगड़ी बना लो आज बिगड़ी बना लो",
     "roman": "ho jai jai bigṛī banā lo āj bigṛī banā lo",
-    "english": "{0:Oh}, {1:Hail}, {2:Hail}, {4,5:put} {3:your troubled affairs} {4,5:right}; {8,9:put} {7:your troubled affairs} {8,9:right} {6:today}.",
+    "english": "{0:Oh, }{1:hail, }{2:hail! }{4,5:Set right }{3:what has gone wrong, }{6:today }{8,9:set right }{7:what has gone wrong.}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "Oh; an emphatic sung exclamation"
+        "gloss": "oh"
       },
       {
         "roman": "jai",
-        "gloss": "hail; a cry of praise"
+        "gloss": "hail"
       },
       {
         "roman": "jai",
-        "gloss": "hail; a cry of praise"
+        "gloss": "hail"
       },
       {
         "roman": "bigṛī",
-        "gloss": "troubled affairs; what has gone wrong"
+        "gloss": "what has gone wrong"
       },
       {
         "roman": "banā",
-        "gloss": "put right; remedy"
+        "gloss": "set right"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the action"
+        "gloss": "do it, for your own good"
       },
       {
         "roman": "āj",
@@ -532,15 +532,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "bigṛī",
-        "gloss": "troubled affairs; what has gone wrong"
+        "gloss": "what has gone wrong"
       },
       {
         "roman": "banā",
-        "gloss": "put right; remedy"
+        "gloss": "set right"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the action"
+        "gloss": "do it, for your own good"
       }
     ],
     "sourceWords": [
@@ -610,15 +610,15 @@ window.SONG_LINES = {
   "l009": {
     "source": "ताली सभी हाथ खोल कर के तालियां",
     "roman": "tālī sabhī hāth khol kar ke tāliyāṃ",
-    "english": "{0:Clap}! {1:Everyone}, {3,4,5:open} {2:your hands}—{6:clap}!",
+    "english": "{0:Clap! }{1:Everyone, }{2:hands }{3,4,5:open, }{6:and clap!}",
     "words": [
       {
         "roman": "tālī",
-        "gloss": "a clap; an elliptical exhortation to clap"
+        "gloss": "a clap"
       },
       {
         "roman": "sabhī",
-        "gloss": "everyone; the audience addressed"
+        "gloss": "everyone"
       },
       {
         "roman": "hāth",
@@ -626,19 +626,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "khol",
-        "gloss": "open; spread"
+        "gloss": "opening"
       },
       {
         "roman": "kar",
-        "gloss": "having; joins opening to the following action"
+        "gloss": "having done"
       },
       {
         "roman": "ke",
-        "gloss": "having; reinforces the preceding conjunctive participle"
+        "gloss": "having done"
       },
       {
         "roman": "tāliyāṃ",
-        "gloss": "claps; repeated exhortation to applaud"
+        "gloss": "claps"
       }
     ],
     "sourceWords": [
@@ -690,11 +690,11 @@ window.SONG_LINES = {
   "l010": {
     "source": "तालियों की आवाज़ माँ के दरबार तक पहुंचे।",
     "roman": "tāliyoṃ kī āvāz māṃ ke darbār tak pahuṃce",
-    "english": "{7:May} {2:the sound} {1:of }{0:clapping} {7:reach} {6:all the way to} {3,4:the Mother’s} {5:court}.",
+    "english": "{7:Let }{2:the sound }{1:of }{0:your clapping }{7:reach }{6:all the way to }{3,4:the Mother’s }{5:court.}",
     "words": [
       {
         "roman": "tāliyoṃ",
-        "gloss": "clapping; applause"
+        "gloss": "claps"
       },
       {
         "roman": "kī",
@@ -706,7 +706,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṃ",
-        "gloss": "Mother; Goddess"
+        "gloss": "Mother; the Goddess"
       },
       {
         "roman": "ke",
@@ -714,11 +714,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "darbār",
-        "gloss": "court; the Mother’s devotional assembly"
+        "gloss": "court"
       },
       {
         "roman": "tak",
-        "gloss": "as far as; all the way to"
+        "gloss": "as far as"
       },
       {
         "roman": "pahuṃce",
@@ -780,7 +780,7 @@ window.SONG_LINES = {
   "l011": {
     "source": "एक बार सभी भक्त जन अपने अपने हाथ ऊपर उठा कर के सभी माँ के चरणों में अपनी अपनी हाज़री दीजिये।",
     "roman": "ek bār sabhī bhakt jan apne apne hāth ūpar uṭhā kar ke sabhī māṃ ke caraṇoṃ meṃ apnī apnī hāzrī dījiye",
-    "english": "{2:All }{3,4:you devotees}, {9,10,11:raise }{5,6:your }{7:hands }{8:up }{0,1:once}, {12:and all of you}, {19,20:please present }{17,18:yourselves }{16:at }{13,14:the Mother’s }{15:feet}.",
+    "english": "{0,1:Just once, }{2:all }{3,4:you devotees, }{9,10,11:raise }{5,6:your }{7:hands }{8:high, }{12:and all of you, }{19,20:present }{17,18:yourselves }{16:at }{13,14:the Mother’s }{15:feet.}",
     "words": [
       {
         "roman": "ek",
@@ -788,7 +788,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bār",
-        "gloss": "time; one occasion"
+        "gloss": "time"
       },
       {
         "roman": "sabhī",
@@ -800,7 +800,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jan",
-        "gloss": "people; completes the expression devotee folk"
+        "gloss": "people"
       },
       {
         "roman": "apne",
@@ -808,7 +808,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "apne",
-        "gloss": "each your own; distributive repetition"
+        "gloss": "each your own"
       },
       {
         "roman": "hāth",
@@ -824,11 +824,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kar",
-        "gloss": "having; joins raising to the ensuing request"
+        "gloss": "having done"
       },
       {
         "roman": "ke",
-        "gloss": "having; reinforces the conjunctive participle"
+        "gloss": "having done"
       },
       {
         "roman": "sabhī",
@@ -836,7 +836,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṃ",
-        "gloss": "Mother; Goddess"
+        "gloss": "Mother; the Goddess"
       },
       {
         "roman": "ke",
@@ -856,15 +856,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "apnī",
-        "gloss": "each your own; distributive repetition"
+        "gloss": "each your own"
       },
       {
         "roman": "hāzrī",
-        "gloss": "presence; attendance presented devotionally"
+        "gloss": "presence"
       },
       {
         "roman": "dījiye",
-        "gloss": "please present; respectful imperative"
+        "gloss": "please give"
       }
     ],
     "sourceWords": [
@@ -1000,7 +1000,7 @@ window.SONG_LINES = {
   "l012": {
     "source": "आज शुभ अवसर माँ भगवती आप भक्तो की हाज़री स्वीकार करें।",
     "roman": "āj śubh avsar māṃ bhagvatī āp bhakto kī hāzrī svīkār kareṃ",
-    "english": "{0:Today}, {1,2:on this auspicious occasion}, {10:may }{3,4:the blessed Mother Goddess} {9:accept} {5:your }{7,8:presence here}, {6:devotees}.",
+    "english": "{0:Today, }{1:on this holy }{2:occasion, }{10:may }{3:Mother }{4:Bhagavatī }{9:accept }{5,7:your }{8:presence, }{6:devotees.}",
     "words": [
       {
         "roman": "āj",
@@ -1012,19 +1012,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "avsar",
-        "gloss": "occasion; on this occasion"
+        "gloss": "occasion"
       },
       {
         "roman": "māṃ",
-        "gloss": "Mother; Goddess"
+        "gloss": "Mother; the Goddess"
       },
       {
         "roman": "bhagvatī",
-        "gloss": "blessed one; Goddess"
+        "gloss": "blessed one; the Mother; the Goddess"
       },
       {
         "roman": "āp",
-        "gloss": "you; respectfully addressing the devotees"
+        "gloss": "you"
       },
       {
         "roman": "bhakto",
@@ -1036,15 +1036,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāzrī",
-        "gloss": "attendance; devotional presence"
+        "gloss": "presence"
       },
       {
         "roman": "svīkār",
-        "gloss": "acceptance; together with करें, accept"
+        "gloss": "acceptance"
       },
       {
         "roman": "kareṃ",
-        "gloss": "may perform; subjunctive forming the blessing"
+        "gloss": "may she do"
       }
     ],
     "sourceWords": [
@@ -1120,7 +1120,7 @@ window.SONG_LINES = {
   "l013": {
     "source": "आपकी झोलियां भरे आपकी मुरादें पूरी करे।",
     "roman": "āpkī jholiyāṃ bhare āpkī murādeṃ pūrī kare",
-    "english": "{2:May she fill} {0:your} {1:outstretched cloth folds} and {5,6:fulfil} {3:your} {4:wishes}.",
+    "english": "{2:May she fill }{0:your }{1:outstretched laps }{5,6:and grant }{3:all your }{4:wishes.}",
     "words": [
       {
         "roman": "āpkī",
@@ -1128,11 +1128,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jholiyāṃ",
-        "gloss": "cloth bags; laps or cloth folds held out to receive gifts"
+        "gloss": "laps of cloth held out for a gift"
       },
       {
         "roman": "bhare",
-        "gloss": "may fill; the Mother remains the subject"
+        "gloss": "may she fill"
       },
       {
         "roman": "āpkī",
@@ -1140,15 +1140,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "murādeṃ",
-        "gloss": "wishes; desires"
+        "gloss": "wishes"
       },
       {
         "roman": "pūrī",
-        "gloss": "complete; fulfilled"
+        "gloss": "fulfilled"
       },
       {
         "roman": "kare",
-        "gloss": "may make; together with पूरी, fulfil"
+        "gloss": "may she make"
       }
     ],
     "sourceWords": [
@@ -1200,7 +1200,7 @@ window.SONG_LINES = {
   "l014": {
     "source": "आपका जीवन खुशियों से भर दे।",
     "roman": "āpkā jīvan khuśiyoṃ se bhar de",
-    "english": "{4,5:May she fill} {0:your} {1:life} {3:with} {2:joy}.",
+    "english": "{4,5:May she fill }{0:your }{1:life }{3:with }{2:joy.}",
     "words": [
       {
         "roman": "āpkā",
@@ -1212,7 +1212,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khuśiyoṃ",
-        "gloss": "joys; happiness"
+        "gloss": "joys"
       },
       {
         "roman": "se",
@@ -1224,7 +1224,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "may complete; together with भर, fill completely"
+        "gloss": "may she give"
       }
     ],
     "sourceWords": [
@@ -1270,19 +1270,19 @@ window.SONG_LINES = {
   "l015": {
     "source": "जयकारा शेरावाली का",
     "roman": "jaikārā śerāvālī kā",
-    "english": "{0:A victory cry} {1,2:for the lion-riding Goddess}!",
+    "english": "{0:A victory cry }{2:for }{1:the One who rides the lion!}",
     "words": [
       {
         "roman": "jaikārā",
-        "gloss": "a victory cry; an acclamation"
+        "gloss": "a victory cry"
       },
       {
         "roman": "śerāvālī",
-        "gloss": "lion-rider; Mother Goddess"
+        "gloss": "she of the lion; the Mother; Durgā"
       },
       {
         "roman": "kā",
-        "gloss": "of; whose victory is acclaimed"
+        "gloss": "of"
       }
     ],
     "sourceWords": [
@@ -1310,11 +1310,11 @@ window.SONG_LINES = {
   "l016": {
     "source": "हो सपनों की माया का संसार झूठा",
     "roman": "ho sapnoṃ kī māyā kā saṃsār jhūṭhā",
-    "english": "{0:Oh}, {5:the} {3,4:illusory} {5:world} {2:of }{1:dreams} {6:is false}.",
+    "english": "{0:Oh, }{5:this world, }{1,2:a dream’s }{3,4:illusion, }{6:is false;}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "Oh; an emphatic sung exclamation"
+        "gloss": "oh"
       },
       {
         "roman": "sapnoṃ",
@@ -1322,23 +1322,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of; linking dreams with their illusory appearance"
+        "gloss": "of"
       },
       {
         "roman": "māyā",
-        "gloss": "illusion; deceptive appearance, here belonging to dreams"
+        "gloss": "illusion"
       },
       {
         "roman": "kā",
-        "gloss": "of; linking this illusion to the world"
+        "gloss": "of"
       },
       {
         "roman": "saṃsār",
-        "gloss": "world; worldly existence"
+        "gloss": "world"
       },
       {
         "roman": "jhūṭhā",
-        "gloss": "false; not reliable as it appears"
+        "gloss": "false"
       }
     ],
     "sourceWords": [
@@ -1390,7 +1390,7 @@ window.SONG_LINES = {
   "l017": {
     "source": "सपनों की माया का संसार झूठा",
     "roman": "sapnoṃ kī māyā kā saṃsār jhūṭhā",
-    "english": "{4:The} {2,3:illusory} {4:world} {1:of }{0:dreams} {5:is false}.",
+    "english": "{4:this world, }{0,1:a dream’s }{2,3:illusion, }{5:is false;}",
     "words": [
       {
         "roman": "sapnoṃ",
@@ -1398,23 +1398,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of; linking dreams with their illusory appearance"
+        "gloss": "of"
       },
       {
         "roman": "māyā",
-        "gloss": "illusion; deceptive appearance, here belonging to dreams"
+        "gloss": "illusion"
       },
       {
         "roman": "kā",
-        "gloss": "of; linking this illusion to the world"
+        "gloss": "of"
       },
       {
         "roman": "saṃsār",
-        "gloss": "world; worldly existence"
+        "gloss": "world"
       },
       {
         "roman": "jhūṭhā",
-        "gloss": "false; not reliable as it appears"
+        "gloss": "false"
       }
     ],
     "sourceWords": [
@@ -1460,15 +1460,15 @@ window.SONG_LINES = {
   "l018": {
     "source": "माँ का है बच्चों से रिश्ता अनूठा",
     "roman": "māṃ kā hai baccoṃ se riśtā anūṭhā",
-    "english": "{0:The }{1:Mother’s} {5:bond} {4:with} {3:children} {2:is} {6:unique}.",
+    "english": "{0,1:the Mother’s }{5:bond }{4:with }{3:her children }{2:is }{6:like no other.}",
     "words": [
       {
         "roman": "māṃ",
-        "gloss": "Mother; Goddess"
+        "gloss": "Mother; the Goddess"
       },
       {
         "roman": "kā",
-        "gloss": "of; marks the Mother’s relationship"
+        "gloss": "of"
       },
       {
         "roman": "hai",
@@ -1480,15 +1480,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "with; the other participants in the relationship"
+        "gloss": "with"
       },
       {
         "roman": "riśtā",
-        "gloss": "bond; relationship"
+        "gloss": "bond"
       },
       {
         "roman": "anūṭhā",
-        "gloss": "unique; unlike any other"
+        "gloss": "like no other"
       }
     ],
     "sourceWords": [
@@ -1540,23 +1540,23 @@ window.SONG_LINES = {
   "l019": {
     "source": "मैया से आकर के आशीष पा लो",
     "roman": "maiyā se ākar ke āśīṣ pā lo",
-    "english": "{2,3:Come and} {5,6:receive} {4:a blessing} {1:from} {0:the dear Mother}.",
+    "english": "{2,3:Come and }{5,6:take }{4:a blessing }{1:from }{0:the dear Mother.}",
     "words": [
       {
         "roman": "maiyā",
-        "gloss": "dear Mother; Goddess"
+        "gloss": "dear Mother; the Goddess"
       },
       {
         "roman": "se",
-        "gloss": "from; the giver of the blessing"
+        "gloss": "from"
       },
       {
         "roman": "ākar",
-        "gloss": "having come; come and"
+        "gloss": "coming"
       },
       {
         "roman": "ke",
-        "gloss": "after; reinforces the preceding completed action"
+        "gloss": "having done"
       },
       {
         "roman": "āśīṣ",
@@ -1564,11 +1564,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "pā",
-        "gloss": "receive; obtain"
+        "gloss": "receive"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the receiving"
+        "gloss": "do it, for your own good"
       }
     ],
     "sourceWords": [
@@ -1620,15 +1620,15 @@ window.SONG_LINES = {
   "l020": {
     "source": "जय हो",
     "roman": "jai ho",
-    "english": "{1:May there be} {0:victory}!",
+    "english": "{0,1:Victory!}",
     "words": [
       {
         "roman": "jai",
-        "gloss": "victory; a devotional acclamation"
+        "gloss": "victory"
       },
       {
         "roman": "ho",
-        "gloss": "may there be; an optative blessing"
+        "gloss": "may there be"
       }
     ],
     "sourceWords": [
@@ -1650,27 +1650,27 @@ window.SONG_LINES = {
   "l021": {
     "source": "जय जय बिगड़ी बना लो आज बिगड़ी बना लो",
     "roman": "jai jai bigṛī banā lo āj bigṛī banā lo",
-    "english": "{0:Hail}, {1:Hail}, {3,4:put} {2:your troubled affairs} {3,4:right}; {7,8:put} {6:your troubled affairs} {7,8:right} {5:today}.",
+    "english": "{0:Hail, }{1:hail! }{3,4:Set right }{2:what has gone wrong, }{5:today }{7,8:set right }{6:what has gone wrong.}",
     "words": [
       {
         "roman": "jai",
-        "gloss": "hail; a cry of praise"
+        "gloss": "hail"
       },
       {
         "roman": "jai",
-        "gloss": "hail; a cry of praise"
+        "gloss": "hail"
       },
       {
         "roman": "bigṛī",
-        "gloss": "troubled affairs; what has gone wrong"
+        "gloss": "what has gone wrong"
       },
       {
         "roman": "banā",
-        "gloss": "put right; remedy"
+        "gloss": "set right"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the action"
+        "gloss": "do it, for your own good"
       },
       {
         "roman": "āj",
@@ -1678,15 +1678,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "bigṛī",
-        "gloss": "troubled affairs; what has gone wrong"
+        "gloss": "what has gone wrong"
       },
       {
         "roman": "banā",
-        "gloss": "put right; remedy"
+        "gloss": "set right"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the action"
+        "gloss": "do it, for your own good"
       }
     ],
     "sourceWords": [
@@ -1750,35 +1750,35 @@ window.SONG_LINES = {
   "l022": {
     "source": "हो लाखों की मैया ने बिगड़ी बनाई",
     "roman": "ho lākhoṃ kī maiyā ne bigṛī banāī",
-    "english": "{0:Oh}, {3,4:the dear Mother} {6:has put} {5:the troubled affairs} {1,2:of hundreds of thousands} {6:right}.",
+    "english": "{0:Oh, }{1,2:for hundreds of thousands }{3,4:the dear Mother }{6:has set right }{5:what went wrong;}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "Oh; an emphatic sung exclamation"
+        "gloss": "oh"
       },
       {
         "roman": "lākhoṃ",
-        "gloss": "hundreds of thousands of people"
+        "gloss": "hundreds of thousands"
       },
       {
         "roman": "kī",
-        "gloss": "of; whose troubled affairs are remedied"
+        "gloss": "of"
       },
       {
         "roman": "maiyā",
-        "gloss": "dear Mother; Goddess"
+        "gloss": "dear Mother; the Goddess"
       },
       {
         "roman": "ne",
-        "gloss": "marks the Mother as the agent of the completed action"
+        "gloss": "marks who acts"
       },
       {
         "roman": "bigṛī",
-        "gloss": "troubled affairs; circumstances that have gone wrong"
+        "gloss": "what had gone wrong"
       },
       {
         "roman": "banāī",
-        "gloss": "has put right; has remedied"
+        "gloss": "set right"
       }
     ],
     "sourceWords": [
@@ -1830,31 +1830,31 @@ window.SONG_LINES = {
   "l023": {
     "source": "लाखों की मैया ने बिगड़ी बनाई",
     "roman": "lākhoṃ kī maiyā ne bigṛī banāī",
-    "english": "{2,3:The dear Mother} {5:has put} {4:the troubled affairs} {0,1:of hundreds of thousands} {5:right}.",
+    "english": "{0,1:for hundreds of thousands }{2,3:the dear Mother }{5:has set right }{4:what went wrong;}",
     "words": [
       {
         "roman": "lākhoṃ",
-        "gloss": "hundreds of thousands of people"
+        "gloss": "hundreds of thousands"
       },
       {
         "roman": "kī",
-        "gloss": "of; whose troubled affairs are remedied"
+        "gloss": "of"
       },
       {
         "roman": "maiyā",
-        "gloss": "dear Mother; Goddess"
+        "gloss": "dear Mother; the Goddess"
       },
       {
         "roman": "ne",
-        "gloss": "marks the Mother as the agent of the completed action"
+        "gloss": "marks who acts"
       },
       {
         "roman": "bigṛī",
-        "gloss": "troubled affairs; circumstances that have gone wrong"
+        "gloss": "what had gone wrong"
       },
       {
         "roman": "banāī",
-        "gloss": "has put right; has remedied"
+        "gloss": "set right"
       }
     ],
     "sourceWords": [
@@ -1900,23 +1900,23 @@ window.SONG_LINES = {
   "l024": {
     "source": "हो लाखों की कश्ती किनारे लगाई",
     "roman": "ho lākhoṃ kī kaśtī kināre lagāī",
-    "english": "{0:Oh}, {5:She has brought} {3:the boats} {1,2:of hundreds of thousands} {4:to shore}.",
+    "english": "{0:oh, }{1,2:for hundreds of thousands }{5:she has brought }{3:the boat }{4:to shore;}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "Oh; an emphatic sung exclamation"
+        "gloss": "oh"
       },
       {
         "roman": "lākhoṃ",
-        "gloss": "hundreds of thousands of people"
+        "gloss": "hundreds of thousands"
       },
       {
         "roman": "kī",
-        "gloss": "of; whose boats are brought to shore"
+        "gloss": "of"
       },
       {
         "roman": "kaśtī",
-        "gloss": "boat; collectively the boats of those people"
+        "gloss": "boat"
       },
       {
         "roman": "kināre",
@@ -1924,7 +1924,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagāī",
-        "gloss": "has brought; the Mother is the continuing subject"
+        "gloss": "brought"
       }
     ],
     "sourceWords": [
@@ -1970,19 +1970,19 @@ window.SONG_LINES = {
   "l025": {
     "source": "लाखों की कश्ती किनारे लगाई",
     "roman": "lākhoṃ kī kaśtī kināre lagāī",
-    "english": "{4:She has brought} {2:the boats} {0,1:of hundreds of thousands} {3:to shore}.",
+    "english": "{0,1:for hundreds of thousands }{4:she has brought }{2:the boat }{3:to shore.}",
     "words": [
       {
         "roman": "lākhoṃ",
-        "gloss": "hundreds of thousands of people"
+        "gloss": "hundreds of thousands"
       },
       {
         "roman": "kī",
-        "gloss": "of; whose boats are brought to shore"
+        "gloss": "of"
       },
       {
         "roman": "kaśtī",
-        "gloss": "boat; collectively the boats of those people"
+        "gloss": "boat"
       },
       {
         "roman": "kināre",
@@ -1990,7 +1990,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagāī",
-        "gloss": "has brought; the Mother is the continuing subject"
+        "gloss": "brought"
       }
     ],
     "sourceWords": [
@@ -2030,43 +2030,43 @@ window.SONG_LINES = {
   "l026": {
     "source": "हो चरणों में मैया के सर को झुका लो",
     "roman": "ho caraṇoṃ meṃ maiyā ke sar ko jhukā lo",
-    "english": "{0:Oh}, {7,8:Bow} {5,6:your head} {2:at} {3,4:the dear Mother’s} {1:feet}.",
+    "english": "{0:Oh, }{7,8:bow }{5,6:your head }{2:at }{3,4:the dear Mother’s }{1:feet;}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "Oh; an emphatic sung exclamation"
+        "gloss": "oh"
       },
       {
         "roman": "caraṇoṃ",
-        "gloss": "feet; the goddess’s revered feet"
+        "gloss": "feet"
       },
       {
         "roman": "meṃ",
-        "gloss": "at; the place of bowing"
+        "gloss": "at"
       },
       {
         "roman": "maiyā",
-        "gloss": "dear Mother; Goddess"
+        "gloss": "dear Mother; the Goddess"
       },
       {
         "roman": "ke",
-        "gloss": "of; linking the feet to the Mother"
+        "gloss": "of"
       },
       {
         "roman": "sar",
-        "gloss": "head; the addressed devotee’s head"
+        "gloss": "head"
       },
       {
         "roman": "ko",
-        "gloss": "marks the head as the object of bowing"
+        "gloss": "object marker"
       },
       {
         "roman": "jhukā",
-        "gloss": "bow; lower"
+        "gloss": "bow"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the bow"
+        "gloss": "do it, for your own good"
       }
     ],
     "sourceWords": [
@@ -2130,39 +2130,39 @@ window.SONG_LINES = {
   "l027": {
     "source": "चरणों में मैया के सर को झुका लो",
     "roman": "caraṇoṃ meṃ maiyā ke sar ko jhukā lo",
-    "english": "{6,7:Bow} {4,5:your head} {1:at} {2,3:the dear Mother’s} {0:feet}.",
+    "english": "{6,7:bow }{4,5:your head }{1:at }{2,3:the dear Mother’s }{0:feet.}",
     "words": [
       {
         "roman": "caraṇoṃ",
-        "gloss": "feet; the goddess’s revered feet"
+        "gloss": "feet"
       },
       {
         "roman": "meṃ",
-        "gloss": "at; the place of bowing"
+        "gloss": "at"
       },
       {
         "roman": "maiyā",
-        "gloss": "dear Mother; Goddess"
+        "gloss": "dear Mother; the Goddess"
       },
       {
         "roman": "ke",
-        "gloss": "of; linking the feet to the Mother"
+        "gloss": "of"
       },
       {
         "roman": "sar",
-        "gloss": "head; the addressed devotee’s head"
+        "gloss": "head"
       },
       {
         "roman": "ko",
-        "gloss": "marks the head as the object of bowing"
+        "gloss": "object marker"
       },
       {
         "roman": "jhukā",
-        "gloss": "bow; lower"
+        "gloss": "bow"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the bow"
+        "gloss": "do it, for your own good"
       }
     ],
     "sourceWords": [
@@ -2220,23 +2220,23 @@ window.SONG_LINES = {
   "l028": {
     "source": "अरे बिगड़ी बना लो आज बिगड़ी बना लो",
     "roman": "are bigṛī banā lo āj bigṛī banā lo",
-    "english": "{0:Hey}, {2,3:put} {1:your troubled affairs} {2,3:right}; {6,7:put} {5:your troubled affairs} {6,7:right} {4:today}.",
+    "english": "{0:Hey, }{2,3:set right }{1:what has gone wrong, }{4:today }{6,7:set right }{5:what has gone wrong.}",
     "words": [
       {
         "roman": "are",
-        "gloss": "Hey; an emphatic call for attention"
+        "gloss": "hey"
       },
       {
         "roman": "bigṛī",
-        "gloss": "troubled affairs; what has gone wrong"
+        "gloss": "what has gone wrong"
       },
       {
         "roman": "banā",
-        "gloss": "put right; remedy"
+        "gloss": "set right"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the action"
+        "gloss": "do it, for your own good"
       },
       {
         "roman": "āj",
@@ -2244,15 +2244,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "bigṛī",
-        "gloss": "troubled affairs; what has gone wrong"
+        "gloss": "what has gone wrong"
       },
       {
         "roman": "banā",
-        "gloss": "put right; remedy"
+        "gloss": "set right"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the action"
+        "gloss": "do it, for your own good"
       }
     ],
     "sourceWords": [
@@ -2310,23 +2310,23 @@ window.SONG_LINES = {
   "l029": {
     "source": "तुम बिगड़ी बना लो आज बिगड़ी बना लो",
     "roman": "tum bigṛī banā lo āj bigṛī banā lo",
-    "english": "{0:You}, {2,3:put} {1:your troubled affairs} {2,3:right}; {6,7:put} {5:your troubled affairs} {6,7:right} {4:today}.",
+    "english": "{0:You, }{2,3:set right }{1:what has gone wrong, }{4:today }{6,7:set right }{5:what has gone wrong.}",
     "words": [
       {
         "roman": "tum",
-        "gloss": "you; the devotees being urged"
+        "gloss": "you"
       },
       {
         "roman": "bigṛī",
-        "gloss": "troubled affairs; what has gone wrong"
+        "gloss": "what has gone wrong"
       },
       {
         "roman": "banā",
-        "gloss": "put right; remedy"
+        "gloss": "set right"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the action"
+        "gloss": "do it, for your own good"
       },
       {
         "roman": "āj",
@@ -2334,15 +2334,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "bigṛī",
-        "gloss": "troubled affairs; what has gone wrong"
+        "gloss": "what has gone wrong"
       },
       {
         "roman": "banā",
-        "gloss": "put right; remedy"
+        "gloss": "set right"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the action"
+        "gloss": "do it, for your own good"
       }
     ],
     "sourceWords": [
@@ -2400,27 +2400,27 @@ window.SONG_LINES = {
   "l030": {
     "source": "हो छट जाएँगे दुःख के बादल घनेरे",
     "roman": "ho chaṭ jāeṃge duḥkh ke bādal ghanere",
-    "english": "{0:Oh}, {6:the dense} {5:clouds} {4:of }{3:sorrow} {2:will }{1:disperse}.",
+    "english": "{0:Oh, }{6:the thick }{5:clouds }{4:of }{3:sorrow }{1,2:will scatter;}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "Oh; an emphatic sung exclamation"
+        "gloss": "oh"
       },
       {
         "roman": "chaṭ",
-        "gloss": "disperse; clear away"
+        "gloss": "scatter"
       },
       {
         "roman": "jāeṃge",
-        "gloss": "will; complete future clearing"
+        "gloss": "will go"
       },
       {
         "roman": "duḥkh",
-        "gloss": "sorrow; suffering"
+        "gloss": "sorrow"
       },
       {
         "roman": "ke",
-        "gloss": "of; linking sorrow with clouds"
+        "gloss": "of"
       },
       {
         "roman": "bādal",
@@ -2428,7 +2428,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghanere",
-        "gloss": "dense; thick"
+        "gloss": "thick"
       }
     ],
     "sourceWords": [
@@ -2480,23 +2480,23 @@ window.SONG_LINES = {
   "l031": {
     "source": "छट जाएँगे दुःख के बादल घनेरे",
     "roman": "chaṭ jāeṃge duḥkh ke bādal ghanere",
-    "english": "{5:The dense} {4:clouds} {3:of }{2:sorrow} {1:will }{0:disperse}.",
+    "english": "{5:the thick }{4:clouds }{3:of }{2:sorrow }{0,1:will scatter;}",
     "words": [
       {
         "roman": "chaṭ",
-        "gloss": "disperse; clear away"
+        "gloss": "scatter"
       },
       {
         "roman": "jāeṃge",
-        "gloss": "will; complete future clearing"
+        "gloss": "will go"
       },
       {
         "roman": "duḥkh",
-        "gloss": "sorrow; suffering"
+        "gloss": "sorrow"
       },
       {
         "roman": "ke",
-        "gloss": "of; linking sorrow with clouds"
+        "gloss": "of"
       },
       {
         "roman": "bādal",
@@ -2504,7 +2504,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghanere",
-        "gloss": "dense; thick"
+        "gloss": "thick"
       }
     ],
     "sourceWords": [
@@ -2550,7 +2550,7 @@ window.SONG_LINES = {
   "l032": {
     "source": "कट जाएँगे तेरे जन्मों के फेरे",
     "roman": "kaṭ jāeṃge tere janmoṃ ke phere",
-    "english": "{2:Your} {5:cycles} {3,4:of birth} {0,1:will end}.",
+    "english": "{2:your }{5:rounds }{3,4:of birth after birth }{0,1:will be cut short.}",
     "words": [
       {
         "roman": "kaṭ",
@@ -2558,7 +2558,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāeṃge",
-        "gloss": "will; future completion"
+        "gloss": "will go"
       },
       {
         "roman": "tere",
@@ -2566,15 +2566,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "janmoṃ",
-        "gloss": "births; successive births"
+        "gloss": "births"
       },
       {
         "roman": "ke",
-        "gloss": "of; linking births with their recurring rounds"
+        "gloss": "of"
       },
       {
         "roman": "phere",
-        "gloss": "rounds; recurring cycles"
+        "gloss": "rounds"
       }
     ],
     "sourceWords": [
@@ -2620,11 +2620,11 @@ window.SONG_LINES = {
   "l033": {
     "source": "इक प्यार से जोत तुम भी जगा लो",
     "roman": "ik pyār se jot tum bhī jagā lo",
-    "english": "{4:You} {5:too}, {6,7:kindle} {0:a} {3:flame} {2:with }{1:love}.",
+    "english": "{4:You }{5:too, }{6,7:light }{0:a }{3:flame }{2:with }{1:love.}",
     "words": [
       {
         "roman": "ik",
-        "gloss": "one; a"
+        "gloss": "a"
       },
       {
         "roman": "pyār",
@@ -2632,11 +2632,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "with; indicating the loving manner"
+        "gloss": "with"
       },
       {
         "roman": "jot",
-        "gloss": "flame; the devotional light being kindled"
+        "gloss": "flame"
       },
       {
         "roman": "tum",
@@ -2644,15 +2644,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhī",
-        "gloss": "too; also"
+        "gloss": "too"
       },
       {
         "roman": "jagā",
-        "gloss": "kindle; cause the light to awaken"
+        "gloss": "wake, light"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the kindling"
+        "gloss": "do it, for your own good"
       }
     ],
     "sourceWords": [
@@ -2710,23 +2710,23 @@ window.SONG_LINES = {
   "l034": {
     "source": "हो गर चाहते हो तुम प्यार पाना",
     "roman": "ho gar cāhte ho tum pyār pānā",
-    "english": "{0:Oh}, {1:if} {4:you} {2,3:wish} {6:to receive} {5:love},",
+    "english": "{0:Oh, }{1:if }{4:you }{2,3:want }{6:to find }{5:love,}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "Oh; an emphatic sung exclamation"
+        "gloss": "oh"
       },
       {
         "roman": "gar",
-        "gloss": "if; shortened form of agar"
+        "gloss": "if"
       },
       {
         "roman": "cāhte",
-        "gloss": "wish; want"
+        "gloss": "want"
       },
       {
         "roman": "ho",
-        "gloss": "are; auxiliary with wishing"
+        "gloss": "are"
       },
       {
         "roman": "tum",
@@ -2738,7 +2738,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pānā",
-        "gloss": "to receive; to obtain"
+        "gloss": "to find"
       }
     ],
     "sourceWords": [
@@ -2790,19 +2790,19 @@ window.SONG_LINES = {
   "l035": {
     "source": "गर चाहते हो तुम प्यार पाना",
     "roman": "gar cāhte ho tum pyār pānā",
-    "english": "{0:If} {3:you} {1,2:wish} {5:to receive} {4:love},",
+    "english": "{0:if }{3:you }{1,2:want }{5:to find }{4:love,}",
     "words": [
       {
         "roman": "gar",
-        "gloss": "if; shortened form of agar"
+        "gloss": "if"
       },
       {
         "roman": "cāhte",
-        "gloss": "wish; want"
+        "gloss": "want"
       },
       {
         "roman": "ho",
-        "gloss": "are; auxiliary with wishing"
+        "gloss": "are"
       },
       {
         "roman": "tum",
@@ -2814,7 +2814,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pānā",
-        "gloss": "to receive; to obtain"
+        "gloss": "to find"
       }
     ],
     "sourceWords": [
@@ -2860,19 +2860,19 @@ window.SONG_LINES = {
   "l036": {
     "source": "माँ से कभी कोई ग़म ना छुपाना",
     "roman": "māṃ se kabhī koī ġam nā chupānā",
-    "english": "{2,5:never} {6:hide} {3:any} {4:sorrow} {1:from} {0:the Mother}.",
+    "english": "{2,5:never }{6:hide }{3:a }{4:sorrow }{1:from }{0:the Mother;}",
     "words": [
       {
         "roman": "māṃ",
-        "gloss": "Mother; Goddess"
+        "gloss": "Mother; the Goddess"
       },
       {
         "roman": "se",
-        "gloss": "from; the one from whom grief must not be hidden"
+        "gloss": "from"
       },
       {
         "roman": "kabhī",
-        "gloss": "ever; under the negative, never"
+        "gloss": "ever"
       },
       {
         "roman": "koī",
@@ -2880,15 +2880,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "ġam",
-        "gloss": "sorrow; grief"
+        "gloss": "sorrow"
       },
       {
         "roman": "nā",
-        "gloss": "not; prohibitive negative"
+        "gloss": "not"
       },
       {
         "roman": "chupānā",
-        "gloss": "hide; infinitive used as an instruction"
+        "gloss": "hide"
       }
     ],
     "sourceWords": [
@@ -2940,23 +2940,23 @@ window.SONG_LINES = {
   "l037": {
     "source": "हो माँ से कभी कोई ग़म ना छुपाना",
     "roman": "ho māṃ se kabhī koī ġam nā chupānā",
-    "english": "{0:Oh}, {3,6:never} {7:hide} {4:any} {5:sorrow} {2:from} {1:the Mother}.",
+    "english": "{0:oh, }{3,6:never }{7:hide }{4:a }{5:sorrow }{2:from }{1:the Mother.}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "Oh; an emphatic sung exclamation"
+        "gloss": "oh"
       },
       {
         "roman": "māṃ",
-        "gloss": "Mother; Goddess"
+        "gloss": "Mother; the Goddess"
       },
       {
         "roman": "se",
-        "gloss": "from; the one from whom grief must not be hidden"
+        "gloss": "from"
       },
       {
         "roman": "kabhī",
-        "gloss": "ever; under the negative, never"
+        "gloss": "ever"
       },
       {
         "roman": "koī",
@@ -2964,15 +2964,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "ġam",
-        "gloss": "sorrow; grief"
+        "gloss": "sorrow"
       },
       {
         "roman": "nā",
-        "gloss": "not; prohibitive negative"
+        "gloss": "not"
       },
       {
         "roman": "chupānā",
-        "gloss": "hide; infinitive used as an instruction"
+        "gloss": "hide"
       }
     ],
     "sourceWords": [
@@ -3030,15 +3030,15 @@ window.SONG_LINES = {
   "l038": {
     "source": "खुशियों के फूल तुम मन में खिला लो",
     "roman": "khuśiyoṃ ke phūl tum man meṃ khilā lo",
-    "english": "{3:You}, {6,7:make} {2:flowers} {0,1:of joy} {6,7:blossom} {5:in} {4:the heart}.",
+    "english": "{3:You, }{6,7:make }{2:flowers }{0,1:of joy }{6:bloom }{5:in }{4:your heart.}",
     "words": [
       {
         "roman": "khuśiyoṃ",
-        "gloss": "joys; happiness"
+        "gloss": "joys"
       },
       {
         "roman": "ke",
-        "gloss": "of; linking joy with its flowers"
+        "gloss": "of"
       },
       {
         "roman": "phūl",
@@ -3046,11 +3046,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tum",
-        "gloss": "you; the addressed devotees"
+        "gloss": "you"
       },
       {
         "roman": "man",
-        "gloss": "heart; the inner seat of feeling"
+        "gloss": "heart"
       },
       {
         "roman": "meṃ",
@@ -3058,11 +3058,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "khilā",
-        "gloss": "make blossom; cause to bloom"
+        "gloss": "make bloom"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the blossoming"
+        "gloss": "do it, for your own good"
       }
     ],
     "sourceWords": [
@@ -3120,35 +3120,35 @@ window.SONG_LINES = {
   "l039": {
     "source": "जय जय जय जय बिगड़ी बना लो आज बिगड़ी बना लो",
     "roman": "jai jai jai jai bigṛī banā lo āj bigṛī banā lo",
-    "english": "{0:Hail}, {1:Hail}, {2:Hail}, {3:Hail}, {5,6:put} {4:your troubled affairs} {5,6:right}; {9,10:put} {8:your troubled affairs} {9,10:right} {7:today}.",
+    "english": "{0:Hail, }{1:hail, }{2:hail, }{3:hail! }{5,6:Set right }{4:what has gone wrong, }{7:today }{9,10:set right }{8:what has gone wrong.}",
     "words": [
       {
         "roman": "jai",
-        "gloss": "hail; a cry of praise"
+        "gloss": "hail"
       },
       {
         "roman": "jai",
-        "gloss": "hail; a cry of praise"
+        "gloss": "hail"
       },
       {
         "roman": "jai",
-        "gloss": "hail; a cry of praise"
+        "gloss": "hail"
       },
       {
         "roman": "jai",
-        "gloss": "hail; a cry of praise"
+        "gloss": "hail"
       },
       {
         "roman": "bigṛī",
-        "gloss": "troubled affairs; what has gone wrong"
+        "gloss": "what has gone wrong"
       },
       {
         "roman": "banā",
-        "gloss": "put right; remedy"
+        "gloss": "set right"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the action"
+        "gloss": "do it, for your own good"
       },
       {
         "roman": "āj",
@@ -3156,15 +3156,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "bigṛī",
-        "gloss": "troubled affairs; what has gone wrong"
+        "gloss": "what has gone wrong"
       },
       {
         "roman": "banā",
-        "gloss": "put right; remedy"
+        "gloss": "set right"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the action"
+        "gloss": "do it, for your own good"
       }
     ],
     "sourceWords": [
@@ -3240,27 +3240,27 @@ window.SONG_LINES = {
   "l040": {
     "source": "हो हो बिगड़ी बना लो आज बिगड़ी बना लो",
     "roman": "ho ho bigṛī banā lo āj bigṛī banā lo",
-    "english": "{0:Oh}, {1:oh}, {3,4:put} {2:your troubled affairs} {3,4:right}; {7,8:put} {6:your troubled affairs} {7,8:right} {5:today}.",
+    "english": "{0:Oh, }{1:oh, }{3,4:set right }{2:what has gone wrong, }{5:today }{7,8:set right }{6:what has gone wrong.}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "Oh; a repeated emphatic sung exclamation"
+        "gloss": "oh"
       },
       {
         "roman": "ho",
-        "gloss": "Oh; an emphatic sung exclamation"
+        "gloss": "oh"
       },
       {
         "roman": "bigṛī",
-        "gloss": "troubled affairs; what has gone wrong"
+        "gloss": "what has gone wrong"
       },
       {
         "roman": "banā",
-        "gloss": "put right; remedy"
+        "gloss": "set right"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the action"
+        "gloss": "do it, for your own good"
       },
       {
         "roman": "āj",
@@ -3268,15 +3268,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "bigṛī",
-        "gloss": "troubled affairs; what has gone wrong"
+        "gloss": "what has gone wrong"
       },
       {
         "roman": "banā",
-        "gloss": "put right; remedy"
+        "gloss": "set right"
       },
       {
         "roman": "lo",
-        "gloss": "for yourselves; completing the action"
+        "gloss": "do it, for your own good"
       }
     ],
     "sourceWords": [
@@ -3873,18 +3873,18 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 57.4,
-    "end": 62.0
+    "end": 62
   },
   {
-    "start": 62.0,
+    "start": 62,
     "end": 79.8
   },
   {
     "start": 79.8,
-    "end": 84.0
+    "end": 84
   },
   {
-    "start": 84.0,
+    "start": 84,
     "end": 88.1
   },
   {
@@ -3917,10 +3917,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 120.8,
-    "end": 123.0
+    "end": 123
   },
   {
-    "start": 123.0,
+    "start": 123,
     "end": 124.5
   },
   {
@@ -3953,10 +3953,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 194.3,
-    "end": 211.0
+    "end": 211
   },
   {
-    "start": 211.0,
+    "start": 211,
     "end": 211.8
   },
   {
@@ -4049,18 +4049,18 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 320.9,
-    "end": 325.0
+    "end": 325
   },
   {
-    "start": 325.0,
+    "start": 325,
     "end": 329.8
   },
   {
     "start": 329.8,
-    "end": 334.0
+    "end": 334
   },
   {
-    "start": 334.0,
+    "start": 334,
     "end": 337.4
   },
   {
@@ -4105,10 +4105,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 392.7,
-    "end": 397.0
+    "end": 397
   },
   {
-    "start": 397.0,
+    "start": 397,
     "end": 413.6
   },
   {
@@ -4121,10 +4121,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 417.9,
-    "end": 422.0
+    "end": 422
   },
   {
-    "start": 422.0,
+    "start": 422,
     "end": 426.1
   },
   {
@@ -4161,10 +4161,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 464.7,
-    "end": 469.0
+    "end": 469
   },
   {
-    "start": 469.0,
+    "start": 469,
     "end": 473.3
   },
   {
@@ -4189,10 +4189,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 502.7,
-    "end": 507.0
+    "end": 507
   },
   {
-    "start": 507.0,
+    "start": 507,
     "end": 523.7
   },
   {
@@ -4201,10 +4201,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 527.7,
-    "end": 532.0
+    "end": 532
   },
   {
-    "start": 532.0,
+    "start": 532,
     "end": 536.1
   },
   {

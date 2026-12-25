@@ -79,7 +79,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dā",
-        "gloss": "of; for [genitive]",
+        "gloss": "of; for",
         "sourceTokenIndex": 2
       }
     ],
@@ -141,7 +141,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of [Hindi genitive in the response]",
+        "gloss": "of",
         "sourceTokenIndex": 3
       },
       {
@@ -211,22 +211,22 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Russī",
-        "gloss": "angry; displeased; withdrawn in displeasure [feminine]",
+        "gloss": "angry; displeased; withdrawn in displeasure",
         "sourceTokenIndex": 0
       },
       {
         "roman": "ẽ",
-        "gloss": "are [second-person copula]",
+        "gloss": "are",
         "sourceTokenIndex": 1
       },
       {
         "roman": "tū̃",
-        "gloss": "you [singular]",
+        "gloss": "you",
         "sourceTokenIndex": 2
       },
       {
         "roman": "sāḍe",
-        "gloss": "us; our [with nāḷ: with us]",
+        "gloss": "us; our",
         "sourceTokenIndex": 3
       },
       {
@@ -246,7 +246,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māe",
-        "gloss": "O Mother [vocative]",
+        "gloss": "O Mother",
         "sourceTokenIndex": 7
       }
     ],
@@ -301,36 +301,36 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dass hā̃ māe asā̃ kehṛe chattar curāe",
-    "english": "{1:Do }{0:tell us, }{2:Mother}—{4:which }{5:parasols }{3,6:have we stolen?}",
+    "english": "{1:Do }{0:tell us, }{2:Mother: }{4:which }{5:of your canopies }{3,6:have we stolen?}",
     "words": [
       {
         "roman": "Dass",
-        "gloss": "tell [imperative]",
+        "gloss": "tell",
         "sourceTokenIndex": 0
       },
       {
         "roman": "hā̃",
-        "gloss": "do; just [particle urging the imperative]",
+        "gloss": "do; just",
         "sourceTokenIndex": 1
       },
       {
         "roman": "māe",
-        "gloss": "O Mother [vocative]",
+        "gloss": "O Mother",
         "sourceTokenIndex": 2
       },
       {
         "roman": "asā̃",
-        "gloss": "we; by us [agent]",
+        "gloss": "we; by us",
         "sourceTokenIndex": 3
       },
       {
         "roman": "kehṛe",
-        "gloss": "which [plural/oblique]",
+        "gloss": "which",
         "sourceTokenIndex": 4
       },
       {
         "roman": "chattar",
-        "gloss": "parasols; ceremonial umbrellas offered at the shrine",
+        "gloss": "canopies; the ceremonial parasols offered at the shrine",
         "sourceTokenIndex": 5
       },
       {
@@ -406,27 +406,27 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Hā̃",
-        "gloss": "yes [emphatic sung particle]",
+        "gloss": "yes",
         "sourceTokenIndex": 0
       },
       {
         "roman": "russī",
-        "gloss": "angry; displeased; withdrawn in displeasure [feminine]",
+        "gloss": "angry; displeased; withdrawn in displeasure",
         "sourceTokenIndex": 1
       },
       {
         "roman": "ẽ",
-        "gloss": "are [second-person copula]",
+        "gloss": "are",
         "sourceTokenIndex": 2
       },
       {
         "roman": "tū̃",
-        "gloss": "you [singular]",
+        "gloss": "you",
         "sourceTokenIndex": 3
       },
       {
         "roman": "sāḍe",
-        "gloss": "us; our [with nāḷ: with us]",
+        "gloss": "us; our",
         "sourceTokenIndex": 4
       },
       {
@@ -446,7 +446,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māe",
-        "gloss": "O Mother [vocative]",
+        "gloss": "O Mother",
         "sourceTokenIndex": 8
       }
     ],
@@ -507,41 +507,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hā̃ dass hā̃ māe asā̃ kehṛe chattar curāe",
-    "english": "{0:Yes, }{2:do }{1:tell us, }{3:Mother}—{5:which }{6:parasols }{4,7:have we stolen?}",
+    "english": "{0:Yes, }{2:do }{1:tell us, }{3:Mother: }{5:which }{6:of your canopies }{4,7:have we stolen?}",
     "words": [
       {
         "roman": "Hā̃",
-        "gloss": "yes [emphatic sung particle]",
+        "gloss": "yes",
         "sourceTokenIndex": 0
       },
       {
         "roman": "dass",
-        "gloss": "tell [imperative]",
+        "gloss": "tell",
         "sourceTokenIndex": 1
       },
       {
         "roman": "hā̃",
-        "gloss": "do; just [particle urging the imperative]",
+        "gloss": "do; just",
         "sourceTokenIndex": 2
       },
       {
         "roman": "māe",
-        "gloss": "O Mother [vocative]",
+        "gloss": "O Mother",
         "sourceTokenIndex": 3
       },
       {
         "roman": "asā̃",
-        "gloss": "we; by us [agent]",
+        "gloss": "we; by us",
         "sourceTokenIndex": 4
       },
       {
         "roman": "kehṛe",
-        "gloss": "which [plural/oblique]",
+        "gloss": "which",
         "sourceTokenIndex": 5
       },
       {
         "roman": "chattar",
-        "gloss": "parasols; ceremonial umbrellas offered at the shrine",
+        "gloss": "canopies; the ceremonial parasols offered at the shrine",
         "sourceTokenIndex": 6
       },
       {
@@ -607,21 +607,21 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Horā̃ nū̃ tā̃ vaṇḍẽ maiyā sukkhā̃ de khazāne",
-    "english": "{0,1,2:To others, }{4:Mother, }{3:you hand out }{7:treasures }{6:of }{5:happiness.}",
+    "english": "{0,1,2:To others, }{4:Mother, }{3:you hand out }{7:whole treasuries }{6:of }{5:joy,}",
     "words": [
       {
         "roman": "Horā̃",
-        "gloss": "others [oblique plural]",
+        "gloss": "others",
         "sourceTokenIndex": 0
       },
       {
         "roman": "nū̃",
-        "gloss": "to [recipient marker]",
+        "gloss": "to",
         "sourceTokenIndex": 1
       },
       {
         "roman": "tā̃",
-        "gloss": "indeed; as for [contrastive or emphatic particle]",
+        "gloss": "indeed; as for",
         "sourceTokenIndex": 2
       },
       {
@@ -631,17 +631,17 @@ window.SONG_LINES = {
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother [affectionate address]",
+        "gloss": "Mother",
         "sourceTokenIndex": 4
       },
       {
         "roman": "sukkhā̃",
-        "gloss": "happiness; comforts; joys [plural]",
+        "gloss": "happiness; comforts; joys",
         "sourceTokenIndex": 5
       },
       {
         "roman": "de",
-        "gloss": "of [genitive]",
+        "gloss": "of",
         "sourceTokenIndex": 6
       },
       {
@@ -701,16 +701,16 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dunīā̃ de sāre dukkh merī jholī pāe",
-    "english": "{6:You have placed }{2:all }{0,1:the world’s }{3:sorrows }{4,5:in my lap.}",
+    "english": "{6:and you have dropped }{2:all }{0,1:the world’s }{3:sorrows }{4,5:in my lap.}",
     "words": [
       {
         "roman": "Dunīā̃",
-        "gloss": "the world [feminine singular noun, not multiple worlds]",
+        "gloss": "the world",
         "sourceTokenIndex": 0
       },
       {
         "roman": "de",
-        "gloss": "of [genitive]",
+        "gloss": "of",
         "sourceTokenIndex": 1
       },
       {
@@ -735,7 +735,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāe",
-        "gloss": "put; placed [completed action]",
+        "gloss": "put; placed",
         "sourceTokenIndex": 6
       }
     ],
@@ -796,21 +796,21 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho dunīā̃ de sāre dukkh merī jholī pāe",
-    "english": "{0:O, }{7:you have placed }{3:all }{1,2:the world’s }{4:sorrows }{5,6:in my lap.}",
+    "english": "{0:oh, }{7:you have dropped }{3:all }{1,2:the world’s }{4:sorrows }{5,6:in my lap.}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "O; oh [sung exclamation]",
+        "gloss": "O; oh",
         "sourceTokenIndex": 0
       },
       {
         "roman": "dunīā̃",
-        "gloss": "the world [feminine singular noun, not multiple worlds]",
+        "gloss": "the world",
         "sourceTokenIndex": 1
       },
       {
         "roman": "de",
-        "gloss": "of [genitive]",
+        "gloss": "of",
         "sourceTokenIndex": 2
       },
       {
@@ -835,7 +835,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāe",
-        "gloss": "put; placed [completed action]",
+        "gloss": "put; placed",
         "sourceTokenIndex": 7
       }
     ],
@@ -902,31 +902,31 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho russī ẽ tū̃ sāḍe nāḷ kiũ merī māe",
-    "english": "{0:O, }{6:why }{2:are }{3:you }{1:angry }{5:with }{4:us, }{7:my }{8:Mother?}",
+    "english": "{0:Oh, }{6:why }{2:are }{3:you }{1:angry }{5:with }{4:us, }{7:my }{8:Mother?}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "O; oh [sung exclamation]",
+        "gloss": "O; oh",
         "sourceTokenIndex": 0
       },
       {
         "roman": "russī",
-        "gloss": "angry; displeased; withdrawn in displeasure [feminine]",
+        "gloss": "angry; displeased; withdrawn in displeasure",
         "sourceTokenIndex": 1
       },
       {
         "roman": "ẽ",
-        "gloss": "are [second-person copula]",
+        "gloss": "are",
         "sourceTokenIndex": 2
       },
       {
         "roman": "tū̃",
-        "gloss": "you [singular]",
+        "gloss": "you",
         "sourceTokenIndex": 3
       },
       {
         "roman": "sāḍe",
-        "gloss": "us; our [with nāḷ: with us]",
+        "gloss": "us; our",
         "sourceTokenIndex": 4
       },
       {
@@ -946,7 +946,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māe",
-        "gloss": "O Mother [vocative]",
+        "gloss": "O Mother",
         "sourceTokenIndex": 8
       }
     ],
@@ -1007,41 +1007,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho dass hā̃ māe asā̃ kehṛe chattar curāe",
-    "english": "{0:O, }{2:do }{1:tell us, }{3:Mother}—{5:which }{6:parasols }{4,7:have we stolen?}",
+    "english": "{0:Oh, }{2:do }{1:tell us, }{3:Mother: }{5:which }{6:of your canopies }{4,7:have we stolen?}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "O; oh [sung exclamation]",
+        "gloss": "O; oh",
         "sourceTokenIndex": 0
       },
       {
         "roman": "dass",
-        "gloss": "tell [imperative]",
+        "gloss": "tell",
         "sourceTokenIndex": 1
       },
       {
         "roman": "hā̃",
-        "gloss": "do; just [particle urging the imperative]",
+        "gloss": "do; just",
         "sourceTokenIndex": 2
       },
       {
         "roman": "māe",
-        "gloss": "O Mother [vocative]",
+        "gloss": "O Mother",
         "sourceTokenIndex": 3
       },
       {
         "roman": "asā̃",
-        "gloss": "we; by us [agent]",
+        "gloss": "we; by us",
         "sourceTokenIndex": 4
       },
       {
         "roman": "kehṛe",
-        "gloss": "which [plural/oblique]",
+        "gloss": "which",
         "sourceTokenIndex": 5
       },
       {
         "roman": "chattar",
-        "gloss": "parasols; ceremonial umbrellas offered at the shrine",
+        "gloss": "canopies; the ceremonial parasols offered at the shrine",
         "sourceTokenIndex": 6
       },
       {
@@ -1107,7 +1107,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Terā dar chaḍḍ ke maĩ kehṛe dar jāvā̃",
-    "english": "{3,4:If I }{2:leave }{0:your }{1:door, }{5:to which }{6:door }{7:should I go?}",
+    "english": "{3,4:If I }{2:leave }{0:your }{1:door, }{5:whose }{6:door }{7:can I go to?}",
     "words": [
       {
         "roman": "Terā",
@@ -1116,7 +1116,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dar",
-        "gloss": "door; threshold [here of the Mother’s shrine]",
+        "gloss": "door; threshold",
         "sourceTokenIndex": 1
       },
       {
@@ -1126,7 +1126,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "having [links the preceding action to the next]",
+        "gloss": "having",
         "sourceTokenIndex": 3
       },
       {
@@ -1136,17 +1136,17 @@ window.SONG_LINES = {
       },
       {
         "roman": "kehṛe",
-        "gloss": "which [plural/oblique]",
+        "gloss": "which",
         "sourceTokenIndex": 5
       },
       {
         "roman": "dar",
-        "gloss": "door; threshold [here of the Mother’s shrine]",
+        "gloss": "door; threshold",
         "sourceTokenIndex": 1
       },
       {
         "roman": "jāvā̃",
-        "gloss": "should I go; might I go [first-person subjunctive]",
+        "gloss": "should I go; might I go",
         "sourceTokenIndex": 7
       }
     ],
@@ -1213,11 +1213,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho terā dar chaḍḍ ke maĩ kehṛe dar jāvā̃",
-    "english": "{0:O, }{4,5:if I }{3:leave }{1:your }{2:door, }{6:to which }{7:door }{8:should I go?}",
+    "english": "{0:Oh, }{4,5:if I }{3:leave }{1:your }{2:door, }{6:whose }{7:door }{8:can I go to?}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "O; oh [sung exclamation]",
+        "gloss": "O; oh",
         "sourceTokenIndex": 0
       },
       {
@@ -1227,7 +1227,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dar",
-        "gloss": "door; threshold [here of the Mother’s shrine]",
+        "gloss": "door; threshold",
         "sourceTokenIndex": 2
       },
       {
@@ -1237,7 +1237,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "having [links the preceding action to the next]",
+        "gloss": "having",
         "sourceTokenIndex": 4
       },
       {
@@ -1247,17 +1247,17 @@ window.SONG_LINES = {
       },
       {
         "roman": "kehṛe",
-        "gloss": "which [plural/oblique]",
+        "gloss": "which",
         "sourceTokenIndex": 6
       },
       {
         "roman": "dar",
-        "gloss": "door; threshold [here of the Mother’s shrine]",
+        "gloss": "door; threshold",
         "sourceTokenIndex": 2
       },
       {
         "roman": "jāvā̃",
-        "gloss": "should I go; might I go [first-person subjunctive]",
+        "gloss": "should I go; might I go",
         "sourceTokenIndex": 8
       }
     ],
@@ -1312,16 +1312,16 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dukkhā̃ vāḷā hāḷ maiyā kis nū̃ suṇāvā̃",
-    "english": "{3:Mother, }{5:to }{4:whom }{6:should I tell }{0,1:my sorrowful }{2:plight?}",
+    "english": "{3:Mother, }{4,5:to whom }{6:can I tell }{0,1:the sorrowful }{2:state I am in?}",
     "words": [
       {
         "roman": "Dukkhā̃",
-        "gloss": "sorrows; sufferings [oblique plural]",
+        "gloss": "sorrows; sufferings",
         "sourceTokenIndex": 0
       },
       {
         "roman": "vāḷā",
-        "gloss": "marked by; full of [adjective-forming word]",
+        "gloss": "marked by; full of",
         "sourceTokenIndex": 1
       },
       {
@@ -1331,17 +1331,17 @@ window.SONG_LINES = {
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother [affectionate address]",
+        "gloss": "Mother",
         "sourceTokenIndex": 3
       },
       {
         "roman": "kis",
-        "gloss": "whom; to whom [with nū̃]",
+        "gloss": "whom; to whom",
         "sourceTokenIndex": 4
       },
       {
         "roman": "nū̃",
-        "gloss": "to [recipient marker]",
+        "gloss": "to",
         "sourceTokenIndex": 5
       },
       {
@@ -1389,7 +1389,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Chaḍḍ ke... kehṛe dar jāvā̃",
-    "english": "{0,1:Leaving it… }{2:to which }{3:door }{4:should I go?}",
+    "english": "{0,1:Leaving it… }{2:whose }{3:door }{4:can I go to?}",
     "words": [
       {
         "roman": "Chaḍḍ",
@@ -1398,22 +1398,22 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke...",
-        "gloss": "having [links the preceding action to the next]",
+        "gloss": "having",
         "sourceTokenIndex": 1
       },
       {
         "roman": "kehṛe",
-        "gloss": "which [plural/oblique]",
+        "gloss": "which",
         "sourceTokenIndex": 2
       },
       {
         "roman": "dar",
-        "gloss": "door; threshold [here of the Mother’s shrine]",
+        "gloss": "door; threshold",
         "sourceTokenIndex": 3
       },
       {
         "roman": "jāvā̃",
-        "gloss": "should I go; might I go [first-person subjunctive]",
+        "gloss": "should I go; might I go",
         "sourceTokenIndex": 4
       }
     ],
@@ -1474,21 +1474,21 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hā̃ dukkhā̃ vāḷā hāḷ maiyā kis nū̃ suṇāvā̃",
-    "english": "{0:Yes, }{4:Mother, }{6:to }{5:whom }{7:should I tell }{1,2:my sorrowful }{3:plight?}",
+    "english": "{0:Yes, }{4:Mother, }{5,6:to whom }{7:can I tell }{1,2:the sorrowful }{3:state I am in?}",
     "words": [
       {
         "roman": "Hā̃",
-        "gloss": "yes [emphatic sung particle]",
+        "gloss": "yes",
         "sourceTokenIndex": 0
       },
       {
         "roman": "dukkhā̃",
-        "gloss": "sorrows; sufferings [oblique plural]",
+        "gloss": "sorrows; sufferings",
         "sourceTokenIndex": 1
       },
       {
         "roman": "vāḷā",
-        "gloss": "marked by; full of [adjective-forming word]",
+        "gloss": "marked by; full of",
         "sourceTokenIndex": 2
       },
       {
@@ -1498,17 +1498,17 @@ window.SONG_LINES = {
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother [affectionate address]",
+        "gloss": "Mother",
         "sourceTokenIndex": 4
       },
       {
         "roman": "kis",
-        "gloss": "whom; to whom [with nū̃]",
+        "gloss": "whom; to whom",
         "sourceTokenIndex": 5
       },
       {
         "roman": "nū̃",
-        "gloss": "to [recipient marker]",
+        "gloss": "to",
         "sourceTokenIndex": 6
       },
       {
@@ -1574,21 +1574,21 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho dukkhā̃ vāḷā hāḷ maiyā kis nū̃ suṇāvā̃",
-    "english": "{0:O }{4:Mother, }{6:to }{5:whom }{7:should I tell }{1,2:my sorrowful }{3:plight?}",
+    "english": "{0:O }{4:Mother, }{5,6:to whom }{7:can I tell }{1,2:the sorrowful }{3:state I am in?}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "O; oh [sung exclamation]",
+        "gloss": "O; oh",
         "sourceTokenIndex": 0
       },
       {
         "roman": "dukkhā̃",
-        "gloss": "sorrows; sufferings [oblique plural]",
+        "gloss": "sorrows; sufferings",
         "sourceTokenIndex": 1
       },
       {
         "roman": "vāḷā",
-        "gloss": "marked by; full of [adjective-forming word]",
+        "gloss": "marked by; full of",
         "sourceTokenIndex": 2
       },
       {
@@ -1598,17 +1598,17 @@ window.SONG_LINES = {
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother [affectionate address]",
+        "gloss": "Mother",
         "sourceTokenIndex": 4
       },
       {
         "roman": "kis",
-        "gloss": "whom; to whom [with nū̃]",
+        "gloss": "whom; to whom",
         "sourceTokenIndex": 5
       },
       {
         "roman": "nū̃",
-        "gloss": "to [recipient marker]",
+        "gloss": "to",
         "sourceTokenIndex": 6
       },
       {
@@ -1680,21 +1680,21 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ro ro ke maĩ tā̃ maiyā tere kolõ pucchṇā",
-    "english": "{0:Weeping, }{1,2:weeping, }{5:Mother, }{3,4:I }{8:will ask }{6,7:you this:}",
+    "english": "{0:Weeping, }{1,2:weeping, }{5:Mother, }{3,4:I }{8:must ask }{6,7:you this:}",
     "words": [
       {
         "roman": "Ro",
-        "gloss": "weep; weeping [repetition conveys ongoing weeping]",
+        "gloss": "weep; weeping",
         "sourceTokenIndex": 0
       },
       {
         "roman": "ro",
-        "gloss": "weep; weeping [repetition conveys ongoing weeping]",
+        "gloss": "weep; weeping",
         "sourceTokenIndex": 1
       },
       {
         "roman": "ke",
-        "gloss": "having [links the preceding action to the next]",
+        "gloss": "having",
         "sourceTokenIndex": 2
       },
       {
@@ -1704,27 +1704,27 @@ window.SONG_LINES = {
       },
       {
         "roman": "tā̃",
-        "gloss": "indeed; as for [contrastive or emphatic particle]",
+        "gloss": "indeed; as for",
         "sourceTokenIndex": 4
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother [affectionate address]",
+        "gloss": "Mother",
         "sourceTokenIndex": 5
       },
       {
         "roman": "tere",
-        "gloss": "you; your [oblique; tere kolõ: of/from you]",
+        "gloss": "you; your",
         "sourceTokenIndex": 6
       },
       {
         "roman": "kolõ",
-        "gloss": "from; of [with asking: ask you]",
+        "gloss": "from; of",
         "sourceTokenIndex": 7
       },
       {
         "roman": "pucchṇā",
-        "gloss": "to ask; will ask [infinitive expressing intended action here]",
+        "gloss": "to ask; will ask",
         "sourceTokenIndex": 8
       }
     ],
@@ -1797,21 +1797,21 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ro ro ke maĩ tā̃ maĩ tā̃ tere kolõ pucchṇā",
-    "english": "{0:Weeping, }{1,2:weeping, }{3:I}—{4:yes, }{5:I}—{6,9:will ask }{7,8:you this:}",
+    "english": "{0:Weeping, }{1,2:weeping, }{3:I, }{4:yes, }{5:I }{6,9:must ask }{7,8:you this:}",
     "words": [
       {
         "roman": "Ro",
-        "gloss": "weep; weeping [repetition conveys ongoing weeping]",
+        "gloss": "weep; weeping",
         "sourceTokenIndex": 0
       },
       {
         "roman": "ro",
-        "gloss": "weep; weeping [repetition conveys ongoing weeping]",
+        "gloss": "weep; weeping",
         "sourceTokenIndex": 1
       },
       {
         "roman": "ke",
-        "gloss": "having [links the preceding action to the next]",
+        "gloss": "having",
         "sourceTokenIndex": 2
       },
       {
@@ -1821,7 +1821,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tā̃",
-        "gloss": "indeed; as for [contrastive or emphatic particle]",
+        "gloss": "indeed; as for",
         "sourceTokenIndex": 4
       },
       {
@@ -1831,22 +1831,22 @@ window.SONG_LINES = {
       },
       {
         "roman": "tā̃",
-        "gloss": "indeed; as for [contrastive or emphatic particle]",
+        "gloss": "indeed; as for",
         "sourceTokenIndex": 4
       },
       {
         "roman": "tere",
-        "gloss": "you; your [oblique; tere kolõ: of/from you]",
+        "gloss": "you; your",
         "sourceTokenIndex": 7
       },
       {
         "roman": "kolõ",
-        "gloss": "from; of [with asking: ask you]",
+        "gloss": "from; of",
         "sourceTokenIndex": 8
       },
       {
         "roman": "pucchṇā",
-        "gloss": "to ask; will ask [infinitive expressing intended action here]",
+        "gloss": "to ask; will ask",
         "sourceTokenIndex": 9
       }
     ],
@@ -1901,16 +1901,16 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dunīā̃ de vicc mande bhāg kiũ baṇāe",
-    "english": "{5:Why }{6:did you create }{3:ill }{4:fortune }{0,1,2:in the world?}",
+    "english": "{5:why }{6:did you make }{3:such bad }{4:luck }{0,1,2:in this world?}",
     "words": [
       {
         "roman": "Dunīā̃",
-        "gloss": "the world [feminine singular noun, not multiple worlds]",
+        "gloss": "the world",
         "sourceTokenIndex": 0
       },
       {
         "roman": "de",
-        "gloss": "of [genitive]",
+        "gloss": "of",
         "sourceTokenIndex": 1
       },
       {
@@ -1935,7 +1935,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṇāe",
-        "gloss": "made; created [completed action]",
+        "gloss": "made; created",
         "sourceTokenIndex": 6
       }
     ],
@@ -2008,26 +2008,26 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hā̃ ro ro ke maĩ tā̃ maiyā tere kolõ pucchṇā",
-    "english": "{0:Yes, }{1:weeping, }{2,3:weeping, }{6:Mother, }{4,5:I }{9:will ask }{7,8:you this:}",
+    "english": "{0:Yes, }{1:weeping, }{2,3:weeping, }{6:Mother, }{4,5:I }{9:must ask }{7,8:you this:}",
     "words": [
       {
         "roman": "Hā̃",
-        "gloss": "yes [emphatic sung particle]",
+        "gloss": "yes",
         "sourceTokenIndex": 0
       },
       {
         "roman": "ro",
-        "gloss": "weep; weeping [repetition conveys ongoing weeping]",
+        "gloss": "weep; weeping",
         "sourceTokenIndex": 1
       },
       {
         "roman": "ro",
-        "gloss": "weep; weeping [repetition conveys ongoing weeping]",
+        "gloss": "weep; weeping",
         "sourceTokenIndex": 1
       },
       {
         "roman": "ke",
-        "gloss": "having [links the preceding action to the next]",
+        "gloss": "having",
         "sourceTokenIndex": 3
       },
       {
@@ -2037,27 +2037,27 @@ window.SONG_LINES = {
       },
       {
         "roman": "tā̃",
-        "gloss": "indeed; as for [contrastive or emphatic particle]",
+        "gloss": "indeed; as for",
         "sourceTokenIndex": 5
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother [affectionate address]",
+        "gloss": "Mother",
         "sourceTokenIndex": 6
       },
       {
         "roman": "tere",
-        "gloss": "you; your [oblique; tere kolõ: of/from you]",
+        "gloss": "you; your",
         "sourceTokenIndex": 7
       },
       {
         "roman": "kolõ",
-        "gloss": "from; of [with asking: ask you]",
+        "gloss": "from; of",
         "sourceTokenIndex": 8
       },
       {
         "roman": "pucchṇā",
-        "gloss": "to ask; will ask [infinitive expressing intended action here]",
+        "gloss": "to ask; will ask",
         "sourceTokenIndex": 9
       }
     ],
@@ -2136,26 +2136,26 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hā̃ ro ro ke maĩ tā̃ maĩ tā̃ tere kolõ pucchṇā",
-    "english": "{0:Yes, }{1:weeping, }{2,3:weeping, }{4:I}—{5:yes, }{6:I}—{7,10:will ask }{8,9:you this:}",
+    "english": "{0:Yes, }{1:weeping, }{2,3:weeping, }{4:I, }{5:yes, }{6:I }{7,10:must ask }{8,9:you this:}",
     "words": [
       {
         "roman": "Hā̃",
-        "gloss": "yes [emphatic sung particle]",
+        "gloss": "yes",
         "sourceTokenIndex": 0
       },
       {
         "roman": "ro",
-        "gloss": "weep; weeping [repetition conveys ongoing weeping]",
+        "gloss": "weep; weeping",
         "sourceTokenIndex": 1
       },
       {
         "roman": "ro",
-        "gloss": "weep; weeping [repetition conveys ongoing weeping]",
+        "gloss": "weep; weeping",
         "sourceTokenIndex": 1
       },
       {
         "roman": "ke",
-        "gloss": "having [links the preceding action to the next]",
+        "gloss": "having",
         "sourceTokenIndex": 3
       },
       {
@@ -2165,7 +2165,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tā̃",
-        "gloss": "indeed; as for [contrastive or emphatic particle]",
+        "gloss": "indeed; as for",
         "sourceTokenIndex": 5
       },
       {
@@ -2175,22 +2175,22 @@ window.SONG_LINES = {
       },
       {
         "roman": "tā̃",
-        "gloss": "indeed; as for [contrastive or emphatic particle]",
+        "gloss": "indeed; as for",
         "sourceTokenIndex": 5
       },
       {
         "roman": "tere",
-        "gloss": "you; your [oblique; tere kolõ: of/from you]",
+        "gloss": "you; your",
         "sourceTokenIndex": 8
       },
       {
         "roman": "kolõ",
-        "gloss": "from; of [with asking: ask you]",
+        "gloss": "from; of",
         "sourceTokenIndex": 9
       },
       {
         "roman": "pucchṇā",
-        "gloss": "to ask; will ask [infinitive expressing intended action here]",
+        "gloss": "to ask; will ask",
         "sourceTokenIndex": 10
       }
     ],

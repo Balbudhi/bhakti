@@ -90,7 +90,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mere Sāī̃ ke darbār mẽ dekho lagā hai melā",
-    "english": "{4:In }{3:the court }{0,1,2:of my Sai, }{5:look, }{8:a fair }{6,7:has gathered}",
+    "english": "{4:In }{3:the court }{2:of }{0:my }{1:Sāī, }{5:look, }{8:a fair }{6,7:is on;}",
     "words": [
       {
         "roman": "Mere",
@@ -100,7 +100,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāī̃",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -124,13 +124,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dekho",
-        "gloss": "look; behold",
+        "gloss": "look",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagā",
-        "gloss": "gathered; set up",
+        "gloss": "set up",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -142,7 +142,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "melā",
-        "gloss": "fair; festive gathering",
+        "gloss": "fair",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -209,7 +209,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mere Bābā ke darbār mẽ dekho lagā hai melā",
-    "english": "{4:In }{3:the court }{0,1,2:of my Baba, }{5:look, }{8:a fair }{6,7:has gathered}",
+    "english": "{4:in }{3:the court }{2:of }{0:my }{1:Bābā, }{5:look, }{8:a fair }{6,7:is on.}",
     "words": [
       {
         "roman": "Mere",
@@ -219,7 +219,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bābā",
-        "gloss": "father; revered master",
+        "gloss": "father; loving name for the Guru; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -243,13 +243,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dekho",
-        "gloss": "look; behold",
+        "gloss": "look",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagā",
-        "gloss": "gathered; set up",
+        "gloss": "set up",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -261,7 +261,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "melā",
-        "gloss": "fair; festive gathering",
+        "gloss": "fair",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -328,17 +328,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Koī āyā hai aurõ ko lekar āyā koī akelā",
-    "english": "{0,1,2:Someone has come }{3,4,5:bringing others along; }{7:someone }{6:has come }{8:alone}",
+    "english": "{0:One }{1,2:has come }{5:bringing }{3,4:others along, }{7:another }{6:has come }{8:alone.}",
     "words": [
       {
         "roman": "Koī",
-        "gloss": "someone; one",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āyā",
-        "gloss": "came; arrived",
+        "gloss": "came",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -356,31 +356,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "[accusative marker]",
+        "gloss": "marks whom he brings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lekar",
-        "gloss": "bringing along; having taken",
+        "gloss": "bringing along",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āyā",
-        "gloss": "came; arrived",
+        "gloss": "came",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "someone; another",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "akelā",
-        "gloss": "alone; solitary",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -441,11 +441,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Koī āyā charaṇ chhūne koī āyā pūjā karne",
-    "english": "{0:Someone }{1:came }{2,3:to touch his feet, }{4:someone }{5:came }{6,7:to perform worship}",
+    "english": "{0:One }{1:came }{3:to touch }{2:his feet, }{4:another }{5:came }{6,7:to worship.}",
     "words": [
       {
         "roman": "Koī",
-        "gloss": "someone; one",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -457,7 +457,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "charaṇ",
-        "gloss": "holy feet; feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -469,7 +469,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "koī",
-        "gloss": "someone; another",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -481,13 +481,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūjā",
-        "gloss": "worship; ritual veneration",
+        "gloss": "worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karne",
-        "gloss": "to do; to offer",
+        "gloss": "to do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -530,7 +530,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āyā hai koī dīn dukhī",
-    "english": "{2:Someone }{3:destitute }{4:and suffering }{1:has }{0:come}",
+    "english": "{2:Someone }{0,1:has come, }{3:poor }{4:and in pain,}",
     "words": [
       {
         "roman": "Āyā",
@@ -546,19 +546,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "koī",
-        "gloss": "someone; some",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīn",
-        "gloss": "destitute; humble; helpless",
+        "gloss": "poor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukhī",
-        "gloss": "suffering person; sorrowful",
+        "gloss": "in pain, sorrowful",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -625,11 +625,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O... āyā hai koī dīn dukhī apne dukh sunāne",
-    "english": "{0:Oh... }{3:someone }{4:destitute }{5:and suffering }{2:has }{1:come }{8:to recount }{6,7:their sorrows}",
+    "english": "{0:O… }{3:someone }{1,2:has come, }{4:poor }{5:and in pain, }{8:to tell }{6:his }{7:sorrows.}",
     "words": [
       {
         "roman": "O...",
-        "gloss": "oh",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -647,19 +647,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "koī",
-        "gloss": "someone; some",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīn",
-        "gloss": "destitute; humble",
+        "gloss": "poor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukhī",
-        "gloss": "suffering person; sorrowful",
+        "gloss": "in pain, sorrowful",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -671,13 +671,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dukh",
-        "gloss": "sorrows; pains",
+        "gloss": "sorrows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sunāne",
-        "gloss": "to tell; to recount",
+        "gloss": "to tell",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -744,7 +744,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rājā āye raṅk bhī āye āye re sādhū faqīr",
-    "english": "{0:Kings }{1:came, }{2,3,4:paupers too came; }{6,7:ascetics }{8:and mendicants }{5:came}",
+    "english": "{0:Kings }{1:came, }{2:beggars }{3:too }{4:came, }{7:holy men }{5,6:came }{8:and fakirs,}",
     "words": [
       {
         "roman": "Rājā",
@@ -760,13 +760,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅk",
-        "gloss": "paupers; beggars",
+        "gloss": "beggars",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "also; even",
+        "gloss": "also",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -784,19 +784,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "oh; indeed",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sādhū",
-        "gloss": "ascetics; holy seekers",
+        "gloss": "holy men",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "faqīr",
-        "gloss": "mendicants; Sufi dervishes",
+        "gloss": "fakirs, holy beggars",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -833,11 +833,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Paṇḍit āye jogī āye",
-    "english": "{0:Scholars }{1:came, }{2:yogis }{3:came}",
+    "english": "{0:scholars }{1:came, }{2:yogīs }{3:came,}",
     "words": [
       {
         "roman": "Paṇḍit",
-        "gloss": "learned scholars; priests",
+        "gloss": "scholars",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -849,7 +849,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jogī",
-        "gloss": "yogis; renunciants",
+        "gloss": "yogīs",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -916,17 +916,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O... paṇḍit āye jogī āye oṛh ke mrigchhālā",
-    "english": "{0:Oh... }{1:scholars }{2:came, }{3:yogis }{4:came }{5,6:draped in }{7:deerskin}",
+    "english": "{0:O… }{1:scholars }{2:came, }{3:yogīs }{4:came, }{5,6:wrapped }{7:in deerskin.}",
     "words": [
       {
         "roman": "O...",
-        "gloss": "oh",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṇḍit",
-        "gloss": "learned scholars; priests",
+        "gloss": "scholars",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -938,7 +938,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jogī",
-        "gloss": "yogis; renunciants",
+        "gloss": "yogīs",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -950,19 +950,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "oṛh",
-        "gloss": "having draped; having wrapped around",
+        "gloss": "wrapped in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "[conjunctive participle marker]",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mrigchhālā",
-        "gloss": "deerskin garment; ascetic hide",
+        "gloss": "deerskin",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1035,17 +1035,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bābā kī god mẽ khelẽ re bachche charaṇõ mẽ dukhiyāre",
-    "english": "{3:In }{0,1:Baba's }{2:lap }{6:children }{4,5:play, }{8:at }{7:his feet }{9:are the afflicted}",
+    "english": "{3:In }{0,1:Bābā’s }{2:lap }{6:the children }{4,5:play, }{8:at }{7:his feet }{9:are those in pain.}",
     "words": [
       {
         "roman": "Bābā",
-        "gloss": "father; revered master",
+        "gloss": "father; loving name for the Guru; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of ['s]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1069,7 +1069,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "oh; indeed",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1081,19 +1081,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "charaṇõ",
-        "gloss": "feet [holy feet]",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mẽ",
-        "gloss": "at; in",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukhiyāre",
-        "gloss": "afflicted ones; suffering people",
+        "gloss": "those in pain",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1136,35 +1136,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Param brahm Śrī Sāī̃ virāje",
-    "english": "{0,1:The Supreme Reality, }{2,3:Sri Sai, }{4:presides in majesty}",
+    "english": "{0:The supreme }{1:Absolute, }{2:Śrī }{3:Sāī, }{4:sits in glory,}",
     "words": [
       {
         "roman": "Param",
-        "gloss": "supreme; ultimate",
+        "gloss": "supreme",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "brahm",
-        "gloss": "Supreme Reality; Brahman",
+        "gloss": "the Absolute",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śrī",
-        "gloss": "revered; holy",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāī̃",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "virāje",
-        "gloss": "sits gracefully; presides; reigns",
+        "gloss": "sits in splendor",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1231,59 +1231,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O... param brahm Śrī Sāī̃ virāje sabko inhone pālā",
-    "english": "{0:Oh... }{1,2:the Supreme Reality, }{3,4:Sri Sai, }{5:presides in majesty; }{7:He }{8:has nurtured }{6:everyone}",
+    "english": "{0:O… }{1:the supreme }{2:Absolute, }{3:Śrī }{4:Sāī, }{5:sits in glory; }{7:it is he }{8:who has cared for }{6:everyone.}",
     "words": [
       {
         "roman": "O...",
-        "gloss": "oh",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "param",
-        "gloss": "supreme; ultimate",
+        "gloss": "supreme",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "brahm",
-        "gloss": "Supreme Reality; Brahman",
+        "gloss": "the Absolute",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śrī",
-        "gloss": "revered; holy",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāī̃",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "virāje",
-        "gloss": "sits gracefully; presides; reigns",
+        "gloss": "sits in splendor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabko",
-        "gloss": "everyone; all beings",
+        "gloss": "everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "inhone",
-        "gloss": "he [honorific ergative]",
+        "gloss": "he, the very one here",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pālā",
-        "gloss": "nurtured; sustained; protected",
+        "gloss": "nurtured, brought up",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1397,10 +1397,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 32.72,
-    "end": 38.0
+    "end": 38
   },
   {
-    "start": 38.0,
+    "start": 38,
     "end": 43.73
   },
   {

@@ -59,19 +59,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ho...",
-        "gloss": "O (interjection of calling)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "come (verb stem)",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāo...",
-        "gloss": "go / come (imperative auxiliary)",
+        "gloss": "do come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -96,17 +96,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāī̃ bābā...",
-    "english": "{0,1:Sai Baba...}",
+    "english": "{0,1:Sāī Bābā...}",
     "words": [
       {
         "roman": "sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā...",
-        "gloss": "father; revered master",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -135,13 +135,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ā",
-        "gloss": "come (verb stem)",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāo...",
-        "gloss": "go / come (imperative auxiliary)",
+        "gloss": "do come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -214,65 +214,65 @@ window.SONG_LINES = {
       }
     ],
     "roman": "man ke pāvan mandir mẽ prāṇõ ke thirakate spandan mẽ",
-    "english": "{4:In }{2:the sacred }{3:temple }{0,1:of the mind, }{9:in }{7:the dancing }{8:pulse }{5,6:of life,}",
+    "english": "{4:Into }{2:the pure }{3:temple }{0,1:of the heart, }{9:into }{7:the dancing }{8:beat }{6:of }{5:the breath of life,}",
     "words": [
       {
         "roman": "man",
-        "gloss": "mind; inner heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masculine oblique genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāvan",
-        "gloss": "sacred; pure",
+        "gloss": "pure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mandir",
-        "gloss": "temple; sanctum",
+        "gloss": "temple",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mẽ",
-        "gloss": "in; into (locative postposition)",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇõ",
-        "gloss": "vital breaths; life-forces (plural oblique)",
+        "gloss": "breaths of life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masculine oblique genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thirakate",
-        "gloss": "quivering; dancing; fluttering (masculine oblique imperfective participle)",
+        "gloss": "dancing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "spandan",
-        "gloss": "pulsation; rhythmic vibration",
+        "gloss": "beat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mẽ",
-        "gloss": "in; into (locative postposition)",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -315,35 +315,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāī̃ bābā tum ā jāo,",
-    "english": "{0,1:Sai Baba, }{2,3,4:come, }",
+    "english": "{0:Sāī }{1:Bābā, }{2,3,4:come!}",
     "words": [
       {
         "roman": "sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tum",
-        "gloss": "you (2nd person pronoun)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "come (verb stem)",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāo,",
-        "gloss": "go / come (imperative auxiliary)",
+        "gloss": "do come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -386,35 +386,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "man ke pāvan mandir mẽ",
-    "english": "{4:In }{2:the sacred }{3:temple }{0,1:of the mind}",
+    "english": "{4:Into }{2:the pure }{3:temple }{0,1:of the heart}",
     "words": [
       {
         "roman": "man",
-        "gloss": "mind; inner heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masculine oblique genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāvan",
-        "gloss": "sacred; pure",
+        "gloss": "pure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mandir",
-        "gloss": "temple; sanctum",
+        "gloss": "temple",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mẽ",
-        "gloss": "in; into (locative postposition)",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -487,7 +487,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum to sabase pāvan ho, tum karuṇā ke sāvan ho",
-    "english": "{0:You }{1:indeed }{4:are }{2,3:the purest of all, }{5:you }{9:are }{8:the monsoon }{7:of }{6:compassion,}",
+    "english": "{0,1:You }{4:are }{3:the purest }{2:of all, }{5:you }{9:are }{8:the monsoon rain }{7:of }{6:compassion;}",
     "words": [
       {
         "roman": "tum",
@@ -497,25 +497,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed; truly (emphatic particle)",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabase",
-        "gloss": "than all; of all (superlative)",
+        "gloss": "of all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāvan",
-        "gloss": "pure; sacred",
+        "gloss": "pure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho,",
-        "gloss": "are (2nd person present copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -527,25 +527,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "karuṇā",
-        "gloss": "compassion; mercy",
+        "gloss": "compassion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāvan",
-        "gloss": "monsoon rain; rainy season (Shravana)",
+        "gloss": "month of the monsoon rains",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "are (2nd person present copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -612,7 +612,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum dayā ke ākāś ho, tum bhagavān sākār ho",
-    "english": "{0:You }{4:are }{3:the sky }{2:of }{1:mercy, }{5:you }{8:are }{6:God }{7:embodied}",
+    "english": "{0:you }{4:are }{3:the sky }{2:of }{1:mercy, }{5:you }{8:are }{6:the Blessed Lord }{7:in visible form.}",
     "words": [
       {
         "roman": "tum",
@@ -622,25 +622,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "dayā",
-        "gloss": "mercy; grace; kindness",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ākāś",
-        "gloss": "sky; infinite expanse",
+        "gloss": "sky",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho,",
-        "gloss": "are (2nd person present copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -652,19 +652,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavān",
-        "gloss": "possessing fortune and glory; Blessed Lord",
+        "gloss": "the Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sākār",
-        "gloss": "embodied; endowed with form",
+        "gloss": "in visible form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "are (2nd person present copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -701,7 +701,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum bhagavān sākār ho",
-    "english": "{0:You }{3:are }{1:God }{2:embodied}",
+    "english": "{0:You }{3:are }{1:the Blessed Lord }{2:in visible form.}",
     "words": [
       {
         "roman": "tum",
@@ -711,19 +711,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavān",
-        "gloss": "possessing fortune and glory; Blessed Lord",
+        "gloss": "the Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sākār",
-        "gloss": "embodied; manifest with form",
+        "gloss": "in visible form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "are (2nd person present copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -796,11 +796,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tīrath sāre tum mẽ haĩ, tum mantrõ ke prakāś ho",
-    "english": "{1:All }{0:pilgrimage places }{4:are }{2,3:within you, }{5:you }{9:are }{8:the light }{7:of }{6:mantras,}",
+    "english": "{1:All }{0:the places of pilgrimage }{4:are }{2,3:in you, }{5:you }{9:are }{8:the light }{7:of }{6:the mantras;}",
     "words": [
       {
         "roman": "tīrath",
-        "gloss": "pilgrimage places; holy fords",
+        "gloss": "places of pilgrimage",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -812,19 +812,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "tum",
-        "gloss": "you (pronoun)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mẽ",
-        "gloss": "in (locative postposition)",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haĩ,",
-        "gloss": "are (3rd person plural present copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -836,25 +836,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "mantrõ",
-        "gloss": "sacred chants; mantras (plural oblique)",
+        "gloss": "mantras, sacred chants",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prakāś",
-        "gloss": "light; illumination; radiance",
+        "gloss": "light",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "are (2nd person present copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -933,7 +933,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sab dharmõ ke sār ho tum, viśva ke ādhār ho tum",
-    "english": "{5:You }{4:are }{3:the essence }{2:of }{0,1:all religious traditions}, {10:you }{9:are }{8:the foundation }{6,7:of the universe,}",
+    "english": "{5:you }{4:are }{3:the essence }{2:of }{0:all }{1:religions, }{10:you }{9:are }{8:the ground }{7:of }{6:the universe.}",
     "words": [
       {
         "roman": "sab",
@@ -943,25 +943,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharmõ",
-        "gloss": "religious traditions; faiths",
+        "gloss": "religions",
         "concept_key": "dharma",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sār",
-        "gloss": "essence; core truth",
+        "gloss": "essence",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "are (2nd person present copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -973,25 +973,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "viśva",
-        "gloss": "universe; cosmos",
+        "gloss": "universe",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādhār",
-        "gloss": "foundation; support; ground",
+        "gloss": "foundation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "are (2nd person present copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1040,29 +1040,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viśva ke ādhār ho tum",
-    "english": "{4:You }{3:are }{2:the foundation }{0,1:of the universe}",
+    "english": "{4:You }{3:are }{2:the ground }{1:of }{0:the universe.}",
     "words": [
       {
         "roman": "viśva",
-        "gloss": "universe; cosmos",
+        "gloss": "universe",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādhār",
-        "gloss": "foundation; support; ground",
+        "gloss": "foundation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "are (2nd person present copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1147,7 +1147,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum pūjā phir arpaṇ tum, jag māyā ke ant ho tum",
-    "english": "{0:You are }{1:worship, }{2:then }{4:you are }{3:the offering; }{10:you }{9:are }{8:the end }{7:of }{5:worldly }{6:enchantment},",
+    "english": "{0:You }{1:are the worship, }{2:and again }{4:you }{3:are the offering; }{10:you }{9:are }{8:the end }{7:of }{5:the world’s }{6:illusion;}",
     "words": [
       {
         "roman": "tum",
@@ -1157,19 +1157,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūjā",
-        "gloss": "worship; ritual adoration",
+        "gloss": "worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phir",
-        "gloss": "then; also; furthermore",
+        "gloss": "then again",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "arpaṇ",
-        "gloss": "offering; devotional surrender",
+        "gloss": "offering",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1181,31 +1181,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "jag",
-        "gloss": "world; worldly",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māyā",
-        "gloss": "enchantment; the veiling power of worldly appearance",
+        "gloss": "illusion",
         "concept_key": "maya",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ant",
-        "gloss": "end; cessation; dissolution",
+        "gloss": "end",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "are (2nd person present copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1296,35 +1296,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāre jagat kī śakti ho tum, sabake hṛday kī bhakti ho tum",
-    "english": "{5:You }{4:are }{3:the power }{2:of }{0,1:the whole world, }{11:you }{10:are }{9:the devotion }{8:in }{6,7:every heart,}",
+    "english": "{5:you }{4:are }{3:the power }{2:of }{0:the whole }{1:world, }{11:you }{10:are }{9:the devotion }{6,7,8:in every heart.}",
     "words": [
       {
         "roman": "sāre",
-        "gloss": "all; entire (oblique masculine)",
+        "gloss": "whole",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagat",
-        "gloss": "world; creation",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śakti",
-        "gloss": "power; primal energy",
+        "gloss": "power",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "are (2nd person present copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1336,31 +1336,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "sabake",
-        "gloss": "of everyone; of all",
+        "gloss": "everyone’s",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hṛday",
-        "gloss": "heart; innermost self",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion; loving adoration",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "are (2nd person present copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1415,35 +1415,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sabake hṛday kī bhakti ho tum",
-    "english": "{5:You }{4:are }{3:the devotion }{2:in }{0,1:every heart}",
+    "english": "{5:You }{4:are }{3:the devotion }{0,1,2:in every heart.}",
     "words": [
       {
         "roman": "sabake",
-        "gloss": "of everyone; of all",
+        "gloss": "everyone’s",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hṛday",
-        "gloss": "heart; innermost self",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion; loving adoration",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "are (2nd person present copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1474,17 +1474,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāī̃ bābā...",
-    "english": "{0,1:Sai Baba...}",
+    "english": "{0,1:Sāī Bābā...}",
     "words": [
       {
         "roman": "sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā...",
-        "gloss": "father; revered master",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1513,13 +1513,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ā",
-        "gloss": "come (verb stem)",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāo...",
-        "gloss": "go / come (imperative auxiliary)",
+        "gloss": "do come",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -53,23 +53,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pārvatī Devī Mahāmāyāvinī",
-    "english": "{1:Goddess }{0:Pārvatī}{2:, she who wields great cosmic creative power}",
+    "english": "{1:Goddess }{0:Pārvatī, }{2:great mistress of illusion,}",
     "words": [
       {
         "roman": "Pārvatī",
-        "gloss": "mountain-born Goddess; Śiva’s consort; Pārvatī",
+        "gloss": "daughter of the mountain; Śiva’s consort; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Devī",
-        "gloss": "Goddess; divine Lady",
+        "gloss": "Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Mahāmāyāvinī",
-        "gloss": "she who wields great cosmic creative power; mahā-māyāvinī",
+        "gloss": "great mistress of illusion; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -88,11 +88,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pārvatī",
-    "english": "{0:Parvati}",
+    "english": "{0:Pārvatī,}",
     "words": [
       {
         "roman": "Pārvatī",
-        "gloss": "mountain-born Goddess; Śiva’s consort; Pārvatī",
+        "gloss": "daughter of the mountain; Śiva’s consort; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -117,17 +117,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Madhubhāṣiṇī Sukhadāyinī",
-    "english": "{0:Sweet-spoken one}, {1:bestower of joy}",
+    "english": "{0:honey-voiced, }{1:giver of joy,}",
     "words": [
       {
         "roman": "Madhubhāṣiṇī",
-        "gloss": "sweet-spoken; one whose speech is honey-sweet",
+        "gloss": "she whose speech is honey",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sukhadāyinī",
-        "gloss": "giver of joy; bestower of happiness",
+        "gloss": "giver of joy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -164,29 +164,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hara kī Priyā Manamohinī",
-    "english": "{2:Beloved}{1: of }{0:Hara}{3:, enchantress of the mind}",
+    "english": "{0:Hara’s }{1,2:beloved, }{3:enchantress of the heart,}",
     "words": [
       {
         "roman": "Hara",
-        "gloss": "remover of distress; Śiva",
+        "gloss": "the one who takes away; Pārvatī’s husband; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Priyā",
-        "gloss": "beloved consort",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Manamohinī",
-        "gloss": "enchantress of the mind; mind-captivating one",
+        "gloss": "enchantress of the heart",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -211,17 +211,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Duḥkha Bhañjanī",
-    "english": "{1:Shatterer of }{0:sorrow}",
+    "english": "{1:breaker }{0:of sorrow,}",
     "words": [
       {
         "roman": "Duḥkha",
-        "gloss": "sorrow; distress; suffering",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bhañjanī",
-        "gloss": "shatterer; destroyer; dispeller",
+        "gloss": "breaker",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -270,29 +270,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Duḥkha Bhañjanī Giri kī Sutā Nārāyaṇī",
-    "english": "{1:Shatterer of }{0:sorrow}, {4:daughter}{3: of the }{2:mountain}{5:, Narayani}",
+    "english": "{1:breaker }{0:of sorrow, }{4:daughter }{3:of }{2:the mountain, }{5:Nārāyaṇī,}",
     "words": [
       {
         "roman": "Duḥkha",
-        "gloss": "sorrow; distress; suffering",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bhañjanī",
-        "gloss": "shatterer; destroyer; dispeller",
+        "gloss": "breaker",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Giri",
-        "gloss": "mountain (Himavat)",
+        "gloss": "mountain, Himālaya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -304,7 +304,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Nārāyaṇī",
-        "gloss": "embodied power of Nārāyaṇa; Nārāyaṇī",
+        "gloss": "Nārāyaṇa’s own power; the Goddess; Nārāyaṇī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -335,23 +335,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kālī Asura Nirdalinī",
-    "english": "{0:Kali}{2:, crusher of }{1:demons}",
+    "english": "{0:Kālī, }{2:crusher }{1:of demons,}",
     "words": [
       {
         "roman": "Kālī",
-        "gloss": "dark one; fierce Goddess; Kālī",
+        "gloss": "the dark one; fierce Mother; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Asura",
-        "gloss": "demons; demonic beings",
+        "gloss": "demons",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Nirdalinī",
-        "gloss": "crusher; exterminator; one who pulverizes",
+        "gloss": "crusher",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -388,29 +388,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tuma Śakti Ho Jagatāriṇī",
-    "english": "{0:You }{2:are }{1:power}{3:, deliverer of the world}",
+    "english": "{0:you }{2:are }{1:Power, }{3:who carries the world across.}",
     "words": [
       {
         "roman": "Tuma",
-        "gloss": "you (second-person pronoun used honorifically)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śakti",
-        "gloss": "power; the divine feminine power",
+        "gloss": "power; the Goddess as power itself; Śakti",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Ho",
-        "gloss": "are (second-person present copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Jagatāriṇī",
-        "gloss": "savior of the universe; deliverer who ferries creation across",
+        "gloss": "she who carries the world across",
         "concept_key": "",
         "preserve_in_english": false
       }

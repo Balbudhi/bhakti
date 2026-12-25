@@ -82,7 +82,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mājhā bhāv tujhe caraṇī",
-    "english": "{0:My} {1:devotion} is {3:at} {2:your} {3:feet};",
+    "english": "{0:My}{1: heart’s devotion}{3: is at}{2: your}{3: feet;}",
     "words": [
       {
         "roman": "mājhā",
@@ -90,7 +90,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāv",
-        "gloss": "devotion; inward feeling of love"
+        "gloss": "heartfelt devotion"
       },
       {
         "roman": "tujhe",
@@ -134,7 +134,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tujhe rūp mājhe nayanī",
-    "english": "{0:your} {1:form} is {3:in} {2:my} {3:eyes}.",
+    "english": "{0:your}{1: form}{3: is in}{2: my}{3: eyes.}",
     "words": [
       {
         "roman": "tujhe",
@@ -174,7 +174,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāpaḍlo ekāmekā",
-    "english": "{0:We have found} {1:one another};",
+    "english": "{0:We have found}{1: each other;}",
     "words": [
       {
         "roman": "sāpaḍlo",
@@ -218,15 +218,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "janmo janmī nohe suṭkā",
-    "english": "{0,1:birth after birth}, {2:there is no} {3:escape}.",
+    "english": "{0:birth}{1: after birth}{2: there is no}{3: escape.}",
     "words": [
       {
         "roman": "janmo",
-        "gloss": "birth; repeated with janmī for successive births"
+        "gloss": "birth"
       },
       {
         "roman": "janmī",
-        "gloss": "in birth; repeated expression birth after birth"
+        "gloss": "in birth after birth"
       },
       {
         "roman": "nohe",
@@ -258,7 +258,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nohe suṭkā",
-    "english": "{0:There is no} {1:escape}.",
+    "english": "{0:There is no}{1: escape.}",
     "words": [
       {
         "roman": "nohe",
@@ -302,11 +302,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tvā moḍilī mājhī māyā",
-    "english": "{0:You} {1:broke} {2:my} {3:worldly attachment};",
+    "english": "{0:You}{1: broke}{2: my}{3: ties to the world;}",
     "words": [
       {
         "roman": "tvā",
-        "gloss": "you, as agent"
+        "gloss": "you"
       },
       {
         "roman": "moḍilī",
@@ -318,7 +318,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māyā",
-        "gloss": "worldly attachment; the entanglement that binds the speaker"
+        "gloss": "attachment to the world"
       }
     ],
     "nameTable": false,
@@ -342,11 +342,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tvā moḍilī",
-    "english": "{0:You} {1:broke}…",
+    "english": "{0:You}{1: broke…}",
     "words": [
       {
         "roman": "tvā",
-        "gloss": "you, as agent"
+        "gloss": "you"
       },
       {
         "roman": "moḍilī",
@@ -398,11 +398,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tvā moḍilī tvā moḍilī mājhī māyā",
-    "english": "{0:You} {1:broke}… {2:You} {3:broke} {4:my} {5:worldly attachment};",
+    "english": "{0:You}{1: broke…}{2: You}{3: broke}{4: my}{5: ties to the world;}",
     "words": [
       {
         "roman": "tvā",
-        "gloss": "you, as agent"
+        "gloss": "you"
       },
       {
         "roman": "moḍilī",
@@ -410,7 +410,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tvā",
-        "gloss": "you, as agent"
+        "gloss": "you"
       },
       {
         "roman": "moḍilī",
@@ -422,7 +422,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māyā",
-        "gloss": "worldly attachment; the entanglement that binds the speaker"
+        "gloss": "attachment to the world"
       }
     ],
     "nameTable": false,
@@ -464,7 +464,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mī to daḍlo tujhiyā pāyā",
-    "english": "{0:I} {1:indeed} {2:hid myself} {4:at} {3:your} {4:feet}.",
+    "english": "{0:and I,}{1: for my part,}{2: hid}{4: at}{3: your}{4: feet.}",
     "words": [
       {
         "roman": "mī",
@@ -472,7 +472,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed; emphatic resumption"
+        "gloss": "for my part"
       },
       {
         "roman": "daḍlo",
@@ -520,11 +520,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tvā maj mokalile videhī",
-    "english": "{0:You} {2:set} {1:me} {2:free}, {3:bodiless};",
+    "english": "{0:You}{2: set}{1: me}{2: free,}{3: free even of the body;}",
     "words": [
       {
         "roman": "tvā",
-        "gloss": "you, as agent"
+        "gloss": "you"
       },
       {
         "roman": "maj",
@@ -536,7 +536,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "videhī",
-        "gloss": "bodiless; beyond identification with the body"
+        "gloss": "bodiless; free of being the body"
       }
     ],
     "nameTable": false,
@@ -572,7 +572,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mī tuj ghātle hṛdayī",
-    "english": "{0:I} {2:placed} {1:you} {3:in my heart}.",
+    "english": "{0:I}{2: put}{1: you}{3: in my heart,}",
     "words": [
       {
         "roman": "mī",
@@ -612,7 +612,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghātle hṛdayī",
-    "english": "{0:placed you} {1:in my heart}.",
+    "english": "{0:put you}{1: in my heart.}",
     "words": [
       {
         "roman": "ghātle",
@@ -656,7 +656,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmā mhaṇe gā sujāṇā",
-    "english": "{0:Nāmā} {1:says}, “{2:O} {3:wise one},",
+    "english": "{0:Nāmā}{1: says:}{2: O}{3: wise one,}",
     "words": [
       {
         "roman": "nāmā",
@@ -668,7 +668,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gā",
-        "gloss": "familiar vocative particle"
+        "gloss": "O, said to one held dear"
       },
       {
         "roman": "sujāṇā",
@@ -702,7 +702,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmā nāmā mhaṇe",
-    "english": "{0:Nāmā}… {1:Nāmā} {2:says}…",
+    "english": "{0:Nāmā…}{1: Nāmā}{2: says…}",
     "words": [
       {
         "roman": "nāmā",
@@ -756,7 +756,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmā mhaṇe gā sujāṇā sujāṇā",
-    "english": "{0:Nāmā} {1:says}, “{2:O} {3:wise one}, {4:O wise one}…",
+    "english": "{0:Nāmā}{1: says:}{2: O}{3: wise one,}{4: wise one,}",
     "words": [
       {
         "roman": "nāmā",
@@ -768,7 +768,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gā",
-        "gloss": "familiar vocative particle"
+        "gloss": "O, said to one held dear"
       },
       {
         "roman": "sujāṇā",
@@ -812,23 +812,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāṅg koṇe ṭhagvile koṇā",
-    "english": "{0:tell me}—{1:who} has {2:tricked} {3:whom}?”",
+    "english": "{0:tell me,}{1: who}{2: has fooled}{3: whom?}",
     "words": [
       {
         "roman": "sāṅg",
-        "gloss": "tell; imperative"
+        "gloss": "tell"
       },
       {
         "roman": "koṇe",
-        "gloss": "who, as agent"
+        "gloss": "who"
       },
       {
         "roman": "ṭhagvile",
-        "gloss": "tricked; deceived"
+        "gloss": "fooled"
       },
       {
         "roman": "koṇā",
-        "gloss": "whom, as object"
+        "gloss": "whom"
       }
     ],
     "nameTable": false,
@@ -876,7 +876,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mājhā mājhā mājhā bhāv tujhe caraṇī",
-    "english": "{0:My}… {1:My}… {2:My} {3:devotion} is {5:at} {4:your} {5:feet};",
+    "english": "{0:My…}{1: my…}{2: my}{3: heart’s devotion}{5: is at}{4: your}{5: feet;}",
     "words": [
       {
         "roman": "mājhā",
@@ -892,7 +892,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāv",
-        "gloss": "devotion; inward feeling of love"
+        "gloss": "heartfelt devotion"
       },
       {
         "roman": "tujhe",
@@ -942,7 +942,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mājhā mājhā bhāv tujhe caraṇī",
-    "english": "{0:My}… {1:My} {2:devotion} is {4:at} {3:your} {4:feet};",
+    "english": "{0:My…}{1: my}{2: heart’s devotion}{4: is at}{3: your}{4: feet;}",
     "words": [
       {
         "roman": "mājhā",
@@ -954,7 +954,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāv",
-        "gloss": "devotion; inward feeling of love"
+        "gloss": "heartfelt devotion"
       },
       {
         "roman": "tujhe",
@@ -1149,22 +1149,22 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 48.9,
-    "end": 66.0
+    "end": 66
   },
   {
-    "start": 66.0,
-    "end": 84.0
+    "start": 66,
+    "end": 84
   },
   {
-    "start": 84.0,
+    "start": 84,
     "end": 90.1
   },
   {
     "start": 90.1,
-    "end": 93.0
+    "end": 93
   },
   {
-    "start": 93.0,
+    "start": 93,
     "end": 104.7
   },
   {
@@ -1197,10 +1197,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 172.4,
-    "end": 184.0
+    "end": 184
   },
   {
-    "start": 184.0,
+    "start": 184,
     "end": 189.8
   },
   {
@@ -1217,10 +1217,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 231.3,
-    "end": 234.0
+    "end": 234
   },
   {
-    "start": 234.0,
+    "start": 234,
     "end": 245.9
   },
   {
@@ -1245,10 +1245,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 318.2,
-    "end": 324.0
+    "end": 324
   },
   {
-    "start": 324.0,
+    "start": 324,
     "end": 335.7
   },
   {

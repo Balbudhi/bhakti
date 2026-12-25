@@ -79,29 +79,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Gaṇēśa gaṇanāthā dayānidhi",
-    "english": "{0:Hail, }{1:Ganesha, }{2:lord of the celestial hosts, }{3:ocean of compassion!}",
+    "english": "{0:Hail, }{1:Gaṇeśa, }{2:lord of the hosts, }{3:treasury of compassion!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Gaṇēśa",
-        "gloss": "Lord of the divine attendants; elephant-headed remover of obstacles; Gaṇeśa",
+        "gloss": "lord of Śiva’s hosts; Śiva’s elephant-headed son; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṇanāthā",
-        "gloss": "lord of the celestial hosts",
+        "gloss": "lord of the hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayānidhi",
-        "gloss": "ocean/treasure of compassion",
+        "gloss": "treasury of compassion",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -144,29 +144,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sakala vighna kara dūra hamārē",
-    "english": "{2,3:Dispel }{0:all }{4:our }{1:obstacles!}",
+    "english": "{2:Drive }{3:far away }{0:every }{1:obstacle }{4:of ours!}",
     "words": [
       {
         "roman": "Sakala",
-        "gloss": "all; whole",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vighna",
-        "gloss": "obstacles; hindrances",
+        "gloss": "obstacles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "make; do (imperative)",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūra",
-        "gloss": "far; away; dispelled",
+        "gloss": "far",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -215,7 +215,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mama vandana svīkāra karō Prabhu",
-    "english": "{2,3:Accept }{0:my }{1:salutation, }{4:O Lord,}",
+    "english": "{4:Lord, }{2,3:accept }{0:my }{1:greeting;}",
     "words": [
       {
         "roman": "Mama",
@@ -225,7 +225,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vandana",
-        "gloss": "obeisance; salutation; prayer",
+        "gloss": "reverent greeting",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -237,13 +237,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "karō",
-        "gloss": "do; make (imperative)",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Prabhu",
-        "gloss": "O Lord",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -296,7 +296,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇa",
-        "gloss": "refuge; shelter",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -351,23 +351,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Nandalālā jaya Gōpālā",
-    "english": "{0:Hail }{1:Nandalala, }{2:hail }{3:Gopala!}",
+    "english": "{0:Hail }{1:Nanda’s darling, }{2:hail }{3:Gopāla!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Nandalālā",
-        "gloss": "darling son of Nanda; Kṛṣṇa",
+        "gloss": "Nanda’s darling son; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -410,29 +410,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Nandalālā jaya jaya",
-    "english": "{0:Hail }{1:Nandalala, }{2:hail, }{3:hail!}",
+    "english": "{0:Hail }{1:Nanda’s darling, }{2:hail, }{3:hail!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Nandalālā",
-        "gloss": "son of Nanda; Kṛṣṇa",
+        "gloss": "Nanda’s darling son; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -511,47 +511,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śrī Rādhē Gōvindā mana bhaja lē Hari kā pyārā nāma hai",
-    "english": "{3:O mind, }{4,5:chant }{0,1,2:Shri Radhe Govinda—}{10:it is }{6,7:Hari's }{8:beloved }{9:name!}",
+    "english": "{3:My heart, }{4,5:sing }{0:Śrī }{1:Rādhe }{2:Govinda: }{10:it is }{6,7:Hari’s }{8:own dear }{9:name!}",
     "words": [
       {
         "roman": "Śrī",
-        "gloss": "sacred; holy; radiant",
+        "gloss": "holy, radiant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rādhē",
-        "gloss": "O prosperity; Divine Beloved of Kṛṣṇa; Rādhā",
+        "gloss": "Kṛṣṇa’s beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Gōvindā",
-        "gloss": "O finder of cattle; Divine Cowherd; Kṛṣṇa",
+        "gloss": "finder of cows; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind; heart; inner self",
+        "gloss": "heart, mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaja",
-        "gloss": "chant; remember; worship",
+        "gloss": "sing in worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lē",
-        "gloss": "take (auxiliary marking reflexive benefit)",
+        "gloss": "take for yourself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Hari",
-        "gloss": "remover of suffering; Viṣṇu",
+        "gloss": "he who takes away sorrow; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -563,7 +563,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pyārā",
-        "gloss": "dear; beloved; cherished",
+        "gloss": "dear",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -624,7 +624,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gōpālā Hari kā pyārā nāma hai",
-    "english": "{0:Gopala }{5:is }{1,2:Hari's }{3:beloved }{4:name!}",
+    "english": "{0:Gopāla }{5:is }{1,2:Hari’s }{3:own dear }{4:name!}",
     "words": [
       {
         "roman": "Gōpālā",
@@ -634,7 +634,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Hari",
-        "gloss": "remover of suffering; Viṣṇu",
+        "gloss": "he who takes away sorrow; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -646,7 +646,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pyārā",
-        "gloss": "dear; beloved",
+        "gloss": "dear",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -707,17 +707,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nandalālā Hari kā pyārā nāma hai",
-    "english": "{0:Nandalala }{5:is }{1,2:Hari's }{3:beloved }{4:name!}",
+    "english": "{0:Nanda’s darling }{5:is }{1,2:Hari’s }{3:own dear }{4:name!}",
     "words": [
       {
         "roman": "Nandalālā",
-        "gloss": "son of Nanda",
+        "gloss": "Nanda’s darling son; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Hari",
-        "gloss": "remover of suffering; Viṣṇu",
+        "gloss": "he who takes away sorrow; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -729,7 +729,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pyārā",
-        "gloss": "dear; beloved",
+        "gloss": "dear",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -802,7 +802,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mōra mukuṭa sira gala banamālā kēsara tilaka lagāē",
-    "english": "{0:A peacock }{1:crown }{2:on his head, }{4:a forest garland }{3:around his neck, }{7:wearing }{5:a saffron }{6:forehead mark,}",
+    "english": "{0:A peacock }{1:crown }{2:on his head, }{4:wildflowers }{3:round his neck, }{7:he wears }{5:a saffron }{6:tilak,}",
     "words": [
       {
         "roman": "Mōra",
@@ -818,19 +818,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sira",
-        "gloss": "head; on [his] head",
+        "gloss": "head",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gala",
-        "gloss": "throat; around [his] neck",
+        "gloss": "neck",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banamālā",
-        "gloss": "garland of wild forest flowers (vanamālā)",
+        "gloss": "garland of wildflowers",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -842,13 +842,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tilaka",
-        "gloss": "forehead mark",
+        "gloss": "mark on the forehead",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāē",
-        "gloss": "having applied; wearing",
+        "gloss": "wearing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -879,7 +879,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kēsara tilaka lagāē",
-    "english": "{2:Wearing }{0:a saffron }{1:forehead mark,}",
+    "english": "{2:he wears }{0:a saffron }{1:tilak;}",
     "words": [
       {
         "roman": "Kēsara",
@@ -889,13 +889,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tilaka",
-        "gloss": "forehead mark",
+        "gloss": "mark on the forehead",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāē",
-        "gloss": "having applied; wearing",
+        "gloss": "wearing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -956,11 +956,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vṛndāvana kī kuñja galina mēṁ sabakō nāca nacāyē",
-    "english": "{4:Along }{3:the lanes }{2:through the groves }{0,1:of Vrindavan, }{7:he makes }{5:everyone }{6:dance!}",
+    "english": "{4:in }{3:the lanes }{2:between the groves }{0,1:of Vṛndāvana }{7:he sets }{5:everyone }{6:dancing!}",
     "words": [
       {
         "roman": "Vṛndāvana",
-        "gloss": "Vṛndāvana, the woodland by the Yamunā associated with Kṛṣṇa’s youth",
+        "gloss": "holy basil forest where Kṛṣṇa played; Vṛndāvana",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -972,13 +972,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuñja",
-        "gloss": "bower; grove; arbor",
+        "gloss": "grove",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "galina",
-        "gloss": "lanes; alleyways (oblique plural)",
+        "gloss": "lanes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -990,19 +990,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sabakō",
-        "gloss": "everyone; to all",
+        "gloss": "everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāca",
-        "gloss": "dance (noun)",
+        "gloss": "dance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nacāyē",
-        "gloss": "makes dance (causative verb)",
+        "gloss": "makes dance",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1039,23 +1039,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ōha sabakō nāca nacāyē",
-    "english": "{0:Oh, }{3:he makes }{1:everyone }{2:dance!}",
+    "english": "{0:Oh, }{3:he sets }{1:everyone }{2:dancing!}",
     "words": [
       {
         "roman": "Ōha",
-        "gloss": "oh (exclamation)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabakō",
-        "gloss": "everyone; to all",
+        "gloss": "everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāca",
-        "gloss": "dance (noun)",
+        "gloss": "dance",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1116,17 +1116,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Yamunā kinārē dhēnu carāvē Mādhava Madana Murārī",
-    "english": "{1:On the bank }{0:of the Yamunā, }{4:Mādhava—}{5:Madana, }{6:Murārī—}{3:grazes }{2:the cows.}",
+    "english": "{1:On the banks }{0:of the Yamunā }{3:he grazes }{2:the cows, }{4:Mādhava, }{5:Madana, }{6:Murārī,}",
     "words": [
       {
         "roman": "Yamunā",
-        "gloss": "sacred river associated with Kṛṣṇa's Braj",
+        "gloss": "Kṛṣṇa’s dark river; Yamunā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kinārē",
-        "gloss": "on the bank/shore of",
+        "gloss": "on the bank",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1138,25 +1138,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "carāvē",
-        "gloss": "grazes; pastures",
+        "gloss": "grazes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Mādhava",
-        "gloss": "descendant of Madhu; Kṛṣṇa",
+        "gloss": "lord of spring sweetness; descendant of Madhu; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Madana",
-        "gloss": "enchanter; Kṛṣṇa",
+        "gloss": "he who maddens with love; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Murārī",
-        "gloss": "slayer of Mura; Kṛṣṇa",
+        "gloss": "enemy of the demon Mura; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1187,23 +1187,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mādhava Madana Murārī",
-    "english": "{0:Madhava, }{1:Madana, }{2:Murari!}",
+    "english": "{0:Mādhava, }{1:Madana, }{2:Murārī!}",
     "words": [
       {
         "roman": "Mādhava",
-        "gloss": "descendant of Madhu; Kṛṣṇa",
+        "gloss": "lord of spring sweetness; descendant of Madhu; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Madana",
-        "gloss": "the captivating one",
+        "gloss": "he who maddens with love; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Murārī",
-        "gloss": "slayer of the demon Mura; Kṛṣṇa",
+        "gloss": "enemy of the demon Mura; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1264,53 +1264,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Madhura muraliyā jabhī bajāvē hara lē sudha-budha sārī",
-    "english": "{2:Whenever }{3:he plays }{0:the sweet }{1:flute, }{4,5:he steals away }{7:all }{6:conscious awareness,}",
+    "english": "{2:The moment }{3:he plays }{0:his sweet }{1:flute, }{4,5:he steals }{7:all }{6:our wits away,}",
     "words": [
       {
         "roman": "Madhura",
-        "gloss": "sweet; melodious",
+        "gloss": "sweet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muraliyā",
-        "gloss": "flute",
+        "gloss": "dear flute",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jabhī",
-        "gloss": "whenever; the moment",
+        "gloss": "the moment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bajāvē",
-        "gloss": "he plays",
+        "gloss": "plays",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "steals; takes away; deprives",
+        "gloss": "stealing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lē",
-        "gloss": "takes (auxiliary verb)",
+        "gloss": "takes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sudha-budha",
-        "gloss": "conscious awareness; senses and wits",
+        "gloss": "sense and wits",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārī",
-        "gloss": "all; entire",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1353,17 +1353,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ōha hara lē sudha-budha sārī",
-    "english": "{0:Oh, }{1,2:he steals away }{4:all }{3:conscious awareness!}",
+    "english": "{0:oh, }{1,2:he steals }{4:all }{3:our wits away!}",
     "words": [
       {
         "roman": "Ōha",
-        "gloss": "oh (exclamation)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "steals; takes away",
+        "gloss": "stealing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1375,13 +1375,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sudha-budha",
-        "gloss": "conscious awareness; wits",
+        "gloss": "sense and wits",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārī",
-        "gloss": "all; entire",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1442,53 +1442,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Giradhara Nāgara kahatī Mīrā Sūra kō Śyāmala bhāyā",
-    "english": "{3:Mīrā }{2:calls him }{0,1:Giradhara Nāgara; }{6:the dark one }{7:delighted }{4,5:Sūr.}",
+    "english": "{0:“Mountain-Holder, }{1:clever charmer,” }{2:says }{3:Mīrā; }{4,5:Sūr }{7:lost his heart to }{6:the dark one,}",
     "words": [
       {
         "roman": "Giradhara",
-        "gloss": "lifter of Govardhana mountain; Kṛṣṇa",
+        "gloss": "he who held up the mountain; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Nāgara",
-        "gloss": "courtly beloved; clever/urbane one",
+        "gloss": "clever, courtly lover",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahatī",
-        "gloss": "calls; speaks of; declares",
+        "gloss": "says",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Mīrā",
-        "gloss": "poet-saint devoted to Kṛṣṇa",
+        "gloss": "poet in love with Kṛṣṇa; Mīrābāī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sūra",
-        "gloss": "Sur (saint-poet Surdas)",
+        "gloss": "poet of Kṛṣṇa’s childhood; Sūrdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kō",
-        "gloss": "to; for",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śyāmala",
-        "gloss": "dark-complexioned one; Kṛṣṇa",
+        "gloss": "dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāyā",
-        "gloss": "appealed; was pleasing; became beloved",
+        "gloss": "pleased, won the heart of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1525,11 +1525,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sūra kō Śyāmala bhāyā",
-    "english": "{2:The dark one }{3:delighted }{0,1:Sūr!}",
+    "english": "{0,1:Sūr }{3:lost his heart to }{2:the dark one!}",
     "words": [
       {
         "roman": "Sūra",
-        "gloss": "Sūradāsa, the poet devoted to Kṛṣṇa",
+        "gloss": "poet of Kṛṣṇa’s childhood; Sūrdās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1541,13 +1541,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śyāmala",
-        "gloss": "dark-hued one; Kṛṣṇa",
+        "gloss": "dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāyā",
-        "gloss": "was pleasing; appealed",
+        "gloss": "pleased, won the heart of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1596,11 +1596,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tukārāma aura Nāmadēva nē Viṭṭhala-Viṭṭhala gāyā",
-    "english": "{0:Tukaram }{1:and }{2,3:Namdev }{5:sang }{4:Vitthal-Vitthal,}",
+    "english": "{0:Tukārām }{1:and }{2,3:Nāmdev }{5:sang }{4:“Viṭṭhala, Viṭṭhala,”}",
     "words": [
       {
         "roman": "Tukārāma",
-        "gloss": "saint of Maharashtra",
+        "gloss": "Marathi poet of Viṭṭhala; Tukārām",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1612,19 +1612,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "Nāmadēva",
-        "gloss": "Namdev (saint of Maharashtra)",
+        "gloss": "earlier Marathi poet of Viṭṭhala; Nāmdev",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nē",
-        "gloss": "ergative marker",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Viṭṭhala-Viṭṭhala",
-        "gloss": "Lord of Paṇḍharpur; Kṛṣṇa; repeated Viṭṭhala",
+        "gloss": "he who stands on the brick at Paṇḍharpur; Kṛṣṇa; Viṭṭhala",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1661,17 +1661,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ōha Viṭṭhala-Viṭṭhala gāyā",
-    "english": "{0:Oh, }{2:they sang }{1:Vitthal-Vitthal!}",
+    "english": "{0:oh, }{2:they sang }{1:“Viṭṭhala, Viṭṭhala!”}",
     "words": [
       {
         "roman": "Ōha",
-        "gloss": "oh (exclamation)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Viṭṭhala-Viṭṭhala",
-        "gloss": "Lord of Paṇḍharpur; Kṛṣṇa; repeated Viṭṭhala",
+        "gloss": "he who stands on the brick at Paṇḍharpur; Kṛṣṇa; Viṭṭhala",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1738,17 +1738,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rādhā śakti binā na kōī Śyāmala darśana pāvē",
-    "english": "{2:Without }{1:the power }{0:of Radha, }{3:no }{4:one }{7:attains }{6:the vision }{5:of the dark Lord,}",
+    "english": "{2:Without }{0:Rādhā’s }{1:power }{3:no }{4:one }{7:gains }{6:the sight }{5:of the dark one,}",
     "words": [
       {
         "roman": "Rādhā",
-        "gloss": "prosperity; Kṛṣṇa’s Beloved and devotee; Rādhā",
+        "gloss": "Kṛṣṇa’s beloved; Rādhā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śakti",
-        "gloss": "potency; divine grace; power",
+        "gloss": "power",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1760,31 +1760,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "na",
-        "gloss": "not; no",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kōī",
-        "gloss": "anyone; someone",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śyāmala",
-        "gloss": "dark-hued Lord; Kṛṣṇa",
+        "gloss": "dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darśana",
-        "gloss": "vision; sacred sight; audience",
+        "gloss": "sight of the divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāvē",
-        "gloss": "obtains; attains; receives",
+        "gloss": "gains",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1815,23 +1815,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śyāmala darśana pāvē",
-    "english": "{2:attains }{1:the vision }{0:of the dark Lord,}",
+    "english": "{2:gains }{1:the sight }{0:of the dark one;}",
     "words": [
       {
         "roman": "Śyāmala",
-        "gloss": "dark-hued Lord; Kṛṣṇa",
+        "gloss": "dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darśana",
-        "gloss": "vision; sacred sight",
+        "gloss": "sight of the divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāvē",
-        "gloss": "obtains; attains",
+        "gloss": "gains",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1880,41 +1880,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ārādhana kara Rādhē-Rādhē Kānhā bhāgē āvēṁ",
-    "english": "{1:Offer }{0:worship }{2:with “Rādhe, Rādhe”; }{3:Kānhā }{5:comes }{4:running!}",
+    "english": "{1:make }{2:“Rādhe, Rādhe” }{0:your worship, }{3:and Kānhā }{5:comes }{4:running,}",
     "words": [
       {
         "roman": "Ārādhana",
-        "gloss": "worship; adoration",
+        "gloss": "worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "do; perform (imperative)",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rādhē-Rādhē",
-        "gloss": "prosperity; Kṛṣṇa’s Beloved; repeated invocation of Rādhā",
+        "gloss": "name of Kṛṣṇa’s beloved, called twice",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kānhā",
-        "gloss": "Beloved Dark-Hued One; Kṛṣṇa",
+        "gloss": "dear dark boy; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāgē",
-        "gloss": "running; in haste",
+        "gloss": "running",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvēṁ",
-        "gloss": "comes; will come",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1951,29 +1951,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ōha Kānhā bhāgē āvēṁ",
-    "english": "{0:Oh, }{1:Kanha }{3:comes }{2:running!}",
+    "english": "{0:oh, }{1:Kānhā }{3:comes }{2:running!}",
     "words": [
       {
         "roman": "Ōha",
-        "gloss": "oh (exclamation)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kānhā",
-        "gloss": "Beloved Dark-Hued One; Kṛṣṇa",
+        "gloss": "dear dark boy; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāgē",
-        "gloss": "running; in haste",
+        "gloss": "running",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvēṁ",
-        "gloss": "comes; will come",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       }

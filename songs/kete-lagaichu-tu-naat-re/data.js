@@ -73,17 +73,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kete lagāichu tu nāṭa re",
-    "english": "{0:What }{3:drama }{2:you }{1:have staged}{4:!}",
+    "english": "{4:Oh, }{0:what a }{3:drama }{2:you }{1:have staged!}",
     "words": [
       {
         "roman": "Kete",
-        "gloss": "how much; so much",
+        "gloss": "how much",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāichu",
-        "gloss": "you have staged; you have set in motion",
+        "gloss": "you have set going",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -95,13 +95,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāṭa",
-        "gloss": "theatrical play; drama; worldly pretense",
+        "gloss": "play, drama",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -148,19 +148,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sari",
-        "gloss": "being exhausted; ending",
+        "gloss": "running out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dina",
-        "gloss": "days; allotted lifespan",
+        "gloss": "days",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jiba",
-        "gloss": "will go; will pass away",
+        "gloss": "will go",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -172,7 +172,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāṭare",
-        "gloss": "on the way; along the road",
+        "gloss": "on the road",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -215,23 +215,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sari jiba dine tora bāṭare",
-    "english": "{2:One day }{0,1:it will run out }{3,4:on your road.}",
+    "english": "{2:One day }{0,1:it will all run out }{3,4:on your road.}",
     "words": [
       {
         "roman": "Sari",
-        "gloss": "being exhausted; ending",
+        "gloss": "running out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jiba",
-        "gloss": "will go; will finish",
+        "gloss": "will go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dine",
-        "gloss": "one day; at last",
+        "gloss": "one day",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -243,7 +243,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāṭare",
-        "gloss": "on the way; along the road",
+        "gloss": "on the road",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -286,11 +286,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Abhinaya kete dina karibu jībane",
-    "english": "{1:For how many }{2:days }{0,3:will you act }{4:in life?}",
+    "english": "{1:How many }{2:days }{3:will you go on }{0:acting }{4:in this life?}",
     "words": [
       {
         "roman": "Abhinaya",
-        "gloss": "acting; theatrical performance; role-play",
+        "gloss": "acting a part",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -308,7 +308,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karibu",
-        "gloss": "will you perform; will you do",
+        "gloss": "will you do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -363,41 +363,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Micha rajā āge mathā na'imbu akāraṇe",
-    "english": "{4:Will you bow }{3:your head }{2:before }{0:a false }{1:king }{5:in vain?}",
+    "english": "{4:Will you bow }{3:your head }{2:to }{0:a false }{1:king }{5:for nothing?}",
     "words": [
       {
         "roman": "Micha",
-        "gloss": "false; sham; illusory",
+        "gloss": "false",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rajā",
-        "gloss": "king; mortal ruler",
+        "gloss": "king",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āge",
-        "gloss": "before; in front of",
+        "gloss": "before",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mathā",
-        "gloss": "head; brow",
+        "gloss": "head",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na'imbu",
-        "gloss": "will you bow; will you bend",
+        "gloss": "will you bow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "akāraṇe",
-        "gloss": "without cause; needlessly; in vain",
+        "gloss": "for no reason",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -440,35 +440,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nāṭaka sarile sabu ye samāna",
-    "english": "{0:When the play }{1:ends, }{2:all }{3:are indeed }{4:equal;}",
+    "english": "{0:When the play }{1:is over, }{2:all }{3:of them are }{4:equal;}",
     "words": [
       {
         "roman": "Nāṭaka",
-        "gloss": "the play; theatrical drama",
+        "gloss": "play",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarile",
-        "gloss": "when finished; upon ending",
+        "gloss": "when it ends",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabu",
-        "gloss": "all; everyone",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ye",
-        "gloss": "indeed; truly; emphatic particle",
+        "gloss": "surely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samāna",
-        "gloss": "equal; identical",
+        "gloss": "equal",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -511,35 +511,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Asala rajā ta prabhu nārāyaṇa",
-    "english": "{0:the real }{1:King }{2:indeed is }{3:Lord }{4:Narayana.}",
+    "english": "{0:the real }{1:king, }{2:in truth, }{3:is the Lord, }{4:Nārāyaṇa.}",
     "words": [
       {
         "roman": "Asala",
-        "gloss": "real; genuine; true",
+        "gloss": "real",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rajā",
-        "gloss": "king; sovereign",
+        "gloss": "king",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ta",
-        "gloss": "indeed; in truth",
+        "gloss": "in truth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; sovereign master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nārāyaṇa",
-        "gloss": "refuge of living beings, resting upon the primordial waters; Viṣṇu",
+        "gloss": "refuge of living beings; Viṣṇu, the true king; Nārāyaṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -576,29 +576,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sabhiṅkara goṭie ghāṭa re",
-    "english": "{0:For everyone }{1:there is one common }{2:landing place}{3:!}",
+    "english": "{3:Oh, }{0:for everyone }{1:there is one }{2:landing place.}",
     "words": [
       {
         "roman": "Sabhiṅkara",
-        "gloss": "of everyone; for all beings",
+        "gloss": "of everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "goṭie",
-        "gloss": "one single; one common",
+        "gloss": "only one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghāṭa",
-        "gloss": "landing-place; river-ghat; final crossing point",
+        "gloss": "landing place on the river",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -641,23 +641,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāpa gantāghara kete tu bharibu",
-    "english": "{2:How much more }{0:sin }{3:will you }{4:pack }{1:into your storehouse?}",
+    "english": "{2:How much more }{0:sin }{3:will you }{4:pile }{1:into your storehouse?}",
     "words": [
       {
         "roman": "Pāpa",
-        "gloss": "sin; demerit; wrongdoing",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gantāghara",
-        "gloss": "storehouse; treasury; storeroom",
+        "gloss": "storehouse",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kete",
-        "gloss": "how much; how endlessly",
+        "gloss": "how much",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -669,7 +669,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bharibu",
-        "gloss": "will you fill; will you pack",
+        "gloss": "will you fill",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -718,29 +718,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Lobha rāga hiṁsā kete tu karibu",
-    "english": "{3:How long }{4:will you }{5:indulge in }{0:greed, }{1:anger, }{2:and malice?}",
+    "english": "{3:How much more }{4:will you }{5:give yourself to }{0:greed, }{1:anger }{2:and cruelty?}",
     "words": [
       {
         "roman": "Lobha",
-        "gloss": "greed; covetousness",
+        "gloss": "greed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāga",
-        "gloss": "anger; wrath",
+        "gloss": "anger",
         "concept_key": "raga",
         "preserve_in_english": false
       },
       {
         "roman": "hiṁsā",
-        "gloss": "malice; violence; harm",
+        "gloss": "cruelty, wish to harm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kete",
-        "gloss": "how much; how long",
+        "gloss": "how much",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -752,7 +752,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karibu",
-        "gloss": "will you practice; will you do",
+        "gloss": "will you do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -789,29 +789,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Anutāpare prāṇa heba śeṣa",
-    "english": "{0:In remorse, }{1:life }{2:will come to an }{3:end,}",
+    "english": "{0:In regret }{1:your life }{2:will come to its }{3:end;}",
     "words": [
       {
         "roman": "Anutāpare",
-        "gloss": "in remorse; in repentance; with regret",
+        "gloss": "in regret",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇa",
-        "gloss": "life; vital breath",
+        "gloss": "life, breath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "heba",
-        "gloss": "will become; will be",
+        "gloss": "will be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śeṣa",
-        "gloss": "ended; exhausted; finished",
+        "gloss": "ended",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -860,41 +860,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nā miḷiba mukti nā miḷiba yaśa",
-    "english": "{1:you will attain }{0:neither }{2:liberation }{3:nor }{4:gain }{5:renown.}",
+    "english": "{0:you will not }{1:find }{2:freedom, }{3:you will not }{4:find }{5:fame.}",
     "words": [
       {
         "roman": "Nā",
-        "gloss": "neither; not",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "miḷiba",
-        "gloss": "will be obtained; will be attained",
+        "gloss": "will be found",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mukti",
-        "gloss": "liberation; spiritual release",
+        "gloss": "liberation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "nor; not",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "miḷiba",
-        "gloss": "will be obtained; will be attained",
+        "gloss": "will be found",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yaśa",
-        "gloss": "fame; worldly honor; renown",
+        "gloss": "renown",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -937,7 +937,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kete dina karibu haṭa re",
-    "english": "{0:How many }{1:days }{2:will you persist }{3:in stubbornness}{4:?}",
+    "english": "{4:Oh, }{0:how many }{1:days }{2:will you keep up }{3:this stubbornness?}",
     "words": [
       {
         "roman": "Kete",
@@ -953,19 +953,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "karibu",
-        "gloss": "will you maintain; will you do",
+        "gloss": "will you do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haṭa",
-        "gloss": "obstinacy; stubborn defiance; persistence",
+        "gloss": "stubbornness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1008,35 +1008,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kuṭiḷa kāḷara kheḷa ta cañcaḷa",
-    "english": "{2:The play }{0:of crooked }{1:Time }{3:is indeed }{4:swift;}",
+    "english": "{2:The game }{0:of crooked }{1:Time }{3:is truly }{4:quick:}",
     "words": [
       {
         "roman": "Kuṭiḷa",
-        "gloss": "crooked; treacherous; cunning",
+        "gloss": "crooked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāḷara",
-        "gloss": "of Time; of Death",
+        "gloss": "of Time, of Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kheḷa",
-        "gloss": "the play; the game; deceptive working",
+        "gloss": "game",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ta",
-        "gloss": "indeed; surely",
+        "gloss": "truly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cañcaḷa",
-        "gloss": "swift; fleeting; restless",
+        "gloss": "quick, never still",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1095,13 +1095,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "yaubana",
-        "gloss": "youth; prime of life",
+        "gloss": "youth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "garba",
-        "gloss": "pride; vanity; haughtiness",
+        "gloss": "pride",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1113,13 +1113,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bṛddha",
-        "gloss": "old; aged",
+        "gloss": "old",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāḷa",
-        "gloss": "time; season of life; old age",
+        "gloss": "time",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1166,31 +1166,31 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Piṇḍa",
-        "gloss": "mortal body; physical frame; clay vessel",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chuṭibāra",
-        "gloss": "of departing; of falling away; of releasing",
+        "gloss": "of falling away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āgaru",
-        "gloss": "before; prior to",
+        "gloss": "before",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O; vocative particle",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāi",
-        "gloss": "brother; friend",
+        "gloss": "brother",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1233,35 +1233,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śaraṇa māgile āsibe śrī sāiṁ",
-    "english": "{1:if you seek }{0:refuge, }{3:revered }{4:Sai }{2:will come;}",
+    "english": "{1:if you ask for }{0:refuge, }{3:holy }{4:Sāī }{2:will come;}",
     "words": [
       {
         "roman": "Śaraṇa",
-        "gloss": "refuge; shelter; surrender",
+        "gloss": "refuge",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māgile",
-        "gloss": "if one seeks; upon asking",
+        "gloss": "if you ask",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āsibe",
-        "gloss": "will arrive; will come",
+        "gloss": "will come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "revered; holy; auspicious",
+        "gloss": "holy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāiṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1304,11 +1304,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhāṅgibu tu narakara bāṭa re",
-    "english": "{1:you }{0:will cut off }{3:the road }{2:to hell}{4:!}",
+    "english": "{4:oh, }{1:you }{0:will break up }{3:the road }{2:to hell.}",
     "words": [
       {
         "roman": "Bhāṅgibu",
-        "gloss": "you will break; you will shatter; you will block",
+        "gloss": "will break",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1320,19 +1320,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "narakara",
-        "gloss": "of hell; of the nether realm",
+        "gloss": "of hell",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāṭa",
-        "gloss": "the path; the road",
+        "gloss": "road",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1621,10 +1621,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 186.875,
-    "end": 191.0
+    "end": 191
   },
   {
-    "start": 191.0,
+    "start": 191,
     "end": 195.25
   },
   {

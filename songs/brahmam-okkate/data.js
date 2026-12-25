@@ -41,11 +41,11 @@ window.SONG_LINES = {
   "l001": {
     "source": "బ్రహ్మమొక్కటే",
     "roman": "brahmamokkaṭē",
-    "english": "{0:Ultimate reality is one alone}.",
+    "english": "{0:Brahman is one alone.}",
     "words": [
       {
         "roman": "brahmamokkaṭē",
-        "gloss": "ultimate reality is one alone"
+        "gloss": "Brahman is one alone"
       }
     ],
     "sourceWords": [
@@ -61,7 +61,7 @@ window.SONG_LINES = {
   "l002": {
     "source": "పరబ్రహ్మమొక్కటే",
     "roman": "parabrahmamokkaṭē",
-    "english": "{0:Supreme} {1:reality} {2:is one alone}.",
+    "english": "{0:The supreme}{1: Brahman}{2: is one alone.}",
     "words": [
       {
         "roman": "para",
@@ -69,11 +69,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "brahmam",
-        "gloss": "ultimate reality; brahmamu"
+        "gloss": "the infinite reality; Brahman"
       },
       {
         "roman": "okkaṭē",
-        "gloss": "is one alone; okkaṭi with emphatic ē"
+        "gloss": "is one alone"
       }
     ],
     "sourceWords": [
@@ -101,15 +101,15 @@ window.SONG_LINES = {
   "l003": {
     "source": "బ్రహ్మమొక్కటే పరబ్రహ్మమొక్కటే",
     "roman": "brahmamokkaṭē parabrahmamokkaṭē",
-    "english": "{0:Ultimate reality} {1:is one alone}; {2:supreme} {3:reality} {4:is one alone}.",
+    "english": "{0:Brahman}{1: is one alone;}{2: the supreme}{3: Brahman}{4: is one alone.}",
     "words": [
       {
         "roman": "brahmam",
-        "gloss": "ultimate reality; brahmamu"
+        "gloss": "the infinite reality; Brahman"
       },
       {
         "roman": "okkaṭē",
-        "gloss": "is one alone; okkaṭi with emphatic ē"
+        "gloss": "is one alone"
       },
       {
         "roman": "para",
@@ -117,11 +117,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "brahmam",
-        "gloss": "ultimate reality; brahmamu"
+        "gloss": "the infinite reality; Brahman"
       },
       {
         "roman": "okkaṭē",
-        "gloss": "is one alone; okkaṭi with emphatic ē"
+        "gloss": "is one alone"
       }
     ],
     "sourceWords": [
@@ -161,7 +161,7 @@ window.SONG_LINES = {
   "l004": {
     "source": "తందనానా అహి తందనానా భురె",
     "roman": "tandanānā ahi tandanānā bhure",
-    "english": "{0:Tandanānā}, {1:ahi}, {2:Tandanānā}, {3:bhure}!",
+    "english": "{0:Tandanānā,}{1: ahi,}{2: Tandanānā,}{3: bhure!}",
     "words": [
       {
         "roman": "tandanānā",
@@ -211,7 +211,7 @@ window.SONG_LINES = {
   "l005": {
     "source": "తందనానా భళ తందనానా భళ తందనానా",
     "roman": "tandanānā bhaḷa tandanānā bhaḷa tandanānā",
-    "english": "{0:Tandanānā}, {1:bravo}, {2:Tandanānā}, {3:bravo}, {4:Tandanānā}!",
+    "english": "{0:Tandanānā,}{1: bravo,}{2: Tandanānā,}{3: bravo,}{4: Tandanānā!}",
     "words": [
       {
         "roman": "tandanānā",
@@ -271,15 +271,15 @@ window.SONG_LINES = {
   "l006": {
     "source": "పరబ్రహ్మమొక్కటే పరబ్రహ్మమొక్కటే",
     "roman": "parabrahmamokkaṭē parabrahmamokkaṭē",
-    "english": "{0:Supreme reality is one alone}; {1:supreme reality is one alone}.",
+    "english": "{0:The supreme Brahman is one alone;}{1: the supreme Brahman is one alone.}",
     "words": [
       {
         "roman": "parabrahmamokkaṭē",
-        "gloss": "the supreme ultimate reality is one alone"
+        "gloss": "the supreme Brahman is one alone"
       },
       {
         "roman": "parabrahmamokkaṭē",
-        "gloss": "the supreme ultimate reality is one alone"
+        "gloss": "the supreme Brahman is one alone"
       }
     ],
     "sourceWords": [
@@ -301,7 +301,7 @@ window.SONG_LINES = {
   "l007": {
     "source": "తందనానా భళ తందనానా భళ తందనానా భళ తందనానా",
     "roman": "tandanānā bhaḷa tandanānā bhaḷa tandanānā bhaḷa tandanānā",
-    "english": "{0:Tandanānā}, {1:bravo}, {2:Tandanānā}, {3:bravo}, {4:Tandanānā}, {5:bravo}, {6:Tandanānā}!",
+    "english": "{0:Tandanānā,}{1: bravo,}{2: Tandanānā,}{3: bravo,}{4: Tandanānā,}{5: bravo,}{6: Tandanānā!}",
     "words": [
       {
         "roman": "tandanānā",
@@ -381,19 +381,19 @@ window.SONG_LINES = {
   "l008": {
     "source": "కందువగు హీనాధికము లిందు లేవు",
     "roman": "kanduvagu hīnādhikamulindu lēvu",
-    "english": "{0:Imagined} {2:distinctions} {1:of low} {2:and high} {4:do not exist} {3:here}.",
+    "english": "{4:There are no}{0: imagined}{2: distinctions}{1: of low}{2: and high}{3: here;}",
     "words": [
       {
         "roman": "kanduvagu",
-        "gloss": "fictitious; imagined distinctions; kanduva + agu"
+        "gloss": "imagined, unreal"
       },
       {
         "roman": "hīn",
-        "gloss": "low; hīna, vowel joined to adhika"
+        "gloss": "low"
       },
       {
         "roman": "ādhikamul",
-        "gloss": "and high, as distinctions; adhikamulu, plural"
+        "gloss": "and high, as distinctions; adhikamulu"
       },
       {
         "roman": "indu",
@@ -441,7 +441,7 @@ window.SONG_LINES = {
   "l009": {
     "source": "అందరికి శ్రీహరియే అంతరాత్మ",
     "roman": "andariki śrīhariyē antarātma",
-    "english": "{1:Śrī Hari alone} {2:is the indwelling self} {0:of everyone}.",
+    "english": "{1:Śrī Hari himself}{2: is the self within}{0: everyone.}",
     "words": [
       {
         "roman": "andariki",
@@ -449,7 +449,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīhariyē",
-        "gloss": "blessed remover of evil and sin alone; Viṣṇu"
+        "gloss": "Śrī Hari himself; Viṣṇu"
       },
       {
         "roman": "antarātma",
@@ -481,11 +481,11 @@ window.SONG_LINES = {
   "l010": {
     "source": "హరియే అంతరాత్మ",
     "roman": "hariyē antarātma",
-    "english": "{0:Hari alone} {1:is the indwelling self}.",
+    "english": "{0:Hari himself}{1: is the self within.}",
     "words": [
       {
         "roman": "hariyē",
-        "gloss": "remover of evil and sin alone; Viṣṇu; ē marks emphasis"
+        "gloss": "Hari himself; Viṣṇu"
       },
       {
         "roman": "antarātma",
@@ -511,11 +511,11 @@ window.SONG_LINES = {
   "l011": {
     "source": "శ్రీహరియే అంతరాత్మ",
     "roman": "śrīhariyē antarātma",
-    "english": "{0:Śrī Hari alone} {1:is the indwelling self}.",
+    "english": "{0:Śrī Hari himself}{1: is the self within.}",
     "words": [
       {
         "roman": "śrīhariyē",
-        "gloss": "blessed remover of evil and sin alone; Viṣṇu"
+        "gloss": "Śrī Hari himself; Viṣṇu"
       },
       {
         "roman": "antarātma",
@@ -541,7 +541,7 @@ window.SONG_LINES = {
   "l012": {
     "source": "ఇందులో జంతుకుల మిందాక నొకటే",
     "roman": "indulō jantukulam indāka nokaṭē",
-    "english": "{2:To this extent}, {1:the community of living beings} {0:here} {3:is one}.",
+    "english": "{0:Here}{1: the whole family of living things,}{2: all the way through,}{3: is one.}",
     "words": [
       {
         "roman": "indulō",
@@ -553,7 +553,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "indāka",
-        "gloss": "to this extent; as far as this"
+        "gloss": "all the way"
       },
       {
         "roman": "nokaṭē",
@@ -592,7 +592,7 @@ window.SONG_LINES = {
   "l013": {
     "source": "తందనానా భళ",
     "roman": "tandanānā bhaḷa",
-    "english": "{0:Tandanānā}, {1:bravo}",
+    "english": "{0:Tandanānā,}{1: bravo}",
     "words": [
       {
         "roman": "tandanānā",
@@ -622,7 +622,7 @@ window.SONG_LINES = {
   "l014": {
     "source": "నిండార రాజు నిద్రించు నిద్రయు నొకటే",
     "roman": "niṇḍāra rāju nidriñcu nidrayu nokaṭē",
-    "english": "{3:The sleep} {1:of the king} {2:who sleeps} {0:so soundly} {4:is the same},",
+    "english": "{0:Deep}{3: in sleep}{1: the king}{2: lies, and his sleep}{4: is the same;}",
     "words": [
       {
         "roman": "niṇḍāra",
@@ -682,7 +682,7 @@ window.SONG_LINES = {
   "l015": {
     "source": "అండనే బంటు నిద్ర అదియు నొకటే",
     "roman": "aṇḍanē baṇṭu nidra adiyu nokaṭē",
-    "english": "{2:the sleep} of {1:the servant} {0:right beside him}—{3:that too} {4:is the same}.",
+    "english": "{0:right beside him}{1: the servant}{2: sleeps,}{3: and that sleep too}{4: is the same.}",
     "words": [
       {
         "roman": "aṇḍanē",
@@ -742,7 +742,7 @@ window.SONG_LINES = {
   "l016": {
     "source": "మెండైన బ్రాహ్మణుడు మెట్టు భూమి యొకటే",
     "roman": "meṇḍaina brāhmaṇuḍu meṭṭu bhūmi yokaṭē",
-    "english": "{3:The ground} {2:trodden by} {0:the esteemed} {1:Brahmin} {4:is the same}.",
+    "english": "{3:The ground}{0: the lofty}{1: Brahmin}{2: treads}{4: is the same;}",
     "words": [
       {
         "roman": "meṇḍaina",
@@ -802,7 +802,7 @@ window.SONG_LINES = {
   "l017": {
     "source": "చండాలుడుండేటి సరిభూమి యొకటే",
     "roman": "caṇḍāluḍuṇḍēṭi saribhūmi yokaṭē",
-    "english": "{2:The level} {3:ground} {1:where} {0:the outcaste} {1:lives} {4:is the same}.",
+    "english": "{1:where}{0: the outcaste}{1: lives,}{2: the level}{3: ground}{4: is the same.}",
     "words": [
       {
         "roman": "caṇḍāluḍ",
@@ -810,7 +810,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "uṇḍēṭi",
-        "gloss": "where … lives; habitual participle of being"
+        "gloss": "where … lives"
       },
       {
         "roman": "sari",
@@ -862,7 +862,7 @@ window.SONG_LINES = {
   "l018": {
     "source": "సరిభూమి యొకటే",
     "roman": "saribhūmi yokaṭē",
-    "english": "{0:The level ground} {1:is the same}.",
+    "english": "{0:The level ground}{1: is the same.}",
     "words": [
       {
         "roman": "saribhūmi",
@@ -892,11 +892,11 @@ window.SONG_LINES = {
   "l019": {
     "source": "కడగి యేనుగుమీద వాలు నెండొకటే",
     "roman": "kaḍagi yēnugumīda vālu neṇḍokaṭē",
-    "english": "{3:The sunshine} {0,2:that falls} {1:upon an elephant} {3:is the same},",
+    "english": "{3:The sunshine}{0: that comes}{2: to fall}{1: on an elephant}{3: is the same;}",
     "words": [
       {
         "roman": "kaḍagi",
-        "gloss": "setting out to; undertaking to"
+        "gloss": "setting out to"
       },
       {
         "roman": "yēnugumīda",
@@ -942,7 +942,7 @@ window.SONG_LINES = {
   "l020": {
     "source": "పుడమి శునకముమీద బొలయు నెండొకటే",
     "roman": "puḍami śunakamumīda bolayu neṇḍokaṭē",
-    "english": "{3:the sunshine} {2:falling} {1:on a dog} {0:on earth} {3:is the same}.",
+    "english": "{3:the sunshine}{2: falling}{1: on a dog}{0: on this earth}{3: is the same.}",
     "words": [
       {
         "roman": "puḍami",
@@ -992,7 +992,7 @@ window.SONG_LINES = {
   "l021": {
     "source": "కడు పుణ్యులను పాపకర్ములను సరిగావ",
     "roman": "kaḍu puṇyulanu pāpakarmulanu sarigāva",
-    "english": "{3:To protect equally} {0:the deeply} {1:virtuous} {3:and} {2:those who act wrongfully}—",
+    "english": "{3:To save alike}{0: the deeply}{1: good}{2: and those who do wrong,}",
     "words": [
       {
         "roman": "kaḍu",
@@ -1008,7 +1008,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarigāva",
-        "gloss": "to protect equally; sari + kāva"
+        "gloss": "to protect alike"
       }
     ],
     "sourceWords": [
@@ -1042,7 +1042,7 @@ window.SONG_LINES = {
   "l022": {
     "source": "జడియు శ్రీ వేంకటేశ్వరు నామమొక్కటే",
     "roman": "jaḍiyu śrī vēṅkaṭēśvaru nāmamokkaṭē",
-    "english": "{1,2:Śrī Veṅkaṭēśvara’s} {3:name is one and the same}, {0:resounding}.",
+    "english": "{0:there resounds}{1: Śrī}{2: Veṅkaṭēśvara’s}{3: name, one and the same.}",
     "words": [
       {
         "roman": "jaḍiyu",
@@ -1092,7 +1092,7 @@ window.SONG_LINES = {
   "l023": {
     "source": "జడియు శ్రీ వేంకటేశ్వరు నామం",
     "roman": "jaḍiyu śrī vēṅkaṭēśvaru nāmam",
-    "english": "{1,2:Śrī Veṅkaṭēśvara’s} {3:name} {0:resounds}.",
+    "english": "{0:There resounds}{1: Śrī}{2: Veṅkaṭēśvara’s}{3: name…}",
     "words": [
       {
         "roman": "jaḍiyu",
@@ -1142,7 +1142,7 @@ window.SONG_LINES = {
   "l024": {
     "source": "శ్రీ వేంకటేశ్వరు నామం",
     "roman": "śrī vēṅkaṭēśvaru nāmam",
-    "english": "{0,1:Śrī Veṅkaṭēśvara’s} {2:name}—",
+    "english": "{0,1:Śrī Veṅkaṭēśvara’s}{2: name—}",
     "words": [
       {
         "roman": "śrī",
@@ -1182,7 +1182,7 @@ window.SONG_LINES = {
   "l025": {
     "source": "ఈశ్వరు నామం",
     "roman": "īśvaru nāmam",
-    "english": "{0:The Lord’s} {1:name}—",
+    "english": "{0:The Lord’s}{1: name—}",
     "words": [
       {
         "roman": "īśvaru",
@@ -1212,7 +1212,7 @@ window.SONG_LINES = {
   "l026": {
     "source": "వేంకటేశ్వరు నామం",
     "roman": "vēṅkaṭēśvaru nāmam",
-    "english": "{0:Veṅkaṭēśvara’s} {1:name}—",
+    "english": "{0:Veṅkaṭēśvara’s}{1: name—}",
     "words": [
       {
         "roman": "vēṅkaṭēśvaru",
@@ -1242,7 +1242,7 @@ window.SONG_LINES = {
   "l027": {
     "source": "శ్రీ వేంకటేశ్వరు నామమొక్కటే",
     "roman": "śrī vēṅkaṭēśvaru nāmamokkaṭē",
-    "english": "{0,1:Śrī Veṅkaṭēśvara’s} {2:name is one and the same}.",
+    "english": "{0,1:Śrī Veṅkaṭēśvara’s}{2: name is one and the same.}",
     "words": [
       {
         "roman": "śrī",
@@ -1282,7 +1282,7 @@ window.SONG_LINES = {
   "l028": {
     "source": "భళ తందనానా",
     "roman": "bhaḷa tandanānā",
-    "english": "{0:bravo}, {1:Tandanānā}!",
+    "english": "{0:bravo,}{1: Tandanānā!}",
     "words": [
       {
         "roman": "bhaḷa",
@@ -1312,7 +1312,7 @@ window.SONG_LINES = {
   "l029": {
     "source": "ఓ భళా తందనానా",
     "roman": "ō bhaḷā tandanānā",
-    "english": "{0:O}, {1:bravo}, {2:Tandanānā}!",
+    "english": "{0:O,}{1: bravo,}{2: Tandanānā!}",
     "words": [
       {
         "roman": "ō",
@@ -1641,7 +1641,7 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 0.0,
+    "start": 0,
     "end": 7.6
   },
   {
@@ -1662,14 +1662,14 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 39.1,
-    "end": 42.0
+    "end": 42
   },
   {
-    "start": 42.0,
-    "end": 47.0
+    "start": 42,
+    "end": 47
   },
   {
-    "start": 47.0,
+    "start": 47,
     "end": 50.5
   },
   {
@@ -1734,10 +1734,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 108.2,
-    "end": 111.0
+    "end": 111
   },
   {
-    "start": 111.0,
+    "start": 111,
     "end": 115.5
   },
   {
@@ -1754,10 +1754,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 132.5,
-    "end": 136.0
+    "end": 136
   },
   {
-    "start": 136.0,
+    "start": 136,
     "end": 138.5
   },
   {
@@ -1770,10 +1770,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 145.5,
-    "end": 149.0
+    "end": 149
   },
   {
-    "start": 149.0,
+    "start": 149,
     "end": 153.5
   },
   {
@@ -1794,10 +1794,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 172.3,
-    "end": 176.0
+    "end": 176
   },
   {
-    "start": 176.0,
+    "start": 176,
     "end": 179.5
   },
   {
@@ -1834,10 +1834,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 216.1,
-    "end": 219.0
+    "end": 219
   },
   {
-    "start": 219.0,
+    "start": 219,
     "end": 222.7
   },
   {

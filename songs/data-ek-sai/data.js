@@ -94,17 +94,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ bābā",
-    "english": "{0:Sai}{1: Baba}",
+    "english": "{0:Sāī}{1: Bābā}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -129,17 +129,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ bābā",
-    "english": "{0:Sai}{1: Baba}",
+    "english": "{0:Sāī}{1: Bābā}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -164,17 +164,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ bābā",
-    "english": "{0:Sai}{1: Baba}",
+    "english": "{0:Sāī}{1: Bābā}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -223,29 +223,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dātā eka sāīṁ, bhikhārī hai duniyā",
-    "english": "{2:Sai }{1:is the one }{0:giver, }{5:the world }{4:is }{3:a beggar}",
+    "english": "{2:Sāī }{1:is the one }{0:giver, }{5:the world }{4:is }{3:a beggar}",
     "words": [
       {
         "roman": "dātā",
-        "gloss": "giver / benefactor / granter of boons",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eka",
-        "gloss": "only / one sole",
+        "gloss": "the only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ,",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhikhārī",
-        "gloss": "beggar / mendicant",
+        "gloss": "beggar",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -257,7 +257,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "duniyā",
-        "gloss": "the world / worldly humanity",
+        "gloss": "the world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -306,29 +306,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ eka devatā, pujārī hai duniyā",
-    "english": "{0:Sai }{1:is the one }{2:deity, }{5:the world }{4:is }{3:a worshipper}",
+    "english": "{0:Sāī }{1:is the one }{2:god, }{5:the world }{4:is }{3:his worshipper}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eka",
-        "gloss": "the one / sole",
+        "gloss": "the only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "devatā,",
-        "gloss": "deity / divinity,",
+        "gloss": "god",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pujārī",
-        "gloss": "worshipper / priest",
+        "gloss": "worshipper",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -389,41 +389,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāre jagata ke sāīṁ haiṁ svāmī",
-    "english": "{3:Sai }{4:is }{5:the Master }{0,2:of the entire }{1:world}",
+    "english": "{3:Sāī }{4:is }{5:master }{0,2:of the whole }{1:world;}",
     "words": [
       {
         "roman": "sāre",
-        "gloss": "all / whole / entire (masculine oblique)",
+        "gloss": "whole",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagata",
-        "gloss": "world / cosmos / universe",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ",
-        "gloss": "is / are (honorific plural)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svāmī",
-        "gloss": "Lord / Master / Sovereign",
+        "gloss": "master",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -478,47 +478,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mana kī bāteṁ jāne, vo haiṁ antaryāmī",
-    "english": "{3:He knows }{2:the thoughts }{0,1:of the heart, }{4:he }{5:is }{6:the one who dwells within}",
+    "english": "{3:he knows }{2:the secrets }{0,1:of the heart, }{4:he }{5:is }{6:the one who lives within.}",
     "words": [
       {
         "roman": "mana",
-        "gloss": "mind / inner heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāteṁ",
-        "gloss": "secrets / thoughts / unspoken matters (feminine plural)",
+        "gloss": "things unspoken",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāne,",
-        "gloss": "knows / understands,",
+        "gloss": "knows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vo",
-        "gloss": "he (honorific 3rd person pronoun)",
+        "gloss": "he",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ",
-        "gloss": "is (honorific plural)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "antaryāmī",
-        "gloss": "the inner indweller / all-knowing inner ruler",
+        "gloss": "one who dwells within and knows the heart",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -549,23 +549,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jñānī eka sāīṁ",
-    "english": "{2:Sai }{1:is the one }{0:wise one}",
+    "english": "{2:Sāī }{1:is the only one }{0:who knows}",
     "words": [
       {
         "roman": "jñānī",
-        "gloss": "wise / knower of ultimate truth / enlightened",
+        "gloss": "one who knows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eka",
-        "gloss": "only / the one",
+        "gloss": "the only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -614,29 +614,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jñānī eka sāīṁ, ajñānī hai duniyā",
-    "english": "{2:Sai }{1:is the one }{0:wise one, }{5:the world }{4:is }{3:ignorant}",
+    "english": "{2:Sāī }{1:is the only one }{0:who knows, }{5:the world }{4:is }{3:unknowing}",
     "words": [
       {
         "roman": "jñānī",
-        "gloss": "wise / knower of ultimate truth",
+        "gloss": "one who knows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eka",
-        "gloss": "only / the one",
+        "gloss": "the only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ,",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ajñānī",
-        "gloss": "ignorant / spiritually unillumined",
+        "gloss": "one who does not know",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -703,47 +703,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sā se sāīṁ kā sura jo lagāye",
-    "english": "{5:Whoever }{6:sounds }{4:the note }{2,3:of Sai }{1:with }{0:Sa}",
+    "english": "{5:Whoever }{6:strikes, }{1:on }{0:Sa, }{4:the note }{2,3:of Sāī,}",
     "words": [
       {
         "roman": "sā",
-        "gloss": "Sa (the fundamental tonic musical syllable / note)",
+        "gloss": "first note of the scale, Sa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "with / through / starting from",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sura",
-        "gloss": "musical note / tune / pitch",
+        "gloss": "note",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "whoever / whichever person (relative pronoun)",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāye",
-        "gloss": "attunes / strikes / sounds (subjunctive / conditional)",
+        "gloss": "strikes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -798,47 +798,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nī se nikaṭa vo sāīṁ ko pāye",
-    "english": "{1:through }{0:Ni, }{3:he }{6:finds }{4,5:Sai }{2:near}",
+    "english": "{1:on }{0:Ni }{3:will }{6:find }{4,5:Sāī }{2:near,}",
     "words": [
       {
         "roman": "nī",
-        "gloss": "Ni (the seventh musical syllable / leading note)",
+        "gloss": "seventh note of the scale, Ni",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "through / by means of",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nikaṭa",
-        "gloss": "near / in close proximity / beside",
+        "gloss": "near",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vo",
-        "gloss": "that devotee (correlative pronoun)",
+        "gloss": "that one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "(accusative/dative postposition)",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāye",
-        "gloss": "finds / attains / reaches",
+        "gloss": "finds",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -869,23 +869,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ ko pāye",
-    "english": "{2:finds }{0,1:Sai}",
+    "english": "{2:will find }{0,1:Sāī.}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "(accusative marker)",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāye",
-        "gloss": "finds / attains",
+        "gloss": "finds",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -940,7 +940,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāta suroṁ meṁ hai sāīṁ, ekatārī duniyā",
-    "english": "{4:Sai }{3:is }{0,2:in the seven }{1:notes, }{6:the world }{5:is a one-stringed drone}",
+    "english": "{4:Sāī }{3:is }{2:in }{0:all seven }{1:notes, }{6:the world }{5:is a lute with one string}",
     "words": [
       {
         "roman": "sāta",
@@ -950,13 +950,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "suroṁ",
-        "gloss": "musical notes / tones (masculine oblique plural)",
+        "gloss": "notes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in / within (locative postposition)",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -968,13 +968,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ,",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ekatārī",
-        "gloss": "a one-stringed lute / drone instrument",
+        "gloss": "lute with one string",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1035,47 +1035,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ ke caraṇoṁ meṁ milatī hai chāyā",
-    "english": "{3:At }{0,1:Sai's }{2:feet, }{4,5:one finds }{6:sheltering shade}",
+    "english": "{3:At }{0,1:Sāī’s }{2:feet }{4,5:we find }{6:shade;}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masculine oblique genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇoṁ",
-        "gloss": "feet / sacred feet (masculine oblique plural)",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "at / in (locative postposition)",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "milatī",
-        "gloss": "is obtained / found / received (feminine singular)",
+        "gloss": "is found",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is (present auxiliary)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chāyā",
-        "gloss": "shelter / protective shade (feminine singular)",
+        "gloss": "shade",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1130,47 +1130,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ terī kṛpā se milatī hai māyā",
-    "english": "{0:Sai, }{3:through }{1:your }{2:grace, }{6:worldly abundance }{4,5:comes to us.}",
+    "english": "{0:Sāī, }{3:by }{1:your }{2:grace }{4,5:we find }{6:wealth.}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "O revered Master and Lord; Sāī",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī",
-        "gloss": "your (feminine singular possessive)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace / divine benevolence (feminine singular)",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "by / through / from (instrumental postposition)",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "milatī",
-        "gloss": "is obtained / received (feminine singular)",
+        "gloss": "is found",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is (present auxiliary)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māyā",
-        "gloss": "worldly abundance; material prosperity",
+        "gloss": "wealth, the good things of the world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1213,35 +1213,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hama sāīṁ ke dīvāne haiṁ",
-    "english": "{0:We }{4:are }{3:enraptured }{1,2:with Sai}",
+    "english": "{0:We }{4:are }{3:mad }{1,2:for Sāī}",
     "words": [
       {
         "roman": "hama",
-        "gloss": "we (1st person plural)",
+        "gloss": "we",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masculine plural genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīvāne",
-        "gloss": "enraptured devotees / impassioned lovers (masculine plural)",
+        "gloss": "mad with love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ",
-        "gloss": "are (1st person plural copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1302,7 +1302,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hama sāīṁ ke dīvāne haiṁ, dīvānī hai duniyā",
-    "english": "{0:We }{4:are }{3:mad }{1,2:for Sai; }{7:the world }{6:is }{5:mad.}",
+    "english": "{0:We }{4:are }{3:mad }{1,2:for Sāī, }{7:the world }{6:is }{5:mad}",
     "words": [
       {
         "roman": "hama",
@@ -1312,7 +1312,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1324,19 +1324,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "dīvāne",
-        "gloss": "enraptured devotees (masculine plural)",
+        "gloss": "mad with love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ,",
-        "gloss": "are,",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīvānī",
-        "gloss": "mad / obsessed / infatuated (feminine singular)",
+        "gloss": "mad",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1348,7 +1348,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "duniyā",
-        "gloss": "the world (feminine singular)",
+        "gloss": "the world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1397,17 +1397,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "merā jīvana hai sāīṁ ke havāle",
-    "english": "{0:My }{1:life }{2:is }{5:entrusted }{3,4:to Sai}",
+    "english": "{0:My }{1:life }{2:is }{5:in the hands }{3,4:of Sāī;}",
     "words": [
       {
         "roman": "merā",
-        "gloss": "my (masculine singular possessive)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jīvana",
-        "gloss": "life (masculine singular)",
+        "gloss": "life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1419,19 +1419,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "(genitive postposition linking to havāle)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "havāle",
-        "gloss": "in the custody of / entrusted to / in the hands of",
+        "gloss": "in the keeping",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1474,35 +1474,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paga-paga para sāīṁ mujhako sambhāle",
-    "english": "{1:At }{0:every step, }{2:Sai }{4:steadies }{3:me}",
+    "english": "{1:at }{0:every step }{2:Sāī }{4:steadies }{3:me,}",
     "words": [
       {
         "roman": "paga-paga",
-        "gloss": "at every step / step by step (reduplicated noun)",
+        "gloss": "step after step",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "para",
-        "gloss": "on / at (locative postposition)",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mujhako",
-        "gloss": "me (1st person singular accusative/dative)",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sambhāle",
-        "gloss": "supports / steadies / protects / takes care of",
+        "gloss": "steadies",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1527,7 +1527,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mujhako sambhāle",
-    "english": "{1:steadies }{0:me}",
+    "english": "{1:steadies }{0:me.}",
     "words": [
       {
         "roman": "mujhako",
@@ -1537,7 +1537,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sambhāle",
-        "gloss": "supports / steadies / protects",
+        "gloss": "steadies",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1592,35 +1592,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ eka sāgara hai, jharnā hai duniyā",
-    "english": "{0:Sai }{3:is }{1:an }{2:ocean, }{6:the world }{5:is }{4:a stream}",
+    "english": "{0:Sāī }{3:is }{1:an }{2:ocean, }{6:the world }{5:is }{4:a stream}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eka",
-        "gloss": "an / one",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāgara",
-        "gloss": "ocean (masculine singular)",
+        "gloss": "ocean",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai,",
-        "gloss": "is,",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jharnā",
-        "gloss": "a stream / waterfall / rivulet (masculine singular)",
+        "gloss": "mountain stream",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1632,7 +1632,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "duniyā",
-        "gloss": "the world (feminine singular)",
+        "gloss": "the world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1663,23 +1663,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ eka devatā",
-    "english": "{0:Sai }{1:is the one }{2:deity}",
+    "english": "{0:Sāī }{1:is the one }{2:god,}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eka",
-        "gloss": "the one / sole",
+        "gloss": "the only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "devatā",
-        "gloss": "deity / divine one",
+        "gloss": "god",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1710,11 +1710,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pujārī hai duniyā",
-    "english": "{2:the world }{1:is }{0:a worshipper}",
+    "english": "{2:the world }{1:is }{0:his worshipper}",
     "words": [
       {
         "roman": "pujārī",
-        "gloss": "worshipper / priest",
+        "gloss": "worshipper",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -70,15 +70,15 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "tōḷu",
-        "gloss": "arms; the repeated call in a song asking the child to move his arms"
+        "gloss": "arms"
       },
       {
         "roman": "tōḷu",
-        "gloss": "arms, repeated"
+        "gloss": "arms"
       },
       {
         "roman": "tōḷu",
-        "gloss": "arms, repeated"
+        "gloss": "arms"
       },
       {
         "roman": "raṅga",
@@ -124,7 +124,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tōḷu tōḷu tōḷu raṅga tōḷannāḍe",
-    "english": "{0:Arms}, {1:arms}, {2:arms}, {3:Raṅga}—{4:move your arms}!",
+    "english": "{0:Arms}, {1:arms}, {2:arms}, {3:Raṅga}—{4:wave your arms}!",
     "words": [
       {
         "roman": "tōḷu",
@@ -132,11 +132,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tōḷu",
-        "gloss": "arms, repeated"
+        "gloss": "arms"
       },
       {
         "roman": "tōḷu",
-        "gloss": "arms, repeated"
+        "gloss": "arms"
       },
       {
         "roman": "raṅga",
@@ -144,7 +144,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tōḷannāḍe",
-        "gloss": "move your arms"
+        "gloss": "wave your arms"
       }
     ],
     "nameTable": false,
@@ -174,11 +174,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nīlavarṇada bālakṛṣṇane tōḷannāḍe",
-    "english": "{0:Blue-hued} {1:child Kṛṣṇa}, {2:move your arms}!",
+    "english": "{0:Blue-hued} {1:child Kṛṣṇa}, {2:wave your arms}!",
     "words": [
       {
         "roman": "nīlavarṇada",
-        "gloss": "of blue complexion"
+        "gloss": "blue-skinned"
       },
       {
         "roman": "bālakṛṣṇane",
@@ -186,7 +186,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tōḷannāḍe",
-        "gloss": "move your arms"
+        "gloss": "wave your arms"
       }
     ],
     "nameTable": false,
@@ -261,7 +261,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "huliyuguraraḷale mākāyigaḷaniṭṭa tōḷannāḍe",
-    "english": "{4:Wearing} {0:tiger-}{1:claw }{2:and peepal-leaf ornaments} {3:and mango-shaped ornaments}, {6:move }{5:your arms}!",
+    "english": "{4:Wearing}{0: tiger-}{1:claw}{2: and peepal-leaf}{3: and little mango charms,}{6: wave}{5: your arms!}",
     "words": [
       {
         "roman": "huli",
@@ -269,7 +269,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yugur",
-        "gloss": "claw (uguru)"
+        "gloss": "claw"
       },
       {
         "roman": "araḷale",
@@ -277,7 +277,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mākāyigaḷan",
-        "gloss": "mango-shaped ornaments: accusative plural"
+        "gloss": "mango-shaped ornaments"
       },
       {
         "roman": "iṭṭa",
@@ -285,11 +285,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tōḷann",
-        "gloss": "your arms (tōḷannu, accusative)"
+        "gloss": "your arms"
       },
       {
         "roman": "āḍe",
-        "gloss": "move, set moving"
+        "gloss": "wave"
       }
     ],
     "nameTable": false,
@@ -364,7 +364,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmi ghalirembanduge gejjeli naliyuta tōḷannāḍe",
-    "english": "{0:Lord}, {5:dancing joyfully} {1,2:with jingling }{3:anklets} {4:and little bells}, {7:move }{6:your arms}!",
+    "english": "{0:Lord,}{5: dancing for joy}{3: with your anklets}{4: and little bells}{2: going}{1: jing-a-jing,}{7: wave}{6: your arms!}",
     "words": [
       {
         "roman": "svāmi",
@@ -376,7 +376,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "emb",
-        "gloss": "that say, that ring (emba)"
+        "gloss": "that go"
       },
       {
         "roman": "anduge",
@@ -388,15 +388,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "naliyuta",
-        "gloss": "dancing or playing joyfully; here dancing with the bells"
+        "gloss": "dancing for joy"
       },
       {
         "roman": "tōḷann",
-        "gloss": "your arms (tōḷannu, accusative)"
+        "gloss": "your arms"
       },
       {
         "roman": "āḍe",
-        "gloss": "move, set moving"
+        "gloss": "wave"
       }
     ],
     "nameTable": false,
@@ -438,7 +438,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "neluvige nilukade varaḷa tandiṭṭa tōḷannāḍe",
-    "english": "{1:Unable to reach} {0:the hanging pot}, {3:you brought and set down} {2:a mortar}—{4:move your arms}!",
+    "english": "{1:When you could not reach}{0: the hanging pot,}{3: you fetched and set down}{2: a mortar—}{4:wave your arms!}",
     "words": [
       {
         "roman": "neluvige",
@@ -458,7 +458,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tōḷannāḍe",
-        "gloss": "move your arms"
+        "gloss": "wave your arms"
       }
     ],
     "nameTable": false,
@@ -506,7 +506,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmi celuva makkaḷa muddu māṇikyave tōḷannāḍe",
-    "english": "{0:Lord}, {1:beautiful} {3:darling} {4:ruby} {2:among children}, {5:move your arms}!",
+    "english": "{0:Lord,}{1: beautiful one,}{3: darling}{4: ruby}{2: among children,}{5: wave your arms!}",
     "words": [
       {
         "roman": "svāmi",
@@ -522,7 +522,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "muddu",
-        "gloss": "darling; dear"
+        "gloss": "darling"
       },
       {
         "roman": "māṇikyave",
@@ -530,7 +530,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tōḷannāḍe",
-        "gloss": "move your arms"
+        "gloss": "wave your arms"
       }
     ],
     "nameTable": false,
@@ -592,7 +592,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pūtaniyembuvaḷasuvane hīrida tōḷannāḍe",
-    "english": "{3:You who sucked out} {2:the very life }{1:of the woman named }{0:Pūtanī}, {5:move }{4:your arms}!",
+    "english": "{3:You who sucked}{2: the very life}{3: out}{1: of the woman called}{0: Pūtanī,}{5: wave}{4: your arms!}",
     "words": [
       {
         "roman": "pūtani",
@@ -600,11 +600,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "yembuvaḷ",
-        "gloss": "of the woman named (embuvaḷa)"
+        "gloss": "of the woman called"
       },
       {
         "roman": "asuvane",
-        "gloss": "the very life: accusative"
+        "gloss": "the very life"
       },
       {
         "roman": "hīrida",
@@ -612,11 +612,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tōḷann",
-        "gloss": "your arms (tōḷannu, accusative)"
+        "gloss": "your arms"
       },
       {
         "roman": "āḍe",
-        "gloss": "move, set moving"
+        "gloss": "wave"
       }
     ],
     "nameTable": false,
@@ -677,7 +677,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmi māteya pitananāṇugana maḍuhida tōḷannāḍe",
-    "english": "{0:Lord}, {4:you who slew} {3:the son of} {1:your mother’s} {2:father}, {6:move }{5:your arms}!",
+    "english": "{0:Lord,}{4: you who killed}{1: your mother’s}{2: father’s}{3: son,}{6: wave}{5: your arms!}",
     "words": [
       {
         "roman": "svāmi",
@@ -693,7 +693,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāṇugana",
-        "gloss": "the son (aṇugana, accusative; the joined text represents pitana aṇugana)"
+        "gloss": "the son; Kaṃsa, his mother’s brother"
       },
       {
         "roman": "maḍuhida",
@@ -701,11 +701,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tōḷann",
-        "gloss": "your arms (tōḷannu, accusative)"
+        "gloss": "your arms"
       },
       {
         "roman": "āḍe",
-        "gloss": "move, set moving"
+        "gloss": "wave"
       }
     ],
     "nameTable": false,
@@ -747,11 +747,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mātige śiśupālana śira tarida tōḷannāḍe",
-    "english": "{0:For his words}, {3:you cut off} {1:Śiśupāla’s} {2:head}—{4:move your arms}!",
+    "english": "{3:You who cut off}{1: Śiśupāla’s}{2: head}{0: for his words,}{4: wave your arms!}",
     "words": [
       {
         "roman": "mātige",
-        "gloss": "for his words; in response to what was said"
+        "gloss": "for his words"
       },
       {
         "roman": "śiśupālana",
@@ -767,7 +767,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tōḷannāḍe",
-        "gloss": "move your arms"
+        "gloss": "wave your arms"
       }
     ],
     "nameTable": false,
@@ -821,7 +821,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmi śrī tuḷasiya priya nitya vinōdini tōḷannāḍe",
-    "english": "{0:Lord}, {3:beloved} {1,2:of revered Tuḷasī}, {4:ever} {5:playful one}, {6:move your arms}!",
+    "english": "{0:Lord,}{3: beloved}{1: of holy}{2: Tuḷasī,}{4: forever}{5: playful,}{6: wave your arms!}",
     "words": [
       {
         "roman": "svāmi",
@@ -849,7 +849,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tōḷannāḍe",
-        "gloss": "move your arms"
+        "gloss": "wave your arms"
       }
     ],
     "nameTable": false,
@@ -891,27 +891,27 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sajjana satyake dharmava naḍesida tōḷannāḍe",
-    "english": "{3:You who upheld} {2:right conduct} {0,1:for the good and truthful}, {4:move your arms}!",
+    "english": "{3:You who upheld}{2: justice}{0: for the good}{1: and the true,}{4: wave your arms!}",
     "words": [
       {
         "roman": "sajjana",
-        "gloss": "good; righteous"
+        "gloss": "the good"
       },
       {
         "roman": "satyake",
-        "gloss": "for the truthful; satya also denotes a truthful person"
+        "gloss": "for the truthful"
       },
       {
         "roman": "dharmava",
-        "gloss": "right conduct; justice"
+        "gloss": "justice, right conduct"
       },
       {
         "roman": "naḍesida",
-        "gloss": "you who upheld or put into practice"
+        "gloss": "you who upheld"
       },
       {
         "roman": "tōḷannāḍe",
-        "gloss": "move your arms"
+        "gloss": "wave your arms"
       }
     ],
     "nameTable": false,
@@ -959,7 +959,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmi arjuna rathake sārathya māḍida tōḷannāḍe",
-    "english": "{0:Lord}, {4:you who served} {3:as charioteer} {1,2:for Arjuna’s chariot}, {5:move your arms}!",
+    "english": "{0:Lord,}{4: you who drove}{1: Arjuna’s}{2: chariot,}{3: his charioteer,}{5: wave your arms!}",
     "words": [
       {
         "roman": "svāmi",
@@ -975,15 +975,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "sārathya",
-        "gloss": "charioteering"
+        "gloss": "the charioteer’s work"
       },
       {
         "roman": "māḍida",
-        "gloss": "you who performed"
+        "gloss": "you who did"
       },
       {
         "roman": "tōḷannāḍe",
-        "gloss": "move your arms"
+        "gloss": "wave your arms"
       }
     ],
     "nameTable": false,
@@ -1019,11 +1019,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lajjegeḍāda draupadi kāyda tōḷannāḍe",
-    "english": "{2:You who protected} {1:Draupadī}, {0:put to shame}, {3:move your arms}!",
+    "english": "{2:You who saved}{1: Draupadī}{0: when she was shamed,}{3: wave your arms!}",
     "words": [
       {
         "roman": "lajjegeḍāda",
-        "gloss": "who was put to shame; whose honor was violated"
+        "gloss": "who was shamed"
       },
       {
         "roman": "draupadi",
@@ -1035,7 +1035,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tōḷannāḍe",
-        "gloss": "move your arms"
+        "gloss": "wave your arms"
       }
     ],
     "nameTable": false,
@@ -1071,7 +1071,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmi vajrapañjara pāṇḍavapriya tōḷannāḍe",
-    "english": "{0:Lord}, {1:adamantine cage}, {2:beloved of the Pāṇḍavas}, {3:move your arms}!",
+    "english": "{0:Lord,}{1: shelter hard as diamond,}{2: dear to the Pāṇḍavas,}{3: wave your arms!}",
     "words": [
       {
         "roman": "svāmi",
@@ -1079,7 +1079,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vajrapañjara",
-        "gloss": "an adamantine cage; a protective enclosure"
+        "gloss": "a cage hard as diamond, keeping safe all within"
       },
       {
         "roman": "pāṇḍavapriya",
@@ -1087,7 +1087,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tōḷannāḍe",
-        "gloss": "move your arms"
+        "gloss": "wave your arms"
       }
     ],
     "nameTable": false,
@@ -1149,7 +1149,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nakhadinda hiraṇyakanudarava sīḷida tōḷannāḍe",
-    "english": "{3:You who tore open} {1:Hiraṇyaka’s }{2:belly} {0:with your claws}, {5:move }{4:your arms}!",
+    "english": "{3:You who tore open} {1:Hiraṇyaka’s }{2:belly} {0:with your claws}, {5:wave }{4:your arms}!",
     "words": [
       {
         "roman": "nakhadinda",
@@ -1157,11 +1157,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "hiraṇyakan",
-        "gloss": "of Hiraṇyaka, the demon Hiraṇyakaśipu"
+        "gloss": "of the demon king Hiraṇyakaśipu"
       },
       {
         "roman": "udarava",
-        "gloss": "the belly: accusative"
+        "gloss": "the belly"
       },
       {
         "roman": "sīḷida",
@@ -1169,11 +1169,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tōḷann",
-        "gloss": "your arms (tōḷannu, accusative)"
+        "gloss": "your arms"
       },
       {
         "roman": "āḍe",
-        "gloss": "move, set moving"
+        "gloss": "wave"
       }
     ],
     "nameTable": false,
@@ -1215,7 +1215,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmi sukhavanittu prahlādana kāyda tōḷannāḍe",
-    "english": "{0:Lord}, {1:you who gave happiness} {3:and protected} {2:Prahlāda}, {4:move your arms}!",
+    "english": "{0:Lord,}{1: you who made}{2: Prahlāda}{1: happy}{3: and kept him safe,}{4: wave your arms!}",
     "words": [
       {
         "roman": "svāmi",
@@ -1227,7 +1227,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prahlādana",
-        "gloss": "of the joyful one; child devotee and Hiraṇyakaśipu’s son; Prahlāda"
+        "gloss": "joyful one; child devotee, Hiraṇyakaśipu’s son; Prahlāda"
       },
       {
         "roman": "kāyda",
@@ -1235,7 +1235,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tōḷannāḍe",
-        "gloss": "move your arms"
+        "gloss": "wave your arms"
       }
     ],
     "nameTable": false,
@@ -1284,11 +1284,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vikaḷitageḍisida gōpastrīyara tōḷannāḍe",
-    "english": "{0:You who bewildered} {1:the cowherd }{2:women}, {4:move }{3:your arms}!",
+    "english": "{0:You who drove}{1: the cowherd}{2: women}{0: out of their wits,}{4: wave}{3: your arms!}",
     "words": [
       {
         "roman": "vikaḷitageḍisida",
-        "gloss": "you who bewildered or unsettled"
+        "gloss": "you who drove out of their wits"
       },
       {
         "roman": "gōpa",
@@ -1300,11 +1300,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tōḷann",
-        "gloss": "your arms (tōḷannu, accusative)"
+        "gloss": "your arms"
       },
       {
         "roman": "āḍe",
-        "gloss": "move, set moving"
+        "gloss": "wave"
       }
     ],
     "nameTable": false,
@@ -1359,7 +1359,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmi sukhatīrthara pati purandaraviṭhala tōḷannāḍe",
-    "english": "{0:Lord}, {2:master} {1:of Sukhatīrtha}, {3:Purandara Viṭṭhala}, {5:move }{4:your arms}!",
+    "english": "{0:Lord}, {2:master} {1:of Sukhatīrtha}, {3:Purandara Viṭṭhala}, {5:wave }{4:your arms}!",
     "words": [
       {
         "roman": "svāmi",
@@ -1367,23 +1367,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "sukhatīrthara",
-        "gloss": "of the teacher Sukhatīrtha; Ānandatīrtha, Madhva"
+        "gloss": "of the teacher Sukhatīrtha; Madhva"
       },
       {
         "roman": "pati",
-        "gloss": "Lord; master"
+        "gloss": "master"
       },
       {
         "roman": "purandaraviṭhala",
-        "gloss": "destroyer of strongholds; Purandaradāsa’s signature deity; Purandara Viṭṭhala"
+        "gloss": "breaker of strongholds; Purandara Viṭṭhala, the poet’s own name for the Lord"
       },
       {
         "roman": "tōḷann",
-        "gloss": "your arms (tōḷannu, accusative)"
+        "gloss": "your arms"
       },
       {
         "roman": "āḍe",
-        "gloss": "move, set moving"
+        "gloss": "wave"
       }
     ],
     "nameTable": false,
@@ -1682,10 +1682,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 183.9,
-    "end": 190.0
+    "end": 190
   },
   {
-    "start": 190.0,
+    "start": 190,
     "end": 197.3
   },
   {
@@ -1694,10 +1694,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 202.951,
-    "end": 210.0
+    "end": 210
   },
   {
-    "start": 210.0,
+    "start": 210,
     "end": 216.5
   },
   {
@@ -1786,10 +1786,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 407.8,
-    "end": 421.0
+    "end": 421
   },
   {
-    "start": 421.0,
+    "start": 421,
     "end": 424.5
   },
   {

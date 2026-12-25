@@ -65,7 +65,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "meruguvaṇṭidi alamēlumaṅga",
-    "english": "{1:Alamēlumaṅga} {0:is like lightning}.",
+    "english": "{1:Alamēlumaṅga}{0: is like lightning;}",
     "words": [
       {
         "roman": "meruguvaṇṭidi",
@@ -103,7 +103,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "arimuri navvini alamēlumaṅga",
-    "english": "{2:Alamēlumaṅga} {1:smiled} {0:again and again}.",
+    "english": "{1:she smiles,}{0: and smiles again,}{2: Alamēlumaṅga.}",
     "words": [
       {
         "roman": "arimuri",
@@ -111,7 +111,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "navvini",
-        "gloss": "she smiled"
+        "gloss": "she smiles"
       },
       {
         "roman": "alamēlumaṅga",
@@ -163,11 +163,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "palucani eluguna pāḍi nī mīdi pāṭa",
-    "english": "{2:Singing} {5:a song} {4:about} {3:you} {1:in a} {0:soft} {1:voice},",
+    "english": "{2:Singing}{5: a song}{4: about}{3: you}{1: in a voice}{0: soft and thin,}",
     "words": [
       {
         "roman": "palucani",
-        "gloss": "soft, thin"
+        "gloss": "soft and thin"
       },
       {
         "roman": "eluguna",
@@ -217,7 +217,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "melakupu kūrimi alamēlumaṅga",
-    "english": "{2:Alamēlumaṅga}, {0:tender} {1:in affection}.",
+    "english": "{2:Alamēlumaṅga}{0: is tender}{1: in her love.}",
     "words": [
       {
         "roman": "melakupu",
@@ -283,7 +283,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "celulatō nī suddi ceppi ceppi kariginī",
-    "english": "{0:With her friends}, {3:telling} {4:and retelling} {1:your} {2:news}, {5:she melted}—",
+    "english": "{0:With her friends,}{3: telling}{4: and retelling}{1: your}{2: news,}{5: she melts,}",
     "words": [
       {
         "roman": "celulatō",
@@ -295,7 +295,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "suddi",
-        "gloss": "news, account"
+        "gloss": "news"
       },
       {
         "roman": "ceppi",
@@ -307,7 +307,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kariginī",
-        "gloss": "she melted"
+        "gloss": "she melts"
       }
     ],
     "nameTable": false,
@@ -337,7 +337,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "alayucu solayucu alamēlumaṅga",
-    "english": "{2:Alamēlumaṅga}, {0:growing weary}, {1:swooning}.",
+    "english": "{0:growing weary,}{1: growing faint,}{2: Alamēlumaṅga.}",
     "words": [
       {
         "roman": "alayucu",
@@ -345,7 +345,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "solayucu",
-        "gloss": "swooning, becoming faint"
+        "gloss": "growing faint"
       },
       {
         "roman": "alamēlumaṅga",
@@ -397,7 +397,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "īrīti śrī vēṅkaṭēśa ninnu gūḍe neḍu",
-    "english": "{0:In this way}, {1:Śrī} {2:Vēṅkaṭeśa}, {5:today} {4:she united with} {3:you}.",
+    "english": "{0:And so,}{1: Śrī}{2: Vēṅkaṭeśa,}{5: today}{4: she is one with}{3: you,}",
     "words": [
       {
         "roman": "īrīti",
@@ -451,11 +451,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āritēre anniṭanu alamēlumaṅga",
-    "english": "{2:Alamēlumaṅga} {0:became fully accomplished} {1:in everything}.",
+    "english": "{0:accomplished}{1: in everything,}{2: Alamēlumaṅga.}",
     "words": [
       {
         "roman": "āritēre",
-        "gloss": "she became fully accomplished"
+        "gloss": "fully accomplished"
       },
       {
         "roman": "anniṭanu",
@@ -529,19 +529,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pērukoni pilicinī priyamulu ceppi ceppi mēramīra ninnu alamēlumaṅga",
-    "english": "{7:Alamēlumaṅga} {1:called} {6:you} {0:by name}, {3:saying} {4:and repeating} {2:endearments} {5:beyond measure}.",
+    "english": "{0:By name}{1: she calls}{6: to you,}{3: saying}{4: and saying again}{2: sweet things}{5: past all measure,}{7: Alamēlumaṅga.}",
     "words": [
       {
         "roman": "pērukoni",
-        "gloss": "naming, calling by name"
+        "gloss": "by name"
       },
       {
         "roman": "pilicinī",
-        "gloss": "she called"
+        "gloss": "she calls"
       },
       {
         "roman": "priyamulu",
-        "gloss": "endearments, affectionate words"
+        "gloss": "loving words"
       },
       {
         "roman": "ceppi",
@@ -557,7 +557,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ninnu",
-        "gloss": "you; object of calling in previous line"
+        "gloss": "you"
       },
       {
         "roman": "alamēlumaṅga",

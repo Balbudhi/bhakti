@@ -60,29 +60,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ōṁ jaya jagadīśa harē",
-    "english": "{0:Om, }{1:victory to }{2:the Lord of the universe, }{3:O Hari!}",
+    "english": "{0:Oṃ, }{1:victory to you, }{2:Lord of the world, }{3:O Hari!}",
     "words": [
       {
         "roman": "ōṁ",
-        "gloss": "sacred syllable Om; primordial sound",
+        "gloss": "the sacred syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; triumph; glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadīśa",
-        "gloss": "Lord of the universe; Viṣṇu",
+        "gloss": "Lord of the world; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harē",
-        "gloss": "O remover of evil and suffering; Viṣṇu",
+        "gloss": "O remover of evil and suffering; Hari, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -119,7 +119,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī jaya jagadīśa harē",
-    "english": "{0:O Master, }{1:victory to }{2:the Lord of the universe, }{3:O Hari!}",
+    "english": "{0:O Master, }{1:victory to you, }{2:Lord of the world, }{3:O Hari!}",
     "words": [
       {
         "roman": "svāmī",
@@ -129,19 +129,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory; triumph; glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadīśa",
-        "gloss": "Lord of the universe; Viṣṇu",
+        "gloss": "Lord of the world; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harē",
-        "gloss": "O remover of evil and suffering; Viṣṇu",
+        "gloss": "O remover of evil and suffering; Hari, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -226,17 +226,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhakta janōṁ kē saṅkaṭa, dāsa janōṁ kē saṅkaṭa, kṣaṇa mēṁ dūra karē",
-    "english": "{3:The distresses }{0,1,2:of devotees, }{7:the distresses }{4,5,6:of servants, }{8,9:in an instant }{10,11:He dispels.}",
+    "english": "{3:The troubles }{0,1,2:of your devotees, }{7:the troubles }{4,5,6:of your servants, }{8,9:in a moment }{10,11:you drive away.}",
     "words": [
       {
         "roman": "bhakta",
-        "gloss": "devotee; loving worshiper",
+        "gloss": "devotee",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janōṁ",
-        "gloss": "people; persons",
+        "gloss": "people",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -248,19 +248,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṅkaṭa,",
-        "gloss": "distresses; crises; troubles",
+        "gloss": "troubles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāsa",
-        "gloss": "servant; surrendered one",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janōṁ",
-        "gloss": "people; persons",
+        "gloss": "people",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -272,13 +272,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṅkaṭa,",
-        "gloss": "distresses; crises; troubles",
+        "gloss": "troubles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṣaṇa",
-        "gloss": "moment; instant",
+        "gloss": "instant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -290,13 +290,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dūra",
-        "gloss": "away; far off; removed",
+        "gloss": "far away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karē",
-        "gloss": "makes; removes; dispels",
+        "gloss": "makes, sends",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -381,17 +381,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhakta janōṁ kē saṅkaṭa, bhakta janōṁ kē saṅkaṭa, kṣaṇa mēṁ dūra karē",
-    "english": "{3:The distresses }{0,1,2:of devotees, }{7:the distresses }{4,5,6:of devotees, }{8,9:in an instant }{10,11:He dispels.}",
+    "english": "{3:The troubles }{0,1,2:of your devotees, }{7:the troubles }{4,5,6:of your devotees, }{8,9:in a moment }{10,11:you drive away.}",
     "words": [
       {
         "roman": "bhakta",
-        "gloss": "devotee; loving worshiper",
+        "gloss": "devotee",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janōṁ",
-        "gloss": "people; persons",
+        "gloss": "people",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -403,19 +403,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṅkaṭa,",
-        "gloss": "distresses; crises; troubles",
+        "gloss": "troubles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhakta",
-        "gloss": "devotee; loving worshiper",
+        "gloss": "devotee",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janōṁ",
-        "gloss": "people; persons",
+        "gloss": "people",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -427,13 +427,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṅkaṭa,",
-        "gloss": "distresses; crises; troubles",
+        "gloss": "troubles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṣaṇa",
-        "gloss": "moment; instant",
+        "gloss": "instant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -445,13 +445,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dūra",
-        "gloss": "away; far off; removed",
+        "gloss": "far away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karē",
-        "gloss": "makes; removes; dispels",
+        "gloss": "makes, sends",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -512,7 +512,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jō dhyāvē phala pāvē, duḥkha vinasē mana kā",
-    "english": "{0:Whoever }{1:meditates }{3:reaps }{2:the fruit; }{4:the sorrow }{6,7:of the mind }{5:vanishes.}",
+    "english": "{0:Whoever }{1:thinks of you }{3:gathers }{2:the fruit; }{4:the sorrow }{6,7:of the heart }{5:is gone.}",
     "words": [
       {
         "roman": "jō",
@@ -552,7 +552,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mana",
-        "gloss": "mind",
+        "gloss": "mind; heart",
         "concept_key": "manas",
         "preserve_in_english": false
       },
@@ -601,7 +601,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī duḥkha vinasē mana kā",
-    "english": "{0:O Master, }{1:the sorrow }{3,4:of the mind }{2:vanishes.}",
+    "english": "{0:O Master, }{1:the sorrow }{3,4:of the heart }{2:is gone.}",
     "words": [
       {
         "roman": "svāmī",
@@ -623,7 +623,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mana",
-        "gloss": "mind",
+        "gloss": "mind; heart",
         "concept_key": "manas",
         "preserve_in_english": false
       },
@@ -666,7 +666,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sukha sampati ghara āvē",
-    "english": "{0:Happiness }{1:and prosperity }{3:come }{2:to the home,}",
+    "english": "{0:Joy }{1:and plenty }{3:come }{2:to the house,}",
     "words": [
       {
         "roman": "sukha",
@@ -725,7 +725,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaṣṭa miṭē tana kā",
-    "english": "{2,3:Bodily }{0:affliction }{1:fades away.}",
+    "english": "{2,3:the body’s }{0:pain }{1:is wiped away.}",
     "words": [
       {
         "roman": "kaṣṭa",
@@ -796,7 +796,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māt-pitā tuma mērē, śaraṇa gahūṁ kisakī",
-    "english": "{1:You }{2:are my }{0:mother and father; }{5:with whom }{4:should I seek }{3:refuge?}",
+    "english": "{1:You are }{2:my }{0:mother and father; }{5:with whom else }{4:can I take }{3:refuge?}",
     "words": [
       {
         "roman": "māt-pitā",
@@ -867,7 +867,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī śaraṇa gahūṁ kisakī",
-    "english": "{0:O Master, }{3:with whom }{2:should I seek }{1:refuge?}",
+    "english": "{0:O Master, }{3:with whom else }{2:can I take }{1:refuge?}",
     "words": [
       {
         "roman": "svāmī",
@@ -932,7 +932,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tuma bina aura na dūjā",
-    "english": "{0,1:Apart from you }{3:there is no }{2,4:other,}",
+    "english": "{1:But for }{0:you }{3:there is no }{2,4:other}",
     "words": [
       {
         "roman": "tuma",
@@ -991,7 +991,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āsa karūṁ jisakī",
-    "english": "{2:in whom }{1:I may place }{0:hope.}",
+    "english": "{2:in whom }{1:I can place }{0:my hope.}",
     "words": [
       {
         "roman": "āsa",
@@ -1050,7 +1050,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tuma pūrana paramātmā, tuma antarayāmī",
-    "english": "{0:You are }{1:the perfect }{2:Supreme Self, }{3:you are }{4:the inner ruler;}",
+    "english": "{0:You are }{1:the perfect }{2:Supreme Self, }{3:you are }{4:the one who knows each heart;}",
     "words": [
       {
         "roman": "tuma",
@@ -1078,7 +1078,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "antarayāmī",
-        "gloss": "inner controller; indwelling witness",
+        "gloss": "the ruler within; knower of every heart",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1109,7 +1109,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī tuma antarayāmī",
-    "english": "{0:O Master, }{1:you are }{2:the inner ruler;}",
+    "english": "{0:O Master, }{1:you are }{2:the one who knows each heart;}",
     "words": [
       {
         "roman": "svāmī",
@@ -1125,7 +1125,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "antarayāmī",
-        "gloss": "inner controller; indwelling guide",
+        "gloss": "the ruler within; knower of every heart",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1150,17 +1150,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pārabrahma paramēśvara",
-    "english": "{0:Supreme Brahman, }{1:Supreme Lord,}",
+    "english": "{0:Supreme Brahman, }{1:highest Lord,}",
     "words": [
       {
         "roman": "pārabrahma",
-        "gloss": "Supreme Brahman; transcendent absolute Reality",
+        "gloss": "the boundless reality beyond all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paramēśvara",
-        "gloss": "Supreme Lord; sovereign God",
+        "gloss": "highest Lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1256,7 +1256,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tuma karuṇā kē sāgara, tuma pālanakartā",
-    "english": "{0:You are }{3:an ocean }{2:of }{1:compassion, }{4:you are }{5:the sustainer;}",
+    "english": "{0:You are }{3:an ocean }{2:of }{1:compassion, }{4:you }{5:care for us all;}",
     "words": [
       {
         "roman": "tuma",
@@ -1290,7 +1290,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pālanakartā",
-        "gloss": "sustainer; protector; nurturer",
+        "gloss": "the one who keeps and nurtures",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1321,7 +1321,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī tuma pālanakartā",
-    "english": "{0:O Master, }{1:you are }{2:the sustainer;}",
+    "english": "{0:O Master, }{1:you }{2:care for us all;}",
     "words": [
       {
         "roman": "svāmī",
@@ -1337,7 +1337,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pālanakartā",
-        "gloss": "sustainer; nurturer",
+        "gloss": "the one who keeps and nurtures",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1374,7 +1374,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiṁ mūrakha khala kāmī",
-    "english": "{0:I am }{1:foolish, }{2:wicked, }{3:and full of lust;}",
+    "english": "{0:I am }{1:foolish, }{2:wicked, }{3:full of desire;}",
     "words": [
       {
         "roman": "maiṁ",
@@ -1390,13 +1390,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "khala",
-        "gloss": "wicked; deceitful; base",
+        "gloss": "wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāmī",
-        "gloss": "lustful; full of worldly desire",
+        "gloss": "full of desire",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1427,23 +1427,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kṛpā karō bhartā",
-    "english": "{1:bestow }{0:grace, }{2:O Sustainer!}",
+    "english": "{0,1:be gracious, }{2:you who sustain us.}",
     "words": [
       {
         "roman": "kṛpā",
-        "gloss": "grace; mercy; compassion",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karō",
-        "gloss": "do; bestow; grant",
+        "gloss": "do, show",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhartā",
-        "gloss": "O Sustainer; O Provider; O Lord",
+        "gloss": "sustainer",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1492,7 +1492,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tuma hō ēka agōcara, sabakē prāṇapati",
-    "english": "{0:You }{1:are }{2:the one }{3:beyond sense perception, }{5:the guardian of life }{4:of all;}",
+    "english": "{0:You }{1:are }{2:the One }{3:no sense can reach, }{4:Lord of every }{5:living breath;}",
     "words": [
       {
         "roman": "tuma",
@@ -1514,7 +1514,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "agōcara,",
-        "gloss": "imperceptible to the senses; unperceivable",
+        "gloss": "beyond the reach of the senses",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1526,7 +1526,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prāṇapati",
-        "gloss": "guardian of life; protector of vital breath",
+        "gloss": "lord of the life-breath",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1557,7 +1557,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī sabakē prāṇapati",
-    "english": "{0:O Master, }{2:guardian of life }{1:of all;}",
+    "english": "{0:O Master, }{1:Lord of every }{2:living breath;}",
     "words": [
       {
         "roman": "svāmī",
@@ -1573,7 +1573,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prāṇapati",
-        "gloss": "guardian of life; protector of vital breath",
+        "gloss": "lord of the life-breath",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1610,7 +1610,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kisa vidhi milūṁ dayāmaya",
-    "english": "{0,1:How }{2:may I meet, }{3:O Compassionate One,}",
+    "english": "{0,1:how, }{3:O Merciful One, }{2:may I meet}",
     "words": [
       {
         "roman": "kisa",
@@ -1663,7 +1663,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tumakō maiṁ kumatī",
-    "english": "{0:you, }{1,2:with my wayward mind?}",
+    "english": "{0:you, }{1:I }{2:with my crooked mind?}",
     "words": [
       {
         "roman": "tumakō",
@@ -1679,7 +1679,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kumatī",
-        "gloss": "of crooked intellect; foolish; base-minded",
+        "gloss": "of crooked mind",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1722,17 +1722,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dīnabandhu duḥkhahartā, tuma rakṣaka mērē",
-    "english": "{0:Friend of the humble, }{1:dispeller of sorrow, }{2:You are }{4:my }{3:protector;}",
+    "english": "{0:Friend of the poor, }{1:remover of sorrow, }{2:you are }{4:my }{3:protector;}",
     "words": [
       {
         "roman": "dīnabandhu",
-        "gloss": "friend of the humble; kinsman of the helpless",
+        "gloss": "friend of the poor and lowly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duḥkhahartā,",
-        "gloss": "remover of sorrow; dispeller of grief",
+        "gloss": "remover of sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1744,13 +1744,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rakṣaka",
-        "gloss": "protector; guardian",
+        "gloss": "protector",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mērē",
-        "gloss": "my; mine",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1787,7 +1787,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī tuma rakṣaka mērē",
-    "english": "{0:O Master, }{1:You are }{3:my }{2:protector;}",
+    "english": "{0:O Master, }{1:you are }{3:my }{2:protector;}",
     "words": [
       {
         "roman": "svāmī",
@@ -1840,7 +1840,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "apanē hātha baṛhāō",
-    "english": "{2:extend }{0:Your own }{1:hand;}",
+    "english": "{2:reach out }{0:your own }{1:hand,}",
     "words": [
       {
         "roman": "apanē",
@@ -1887,7 +1887,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dvāra paṛā tērē",
-    "english": "{1:I lie fallen }{2:at Your }{0:door.}",
+    "english": "{1:I have fallen }{2:at your }{0:door.}",
     "words": [
       {
         "roman": "dvāra",
@@ -1952,17 +1952,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṣaya vikāra miṭāō, pāpa harō dēvā",
-    "english": "{2:Erase }{0:sensual }{1:distortions, }{4:take away }{3:sins, }{5:O Divine Lord;}",
+    "english": "{2:Wipe away }{0:the senses’ }{1:stain, }{4:take away }{3:our sins, }{5:O Divine One;}",
     "words": [
       {
         "roman": "viṣaya",
-        "gloss": "sensory objects; worldly attachments",
+        "gloss": "objects of the senses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vikāra",
-        "gloss": "distortions; impurities; character corruptions",
+        "gloss": "stain; what the senses spoil",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1986,7 +1986,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dēvā",
-        "gloss": "O Divine Lord; O God",
+        "gloss": "O Divine One",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2023,7 +2023,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī pāpa harō dēvā",
-    "english": "{0:O Master, }{2:take away }{1:sins, }{3:O Divine Lord;}",
+    "english": "{0:O Master, }{2:take away }{1:our sins, }{3:O Divine One;}",
     "words": [
       {
         "roman": "svāmī",
@@ -2045,7 +2045,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dēvā",
-        "gloss": "O Divine Lord",
+        "gloss": "O Divine One",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2076,7 +2076,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śraddhā bhakti baṛhāō",
-    "english": "{2:increase }{0:faith }{1:and devotion,}",
+    "english": "{2:make }{0:our faith }{1:and devotion }{2:grow,}",
     "words": [
       {
         "roman": "śraddhā",
@@ -2123,7 +2123,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "santana kī sēvā",
-    "english": "{2:and service }{1:to the }{0:saints.}",
+    "english": "{2:and our service }{1:to }{0:the saints.}",
     "words": [
       {
         "roman": "santana",
@@ -2212,7 +2212,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tana mana dhana jō kucha hai, saba hī hai tērā",
-    "english": "{0:Body, }{1:mind, }{2:wealth, }{3:whatever }{4:there }{5:is, }{6:everything }{7:indeed }{8:is }{9:Yours;}",
+    "english": "{0:Body, }{1:mind, }{2:wealth, }{3,4:whatever }{5:there is, }{6,7:all of it }{8:is }{9:yours;}",
     "words": [
       {
         "roman": "tana",
@@ -2222,7 +2222,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mana",
-        "gloss": "mind",
+        "gloss": "mind; heart",
         "concept_key": "manas",
         "preserve_in_english": false
       },
@@ -2313,7 +2313,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī saba hī hai tērā",
-    "english": "{0:O Master, }{1:everything }{2:indeed }{3:is }{4:Yours;}",
+    "english": "{0:O Master, }{1,2:all of it }{3:is }{4:yours;}",
     "words": [
       {
         "roman": "svāmī",
@@ -2372,7 +2372,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tērā tujhakō arpita",
-    "english": "{2:I offer }{1:You }{0:what is already Yours,}",
+    "english": "{0:what is yours }{2:I offer }{1:to you;}",
     "words": [
       {
         "roman": "tērā",
@@ -2419,7 +2419,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kyā lāgē mērā",
-    "english": "{0:What }{1:in it can I call }{2:mine?}",
+    "english": "{0:what }{1:in it was ever }{2:mine?}",
     "words": [
       {
         "roman": "kyā",
@@ -2429,7 +2429,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāgē",
-        "gloss": "seems; appears; counts as",
+        "gloss": "belongs; is counted",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -54,11 +54,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā...",
-    "english": "{0:Ah...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "ah (unworded vocalic melodic prelude)",
+        "gloss": "a sung syllable",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -101,11 +101,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Baso mere nainan meṃ nandlāl",
-    "english": "{0:Dwell }{3:in }{1:my }{2:eyes, }{4:darling son of Nanda,}",
+    "english": "{0:Come, live }{3:in }{1:my }{2:eyes, }{4:darling son of Nanda,}",
     "words": [
       {
         "roman": "Baso",
-        "gloss": "dwell / abide",
+        "gloss": "settle, live",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -129,7 +129,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nandlāl",
-        "gloss": "darling son of Nanda; Kṛṣṇa",
+        "gloss": "Nanda’s darling son; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -166,29 +166,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mohanī mūrati sāṃvari sūrati",
-    "english": "{0:Enchanting }{1:form, }{2:dark }{3:face,}",
+    "english": "{0:enchanting }{1:form, }{2:dark }{3:face,}",
     "words": [
       {
         "roman": "Mohanī",
-        "gloss": "enchanting / captivating",
+        "gloss": "enchanting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mūrati",
-        "gloss": "form / figure / idol",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāṃvari",
-        "gloss": "dark-complexioned / dusky",
+        "gloss": "dark",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sūrati",
-        "gloss": "visage / countenance",
+        "gloss": "face",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -219,7 +219,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Naiṇā bane bisāl",
-    "english": "{0:your eyes }{1:are }{2:wide,}",
+    "english": "{0:eyes }{1:shaped }{2:so wide,}",
     "words": [
       {
         "roman": "Naiṇā",
@@ -229,13 +229,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bane",
-        "gloss": "fashioned / formed",
+        "gloss": "formed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bisāl",
-        "gloss": "large / wide / expansive",
+        "gloss": "wide, large",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -272,17 +272,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Adhar sudhāras muralī rājat",
-    "english": "{0:Upon }{1:nectar-sweet }{0:lips, }{2:the flute }{3:shines resplendent,}",
+    "english": "{0:on your lips, }{1:sweet as nectar, }{2:the flute }{3:shining,}",
     "words": [
       {
         "roman": "Adhar",
-        "gloss": "lips / lower lip",
+        "gloss": "lips",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sudhāras",
-        "gloss": "nectar-sweet / of nectar-essence",
+        "gloss": "nectar-sweet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -294,7 +294,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rājat",
-        "gloss": "shines / is resplendent",
+        "gloss": "shines",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -325,23 +325,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ur baijantī māl",
-    "english": "{0:upon the chest, }{1:the Vaijayanti }{2:garland.}",
+    "english": "{0:on your breast }{1:the Vaijayantī }{2:garland.}",
     "words": [
       {
         "roman": "Ur",
-        "gloss": "chest / bosom",
+        "gloss": "chest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baijantī",
-        "gloss": "Vaijayanti (five-flowered victory garland)",
+        "gloss": "Kṛṣṇa’s long garland of flowers; Vaijayantī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māl",
-        "gloss": "garland / necklace",
+        "gloss": "garland",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -384,35 +384,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Chudra ghaṇṭikā kaṭi taṭ śobhit",
-    "english": "{0:Tiny }{1:bells }{4:adorn }{2,3:your waist,}",
+    "english": "{0:Tiny }{1:bells }{4:grace }{2:the curve }{3:of your waist,}",
     "words": [
       {
         "roman": "Chudra",
-        "gloss": "tiny / minute",
+        "gloss": "tiny",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghaṇṭikā",
-        "gloss": "little bells / tinkling bells",
+        "gloss": "little bells",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṭi",
-        "gloss": "waist / loins",
+        "gloss": "waist",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taṭ",
-        "gloss": "region / perimeter / edge",
+        "gloss": "slope, side",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śobhit",
-        "gloss": "adorned / looking splendid",
+        "gloss": "looking lovely",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -443,23 +443,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nūpur sabad rasāl",
-    "english": "{1:the sound }{0:of anklets }{2:is delightful.}",
+    "english": "{1:the sound }{0:of your anklets }{2:is sweet.}",
     "words": [
       {
         "roman": "Nūpur",
-        "gloss": "anklet / anklets with bells",
+        "gloss": "anklets with bells",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabad",
-        "gloss": "sound / chiming",
+        "gloss": "sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rasāl",
-        "gloss": "sweet / delightful / full of savor",
+        "gloss": "sweet, full of flavour",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -496,7 +496,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mīrā prabhu santan sukhadāī",
-    "english": "{0:Mira's }{1:Lord }{3:is the giver of bliss }{2:to the saints,}",
+    "english": "{0:Mīrā’s }{1:Lord }{3:gives joy }{2:to the saints,}",
     "words": [
       {
         "roman": "Mīrā",
@@ -506,19 +506,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord / Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "santan",
-        "gloss": "to the virtuous / to the devotees / to the saints",
+        "gloss": "to the saints",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukhadāī",
-        "gloss": "giver of joy / bestower of bliss",
+        "gloss": "giver of joy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -549,17 +549,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhagat bachhal gopāl",
-    "english": "{2:Gopāla, }{1:so tender }{0:toward his devotees.}",
+    "english": "{2:Gopāla, }{1:so tender }{0:to his devotees.}",
     "words": [
       {
         "roman": "Bhagat",
-        "gloss": "devotees / devotees'",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bachhal",
-        "gloss": "tenderly affectionate / loving / protector",
+        "gloss": "tender as a cow to her calf",
         "concept_key": "",
         "preserve_in_english": false
       },

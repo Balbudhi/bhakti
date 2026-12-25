@@ -58,29 +58,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī rāma kahai samajhāī",
-    "english": "{0,1:Shri Rama }{2:speaks, }{3:explaining:}",
+    "english": "{0:Śrī }{1:Rāma }{2:speaks }{3:and makes it clear:}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "revered; holy",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahai",
-        "gloss": "says; speaks",
+        "gloss": "says",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samajhāī",
-        "gloss": "explaining; making understand",
+        "gloss": "explaining",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -117,23 +117,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "suna lachamana pyāre bhāī",
-    "english": "{0:“Listen, }{1:Lakshmana, }{2:beloved }{3:brother:}",
+    "english": "{0:“Listen, }{1:Lakṣmaṇa, }{2:dear }{3:brother:}",
     "words": [
       {
         "roman": "suna",
-        "gloss": "listen; hear",
+        "gloss": "listen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lachamana",
-        "gloss": "one bearing auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
+        "gloss": "Rāma’s younger brother; companion in exile; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pyāre",
-        "gloss": "dear; beloved",
+        "gloss": "dear",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -176,11 +176,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "banavāsa pitā ne dīnā",
-    "english": "{1,2:Father }{3:decreed }{0:forest exile,}",
+    "english": "{1,2:Father }{3:gave me }{0:exile in the forest;}",
     "words": [
       {
         "roman": "banavāsa",
-        "gloss": "forest dwelling; exile in the forest",
+        "gloss": "exile in the forest",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -192,13 +192,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "ergative marker [by]",
+        "gloss": "marks who acts",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīnā",
-        "gloss": "gave; decreed",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -247,17 +247,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maine bacana śīśa dhara līnā jī",
-    "english": "{0:I }{4:took }{1:his word }{2,3,5:upon my head.}",
+    "english": "{0:I }{4:took }{1:his word }{2:upon my head }{3,5:and bore it,}",
     "words": [
       {
         "roman": "maine",
-        "gloss": "I [ergative]",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bacana",
-        "gloss": "word; command; promise",
+        "gloss": "word",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -269,19 +269,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhara",
-        "gloss": "placing; bearing",
+        "gloss": "placing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "līnā",
-        "gloss": "took; accepted",
+        "gloss": "took",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific / respectful particle",
+        "gloss": "respectful ending",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -312,23 +312,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṅga janakasutā sukhadāī",
-    "english": "{0:with }{1:Janaka’s daughter, }{2:the giver of joy.}",
+    "english": "{1:Janaka’s daughter }{0:with me, }{2:who gives me joy.}",
     "words": [
       {
         "roman": "saṅga",
-        "gloss": "with; in the company of",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janakasutā",
-        "gloss": "Janaka’s daughter; Sītā",
+        "gloss": "Janaka’s daughter; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukhadāī",
-        "gloss": "joy-bestowing; comfort-giving",
+        "gloss": "giver of joy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -365,23 +365,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nahīṁ doṣa kaikeyī mātā",
-    "english": "{0:There is no }{1:blame }{3:on Mother }{2:Kaikeyi,}",
+    "english": "{0:There is no }{1:blame }{3:on Mother }{2:Kaikeyī,}",
     "words": [
       {
         "roman": "nahīṁ",
-        "gloss": "not; no",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "doṣa",
-        "gloss": "fault; blame; guilt",
+        "gloss": "fault",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaikeyī",
-        "gloss": "Rāma's stepmother, queen of Ayodhyā",
+        "gloss": "Rāma’s stepmother, who asked for his exile",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -430,7 +430,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mātā mātā kaikeyī mātā mātā...",
-    "english": "{0:Mother, }{1:Mother, }{2:Kaikeyi, }{3:Mother, }{4:Mother...}",
+    "english": "{0:mother, }{1:mother, }{2:Kaikeyī, }{3:mother, }{4:mother…}",
     "words": [
       {
         "roman": "mātā",
@@ -446,7 +446,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaikeyī",
-        "gloss": "Rāma's stepmother, queen of Ayodhyā",
+        "gloss": "Rāma’s stepmother, who asked for his exile",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -458,7 +458,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mātā...",
-        "gloss": "mother [extended vocal elaboration]",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -501,7 +501,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "e likhiyā lekha vidhātā jī",
-    "english": "{3:the Ordainer }{1:wrote }{0:this }{2:decree, }{4:O revered one;}",
+    "english": "{3,4:he who ordains all }{1:wrote }{0:this }{2:line.}",
     "words": [
       {
         "roman": "e",
@@ -511,25 +511,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "likhiyā",
-        "gloss": "wrote; inscribed",
+        "gloss": "wrote",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lekha",
-        "gloss": "decree; writing; destiny",
+        "gloss": "writing, decree",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vidhātā",
-        "gloss": "Ordainer; Creator; Providence",
+        "gloss": "the ordainer of fate; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "respectful ending",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -578,7 +578,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mere mana meṁ śoca kachu nāhīṁ",
-    "english": "{2:in }{0:my }{1:mind }{5:there is no }{3:grief }{4:at all.}",
+    "english": "{2:In }{0:my }{1:heart }{5:there is no }{3:grief }{4:at all.}",
     "words": [
       {
         "roman": "mere",
@@ -588,7 +588,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mana",
-        "gloss": "mind; heart",
+        "gloss": "mind, heart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -600,19 +600,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "śoca",
-        "gloss": "grief; sorrow; anxiety",
+        "gloss": "grief",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kachu",
-        "gloss": "any; anything",
+        "gloss": "any",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāhīṁ",
-        "gloss": "not; there is not",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -655,17 +655,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sukha dukha saba daiva adhīnā",
-    "english": "{2:All }{0:joy }{1:and sorrow }{4:are dependent on }{3:destiny;}",
+    "english": "{0:Joy }{1:and sorrow, }{2:all of it }{4:hangs on }{3:fate;}",
     "words": [
       {
         "roman": "sukha",
-        "gloss": "pleasure; joy; happiness",
+        "gloss": "pleasure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukha",
-        "gloss": "pain; sorrow; suffering",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -677,13 +677,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "daiva",
-        "gloss": "destiny; divine will; fate",
+        "gloss": "fate",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "adhīnā",
-        "gloss": "dependent on; subservient to",
+        "gloss": "dependent on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -732,23 +732,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nahīṁ koī kisī kā kīnā jī",
-    "english": "{0,1:Nothing }{4:is }{2,3:anyone's }{5:doing;}",
+    "english": "{0:nothing }{1,2,3:is anyone’s }{4,5:doing.}",
     "words": [
       {
         "roman": "nahīṁ",
-        "gloss": "not; no",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "anyone; anything",
+        "gloss": "anything",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kisī",
-        "gloss": "anyone's; someone",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -760,13 +760,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kīnā",
-        "gloss": "doing; caused act",
+        "gloss": "done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "respectful ending",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -803,7 +803,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaga mūrakha jana bharamāī",
-    "english": "{0:in the world, }{1:foolish }{2:people }{3:wander deluded.}",
+    "english": "{0:In this world }{1:foolish }{2:people }{3:go astray.}",
     "words": [
       {
         "roman": "jaga",
@@ -813,19 +813,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūrakha",
-        "gloss": "foolish; ignorant",
+        "gloss": "foolish",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jana",
-        "gloss": "people; person",
+        "gloss": "people",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bharamāī",
-        "gloss": "wanders deluded; is confused",
+        "gloss": "are led astray",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -862,7 +862,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yaha karma gati balavānā",
-    "english": "{0:This }{2:course of }{1:deeds and their consequences }{3:is mighty;}",
+    "english": "{0:This }{2:course }{1:of our deeds }{3:is mighty,}",
     "words": [
       {
         "roman": "yaha",
@@ -872,19 +872,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "karma",
-        "gloss": "deeds and their consequences",
+        "gloss": "deeds and their fruit",
         "concept_key": "karma",
         "preserve_in_english": false
       },
       {
         "roman": "gati",
-        "gloss": "course; movement; workings",
+        "gloss": "course",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "balavānā",
-        "gloss": "powerful; mighty; invincible",
+        "gloss": "mighty",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -909,17 +909,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "balavānā balavānā...",
-    "english": "{0:mighty, }{1:mighty...}",
+    "english": "{0:mighty, }{1:mighty…}",
     "words": [
       {
         "roman": "balavānā",
-        "gloss": "powerful; mighty",
+        "gloss": "mighty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "balavānā...",
-        "gloss": "powerful; mighty [musical elaboration]",
+        "gloss": "mighty",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -968,11 +968,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhoge bina hoya na hānā jī",
-    "english": "{2,4:It cannot end }{3,1:until }{0:we have lived through it}{5:;}",
+    "english": "{2,5:it does }{3:not }{4:wear away }{1:without }{0:being lived through.}",
     "words": [
       {
         "roman": "bhoge",
-        "gloss": "experiencing; undergoing; suffering out",
+        "gloss": "living through, undergoing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -984,7 +984,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hoya",
-        "gloss": "happens; occurs; is",
+        "gloss": "happens",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -996,13 +996,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hānā",
-        "gloss": "exhaustion; destruction; ending",
+        "gloss": "loss, ending",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "respectful ending",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1039,29 +1039,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "brahmānanda na mana ghabarāī",
-    "english": "{0:Brahmananda, }{1:let not }{2:the mind }{3:be troubled.”}",
+    "english": "{0:Brahmānanda, }{1:do not let }{2:your heart }{3:be troubled.”}",
     "words": [
       {
         "roman": "brahmānanda",
-        "gloss": "bliss of Brahman; poet’s signature; Brahmānanda",
+        "gloss": "joy of the Absolute; poet’s signature; Brahmānanda",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not; do not",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind; heart",
+        "gloss": "mind, heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghabarāī",
-        "gloss": "be agitated; become perturbed",
+        "gloss": "be troubled",
         "concept_key": "",
         "preserve_in_english": false
       }

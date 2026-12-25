@@ -93,7 +93,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hēmagarbha kāmāri śakra sura sōma vanditaḷe sōma sōdariyē",
-    "english": "{5:Worshipped by} {0:Hēmagarbha}, {1:Kāmāri}, {2:Śakra}, {3:the gods} {4:and Soma}, {6,7:sister of the Moon}!",
+    "english": "{5:Worshipped by}{0: Hēmagarbha,}{1: Kāmāri,}{2: Śakra,}{3: the gods}{4: and Soma,}{6: and Soma’s own}{7: sister,}",
     "words": [
       {
         "roman": "hēmagarbha",
@@ -192,11 +192,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī mahālakumi dēviyē kōmalāṅgiyē sāmagānapriyaḷē",
-    "english": "{0:Revered} {1:Mahālakumi}, {2:Goddess}, {3:tender-}{4:limbed one}, {7:lover }{5:of Sāma }{6:chanting}!",
+    "english": "{0:Śrī}{1: Mahālakumi,}{2: Goddess,}{3: tender-}{4:limbed,}{7: lover of}{5: the Sāma}{6: chant!}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "revered; auspicious honorific"
+        "gloss": "revered; Śrī"
       },
       {
         "roman": "mahālakumi",
@@ -208,11 +208,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kōmal",
-        "gloss": "tender (kōmala)"
+        "gloss": "tender"
       },
       {
         "roman": "āṅgiyē",
-        "gloss": "O limbed one: aṅgi, vocative"
+        "gloss": "O limbed one: aṅgi"
       },
       {
         "roman": "sāma",
@@ -224,7 +224,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "priyaḷē",
-        "gloss": "O lover: vocative"
+        "gloss": "O lover"
       }
     ],
     "nameTable": false,
@@ -284,7 +284,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "baṭṭa kuṅkuma nosaloḷē muttina hosa kaṭṭāṇi trivaḷi koraḷoḷē",
-    "english": "{0:A round spot of} {1:vermilion} {2:on your forehead}; {4:new} {5:necklaces} {3:of pearls} {6:in three strands} {7:at your neck}.",
+    "english": "{0:A round spot of}{1: vermilion}{2: on your forehead,}{4: a new}{5: necklace}{3: of pearls}{6: in three strands}{7: at your throat,}",
     "words": [
       {
         "roman": "baṭṭa",
@@ -376,7 +376,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "iṭṭa ponnōle kiviyoḷē pavaḷada kai kaṭṭu kaṅkaṇa baḷeyoḷē",
-    "english": "{0:Wearing} {1:gold earrings} {2:in your ears}, {3:coral} {4,5:arm-bands}, {6:bracelets}, {7:and bangles}.",
+    "english": "{1:gold earrings}{0: set}{2: in your ears,}{3: coral}{4: arm-}{5:bands,}{6: bracelets}{7: and bangles,}",
     "words": [
       {
         "roman": "iṭṭa",
@@ -468,7 +468,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "toṭṭa kuppasa bigiduṭṭa pītāmbara ghaṭṭi oḍyāṇa kālinduge ruḷigeje",
-    "english": "{0:Wearing} {1:a bodice}, {2:tightly wrapped in} {3:a yellow garment}, {4:a firm} {5:waist-belt}, {6:anklets}, {7:and jingling bells}.",
+    "english": "{0:dressed in}{1: a bodice,}{3: a yellow silk}{2: wound close,}{4: a snug}{5: waist-belt,}{6: anklets}{7: and jingling bells.}",
     "words": [
       {
         "roman": "toṭṭa",
@@ -560,7 +560,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "baṭṭali poḷevudu mēṇṭike kirupalli iṭṭu śōbhisuva aṣṭa sampanne",
-    "english": "{2:A toe ring} {1:shines} {0:on your toes}; {4:wearing} {3:small toe rings}, {5:you shine}, {7:endowed with} {6:eightfold riches}.",
+    "english": "{2:A ring}{1: gleams}{0: on your toes}{3: with little toe-rings}{4: beside it;}{5: how you shine,}{7: rich}{6: in all eight kinds of wealth!}",
     "words": [
       {
         "roman": "baṭṭali",
@@ -658,7 +658,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sakala śubhaguṇa bharitaḷē ēkō dēviyē vāku lālisi nī kēḷē",
-    "english": "{2:Filled with} {0:all} {1:auspicious qualities}, {3:sole} {4:Goddess}, {7:you}, {8:listen} {6:attentively} {5:to my words}.",
+    "english": "{2:Filled with}{0: every}{1: good quality,}{3: one and only}{4: Goddess,}{6: lend your ear}{5: to my words;}{7: you,}{8: listen.}",
     "words": [
       {
         "roman": "sakala",
@@ -754,7 +754,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lōka ninnaya mahalīlē koṇḍāḍuvantha ēka manava koḍu śīlē",
-    "english": "{6:Give me} {4:an undivided} {5:mind} {3:to praise} {1:your} {2:great play} {0:in the world}, {7:virtuous one}.",
+    "english": "{6:Give me}{4: a single}{5: mind}{3: to praise}{1: your}{2: great play}{0: in the world,}{7: gracious one.}",
     "words": [
       {
         "roman": "lōka",
@@ -846,7 +846,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bēku bēku ninna patipādābjava ēkāntadi pūjipara saṅgava koḍu",
-    "english": "{0:I desire}, {1:I desire}: {7:give me} {6:the company} {5:of those who worship} {2:your} {3:husband’s lotus feet} {4:with undivided devotion}.",
+    "english": "{0:I want,}{1: I want}{6: the company}{5: of those who worship}{2: your}{3: husband’s lotus feet}{4: and nothing else:}{7: give me that.}",
     "words": [
       {
         "roman": "bēku",
@@ -970,7 +970,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lōkada janarige nā karavoḍḍadante nī karuṇisu tāye rākēnduvadane",
-    "english": "{8:Mother}, {9,10:with a face like the full moon}, {6,7:show mercy}, {5:so that} {2:I} {4:need not stretch out }{3:my hand} {1:to people} {0:of the world}.",
+    "english": "{8:Mother,}{10: your face}{9: the full moon,}{6,7: have mercy,}{5: so that}{2: I}{4: need never hold out}{3: my hand}{1: to the people}{0: of this world.}",
     "words": [
       {
         "roman": "lōkada",
@@ -986,11 +986,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "karav",
-        "gloss": "my hand, to beg (karava, accusative)"
+        "gloss": "my hand, held out to beg"
       },
       {
         "roman": "oḍḍad",
-        "gloss": "not stretching out (oḍḍada)"
+        "gloss": "not holding out"
       },
       {
         "roman": "ante",
@@ -1014,7 +1014,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vadane",
-        "gloss": "O faced one: vocative"
+        "gloss": "O faced one"
       }
     ],
     "nameTable": false,
@@ -1088,7 +1088,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mandaradharanarasiye indire enna kundudōṣagaḷaḷiyē",
-    "english": "{2:Queen }{1:of the bearer }{0:of Mandara}, {3:Indirā}, {7:erase} {4:my} {5:shortcomings }{6:and faults}.",
+    "english": "{2:Queen}{1: of him who bore}{0: Mandara,}{3: Indirā,}{7: wipe away}{4: my}{5: failings}{6: and my faults.}",
     "words": [
       {
         "roman": "mandara",
@@ -1096,11 +1096,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharan",
-        "gloss": "of the bearer, Viṣṇu (dharana)"
+        "gloss": "of the bearer, Viṣṇu"
       },
       {
         "roman": "arasiye",
-        "gloss": "O queen: vocative"
+        "gloss": "O queen"
       },
       {
         "roman": "indire",
@@ -1116,7 +1116,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dōṣagaḷ",
-        "gloss": "faults: plural"
+        "gloss": "faults"
       },
       {
         "roman": "aḷiyē",
@@ -1186,7 +1186,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "anda saubhāgya siriyē tāyē nā ninna kandanu mundakke kareyē",
-    "english": "{2:Treasure} {0:of beauty} {1:and good fortune}, {3:Mother}, {4:I am} {5:your} {6:child}; {8:call me} {7:forward}.",
+    "english": "{2:Treasure}{0: of beauty}{1: and good fortune,}{3: Mother,}{4: I am}{5: your}{6: child:}{8: call me}{7: to you.}",
     "words": [
       {
         "roman": "anda",
@@ -1277,7 +1277,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sindhuśayana sirivijayaviṭṭhalarēya endendige manadindagaḷade",
-    "english": "{2:Śrī Vijaya Viṭṭhalarāya}, {0,1:who reclines upon the ocean}, {3:for ever} {5:remaining }{4:in my mind}…",
+    "english": "{2:Śrī Vijaya Viṭṭhalarāya,}{1: who lies upon}{0: the ocean,}{3: for all time}{5: never leaving}{4: my mind—}",
     "words": [
       {
         "roman": "sindhu",
@@ -1297,7 +1297,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "manadind",
-        "gloss": "from my mind (manadinda)"
+        "gloss": "from my mind"
       },
       {
         "roman": "agaḷade",
@@ -1374,7 +1374,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ānandadindali bandu munde kuṇiyuvante vandisi pēḷamma sindhusuteyaḷē",
-    "english": "{8:Daughter }{7:of the ocean}, {4:bow} {5:and tell him, }{6:Mother}, {1:to come} {0:joyfully} {2:before me} {3:and dance}.",
+    "english": "{4:bow to him}{5: and tell him,}{6: Mother,}{8: daughter}{7: of the ocean,}{1: to come}{0: in joy}{3: and dance}{2: before me.}",
     "words": [
       {
         "roman": "ānandadindali",
@@ -1410,7 +1410,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "suteyaḷē",
-        "gloss": "O daughter: vocative"
+        "gloss": "O daughter"
       }
     ],
     "nameTable": false,
@@ -1440,11 +1440,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī mahālakumi dēviyē",
-    "english": "{0:Revered} {1:Mahālakumi}, {2:Goddess}!",
+    "english": "{0:Śrī}{1: Mahālakumi,}{2: Goddess!}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "revered; auspicious honorific"
+        "gloss": "revered; Śrī"
       },
       {
         "roman": "mahālakumi",
@@ -1604,10 +1604,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 136.6,
-    "end": 142.0
+    "end": 142
   },
   {
-    "start": 142.0,
+    "start": 142,
     "end": 183.4
   },
   {

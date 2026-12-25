@@ -67,23 +67,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vyartha gavāyā ho...",
-    "english": "{1:Wasted }{0:in vain, }{2:oh...}",
+    "english": "{1:Wasted }{0:for nothing, }{2:oh...}",
     "words": [
       {
         "roman": "vyartha",
-        "gloss": "in vain; uselessly",
+        "gloss": "for nothing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gavāyā",
-        "gloss": "wasted; squandered",
+        "gloss": "wasted",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho...",
-        "gloss": "oh (vocative / melodic exclamation)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -144,23 +144,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vyartha gavāyā isa jīvana ko punarjanama jaba pāūm̐",
-    "english": "{1:I wasted }{2,3,4:this life }{0:in vain; }{6:when }{7:I receive }{5:rebirth,}",
+    "english": "{0:For nothing }{1:I wasted }{2,3,4:this life; }{6:when }{7:I am given }{5:another birth,}",
     "words": [
       {
         "roman": "vyartha",
-        "gloss": "in vain; uselessly",
+        "gloss": "for nothing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gavāyā",
-        "gloss": "wasted; squandered",
+        "gloss": "wasted",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "isa",
-        "gloss": "this (oblique)",
+        "gloss": "this",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -172,25 +172,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "to / object marker (accusative/dative postposition)",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "punarjanama",
-        "gloss": "rebirth; another birth",
+        "gloss": "another birth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaba",
-        "gloss": "when (relative temporal conjunction)",
+        "gloss": "when",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāūm̐",
-        "gloss": "I may receive; I obtain",
+        "gloss": "I receive",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -227,29 +227,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ terī, bābā terī",
-    "english": "{0:O Sai, }{1:Your, }{2:O Baba, }{3:Your}",
+    "english": "{0:Sāī, }{1:Your... }{2:Bābā, }{3:Your...}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "O revered Master; Sāī",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī,",
-        "gloss": "Your (feminine genitive possessive)",
+        "gloss": "Your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "O revered Father; Bābā",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī",
-        "gloss": "Your (feminine genitive possessive)",
+        "gloss": "Your",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -322,17 +322,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ terī mandira kī maiṁ ghaṇṭī bana kara āūm̐, ho",
-    "english": "{0:O Sāī, }{4:may I }{8:return }{6,7:as }{5:the bell }{3:of }{1:Your }{2:temple}, {9:oh}",
+    "english": "{0:Sāī, }{4:may I }{8:come back }{6,7:as }{5:the bell }{3:of }{1:Your }{2:temple, }{9:oh}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "O revered Master and Lord; Sāī",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī",
-        "gloss": "Your (feminine genitive possessive)",
+        "gloss": "Your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -344,7 +344,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -356,31 +356,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghaṇṭī",
-        "gloss": "bell (feminine)",
+        "gloss": "bell",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bana",
-        "gloss": "become (root)",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "having done (conjunctive marker)",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āūm̐,",
-        "gloss": "may I come / return (1st person singular subjunctive)",
+        "gloss": "may I come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "oh (melodic vocative exclamation)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -447,17 +447,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ terī mandira kī maiṁ ghaṇṭī bana kara āūm̐",
-    "english": "{0:O Sāī, }{4:may I }{8:return }{6,7:as }{5:the bell }{3:of }{1:Your }{2:temple}",
+    "english": "{0:Sāī, }{4:may I }{8:come back }{6,7:as }{5:the bell }{3:of }{1:Your }{2:temple}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "O revered Master and Lord; Sāī",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī",
-        "gloss": "Your (feminine genitive possessive)",
+        "gloss": "Your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -469,7 +469,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -487,19 +487,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bana",
-        "gloss": "become (root)",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "having done (conjunctive marker)",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āūm̐",
-        "gloss": "may I come / return (1st person singular subjunctive)",
+        "gloss": "may I come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -536,29 +536,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "are vyartha gavāyā ho...",
-    "english": "{0:Alas, }{2:wasted }{1:in vain, }{3:oh...}",
+    "english": "{0:Ah, }{2:wasted }{1:for nothing, }{3:oh...}",
     "words": [
       {
         "roman": "are",
-        "gloss": "ah; alas (exclamatory interjection)",
+        "gloss": "ah",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vyartha",
-        "gloss": "in vain; uselessly",
+        "gloss": "for nothing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gavāyā",
-        "gloss": "wasted; squandered",
+        "gloss": "wasted",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho...",
-        "gloss": "oh (vocative / melodic exclamation)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -625,59 +625,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāñjha sakāre mana ko tumhāre lagate haiṁ jo pyāre",
-    "english": "{7:Which }{0:evening }{1:and morning }{5,6:feel }{8:dear }{3:to }{4:Your }{2:heart,}",
+    "english": "{7:Those that, }{0:dusk }{1:and dawn, }{5,6:are }{8:so dear }{3:to }{4:Your }{2:heart,}",
     "words": [
       {
         "roman": "sāñjha",
-        "gloss": "evening; dusk",
+        "gloss": "evening",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakāre",
-        "gloss": "at dawn; in the morning",
+        "gloss": "morning",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind; heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to (dative postposition)",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumhāre",
-        "gloss": "Your (2nd person respectful possessive)",
+        "gloss": "Your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagate",
-        "gloss": "feel; seem (masculine plural imperfective participle)",
+        "gloss": "seem",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ",
-        "gloss": "are (3rd person plural present auxiliary)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "which; that (relative pronoun masculine plural)",
+        "gloss": "which",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pyāre",
-        "gloss": "dear; pleasing (masculine plural adjective)",
+        "gloss": "dear",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -720,35 +720,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ lagate haiṁ jo pyāre",
-    "english": "{0:O Sai, }{3:which }{1,2:feel }{4:dear,}",
+    "english": "{0:Sāī, }{3:those that }{1,2:are }{4:so dear,}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "O revered Master and Lord; Sāī",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagate",
-        "gloss": "feel; seem (masculine plural imperfective participle)",
+        "gloss": "seem",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ",
-        "gloss": "are (3rd person plural present auxiliary)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "which; that (relative pronoun masculine plural)",
+        "gloss": "which",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pyāre",
-        "gloss": "dear; pleasing (masculine plural adjective)",
+        "gloss": "dear",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -821,7 +821,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghaṇṭī ke vo bola maiṁ bana ke gūñjūm̐ tere dvāre",
-    "english": "{5,6:Becoming }{2:those }{3:notes }{1:of the }{0:bell, }{4:may I }{7:resound }{8:at Your }{9:threshold,}",
+    "english": "{2:those }{3:notes }{1:of the }{0:bell: }{4:may I }{5,6:become them }{7:and ring out }{8:at Your }{9:door,}",
     "words": [
       {
         "roman": "ghaṇṭī",
@@ -831,19 +831,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "of (genitive masculine plural postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vo",
-        "gloss": "those (demonstrative pronoun masculine plural)",
+        "gloss": "those",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bola",
-        "gloss": "words; chiming notes; sounds (masculine plural)",
+        "gloss": "notes, words",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -855,31 +855,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "bana",
-        "gloss": "become (root)",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having done (conjunctive marker)",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gūñjūm̐",
-        "gloss": "may I resound; let me echo (1st person singular subjunctive)",
+        "gloss": "may I ring out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tere",
-        "gloss": "Your (2nd person singular possessive)",
+        "gloss": "Your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvāre",
-        "gloss": "at the door / threshold (locative)",
+        "gloss": "at the door",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -916,29 +916,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ gūñjūm̐ tere dvāre",
-    "english": "{0:O Sai, }{1:may I resound }{2:at Your }{3:threshold,}",
+    "english": "{0:Sāī, }{1:may I ring out }{2:at Your }{3:door,}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "O revered Master and Lord; Sāī",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gūñjūm̐",
-        "gloss": "may I resound; let me echo (1st person singular subjunctive)",
+        "gloss": "may I ring out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tere",
-        "gloss": "Your (2nd person singular possessive)",
+        "gloss": "Your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvāre",
-        "gloss": "at the door / threshold (locative)",
+        "gloss": "at the door",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -975,29 +975,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktoṁ ke hāthoṁ... ho...",
-    "english": "{2:By the hands }{1:of }{0:devotees... }{3:oh...}",
+    "english": "{2:by the hands }{1:of }{0:devotees... }{3:oh...}",
     "words": [
       {
         "roman": "bhaktoṁ",
-        "gloss": "of devotees (oblique plural)",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (genitive masculine plural postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāthoṁ...",
-        "gloss": "by / in the hands (oblique plural)",
+        "gloss": "hands",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho...",
-        "gloss": "oh (melodic vocative exclamation)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1076,29 +1076,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktoṁ ke hāthoṁ hara pala hara dina ṭana ṭana bajatā jāūm̐",
-    "english": "{2:By the hands }{1:of }{0:devotees, }{3:every }{4:moment, }{5:every }{6:day, }{10:may I go on }{9:ringing }{7,8:ding-ding}",
+    "english": "{2:by the hands }{1:of }{0:devotees, }{3:every }{4:moment, }{5:every }{6:day, }{10:may I go on }{9:ringing, }{7,8:ding, ding.}",
     "words": [
       {
         "roman": "bhaktoṁ",
-        "gloss": "of devotees (oblique plural)",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (genitive masculine plural postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāthoṁ",
-        "gloss": "by / in the hands (oblique plural)",
+        "gloss": "hands",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "every; each",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1110,7 +1110,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hara",
-        "gloss": "every; each",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1122,25 +1122,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṭana",
-        "gloss": "ding; chime (onomatopoeic sound of bell)",
+        "gloss": "ding, the sound of a bell",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭana",
-        "gloss": "ding; chime (onomatopoeic sound of bell)",
+        "gloss": "ding, the sound of a bell",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bajatā",
-        "gloss": "ringing; sounding (masculine singular imperfective participle)",
+        "gloss": "ringing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāūm̐",
-        "gloss": "may I go on [doing] (1st person singular subjunctive)",
+        "gloss": "may I go on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1219,17 +1219,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cām̐da kā cām̐da aura tāroṁ kā tārā saba bhaktoṁ kā pyārā",
-    "english": "{0:Moon }{1:of the }{2:moon }{3:and }{6:star }{5:of }{4:stars, }{10:beloved }{9:of }{7:all }{8:devotees,}",
+    "english": "{2:Moon }{1:of }{0:moons }{3:and }{6:star }{5:of }{4:stars, }{10:beloved }{9:of }{7:all }{8:devotees,}",
     "words": [
       {
         "roman": "cām̐da",
-        "gloss": "of the moon / moon",
+        "gloss": "moon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine singular genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1247,13 +1247,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāroṁ",
-        "gloss": "of stars (oblique plural)",
+        "gloss": "stars",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine singular genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1271,19 +1271,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaktoṁ",
-        "gloss": "of devotees (oblique plural)",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine singular genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pyārā",
-        "gloss": "beloved; dear one",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1326,11 +1326,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ saba bhaktoṁ kā pyārā",
-    "english": "{0:Sai, }{4:beloved }{3:of }{1:all }{2:devotees,}",
+    "english": "{0:Sāī, }{4:beloved }{3:of }{1:all }{2:devotees,}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1342,19 +1342,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaktoṁ",
-        "gloss": "of devotees (oblique plural)",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine singular genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pyārā",
-        "gloss": "beloved; dear one",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1421,59 +1421,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svarga se sundara jaga se nyārā sāīṁ dhāma tumhārā",
-    "english": "{2:More beautiful }{1:than }{0:heaven, }{5:peerless }{4:in the }{3:world, }{8:is Your }{7:abode, }{6:O Sai,}",
+    "english": "{2:more beautiful }{1:than }{0:heaven, }{4:unlike }{5:anything else }{3:in the world, }{8:is Your }{7:holy home, }{6:Sāī,}",
     "words": [
       {
         "roman": "svarga",
-        "gloss": "heaven; celestial realm",
+        "gloss": "heaven",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "than (comparative postposition)",
+        "gloss": "than",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sundara",
-        "gloss": "more beautiful; beautiful",
+        "gloss": "beautiful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaga",
-        "gloss": "world; universe",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "than; from (comparative / ablative postposition)",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nyārā",
-        "gloss": "unique; distinct; peerless",
+        "gloss": "set apart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "O revered Master and Lord; Sāī",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhāma",
-        "gloss": "abode; sacred sanctuary (masculine)",
+        "gloss": "holy home",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumhārā",
-        "gloss": "Your (masculine possessive)",
+        "gloss": "Your",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1510,23 +1510,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bābā sāīṁ dhāma tumhārā",
-    "english": "{0:O Baba }{1:Sai, }{3:Your }{2:abode,}",
+    "english": "{0:Bābā }{1:Sāī, }{3:Your }{2:holy home.}",
     "words": [
       {
         "roman": "bābā",
-        "gloss": "O revered Father; Bābā",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhāma",
-        "gloss": "abode; sanctuary",
+        "gloss": "holy home",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1575,35 +1575,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "utanī hī kama hai... ho...",
-    "english": "{0:Even that much }{1:still }{2,3:falls short... }{4:oh...}",
+    "english": "{0,1:All the more }{2,3:it falls short... }{4:oh...}",
     "words": [
       {
         "roman": "utanī",
-        "gloss": "that much; proportionally as (feminine correlative adjective/adverb)",
+        "gloss": "that much",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only; indeed (emphatic particle)",
+        "gloss": "just",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kama",
-        "gloss": "little; insufficient; short",
+        "gloss": "too little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai...",
-        "gloss": "is (3rd person singular present)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho...",
-        "gloss": "oh (melodic vocative exclamation)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1670,59 +1670,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "utanī hī kama hai terī praśaṁsā jitanī karatā jāūm̐",
-    "english": "{6:However much }{7:I praise }{4:You, }{8:on and on, }{0:all that }{5:praise }{1:still }{2,3:falls short,}",
+    "english": "{0,1:All the more }{2,3:it falls short, }{4:this }{5:praise }{4:of You, }{6:the more }{7,8:I go on singing it.}",
     "words": [
       {
         "roman": "utanī",
-        "gloss": "that much (feminine correlative adjective/adverb)",
+        "gloss": "that much",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only; indeed (emphatic particle)",
+        "gloss": "just",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kama",
-        "gloss": "little; insufficient",
+        "gloss": "too little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is (3rd person singular present)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī",
-        "gloss": "Your (feminine possessive)",
+        "gloss": "Your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "praśaṁsā",
-        "gloss": "praise; laudation (feminine)",
+        "gloss": "praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jitanī",
-        "gloss": "as much as; however much (feminine relative adjective/adverb)",
+        "gloss": "as much as",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karatā",
-        "gloss": "doing; offering (masculine singular imperfective participle)",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāūm̐",
-        "gloss": "I may continue to (1st person singular subjunctive)",
+        "gloss": "may I go on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1789,59 +1789,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "terī bhakti terī pūjā meṁ hī mana ho ḍūbā",
-    "english": "{0:In Your }{1:devotion, }{2:in Your }{3:worship }{4,5:alone, }{6:may my heart }{7:be }{8:immersed,}",
+    "english": "{4,5:Only in }{0:Your }{1:love, }{4,5:only in }{2:Your }{3:worship, }{7:let }{6:my heart }{7:be }{8:drowned,}",
     "words": [
       {
         "roman": "terī",
-        "gloss": "Your (feminine possessive)",
+        "gloss": "Your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion; loving adoration (feminine)",
+        "gloss": "loving devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī",
-        "gloss": "Your (feminine possessive)",
+        "gloss": "Your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūjā",
-        "gloss": "worship; reverent service (feminine)",
+        "gloss": "worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in (locative postposition)",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only; alone (emphatic particle)",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind; heart (masculine)",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "may [it] be; let [it] be (3rd person singular subjunctive)",
+        "gloss": "may it be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍūbā",
-        "gloss": "immersed; submerged (masculine singular perfective participle)",
+        "gloss": "drowned",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1890,41 +1890,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ pūjā meṁ mana ho ḍūbā",
-    "english": "{0:O Sai, }{3:may my heart }{4:be }{5:immersed }{2:in }{1:worship,}",
+    "english": "{0:Sāī, }{4:let }{3:my heart }{4:be }{5:drowned }{2:in }{1:worship,}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "O revered Master and Lord; Sāī",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūjā",
-        "gloss": "worship; reverent service",
+        "gloss": "worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in (locative postposition)",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind; heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "may [it] be",
+        "gloss": "may it be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍūbā",
-        "gloss": "immersed; submerged",
+        "gloss": "drowned",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1991,59 +1991,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "itanī śakti de tū sāīṁ kāma karūm̐ nā dūjā",
-    "english": "{2,3:Grant }{0:so much }{1:strength, }{4:O Sai, }{6:that I may do }{7:no }{8:other }{5:work,}",
+    "english": "{2,3:give me }{0:so much }{1:strength, }{4:Sāī, }{6:that I do }{7:no }{8:other }{5:work,}",
     "words": [
       {
         "roman": "itanī",
-        "gloss": "this much; so much (feminine adjective)",
+        "gloss": "so much",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śakti",
-        "gloss": "strength; spiritual capacity (feminine)",
+        "gloss": "strength",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "give; grant (2nd person singular imperative)",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tū",
-        "gloss": "You (intimate 2nd person singular pronoun)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "O revered Master and Lord; Sāī",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāma",
-        "gloss": "work; task; deed (masculine)",
+        "gloss": "work",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karūm̐",
-        "gloss": "I may do (1st person singular subjunctive)",
+        "gloss": "I may do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "not (negative particle)",
+        "gloss": "no",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūjā",
-        "gloss": "second; other; another (masculine adjective/noun)",
+        "gloss": "other",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2092,41 +2092,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ kāma karūm̐ nā koī dūjā",
-    "english": "{0:O Sai, }{2:may I do }{3,4:no }{5:other }{1:work,}",
+    "english": "{0:Sāī, }{2:let me do }{3,4:no }{5:other }{1:work,}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "O revered Master and Lord; Sāī",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāma",
-        "gloss": "work; task",
+        "gloss": "work",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karūm̐",
-        "gloss": "I may do (1st person singular subjunctive)",
+        "gloss": "I may do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "not (negative particle)",
+        "gloss": "no",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "any; some (indefinite pronoun)",
+        "gloss": "any",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūjā",
-        "gloss": "other; second",
+        "gloss": "other",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2163,29 +2163,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tere nāma kī... ho...",
-    "english": "{2:Of }{0:Your }{1:Name... }{3:oh...}",
+    "english": "{2:of }{0:Your }{1:name... }{3:oh...}",
     "words": [
       {
         "roman": "tere",
-        "gloss": "Your (masculine oblique possessive)",
+        "gloss": "Your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāma",
-        "gloss": "Name (masculine)",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī...",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho...",
-        "gloss": "oh (melodic vocative exclamation)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2252,35 +2252,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tere nāma kī hī mālā maiṁ haradama japatā jāūm̐",
-    "english": "{5:May I }{8:go on }{7:reciting }{4:the rosary }{2:of }{0:Your }{1:Name }{3:alone }{6:with every breath,}",
+    "english": "{4:the beads }{2:of }{0:Your }{1:name }{3:alone: }{5:may I }{8:go on }{7:telling them }{6:with every breath.}",
     "words": [
       {
         "roman": "tere",
-        "gloss": "Your (masculine oblique possessive)",
+        "gloss": "Your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāma",
-        "gloss": "Name (masculine)",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only; alone (emphatic particle)",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mālā",
-        "gloss": "rosary; garland of names (feminine)",
+        "gloss": "prayer beads",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2292,19 +2292,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "haradama",
-        "gloss": "always; with every breath; constantly (adverb)",
+        "gloss": "with every breath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "japatā",
-        "gloss": "repeating; chanting (masculine singular imperfective participle)",
+        "gloss": "repeating",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāūm̐",
-        "gloss": "may I go on (1st person singular subjunctive)",
+        "gloss": "may I go on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2371,17 +2371,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bābā terī mandira kī maiṁ ghaṇṭī bana kara āūm̐",
-    "english": "{0:O Bābā, }{4:may I }{8:return }{6,7:as }{5:the bell }{3:of }{1:Your }{2:temple}",
+    "english": "{0:Bābā, }{4:may I }{8:come back }{6,7:as }{5:the bell }{3:of }{1:Your }{2:temple}",
     "words": [
       {
         "roman": "bābā",
-        "gloss": "O revered Father; Bābā",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī",
-        "gloss": "Your (feminine possessive)",
+        "gloss": "Your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2393,7 +2393,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2411,19 +2411,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bana",
-        "gloss": "become (root)",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "having done (conjunctive marker)",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āūm̐",
-        "gloss": "may I come / return (1st person singular subjunctive)",
+        "gloss": "may I come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2803,10 +2803,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 200.45,
-    "end": 206.0
+    "end": 206
   },
   {
-    "start": 206.0,
+    "start": 206,
     "end": 211.55
   },
   {

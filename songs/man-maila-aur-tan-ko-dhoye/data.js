@@ -97,47 +97,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mailī cādar oṛh ke kaise dvār tumhāre āūm̐",
-    "english": "{2,3:Wearing}{0: a soiled}{1: shawl,}{4: how}{7: may I come}{6: to Your}{5: door?}",
+    "english": "{2,3:Wrapped in }{0:a soiled }{1:shawl, }{4:how }{7:can I come }{6:to your }{5:door?}",
     "words": [
       {
         "roman": "mailī",
-        "gloss": "soiled; stained; dirty",
+        "gloss": "soiled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cādar",
-        "gloss": "sheet; shawl; covering cloth",
+        "gloss": "shawl",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "oṛh",
-        "gloss": "having wrapped; having draped",
+        "gloss": "having wrapped",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having (conjunctive participle marker)",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaise",
-        "gloss": "how; in what manner",
+        "gloss": "how",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvār",
-        "gloss": "door; doorstep; threshold",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumhāre",
-        "gloss": "your; to your",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -192,41 +192,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "man mailā aur tan ko dhoe",
-    "english": "{0:The mind}{1: is soiled,}{2: yet}{5: one washes}{3,4: the body,}",
+    "english": "{0:The mind }{1:is soiled, }{2:and }{5:you wash }{3,4:the body;}",
     "words": [
       {
         "roman": "man",
-        "gloss": "mind; inner heart; consciousness",
+        "gloss": "mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mailā",
-        "gloss": "soiled; impure; dirty",
+        "gloss": "soiled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aur",
-        "gloss": "and; yet; while",
+        "gloss": "and",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tan",
-        "gloss": "body; physical form",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "accusative marker",
+        "gloss": "object marker",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhoe",
-        "gloss": "washes; cleanses",
+        "gloss": "washes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -281,23 +281,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "phūl ko cāhe kām̐ṭe boe kām̐ṭe boe",
-    "english": "{2:one desires}{0,1: flowers,}{4: yet sows}{3: thorns,}{6: sows}{5: thorns.}",
+    "english": "{2:you want }{0,1:flowers, }{4:and sow }{3:thorns, }{6:sow }{5:thorns.}",
     "words": [
       {
         "roman": "phūl",
-        "gloss": "flower; blossom",
+        "gloss": "flowers",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "accusative/dative marker ('for / the flower')",
+        "gloss": "object marker",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cāhe",
-        "gloss": "desires; longs for; wishes",
+        "gloss": "wants",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -309,7 +309,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "boe",
-        "gloss": "sows; plants",
+        "gloss": "sows",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -321,7 +321,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "boe",
-        "gloss": "sows; plants",
+        "gloss": "sows",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -382,23 +382,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kare dikhāvā bhagatī kā tū ujalī oṛhe cādariyā",
-    "english": "{4:You}{0: make}{1: a show}{3: of }{2:devotion,}{6: wearing}{5: a bright}{7: shawl,}",
+    "english": "{4:You }{0:make }{1:a show }{3:of }{2:devotion, }{6:wrapped in }{5:a spotless }{7:shawl,}",
     "words": [
       {
         "roman": "kare",
-        "gloss": "makes; puts on; practices",
+        "gloss": "makes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dikhāvā",
-        "gloss": "show; outward display; ostentation",
+        "gloss": "show",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagatī",
-        "gloss": "devotion; worship; piety",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -416,19 +416,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ujalī",
-        "gloss": "white; bright; spotless",
+        "gloss": "spotless white",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "oṛhe",
-        "gloss": "wraps; wears; drapes around oneself",
+        "gloss": "wears wrapped",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cādariyā",
-        "gloss": "sheet; shawl; covering cloth",
+        "gloss": "sheet",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -495,35 +495,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhītar se man sāf kiyā nā bāhar mām̐je gagariyā",
-    "english": "{5:You have not}{3,4: cleansed}{2: your mind}{0,1: within,}{6: yet on the outside}{7: you scour}{8: the pitcher.}",
+    "english": "{5:but have not }{3,4:cleaned }{2:your mind }{0,1:within; }{7:you scour }{6:the outside }{8:of the pitcher.}",
     "words": [
       {
         "roman": "bhītar",
-        "gloss": "inside; internally",
+        "gloss": "inside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "from; on the",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "man",
-        "gloss": "mind; inner heart",
+        "gloss": "mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāf",
-        "gloss": "clean; pure",
+        "gloss": "clean",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiyā",
-        "gloss": "made; cleansed",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -535,19 +535,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāhar",
-        "gloss": "outside; on the outside",
+        "gloss": "outside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mām̐je",
-        "gloss": "scours; scrubs; polishes",
+        "gloss": "scours",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gagariyā",
-        "gloss": "water pitcher; small pot",
+        "gloss": "water pitcher",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -590,35 +590,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "parameśvar nit dvār pe āyā",
-    "english": "{0:The Supreme Lord}{4: came}{1: daily}{2,3: to the door,}",
+    "english": "{1:Every day }{0:the Supreme Lord }{4:came }{2,3:to your door,}",
     "words": [
       {
         "roman": "parameśvar",
-        "gloss": "Supreme Lord; God",
+        "gloss": "Supreme Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nit",
-        "gloss": "daily; continually; ever",
+        "gloss": "every day",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvār",
-        "gloss": "door; doorstep; threshold",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pe",
-        "gloss": "at; on; upon",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āyā",
-        "gloss": "came; arrived",
+        "gloss": "came",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -655,7 +655,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tū bholā rahā soe",
-    "english": "{0:yet you,}{1: naive one,}{2: remained}{3: asleep.}",
+    "english": "{0:and you, }{1:poor simpleton, }{2:lay }{3:asleep.}",
     "words": [
       {
         "roman": "tū",
@@ -665,19 +665,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bholā",
-        "gloss": "naive; simpleton; foolishly unaware",
+        "gloss": "simple, unaware",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahā",
-        "gloss": "remained; continued",
+        "gloss": "stayed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "soe",
-        "gloss": "sleeping; asleep",
+        "gloss": "sleeping",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -750,47 +750,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kabhī na man mandir mem̐ tūne prem kī jyot jalāī",
-    "english": "{0,1:Never}{3,4: in the temple}{2: of the mind}{5: did you}{9: kindle}{8: the flame}{7: of }{6:love;}",
+    "english": "{0,1:Never }{3,4:in the temple }{2:of your heart }{5:did you }{9:light }{8:the lamp }{7:of }{6:love.}",
     "words": [
       {
         "roman": "kabhī",
-        "gloss": "ever; at any time",
+        "gloss": "ever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not; never (with kabhī)",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "man",
-        "gloss": "mind; heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mandir",
-        "gloss": "temple; shrine",
+        "gloss": "temple",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mem̐",
-        "gloss": "in; within",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tūne",
-        "gloss": "you (ergative)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prem",
-        "gloss": "love; devotion",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -802,13 +802,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jyot",
-        "gloss": "flame; divine light; lamp",
+        "gloss": "flame",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jalāī",
-        "gloss": "kindled; lit",
+        "gloss": "lit",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -869,17 +869,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sukh pāne tū dar-dar bhaṭke janam huā dukhadāī",
-    "english": "{0,1:To find happiness,}{2: you}{4: wander}{3: from door to door,}{5: and your life}{6: has become}{7: full of sorrow.}",
+    "english": "{1:Looking for }{0:happiness, }{2:you }{4:wander }{3:from door to door, }{5:and your life }{6:has become }{7:all sorrow.}",
     "words": [
       {
         "roman": "sukh",
-        "gloss": "happiness; peace; comfort",
+        "gloss": "happiness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāne",
-        "gloss": "to obtain; in order to get",
+        "gloss": "to find",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -891,31 +891,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "dar-dar",
-        "gloss": "from door to door; everywhere",
+        "gloss": "from door to door",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaṭke",
-        "gloss": "wander; roam aimlessly",
+        "gloss": "wander",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janam",
-        "gloss": "life; human birth",
+        "gloss": "life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "huā",
-        "gloss": "became; turned into",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukhadāī",
-        "gloss": "sorrow-giving; painful; full of suffering",
+        "gloss": "giving sorrow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -970,35 +970,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ab bhī nām sumir le hari kā",
-    "english": "{1:Even }{0:now,}{3,4: chant}{2: the Name}{6: of }{5:Hari;}",
+    "english": "{1:Even }{0:now, }{3,4:remember }{5,6:Hari’s }{2:Name;}",
     "words": [
       {
         "roman": "ab",
-        "gloss": "now; at present",
+        "gloss": "now",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "even; still; also",
+        "gloss": "even",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nām",
-        "gloss": "sacred invocation; devotional recitation",
+        "gloss": "the holy Name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sumir",
-        "gloss": "remember; chant; meditate upon",
+        "gloss": "remember",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take / do for yourself",
+        "gloss": "do it, for your own good",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1047,17 +1047,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "janam vṛthā kyoṁ khoe",
-    "english": "{2:why}{3: waste}{0: life}{1: in vain?}",
+    "english": "{2:why }{3:throw }{0:this life }{3:away }{1:for nothing?}",
     "words": [
       {
         "roman": "janam",
-        "gloss": "life; human birth",
+        "gloss": "human birth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vṛthā",
-        "gloss": "in vain; uselessly; fruitlessly",
+        "gloss": "in vain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1069,7 +1069,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khoe",
-        "gloss": "waste; lose; squander",
+        "gloss": "lose",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1124,11 +1124,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śvāsom̐ kā anamol khazānā din-din luṭatā jāe",
-    "english": "{2:The priceless}{3: treasure}{1: of your }{0:breaths}{5,6: is being plundered}{4: day by day;}",
+    "english": "{2:The priceless }{3:treasure }{0,1:of your breaths }{5,6:is being plundered }{4:day by day.}",
     "words": [
       {
         "roman": "śvāsom̐",
-        "gloss": "of breaths",
+        "gloss": "breaths",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1140,31 +1140,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "anamol",
-        "gloss": "priceless; beyond value",
+        "gloss": "priceless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khazānā",
-        "gloss": "treasure; treasury",
+        "gloss": "treasure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "din-din",
-        "gloss": "day by day; with each passing day",
+        "gloss": "day by day",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "luṭatā",
-        "gloss": "being plundered; being robbed; being squandered",
+        "gloss": "being plundered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāe",
-        "gloss": "continues; goes on",
+        "gloss": "goes on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1231,59 +1231,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "motī lene āyā taṭ pe sīp se man bahalāe",
-    "english": "{2:You came}{3,4: to the shore}{0,1: to gather pearls,}{8: yet content}{7: yourself}{5,6: with shells.}",
+    "english": "{2:You came }{3,4:to the shore }{0,1:for pearls, }{8:and amuse }{7:yourself }{5,6:with shells.}",
     "words": [
       {
         "roman": "motī",
-        "gloss": "pearls; genuine jewel",
+        "gloss": "pearls",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lene",
-        "gloss": "to gather; to obtain",
+        "gloss": "to get",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āyā",
-        "gloss": "came; arrived",
+        "gloss": "came",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taṭ",
-        "gloss": "shore; ocean bank; coast",
+        "gloss": "shore",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pe",
-        "gloss": "at; to",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sīp",
-        "gloss": "seashell; empty oyster shell",
+        "gloss": "empty shells",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "with; by means of",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "man",
-        "gloss": "mind; attention",
+        "gloss": "mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bahalāe",
-        "gloss": "amuses; distracts; entertains",
+        "gloss": "amuses",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1332,41 +1332,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sām̐cā sukh to vo hī pāe",
-    "english": "{2:Indeed, }{0:true }{1:happiness}{5: comes}{3,4: only to the one}",
+    "english": "{0:True }{1:happiness, }{2:though, }{5:is found }{3,4:only by one}",
     "words": [
       {
         "roman": "sām̐cā",
-        "gloss": "true; authentic; genuine",
+        "gloss": "true",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukh",
-        "gloss": "happiness; bliss; peace",
+        "gloss": "happiness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed; truly; then",
+        "gloss": "though",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vo",
-        "gloss": "that one; he/she",
+        "gloss": "that one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "alone; only",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāe",
-        "gloss": "attains; finds; receives",
+        "gloss": "finds",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1403,29 +1403,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaraṇ prabhu kī hoe",
-    "english": "{3:who takes}{0: refuge}{1,2: in the Lord.}",
+    "english": "{3:who comes }{0:for shelter }{1,2:to the Lord.}",
     "words": [
       {
         "roman": "śaraṇ",
-        "gloss": "refuge; shelter; surrender",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; Master; God",
+        "gloss": "lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of; in the",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hoe",
-        "gloss": "becomes; enters; is",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }

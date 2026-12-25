@@ -185,7 +185,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mā̃ Vaiṣṇo Devī ke bhajan sunne ke lie hamārā chainal MH ONE Śraddhā sabskrāib karẽ aur bel āikan dabākar pāẽ sabhī noṭiphikeśan.",
-    "english": "{5,6,7:To listen to }{3,4:the hymns of }{0,1,2:Mother Vaishno Devi, }{13,14:subscribe to }{8:our }{9:channel }{10,11,12:MH ONE Shraddha }{15:and }{16,17,18:by pressing the bell icon }{19:receive }{20:all }{21:notifications.}",
+    "english": "{5,6,7:To listen to }{3,4:the hymns of }{0,1,2:Mother Vaiṣṇo Devi, }{13,14:subscribe to }{8:our }{9:channel }{10,11,12:MH ONE Shraddha }{15:and }{16,17,18:by pressing the bell icon }{19:receive }{20:all }{21:notifications.}",
     "words": [
       {
         "roman": "Mā̃",
@@ -394,7 +394,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaikārā merī Śerā̃vālī Maiyā jī dā, bol sacce darabār kī jay!",
-    "english": "{0:Call of victory }{1,5:to my }{2,3,4:Lion-Riding Mother, }{6:proclaim }{9,10:victory to }{7,8:the true court!}",
+    "english": "{0:Raise the cry of victory }{1,5:for my }{2,3,4:lion-riding Mother; }{6:call out: }{9,10:victory to }{7,8:the true court!}",
     "words": [
       {
         "roman": "Jaikārā",
@@ -543,7 +543,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Merī mā̃ Jagadambe man jāye, asā̃ jag nū manā ke kī laiṇā",
-    "english": "{0:If my }{1,2:Mother Jagadamba }{3,4:is pleased, }{5,10,11:what have we to gain }{8,9:by pleasing }{6,7:the world?}",
+    "english": "{0:If my }{1,2:Mother Jagadambā }{3,4:is pleased, }{5,10,11:what do we gain }{8,9:by pleasing }{6,7:the world?}",
     "words": [
       {
         "roman": "Merī",
@@ -571,7 +571,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāye,",
-        "gloss": "should become",
+        "gloss": "becomes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -704,7 +704,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O merī mā̃ Jagadambe man jāye, asā̃ jag nū manā ke kī laiṇā",
-    "english": "{0:O, }{1:if my }{2,3:Mother Jagadamba }{4,5:is pleased, }{6,11,12:what have we to gain }{9,10:by pleasing }{7,8:the world?}",
+    "english": "{0:Oh, }{1:if my }{2,3:Mother Jagadambā }{4,5:is pleased, }{6,11,12:what do we gain }{9,10:by pleasing }{7,8:the world?}",
     "words": [
       {
         "roman": "O",
@@ -738,7 +738,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāye,",
-        "gloss": "should become",
+        "gloss": "becomes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -877,7 +877,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O mere man vic Maiyā vas jāye, asā̃ jag nū vasā ke kī laiṇā",
-    "english": "{0:O, }{4:if Mother }{5,6:comes to dwell }{3:in }{1:my }{2:heart, }{7,12,13:what have we to gain }{10,11:by settling }{8,9:the world?}",
+    "english": "{0:Oh, }{4:if Mother }{5,6:comes to live }{3:in }{1:my }{2:heart, }{7,12,13:what do we gain }{10,11:by giving a home to }{8,9:the world?}",
     "words": [
       {
         "roman": "O",
@@ -917,7 +917,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāye,",
-        "gloss": "should become",
+        "gloss": "becomes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1050,7 +1050,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mere man vic Maiyā vas jāye, asā̃ jag nū vasā ke kī laiṇā",
-    "english": "{3:If Mother }{4,5:comes to dwell }{2:in }{0:my }{1:heart, }{6,11,12:what have we to gain }{9,10:by settling }{7,8:the world?}",
+    "english": "{3:If Mother }{4,5:comes to live }{2:in }{0:my }{1:heart, }{6,11,12:what do we gain }{9,10:by giving a home to }{7,8:the world?}",
     "words": [
       {
         "roman": "Mere",
@@ -1084,7 +1084,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāye,",
-        "gloss": "should become",
+        "gloss": "becomes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1265,7 +1265,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tālī kī āvāj dhīmī hai, sabhī apne hāth ūpar uṭhā kar mā̃ ke caraṇõ mẽ hāzirī dẽge aur ū̃cā bolẽge, milkar.",
-    "english": "{2:The sound }{1:of }{0:clapping }{4:is }{3:faint; }{5:everyone, }{9,10:raising }{6,7:your hands }{8:up, }{15,16:will mark presence }{14:at }{11,12:Mother's }{13:feet }{17:and }{18,19:will speak loudly, }{20:together.}",
+    "english": "{2:The sound }{1:of the }{0:clapping }{4:is }{3:faint; }{5:everyone, }{9,10:raise }{6,7:your hands }{8:high }{15,16:to show you are here }{14:at }{11,12:Mother’s }{13:feet, }{17:and }{18,19:call out loudly, }{20:all together.}",
     "words": [
       {
         "roman": "Tālī",
@@ -1480,7 +1480,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Merī mā̃ Jagadambe de dvāre jehṛā bhul ke bhī ik vārī ā jāndā",
-    "english": "{5:Whoever }{11,12:comes }{0:to my }{1,2,3:Mother Jagadamba's }{4:door }{9,10:even once, }{6,7,8:even by mistake,}",
+    "english": "{5:Whoever }{11,12:comes }{0:to my }{1,2,3:Mother Jagadambā’s }{4:door, }{6,7,8:even by mistake, }{9,10:even once,}",
     "words": [
       {
         "roman": "Merī",
@@ -1556,7 +1556,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāndā",
-        "gloss": "comes",
+        "gloss": "goes; can be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1647,7 +1647,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ode ġam miṭ jānde ne sāre, o jag vic sab kuch pā jāndā",
-    "english": "{5:All }{0:his }{1:sorrows }{4:are }{2,3:erased, }{6:and he }{11,12:obtains }{9,10:everything }{7,8:in the world.}",
+    "english": "{5:all }{0:his }{1:sorrows }{2,3,4:are wiped away, }{6:and he }{11,12:is given }{9,10:everything }{7,8:in the world.}",
     "words": [
       {
         "roman": "Ode",
@@ -1663,7 +1663,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "miṭ",
-        "gloss": "erased",
+        "gloss": "being wiped away",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1711,19 +1711,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuch",
-        "gloss": "something",
+        "gloss": "anything",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pā",
-        "gloss": "obtaining",
+        "gloss": "receiving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāndā",
-        "gloss": "goes",
+        "gloss": "goes; can be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1778,7 +1778,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O jag vic sab kuch pā jāndā",
-    "english": "{0:He }{5,6:obtains }{3,4:everything }{1,2:in the world.}",
+    "english": "{0:He }{5,6:is given }{3,4:everything }{1,2:in the world.}",
     "words": [
       {
         "roman": "O",
@@ -1806,19 +1806,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuch",
-        "gloss": "something",
+        "gloss": "anything",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pā",
-        "gloss": "obtaining",
+        "gloss": "receiving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāndā",
-        "gloss": "goes",
+        "gloss": "goes; can be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1909,7 +1909,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jehṛā dil 'ca vasā ke Maiyā nū ode prem dī jot jagā laindā",
-    "english": "{0:Whoever, }{3,4:enshrining }{5,6:Mother }{1,2:in the heart, }{11,12:kindles }{10:the flame }{9:of }{7:Her }{8:love,}",
+    "english": "{0:Whoever }{3,4:settles }{5,6:Mother }{1,2:in his heart }{11,12:and lights }{10:the flame }{9:of }{8:love }{7:for her,}",
     "words": [
       {
         "roman": "Jehṛā",
@@ -2070,7 +2070,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O rah ke mastī vic din-rāt sadā, dunīyā tõ kinārā pā laindā",
-    "english": "{0:He }{1,2:remains }{3,4,6:ever in ecstasy }{5:day and night, }{9,10,11:turning away }{7,8:from the world.}",
+    "english": "{0:he }{1,2:lives }{5:day and night }{6:forever }{3,4:in ecstasy }{9,10,11:and steps aside }{7,8:from the world.}",
     "words": [
       {
         "roman": "O",
@@ -2128,7 +2128,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kinārā",
-        "gloss": "shore",
+        "gloss": "shore; edge",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2219,7 +2219,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O dunīyā tõ kinārā pā laindā, dunīyā tõ kinārā pā laindā",
-    "english": "{0:Oh, }{3,4,5:he turns away }{1,2:from the world, }{8,9,10:turns away }{6,7:from the world.}",
+    "english": "{0:Oh, }{3,4,5:he steps aside }{1,2:from the world, }{8,9,10:steps aside }{6,7:from the world.}",
     "words": [
       {
         "roman": "O",
@@ -2241,7 +2241,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kinārā",
-        "gloss": "shore",
+        "gloss": "shore; edge",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2271,7 +2271,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kinārā",
-        "gloss": "shore",
+        "gloss": "shore; edge",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2368,7 +2368,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāre jag dīā̃ khuśīā̃ ik pāse, merī mā̃ dā dvārā ik pāse",
-    "english": "{0,3:All the joys }{1,2:of the world }{4,5:on one side, }{6,7,8:my Mother's }{9:doorway }{10,11:on the other side.}",
+    "english": "{0,3:All the joys }{1,2:of the world }{4,5:on one side, }{6,7,8:my Mother’s }{9:doorway }{10,11:on the other.}",
     "words": [
       {
         "roman": "Sāre",
@@ -2672,7 +2672,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O merī mā̃ dā nazārā ik pāse, merī mā̃ dā nazārā ik pāse",
-    "english": "{0:Oh, }{4:the sight }{3:of }{1:my }{2:Mother }{5,6:stands apart, }{10:the sight }{9:of }{7:my }{8:Mother }{11,12:stands apart.}",
+    "english": "{0:Oh, }{4:the sight }{3:of }{1:my }{2:Mother }{5,6:on the other, }{10:the sight }{9:of }{7:my }{8:Mother }{11,12:on the other.}",
     "words": [
       {
         "roman": "O",
@@ -2827,7 +2827,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O sāre jag dā cānaṇ ik pāse, jyoti ujiyārā ik pāse",
-    "english": "{0:Oh, }{1,4:all the light }{2,3:of the world }{5,6:on one side, }{7:the sacred flame's }{8:radiance }{9,10:on the other side.}",
+    "english": "{0:Oh, }{1,4:all the light }{2,3:of the world }{5,6:on one side, }{7:the sacred flame’s }{8:glow }{9,10:on the other.}",
     "words": [
       {
         "roman": "O",
@@ -2970,7 +2970,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāre jag dā cānaṇ ik pāse, o jyoti ujiyārā ik pāse",
-    "english": "{0,3:All the light }{1,2:of the world }{4,5:on one side, }{6:oh, }{7:the sacred flame's }{8:radiance }{9,10:on the other side.}",
+    "english": "{0,3:All the light }{1,2:of the world }{4,5:on one side, }{6:oh, }{7:the sacred flame’s }{8:glow }{9,10:on the other.}",
     "words": [
       {
         "roman": "Sāre",
@@ -3125,7 +3125,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O eh ghor gahir samundar ik pāse, mere dil dā kinārā ik pāse",
-    "english": "{0:Oh, }{1:this }{2:formidable }{3:deep }{4:ocean }{5,6:on one side, }{7,8,9:my heart's }{10:shore }{11,12:on the other side.}",
+    "english": "{0:Oh, }{1:this }{2:dreadful, }{3:deep }{4:ocean }{5,6:on one side, }{7,8,9:my heart’s }{10:shore }{11,12:on the other.}",
     "words": [
       {
         "roman": "O",
@@ -3256,7 +3256,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O mere dil dā kinārā ik pāse,",
-    "english": "{0:Oh, }{1,2,3:my heart's }{4:shore }{5,6:on one side, }",
+    "english": "{0:Oh, }{1,2,3:my heart’s }{4:shore }{5,6:on the other,}",
     "words": [
       {
         "roman": "O",
@@ -3375,7 +3375,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Eh sir hai amānat Maiyā dī, thā̃-thā̃ te jhukāyā nahī̃ jāndā",
-    "english": "{0:This }{1:head }{2,4,5:is Mother's }{3:sacred trust; }{8,9,10:it cannot be bowed }{6,7:at every place.}",
+    "english": "{0:This }{1:head }{2,3:is held in trust }{4,5:for Mother; }{8,9,10:it cannot be bowed }{6,7:just anywhere.}",
     "words": [
       {
         "roman": "Eh",
@@ -3397,7 +3397,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "amānat",
-        "gloss": "sacred trust",
+        "gloss": "something held in trust",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3439,7 +3439,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāndā",
-        "gloss": "goes",
+        "gloss": "goes; can be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3518,7 +3518,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Eh dil hai amānat Maiyā dī, thā̃-thā̃ te lagāyā nahī̃ jāndā",
-    "english": "{0:This }{1:heart }{2,4,5:is Mother’s }{3:sacred trust; }{8,9,10:it cannot be given away }{6,7:wherever we please.}",
+    "english": "{0:This }{1:heart }{2,3:is held in trust }{4,5:for Mother; }{8,9,10:it cannot be given }{6,7:just anywhere.}",
     "words": [
       {
         "roman": "Eh",
@@ -3540,7 +3540,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "amānat",
-        "gloss": "sacred trust",
+        "gloss": "something held in trust",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3570,7 +3570,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagāyā",
-        "gloss": "attached",
+        "gloss": "attached; given",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3582,7 +3582,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāndā",
-        "gloss": "goes",
+        "gloss": "goes; can be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3625,7 +3625,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Thā̃-thā̃ te lagāyā nahī̃ jāndā,",
-    "english": "{2,3,4:It cannot be given away }{0,1:wherever we please, }",
+    "english": "{2,3,4:It cannot be given }{0,1:just anywhere,}",
     "words": [
       {
         "roman": "Thā̃-thā̃",
@@ -3641,7 +3641,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagāyā",
-        "gloss": "attached",
+        "gloss": "attached; given",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3653,7 +3653,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāndā,",
-        "gloss": "goes",
+        "gloss": "goes; can be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3720,7 +3720,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Asī kīte kaul nibhāvā̃ge, asī nadīā̃ cīr ke āvā̃ge",
-    "english": "{0:We }{3:will fulfill }{1,2:the pledges we have made, }{4:we }{8:will come }{5,6,7:cleaving through rivers.}",
+    "english": "{0:We }{3:will keep }{1,2:the promises we made; }{4:we }{8:will come }{6,7:cutting across }{5:rivers.}",
     "words": [
       {
         "roman": "Asī",
@@ -3845,7 +3845,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hāy asī kīte kaul nibhāvā̃ge, asī nadīā̃ cīr ke āvā̃ge",
-    "english": "{0:Ah, }{1:we }{4:will fulfill }{2,3:the pledges we have made, }{5:we }{9:will come }{6,7,8:cleaving through rivers.}",
+    "english": "{0:Ah, }{1:we }{4:will keep }{2,3:the promises we made; }{5:we }{9:will come }{7,8:cutting across }{6:rivers.}",
     "words": [
       {
         "roman": "Hāy",
@@ -3976,7 +3976,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Asī apnī mā̃ nū manāvā̃ge, sātõ jagat manāyā nahī̃ jāndā",
-    "english": "{0:We }{4:will please }{1,2,3:our own Mother; }{6:the world }{7,8,9:cannot be pleased }{5:by us.}",
+    "english": "{0:We }{4:will please }{1,2,3:our own Mother; }{6:the world }{5,7,8,9:we can never please.}",
     "words": [
       {
         "roman": "Asī",
@@ -4004,7 +4004,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "manāvā̃ge,",
-        "gloss": "will please",
+        "gloss": "will please; will win over",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4022,7 +4022,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "manāyā",
-        "gloss": "pleased",
+        "gloss": "pleased; won over",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4034,7 +4034,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāndā",
-        "gloss": "goes",
+        "gloss": "goes; can be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4077,7 +4077,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sātõ jagat manāyā nahī̃ jāndā,",
-    "english": "{1:The world }{2,3,4:cannot be pleased }{0:by us, }",
+    "english": "{1:The world }{0,2,3,4:we can never please,}",
     "words": [
       {
         "roman": "Sātõ",
@@ -4093,7 +4093,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "manāyā",
-        "gloss": "pleased",
+        "gloss": "pleased; won over",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4105,7 +4105,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāndā,",
-        "gloss": "goes",
+        "gloss": "goes; can be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4196,7 +4196,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tū jag rusdā e tā̃ rusdā rave, asā̃ mā̃ nū apnā banānā e",
-    "english": "{0:Even if }{1:the world }{3:is }{2:sulking, }{4:then }{5,6:let it keep sulking; }{7:we }{11,12:must make }{8,9:Mother }{10:our own.}",
+    "english": "{0:If }{1:the world }{2,3:sulks, }{4:then }{5,6:let it sulk; }{7:we }{11,12:must make }{8,9:Mother }{10:our own.}",
     "words": [
       {
         "roman": "Tū",
@@ -4357,7 +4357,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jag rusdā e te rusdā rave, asā̃ mā̃ nū apnā banānā e",
-    "english": "{0:The world }{2:is }{1:sulking }{3:and }{4,5:let it keep sulking; }{6:we }{10,11:must make }{7,8:Mother }{9:our own.}",
+    "english": "{0:The world }{1,2:sulks, }{3:so }{4,5:let it sulk; }{6:we }{10,11:must make }{7,8:Mother }{9:our own.}",
     "words": [
       {
         "roman": "Jag",
@@ -4512,7 +4512,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Koī kuch kahndā e kahndā rave, asā̃ apnī mā̃ nū manānā e",
-    "english": "{0:If anyone }{1,2,3:says anything, }{4,5:let them keep saying it; }{6:we }{10,11:must please }{7,8,9:our own Mother.}",
+    "english": "{0:If someone }{1,2,3:says things, }{4,5:let him talk; }{6:we }{10,11:must please }{7,8,9:our own Mother.}",
     "words": [
       {
         "roman": "Koī",
@@ -4840,7 +4840,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho tere nā̃ vic rah ke mast sadā, tere nā̃ vic nacnā-gānā e",
-    "english": "{0:Oh, }{4,5:remaining }{6,7:ever ecstatic }{3:in }{1:Your }{2:Name, }{11,12:one must dance and sing }{10:in }{8:Your }{9:Name.}",
+    "english": "{0:Oh, }{4,5:living }{6,7:ever joyful }{3:in }{1:Your }{2:Name, }{11,12:we must dance and sing }{10:in }{8:Your }{9:Name.}",
     "words": [
       {
         "roman": "Ho",
@@ -4880,7 +4880,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mast",
-        "gloss": "ecstatic",
+        "gloss": "joyful; carried away",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5007,7 +5007,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tere nā̃ vic rah ke mast sadā, mā̃ tere nā̃ vic gānā e",
-    "english": "{3,4:Remaining }{5,6:ever ecstatic }{2:in }{0:Your }{1:Name, }{7:Mother, }{11,12:one must sing }{10:in }{8:Your }{9:Name.}",
+    "english": "{3,4:Living }{5,6:ever joyful }{2:in }{0:Your }{1:Name, }{7:Mother, }{11,12:we must sing }{10:in }{8:Your }{9:Name.}",
     "words": [
       {
         "roman": "Tere",
@@ -5041,7 +5041,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mast",
-        "gloss": "ecstatic",
+        "gloss": "joyful; carried away",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5186,7 +5186,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Is dunīyā nū asā̃ dil tõ bhulā ke, is dil vic mā̃ nū vasānā e",
-    "english": "{3:We }{6,7:must put }{0,1,2:this world }{4,5:out of our hearts }and {13,14:enshrine }{11,12:Mother }{10:in }{8:this }{9:heart.}",
+    "english": "{3:We }{6,7:must let go of }{0,1,2:this world }{4,5:in our hearts }{13,14:and settle }{11,12:Mother }{10:in }{8:this }{9:heart.}",
     "words": [
       {
         "roman": "Is",
@@ -5335,7 +5335,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho is dil vic mā̃ nū vasānā e,",
-    "english": "{0:Oh, }{6,7:we must enshrine }{4,5:Mother }{3:in }{1:this }{2:heart, }",
+    "english": "{0:Oh, }{6,7:we must settle }{4,5:Mother }{3:in }{1:this }{2:heart,}",
     "words": [
       {
         "roman": "Ho",
@@ -5466,7 +5466,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Is prem dā pānā saukhā nahī̃, jind talī te dharanī paindī e",
-    "english": "{3:Attaining }{0,1,2:this love }{4,5:is not easy; }{6:one's life }{9,10,11:has to be placed }{7,8:on the palm.}",
+    "english": "{3:To win }{0,1,2:this love }{4,5:is not easy; }{9,10,11:you have to carry }{6:your life }{7,8:on the palm of your hand.}",
     "words": [
       {
         "roman": "Is",
@@ -5488,7 +5488,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pānā",
-        "gloss": "attaining",
+        "gloss": "winning",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5530,7 +5530,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paindī",
-        "gloss": "falls",
+        "gloss": "has to be",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5621,7 +5621,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Is prem dā pānā saukhā nahī̃, jind talī te dharanī paindī e",
-    "english": "{3:Attaining }{0,1,2:this love }{4,5:is not easy; }{6:one's life }{9,10,11:has to be placed }{7,8:on the palm.}",
+    "english": "{3:To win }{0,1,2:this love }{4,5:is not easy; }{9,10,11:you have to carry }{6:your life }{7,8:on the palm of your hand.}",
     "words": [
       {
         "roman": "Is",
@@ -5643,7 +5643,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pānā",
-        "gloss": "attaining",
+        "gloss": "winning",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5685,7 +5685,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paindī",
-        "gloss": "falls",
+        "gloss": "has to be",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5782,7 +5782,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho ghuṭ zaharā̃ de pīne painde ne, gal sabarā̃ dī sahanī paindī e",
-    "english": "{0:Oh, }{1:draughts }{2,3:of poison }{4,5,6:have to be drunk, }and {10,11,12:one must bear }{7:it }{8,9:with patience.}",
+    "english": "{0:Oh, }{4,5,6:you have to drink down }{1:draughts }{2,3:of poison }{10,11,12:and bear }{7:it all }{8,9:with patience.}",
     "words": [
       {
         "roman": "Ho",
@@ -5828,7 +5828,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gal",
-        "gloss": "the matter; what one has to face here",
+        "gloss": "the matter; whatever comes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5840,7 +5840,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dī",
-        "gloss": "of; links the matter to patience",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5852,13 +5852,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "paindī",
-        "gloss": "must; has to (with the infinitive sahanī)",
+        "gloss": "must; has to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "e",
-        "gloss": "is; completes the construction has to be endured",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5913,7 +5913,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho gal sabarā̃ dī sahanī paindī e,",
-    "english": "{0:Oh, }{4,5,6:one must bear }{1:it }{2,3:with patience,}",
+    "english": "{0:Oh, }{4,5,6:you have to bear }{1:it all }{2,3:with patience,}",
     "words": [
       {
         "roman": "Ho",
@@ -5923,7 +5923,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gal",
-        "gloss": "the matter; what one has to face here",
+        "gloss": "the matter; whatever comes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5935,7 +5935,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dī",
-        "gloss": "of; links the matter to patience",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5947,13 +5947,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "paindī",
-        "gloss": "must; has to (with the infinitive sahanī)",
+        "gloss": "must; has to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "e,",
-        "gloss": "is; completes the construction has to be endured",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6032,7 +6032,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ohnā̃ kī is dunīyā tõ laiṇā, jehdā Maiyā te aitabār hove",
-    "english": "{0,1:What have they }{5:to gain }{4:from }{2:this }{3:world, }{6:whose }{9:faith }{10:is }{7,8:in Mother?}",
+    "english": "{1:What }{0:has he }{5:to gain }{4:from }{2:this }{3:world, }{6:he whose }{9:trust }{10:is }{7,8:in Mother?}",
     "words": [
       {
         "roman": "Ohnā̃",
@@ -6090,7 +6090,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aitabār",
-        "gloss": "faith",
+        "gloss": "trust",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6175,7 +6175,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ohnā̃ kī is dunīyā tõ laiṇā, jehdā Maiyā te aitabār hove",
-    "english": "{0,1:What have they }{5:to gain }{4:from }{2:this }{3:world, }{6:whose }{9:faith }{10:is }{7,8:in Mother?}",
+    "english": "{1:What }{0:has he }{5:to gain }{4:from }{2:this }{3:world, }{6:he whose }{9:trust }{10:is }{7,8:in Mother?}",
     "words": [
       {
         "roman": "Ohnā̃",
@@ -6233,7 +6233,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aitabār",
-        "gloss": "faith",
+        "gloss": "trust",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6330,7 +6330,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ohnū kise cīz dī kamī nahī̃, mā̃ de caraṇā̃ vic jehdā pyār hove",
-    "english": "{10,11:One whose love }{12:is }{9:at }{6,7:Mother’s }{8:feet }{0,4,5:lacks }{1,2,3:nothing.}",
+    "english": "{0:He }{4,5:lacks }{1,2,3:nothing }{10:whose }{11:love }{12:is }{9:at }{6,7:Mother’s }{8:feet.}",
     "words": [
       {
         "roman": "Ohnū",
@@ -6509,7 +6509,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho mā̃ de caraṇā̃ vic jehdā pyār hove, mā̃ de caraṇā̃ vic jehdā pyār hove",
-    "english": "{0:Oh, }{5:whose }{6:love }{7:is }{4:at }{1,2:Mother's }{3:feet, }{12:whose }{13:love }{14:is }{11:at }{8,9:Mother's }{10:feet.}",
+    "english": "{0:Oh, }{5:whose }{6:love }{7:is }{4:at }{1,2:Mother’s }{3:feet, }{12:whose }{13:love }{14:is }{11:at }{8,9:Mother’s }{10:feet.}",
     "words": [
       {
         "roman": "Ho",
@@ -6688,7 +6688,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ik mā̃ ko hī apnā mīt banā, merī mā̃ jo śerõ vālī hai",
-    "english": "{6:Make }{1,2:Mother }{0,3:alone }{4:your }{5:friend, }{7:my }{8:Mother }{9:who }{12:is }{10,11:the rider of lions.}",
+    "english": "{6:Make }{1,2:Mother }{0,3:alone }{4:your own }{5:friend, }{7:my }{8:Mother }{9:who }{12:is }{10,11:the rider of lions.}",
     "words": [
       {
         "roman": "Ik",
@@ -6855,7 +6855,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ik mā̃ ko hī apnā mīt banā, merī mā̃ jo śerõ vālī hai",
-    "english": "{6:Make }{1,2:Mother }{0,3:alone }{4:your }{5:friend, }{7:my }{8:Mother }{9:who }{12:is }{10,11:the rider of lions.}",
+    "english": "{6:Make }{1,2:Mother }{0,3:alone }{4:your own }{5:friend, }{7:my }{8:Mother }{9:who }{12:is }{10,11:the rider of lions.}",
     "words": [
       {
         "roman": "Ik",
@@ -7010,7 +7010,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tū apnā-āp usī pe luṭā, merī mā̃ kī chaṭā nirālī hai",
-    "english": "{4:Surrender }{0,1:your very self }{2,3:upon Her alone; }{5,6,7:my Mother's }{8:radiance }{10:is }{9:wondrous.}",
+    "english": "{0,4:Give }{1:your whole self }{4:away }{2,3:to her alone; }{5,6,7:my Mother’s }{8:splendour }{10:is }{9:like no other.}",
     "words": [
       {
         "roman": "Tū",
@@ -7068,7 +7068,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nirālī",
-        "gloss": "wondrous",
+        "gloss": "like no other",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7165,7 +7165,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Merī mā̃ kī chaṭā nirālī hai, hā̃ merī mā̃ kī chaṭā nirālī hai",
-    "english": "{0,1,2:My Mother's }{3:radiance }{5:is }{4:wondrous, }{6:yes, }{7,8,9:my Mother's }{10:radiance }{12:is }{11:wondrous.}",
+    "english": "{0,1,2:My Mother’s }{3:splendour }{5:is }{4:like no other, }{6:yes, }{7,8,9:my Mother’s }{10:splendour }{12:is }{11:like no other.}",
     "words": [
       {
         "roman": "Merī",
@@ -7193,7 +7193,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nirālī",
-        "gloss": "wondrous",
+        "gloss": "like no other",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7235,7 +7235,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nirālī",
-        "gloss": "wondrous",
+        "gloss": "like no other",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7314,7 +7314,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gar mil jāye Maiyā tujhko, to mujhse bhī milvā denā",
-    "english": "{0:If }{4:you }{2:should }{1:meet }{3:Mother, }{5:then }{8,9:bring }{6:me to meet her }{7:too.}",
+    "english": "{0:If }{4:you }{1,2:come to meet }{3:Mother, }{5:then }{8,9:let }{6:me }{8:meet her }{7:too.}",
     "words": [
       {
         "roman": "Gar",
@@ -7330,7 +7330,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāye",
-        "gloss": "should become",
+        "gloss": "becomes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7445,7 +7445,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gar mil jāye Maiyā tujhko, to mujhko bhī milvā denā",
-    "english": "{0:If }{4:you }{2:should }{1:meet }{3:Mother, }{5:then }{8,9:bring }{6:me to meet her }{7:too.}",
+    "english": "{0:If }{4:you }{1,2:come to meet }{3:Mother, }{5:then }{8,9:let }{6:me }{8:meet her }{7:too.}",
     "words": [
       {
         "roman": "Gar",
@@ -7461,7 +7461,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāye",
-        "gloss": "should become",
+        "gloss": "becomes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7594,7 +7594,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho terī bāt jo ho jāye mā̃ se, merī bhī bāt karā denā",
-    "english": "{0:Oh, }{3:if }{1:you }{2,4,5:get to speak }{7:with }{6:Mother, }{11,12:arrange for }{8:me }{10:to speak with her }{9:too.}",
+    "english": "{0:Oh, }{3:if }{1:you }{2,4,5:get to talk }{7:with }{6:Mother, }{11,12:let }{8:me }{10:talk with her }{9:too.}",
     "words": [
       {
         "roman": "Ho",
@@ -7628,7 +7628,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāye",
-        "gloss": "should become",
+        "gloss": "becomes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7755,7 +7755,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho merī bhī bāt karā denā, hā̃ merī bhī bāt karā denā",
-    "english": "{0:Oh, }{4,5:arrange for }{1:me }{3:to speak with her }{2:too, }{6:yes, }{10,11:arrange for }{7:me }{9:to speak with her }{8:too.}",
+    "english": "{0:Oh, }{4,5:let }{1:me }{3:talk with her }{2:too, }{6:yes, }{10,11:let }{7:me }{9:talk with her }{8:too.}",
     "words": [
       {
         "roman": "Ho",
@@ -7940,7 +7940,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O merī, o merī, o merī mā̃ Jagadambe man jāye, asā̃ jag nū manā ke kī laiṇā",
-    "english": "{0,1:O my, }{2,3:o my, }{4:o }{5:if my }{6,7:Mother Jagadamba }{8,9:is pleased, }{10,15,16:what have we to gain }{13,14:by pleasing }{11,12:the world?}",
+    "english": "{0,1:Oh, my, }{2,3:oh, my, }{4:oh, }{5:if my }{6,7:Mother Jagadambā }{8,9:is pleased, }{10,15,16:what do we gain }{13,14:by pleasing }{11,12:the world?}",
     "words": [
       {
         "roman": "O",
@@ -7998,7 +7998,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāye,",
-        "gloss": "should become",
+        "gloss": "becomes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8101,7 +8101,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho asā̃ jag nū manā ke kī laiṇā",
-    "english": "{0:Oh, }{1,6,7:what have we to gain }{4,5:by pleasing }{2,3:the world?}",
+    "english": "{0:Oh, }{1,6,7:what do we gain }{4,5:by pleasing }{2,3:the world?}",
     "words": [
       {
         "roman": "Ho",
@@ -8202,7 +8202,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Asā̃ jag nū manā ke kī laiṇā",
-    "english": "{0,5,6:What have we to gain }{3,4:by pleasing }{1,2:the world?}",
+    "english": "{0,5,6:What do we gain }{3,4:by pleasing }{1,2:the world?}",
     "words": [
       {
         "roman": "Asā̃",
@@ -8303,7 +8303,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hāy asā̃ jag nū manā ke kī laiṇā",
-    "english": "{0:Ah, }{1,6,7:what have we to gain }{4,5:by pleasing }{2,3:the world?}",
+    "english": "{0:Ah, }{1,6,7:what do we gain }{4,5:by pleasing }{2,3:the world?}",
     "words": [
       {
         "roman": "Hāy",
@@ -8428,7 +8428,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaikārā merī Śerā̃vālī Maiyā jī dā, bol sacce darabār kī jay!",
-    "english": "{0:Call of victory }{1,5:to my }{2,3,4:Lion-Riding Mother, }{6:proclaim }{9,10:victory to }{7,8:the true court!}",
+    "english": "{0:Raise the cry of victory }{1,5:for my }{2,3,4:lion-riding Mother; }{6:call out: }{9,10:victory to }{7,8:the true court!}",
     "words": [
       {
         "roman": "Jaikārā",

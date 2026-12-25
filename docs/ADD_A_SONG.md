@@ -33,7 +33,7 @@ git fetch origin && git worktree add .claude/worktrees/NAME -b work/NAME origin/
 python3 scripts/song.py todo                       # scans ~/Music: bhajans still not on the site
 python3 scripts/song.py new SLUG /path/audio.m4a   # audio, duplicates, credit evidence, song.txt
 python3 scripts/song.py draft SLUG [SLUG …]        # OpenRouter transcription, in parallel
-python3 scripts/song.py meaning WORD [WORD …]      # how the library explains a word; Sanskrit dictionaries
+python3 scripts/song.py meaning LANGUAGE WORD …    # how the library explains a word; that language's dictionaries
 #   write song.txt (sections 1–4)
 python3 scripts/song.py align SLUG                 # line starts and a score per line
 python3 scripts/song.py build SLUG                 # names every mistake in song.txt; shows the search result
@@ -114,9 +114,11 @@ word meanings, never the other way round, and each word opens the meaning that t
    piety, no added explanations. Preserve the speaker's voice, who does what to whom,
    negation, direct address, repetition, personification, ambiguity, concrete images and
    purposeful strangeness; do not smooth them into a paraphrase.
-4. Read the English alone, top to bottom. If a line is stiff, flat, or could be said about
+4. Look up every word you are not sure of, and every old, regional or doctrinal one, in its own
+   language before you settle the line.
+5. Read the English alone, top to bottom. If a line is stiff, flat, or could be said about
    anything, rewrite it. Grammatical correctness is not approval.
-5. Compare with any published translation or captions you find. Yours must be at least as
+6. Compare with any published translation or captions you find. Yours must be at least as
    good on every line. Take a better reading; do not copy wording.
 
 Account for meaning, not just tokens. A qualifier belongs to what it qualifies: the true
@@ -174,9 +176,14 @@ English can mislead (*Kena and Other Upanishads*, CWSA 18, pp. 167–170). These
 not a list of words to keep or a style to imitate.
 
 Look things up when a word is uncertain, rare, regional or doctrinally loaded.
-`song.py meaning WORD …` prints how this library already explains the word, then the Sanskrit
-dictionary entries (Śabdakalpadruma, Vācaspatya, Apte). Other languages use their own
-dictionaries. For texts and acquisition start at `~/Dev/vidya/INDEX.md` and
+`song.py meaning LANGUAGE WORD …` prints how this library already explains the word, then the
+dictionaries of the sung language, in native script or IAST, with common endings removed:
+Hindī Śabdasāgara and Platts; the Tulsīdās and Awadhi dictionaries for Awadhi and Braj; Lāḷas for
+Rajasthani; Molesworth, Dāte and Tulpule's Old Marathi; Biśvās and Dās for Bengali; Maya Singh for
+Punjabi; Praharāj for Odia; Bhagavadgomaṇḍal for Gujarati; Kittel and Alar; Brown; the Madras Tamil
+Lexicon. With no language it uses the Sanskrit dictionaries (Śabdakalpadruma, Vācaspatya, Apte).
+Use the language of the line, not the word's Sanskrit cousin: Marathi has two words *māyā*, and in
+“tujabhavatī vaibhava, māyā” it is the Persian one, “wealth”. For texts and acquisition start at `~/Dev/vidya/INDEX.md` and
 `/Users/eeshan/Dev/RESEARCH-SOURCES.md`. Read the actual entry or text; generated definitions,
 lookup rankings and parser output are not evidence, and never claim a source you did not read.
 Senses are candidates; grammar and the whole passage choose. A missing dictionary entry is not a
@@ -187,9 +194,7 @@ Reuse goes by language, sense and context, never by spelling. A choice made in a
 is an analogy, not a global replacement. Keep dictionary senses, traditional analyses, name
 identities and passage choices distinct. Record consequential choices, their sources and
 serious alternatives in the song's private folder. A model's proposal is not an owner-approved
-translation. [`data/bhakti_lexicon.json`](../data/bhakti_lexicon.json) holds cited candidates;
-[`data/preserved_terms.json`](../data/preserved_terms.json) is legacy metadata, not a list of
-words to leave untranslated.
+translation.
 
 Sanskrit derivation alone does not establish a Hindi, Punjabi or other-language sense, and
 commentary cannot replace checking the sung language and syntax. Keep mind, ego and Self
@@ -206,6 +211,22 @@ English. Neither is a global substitution.
 
 For English craft see `docs/gita_briefs/ENGLISH_CRAFT.md` in the vedanta-timeline repository.
 Keep grammar cards and full Sanskrit analysis out of this reader.
+
+### The project dictionary
+
+`song.py meaning LANGUAGE WORD …` answers in three layers and never merges them into one answer:
+
+1. **Names and homonyms** ([`data/names.json`](../data/names.json)): every person a spelling can be, and
+   the look-alikes that are someone else. Vasudeva is Kṛṣṇa's father and Vāsudeva is Kṛṣṇa; Śyāma is
+   Kṛṣṇa and Śyāmā is Kālī or Rādhā; Kālī is the Goddess and Kali the dark age.
+2. **The published songs**, read live: every meaning already written for the word, with how often.
+3. **The dictionaries** of that language.
+
+`build` and the release checks compare each English name with the sung word it opens. They stop a name
+that is another person, and a name that lost its marks (Sai, Rama). Add an identity, a look-alike or a
+homonym to `names.json` when a song teaches one, with a song that shows it. Do not add ordinary
+meanings there: they belong in the song, and the next lookup finds them. Where the sound cannot tell
+two names apart (*brahma*: Brahman or Brahmā), the popup says which.
 
 ### Sanskrit: how a meaning is derived
 

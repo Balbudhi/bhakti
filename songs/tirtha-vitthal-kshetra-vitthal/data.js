@@ -82,7 +82,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dev viṭṭhal devapūjā viṭṭhal",
-    "english": "{0:The god} is {1:Viṭṭhal}; {2:worship of the god} is {3:Viṭṭhal}.",
+    "english": "{0:The god}{1: is Viṭṭhal,}{2: worship of the god}{3: is Viṭṭhal.}",
     "words": [
       {
         "roman": "dev",
@@ -90,7 +90,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       },
       {
         "roman": "devapūjā",
@@ -98,7 +98,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -134,15 +134,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tīrtha viṭṭhal kṣetra viṭṭhal",
-    "english": "{0:The holy bathing place} is {1:Viṭṭhal}; {2:the sacred precinct} is {3:Viṭṭhal}.",
+    "english": "{0:The holy ford}{1: is Viṭṭhal,}{2: the holy ground}{3: is Viṭṭhal.}",
     "words": [
       {
         "roman": "tīrtha",
-        "gloss": "a holy bathing place or pilgrimage ford"
+        "gloss": "a holy bathing place on a river"
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       },
       {
         "roman": "kṣetra",
@@ -150,7 +150,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -174,15 +174,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tīrtha viṭṭhal",
-    "english": "{0:The holy bathing place} is {1:Viṭṭhal}.",
+    "english": "{0:The holy ford}{1: is Viṭṭhal.}",
     "words": [
       {
         "roman": "tīrtha",
-        "gloss": "a holy bathing place or pilgrimage ford"
+        "gloss": "a holy bathing place on a river"
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -218,7 +218,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mātā viṭṭhal pitā viṭṭhal",
-    "english": "{0:Mother} is {1:Viṭṭhal}; {2:father} is {3:Viṭṭhal}.",
+    "english": "{0:Mother}{1: is Viṭṭhal,}{2: father}{3: is Viṭṭhal.}",
     "words": [
       {
         "roman": "mātā",
@@ -226,7 +226,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       },
       {
         "roman": "pitā",
@@ -234,7 +234,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -258,11 +258,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhal mātā",
-    "english": "{0:Viṭṭhal} is {1:mother}.",
+    "english": "{0:Viṭṭhal}{1: is mother.}",
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       },
       {
         "roman": "mātā",
@@ -290,11 +290,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhal pitā",
-    "english": "{0:Viṭṭhal} is {1:father}.",
+    "english": "{0:Viṭṭhal}{1: is father.}",
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       },
       {
         "roman": "pitā",
@@ -334,15 +334,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bandhū viṭṭhal gotra viṭṭhal",
-    "english": "{0:Brother} is {1:Viṭṭhal}; {2:family lineage} is {3:Viṭṭhal}.",
+    "english": "{0:Brother}{1: is Viṭṭhal,}{2: clan}{3: is Viṭṭhal.}",
     "words": [
       {
         "roman": "bandhū",
-        "gloss": "brother; kinsman in this familial series"
+        "gloss": "brother"
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       },
       {
         "roman": "gotra",
@@ -350,7 +350,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -386,7 +386,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "guru viṭṭhal gurudevatā viṭṭhal",
-    "english": "{0:The spiritual teacher} is {1:Viṭṭhal}; {2:the teacher revered as deity} is {3:Viṭṭhal}.",
+    "english": "{0:The guru}{1: is Viṭṭhal,}{2: the guru as god}{3: is Viṭṭhal.}",
     "words": [
       {
         "roman": "guru",
@@ -394,15 +394,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       },
       {
         "roman": "gurudevatā",
-        "gloss": "the teacher revered as a deity"
+        "gloss": "the guru revered as a god"
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -426,7 +426,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "guru viṭṭhal",
-    "english": "{0:The spiritual teacher} is {1:Viṭṭhal}.",
+    "english": "{0:The guru}{1: is Viṭṭhal.}",
     "words": [
       {
         "roman": "guru",
@@ -434,7 +434,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -470,7 +470,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nidhān viṭṭhal nirantar viṭṭhal",
-    "english": "{0:The treasure} is {1:Viṭṭhal}; {2:always}, {3:Viṭṭhal}.",
+    "english": "{0:The treasure}{1: is Viṭṭhal,}{2: forever}{3: Viṭṭhal.}",
     "words": [
       {
         "roman": "nidhān",
@@ -478,7 +478,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       },
       {
         "roman": "nirantar",
@@ -486,7 +486,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -528,7 +528,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmā mhaṇe maj viṭṭhal sāpaḍlā",
-    "english": "{0:Nāmā} {1:says}, “{2:I} {4:have found} {3:Viṭṭhal};",
+    "english": "{0:Nāmā}{1: says:}{2: I}{4: have found}{3: Viṭṭhal,}",
     "words": [
       {
         "roman": "nāmā",
@@ -544,7 +544,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       },
       {
         "roman": "sāpaḍlā",
@@ -578,7 +578,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmā mhaṇe maj",
-    "english": "{0:Nāmā} {1:says}: {2:to me}…",
+    "english": "{0:Nāmā}{1: says:}{2: to me…}",
     "words": [
       {
         "roman": "nāmā",
@@ -626,7 +626,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mhaṇunī kaḷīkāḷā pāḍ nāhī",
-    "english": "{0:so} {3:I have no} {2:fear} {1:of the age of strife}.”",
+    "english": "{0:and so}{1: this age of strife}{2: counts for}{3: nothing.}",
     "words": [
       {
         "roman": "mhaṇunī",
@@ -638,11 +638,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāḍ",
-        "gloss": "fear or anxious regard, in this negative idiom"
+        "gloss": "weight, account"
       },
       {
         "roman": "nāhī",
-        "gloss": "there is none; negates fear"
+        "gloss": "none"
       }
     ],
     "nameTable": false,
@@ -666,15 +666,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāḍ nāhī",
-    "english": "{1:There is no} {0:fear}.",
+    "english": "{0:Counts for}{1: nothing.}",
     "words": [
       {
         "roman": "pāḍ",
-        "gloss": "fear or anxious regard, in this negative idiom"
+        "gloss": "weight, account"
       },
       {
         "roman": "nāhī",
-        "gloss": "there is none; negates fear"
+        "gloss": "none"
       }
     ],
     "nameTable": false,
@@ -692,11 +692,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhal",
-    "english": "{0:Viṭṭhal}!",
+    "english": "{0:Viṭṭhal!}",
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "deity of Paṇḍharpur; sacred and familial refuge; Viṭṭhala"
+        "gloss": "the Lord of Paṇḍharpur; Kṛṣṇa; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -870,14 +870,14 @@ window.SONG_SEQUENCE = [
 window.SONG_TIMINGS = [
   {
     "start": 12.7,
-    "end": 18.0
+    "end": 18
   },
   {
-    "start": 18.0,
-    "end": 23.0
+    "start": 18,
+    "end": 23
   },
   {
-    "start": 23.0,
+    "start": 23,
     "end": 25.4
   },
   {
@@ -894,14 +894,14 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 37.7,
-    "end": 43.0
+    "end": 43
   },
   {
-    "start": 43.0,
-    "end": 62.0
+    "start": 43,
+    "end": 62
   },
   {
-    "start": 62.0,
+    "start": 62,
     "end": 67.9
   },
   {

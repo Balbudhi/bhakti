@@ -43,7 +43,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Om",
-    "english": "{0:Om}",
+    "english": "{0:Oṃ}",
     "words": [
       {
         "roman": "Om",

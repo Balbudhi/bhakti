@@ -77,17 +77,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bolo oṃ",
-    "english": "{0:Say}{1: Oṃ.}",
+    "english": "{0:Say }{1:Oṃ.}",
     "words": [
       {
         "roman": "bolo",
-        "gloss": "say; utter, addressed to those present",
+        "gloss": "say aloud",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "oṃ",
-        "gloss": "the sacred syllable Oṃ",
+        "gloss": "the sacred sound Oṃ",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -119,11 +119,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yā devī sarvabhūteṣu",
-    "english": "{1:The Goddess}{0: who,}{2: in all beings,}",
+    "english": "{1:The Goddess }{0:who }{2:in all beings}",
     "words": [
       {
         "roman": "yā",
-        "gloss": "who; feminine relative pronoun referring to the Goddess",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -135,7 +135,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarvabhūteṣu",
-        "gloss": "in all beings: sarva, all + bhūteṣu, in beings",
+        "gloss": "in all beings",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -161,17 +161,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "buddhirūpeṇa saṃsthitā",
-    "english": "{1:is present}{0: in the form of understanding—}",
+    "english": "{1:dwells }{0:in the form of understanding,}",
     "words": [
       {
         "roman": "buddhirūpeṇa",
-        "gloss": "in the form of understanding; the faculty of discernment",
+        "gloss": "in the form of understanding",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṃsthitā",
-        "gloss": "is present; abides, feminine singular agreeing with the Goddess",
+        "gloss": "dwelling, established",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -197,17 +197,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namastasyai namastasyai",
-    "english": "{0:reverence to her,}{1: reverence to her;}",
+    "english": "{0:I bow to her, }{1:I bow to her,}",
     "words": [
       {
         "roman": "namastasyai",
-        "gloss": "reverence to her: namaḥ + tasyai",
+        "gloss": "a bow to her",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namastasyai",
-        "gloss": "reverence to her: namaḥ + tasyai",
+        "gloss": "a bow to her",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -239,23 +239,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namastasyai namo namaḥ",
-    "english": "{0:reverence to her—}{1:reverence,}{2: reverence!}",
+    "english": "{0:I bow to her, }{1:I bow, }{2:I bow.}",
     "words": [
       {
         "roman": "namastasyai",
-        "gloss": "reverence to her: namaḥ + tasyai",
+        "gloss": "a bow to her",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namo",
-        "gloss": "reverence; a salutation",
+        "gloss": "a bow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverence; a salutation",
+        "gloss": "a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -281,17 +281,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaktirūpeṇa saṃsthitā",
-    "english": "{1:is present}{0: in the form of power—}",
+    "english": "{1:dwells }{0:in the form of power,}",
     "words": [
       {
         "roman": "śaktirūpeṇa",
-        "gloss": "in the form of power; the capacity to act",
+        "gloss": "in the form of power",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṃsthitā",
-        "gloss": "is present; abides, feminine singular agreeing with the Goddess",
+        "gloss": "dwelling, established",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -317,7 +317,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktirūpeṇa saṃsthitā",
-    "english": "{1:is present}{0: in the form of devotion—}",
+    "english": "{1:dwells }{0:in the form of devotion,}",
     "words": [
       {
         "roman": "bhaktirūpeṇa",
@@ -327,7 +327,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃsthitā",
-        "gloss": "is present; abides, feminine singular agreeing with the Goddess",
+        "gloss": "dwelling, established",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -359,23 +359,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lakṣmī rūpeṇa saṃsthitā",
-    "english": "{2:is present}{0,1: in the form of prosperity—}",
+    "english": "{2:dwells }{1:in the form of }{0:good fortune,}",
     "words": [
       {
         "roman": "lakṣmī",
-        "gloss": "prosperity, good fortune; Lakṣmī",
+        "gloss": "good fortune",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūpeṇa",
-        "gloss": "in the form of; here the second member of lakṣmī-rūpeṇa",
+        "gloss": "in the form of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṃsthitā",
-        "gloss": "is present; abides, feminine singular agreeing with the Goddess",
+        "gloss": "dwelling, established",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -401,7 +401,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dayārūpeṇa saṃsthitā",
-    "english": "{1:is present}{0: in the form of compassion—}",
+    "english": "{1:dwells }{0:in the form of compassion,}",
     "words": [
       {
         "roman": "dayārūpeṇa",
@@ -411,7 +411,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃsthitā",
-        "gloss": "is present; abides, feminine singular agreeing with the Goddess",
+        "gloss": "dwelling, established",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -437,17 +437,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mātṛrūpeṇa saṃsthitā",
-    "english": "{1:is present}{0: in the form of a mother—}",
+    "english": "{1:dwells }{0:in the form of mother,}",
     "words": [
       {
         "roman": "mātṛrūpeṇa",
-        "gloss": "in the form of a mother: mātṛ + rūpeṇa",
+        "gloss": "in the form of mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṃsthitā",
-        "gloss": "is present; abides, feminine singular agreeing with the Goddess",
+        "gloss": "dwelling, established",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -485,29 +485,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhadrakālī mātā kī jai",
-    "english": "{2,3:Victory to}{1: Mother}{0: Bhadrakālī!}",
+    "english": "{2,3:Victory to }{1:Mother }{0:Bhadrakālī!}",
     "words": [
       {
         "roman": "bhadrakālī",
-        "gloss": "auspicious dark one; Mother Goddess; Bhadrakālī",
+        "gloss": "the auspicious dark one; fierce Mother; Bhadrakālī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mātā",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of; links the acclaimed Mother with victory",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory!; an acclamation",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -545,29 +545,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vaiṣṇo mātā kī jai",
-    "english": "{2,3:Victory to}{1: Mother}{0: Vaiṣṇo!}",
+    "english": "{2,3:Victory to }{1:Mother }{0:Vaiṣṇo!}",
     "words": [
       {
         "roman": "vaiṣṇo",
-        "gloss": "Mother of the Vaiṣṇo Devī shrine at Katra",
+        "gloss": "the Goddess of the cave shrine at Katra; Vaiṣṇo Devī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mātā",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of; links the acclaimed Mother with victory",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory!; an acclamation",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -605,29 +605,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lakṣmī mātā kī jai",
-    "english": "{2,3:Victory to}{1: Mother}{0: Lakṣmī!}",
+    "english": "{2,3:Victory to }{1:Mother }{0:Lakṣmī!}",
     "words": [
       {
         "roman": "lakṣmī",
-        "gloss": "good fortune; Goddess of prosperity; Lakṣmī",
+        "gloss": "good fortune; Goddess of plenty; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mātā",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of; links the acclaimed Mother with victory",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory!; an acclamation",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -665,29 +665,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarasvatī mātā kī jai",
-    "english": "{2,3:Victory to}{1: Mother}{0: Sarasvatī!}",
+    "english": "{2,3:Victory to }{1:Mother }{0:Sarasvatī!}",
     "words": [
       {
         "roman": "sarasvatī",
-        "gloss": "possessing flowing waters; Goddess of speech and learning; Sarasvatī",
+        "gloss": "she of the flowing waters; Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mātā",
-        "gloss": "Mother; the Goddess addressed as mother",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of; links the acclaimed Mother with victory",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory!; an acclamation",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -731,35 +731,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bolo sacce darabār kī jai",
-    "english": "{0:Proclaim}{3,4: victory to}{1: the true}{2: court!}",
+    "english": "{0:Say it: }{4:victory }{3:to }{1:the true }{2:court!}",
     "words": [
       {
         "roman": "bolo",
-        "gloss": "proclaim; say aloud, addressed to those present",
+        "gloss": "say aloud",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sacce",
-        "gloss": "true; genuine, qualifying the sacred court",
+        "gloss": "true",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darabār",
-        "gloss": "court; here the Goddess’s sacred court or shrine",
+        "gloss": "royal court",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of; links the acclaimed court with victory",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory!; an acclamation",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       }

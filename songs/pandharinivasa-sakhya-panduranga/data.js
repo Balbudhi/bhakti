@@ -83,7 +83,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paṇḍharīnivāsā sakhyā pāṇḍuraṅgā",
-    "english": "{1:O dweller} {0:in Paṇḍharī}, {2:my friend} {3:Pāṇḍuraṅga},",
+    "english": "{1:You who live}{0: in Paṇḍharī,}{2: my friend}{3: Pāṇḍuraṅga,}",
     "words": [
       {
         "roman": "paṇḍharī",
@@ -91,7 +91,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nivāsā",
-        "gloss": "O dweller; vocative"
+        "gloss": "O dweller"
       },
       {
         "roman": "sakhyā",
@@ -99,7 +99,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāṇḍuraṅgā",
-        "gloss": "the deity Viṭṭhal, addressed affectionately here"
+        "gloss": "the pale-hued Lord; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -123,15 +123,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karī aṅgasaṅgā",
-    "english": "{0,1:embrace}…",
+    "english": "{0:take}{1: into your arms}",
     "words": [
       {
         "roman": "karī",
-        "gloss": "make; do, an imperative addressed to the deity"
+        "gloss": "make, give"
       },
       {
         "roman": "aṅgasaṅgā",
-        "gloss": "bodily closeness; an embrace"
+        "gloss": "an embrace"
       }
     ],
     "nameTable": false,
@@ -149,11 +149,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktāciyā",
-    "english": "{0:the devotee}.",
+    "english": "{0:your devotee.}",
     "words": [
       {
         "roman": "bhaktāciyā",
-        "gloss": "of the devotee; with the devotee in the embrace construction"
+        "gloss": "of the devotee"
       }
     ],
     "nameTable": false,
@@ -177,7 +177,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paṇḍharīnivāsā",
-    "english": "{1:O dweller} {0:in Paṇḍharī},",
+    "english": "{1:You who live}{0: in Paṇḍharī…}",
     "words": [
       {
         "roman": "paṇḍharī",
@@ -185,7 +185,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nivāsā",
-        "gloss": "O dweller; vocative"
+        "gloss": "O dweller"
       }
     ],
     "nameTable": false,
@@ -209,7 +209,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktakaivāriyā",
-    "english": "{1:O protector} {0:of devotees},",
+    "english": "{1:Champion}{0: of devotees,}",
     "words": [
       {
         "roman": "bhakta",
@@ -217,7 +217,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaivāriyā",
-        "gloss": "O protector or champion; vocative"
+        "gloss": "O protector or champion"
       }
     ],
     "nameTable": false,
@@ -253,7 +253,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktakaivāriyā hosī nārāyaṇā",
-    "english": "{3:O Nārāyaṇa}, {2:you are} {1:the protector} {0:of devotees};",
+    "english": "{2:you are}{1: the champion}{0: of devotees,}{3: Nārāyaṇa;}",
     "words": [
       {
         "roman": "bhakta",
@@ -261,7 +261,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaivāriyā",
-        "gloss": "O protector or champion; vocative"
+        "gloss": "O protector or champion"
       },
       {
         "roman": "hosī",
@@ -299,7 +299,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktakaivāriyā kaivāriyā",
-    "english": "{1:O protector} {0:of devotees}, {2:O protector},",
+    "english": "{1:champion}{0: of devotees,}{2: champion,}",
     "words": [
       {
         "roman": "bhakta",
@@ -307,11 +307,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaivāriyā",
-        "gloss": "O protector or champion; vocative"
+        "gloss": "O protector or champion"
       },
       {
         "roman": "kaivāriyā",
-        "gloss": "protector or champion, addressed here"
+        "gloss": "champion"
       }
     ],
     "nameTable": false,
@@ -335,7 +335,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bolatā vacane",
-    "english": "{0:In speaking} {1:words}—",
+    "english": "{0:in saying}{1: a word}",
     "words": [
       {
         "roman": "bolatā",
@@ -343,7 +343,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vacane",
-        "gloss": "words; utterances, plural"
+        "gloss": "words"
       }
     ],
     "nameTable": false,
@@ -379,7 +379,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bolatā vacane kāy lāj",
-    "english": "{2:What} {3:shame} is there {0:in speaking} {1:a word}?",
+    "english": "{0:in saying}{1: a word}{2: what}{3: shame is there?}",
     "words": [
       {
         "roman": "bolatā",
@@ -387,11 +387,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "vacane",
-        "gloss": "words; utterances, plural"
+        "gloss": "words"
       },
       {
         "roman": "kāy",
-        "gloss": "what; asks why there should be any"
+        "gloss": "what"
       },
       {
         "roman": "lāj",
@@ -419,11 +419,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāy lāj",
-    "english": "{0:what} {1:shame} is there?",
+    "english": "{0:What}{1: shame is there?}",
     "words": [
       {
         "roman": "kāy",
-        "gloss": "what; asks why there should be any"
+        "gloss": "what"
       },
       {
         "roman": "lāj",
@@ -463,7 +463,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māge bahutāñce pheḍīyale ṛṇa",
-    "english": "{0:Before}, you {2:repaid} {3:your debt} {1:to many};",
+    "english": "{0:Before now}{2: you paid off}{1: so many people’s}{3: debts;}",
     "words": [
       {
         "roman": "māge",
@@ -471,7 +471,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bahutāñce",
-        "gloss": "to many people; those to whom the debt is owed"
+        "gloss": "of many people"
       },
       {
         "roman": "pheḍīyale",
@@ -503,7 +503,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māge bahutāñce",
-    "english": "{0:Before}, {1:to many}…",
+    "english": "{0:Before now,}{1: so many people’s…}",
     "words": [
       {
         "roman": "māge",
@@ -511,7 +511,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bahutāñce",
-        "gloss": "to many people; those to whom the debt is owed"
+        "gloss": "of many people"
       }
     ],
     "nameTable": false,
@@ -535,7 +535,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pheḍīyale ṛṇa",
-    "english": "you {0:repaid} {1:your debt}.",
+    "english": "{0:you paid}{1: their debts.}",
     "words": [
       {
         "roman": "pheḍīyale",
@@ -567,7 +567,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āmhāsāṭhī koṇ",
-    "english": "{0:For our sake}, {1:what}…",
+    "english": "{0:For us,}{1: what…}",
     "words": [
       {
         "roman": "āmhāsāṭhī",
@@ -623,7 +623,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āmhāsāṭhī koṇ ālī dhāḍ ālī dhāḍ",
-    "english": "{0:For our sake}, {1:what}… {3:calamity} {2:has befallen you}? {5:calamity} {4:has befallen you}?",
+    "english": "{0:For us,}{1: what}{3: disaster}{2: has struck you?}{5: Disaster}{4: has struck you?}",
     "words": [
       {
         "roman": "āmhāsāṭhī",
@@ -639,7 +639,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhāḍ",
-        "gloss": "a calamity; literally an incursion or raid"
+        "gloss": "a calamity; a raid"
       },
       {
         "roman": "ālī",
@@ -647,7 +647,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhāḍ",
-        "gloss": "a calamity; literally an incursion or raid"
+        "gloss": "a calamity; a raid"
       }
     ],
     "nameTable": false,
@@ -701,7 +701,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāraṃvār tuj lāj nāhī devā nāhī devā",
-    "english": "{0:Again and again}, {1:you} {3:have no} {2:shame}, {4:O God}— {5:None}, {6:O God}—",
+    "english": "{0:Time and again}{1: you}{3: have no}{2: shame,}{4: God,}{5: none,}{6: God.}",
     "words": [
       {
         "roman": "vāraṃvār",
@@ -709,7 +709,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tuj",
-        "gloss": "to you; you as experiencer"
+        "gloss": "for you"
       },
       {
         "roman": "lāj",
@@ -721,7 +721,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devā",
-        "gloss": "O God, the deity being reproached"
+        "gloss": "O God"
       },
       {
         "roman": "nāhī",
@@ -729,7 +729,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devā",
-        "gloss": "O God, the deity being reproached"
+        "gloss": "O God"
       }
     ],
     "nameTable": false,
@@ -771,11 +771,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "devā nāhī devā nāhī devā",
-    "english": "{0:O God}, {1:None}, {2:O God}— {3:None}, {4:O God}—",
+    "english": "{0:God,}{1: none,}{2: God,}{3: none,}{4: God.}",
     "words": [
       {
         "roman": "devā",
-        "gloss": "O God, the deity being reproached"
+        "gloss": "O God"
       },
       {
         "roman": "nāhī",
@@ -783,7 +783,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devā",
-        "gloss": "O God, the deity being reproached"
+        "gloss": "O God"
       },
       {
         "roman": "nāhī",
@@ -791,7 +791,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devā",
-        "gloss": "O God, the deity being reproached"
+        "gloss": "O God"
       }
     ],
     "nameTable": false,
@@ -821,7 +821,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāraṃvār tuj lāj",
-    "english": "{0:Again and again}, {1:as for you}—{2:shame}…",
+    "english": "{0:Time and again}{1: you…}{2: shame…}",
     "words": [
       {
         "roman": "vāraṃvār",
@@ -829,7 +829,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tuj",
-        "gloss": "to you; you as experiencer"
+        "gloss": "for you"
       },
       {
         "roman": "lāj",
@@ -857,7 +857,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāhī devā",
-    "english": "{0:None}, {1:O God}—",
+    "english": "{0:none,}{1: God.}",
     "words": [
       {
         "roman": "nāhī",
@@ -865,7 +865,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devā",
-        "gloss": "O God, the deity being reproached"
+        "gloss": "O God"
       }
     ],
     "nameTable": false,
@@ -907,15 +907,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bol re keśavā mhaṇe nāmā",
-    "english": "“{0:Speak}, {1:O} {2:Keśava},” {3:says} {4:Nāmā}.",
+    "english": "{0:Speak up,}{1: O}{2: Keśava,}{3: says}{4: Nāmā.}",
     "words": [
       {
         "roman": "bol",
-        "gloss": "speak; imperative"
+        "gloss": "speak"
       },
       {
         "roman": "re",
-        "gloss": "familiar vocative particle"
+        "gloss": "O, said to a close friend"
       },
       {
         "roman": "keśavā",
@@ -1120,10 +1120,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 36.5,
-    "end": 43.0
+    "end": 43
   },
   {
-    "start": 43.0,
+    "start": 43,
     "end": 46.5
   },
   {
@@ -1196,10 +1196,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 217.5,
-    "end": 224.0
+    "end": 224
   },
   {
-    "start": 224.0,
+    "start": 224,
     "end": 230.8
   },
   {
@@ -1220,10 +1220,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 277.7,
-    "end": 290.0
+    "end": 290
   },
   {
-    "start": 290.0,
+    "start": 290,
     "end": 309.5
   },
   {
@@ -1240,10 +1240,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 336.5,
-    "end": 343.0
+    "end": 343
   },
   {
-    "start": 343.0,
+    "start": 343,
     "end": 346.4
   },
   {

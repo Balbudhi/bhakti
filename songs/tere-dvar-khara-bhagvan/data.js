@@ -70,7 +70,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tere dvār khaṛā bhagavān, ho...",
-    "english": "{0:At your }{1:door }{2:stands }{3:God, }{4:ho...}",
+    "english": "{0:At your }{1:door }{2:stands }{3:the Blessed Lord, }{4:oh...}",
     "words": [
       {
         "roman": "tere",
@@ -80,7 +80,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dvār",
-        "gloss": "doorway; threshold",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -92,13 +92,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavān,",
-        "gloss": "Blessed Lord",
+        "gloss": "the Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho...",
-        "gloss": "O (melismatic vocative cry)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -165,7 +165,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tere dvār khaṛā bhagavān bhagat bhar de re jholī",
-    "english": "{0:At your }{1:door }{2:stands }{3:God; }{4:devotee, }{5,6:fill }{8:the alms bag, }{7:O}",
+    "english": "{0:At your }{1:door }{2:stands }{3:the Blessed Lord; }{7:O }{4:devotee, }{5,6:fill }{8:the begging bag!}",
     "words": [
       {
         "roman": "tere",
@@ -175,7 +175,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dvār",
-        "gloss": "doorway; threshold",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -187,7 +187,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavān",
-        "gloss": "Blessed Lord",
+        "gloss": "the Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -199,13 +199,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhar",
-        "gloss": "fill",
+        "gloss": "filling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "give; complete the action",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -217,7 +217,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jholī",
-        "gloss": "alms bag; beggar's pouch",
+        "gloss": "begging bag",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -314,7 +314,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "terā hogā baṛā ehasān ki jug-jug terī rahegī śān, bhagat bhar de re jholī",
-    "english": "{0:Your }{3:kindness }{1:will be }{2:great, }{4:and }{6:your }{8:glory }{7:will endure }{5:age after age; }{12:O }{9:devotee, }{10,11:fill }{13:the alms bag}",
+    "english": "{0:Yours }{1:will be }{2:a great }{3:kindness, }{4:and }{5:age after age }{6:your }{8:glory }{7:will last; }{12:O }{9:devotee, }{10,11:fill }{13:the begging bag!}",
     "words": [
       {
         "roman": "terā",
@@ -336,19 +336,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ehasān",
-        "gloss": "favor; debt of gratitude",
+        "gloss": "kindness that leaves one indebted",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ki",
-        "gloss": "that; so that",
+        "gloss": "so that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jug-jug",
-        "gloss": "for ages and ages; age after age",
+        "gloss": "age after age",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -360,13 +360,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahegī",
-        "gloss": "will remain; will endure",
+        "gloss": "will last",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śān,",
-        "gloss": "glory; honor; dignity",
+        "gloss": "glory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -378,13 +378,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhar",
-        "gloss": "fill",
+        "gloss": "filling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "give; complete the action",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -396,7 +396,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jholī",
-        "gloss": "alms bag; beggar's pouch",
+        "gloss": "begging bag",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -445,7 +445,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o bhagat bhar de re jholī",
-    "english": "{0:O }{1:devotee, }{2,3:fill }{5:the alms bag, }{4:O}",
+    "english": "{0,4:O }{1:devotee, }{2,3:fill }{5:the begging bag!}",
     "words": [
       {
         "roman": "o",
@@ -461,13 +461,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhar",
-        "gloss": "fill",
+        "gloss": "filling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "give; complete the action",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -479,7 +479,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jholī",
-        "gloss": "alms bag; beggar's pouch",
+        "gloss": "begging bag",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -558,29 +558,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ḍol uṭhī hai sārī dharatī dekh re ḍolā gagan hai sārā",
-    "english": "{3:The entire }{4:earth }{0,1,2:has trembled; }{5:look, }{6:O, }{10:the entire }{8:sky }{7,9:has shaken}",
+    "english": "{3:The whole }{4:earth }{0,1,2:has begun to sway, }{6:oh }{5:look, }{10:the whole }{8:sky }{7,9:has swayed!}",
     "words": [
       {
         "roman": "ḍol",
-        "gloss": "shake; tremble",
+        "gloss": "swaying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhī",
-        "gloss": "surged; arisen",
+        "gloss": "has begun",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "has; is",
+        "gloss": "has",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārī",
-        "gloss": "all; the entire",
+        "gloss": "whole",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -592,7 +592,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dekh",
-        "gloss": "look; behold",
+        "gloss": "look",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -604,25 +604,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍolā",
-        "gloss": "shook; trembled",
+        "gloss": "swayed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gagan",
-        "gloss": "sky; firmament",
+        "gloss": "sky",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "has; is",
+        "gloss": "has",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārā",
-        "gloss": "all; the entire",
+        "gloss": "whole",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -707,23 +707,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhīkh māṅgane āyā tere ghar jagat kā pālanahārā re jagat kā pālanahārā",
-    "english": "{7:The Sustainer }{5,6:of the world }{2:has come }{3:to your }{4:house }{1:to beg }{0:for alms, }{8:oh, }{11:the Sustainer }{9,10:of the world}",
+    "english": "{2:He has come }{0,1:begging alms }{3:at your }{4:house, }{7:he who feeds }{5,6:the world, }{8:oh, }{11:he who feeds }{9,10:the world.}",
     "words": [
       {
         "roman": "bhīkh",
-        "gloss": "alms; charity",
+        "gloss": "alms",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māṅgane",
-        "gloss": "to beg; to ask for",
+        "gloss": "to beg",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āyā",
-        "gloss": "came; has arrived",
+        "gloss": "has come",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -735,13 +735,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghar",
-        "gloss": "house; home",
+        "gloss": "house",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagat",
-        "gloss": "universe; world",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -753,7 +753,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pālanahārā",
-        "gloss": "sustainer; nurturer; protector",
+        "gloss": "one who feeds and keeps",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -765,7 +765,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagat",
-        "gloss": "universe; world",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -777,7 +777,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pālanahārā",
-        "gloss": "sustainer; nurturer; protector",
+        "gloss": "one who feeds and keeps",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -880,7 +880,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiṁ āj terā mehamān kar le re mujhase zarā pahacān, bhagat bhar de re jholī",
-    "english": "{0:I am }{2:your }{3:guest }{1:today—}{4,5,8:take a moment to }{9:know }{7:me, }{6:O; }{10:devotee, }{11,12:fill }{14:the alms bag, }{13:O}",
+    "english": "{0:I am }{2:your }{3:guest }{1:today, }{6:oh, }{4,5:come to }{9:know }{7:me }{8:a little; }{13:O }{10:devotee, }{11,12:fill }{14:the begging bag!}",
     "words": [
       {
         "roman": "maiṁ",
@@ -908,13 +908,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kar",
-        "gloss": "make; do",
+        "gloss": "making",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take; perform for oneself",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -932,13 +932,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "zarā",
-        "gloss": "a little; just",
+        "gloss": "a little",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pahacān,",
-        "gloss": "acquaintance; recognition",
+        "gloss": "acquaintance",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -950,13 +950,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhar",
-        "gloss": "fill",
+        "gloss": "filling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "give; complete the action",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -968,7 +968,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jholī",
-        "gloss": "alms bag; beggar's pouch",
+        "gloss": "begging bag",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1041,7 +1041,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āj luṭā de re sarabas apanā mān le kahanā merā",
-    "english": "{0:Today }{2:give }{1:away }{4,5:all your own possessions, }{3:O; }{6,7:heed }{9:my }{8:bidding}",
+    "english": "{3:O, }{0:today }{1,2:give away }{4:everything }{5:you own; }{6,7:do }{9:as I }{8:say.}",
     "words": [
       {
         "roman": "āj",
@@ -1051,13 +1051,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "luṭā",
-        "gloss": "give away lavishly; surrender; distribute freely",
+        "gloss": "giving away freely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "give; complete the action",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1069,31 +1069,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarabas",
-        "gloss": "all one's possessions; entire wealth; everything",
+        "gloss": "everything one owns",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apanā",
-        "gloss": "one's own; your own",
+        "gloss": "your own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mān",
-        "gloss": "heed; accept; obey",
+        "gloss": "heeding",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take; perform for oneself",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahanā",
-        "gloss": "word; bidding; counsel",
+        "gloss": "word",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1184,23 +1184,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "miṭ jāegā pal meṁ terā janam-janam kā pherā re janam-janam kā pherā",
-    "english": "{4:Your }{7:cycle }{5,6:of birth after birth }{0,1:will end }{3:in an }{2:instant, }{8:oh, }{11:the cycle }{9,10:of birth after birth}",
+    "english": "{2,3:In one moment }{4:your }{7:round }{5,6:of birth after birth }{0,1:will be wiped away, }{8:oh, }{11:the round }{9,10:of birth after birth.}",
     "words": [
       {
         "roman": "miṭ",
-        "gloss": "be erased; be wiped out; vanish",
+        "gloss": "being wiped out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāegā",
-        "gloss": "will go; will become completely",
+        "gloss": "will go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pal",
-        "gloss": "moment; instant",
+        "gloss": "moment",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1218,7 +1218,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "janam-janam",
-        "gloss": "birth after birth; life after life",
+        "gloss": "birth after birth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1230,7 +1230,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pherā",
-        "gloss": "round; circuit; cycle of wanderings",
+        "gloss": "round",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1242,7 +1242,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "janam-janam",
-        "gloss": "birth after birth; life after life",
+        "gloss": "birth after birth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1254,7 +1254,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pherā",
-        "gloss": "round; circuit; cycle of wanderings",
+        "gloss": "round",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1363,7 +1363,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tū choṛ sakal abhimān amar kar le re tū apanā dān, bhagat bhar de re jholī",
-    "english": "{0:You, }{1:let go of }{2:all }{3:pride; }{5,6:make }{9:your }{10:offering }{4:immortal, }{7:oh }{8:you—}{14:O }{11:devotee, }{12,13:fill }{15:the alms bag}",
+    "english": "{0:You, }{1:let go of }{2:all }{3:pride, }{7:oh, }{8:you, }{5,6:make }{9:your }{10:gift }{4:immortal; }{14:O }{11:devotee, }{12,13:fill }{15:the begging bag!}",
     "words": [
       {
         "roman": "tū",
@@ -1373,37 +1373,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "choṛ",
-        "gloss": "abandon; renounce; leave",
+        "gloss": "let go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakal",
-        "gloss": "all; entire",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "abhimān",
-        "gloss": "pride; egoic conceit; arrogance",
+        "gloss": "pride",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "amar",
-        "gloss": "immortal; deathless; eternal",
+        "gloss": "immortal",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "make; do",
+        "gloss": "making",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take; perform for oneself",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1427,7 +1427,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dān,",
-        "gloss": "gift; act of charity; offering",
+        "gloss": "gift",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1439,13 +1439,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhar",
-        "gloss": "fill",
+        "gloss": "filling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "give; complete the action",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1457,7 +1457,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jholī",
-        "gloss": "alms bag; beggar's pouch",
+        "gloss": "begging bag",
         "concept_key": "",
         "preserve_in_english": false
       }

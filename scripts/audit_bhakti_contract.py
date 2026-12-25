@@ -25,10 +25,21 @@ ROOT = Path(__file__).resolve().parents[1]
 VALID_SECTIONS = {"invocation", "refrain", "verse", "bridge", "closing", "spoken", "instrumental"}
 REQUIRED_META = {"title", "credit", "writer", "singer", "composer", "languages", "subjectTags",
                  "timingStatus", "translationStatus", "sourceStatus"}
+ASSIGNMENT = re.compile(r"\s*;?\s*window\.(\w+)\s*=\s*")
 PRESERVED_TERMS = json.loads((ROOT / "data" / "preserved_terms.json").read_text(encoding="utf-8")).get("terms", {})
 
 
 def load_data(path: Path) -> dict[str, Any]:
+    # Generated readers are plain JSON after each assignment. Anything else is evaluated as before.
+    text = path.read_text(encoding="utf-8")
+    result, position, decoder = {}, 0, json.JSONDecoder()
+    while match := ASSIGNMENT.match(text, position):
+        try:
+            result[match[1]], position = decoder.raw_decode(text, match.end())
+        except ValueError:
+            break
+    if result and position and text[position:].strip() in {"", ";"}:
+        return result
     script = """const fs=require('fs'),vm=require('vm');const ctx={window:{}};
 vm.runInNewContext(fs.readFileSync(process.argv[1],'utf8'),ctx,{filename:process.argv[1]});
 process.stdout.write(JSON.stringify(ctx.window));"""

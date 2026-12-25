@@ -67,7 +67,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayagaḷu āgali apajayagaḷu hōgali",
-    "english": "{1:May} {0:victories} {1:come}, {2:and defeats} {3:go away}!",
+    "english": "{1:May}{0: victories}{1: come}{2: and defeats}{3: be gone!}",
     "words": [
       {
         "roman": "jayagaḷu",
@@ -119,15 +119,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayadēvi ramaṇa oliyali kōle",
-    "english": "{2:May} {0:Jayādēvi’s} {1:consort} {2:be gracious}—{3:O stick}!",
+    "english": "{2:May}{0: Jayādēvi’s}{1: beloved}{2: be gracious—}{3:O sticks!}",
     "words": [
       {
         "roman": "jayadēvi",
-        "gloss": "Goddess of Victory; Lakṣmī"
+        "gloss": "Goddess of Victory; Lakṣmī; Jayādēvi"
       },
       {
         "roman": "ramaṇa",
-        "gloss": "consort"
+        "gloss": "beloved, husband"
       },
       {
         "roman": "oliyali",
@@ -135,7 +135,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kōle",
-        "gloss": "sung stick-song refrain; literally “stick” (vocative “O stick”)"
+        "gloss": "O sticks; the call of the stick dance"
       }
     ],
     "nameTable": false,
@@ -171,15 +171,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayadēvi ramaṇa oliyali namma",
-    "english": "{2:May} {0:Jayādēvi’s} {1:consort} {2:be gracious}; {3:our}…",
+    "english": "{2:May }{0:Jayādēvi’s }{1:beloved }{2:be gracious; }{3:our…}",
     "words": [
       {
         "roman": "jayadēvi",
-        "gloss": "Goddess of Victory; Lakṣmī"
+        "gloss": "Goddess of Victory; Lakṣmī; Jayādēvi"
       },
       {
         "roman": "ramaṇa",
-        "gloss": "consort"
+        "gloss": "beloved, husband"
       },
       {
         "roman": "oliyali",
@@ -187,7 +187,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namma",
-        "gloss": "our; modifies Vijayarāya in the following phrase"
+        "gloss": "our"
       }
     ],
     "nameTable": false,
@@ -223,15 +223,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vijayarāyara kīrti mereyali kōle",
-    "english": "{0:Vijayarāya’s} {1:renown}—{2:may it shine}, {3:O stick}!",
+    "english": "{0:Vijayarāya’s}{1: fame,}{2: let it shine—}{3:O sticks!}",
     "words": [
       {
         "roman": "vijayarāyara",
-        "gloss": "of the victorious master; teacher Vijayadāsa"
+        "gloss": "victorious master; the teacher Vijayadāsa"
       },
       {
         "roman": "kīrti",
-        "gloss": "renown; fame"
+        "gloss": "fame"
       },
       {
         "roman": "mereyali",
@@ -239,7 +239,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kōle",
-        "gloss": "sung stick-song refrain; literally “stick” (vocative “O stick”)"
+        "gloss": "O sticks; the call of the stick dance"
       }
     ],
     "nameTable": false,
@@ -275,7 +275,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hariyē sarvōttama hariyē paradēvate",
-    "english": "{0:Hari alone} {1:is highest of all}; {2:Hari alone} {3:is the supreme deity}.",
+    "english": "{0:Hari alone}{1: is highest of all;}{2: Hari alone}{3: is the supreme God.}",
     "words": [
       {
         "roman": "hariyē",
@@ -291,7 +291,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paradēvate",
-        "gloss": "supreme deity"
+        "gloss": "the supreme God"
       }
     ],
     "nameTable": false,
@@ -321,19 +321,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "haridāsarembō birudina kōle",
-    "english": "{1:The title} {0:“servants of Hari”}—{2:O stick}!",
+    "english": "{0:“Servants of Hari”}{1: is our title—}{2:O sticks!}",
     "words": [
       {
         "roman": "haridāsarembō",
-        "gloss": "called servants of Hari, remover of evil and suffering"
+        "gloss": "called servants of Hari"
       },
       {
         "roman": "birudina",
-        "gloss": "of the title; continues with the horn in the repeated phrase"
+        "gloss": "of the title"
       },
       {
         "roman": "kōle",
-        "gloss": "sung stick-song refrain; literally “stick” (vocative “O stick”)"
+        "gloss": "O sticks; the call of the stick dance"
       }
     ],
     "nameTable": false,
@@ -363,11 +363,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "haridāsarembō birudina heggāḷe",
-    "english": "{2:The great horn} {1:of the title} {0:“servants of Hari”}…",
+    "english": "{2:The great horn}{1: of that title,}{0: “servants of Hari”—}",
     "words": [
       {
         "roman": "haridāsarembō",
-        "gloss": "called servants of Hari, remover of evil and suffering"
+        "gloss": "called servants of Hari"
       },
       {
         "roman": "birudina",
@@ -375,7 +375,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "heggāḷe",
-        "gloss": "great trumpet; ceremonial horn"
+        "gloss": "great ceremonial horn"
       }
     ],
     "nameTable": false,
@@ -411,7 +411,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hiri bāgiloḷu nuḍisevu kōle",
-    "english": "{1:At the} {0:great} {1:gate}, {2:we shall sound it}—{3:O stick}!",
+    "english": "{0:at the great}{1: gate}{2: we will sound it—}{3:O sticks!}",
     "words": [
       {
         "roman": "hiri",
@@ -419,15 +419,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāgiloḷu",
-        "gloss": "at the gate; locative"
+        "gloss": "at the gate"
       },
       {
         "roman": "nuḍisevu",
-        "gloss": "we shall sound or play it; object is the preceding horn"
+        "gloss": "we will sound it"
       },
       {
         "roman": "kōle",
-        "gloss": "sung stick-song refrain; literally “stick” (vocative “O stick”)"
+        "gloss": "O sticks; the call of the stick dance"
       }
     ],
     "nameTable": false,
@@ -463,7 +463,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pannaga śayana suparṇa girīśa",
-    "english": "{0,1:You who recline upon the serpent}, {3:Lord of} {2:Suparṇa’s} {3:mountain}!",
+    "english": "{1:You who lie upon}{0: the serpent,}{3: Lord of}{2: Suparṇa’s}{3: mountain,}",
     "words": [
       {
         "roman": "pannaga",
@@ -471,7 +471,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śayana",
-        "gloss": "one who reclines; reclining upon the serpent"
+        "gloss": "one who reclines"
       },
       {
         "roman": "suparṇa",
@@ -515,7 +515,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "suparṇa vāhana sukhapūrṇa kōle",
-    "english": "{0,1:You whose mount is Suparṇa}, {2:full of joy}—{3:O stick}!",
+    "english": "{1:you who ride}{0: Suparṇa,}{2: full of joy—}{3:O sticks!}",
     "words": [
       {
         "roman": "suparṇa",
@@ -531,7 +531,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kōle",
-        "gloss": "sung stick-song refrain; literally “stick” (vocative “O stick”)"
+        "gloss": "O sticks; the call of the stick dance"
       }
     ],
     "nameTable": false,
@@ -567,7 +567,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "suparṇa vāhana sukhapūrṇavāda",
-    "english": "{1:You whose mount is }{0:Suparṇa}, {3:who are full }{2:of joy}…",
+    "english": "{1:You who ride}{0: Suparṇa,}{3: full}{2: of joy,}",
     "words": [
       {
         "roman": "suparṇa",
@@ -583,7 +583,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūrṇavāda",
-        "gloss": "who is full; adjectival continuation to the following name"
+        "gloss": "who is full"
       }
     ],
     "nameTable": false,
@@ -613,11 +613,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mōhanaviṭhala karuṇisu kōle",
-    "english": "{0:Mōhanaviṭhala}, {1:show mercy}—{2:O stick}!",
+    "english": "{0:Mōhanaviṭhala,}{1: have mercy—}{2:O sticks!}",
     "words": [
       {
         "roman": "mōhanaviṭhala",
-        "gloss": "enchanting one; Viṭṭhala"
+        "gloss": "enchanting one; Mōhana Viṭṭhala, the poet’s own name for the Lord"
       },
       {
         "roman": "karuṇisu",
@@ -625,7 +625,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kōle",
-        "gloss": "sung stick-song refrain; literally “stick” (vocative “O stick”)"
+        "gloss": "O sticks; the call of the stick dance"
       }
     ],
     "nameTable": false,
@@ -667,15 +667,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kōlu kōlē raṅga kōlu kōlē",
-    "english": "{0:Stick}, {1:O stick}, {2:Raṅga}—{3:stick}, {4:O stick}!",
+    "english": "{0:Sticks}, {1:O sticks}, {2:Raṅga}—{3:sticks}, {4:O sticks}!",
     "words": [
       {
         "roman": "kōlu",
-        "gloss": "sung stick-song refrain; literally “stick”"
+        "gloss": "sticks, struck together in the dance"
       },
       {
         "roman": "kōlē",
-        "gloss": "sung stick-song refrain; literally “stick” (vocative “O stick”)"
+        "gloss": "O sticks; the call of the stick dance"
       },
       {
         "roman": "raṅga",
@@ -683,11 +683,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kōlu",
-        "gloss": "sung stick-song refrain; literally “stick”"
+        "gloss": "sticks, struck together in the dance"
       },
       {
         "roman": "kōlē",
-        "gloss": "sung stick-song refrain; literally “stick” (vocative “O stick”)"
+        "gloss": "O sticks; the call of the stick dance"
       }
     ],
     "nameTable": false,
@@ -729,15 +729,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kōlu kōlē kṛṣṇa kōlu kōlē",
-    "english": "{0:Stick}, {1:O stick}, {2:Kṛṣṇa}—{3:stick}, {4:O stick}!",
+    "english": "{0:Sticks}, {1:O sticks}, {2:Kṛṣṇa}—{3:sticks}, {4:O sticks}!",
     "words": [
       {
         "roman": "kōlu",
-        "gloss": "sung stick-song refrain; literally “stick”"
+        "gloss": "sticks, struck together in the dance"
       },
       {
         "roman": "kōlē",
-        "gloss": "sung stick-song refrain; literally “stick” (vocative “O stick”)"
+        "gloss": "O sticks; the call of the stick dance"
       },
       {
         "roman": "kṛṣṇa",
@@ -745,11 +745,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kōlu",
-        "gloss": "sung stick-song refrain; literally “stick”"
+        "gloss": "sticks, struck together in the dance"
       },
       {
         "roman": "kōlē",
-        "gloss": "sung stick-song refrain; literally “stick” (vocative “O stick”)"
+        "gloss": "O sticks; the call of the stick dance"
       }
     ],
     "nameTable": false,

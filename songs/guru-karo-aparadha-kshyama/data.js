@@ -40,29 +40,29 @@ window.SONG_LINES = {
     "source": "ଗୁରୁ କର ଅପରାଧ କ୍ଷମା",
     "sourceLanguage": "",
     "roman": "guru kara aparādha kṣamā",
-    "english": "{0:Guru, }{1,3:forgive }{2:offenses.}",
+    "english": "{0:Guru,}{1,3: forgive}{2: my wrongs.}",
     "words": [
       {
         "roman": "guru",
-        "gloss": "O spiritual teacher / Guru",
+        "gloss": "O Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "do / make / grant",
+        "gloss": "grant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aparādha",
-        "gloss": "offenses / faults / transgressions",
+        "gloss": "wrongs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṣamā",
-        "gloss": "forgiveness / pardon",
+        "gloss": "forgiveness",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -99,7 +99,7 @@ window.SONG_LINES = {
     "source": "ହେ ଗୁରୁ ଗୁରୁ କର ଅପରାଧ କ୍ଷମା",
     "sourceLanguage": "",
     "roman": "he guru guru kara aparādha kṣamā",
-    "english": "{0:O }{1:Guru, }{2:Guru, }{3,5:forgive }{4:offenses.}",
+    "english": "{0:O}{1: Guru,}{2: Guru,}{3,5: forgive}{4: my wrongs.}",
     "words": [
       {
         "roman": "he",
@@ -121,19 +121,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kara",
-        "gloss": "make / grant",
+        "gloss": "grant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aparādha",
-        "gloss": "offenses / transgressions",
+        "gloss": "wrongs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṣamā",
-        "gloss": "forgiveness / pardon",
+        "gloss": "forgiveness",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -182,47 +182,47 @@ window.SONG_LINES = {
     "source": "ଥରେ ନୁହେଁ କେତେ ଥର ଭୁଲ କରେ ବାରମ୍ବାର",
     "sourceLanguage": "",
     "roman": "thare nuheṁ kete thara bhula kare bārambāra",
-    "english": "{1:Not just }{0:once }but {2:so many }{3:times, }{5:I make }{4:mistakes }{6:again and again.}",
+    "english": "{1:Not}{0: once,}{2: but so many}{3: times}{5: I make}{4: mistakes,}{6: again and again;}",
     "words": [
       {
         "roman": "thare",
-        "gloss": "once / on a single occasion",
+        "gloss": "once",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nuheṁ",
-        "gloss": "not / is not",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kete",
-        "gloss": "so many / how many",
+        "gloss": "so many",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thara",
-        "gloss": "times / occasions",
+        "gloss": "times",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhula",
-        "gloss": "mistakes / errors",
+        "gloss": "mistakes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kare",
-        "gloss": "I make / commit",
+        "gloss": "I make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bārambāra",
-        "gloss": "repeatedly / again and again",
+        "gloss": "again and again",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -277,29 +277,29 @@ window.SONG_LINES = {
     "source": "ଗୋଡ଼ ଧରି କରୁଛି ପ୍ରାର୍ଥନା",
     "sourceLanguage": "",
     "roman": "goḍa dhari karuchi prārthanā",
-    "english": "{1:Clasping }{0:Your feet, }{2,3:I pray.}",
+    "english": "{1:clasping}{0: your feet}{2: I make}{3: this prayer.}",
     "words": [
       {
         "roman": "goḍa",
-        "gloss": "feet / legs",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhari",
-        "gloss": "clasping / holding",
+        "gloss": "clasping",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karuchi",
-        "gloss": "I am making / offering",
+        "gloss": "I am making",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prārthanā",
-        "gloss": "prayer / supplication",
+        "gloss": "prayer",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -336,41 +336,41 @@ window.SONG_LINES = {
     "source": "ପାପ ସଂସ୍କାର ମୋହର କେତେ ଜନମର ପ୍ରଭୁ",
     "sourceLanguage": "",
     "roman": "pāpa saṁskāra mohara kete janamara prabhu",
-    "english": "{2:My }{0:sinful }{1:impressions }{3:come from so many }{4:births, }{5:O Lord,}",
+    "english": "{0:The sinful}{1: habits}{2: in me}{3: come down from so many}{4: births,}{5: Lord;}",
     "words": [
       {
         "roman": "pāpa",
-        "gloss": "sinful / sin",
+        "gloss": "sinful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṁskāra",
-        "gloss": "latent impressions / conditioning tendencies",
+        "gloss": "habits of mind carried over from past lives",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mohara",
-        "gloss": "my / of mine",
+        "gloss": "mine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kete",
-        "gloss": "so many / how many",
+        "gloss": "so many",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janamara",
-        "gloss": "of births / of lifetimes",
+        "gloss": "of births",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "O Lord / Master",
+        "gloss": "O Lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -419,7 +419,7 @@ window.SONG_LINES = {
     "source": "ମୋ ପାପର ନାହିଁ ଅନ୍ତସୀମା",
     "sourceLanguage": "",
     "roman": "mo pāpara nāhiṁ antasīmā",
-    "english": "{2:There is no }{3:end or boundary }{0:to my }{1:sin.}",
+    "english": "{0:to my}{1: sin}{2: there is no}{3: end.}",
     "words": [
       {
         "roman": "mo",
@@ -435,13 +435,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāhiṁ",
-        "gloss": "there is no / does not exist",
+        "gloss": "there is no",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "antasīmā",
-        "gloss": "end / boundary / outer limit",
+        "gloss": "end, limit",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -478,7 +478,7 @@ window.SONG_LINES = {
     "source": "ତୁମର ଚରଣ ଧରେ ତଥାପି ମୁଁ ପାପ କରେ",
     "sourceLanguage": "",
     "roman": "tumara caraṇa dhare tathāpi muṁ pāpa kare",
-    "english": "{2:I hold }{0:your }{1:feet, }{3:yet }{4:I }{6:commit }{5:sin.}",
+    "english": "{2:I hold}{0: your}{1: feet,}{3: and still}{4: I}{6: commit}{5: sin;}",
     "words": [
       {
         "roman": "tumara",
@@ -488,19 +488,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "caraṇa",
-        "gloss": "holy feet / feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhare",
-        "gloss": "I hold / grasp",
+        "gloss": "I hold",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tathāpi",
-        "gloss": "nevertheless / yet / even so",
+        "gloss": "even so",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -512,13 +512,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāpa",
-        "gloss": "sin / wrongdoing",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kare",
-        "gloss": "I do / commit",
+        "gloss": "I commit",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -573,23 +573,23 @@ window.SONG_LINES = {
     "source": "ମାୟାବଶେ ହୁଏ ବାଟବଣା",
     "sourceLanguage": "",
     "roman": "māyābaśe hue bāṭabaṇā",
-    "english": "{0:Under the sway of deceptive worldly appearances, }{1:I go }{2:astray.}",
+    "english": "{0:under the spell of illusion}{1: I go}{2: astray.}",
     "words": [
       {
         "roman": "māyābaśe",
-        "gloss": "under the sway of deceptive worldly appearances",
+        "gloss": "in the power of māyā, the world’s illusion",
         "concept_key": "maya",
         "preserve_in_english": false
       },
       {
         "roman": "hue",
-        "gloss": "I become / one becomes",
+        "gloss": "I become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāṭabaṇā",
-        "gloss": "astray / lost from the path",
+        "gloss": "lost from the path",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -620,11 +620,11 @@ window.SONG_LINES = {
     "source": "ବାନ୍ଧିଛି ତୁମକୁ ପ୍ରାଣେ ତଥାପି ଯେ ପାପ ମନେ",
     "sourceLanguage": "",
     "roman": "bāndhichi tumaku prāṇe tathāpi ye pāpa mane",
-    "english": "{0:I hold }{1:You }{0:fast }{2:within my soul, }{3,4:yet }{5:sin }{6:remains in my mind.}",
+    "english": "{0:I have bound}{1: you}{2: to my very breath,}{3,4: and still}{5: sin}{6: stays in my mind.}",
     "words": [
       {
         "roman": "bāndhichi",
-        "gloss": "I have bound / held fast",
+        "gloss": "I have bound",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -636,25 +636,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "prāṇe",
-        "gloss": "in my life-breath / within my soul",
+        "gloss": "in my life-breath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tathāpi",
-        "gloss": "even then / yet / nonetheless",
+        "gloss": "even so",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ye",
-        "gloss": "indeed / that / particle of emphasis",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāpa",
-        "gloss": "sin / sinful impulses",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -715,7 +715,7 @@ window.SONG_LINES = {
     "source": "ତୁମ ଛଡ଼ା ଦେବ କିଏ କ୍ଷମା",
     "sourceLanguage": "",
     "roman": "tuma chaḍā deba kie kṣamā",
-    "english": "{1:Apart from }{0:you, }{3:who }{2:will grant }{4:forgiveness?}",
+    "english": "{1:Other than}{0: you,}{3: who}{2: will give}{4: forgiveness?}",
     "words": [
       {
         "roman": "tuma",
@@ -725,13 +725,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "chaḍā",
-        "gloss": "apart from / without / except",
+        "gloss": "other than",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "deba",
-        "gloss": "will give / grant",
+        "gloss": "will give",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -743,7 +743,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṣamā",
-        "gloss": "forgiveness / pardon",
+        "gloss": "forgiveness",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -786,7 +786,7 @@ window.SONG_LINES = {
     "source": "ଗୁରୁ ହେ ରାଣ ଦେଉଛି ପାଦେ ସାଷ୍ଟାଙ୍ଗ ପଡ଼ୁଛି",
     "sourceLanguage": "",
     "roman": "guru he rāṇa deuchi pāde sāṣṭāṅga paḍuchi",
-    "english": "{1:O }{0:Guru, }{2,3:I swear an oath, }{6:I fall }{5:prostrate with eight limbs }{4:at your feet.}",
+    "english": "{1:O}{0: Guru,}{2: by all that is sacred}{3: I beg you,}{6: I fall}{5: full length}{4: at your feet:}",
     "words": [
       {
         "roman": "guru",
@@ -802,31 +802,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāṇa",
-        "gloss": "oath / solemn vow",
+        "gloss": "an oath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "deuchi",
-        "gloss": "I am giving / swearing",
+        "gloss": "I give; with “oath”, to beg someone by all they hold sacred",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāde",
-        "gloss": "at [your] feet",
+        "gloss": "at your feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāṣṭāṅga",
-        "gloss": "prostrate with eight limbs / full prostration",
+        "gloss": "stretched out with all eight limbs touching the ground",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paḍuchi",
-        "gloss": "I am falling / prostrating",
+        "gloss": "I am falling",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -881,17 +881,17 @@ window.SONG_LINES = {
     "source": "ପୋଛି ଦିଅ ମୋ ତାପ ଯାତନା",
     "sourceLanguage": "",
     "roman": "pochi dia mo tāpa yātanā",
-    "english": "{0,1:Wipe away }{2:my }{3:burning affliction }{4:and agony.}",
+    "english": "{0,1:wipe away}{2: my}{3: burning}{4: and my pain.}",
     "words": [
       {
         "roman": "pochi",
-        "gloss": "wiping / wiping away",
+        "gloss": "wiping",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dia",
-        "gloss": "give / please grant (auxiliary indicating completive action)",
+        "gloss": "away, please",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -903,13 +903,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāpa",
-        "gloss": "burning affliction / torment / sorrow",
+        "gloss": "burning sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yātanā",
-        "gloss": "agony / acute suffering",
+        "gloss": "agony",
         "concept_key": "",
         "preserve_in_english": false
       }

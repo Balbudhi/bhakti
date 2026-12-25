@@ -109,53 +109,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jai Jai Kālī Jai Mahākālī Kar De Kṛpā Mā̃ Khappar Vālī",
-    "english": "{0,1:Hail, hail }{2:Kali, }{3:hail }{4:Mahakali! }{5,6:Bestow }{7:grace, }{8:Mother }{9,10:bearing the skull-cup!}",
+    "english": "{0:Hail, }{1:hail, }{2:Kālī! }{3:Hail, }{4:Mahākālī! }{5,6:Show us }{7:your grace, }{8:Mother }{10:who holds }{9:the skull-bowl!}",
     "words": [
       {
         "roman": "Jai",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Jai",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kālī",
-        "gloss": "dark one; fierce Goddess; Kālī",
+        "gloss": "the dark one, Time; fierce form of the Goddess; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Jai",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Mahākālī",
-        "gloss": "great dark Goddess; Mahākālī",
+        "gloss": "the great dark one; the Goddess; Mahākālī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kar",
-        "gloss": "do; make",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "De",
-        "gloss": "give (completive/permissive auxiliary: bestow)",
+        "gloss": "please give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kṛpā",
-        "gloss": "grace; compassion; mercy",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -167,13 +167,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Khappar",
-        "gloss": "skull-cup; cranial begging-bowl",
+        "gloss": "skull-bowl",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Vālī",
-        "gloss": "bearer of; one who possesses",
+        "gloss": "she who holds",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -246,17 +246,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jai Bolo Mā̃ Kālī Kī Jai Bolo Kāl Karālī Kī",
-    "english": "{1:Proclaim }{0:victory }{2:to Mother }{3,4:Kali; }{6:proclaim }{5:victory }{7,8,9:to the fearsome Kāl Karālī!}",
+    "english": "{1:Say }{0:hail }{4:to }{2:Mother }{3:Kālī! }{6:Say }{5:hail }{9:to her, }{8:fearsome }{7:as Death!}",
     "words": [
       {
         "roman": "Jai",
-        "gloss": "victory; glory",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bolo",
-        "gloss": "speak; proclaim (imperative)",
+        "gloss": "say",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -268,43 +268,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "Kālī",
-        "gloss": "dark one; fierce Goddess; Kālī",
+        "gloss": "the dark one, Time; fierce form of the Goddess; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Jai",
-        "gloss": "victory; glory",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bolo",
-        "gloss": "speak; proclaim (imperative)",
+        "gloss": "say",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kāl",
-        "gloss": "time; death",
+        "gloss": "Time, Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Karālī",
-        "gloss": "fearsome one; terrible (feminine)",
+        "gloss": "the fearsome one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -371,11 +371,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Caṇḍanāśinī Tū Hī Pracaṇḍā Tū Hī Durgā Tū Cāmuṇḍā",
-    "english": "{0:Destroyer of Chanda, }{1:You }{2:alone }{3:are the fierce one, }{4:You }{5:alone }{6:are Durga, }{7:You }{8:are Chamunda.}",
+    "english": "{0:Slayer of Caṇḍa, }{1:you }{2:alone }{3:are the raging one, }{4:you }{5:alone }{6:are Durgā, }{7:you }{8:are Cāmuṇḍā;}",
     "words": [
       {
         "roman": "Caṇḍanāśinī",
-        "gloss": "destroyer of the demon Chanda",
+        "gloss": "slayer of the demon Caṇḍa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -387,13 +387,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Hī",
-        "gloss": "alone; indeed (emphatic)",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Pracaṇḍā",
-        "gloss": "fierce; exceedingly formidable",
+        "gloss": "the raging one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -405,13 +405,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Hī",
-        "gloss": "alone; indeed (emphatic)",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Durgā",
-        "gloss": "the difficult-to-reach, protective one; form of the Goddess",
+        "gloss": "she who is hard to reach; protecting form of the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -423,7 +423,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Cāmuṇḍā",
-        "gloss": "Chamunda (slayer of Chanda and Munda)",
+        "gloss": "slayer of Caṇḍa and Muṇḍa; form of the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -502,7 +502,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tū Hī Girijā Tū Hī Gaurī Aur Tū Hī Hai Kuṣmāṇḍā",
-    "english": "{0:You }{1:alone }{2:are Girija, }{3:You }{4:alone }{5:are Gauri, }{6:and }{7:You }{8:alone }{9:are }{10:Kushmanda.}",
+    "english": "{0:you }{1:alone }{2:are Girijā, }{3:you }{4:alone }{5:are Gaurī, }{6:and }{7:you }{8:alone }{9:are }{10:Kuṣmāṇḍā.}",
     "words": [
       {
         "roman": "Tū",
@@ -512,13 +512,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Hī",
-        "gloss": "alone; indeed (emphatic)",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Girijā",
-        "gloss": "mountain-born; Pārvatī",
+        "gloss": "daughter of the mountain; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -530,13 +530,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Hī",
-        "gloss": "alone; indeed (emphatic)",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Gaurī",
-        "gloss": "fair one; Pārvatī",
+        "gloss": "the fair one; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -554,19 +554,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "Hī",
-        "gloss": "alone; indeed (emphatic)",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Hai",
-        "gloss": "are (present copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kuṣmāṇḍā",
-        "gloss": "creator of the cosmic egg",
+        "gloss": "she whose smile made the cosmic egg; fourth form of Durgā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -639,47 +639,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sukh Samṛddhi Dene Vālī Kar De Kṛpā Mā̃ Khappar Vālī",
-    "english": "{2,3:Granter of }{0:happiness }{1:and prosperity, }{4,5:bestow }{6:grace, }{7:Mother }{8,9:bearing the skull-cup!}",
+    "english": "{2,3:Giver of }{0:happiness }{1:and plenty, }{4,5:show us }{6:your grace, }{7:Mother }{9:who holds }{8:the skull-bowl!}",
     "words": [
       {
         "roman": "Sukh",
-        "gloss": "happiness; peace; comfort",
+        "gloss": "happiness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Samṛddhi",
-        "gloss": "prosperity; abundance",
+        "gloss": "plenty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Dene",
-        "gloss": "giving; bestowing (inflected infinitive)",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Vālī",
-        "gloss": "one who bestows; granter of",
+        "gloss": "she who has",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kar",
-        "gloss": "do; make",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "De",
-        "gloss": "give (auxiliary: bestow)",
+        "gloss": "please give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kṛpā",
-        "gloss": "grace; compassion; mercy",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -691,13 +691,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Khappar",
-        "gloss": "skull-cup",
+        "gloss": "skull-bowl",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Vālī",
-        "gloss": "bearer of",
+        "gloss": "she who holds",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -776,47 +776,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gale Mẽ Tere Muṇḍ Kī Mālā Akhiyõ Mẽ Hai Dhak-Dhak Jvālā",
-    "english": "{1:Around }{2:your }{0:neck }{5:is a garland }{3,4:of skulls, }{7:in }{6:the eyes }{8:is }{9:a fiercely pulsing }{10:flame.}",
+    "english": "{1:Around }{2:your }{0:neck, }{5:a garland }{4:of }{3:severed heads; }{7:in }{6:your eyes }{10:a flame }{8,9:that throbs and blazes;}",
     "words": [
       {
         "roman": "Gale",
-        "gloss": "neck; throat (oblique)",
+        "gloss": "neck",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Mẽ",
-        "gloss": "in; around; upon",
+        "gloss": "around",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Tere",
-        "gloss": "your (possessive)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Muṇḍ",
-        "gloss": "severed head; skull",
+        "gloss": "severed heads",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Mālā",
-        "gloss": "garland; necklace",
+        "gloss": "garland",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Akhiyõ",
-        "gloss": "eyes (oblique plural)",
+        "gloss": "eyes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -828,19 +828,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "Hai",
-        "gloss": "is; exists (present copula)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Dhak-Dhak",
-        "gloss": "pulsing fiercely; blazing onomatopoeically",
+        "gloss": "throbbing and blazing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Jvālā",
-        "gloss": "flame; blazing fire",
+        "gloss": "flame",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -913,11 +913,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hāthõ Mẽ Hai Khaḍg Viśālā Caraṇõ Mẽ Śiv Bholā Bhālā",
-    "english": "{1:In }{0:the hands }{2:is }{4:an immense }{3:sword, }{6:beneath }{5:the feet }{8:is innocent, }{9:guileless }{7:Shiva.}",
+    "english": "{1:in }{0:your hands }{2:is }{4:a mighty }{3:sword; }{6:at }{5:your feet, }{7:Śiva, }{8:simple }{9:and innocent.}",
     "words": [
       {
         "roman": "Hāthõ",
-        "gloss": "hands (oblique plural)",
+        "gloss": "hands",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -929,49 +929,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "Hai",
-        "gloss": "is; rests (present copula)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Khaḍg",
-        "gloss": "scimitar; sword",
+        "gloss": "sword",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Viśālā",
-        "gloss": "immense; formidable; massive",
+        "gloss": "huge",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Caraṇõ",
-        "gloss": "feet (oblique plural)",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Mẽ",
-        "gloss": "under; beneath; at",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śiv",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bholā",
-        "gloss": "innocent; simple; artless",
+        "gloss": "simple-hearted",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bhālā",
-        "gloss": "guileless; unassuming",
+        "gloss": "innocent",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1044,47 +1044,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Chavi Tihārī Ajab Nirālī Kar De Kṛpā Mā̃ Khappar Vālī",
-    "english": "{1:Your }{0:form }{2:is wondrous }{3:and matchless; }{4,5:bestow }{6:grace, }{7:Mother }{8,9:bearing the skull-cup!}",
+    "english": "{1:Your }{0:beauty }{2:is strange, }{3:like no other; }{4,5:show us }{6:your grace, }{7:Mother }{9:who holds }{8:the skull-bowl!}",
     "words": [
       {
         "roman": "Chavi",
-        "gloss": "splendor; radiant form; appearance",
+        "gloss": "beauty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Tihārī",
-        "gloss": "your (Braj possessive feminine)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Ajab",
-        "gloss": "wondrous; marvelous; astonishing",
+        "gloss": "strange",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Nirālī",
-        "gloss": "unique; extraordinary; matchless",
+        "gloss": "like no other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kar",
-        "gloss": "do; make",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "De",
-        "gloss": "give (auxiliary: bestow)",
+        "gloss": "please give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kṛpā",
-        "gloss": "grace; compassion; mercy",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1096,13 +1096,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Khappar",
-        "gloss": "skull-cup",
+        "gloss": "skull-bowl",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Vālī",
-        "gloss": "bearer of",
+        "gloss": "she who holds",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1163,29 +1163,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kānan Kuṇḍal Kuñcita Keśā Bhasm Vibhūṣita Adbhut Veśā",
-    "english": "{1:Earrings }{0:in the ears, }{2:curled }{3:locks of hair, }{5:adorned }{4:with sacred ash }{6:in wondrous }{7:guise.}",
+    "english": "{1:Rings }{0:in your ears, }{2:curling }{3:hair, }{5:adorned }{4:with ash, }{6:in wondrous }{7:dress:}",
     "words": [
       {
         "roman": "Kānan",
-        "gloss": "in the ears (poetic locative/oblique)",
+        "gloss": "in the ears",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kuṇḍal",
-        "gloss": "earrings; ear-pendants",
+        "gloss": "earrings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kuñcita",
-        "gloss": "curled; coiled",
+        "gloss": "curling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Keśā",
-        "gloss": "hair; locks (poetic form)",
+        "gloss": "hair",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1197,19 +1197,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "Vibhūṣita",
-        "gloss": "adorned; smeared; ornamented",
+        "gloss": "adorned",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Adbhut",
-        "gloss": "wondrous; awe-inspiring",
+        "gloss": "wondrous",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Veśā",
-        "gloss": "guise; attire; appearance",
+        "gloss": "dress",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1270,41 +1270,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dhyātī Tujhko Dhyāẽ Niśidin Brahmā Viṣṇu Aur Maheśā",
-    "english": "{4:Brahma, }{5:Vishnu, }{6,7:and Mahesh }{0,2:meditate }{1:upon you }{3:day and night.}",
+    "english": "{0:in meditation }{3:night and day }{2:they contemplate }{1:you, }{4:Brahmā, }{5:Viṣṇu }{6:and }{7:Maheśa.}",
     "words": [
       {
         "roman": "Dhyātī",
-        "gloss": "meditating upon; contemplating",
+        "gloss": "in meditation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Tujhko",
-        "gloss": "upon you (2nd person accusative/dative)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Dhyāẽ",
-        "gloss": "meditate; contemplate (present/habitual 3rd person plural)",
+        "gloss": "meditate",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Niśidin",
-        "gloss": "night and day; ceaselessly",
+        "gloss": "night and day",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Brahmā",
-        "gloss": "creator deity of the cosmic triad",
+        "gloss": "the creator; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Viṣṇu",
-        "gloss": "all-pervading one; preserver of cosmic order; Viṣṇu",
+        "gloss": "the all-pervading one; keeper of the worlds; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1316,7 +1316,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Maheśā",
-        "gloss": "Great Lord; Śiva",
+        "gloss": "great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1395,7 +1395,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tū Hai Mamatā Dene Vālī Kar De Kṛpā Mā̃ Khappar Vālī",
-    "english": "{0:You }{1:are }{3,4:the granter of }{2:maternal love; }{5,6:bestow }{7:grace, }{8:Mother }{9,10:bearing the skull-cup!}",
+    "english": "{0:You }{1:are }{3,4:the giver of }{2:a mother’s love; }{5,6:show us }{7:your grace, }{8:Mother }{10:who holds }{9:the skull-bowl!}",
     "words": [
       {
         "roman": "Tū",
@@ -1405,43 +1405,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "Hai",
-        "gloss": "are (present copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Mamatā",
-        "gloss": "motherly love; maternal affection",
+        "gloss": "a mother’s love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Dene",
-        "gloss": "giving; bestowing (inflected infinitive)",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Vālī",
-        "gloss": "one who bestows; granter of",
+        "gloss": "she who has",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kar",
-        "gloss": "do; make",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "De",
-        "gloss": "give (auxiliary: bestow)",
+        "gloss": "please give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kṛpā",
-        "gloss": "grace; compassion; mercy",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1453,13 +1453,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Khappar",
-        "gloss": "skull-cup",
+        "gloss": "skull-bowl",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Vālī",
-        "gloss": "bearer of",
+        "gloss": "she who holds",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -65,7 +65,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ātmāra antarakoṇe tame abatara",
-    "english": "{2,3:Descend}{1: into the innermost corner}{0: of my soul,}",
+    "english": "{2,3:Come down }{1:into the inmost corner }{0:of my soul;}",
     "words": [
       {
         "roman": "Ātmāra",
@@ -87,7 +87,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "abatara",
-        "gloss": "descend",
+        "gloss": "come down",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -130,7 +130,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jyotirmaya kara deba bhaktimaya kara",
-    "english": "{1:Make it}{0: full of light,}{2: O Lord,}{4: make it}{3: full of devotion.}",
+    "english": "{0,1:fill it with light, }{2:O Lord, }{3,4:fill it with devotion.}",
     "words": [
       {
         "roman": "Jyotirmaya",
@@ -201,11 +201,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Duḥkhīra duḥkhare prāṇa āndoḷita kara",
-    "english": "{3,4:Stir}{2: my heart}{1: with the sorrow}{0: of those who suffer,}",
+    "english": "{0:Let the sorrowing }{1:with their sorrow }{3,4:stir }{2:my heart;}",
     "words": [
       {
         "roman": "Duḥkhīra",
-        "gloss": "of the suffering one",
+        "gloss": "of those who sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -217,7 +217,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prāṇa",
-        "gloss": "heart / life-breath",
+        "gloss": "heart, life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -272,7 +272,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dayāmaya kara sāī bhābamaya kara",
-    "english": "{1:Make me}{0: full of compassion,}{2: O Sai,}{4: make me}{3: full of devotional feeling.}",
+    "english": "{0,1:fill me with compassion, }{2:O Sāī, }{3,4:fill me with feeling.}",
     "words": [
       {
         "roman": "Dayāmaya",
@@ -288,13 +288,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "O revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhābamaya",
-        "gloss": "full of devotional feeling",
+        "gloss": "full of loving feeling",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -349,7 +349,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śatruku bi sebā karibāra śakti dia",
-    "english": "{5:Give me}{4: the strength}{2,3: to serve}{1: even}{0: an enemy,}",
+    "english": "{5:Give me }{4:the strength }{2,3:to serve }{1:even }{0:my enemy;}",
     "words": [
       {
         "roman": "Śatruku",
@@ -426,7 +426,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kṣamāśīḷa kara bābā premamaya kara",
-    "english": "{1:Make me}{0: forgiving,}{2: O Baba,}{4: make me}{3: full of love.}",
+    "english": "{1:make me }{0:forgiving, }{2:O Bābā, }{3,4:fill me with love.}",
     "words": [
       {
         "roman": "Kṣamāśīḷa",
@@ -442,7 +442,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "O revered Father; Sāī Bābā",
+        "gloss": "father; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -497,7 +497,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bāṇī dṛṣṭi sparśare madhuratā bhara",
-    "english": "{4:Fill }{0:speech,}{1: sight,}{2: and touch}{3: with sweetness,}",
+    "english": "{4:Pour }{3:sweetness }{0:into my words, }{1:my gaze, }{2:my touch;}",
     "words": [
       {
         "roman": "Bāṇī",
@@ -568,11 +568,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Madhumaya kara prabhu ānandamaya kara",
-    "english": "{1:Make it}{0: full of sweetness,}{2: O Lord,}{4: make it}{3: full of bliss.}",
+    "english": "{0,1:fill them with honey, }{2:O Lord, }{3,4:fill them with joy.}",
     "words": [
       {
         "roman": "Madhumaya",
-        "gloss": "full of sweetness",
+        "gloss": "full of honey",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -590,7 +590,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānandamaya",
-        "gloss": "full of bliss",
+        "gloss": "full of joy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -645,7 +645,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jagata kalyāṇa heu mṛtyu heu swārthara",
-    "english": "{2:May}{0: the world}{1: flourish,}{4: may}{5: selfishness}{3: die.}",
+    "english": "{2:Let }{0:the world }{1:be well, }{4:let }{5:selfishness }{3:die;}",
     "words": [
       {
         "roman": "Jagata",
@@ -655,7 +655,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kalyāṇa",
-        "gloss": "welfare",
+        "gloss": "well-being",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -722,11 +722,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Biśwamaya kara guru prāṇamaya kara",
-    "english": "{1:Make me}{0: world-embracing,}{2: O Guru,}{4: make me}{3: full of vitality.}",
+    "english": "{1:make me }{0:one with the whole world, }{2:O Guru, }{3,4:fill me with life.}",
     "words": [
       {
         "roman": "Biśwamaya",
-        "gloss": "universal / world-embracing",
+        "gloss": "made of the whole world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -738,13 +738,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "guru",
-        "gloss": "O spiritual teacher",
+        "gloss": "O guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇamaya",
-        "gloss": "full of vitality",
+        "gloss": "full of life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -793,11 +793,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Guruṅkara sebā heu lakṣya jībanara",
-    "english": "{2:Let}{1: service}{0: of the Guru}{2: be}{3: the goal}{4: of life,}",
+    "english": "{2:Let }{1:service }{0:of the Guru }{2:be }{3:the goal }{4:of my life;}",
     "words": [
       {
         "roman": "Guruṅkara",
-        "gloss": "of the spiritual teacher",
+        "gloss": "of the guru",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -815,7 +815,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakṣya",
-        "gloss": "the goal",
+        "gloss": "goal",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -864,11 +864,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gurumaya kara mote sebāmaya kara",
-    "english": "{1:Make}{2: me}{0: absorbed in the Guru,}{4: make}{2: me}{3: devoted to service.}",
+    "english": "{1,2:fill me }{0:with the Guru, }{3,4:fill me with service.}",
     "words": [
       {
         "roman": "Gurumaya",
-        "gloss": "absorbed in the spiritual teacher",
+        "gloss": "full of the guru",
         "concept_key": "",
         "preserve_in_english": false
       },

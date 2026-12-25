@@ -67,7 +67,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ānaṁdāce ḍohī ānaṁda taraṁga",
-    "english": "{1:In the deep pool }{0:of bliss, }{3:waves }{2:of bliss.}",
+    "english": "{1:In the deep pool}{0: of bliss,}{3: waves}{2: of bliss;}",
     "words": [
       {
         "roman": "Ānaṁdāce",
@@ -114,7 +114,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ānaṁdaci aṁga",
-    "english": "{1:Every limb is }{0:bliss itself, }",
+    "english": "{1:every limb}{0: is bliss itself.}",
     "words": [
       {
         "roman": "Ānaṁdaci",
@@ -167,7 +167,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ānaṁdāce ānaṁdāce ḍohī ānaṁda taraṁga",
-    "english": "{2:In the deep pool }{0:of bliss, }{1:of bliss, }{4:waves }{3:of bliss.}",
+    "english": "{2:In the deep pool}{0: of bliss,}{1: of bliss,}{4: waves}{3: of bliss.}",
     "words": [
       {
         "roman": "Ānaṁdāce",
@@ -232,7 +232,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ānaṁdāce ḍohī ānaṁda taraṁga",
-    "english": "{1:In the deep pool }{0:of bliss, }{3:waves }{2:of bliss; }",
+    "english": "{1:In the deep pool}{0: of bliss,}{3: waves}{2: of bliss;}",
     "words": [
       {
         "roman": "Ānaṁdāce",
@@ -297,7 +297,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāya sāṁgū jhāle kāhīciyā bāhī",
-    "english": "{0:What }{1:can I say? }{3,4:Something beyond all telling }{2:has happened.}",
+    "english": "{0:What}{1: can I say?}{2: Something has happened}{3,4: past all telling.}",
     "words": [
       {
         "roman": "Kāya",
@@ -319,13 +319,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāhīciyā",
-        "gloss": "with bāhī: something beyond description; something extraordinary",
+        "gloss": "something",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāhī",
-        "gloss": "beyond; with kāhīciyā: beyond description",
+        "gloss": "beyond telling",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -356,17 +356,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Puḍhe cālī nāhī",
-    "english": "{2:There is no }{1:going }{0:further...}",
+    "english": "{2:There is no}{1: going}{0: further…}",
     "words": [
       {
         "roman": "Puḍhe",
-        "gloss": "further; ahead",
+        "gloss": "further",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cālī",
-        "gloss": "movement; going; proceeding",
+        "gloss": "going",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -409,17 +409,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Puḍhe cālī nāhī āvaḍīne",
-    "english": "{3:So deep is this love, }{2:there is no }{1:going }{0:further.}",
+    "english": "{2:There is no}{1: going}{0: further,}{3: for sheer love.}",
     "words": [
       {
         "roman": "Puḍhe",
-        "gloss": "further; ahead",
+        "gloss": "further",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cālī",
-        "gloss": "movement; going; proceeding",
+        "gloss": "going",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -431,7 +431,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āvaḍīne",
-        "gloss": "out of intense love; by deep fondness",
+        "gloss": "out of love",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -468,7 +468,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Garbhāce āvaḍī mātecā ḍohaḷā",
-    "english": "{2:The mother’s }{3:pregnancy craving }{1:arises from the longing }{0:of her unborn child;}",
+    "english": "{2:A mother’s}{3: cravings}{1: are the longings}{0: of the child in her womb;}",
     "words": [
       {
         "roman": "Garbhāce",
@@ -490,7 +490,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍohaḷā",
-        "gloss": "the pregnancy longing; craving",
+        "gloss": "a pregnant woman’s craving",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -527,17 +527,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Yethīṁcā jivhāḷā yetheṁ biṁbe",
-    "english": "{1:the deep affection }{0:within }{3:is mirrored }{2:here.}",
+    "english": "{1:the deep fondness}{0: within}{3: is mirrored}{2: here.}",
     "words": [
       {
         "roman": "Yethīṁcā",
-        "gloss": "of this place; from within here, referring back to the child in the womb",
+        "gloss": "of that place within",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jivhāḷā",
-        "gloss": "deep affection; vital spring of love",
+        "gloss": "deep fondness",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -592,7 +592,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tukā mhaṇe taisā otalāse ṭhasā",
-    "english": "{0:Tuka }{1:says: }{2:just so, }{4:an impression }{3:is cast;}",
+    "english": "{0:Tukā}{1: says:}{2: just so}{4: the mould}{3: has been cast;}",
     "words": [
       {
         "roman": "Tukā",
@@ -620,7 +620,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṭhasā",
-        "gloss": "an imprint; a stamp; a mark",
+        "gloss": "a mould, a stamp",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -645,17 +645,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Anubhavā sarisā",
-    "english": "{1:That very }{0:experience...}",
+    "english": "{1:the very same}{0: experience…}",
     "words": [
       {
         "roman": "Anubhavā",
-        "gloss": "experience; direct realization",
+        "gloss": "experience",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarisā",
-        "gloss": "just so; the very same",
+        "gloss": "the very same",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -692,17 +692,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Anubhavā sarisā mukhā ālā",
-    "english": "{1:That very }{0:experience }{3:has come }{2:to the lips.}",
+    "english": "{1:the very same}{0: experience}{3: has come}{2: to my lips.}",
     "words": [
       {
         "roman": "Anubhavā",
-        "gloss": "experience; direct realization",
+        "gloss": "experience",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarisā",
-        "gloss": "just so; the very same",
+        "gloss": "the very same",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -751,7 +751,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ānaṁdāce ḍohī ānaṁda taraṁga",
-    "english": "{1:In the deep pool }{0:of bliss, }{3:waves }{2:of bliss.}",
+    "english": "{1:In the deep pool}{0: of bliss,}{3: waves}{2: of bliss;}",
     "words": [
       {
         "roman": "Ānaṁdāce",

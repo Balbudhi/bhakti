@@ -70,7 +70,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaikārā Śerā̃vālī dā",
-    "english": "{0:A cry of victory }{2:to }{1:the Lion-riding Mother!}",
+    "english": "{0:Raise the cry of victory }{2:for }{1:the lion-riding Mother!}",
     "words": [
       {
         "roman": "Jaikārā",
@@ -84,7 +84,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dā",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "sourceTokenIndex": 2
       }
     ],
@@ -146,7 +146,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "sourceTokenIndex": 3
       },
       {
@@ -212,11 +212,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Merī dātī dayā har ik te kardī e",
-    "english": "{0:My }{1:Giver }{6,7:shows }{2:compassion }{3,4,5:to everyone.}",
+    "english": "{0:My }{1:Giver }{6,7:has }{2:mercy }{3,4,5:on every one.}",
     "words": [
       {
         "roman": "Merī",
-        "gloss": "my; feminine agreement with Giver",
+        "gloss": "my",
         "sourceTokenIndex": 0
       },
       {
@@ -246,12 +246,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "kardī",
-        "gloss": "does; performs, feminine singular",
+        "gloss": "does",
         "sourceTokenIndex": 6
       },
       {
         "roman": "e",
-        "gloss": "is; present-tense auxiliary",
+        "gloss": "is",
         "sourceTokenIndex": 7
       }
     ],
@@ -312,11 +312,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Merī dātī dayā har ik te kardī e",
-    "english": "{0:My }{1:Giver }{6,7:shows }{2:compassion }{3,4,5:to everyone.}",
+    "english": "{0:My }{1:Giver }{6,7:has }{2:mercy }{3,4,5:on every one.}",
     "words": [
       {
         "roman": "Merī",
-        "gloss": "my; feminine agreement with Giver",
+        "gloss": "my",
         "sourceTokenIndex": 0
       },
       {
@@ -346,12 +346,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "kardī",
-        "gloss": "does; performs, feminine singular",
+        "gloss": "does",
         "sourceTokenIndex": 6
       },
       {
         "roman": "e",
-        "gloss": "is; present-tense auxiliary",
+        "gloss": "is",
         "sourceTokenIndex": 7
       }
     ],
@@ -404,12 +404,12 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Bhagtā̃",
-        "gloss": "devotees; here possessive plural",
+        "gloss": "devotees",
         "sourceTokenIndex": 0
       },
       {
         "roman": "de",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "sourceTokenIndex": 1
       },
       {
@@ -419,17 +419,17 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bhavānī",
-        "gloss": "consort of Bhava (Śiva); Mother Goddess, Pārvatī",
+        "gloss": "consort of Śiva; the Goddess",
         "sourceTokenIndex": 3
       },
       {
         "roman": "bhardī",
-        "gloss": "fills, feminine singular",
+        "gloss": "fills",
         "sourceTokenIndex": 4
       },
       {
         "roman": "e",
-        "gloss": "is; present-tense auxiliary",
+        "gloss": "is",
         "sourceTokenIndex": 5
       }
     ],
@@ -496,16 +496,16 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho merī dātī dayā har ik te kardī e",
-    "english": "{0:Oh, }{1:my }{2:Giver }{7,8:shows }{3:compassion }{4,5,6:to everyone.}",
+    "english": "{0:Oh, }{1:my }{2:Giver }{7,8:has }{3:mercy }{4,5,6:on every one.}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "oh",
         "sourceTokenIndex": 0
       },
       {
         "roman": "merī",
-        "gloss": "my; feminine agreement with Giver",
+        "gloss": "my",
         "sourceTokenIndex": 1
       },
       {
@@ -535,12 +535,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "kardī",
-        "gloss": "does; performs, feminine singular",
+        "gloss": "does",
         "sourceTokenIndex": 7
       },
       {
         "roman": "e",
-        "gloss": "is; present-tense auxiliary",
+        "gloss": "is",
         "sourceTokenIndex": 8
       }
     ],
@@ -593,12 +593,12 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Bhagtā̃",
-        "gloss": "devotees; here possessive plural",
+        "gloss": "devotees",
         "sourceTokenIndex": 0
       },
       {
         "roman": "de",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "sourceTokenIndex": 1
       },
       {
@@ -608,17 +608,17 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bhavānī",
-        "gloss": "consort of Bhava (Śiva); Mother Goddess, Pārvatī",
+        "gloss": "consort of Śiva; the Goddess",
         "sourceTokenIndex": 3
       },
       {
         "roman": "bhardī",
-        "gloss": "fills, feminine singular",
+        "gloss": "fills",
         "sourceTokenIndex": 4
       },
       {
         "roman": "e",
-        "gloss": "is; present-tense auxiliary",
+        "gloss": "is",
         "sourceTokenIndex": 5
       }
     ],
@@ -685,16 +685,16 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho merī dātī dayā har ik te kardī e",
-    "english": "{0:Oh, }{1:my }{2:Giver }{7,8:shows }{3:compassion }{4,5,6:to everyone.}",
+    "english": "{0:Oh, }{1:my }{2:Giver }{7,8:has }{3:mercy }{4,5,6:on every one.}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "oh",
         "sourceTokenIndex": 0
       },
       {
         "roman": "merī",
-        "gloss": "my; feminine agreement with Giver",
+        "gloss": "my",
         "sourceTokenIndex": 1
       },
       {
@@ -724,12 +724,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "kardī",
-        "gloss": "does; performs, feminine singular",
+        "gloss": "does",
         "sourceTokenIndex": 7
       },
       {
         "roman": "e",
-        "gloss": "is; present-tense auxiliary",
+        "gloss": "is",
         "sourceTokenIndex": 8
       }
     ],
@@ -782,12 +782,12 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Bhagtā̃",
-        "gloss": "devotees; here possessive plural",
+        "gloss": "devotees",
         "sourceTokenIndex": 0
       },
       {
         "roman": "de",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "sourceTokenIndex": 1
       },
       {
@@ -797,17 +797,17 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bhavānī",
-        "gloss": "consort of Bhava (Śiva); Mother Goddess, Pārvatī",
+        "gloss": "consort of Śiva; the Goddess",
         "sourceTokenIndex": 3
       },
       {
         "roman": "bhardī",
-        "gloss": "fills, feminine singular",
+        "gloss": "fills",
         "sourceTokenIndex": 4
       },
       {
         "roman": "e",
-        "gloss": "is; present-tense auxiliary",
+        "gloss": "is",
         "sourceTokenIndex": 5
       }
     ],
@@ -862,11 +862,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Eh aṣṭabhujā mā̃ Ambe ucciā̃ mandrā̃ vālī",
-    "english": "{0:She is }{1:the eight-armed }{2:Mother }{3:Ambā, }{6:she of }{4:the lofty }{5:temples.}",
+    "english": "{0:She is }{1:the eight-armed }{2:Mother }{3:Ambā, }{6:Lady of }{4:the high }{5:temples.}",
     "words": [
       {
         "roman": "Eh",
-        "gloss": "this one; she, referring to Mother",
+        "gloss": "she; Mother",
         "sourceTokenIndex": 0
       },
       {
@@ -886,12 +886,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "ucciā̃",
-        "gloss": "high; lofty, plural oblique",
+        "gloss": "high",
         "sourceTokenIndex": 4
       },
       {
         "roman": "mandrā̃",
-        "gloss": "temples, plural oblique",
+        "gloss": "temples",
         "sourceTokenIndex": 5
       },
       {
@@ -951,11 +951,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Eh aṣṭabhujā mā̃ Ambe ucciā̃ mandrā̃ vālī",
-    "english": "{0:She is }{1:the eight-armed }{2:Mother }{3:Ambā, }{6:she of }{4:the lofty }{5:temples.}",
+    "english": "{0:She is }{1:the eight-armed }{2:Mother }{3:Ambā, }{6:Lady of }{4:the high }{5:temples.}",
     "words": [
       {
         "roman": "Eh",
-        "gloss": "this one; she, referring to Mother",
+        "gloss": "she; Mother",
         "sourceTokenIndex": 0
       },
       {
@@ -975,12 +975,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "ucciā̃",
-        "gloss": "high; lofty, plural oblique",
+        "gloss": "high",
         "sourceTokenIndex": 4
       },
       {
         "roman": "mandrā̃",
-        "gloss": "temples, plural oblique",
+        "gloss": "temples",
         "sourceTokenIndex": 5
       },
       {
@@ -1046,11 +1046,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Eh maiyā ādi kumārī, eh ho javālā Mahākālī",
-    "english": "{0:She is }{1:Mother, }{2:the primordial }{3:Maiden; }{4:she}—{5:oh}—{6:is Flame, }{7:Mahākālī.}",
+    "english": "{0:She is }{1:Mother, }{2:the primordial }{3:Maiden; }{4:she, }{5:oh, }{6:is the Flame, }{7:Mahākālī.}",
     "words": [
       {
         "roman": "Eh",
-        "gloss": "this one; she, referring to Mother",
+        "gloss": "she; Mother",
         "sourceTokenIndex": 0
       },
       {
@@ -1070,12 +1070,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "eh",
-        "gloss": "this one; she, referring to Mother",
+        "gloss": "she; Mother",
         "sourceTokenIndex": 4
       },
       {
         "roman": "ho",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "oh",
         "sourceTokenIndex": 5
       },
       {
@@ -1146,11 +1146,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Eh maiyā ādi kumārī, eh ho javālā Mahākālī",
-    "english": "{0:She is }{1:Mother, }{2:the primordial }{3:Maiden; }{4:she}—{5:oh}—{6:is Flame, }{7:Mahākālī.}",
+    "english": "{0:She is }{1:Mother, }{2:the primordial }{3:Maiden; }{4:she, }{5:oh, }{6:is the Flame, }{7:Mahākālī.}",
     "words": [
       {
         "roman": "Eh",
-        "gloss": "this one; she, referring to Mother",
+        "gloss": "she; Mother",
         "sourceTokenIndex": 0
       },
       {
@@ -1170,12 +1170,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "eh",
-        "gloss": "this one; she, referring to Mother",
+        "gloss": "she; Mother",
         "sourceTokenIndex": 4
       },
       {
         "roman": "ho",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "oh",
         "sourceTokenIndex": 5
       },
       {
@@ -1240,11 +1240,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Eh aṣṭabhujī mā̃ Ambe ucciā̃ mandrā̃ vālī",
-    "english": "{0:She is }{1:the eight-armed }{2:Mother }{3:Ambā, }{6:she of }{4:the lofty }{5:temples.}",
+    "english": "{0:She is }{1:the eight-armed }{2:Mother }{3:Ambā, }{6:Lady of }{4:the high }{5:temples.}",
     "words": [
       {
         "roman": "Eh",
-        "gloss": "this one; she, referring to Mother",
+        "gloss": "she; Mother",
         "sourceTokenIndex": 0
       },
       {
@@ -1264,12 +1264,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "ucciā̃",
-        "gloss": "high; lofty, plural oblique",
+        "gloss": "high",
         "sourceTokenIndex": 4
       },
       {
         "roman": "mandrā̃",
-        "gloss": "temples, plural oblique",
+        "gloss": "temples",
         "sourceTokenIndex": 5
       },
       {
@@ -1329,11 +1329,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Eh aṣṭabhujī mā̃ Ambe ucciā̃ mandrā̃ vālī",
-    "english": "{0:She is }{1:the eight-armed }{2:Mother }{3:Ambā, }{6:she of }{4:the lofty }{5:temples.}",
+    "english": "{0:She is }{1:the eight-armed }{2:Mother }{3:Ambā, }{6:Lady of }{4:the high }{5:temples.}",
     "words": [
       {
         "roman": "Eh",
-        "gloss": "this one; she, referring to Mother",
+        "gloss": "she; Mother",
         "sourceTokenIndex": 0
       },
       {
@@ -1353,12 +1353,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "ucciā̃",
-        "gloss": "high; lofty, plural oblique",
+        "gloss": "high",
         "sourceTokenIndex": 4
       },
       {
         "roman": "mandrā̃",
-        "gloss": "temples, plural oblique",
+        "gloss": "temples",
         "sourceTokenIndex": 5
       },
       {
@@ -1448,7 +1448,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rūp kaī, jai ho, rūp kaī, jai ho, rūp kaī dhardī e",
-    "english": "{1:Many }{0:forms}—{2,3:victory!} {5:Many }{4:forms}—{6,7:victory!} {9:Many }{8:forms }{10,11:she assumes.}",
+    "english": "{1:Many }{0:forms, }{2,3:victory! }{5:Many }{4:forms, }{6,7:victory! }{9:Many }{8:forms }{10,11:she takes.}",
     "words": [
       {
         "roman": "Rūp",
@@ -1467,7 +1467,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho,",
-        "gloss": "may there be; optative in jai ho, victory be!",
+        "gloss": "may there be",
         "sourceTokenIndex": 3
       },
       {
@@ -1487,7 +1487,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho,",
-        "gloss": "may there be; optative in jai ho, victory be!",
+        "gloss": "may there be",
         "sourceTokenIndex": 3
       },
       {
@@ -1502,12 +1502,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhardī",
-        "gloss": "takes on; assumes, feminine singular",
+        "gloss": "takes on",
         "sourceTokenIndex": 10
       },
       {
         "roman": "e",
-        "gloss": "is; present-tense auxiliary",
+        "gloss": "is",
         "sourceTokenIndex": 11
       }
     ],
@@ -1574,16 +1574,16 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aise dī mahimā gā gā Brahmā ne ved baṇāe",
-    "english": "{3,4:Singing again and again }{2:the glory }{0,1:of such a one, }{5,6:Brahmā }{8:made }{7:the Vedas.}",
+    "english": "{3,4:Singing and singing }{0,1:her }{2:glory, }{5,6:Brahmā }{8:made }{7:the Vedas.}",
     "words": [
       {
         "roman": "Aise",
-        "gloss": "such a one; one of this kind, referring contextually to Mother",
+        "gloss": "such a one; she",
         "sourceTokenIndex": 0
       },
       {
         "roman": "dī",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "sourceTokenIndex": 1
       },
       {
@@ -1593,22 +1593,22 @@ window.SONG_LINES = {
       },
       {
         "roman": "gā",
-        "gloss": "sing; repeated gā gā means singing again and again",
+        "gloss": "sing; singing on and on",
         "sourceTokenIndex": 3
       },
       {
         "roman": "gā",
-        "gloss": "sing; repeated gā gā means singing again and again",
+        "gloss": "sing; singing on and on",
         "sourceTokenIndex": 3
       },
       {
         "roman": "Brahmā",
-        "gloss": "the creator deity Brahmā",
+        "gloss": "the Creator; Brahmā",
         "sourceTokenIndex": 5
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "sourceTokenIndex": 6
       },
       {
@@ -1685,16 +1685,16 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aise dī mahimā gā gā Brahmā ne ved baṇāe",
-    "english": "{3,4:Singing again and again }{2:the glory }{0,1:of such a one, }{5,6:Brahmā }{8:made }{7:the Vedas.}",
+    "english": "{3,4:Singing and singing }{0,1:her }{2:glory, }{5,6:Brahmā }{8:made }{7:the Vedas.}",
     "words": [
       {
         "roman": "Aise",
-        "gloss": "such a one; one of this kind, referring contextually to Mother",
+        "gloss": "such a one; she",
         "sourceTokenIndex": 0
       },
       {
         "roman": "dī",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "sourceTokenIndex": 1
       },
       {
@@ -1704,22 +1704,22 @@ window.SONG_LINES = {
       },
       {
         "roman": "gā",
-        "gloss": "sing; repeated gā gā means singing again and again",
+        "gloss": "sing; singing on and on",
         "sourceTokenIndex": 3
       },
       {
         "roman": "gā",
-        "gloss": "sing; repeated gā gā means singing again and again",
+        "gloss": "sing; singing on and on",
         "sourceTokenIndex": 3
       },
       {
         "roman": "Brahmā",
-        "gloss": "the creator deity Brahmā",
+        "gloss": "the Creator; Brahmā",
         "sourceTokenIndex": 5
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "sourceTokenIndex": 6
       },
       {
@@ -1790,7 +1790,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śiv Śaṅkar Indar Viśnū̃ sabh aise ne upjāe",
-    "english": "{0:Śiva }{1:Śaṅkara, }{2:Indra, }{3:Viṣṇu}—{5,6:such a one }{7:brought }{4:them all }{7:forth.}",
+    "english": "{0:Śiva }{1:Śaṅkara, }{2:Indra, }{3:Viṣṇu: }{5,6:she it is who }{7:brought }{4:them all }{7:forth.}",
     "words": [
       {
         "roman": "Śiv",
@@ -1809,7 +1809,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Viśnū̃",
-        "gloss": "the all-pervading one; Viṣṇu",
+        "gloss": "all-pervading one; Viṣṇu",
         "sourceTokenIndex": 3
       },
       {
@@ -1819,12 +1819,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "aise",
-        "gloss": "such a one; one of this kind, referring contextually to Mother",
+        "gloss": "such a one; she",
         "sourceTokenIndex": 5
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "sourceTokenIndex": 6
       },
       {
@@ -1896,11 +1896,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho Śiv Śaṅkar Indar Viśnū̃ sabh aise ne upjāe",
-    "english": "{0:Oh, }{1:Śiva }{2:Śaṅkara, }{3:Indra, }{4:Viṣṇu}—{6,7:such a one }{8:brought }{5:them all }{8:forth.}",
+    "english": "{0:Oh, }{1:Śiva }{2:Śaṅkara, }{3:Indra, }{4:Viṣṇu: }{6,7:she it is who }{8:brought }{5:them all }{8:forth.}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "oh",
         "sourceTokenIndex": 0
       },
       {
@@ -1920,7 +1920,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Viśnū̃",
-        "gloss": "the all-pervading one; Viṣṇu",
+        "gloss": "all-pervading one; Viṣṇu",
         "sourceTokenIndex": 4
       },
       {
@@ -1930,12 +1930,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "aise",
-        "gloss": "such a one; one of this kind, referring contextually to Mother",
+        "gloss": "such a one; she",
         "sourceTokenIndex": 6
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "sourceTokenIndex": 7
       },
       {
@@ -2013,21 +2013,21 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho aise dī mahimā gā gā Brahmā ne ved baṇāe",
-    "english": "{0:Oh, }{4,5:singing again and again }{3:the glory }{1,2:of such a one, }{6,7:Brahmā }{9:made }{8:the Vedas.}",
+    "english": "{0:Oh, }{4,5:singing and singing }{1,2:her }{3:glory, }{6,7:Brahmā }{9:made }{8:the Vedas.}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "oh",
         "sourceTokenIndex": 0
       },
       {
         "roman": "aise",
-        "gloss": "such a one; one of this kind, referring contextually to Mother",
+        "gloss": "such a one; she",
         "sourceTokenIndex": 1
       },
       {
         "roman": "dī",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "sourceTokenIndex": 2
       },
       {
@@ -2037,22 +2037,22 @@ window.SONG_LINES = {
       },
       {
         "roman": "gā",
-        "gloss": "sing; repeated gā gā means singing again and again",
+        "gloss": "sing; singing on and on",
         "sourceTokenIndex": 4
       },
       {
         "roman": "gā",
-        "gloss": "sing; repeated gā gā means singing again and again",
+        "gloss": "sing; singing on and on",
         "sourceTokenIndex": 4
       },
       {
         "roman": "Brahmā",
-        "gloss": "the creator deity Brahmā",
+        "gloss": "the Creator; Brahmā",
         "sourceTokenIndex": 6
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "sourceTokenIndex": 7
       },
       {
@@ -2147,11 +2147,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho rakṣā, jai ho, ho rakṣā, jai ho, ho rakṣā kardī e",
-    "english": "{0:Oh, }{1:protection}—{2,3:victory!} {4:Oh, }{5:protection}—{6,7:victory!} {8:Oh, }{10,11:she gives }{9:protection.}",
+    "english": "{0:Oh, }{1:protection, }{2,3:victory! }{4:Oh, }{5:protection, }{6,7:victory! }{8:Oh, }{10,11:she gives }{9:protection.}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "oh",
         "sourceTokenIndex": 0
       },
       {
@@ -2166,12 +2166,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho,",
-        "gloss": "may there be; optative in jai ho, victory be!",
+        "gloss": "may there be",
         "sourceTokenIndex": 3
       },
       {
         "roman": "ho",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "oh",
         "sourceTokenIndex": 4
       },
       {
@@ -2186,12 +2186,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho,",
-        "gloss": "may there be; optative in jai ho, victory be!",
+        "gloss": "may there be",
         "sourceTokenIndex": 3
       },
       {
         "roman": "ho",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "oh",
         "sourceTokenIndex": 4
       },
       {
@@ -2201,12 +2201,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "kardī",
-        "gloss": "does; performs, feminine singular",
+        "gloss": "does",
         "sourceTokenIndex": 10
       },
       {
         "roman": "e",
-        "gloss": "is; present-tense auxiliary",
+        "gloss": "is",
         "sourceTokenIndex": 11
       }
     ],
@@ -2267,11 +2267,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Merī dātī dayā har ik te kardī e",
-    "english": "{0:My }{1:Giver }{6,7:shows }{2:compassion }{3,4,5:to everyone.}",
+    "english": "{0:My }{1:Giver }{6,7:has }{2:mercy }{3,4,5:on every one.}",
     "words": [
       {
         "roman": "Merī",
-        "gloss": "my; feminine agreement with Giver",
+        "gloss": "my",
         "sourceTokenIndex": 0
       },
       {
@@ -2301,12 +2301,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "kardī",
-        "gloss": "does; performs, feminine singular",
+        "gloss": "does",
         "sourceTokenIndex": 6
       },
       {
         "roman": "e",
-        "gloss": "is; present-tense auxiliary",
+        "gloss": "is",
         "sourceTokenIndex": 7
       }
     ],
@@ -2373,16 +2373,16 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā merī dātī dayā har ik te kardī e",
-    "english": "{0:Ah, }{1:my }{2:Giver }{7,8:shows }{3:compassion }{4,5,6:to everyone.}",
+    "english": "{0:Ah, }{1:my }{2:Giver }{7,8:has }{3:mercy }{4,5,6:on every one.}",
     "words": [
       {
         "roman": "Ā",
-        "gloss": "Ah!; sung opening exclamation before the repeated declarative refrain",
+        "gloss": "Ah!",
         "sourceTokenIndex": 0
       },
       {
         "roman": "merī",
-        "gloss": "my; feminine agreement with Giver",
+        "gloss": "my",
         "sourceTokenIndex": 1
       },
       {
@@ -2412,12 +2412,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "kardī",
-        "gloss": "does; performs, feminine singular",
+        "gloss": "does",
         "sourceTokenIndex": 7
       },
       {
         "roman": "e",
-        "gloss": "is; present-tense auxiliary",
+        "gloss": "is",
         "sourceTokenIndex": 8
       }
     ],
@@ -2496,7 +2496,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dukhīā̃ de dukkh miṭ jā̃de jai jai mātā dī kahi ke",
-    "english": "{2:The sorrows }{0,1:of the suffering }{3,4:pass away }{9,10:on saying, }“{5:Victory, }{6:victory }{7,8:to Mother!}”",
+    "english": "{2:The sorrows }{0,1:of the suffering }{3,4:melt away }{9,10:when they say, }{5:“Victory, }{6:victory }{7,8:to Mother!”}",
     "words": [
       {
         "roman": "Dukhīā̃",
@@ -2505,7 +2505,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "sourceTokenIndex": 1
       },
       {
@@ -2515,12 +2515,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "miṭ",
-        "gloss": "be erased; cease",
+        "gloss": "be wiped away",
         "sourceTokenIndex": 3
       },
       {
         "roman": "jā̃de",
-        "gloss": "go; with miṭ, pass away completely",
+        "gloss": "go",
         "sourceTokenIndex": 4
       },
       {
@@ -2540,17 +2540,17 @@ window.SONG_LINES = {
       },
       {
         "roman": "dī",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "sourceTokenIndex": 8
       },
       {
         "roman": "kahi",
-        "gloss": "say; utter",
+        "gloss": "say",
         "sourceTokenIndex": 9
       },
       {
         "roman": "ke",
-        "gloss": "having; links the preceding action to the main clause",
+        "gloss": "having",
         "sourceTokenIndex": 10
       }
     ],
@@ -2629,7 +2629,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dukhīā̃ de dukkh miṭ jā̃de jai jai mātā dī kahi ke",
-    "english": "{2:The sorrows }{0,1:of the suffering }{3,4:pass away }{9,10:on saying, }“{5:Victory, }{6:victory }{7,8:to Mother!}”",
+    "english": "{2:The sorrows }{0,1:of the suffering }{3,4:melt away }{9,10:when they say, }{5:“Victory, }{6:victory }{7,8:to Mother!”}",
     "words": [
       {
         "roman": "Dukhīā̃",
@@ -2638,7 +2638,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "sourceTokenIndex": 1
       },
       {
@@ -2648,12 +2648,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "miṭ",
-        "gloss": "be erased; cease",
+        "gloss": "be wiped away",
         "sourceTokenIndex": 3
       },
       {
         "roman": "jā̃de",
-        "gloss": "go; with miṭ, pass away completely",
+        "gloss": "go",
         "sourceTokenIndex": 4
       },
       {
@@ -2673,17 +2673,17 @@ window.SONG_LINES = {
       },
       {
         "roman": "dī",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "sourceTokenIndex": 8
       },
       {
         "roman": "kahi",
-        "gloss": "say; utter",
+        "gloss": "say",
         "sourceTokenIndex": 9
       },
       {
         "roman": "ke",
-        "gloss": "having; links the preceding action to the main clause",
+        "gloss": "having",
         "sourceTokenIndex": 10
       }
     ],
@@ -2762,11 +2762,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho sacc jāno pauṛā̃ vālī maiyā dā hī nā̃ lai ke",
-    "english": "{0:Oh, }{2:know this }{1:as true: }{9,10:by invoking }{7:only }{8:the name }{6:of }{5:Mother, }{4:she of }{3:the steps}—",
+    "english": "{0:Oh, }{1,2:know this for the truth: }{7:just }{9,10:by saying }{8:the name }{6:of }{5:Mother, }{4:Lady of }{3:the steps,}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "oh",
         "sourceTokenIndex": 0
       },
       {
@@ -2781,7 +2781,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pauṛā̃",
-        "gloss": "steps; stairs",
+        "gloss": "the steps that climb to her shrine",
         "sourceTokenIndex": 3
       },
       {
@@ -2796,12 +2796,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "dā",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "sourceTokenIndex": 6
       },
       {
         "roman": "hī",
-        "gloss": "only; just; emphatic focus",
+        "gloss": "just; only",
         "sourceTokenIndex": 7
       },
       {
@@ -2816,7 +2816,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "having; links the preceding action to the main clause",
+        "gloss": "having",
         "sourceTokenIndex": 10
       }
     ],
@@ -2895,11 +2895,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho sacc jāno pauṛā̃ vālī maiyā dā hī nā̃ lai ke",
-    "english": "{0:Oh, }{2:know this }{1:as true: }{9,10:by invoking }{7:only }{8:the name }{6:of }{5:Mother, }{4:she of }{3:the steps}—",
+    "english": "{0:Oh, }{1,2:know this for the truth: }{7:just }{9,10:by saying }{8:the name }{6:of }{5:Mother, }{4:Lady of }{3:the steps,}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "oh",
         "sourceTokenIndex": 0
       },
       {
@@ -2914,7 +2914,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pauṛā̃",
-        "gloss": "steps; stairs",
+        "gloss": "the steps that climb to her shrine",
         "sourceTokenIndex": 3
       },
       {
@@ -2929,12 +2929,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "dā",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "sourceTokenIndex": 6
       },
       {
         "roman": "hī",
-        "gloss": "only; just; emphatic focus",
+        "gloss": "just; only",
         "sourceTokenIndex": 7
       },
       {
@@ -2949,7 +2949,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "having; links the preceding action to the main clause",
+        "gloss": "having",
         "sourceTokenIndex": 10
       }
     ],
@@ -3022,7 +3022,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sacc jāno pauṛā̃ vālī maiyā dā hī nā̃ lai ke",
-    "english": "{1:Know this }{0:as true: }{8,9:by invoking }{6:only }{7:the name }{5:of }{4:Mother, }{3:she of }{2:the steps}—",
+    "english": "{0,1:Know this for the truth: }{6:just }{8,9:by saying }{7:the name }{5:of }{4:Mother, }{3:Lady of }{2:the steps,}",
     "words": [
       {
         "roman": "Sacc",
@@ -3036,7 +3036,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pauṛā̃",
-        "gloss": "steps; stairs",
+        "gloss": "the steps that climb to her shrine",
         "sourceTokenIndex": 2
       },
       {
@@ -3051,12 +3051,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "dā",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "sourceTokenIndex": 5
       },
       {
         "roman": "hī",
-        "gloss": "only; just; emphatic focus",
+        "gloss": "just; only",
         "sourceTokenIndex": 6
       },
       {
@@ -3071,7 +3071,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "having; links the preceding action to the main clause",
+        "gloss": "having",
         "sourceTokenIndex": 9
       }
     ],
@@ -3156,7 +3156,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nā dunīā, jai ho, nā dunīā, jai ho, nā dunīā ḍardī e",
-    "english": "{1:The world }{0:has no}—{2,3:victory!} {5:The world }{4:has no}—{6,7:victory!} {9:The world }{8,11:has no }{10:fear.}",
+    "english": "{1:the world }{0:has no… }{2,3:victory! }{5:The world }{4:has no… }{6,7:victory! }{9:The world }{8,11:has no }{10:fear.}",
     "words": [
       {
         "roman": "Nā",
@@ -3175,7 +3175,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho,",
-        "gloss": "may there be; optative in jai ho, victory be!",
+        "gloss": "may there be",
         "sourceTokenIndex": 3
       },
       {
@@ -3195,7 +3195,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho,",
-        "gloss": "may there be; optative in jai ho, victory be!",
+        "gloss": "may there be",
         "sourceTokenIndex": 3
       },
       {
@@ -3210,12 +3210,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍardī",
-        "gloss": "fears; is afraid, feminine singular",
+        "gloss": "fears",
         "sourceTokenIndex": 10
       },
       {
         "roman": "e",
-        "gloss": "is; present-tense auxiliary",
+        "gloss": "is",
         "sourceTokenIndex": 11
       }
     ],
@@ -3282,11 +3282,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Eh duṣṭ saṅghāran vālī jad khaṇḍe nū̃ hatth pāve",
-    "english": "{4:When }{0:this }{2,3:slayer }{1:of the wicked }{8:lays }{7:her hand }{5,6:on the double-edged sword}—",
+    "english": "{4:When }{0:this }{2,3:slayer }{1:of the wicked }{8:lays }{7:her hand }{5,6:on the double-edged sword,}",
     "words": [
       {
         "roman": "Eh",
-        "gloss": "this one; she, referring to Mother",
+        "gloss": "she; Mother",
         "sourceTokenIndex": 0
       },
       {
@@ -3311,12 +3311,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "khaṇḍe",
-        "gloss": "the double-edged sword, oblique form",
+        "gloss": "the double-edged sword",
         "sourceTokenIndex": 5
       },
       {
         "roman": "nū̃",
-        "gloss": "to; object or recipient marker",
+        "gloss": "to",
         "sourceTokenIndex": 6
       },
       {
@@ -3393,11 +3393,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Eh duṣṭ saṅghāran vālī jad khaṇḍe nū̃ hatth pāve",
-    "english": "{4:When }{0:this }{2,3:slayer }{1:of the wicked }{8:lays }{7:her hand }{5,6:on the double-edged sword}—",
+    "english": "{4:When }{0:this }{2,3:slayer }{1:of the wicked }{8:lays }{7:her hand }{5,6:on the double-edged sword,}",
     "words": [
       {
         "roman": "Eh",
-        "gloss": "this one; she, referring to Mother",
+        "gloss": "she; Mother",
         "sourceTokenIndex": 0
       },
       {
@@ -3422,12 +3422,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "khaṇḍe",
-        "gloss": "the double-edged sword, oblique form",
+        "gloss": "the double-edged sword",
         "sourceTokenIndex": 5
       },
       {
         "roman": "nū̃",
-        "gloss": "to; object or recipient marker",
+        "gloss": "to",
         "sourceTokenIndex": 6
       },
       {
@@ -3504,11 +3504,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Eh prithvī thar-thar kambe tad parlai hī ho jāve",
-    "english": "{0:This }{1:earth }{2,3:trembles and trembles; }{4:then }{5:cosmic dissolution }{6:itself }{7,8:comes about.}",
+    "english": "{0:this }{1:earth }{2,3:shakes and trembles, }{4:and then }{5:the end of the world }{6:itself }{7,8:comes on,}",
     "words": [
       {
         "roman": "Eh",
-        "gloss": "this [modifies earth]",
+        "gloss": "this",
         "sourceTokenIndex": 0
       },
       {
@@ -3538,17 +3538,17 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "only; just; emphatic focus",
+        "gloss": "itself; indeed",
         "sourceTokenIndex": 6
       },
       {
         "roman": "ho",
-        "gloss": "become; come about",
+        "gloss": "become",
         "sourceTokenIndex": 7
       },
       {
         "roman": "jāve",
-        "gloss": "goes; completes the change expressed by ho",
+        "gloss": "goes",
         "sourceTokenIndex": 8
       }
     ],
@@ -3615,11 +3615,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Eh prithvī thar-thar kambe tad parlai hī ho jāve",
-    "english": "{0:This }{1:earth }{2,3:trembles and trembles; }{4:then }{5:cosmic dissolution }{6:itself }{7,8:comes about.}",
+    "english": "{0:this }{1:earth }{2,3:shakes and trembles, }{4:and then }{5:the end of the world }{6:itself }{7,8:comes on,}",
     "words": [
       {
         "roman": "Eh",
-        "gloss": "this [modifies earth]",
+        "gloss": "this",
         "sourceTokenIndex": 0
       },
       {
@@ -3649,17 +3649,17 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "only; just; emphatic focus",
+        "gloss": "itself; indeed",
         "sourceTokenIndex": 6
       },
       {
         "roman": "ho",
-        "gloss": "become; come about",
+        "gloss": "become",
         "sourceTokenIndex": 7
       },
       {
         "roman": "jāve",
-        "gloss": "goes; completes the change expressed by ho",
+        "gloss": "goes",
         "sourceTokenIndex": 8
       }
     ],
@@ -3744,7 +3744,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jadõ ih, jai ho, jadõ ih, jai ho, jadõ ih laṛdī e",
-    "english": "{0:When }{1:she}—{2,3:victory!} {4:When }{5:she}—{6,7:victory!} {8:When }{9:she }{10,11:fights.}",
+    "english": "{0:when }{1:she… }{2,3:victory! }{4:When }{5:she… }{6,7:victory! }{8:When }{9:she }{10,11:fights.}",
     "words": [
       {
         "roman": "Jadõ",
@@ -3753,7 +3753,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ih,",
-        "gloss": "this one; she, referring to Mother",
+        "gloss": "she; Mother",
         "sourceTokenIndex": 1
       },
       {
@@ -3763,7 +3763,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho,",
-        "gloss": "may there be; optative in jai ho, victory be!",
+        "gloss": "may there be",
         "sourceTokenIndex": 3
       },
       {
@@ -3773,7 +3773,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ih,",
-        "gloss": "this one; she, referring to Mother",
+        "gloss": "she; Mother",
         "sourceTokenIndex": 1
       },
       {
@@ -3783,7 +3783,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho,",
-        "gloss": "may there be; optative in jai ho, victory be!",
+        "gloss": "may there be",
         "sourceTokenIndex": 3
       },
       {
@@ -3793,17 +3793,17 @@ window.SONG_LINES = {
       },
       {
         "roman": "ih",
-        "gloss": "this one; she, referring to Mother",
+        "gloss": "she; Mother",
         "sourceTokenIndex": 9
       },
       {
         "roman": "laṛdī",
-        "gloss": "fights, feminine singular",
+        "gloss": "fights",
         "sourceTokenIndex": 10
       },
       {
         "roman": "e",
-        "gloss": "is; present-tense auxiliary",
+        "gloss": "is",
         "sourceTokenIndex": 11
       }
     ],
@@ -3870,11 +3870,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Eh śastar dhār ke Ambe jad śer savārī kardī",
-    "english": "{5:When }{0:Mother }{4:Ambā }{2,3:takes up }{1:weapons }{7,8:and rides }{6:the lion}—",
+    "english": "{5:When }{0,4:this Ambā }{2,3:takes up }{1:her weapons }{7,8:and rides }{6:the lion,}",
     "words": [
       {
         "roman": "Eh",
-        "gloss": "this one; she, referring to Mother",
+        "gloss": "she; Mother",
         "sourceTokenIndex": 0
       },
       {
@@ -3889,7 +3889,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "having; links the preceding action to the main clause",
+        "gloss": "having",
         "sourceTokenIndex": 3
       },
       {
@@ -3909,12 +3909,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "savārī",
-        "gloss": "riding; a mounted journey",
+        "gloss": "a ride",
         "sourceTokenIndex": 7
       },
       {
         "roman": "kardī",
-        "gloss": "does; performs, feminine singular",
+        "gloss": "does",
         "sourceTokenIndex": 8
       }
     ],
@@ -3981,11 +3981,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Eh śastar dhār ke Ambe jad śer savārī kardī",
-    "english": "{5:When }{0:Mother }{4:Ambā }{2,3:takes up }{1:weapons }{7,8:and rides }{6:the lion}—",
+    "english": "{5:When }{0,4:this Ambā }{2,3:takes up }{1:her weapons }{7,8:and rides }{6:the lion,}",
     "words": [
       {
         "roman": "Eh",
-        "gloss": "this one; she, referring to Mother",
+        "gloss": "she; Mother",
         "sourceTokenIndex": 0
       },
       {
@@ -4000,7 +4000,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "having; links the preceding action to the main clause",
+        "gloss": "having",
         "sourceTokenIndex": 3
       },
       {
@@ -4020,12 +4020,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "savārī",
-        "gloss": "riding; a mounted journey",
+        "gloss": "a ride",
         "sourceTokenIndex": 7
       },
       {
         "roman": "kardī",
-        "gloss": "does; performs, feminine singular",
+        "gloss": "does",
         "sourceTokenIndex": 8
       }
     ],
@@ -4098,11 +4098,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho tribhavan rūp jag jananī rakṣā kardī ghar ghar dī",
-    "english": "{0:Oh, }{3,4:the Mother of the world, }{2:whose form is }{1:the three worlds, }{5,6:protects }{7,8,9:every home.}",
+    "english": "{0:oh, }{3,4:the Mother of the world, }{2:whose form is }{1:the three worlds, }{5,6:guards }{7,8,9:every home.}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "oh",
         "sourceTokenIndex": 0
       },
       {
@@ -4132,22 +4132,22 @@ window.SONG_LINES = {
       },
       {
         "roman": "kardī",
-        "gloss": "does; performs, feminine singular",
+        "gloss": "does",
         "sourceTokenIndex": 6
       },
       {
         "roman": "ghar",
-        "gloss": "house; home, repeated distributively as every home",
+        "gloss": "home; every home",
         "sourceTokenIndex": 7
       },
       {
         "roman": "ghar",
-        "gloss": "house; home, repeated distributively as every home",
+        "gloss": "home; every home",
         "sourceTokenIndex": 7
       },
       {
         "roman": "dī",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "sourceTokenIndex": 9
       }
     ],
@@ -4220,11 +4220,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho tribhavan rūp jag jananī rakṣā kardī ghar ghar dī",
-    "english": "{0:Oh, }{3,4:the Mother of the world, }{2:whose form is }{1:the three worlds, }{5,6:protects }{7,8,9:every home.}",
+    "english": "{0:oh, }{3,4:the Mother of the world, }{2:whose form is }{1:the three worlds, }{5,6:guards }{7,8,9:every home.}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "oh",
         "sourceTokenIndex": 0
       },
       {
@@ -4254,22 +4254,22 @@ window.SONG_LINES = {
       },
       {
         "roman": "kardī",
-        "gloss": "does; performs, feminine singular",
+        "gloss": "does",
         "sourceTokenIndex": 6
       },
       {
         "roman": "ghar",
-        "gloss": "house; home, repeated distributively as every home",
+        "gloss": "home; every home",
         "sourceTokenIndex": 7
       },
       {
         "roman": "ghar",
-        "gloss": "house; home, repeated distributively as every home",
+        "gloss": "home; every home",
         "sourceTokenIndex": 7
       },
       {
         "roman": "dī",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "sourceTokenIndex": 9
       }
     ],
@@ -4354,11 +4354,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Caman nā, jai ho, Caman nā, jai ho, Caman nā ḍardī e",
-    "english": "{0:Caman, }{1:no}—{2,3:victory!} {4:Caman, }{5:no}—{6,7:victory!} {8:Caman, }{11:she has }{9:no }{10:fear.}",
+    "english": "{0:Caman, }{1:no… }{2,3:victory! }{4:Caman, }{5:no… }{6,7:victory! }{8:Caman, }{11:she has }{9:no }{10:fear.}",
     "words": [
       {
         "roman": "Caman",
-        "gloss": "garden; Caman, the name addressed",
+        "gloss": "garden; the poet’s name; Caman",
         "sourceTokenIndex": 0
       },
       {
@@ -4373,12 +4373,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho,",
-        "gloss": "may there be; optative in jai ho, victory be!",
+        "gloss": "may there be",
         "sourceTokenIndex": 3
       },
       {
         "roman": "Caman",
-        "gloss": "garden; Caman, the name addressed",
+        "gloss": "garden; the poet’s name; Caman",
         "sourceTokenIndex": 0
       },
       {
@@ -4393,12 +4393,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho,",
-        "gloss": "may there be; optative in jai ho, victory be!",
+        "gloss": "may there be",
         "sourceTokenIndex": 3
       },
       {
         "roman": "Caman",
-        "gloss": "garden; Caman, the name addressed",
+        "gloss": "garden; the poet’s name; Caman",
         "sourceTokenIndex": 0
       },
       {
@@ -4408,12 +4408,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍardī",
-        "gloss": "fears; is afraid, feminine singular",
+        "gloss": "fears",
         "sourceTokenIndex": 10
       },
       {
         "roman": "e",
-        "gloss": "is; present-tense auxiliary",
+        "gloss": "is",
         "sourceTokenIndex": 11
       }
     ],
@@ -4466,12 +4466,12 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Bhagtā̃",
-        "gloss": "devotees; here possessive plural",
+        "gloss": "devotees",
         "sourceTokenIndex": 0
       },
       {
         "roman": "de",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "sourceTokenIndex": 1
       },
       {
@@ -4481,17 +4481,17 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bhavānī",
-        "gloss": "consort of Bhava (Śiva); Mother Goddess, Pārvatī",
+        "gloss": "consort of Śiva; the Goddess",
         "sourceTokenIndex": 3
       },
       {
         "roman": "bhardī",
-        "gloss": "fills, feminine singular",
+        "gloss": "fills",
         "sourceTokenIndex": 4
       },
       {
         "roman": "e",
-        "gloss": "is; present-tense auxiliary",
+        "gloss": "is",
         "sourceTokenIndex": 5
       }
     ],
@@ -4550,17 +4550,17 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Ho",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "oh",
         "sourceTokenIndex": 0
       },
       {
         "roman": "bhagtā̃",
-        "gloss": "devotees; here possessive plural",
+        "gloss": "devotees",
         "sourceTokenIndex": 1
       },
       {
         "roman": "de",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "sourceTokenIndex": 2
       },
       {
@@ -4570,17 +4570,17 @@ window.SONG_LINES = {
       },
       {
         "roman": "Bhavānī",
-        "gloss": "consort of Bhava (Śiva); Mother Goddess, Pārvatī",
+        "gloss": "consort of Śiva; the Goddess",
         "sourceTokenIndex": 4
       },
       {
         "roman": "bhardī",
-        "gloss": "fills, feminine singular",
+        "gloss": "fills",
         "sourceTokenIndex": 5
       },
       {
         "roman": "e",
-        "gloss": "is; present-tense auxiliary",
+        "gloss": "is",
         "sourceTokenIndex": 6
       }
     ],
@@ -5244,7 +5244,7 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 0.0,
+    "start": 0,
     "end": 2.2
   },
   {
@@ -5449,10 +5449,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 288.85,
-    "end": 293.0
+    "end": 293
   },
   {
-    "start": 293.0,
+    "start": 293,
     "end": 297.6
   },
   {

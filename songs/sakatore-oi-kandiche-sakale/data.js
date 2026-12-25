@@ -83,41 +83,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sakātare oi kā̃diche sakale, śono śono pitā.",
-    "english": "{0:In anguish, }{3:all }{2:are weeping }{1:yonder—}{4:listen, }{5:listen, }{6:Father.}",
+    "english": "{0:In anguish }{1:out there }{3:they are all }{2:weeping; }{4:hear them, }{5:hear them, }{6:Father.}",
     "words": [
       {
         "roman": "Sakātare",
-        "gloss": "plaintively; in anguish / distress",
+        "gloss": "in anguish",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "oi",
-        "gloss": "yonder; there",
+        "gloss": "there",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā̃diche",
-        "gloss": "are weeping; is weeping",
+        "gloss": "are weeping",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakale,",
-        "gloss": "everyone; all",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śono",
-        "gloss": "listen; hear",
+        "gloss": "hear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śono",
-        "gloss": "listen; hear",
+        "gloss": "hear",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -178,11 +178,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kaho kāne kāne, śunāo prāṇe prāṇe maṅgalabāratā.",
-    "english": "{0:Whisper }{1,2:in each ear; }{3:let }{4,5:every soul hear }{6:good tidings.}",
+    "english": "{0:Speak }{1:in ear }{2:after ear, }{3:let }{4:soul }{5:after soul }{3:hear }{6:the word that all is well.}",
     "words": [
       {
         "roman": "Kaho",
-        "gloss": "speak; here speak softly into the ear, whisper",
+        "gloss": "speak",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -200,25 +200,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "śunāo",
-        "gloss": "make heard; impart; proclaim",
+        "gloss": "make heard",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇe",
-        "gloss": "in the life / soul",
+        "gloss": "in the soul",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇe",
-        "gloss": "in the life / soul",
+        "gloss": "in the soul",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maṅgalabāratā.",
-        "gloss": "good tidings; news of well-being",
+        "gloss": "good tidings",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -273,47 +273,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kṣudra āśā niẏe raẏeche bā̃ciẏe, sadāi bhābanā—",
-    "english": "{2:Nursing }{0:small }{1:hopes, }{3:they go on }{4:living, }{5:ever }{6:anxious—}",
+    "english": "{2:With }{0:their small }{1:hopes }{3:they go on }{4:living, }{5:always }{6:anxious;}",
     "words": [
       {
         "roman": "Kṣudra",
-        "gloss": "petty; small; meager",
+        "gloss": "small",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āśā",
-        "gloss": "hope; desire",
+        "gloss": "hopes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niẏe",
-        "gloss": "holding; bearing; with",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raẏeche",
-        "gloss": "remains; stays",
+        "gloss": "remain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bā̃ciẏe,",
-        "gloss": "surviving; keeping alive",
+        "gloss": "living on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadāi",
-        "gloss": "always; perpetually",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhābanā—",
-        "gloss": "anxiety; worry; apprehension",
+        "gloss": "anxiety",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -374,53 +374,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jā kichu pāẏa hārāẏe jāẏa, nā māne sāntvanā.",
-    "english": "{0,1:Whatever }{2:they gain }{3,4:is lost again; }{5,6:they accept no }{7:consolation.}",
+    "english": "{0,1:whatever }{2:they get }{3,4:is lost, }{5,6:and nothing }{7:consoles them.}",
     "words": [
       {
         "roman": "Jā",
-        "gloss": "whatever; that which",
+        "gloss": "whatever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kichu",
-        "gloss": "anything; some",
+        "gloss": "anything",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāẏa",
-        "gloss": "gets; obtains; acquires",
+        "gloss": "gets",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hārāẏe",
-        "gloss": "losing; lost",
+        "gloss": "being lost",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāẏa,",
-        "gloss": "goes; becomes (lost)",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "not; does not",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māne",
-        "gloss": "heeds; accepts; acknowledges",
+        "gloss": "accepts",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāntvanā.",
-        "gloss": "consolation; comfort",
+        "gloss": "consolation",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -469,11 +469,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sukha-āśe diśe diśe dhāẏa tāra pāche,",
-    "english": "{0:In hope of happiness, }{3:they rush }{1,2:in every direction }{4,5:after it,}",
+    "english": "{0:Hoping for joy, }{1:this way }{2:and that way }{3:they run }{4,5:after it,}",
     "words": [
       {
         "roman": "Sukha-āśe",
-        "gloss": "in hope of happiness",
+        "gloss": "in hope of joy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -491,19 +491,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhāẏa",
-        "gloss": "rushes; runs",
+        "gloss": "runs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāra",
-        "gloss": "its; their",
+        "gloss": "its",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāche,",
-        "gloss": "after; behind",
+        "gloss": "after",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -546,7 +546,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Marīcikā dharite cāẏa e maruprāntare.",
-    "english": "{1,2:seeking to grasp }{0:a mirage }{3:in this }{4:desert expanse.}",
+    "english": "{2:trying }{1:to catch }{0:a mirage }{3:in this }{4:open desert.}",
     "words": [
       {
         "roman": "Marīcikā",
@@ -556,13 +556,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharite",
-        "gloss": "to catch; to grasp; to seize",
+        "gloss": "to catch",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cāẏa",
-        "gloss": "wants; seeks; tries",
+        "gloss": "wants",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -574,7 +574,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maruprāntare.",
-        "gloss": "in the desert expanse; in this desert wasteland",
+        "gloss": "in the desert expanse",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -629,47 +629,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Phurāẏe belā, phurāẏe khelā, sandhyā haẏe āse—",
-    "english": "{0,1:The day is spent, }{2,3:the play is ended, }{4:evening }{5,6:draws near—}",
+    "english": "{1:The day }{0:runs out, }{3:the play }{2:runs out, }{4:evening }{5,6:comes on;}",
     "words": [
       {
         "roman": "Phurāẏe",
-        "gloss": "ending; running out; being spent",
+        "gloss": "running out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "belā,",
-        "gloss": "day; daytime; hours",
+        "gloss": "day",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phurāẏe",
-        "gloss": "ending; concluding; being exhausted",
+        "gloss": "running out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khelā,",
-        "gloss": "play; game; sport",
+        "gloss": "play",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sandhyā",
-        "gloss": "evening; dusk; twilight",
+        "gloss": "evening",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haẏe",
-        "gloss": "becoming; having become",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āse—",
-        "gloss": "comes on; approaches",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -718,41 +718,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kā̃de takhana ākula mana, kā̃pe tarāse.",
-    "english": "{1:Then }{2:the distraught }{3:heart }{0:weeps, }{4:trembling }{5:in terror.}",
+    "english": "{1:then }{2:the frantic }{3:heart }{0:weeps }{4:and shakes }{5:with fear.}",
     "words": [
       {
         "roman": "Kā̃de",
-        "gloss": "weeps; cries",
+        "gloss": "weeps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "takhana",
-        "gloss": "then; at that moment",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ākula",
-        "gloss": "distraught; distressed; anxious",
+        "gloss": "frantic",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana,",
-        "gloss": "mind; heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā̃pe",
-        "gloss": "trembles; quakes",
+        "gloss": "trembles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tarāse.",
-        "gloss": "in fear; with terror",
+        "gloss": "in fear",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -807,7 +807,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kī habe gati, biśvapati, śānti kothā āche?",
-    "english": "{0:What }{1:will become }{2:of us, }{3:Lord of the universe—}{5:where }{6:is }{4:peace?}",
+    "english": "{0:What }{1:will become }{2:of us, }{3:Lord of the universe? }{5:Where }{6:is there }{4:peace?}",
     "words": [
       {
         "roman": "Kī",
@@ -817,25 +817,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "habe",
-        "gloss": "will be; shall become",
+        "gloss": "will be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gati,",
-        "gloss": "fate; destination; what becomes of someone",
+        "gloss": "what one comes to in the end",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "biśvapati,",
-        "gloss": "guardian-ruler of the universe",
+        "gloss": "lord of the universe",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śānti",
-        "gloss": "peace; rest",
+        "gloss": "peace",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -847,7 +847,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āche?",
-        "gloss": "is; exists",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -902,29 +902,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tomāre dāo, āśā purāo, tumi eso kāche.",
-    "english": "{1:Give }{0:Yourself; }{3:fulfill }{2:our hope; }{4:You—}{5:come }{6:near.}",
+    "english": "{1:Give us }{0:Yourself, }{3:fulfil }{2:our hope; }{5:come, }{4:You, }{5:come }{6:near.}",
     "words": [
       {
         "roman": "Tomāre",
-        "gloss": "Yourself; You",
+        "gloss": "Yourself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāo,",
-        "gloss": "give; bestow",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āśā",
-        "gloss": "hope; yearning; deep longing",
+        "gloss": "hope",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "purāo,",
-        "gloss": "fulfill; satisfy",
+        "gloss": "fulfil",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -942,7 +942,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāche.",
-        "gloss": "near; close",
+        "gloss": "near",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -68,35 +68,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tāraṅga tāraṅga tāraṅga tāraṅga taṅga,",
-    "english": "{0:Tarang }{1:tarang }{2:tarang }{3:tarang }{4:tang, }",
+    "english": "{0:Tāraṅga, }{1:tāraṅga, }{2:tāraṅga, }{3:tāraṅga, }{4:taṅga,}",
     "words": [
       {
         "roman": "tāraṅga",
-        "gloss": "rhythmic percussion syllable",
+        "gloss": "drum syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāraṅga",
-        "gloss": "rhythmic percussion syllable",
+        "gloss": "drum syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāraṅga",
-        "gloss": "rhythmic percussion syllable",
+        "gloss": "drum syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāraṅga",
-        "gloss": "rhythmic percussion syllable",
+        "gloss": "drum syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taṅga,",
-        "gloss": "rhythmic percussion strike",
+        "gloss": "drum syllable",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -235,11 +235,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ kī pālakī cale, sāīṁ kī pālakī cale, śirḍī kī galiyoṁ meṁ, śirḍī kī galiyoṁ meṁ bājā baje tālī baje re",
-    "english": "{0,1:Sai's }{2:palanquin }{3:moves, }{4,5:Sai's }{6:palanquin }{7:moves, }{11:in }{10:the streets }{8,9:of Shirdi, }{15:in }{14:the streets }{12,13:of Shirdi }{16,17:instruments play, }{18,19:hands clap, }{20:O!}",
+    "english": "{0,1:Sāī’s }{2:palanquin }{3:is on its way, }{4,5:Sāī’s }{6:palanquin }{7:is on its way, }{11:through }{10:the lanes }{8,9:of Śirḍī, }{15:through }{14:the lanes }{12,13:of Śirḍī }{16,17:the band is playing, }{18,19:the hands are clapping, }{20:oh!}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one carried in the palanquin; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -257,13 +257,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "cale,",
-        "gloss": "moves; proceeds",
+        "gloss": "moves along",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one carried in the palanquin; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -281,13 +281,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "cale,",
-        "gloss": "moves; proceeds",
+        "gloss": "moves along",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śirḍī",
-        "gloss": "town associated with Sāī Bābā",
+        "gloss": "Śirḍī, Sāī Bābā’s town",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -299,7 +299,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "galiyoṁ",
-        "gloss": "lanes; streets",
+        "gloss": "lanes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -311,7 +311,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śirḍī",
-        "gloss": "town associated with Sāī Bābā",
+        "gloss": "Śirḍī, Sāī Bābā’s town",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -323,7 +323,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "galiyoṁ",
-        "gloss": "lanes; streets",
+        "gloss": "lanes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -335,31 +335,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "bājā",
-        "gloss": "musical instrument; band",
+        "gloss": "musical instruments",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baje",
-        "gloss": "plays; sounds",
+        "gloss": "play",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tālī",
-        "gloss": "clapping of hands",
+        "gloss": "clapping",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baje",
-        "gloss": "resounds; claps",
+        "gloss": "sounds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -498,11 +498,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ kī pālakī cale, sāīṁ kī pālakī cale, śirḍī kī galiyoṁ meṁ, śirḍī kī galiyoṁ meṁ bājā baje tālī baje re",
-    "english": "{0,1:Sai's }{2:palanquin }{3:moves, }{4,5:Sai's }{6:palanquin }{7:moves, }{11:in }{10:the streets }{8,9:of Shirdi, }{15:in }{14:the streets }{12,13:of Shirdi }{16,17:instruments play, }{18,19:hands clap, }{20:O!}",
+    "english": "{0,1:Sāī’s }{2:palanquin }{3:is on its way, }{4,5:Sāī’s }{6:palanquin }{7:is on its way, }{11:through }{10:the lanes }{8,9:of Śirḍī, }{15:through }{14:the lanes }{12,13:of Śirḍī }{16,17:the band is playing, }{18,19:the hands are clapping, }{20:oh!}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one carried in the palanquin; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -520,13 +520,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "cale,",
-        "gloss": "moves; proceeds",
+        "gloss": "moves along",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one carried in the palanquin; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -544,13 +544,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "cale,",
-        "gloss": "moves; proceeds",
+        "gloss": "moves along",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śirḍī",
-        "gloss": "town associated with Sāī Bābā",
+        "gloss": "Śirḍī, Sāī Bābā’s town",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -562,7 +562,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "galiyoṁ",
-        "gloss": "lanes; streets",
+        "gloss": "lanes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -574,7 +574,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śirḍī",
-        "gloss": "town associated with Sāī Bābā",
+        "gloss": "Śirḍī, Sāī Bābā’s town",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -586,7 +586,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "galiyoṁ",
-        "gloss": "lanes; streets",
+        "gloss": "lanes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -598,31 +598,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "bājā",
-        "gloss": "musical instrument; band",
+        "gloss": "musical instruments",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baje",
-        "gloss": "plays; sounds",
+        "gloss": "play",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tālī",
-        "gloss": "clapping of hands",
+        "gloss": "clapping",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baje",
-        "gloss": "resounds; claps",
+        "gloss": "sounds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -647,17 +647,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ā ā",
-    "english": "{0:Aa }{1:aa }",
+    "english": "{0:Ā… }{1:ā…}",
     "words": [
       {
         "roman": "ā",
-        "gloss": "vocalized syllable; alaap vocable",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "vocalized syllable; alaap vocable",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -748,11 +748,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rośanī hai lāla-pīlī, rośanī hai lāla-pīlī, jhūmatā hai bājevālā, phūlamālā koī ḍāle re",
-    "english": "{0:The light }{1:is }{2:red and yellow, }{3:the light }{4:is }{5:red and yellow, }{8:the musician }{6,7:sways, }{10:someone }{11:drapes }{9:flower garlands, }{12:O!}",
+    "english": "{0:The lights }{1:are }{2:red and yellow, }{3:the lights }{4:are }{5:red and yellow, }{8:the bandsman }{6,7:sways, }{10:someone }{11:throws }{9:garlands of flowers, }{12:oh!}",
     "words": [
       {
         "roman": "rośanī",
-        "gloss": "illumination; light",
+        "gloss": "light",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -764,13 +764,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāla-pīlī,",
-        "gloss": "red-and-yellow; multicolored",
+        "gloss": "red and yellow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rośanī",
-        "gloss": "illumination; light",
+        "gloss": "light",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -782,13 +782,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāla-pīlī,",
-        "gloss": "red-and-yellow; multicolored",
+        "gloss": "red and yellow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jhūmatā",
-        "gloss": "swaying in rhythm; dancing",
+        "gloss": "swaying",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -800,7 +800,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bājevālā,",
-        "gloss": "musician; instrument player",
+        "gloss": "man who plays in the band",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -812,19 +812,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "koī",
-        "gloss": "someone; some devotee",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍāle",
-        "gloss": "casts; places; offers",
+        "gloss": "puts on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -939,11 +939,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rośanī hai lāla-pīlī, rośanī hai lāla-pīlī, jhūmatā hai bājevālā, phūlamālā koī ḍāle re, phūlamālā koī ḍāle re",
-    "english": "{0:The light }{1:is }{2:red and yellow, }{3:the light }{4:is }{5:red and yellow, }{8:the musician }{6,7:sways, }{10:someone }{11:drapes }{9:flower garlands, }{12:O, }{14:someone }{15:drapes }{13:flower garlands, }{16:O!}",
+    "english": "{0:The lights }{1:are }{2:red and yellow, }{3:the lights }{4:are }{5:red and yellow, }{8:the bandsman }{6,7:sways, }{10:someone }{11:throws }{9:garlands of flowers, }{12:oh, }{14:someone }{15:throws }{13:garlands of flowers, }{16:oh!}",
     "words": [
       {
         "roman": "rośanī",
-        "gloss": "illumination; light",
+        "gloss": "light",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -955,13 +955,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāla-pīlī,",
-        "gloss": "red-and-yellow; multicolored",
+        "gloss": "red and yellow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rośanī",
-        "gloss": "illumination; light",
+        "gloss": "light",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -973,13 +973,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāla-pīlī,",
-        "gloss": "red-and-yellow; multicolored",
+        "gloss": "red and yellow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jhūmatā",
-        "gloss": "swaying in rhythm; dancing",
+        "gloss": "swaying",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -991,7 +991,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bājevālā,",
-        "gloss": "musician; instrument player",
+        "gloss": "man who plays in the band",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1003,19 +1003,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "koī",
-        "gloss": "someone; some devotee",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍāle",
-        "gloss": "casts; places; offers",
+        "gloss": "puts on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re,",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1027,19 +1027,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "koī",
-        "gloss": "someone; some devotee",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍāle",
-        "gloss": "casts; places; offers",
+        "gloss": "puts on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1154,11 +1154,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktoṁ kā lage melā, bhaktoṁ kā lage melā, sāīṁ sātha calane kā, śiva kī bārāta calī re",
-    "english": "{0,1,3:A fair of devotees }{2:gathers, }{4,5,7:a fair of devotees }{6:gathers, }{10,11:to walk }{8,9:with Sai—}{12,13,14:Shiva's wedding procession }{15:has set out, }{16:O!}",
+    "english": "{0,1:The devotees }{2:make }{3:a fair of it, }{4,5:the devotees }{6:make }{7:a fair of it, }{10,11:walking }{9:along with }{8:Sāī: }{12,13:Śiva’s }{14:wedding procession }{15:is off, }{16:oh!}",
     "words": [
       {
         "roman": "bhaktoṁ",
-        "gloss": "of devotees",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1170,19 +1170,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "lage",
-        "gloss": "gathers; is held; forms",
+        "gloss": "gathers",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "melā,",
-        "gloss": "fair; festive gathering",
+        "gloss": "fair",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaktoṁ",
-        "gloss": "of devotees",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1194,43 +1194,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "lage",
-        "gloss": "gathers; is held; forms",
+        "gloss": "gathers",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "melā,",
-        "gloss": "fair; festive gathering",
+        "gloss": "fair",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one carried in the palanquin; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sātha",
-        "gloss": "with; alongside",
+        "gloss": "along with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "calane",
-        "gloss": "walking; going",
+        "gloss": "walking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā,",
-        "gloss": "for; of",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiva",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "auspicious one; the bridegroom of the image; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1242,19 +1242,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bārāta",
-        "gloss": "wedding procession",
+        "gloss": "bridegroom’s procession",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "calī",
-        "gloss": "set out; departed; marched",
+        "gloss": "set off",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1369,11 +1369,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ kī pālakī cale, sāīṁ kī pālakī cale, śirḍī kī galiyoṁ meṁ bājā baje tālī baje re",
-    "english": "{0,1:Sai's }{2:palanquin }{3:moves, }{4,5:Sai's }{6:palanquin }{7:moves, }{11:in }{10:the streets }{8,9:of Shirdi }{12,13:instruments play, }{14,15:hands clap, }{16:O!}",
+    "english": "{0,1:Sāī’s }{2:palanquin }{3:is on its way, }{4,5:Sāī’s }{6:palanquin }{7:is on its way, }{11:through }{10:the lanes }{8,9:of Śirḍī }{12,13:the band is playing, }{14,15:the hands are clapping, }{16:oh!}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one carried in the palanquin; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1391,13 +1391,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "cale,",
-        "gloss": "moves; proceeds",
+        "gloss": "moves along",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one carried in the palanquin; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1415,13 +1415,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "cale,",
-        "gloss": "moves; proceeds",
+        "gloss": "moves along",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śirḍī",
-        "gloss": "town associated with Sāī Bābā",
+        "gloss": "Śirḍī, Sāī Bābā’s town",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1433,7 +1433,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "galiyoṁ",
-        "gloss": "lanes; streets",
+        "gloss": "lanes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1445,31 +1445,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "bājā",
-        "gloss": "musical instrument; band",
+        "gloss": "musical instruments",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baje",
-        "gloss": "plays; sounds",
+        "gloss": "play",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tālī",
-        "gloss": "clapping of hands",
+        "gloss": "clapping",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baje",
-        "gloss": "resounds; claps",
+        "gloss": "sounds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1578,53 +1578,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koī utāre āratī, koī utāre āratī, śrī guru ke caraṇoṁ meṁ koī haṁse koī roe re",
-    "english": "{0:Someone }{1:performs }{2:the offering of light, }{3:someone }{4:performs }{5:the offering of light, }{10:at }{6:the holy }{7,8:Guru's }{9:feet }{11:someone }{12:laughs, }{13:someone }{14:weeps, }{15:O!}",
+    "english": "{0:Someone }{1:circles }{2:the lamps, }{3:someone }{4:circles }{5:the lamps, }{10:at }{6:the holy }{7,8:Guru’s }{9:feet }{11:someone }{12:laughs, }{13:someone }{14:weeps, }{15:oh!}",
     "words": [
       {
         "roman": "koī",
-        "gloss": "someone; a devotee",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "utāre",
-        "gloss": "waves; performs",
+        "gloss": "waves before him",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āratī,",
-        "gloss": "the ritual offering of light",
+        "gloss": "worship with lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "someone; a devotee",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "utāre",
-        "gloss": "waves; performs",
+        "gloss": "waves before him",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āratī,",
-        "gloss": "the ritual offering of light",
+        "gloss": "worship with lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "venerable; holy",
+        "gloss": "holy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guru",
-        "gloss": "spiritual teacher; master",
+        "gloss": "teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1636,43 +1636,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "caraṇoṁ",
-        "gloss": "holy feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "at; in",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "someone; one devotee",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haṁse",
-        "gloss": "laughs in joy",
+        "gloss": "laughs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "someone; another devotee",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "roe",
-        "gloss": "weeps in devotion",
+        "gloss": "weeps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1811,53 +1811,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koī utāre āratī, koī utāre āratī, śrī guru ke caraṇoṁ meṁ koī haṁse koī roe re, koī haṁse koī roe re",
-    "english": "{0:Someone }{1:performs }{2:the offering of light, }{3:someone }{4:performs }{5:the offering of light, }{10:at }{6:the holy }{7,8:Guru's }{9:feet }{11:someone }{12:laughs, }{13:someone }{14:weeps, }{15:O, }{16:someone }{17:laughs, }{18:someone }{19:weeps, }{20:O!}",
+    "english": "{0:Someone }{1:circles }{2:the lamps, }{3:someone }{4:circles }{5:the lamps, }{10:at }{6:the holy }{7,8:Guru’s }{9:feet }{11:someone }{12:laughs, }{13:someone }{14:weeps, }{15:oh, }{16:someone }{17:laughs, }{18:someone }{19:weeps, }{20:oh!}",
     "words": [
       {
         "roman": "koī",
-        "gloss": "someone; a devotee",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "utāre",
-        "gloss": "waves; performs",
+        "gloss": "waves before him",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āratī,",
-        "gloss": "the ritual offering of light",
+        "gloss": "worship with lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "someone; a devotee",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "utāre",
-        "gloss": "waves; performs",
+        "gloss": "waves before him",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āratī,",
-        "gloss": "the ritual offering of light",
+        "gloss": "worship with lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "venerable; holy",
+        "gloss": "holy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guru",
-        "gloss": "spiritual teacher; master",
+        "gloss": "teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1869,73 +1869,73 @@ window.SONG_LINES = {
       },
       {
         "roman": "caraṇoṁ",
-        "gloss": "holy feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "at; in",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "someone; one devotee",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haṁse",
-        "gloss": "laughs in joy",
+        "gloss": "laughs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "someone; another devotee",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "roe",
-        "gloss": "weeps in devotion",
+        "gloss": "weeps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re,",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "someone; one devotee",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haṁse",
-        "gloss": "laughs in joy",
+        "gloss": "laughs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "someone; another devotee",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "roe",
-        "gloss": "weeps in devotion",
+        "gloss": "weeps",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2050,53 +2050,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koī caraṇoṁ ko dhoe, koī caraṇoṁ ko dhoe, koī cūme koī chue, sāīṁ nāce jaga nāce re",
-    "english": "{0:Someone }{3:washes }{1,2:the holy feet, }{4:someone }{7:washes }{5,6:the holy feet, }{8:someone }{9:kisses, }{10:someone }{11:touches, }{12:Sai }{13:dances, }{14:the world }{15:dances, }{16:O!}",
+    "english": "{0:Someone }{3:washes }{1,2:his feet, }{4:someone }{7:washes }{5,6:his feet, }{8:someone }{9:kisses, }{10:someone }{11:touches; }{12:Sāī }{13:dances, }{14:the world }{15:dances, }{16:oh!}",
     "words": [
       {
         "roman": "koī",
-        "gloss": "someone; a devotee",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇoṁ",
-        "gloss": "holy feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to; (accusative marker)",
+        "gloss": "object marker",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhoe,",
-        "gloss": "washes; bathes",
+        "gloss": "washes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "someone; a devotee",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇoṁ",
-        "gloss": "holy feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to; (accusative marker)",
+        "gloss": "object marker",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhoe,",
-        "gloss": "washes; bathes",
+        "gloss": "washes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2108,7 +2108,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cūme",
-        "gloss": "kisses reverently",
+        "gloss": "kisses",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2120,13 +2120,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "chue,",
-        "gloss": "touches in reverence",
+        "gloss": "touches",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one who dances with the crowd; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2138,7 +2138,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaga",
-        "gloss": "the world; all people",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2150,7 +2150,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2175,17 +2175,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ā ā",
-    "english": "{0:Aa }{1:aa }",
+    "english": "{0:Ā… }{1:ā…}",
     "words": [
       {
         "roman": "ā",
-        "gloss": "vocalized syllable; alaap vocable",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "vocalized syllable; alaap vocable",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2294,65 +2294,65 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jogī lie darśana, jogī lie darśana, sādhu cale ho magana, ye to guru sāīṁ līlā re",
-    "english": "{0:Yogis }{1:receive }{2:the sacred sight, }{3:yogis }{4:receive }{5:the sacred sight, }{6:holy ascetics }{7:walk }{8,9:absorbed, }{10:this }{11:is truly }{12,13:Guru Sāī’s }{14:divine play, }{15:O!}",
+    "english": "{0:The yogis }{1:have had }{2:their darśan, }{3:the yogis }{4:have had }{5:their darśan, }{6:the sādhus }{7:walk along }{8:lost }{9:in joy; }{10,11:this is }{12,13:Guru Sāī’s }{14:play, }{15:oh!}",
     "words": [
       {
         "roman": "jogī",
-        "gloss": "yogis; ascetics",
+        "gloss": "yogis",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lie",
-        "gloss": "take; have taken",
+        "gloss": "took",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darśana,",
-        "gloss": "sacred sight of the deity",
+        "gloss": "the sight of a holy being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jogī",
-        "gloss": "yogis; ascetics",
+        "gloss": "yogis",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lie",
-        "gloss": "take; have taken",
+        "gloss": "took",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darśana,",
-        "gloss": "sacred sight of the deity",
+        "gloss": "the sight of a holy being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sādhu",
-        "gloss": "holy ascetics",
+        "gloss": "holy men",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cale",
-        "gloss": "walk; march",
+        "gloss": "walk",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "becoming; being",
+        "gloss": "being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "magana,",
-        "gloss": "absorbed; enraptured",
+        "gloss": "absorbed in joy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2364,31 +2364,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed; truly",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guru",
-        "gloss": "spiritual teacher; master",
+        "gloss": "teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one whose play this is; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "līlā",
-        "gloss": "divine play; wondrous sport",
+        "gloss": "divine play",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2533,65 +2533,65 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jogī lie darśana, jogī lie darśana, sādhu cale ho magana, ye to guru sāīṁ līlā re, ye to guru sāīṁ līlā re",
-    "english": "{0:Yogis }{1:receive }{2:the sacred sight, }{3:yogis }{4:receive }{5:the sacred sight, }{6:holy ascetics }{7:walk }{8,9:absorbed, }{10:this }{11:is truly }{12,13:Guru Sāī’s }{14:divine play, }{15:O, }{16:this }{17:is truly }{18,19:Guru Sāī’s }{20:divine play, }{21:O!}",
+    "english": "{0:The yogis }{1:have had }{2:their darśan, }{3:the yogis }{4:have had }{5:their darśan, }{6:the sādhus }{7:walk along }{8:lost }{9:in joy; }{10,11:this is }{12,13:Guru Sāī’s }{14:play, }{15:oh, }{16,17:this is }{18,19:Guru Sāī’s }{20:play, }{21:oh!}",
     "words": [
       {
         "roman": "jogī",
-        "gloss": "yogis; ascetics",
+        "gloss": "yogis",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lie",
-        "gloss": "take; have taken",
+        "gloss": "took",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darśana,",
-        "gloss": "sacred sight of the deity",
+        "gloss": "the sight of a holy being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jogī",
-        "gloss": "yogis; ascetics",
+        "gloss": "yogis",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lie",
-        "gloss": "take; have taken",
+        "gloss": "took",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darśana,",
-        "gloss": "sacred sight of the deity",
+        "gloss": "the sight of a holy being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sādhu",
-        "gloss": "holy ascetics",
+        "gloss": "holy men",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cale",
-        "gloss": "walk; march",
+        "gloss": "walk",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "becoming; being",
+        "gloss": "being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "magana,",
-        "gloss": "absorbed; enraptured",
+        "gloss": "absorbed in joy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2603,31 +2603,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed; truly",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guru",
-        "gloss": "spiritual teacher; master",
+        "gloss": "teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one whose play this is; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "līlā",
-        "gloss": "divine play; wondrous sport",
+        "gloss": "divine play",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re,",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2639,31 +2639,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed; truly",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guru",
-        "gloss": "spiritual teacher; master",
+        "gloss": "teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one whose play this is; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "līlā",
-        "gloss": "divine play; wondrous sport",
+        "gloss": "divine play",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2760,89 +2760,89 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ cale āge-āge, sāīṁ cale āge-āge, loga cale pīche-pīche, jaga cale sāīṁ saṅga re",
-    "english": "{0:Sai }{1:walks }{2:ahead, }{3:Sai }{4:walks }{5:ahead, }{6:the people }{7:walk }{8:behind, }{9:the world }{10:walks }{11,12:with Sai, }{13:O!}",
+    "english": "{0:Sāī }{1:walks }{2:on ahead, }{3:Sāī }{4:walks }{5:on ahead, }{6:the people }{7:walk }{8:along behind, }{9:the world }{10:walks }{12:with }{11:Sāī, }{13:oh!}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one who leads; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cale",
-        "gloss": "walks; leads",
+        "gloss": "walks",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āge-āge,",
-        "gloss": "in front; ahead at the forefront",
+        "gloss": "ahead",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one who leads; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cale",
-        "gloss": "walks; leads",
+        "gloss": "walks",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āge-āge,",
-        "gloss": "in front; ahead at the forefront",
+        "gloss": "ahead",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "loga",
-        "gloss": "people; devotees",
+        "gloss": "people",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cale",
-        "gloss": "walk; follow",
+        "gloss": "walk",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pīche-pīche,",
-        "gloss": "behind; following directly in the rear",
+        "gloss": "behind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaga",
-        "gloss": "the world; entire creation",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cale",
-        "gloss": "walks; moves",
+        "gloss": "walks",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one who leads; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṅga",
-        "gloss": "with; in company of",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3035,11 +3035,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ kī pālakī cale, sāīṁ kī pālakī cale, śirḍī kī galiyoṁ meṁ bājā baje tālī baje re, bājā baje tālī baje re, bājā baje tālī baje re, jaya ho sāīṁ",
-    "english": "{0,1:Sai's }{2:palanquin }{3:moves, }{4,5:Sai's }{6:palanquin }{7:moves, }{11:in }{10:the streets }{8,9:of Shirdi }{12,13:instruments play, }{14,15:hands clap, }{16:O, }{17,18:instruments play, }{19,20:hands clap, }{21:O, }{22,23:instruments play, }{24,25:hands clap, }{26:O, }{27:victory }{28:to }{29:Sai!}",
+    "english": "{0,1:Sāī’s }{2:palanquin }{3:is on its way, }{4,5:Sāī’s }{6:palanquin }{7:is on its way, }{11:through }{10:the lanes }{8,9:of Śirḍī }{12,13:the band is playing, }{14,15:the hands are clapping, }{16:oh, }{17,18:the band is playing, }{19,20:the hands are clapping, }{21:oh, }{22,23:the band is playing, }{24,25:the hands are clapping, }{26:oh, }{27,28:victory to }{29:Sāī!}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one carried in the palanquin; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3057,13 +3057,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "cale,",
-        "gloss": "moves; proceeds",
+        "gloss": "moves along",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one carried in the palanquin; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3081,13 +3081,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "cale,",
-        "gloss": "moves; proceeds",
+        "gloss": "moves along",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śirḍī",
-        "gloss": "town associated with Sāī Bābā",
+        "gloss": "Śirḍī, Sāī Bābā’s town",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3099,7 +3099,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "galiyoṁ",
-        "gloss": "lanes; streets",
+        "gloss": "lanes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3111,103 +3111,103 @@ window.SONG_LINES = {
       },
       {
         "roman": "bājā",
-        "gloss": "musical instrument; band",
+        "gloss": "musical instruments",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baje",
-        "gloss": "plays; sounds",
+        "gloss": "play",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tālī",
-        "gloss": "clapping of hands",
+        "gloss": "clapping",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baje",
-        "gloss": "resounds; claps",
+        "gloss": "sounds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re,",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bājā",
-        "gloss": "musical instrument; band",
+        "gloss": "musical instruments",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baje",
-        "gloss": "plays; sounds",
+        "gloss": "play",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tālī",
-        "gloss": "clapping of hands",
+        "gloss": "clapping",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baje",
-        "gloss": "resounds; claps",
+        "gloss": "sounds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re,",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bājā",
-        "gloss": "musical instrument; band",
+        "gloss": "musical instruments",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baje",
-        "gloss": "plays; sounds",
+        "gloss": "play",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tālī",
-        "gloss": "clapping of hands",
+        "gloss": "clapping",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baje",
-        "gloss": "resounds; claps",
+        "gloss": "sounds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re,",
-        "gloss": "O; vocative particle",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; glory; triumph",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "may there be; be",
+        "gloss": "may there be",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -1,0 +1,973 @@
+{
+ "version": 1,
+ "purpose": "Who each name can be, and which look-alike names are different people. Sung forms and meanings are read live from the published songs, so this file holds only what the songs cannot show: the identity, its meaning, and what it must not be confused with. The passage decides.",
+ "names": [
+  {
+   "name": "Śiva",
+   "who": "the third of the great gods, lord of Kailāsa",
+   "meaning": "the Auspicious One",
+   "notToConfuse": [
+    "Śivā"
+   ]
+  },
+  {
+   "name": "Śivā",
+   "who": "Śiva’s consort, the Goddess",
+   "meaning": "the Auspicious Goddess",
+   "popupEndings": [
+    "Śivā/Durgā"
+   ],
+   "notToConfuse": [
+    "Śiva"
+   ]
+  },
+  {
+   "name": "Śaṅkara",
+   "who": "Śiva",
+   "meaning": "giver of well-being",
+   "notToConfuse": [
+    "Śaṅkarācārya"
+   ]
+  },
+  {
+   "name": "Śaṅkarācārya",
+   "who": "the teacher Ādi Śaṅkarācārya",
+   "meaning": "teacher who bears Śaṅkara’s name",
+   "popupEndings": [
+    "Ādi Śaṅkarācārya",
+    "Ādi Śaṅkara"
+   ],
+   "notToConfuse": [
+    "Śaṅkara"
+   ]
+  },
+  {
+   "name": "Śambhu",
+   "who": "Śiva",
+   "meaning": "source of well-being"
+  },
+  {
+   "name": "Hara",
+   "who": "Śiva",
+   "meaning": "he who takes away",
+   "notToConfuse": [
+    "Hari",
+    "Hāra"
+   ]
+  },
+  {
+   "name": "Hari",
+   "who": "Viṣṇu, Kṛṣṇa or Rāma, as the song means",
+   "meaning": "remover of evil and suffering",
+   "popupEndings": [
+    "Viṣṇu/Kṛṣṇa",
+    "Hari/Kṛṣṇa"
+   ],
+   "notToConfuse": [
+    "Hara"
+   ]
+  },
+  {
+   "name": "Rudra",
+   "who": "Śiva in his fierce form",
+   "meaning": "the Roarer"
+  },
+  {
+   "name": "Mahādeva",
+   "who": "Śiva",
+   "meaning": "the Great God"
+  },
+  {
+   "name": "Mahākāla",
+   "who": "Śiva",
+   "meaning": "Great Time, great Death",
+   "notToConfuse": [
+    "Mahākālī"
+   ]
+  },
+  {
+   "name": "Bhairava",
+   "who": "Śiva in his terrible form",
+   "meaning": "the Terrible One",
+   "notToConfuse": [
+    "Bhairavī"
+   ]
+  },
+  {
+   "name": "Naṭarāja",
+   "who": "Śiva",
+   "meaning": "King of the Dance"
+  },
+  {
+   "name": "Paśupati",
+   "who": "Śiva",
+   "meaning": "Lord of creatures"
+  },
+  {
+   "name": "Umā",
+   "who": "Śiva’s consort, daughter of the Mountain"
+  },
+  {
+   "name": "Pārvatī",
+   "who": "Śiva’s consort",
+   "meaning": "daughter of the Mountain"
+  },
+  {
+   "name": "Gaurī",
+   "who": "Pārvatī",
+   "meaning": "the Fair One",
+   "notToConfuse": [
+    "Gaura"
+   ]
+  },
+  {
+   "name": "Girijā",
+   "who": "Pārvatī",
+   "meaning": "born of the mountain"
+  },
+  {
+   "name": "Satī",
+   "who": "Śiva’s first consort",
+   "meaning": "the true, faithful one"
+  },
+  {
+   "name": "Ambā",
+   "who": "the Goddess",
+   "meaning": "Mother",
+   "popupEndings": [
+    "Ambā",
+    "Ambe"
+   ]
+  },
+  {
+   "name": "Bhavānī",
+   "who": "Pārvatī or Durgā, as the song means",
+   "meaning": "she who gives being"
+  },
+  {
+   "name": "Durgā",
+   "who": "the Goddess",
+   "meaning": "the Inaccessible, she who carries across hardship",
+   "popupEndings": [
+    "Goddess Durgā",
+    "Mother Goddess Durgā"
+   ]
+  },
+  {
+   "name": "Cāmuṇḍā",
+   "who": "the Goddess who slew Caṇḍa and Muṇḍa"
+  },
+  {
+   "name": "Caṇḍikā",
+   "who": "the Goddess",
+   "meaning": "the Fierce One",
+   "popupEndings": [
+    "Caṇḍī"
+   ]
+  },
+  {
+   "name": "Kālī",
+   "who": "the Goddess",
+   "meaning": "the Dark One",
+   "popupEndings": [
+    "Goddess Kālī",
+    "Mother Kālī"
+   ],
+   "notToConfuse": [
+    "Kali"
+   ]
+  },
+  {
+   "name": "Kali",
+   "who": "the age of strife, last of the four ages",
+   "meaning": "strife",
+   "popupEndings": [
+    "Kali age"
+   ],
+   "notToConfuse": [
+    "Kālī"
+   ]
+  },
+  {
+   "name": "Śyāmā",
+   "who": "Kālī, or Rādhā, as the song means",
+   "meaning": "the Dark Lady",
+   "notToConfuse": [
+    "Śyāma"
+   ]
+  },
+  {
+   "name": "Śyāma",
+   "who": "Kṛṣṇa, sometimes Rāma",
+   "meaning": "the Dark One",
+   "notToConfuse": [
+    "Śyāmā"
+   ]
+  },
+  {
+   "name": "Tārā",
+   "who": "the Goddess",
+   "meaning": "she who carries across",
+   "popupEndings": [
+    "Mā Tārā"
+   ]
+  },
+  {
+   "name": "Bhairavī",
+   "who": "the Goddess",
+   "meaning": "the Terrible Goddess",
+   "popupEndings": [
+    "Liṅga Bhairavī",
+    "Goddess Bhairavī"
+   ],
+   "notToConfuse": [
+    "Bhairava"
+   ]
+  },
+  {
+   "name": "Lalitā",
+   "who": "the Goddess Tripurasundarī",
+   "meaning": "the Playful One"
+  },
+  {
+   "name": "Vaiṣṇo Devī",
+   "who": "the Goddess of Trikuṭa mountain"
+  },
+  {
+   "name": "Jagadambā",
+   "who": "the Goddess",
+   "meaning": "Mother of the World"
+  },
+  {
+   "name": "Bhagavatī",
+   "who": "the Goddess",
+   "meaning": "she who holds all glory",
+   "popupEndings": [
+    "Bhagautī"
+   ],
+   "notToConfuse": [
+    "Bhagavat"
+   ]
+  },
+  {
+   "name": "Lakṣmī",
+   "who": "Viṣṇu’s consort",
+   "meaning": "good fortune",
+   "popupEndings": [
+    "Goddess Lakṣmī"
+   ]
+  },
+  {
+   "name": "Ramā",
+   "who": "Lakṣmī",
+   "meaning": "she who delights",
+   "notToConfuse": [
+    "Rāma"
+   ]
+  },
+  {
+   "name": "Śrī",
+   "who": "Lakṣmī; also “glorious” before a name",
+   "meaning": "splendour, fortune"
+  },
+  {
+   "name": "Sarasvatī",
+   "who": "goddess of speech and learning"
+  },
+  {
+   "name": "Śāradā",
+   "who": "Sarasvatī; also Śāradā Devī",
+   "meaning": "she of autumn"
+  },
+  {
+   "name": "Śāradā Devī",
+   "who": "Rāmakṛṣṇa’s consort, the Holy Mother"
+  },
+  {
+   "name": "Sītā",
+   "who": "Rāma’s consort",
+   "meaning": "the Furrow"
+  },
+  {
+   "name": "Jānakī",
+   "who": "Sītā",
+   "meaning": "Janaka’s daughter"
+  },
+  {
+   "name": "Vaidehī",
+   "who": "Sītā",
+   "meaning": "princess of Videha"
+  },
+  {
+   "name": "Rādhā",
+   "who": "Kṛṣṇa’s beloved",
+   "meaning": "she who accomplishes",
+   "popupEndings": [
+    "O Rādhā"
+   ]
+  },
+  {
+   "name": "Rāma",
+   "who": "the son of Daśaratha; also the formless Name in Nirguṇa song",
+   "meaning": "he who delights",
+   "popupEndings": [
+    "O Rāma",
+    "Rāma/Kṛṣṇa"
+   ],
+   "notToConfuse": [
+    "Ramā"
+   ]
+  },
+  {
+   "name": "Rāghava",
+   "who": "Rāma",
+   "meaning": "of Raghu’s line"
+  },
+  {
+   "name": "Raghunātha",
+   "who": "Rāma",
+   "meaning": "lord of the Raghus"
+  },
+  {
+   "name": "Rāmacandra",
+   "who": "Rāma",
+   "meaning": "Rāma, fair as the moon"
+  },
+  {
+   "name": "Paraśurāma",
+   "who": "the Brahmin warrior",
+   "meaning": "Rāma with the axe",
+   "notToConfuse": [
+    "Rāma"
+   ]
+  },
+  {
+   "name": "Balarāma",
+   "who": "Kṛṣṇa’s elder brother",
+   "notToConfuse": [
+    "Rāma"
+   ]
+  },
+  {
+   "name": "Lakṣmaṇa",
+   "who": "Rāma’s brother",
+   "meaning": "bearing the marks of fortune",
+   "notToConfuse": [
+    "Lakṣmaṇā"
+   ]
+  },
+  {
+   "name": "Bharata",
+   "who": "Rāma’s brother",
+   "notToConfuse": [
+    "Bhārata"
+   ]
+  },
+  {
+   "name": "Śatrughna",
+   "who": "Rāma’s brother",
+   "meaning": "slayer of foes"
+  },
+  {
+   "name": "Daśaratha",
+   "who": "Rāma’s father",
+   "meaning": "ten chariots"
+  },
+  {
+   "name": "Kausalyā",
+   "who": "Rāma’s mother"
+  },
+  {
+   "name": "Hanumān",
+   "who": "Rāma’s devoted servant, son of the Wind",
+   "popupEndings": [
+    "Hanumat"
+   ]
+  },
+  {
+   "name": "Vibhīṣaṇa",
+   "who": "Rāvaṇa’s brother, Rāma’s ally"
+  },
+  {
+   "name": "Sugrīva",
+   "who": "king of the monkeys"
+  },
+  {
+   "name": "Rāvaṇa",
+   "who": "king of Laṅkā",
+   "meaning": "he who makes others cry"
+  },
+  {
+   "name": "Jaṭāyu",
+   "who": "the vulture who fought for Sītā"
+  },
+  {
+   "name": "Śabarī",
+   "who": "the forest woman who fed Rāma"
+  },
+  {
+   "name": "Ahalyā",
+   "who": "the sage’s wife whom Rāma’s foot set free",
+   "popupEndings": [
+    "Ahilyā"
+   ]
+  },
+  {
+   "name": "Kṛṣṇa",
+   "who": "the son of Devakī and Vasudeva",
+   "meaning": "the Dark One, all-attracting",
+   "popupEndings": [
+    "Kṛṣṇa/Viṣṇu",
+    "Beloved Kṛṣṇa"
+   ],
+   "notToConfuse": [
+    "Kṛṣṇā"
+   ]
+  },
+  {
+   "name": "Kṛṣṇā",
+   "who": "Draupadī, or a river, as the song means",
+   "meaning": "the Dark Lady",
+   "notToConfuse": [
+    "Kṛṣṇa"
+   ]
+  },
+  {
+   "name": "Vāsudeva",
+   "who": "Kṛṣṇa; Viṣṇu",
+   "meaning": "son of Vasudeva; he who dwells in all",
+   "notToConfuse": [
+    "Vasudeva"
+   ]
+  },
+  {
+   "name": "Vasudeva",
+   "who": "Kṛṣṇa’s father",
+   "popupEndings": [
+    "Father of Kṛṣṇa"
+   ],
+   "notToConfuse": [
+    "Vāsudeva"
+   ]
+  },
+  {
+   "name": "Devakī",
+   "who": "Kṛṣṇa’s mother"
+  },
+  {
+   "name": "Yaśodā",
+   "who": "the mother who raised Kṛṣṇa",
+   "meaning": "giver of glory"
+  },
+  {
+   "name": "Nanda",
+   "who": "the father who raised Kṛṣṇa",
+   "meaning": "joy",
+   "notToConfuse": [
+    "Ānanda"
+   ]
+  },
+  {
+   "name": "Govinda",
+   "who": "Kṛṣṇa; Viṣṇu",
+   "meaning": "finder of the cows",
+   "popupEndings": [
+    "Gobind",
+    "Gobinda"
+   ]
+  },
+  {
+   "name": "Gopāla",
+   "who": "Kṛṣṇa",
+   "meaning": "protector of the cows",
+   "popupEndings": [
+    "Gopāl"
+   ]
+  },
+  {
+   "name": "Giridhara",
+   "who": "Kṛṣṇa",
+   "meaning": "he who lifted the mountain",
+   "popupEndings": [
+    "Giridhar"
+   ]
+  },
+  {
+   "name": "Murāri",
+   "who": "Kṛṣṇa",
+   "meaning": "foe of Mura",
+   "notToConfuse": [
+    "Purāri"
+   ]
+  },
+  {
+   "name": "Purāri",
+   "who": "Śiva",
+   "meaning": "foe of the three cities",
+   "notToConfuse": [
+    "Murāri"
+   ]
+  },
+  {
+   "name": "Mādhava",
+   "who": "Kṛṣṇa; Viṣṇu",
+   "meaning": "husband of Mā (Lakṣmī); of Madhu’s line"
+  },
+  {
+   "name": "Keśava",
+   "who": "Kṛṣṇa; Viṣṇu",
+   "meaning": "slayer of Keśī; of the beautiful hair"
+  },
+  {
+   "name": "Mukunda",
+   "who": "Viṣṇu; Kṛṣṇa",
+   "meaning": "giver of freedom"
+  },
+  {
+   "name": "Dāmodara",
+   "who": "Kṛṣṇa",
+   "meaning": "bound at the waist with a rope"
+  },
+  {
+   "name": "Viṣṇu",
+   "who": "the second of the great gods",
+   "meaning": "the All-Pervading One",
+   "popupEndings": [
+    "Lord Viṣṇu"
+   ]
+  },
+  {
+   "name": "Nārāyaṇa",
+   "who": "Viṣṇu",
+   "meaning": "the dwelling of all beings",
+   "popupEndings": [
+    "Nārāyaṇa/Viṣṇu",
+    "Nārāyaṇ"
+   ],
+   "notToConfuse": [
+    "Nārāyaṇī"
+   ]
+  },
+  {
+   "name": "Nārāyaṇī",
+   "who": "the Goddess",
+   "meaning": "power of Nārāyaṇa",
+   "notToConfuse": [
+    "Nārāyaṇa"
+   ]
+  },
+  {
+   "name": "Veṅkaṭeśa",
+   "who": "Viṣṇu at Tirumala",
+   "meaning": "lord of the Veṅkaṭa hill",
+   "popupEndings": [
+    "Śrīnivāsa",
+    "Veṅkaṭēśa"
+   ]
+  },
+  {
+   "name": "Viṭṭhala",
+   "who": "Viṣṇu at Paṇḍharpur",
+   "popupEndings": [
+    "Viṭhobā",
+    "Viṭṭhal"
+   ]
+  },
+  {
+   "name": "Jagannātha",
+   "who": "Kṛṣṇa at Purī",
+   "meaning": "lord of the world"
+  },
+  {
+   "name": "Nṛsiṃha",
+   "who": "Viṣṇu as Man-Lion",
+   "meaning": "the Man-Lion",
+   "popupEndings": [
+    "Narasiṃha"
+   ]
+  },
+  {
+   "name": "Vāmana",
+   "who": "Viṣṇu as the dwarf"
+  },
+  {
+   "name": "Prahlāda",
+   "who": "the child devotee whom Nṛsiṃha saved"
+  },
+  {
+   "name": "Dhruva",
+   "who": "the child devotee made the pole star",
+   "meaning": "the steadfast"
+  },
+  {
+   "name": "Gajendra",
+   "who": "the elephant king whom Viṣṇu saved"
+  },
+  {
+   "name": "Garuḍa",
+   "who": "Viṣṇu’s eagle"
+  },
+  {
+   "name": "Śeṣa",
+   "who": "the serpent on whom Viṣṇu rests",
+   "meaning": "what remains"
+  },
+  {
+   "name": "Brahmā",
+   "who": "the Creator",
+   "notToConfuse": [
+    "Brahman"
+   ],
+   "popupDecides": true
+  },
+  {
+   "name": "Brahman",
+   "who": "the one absolute reality",
+   "meaning": "the Vast",
+   "notToConfuse": [
+    "Brahmā"
+   ],
+   "popupDecides": true
+  },
+  {
+   "name": "Gaṇeśa",
+   "who": "Śiva and Pārvatī’s son",
+   "meaning": "lord of the hosts",
+   "popupEndings": [
+    "Śrī Gaṇeśa"
+   ]
+  },
+  {
+   "name": "Ḍhuṇḍhirāja",
+   "who": "Gaṇeśa at Kāśī",
+   "meaning": "the king whom all seek"
+  },
+  {
+   "name": "Vināyaka",
+   "who": "Gaṇeśa",
+   "meaning": "the Leader"
+  },
+  {
+   "name": "Kārtikeya",
+   "who": "Śiva’s son, commander of the gods",
+   "meaning": "child of the Kṛttikās",
+   "popupEndings": [
+    "Skanda",
+    "Murukaṉ",
+    "Subrahmaṇya"
+   ]
+  },
+  {
+   "name": "Nandī",
+   "who": "Śiva’s bull",
+   "meaning": "the Joyful"
+  },
+  {
+   "name": "Indra",
+   "who": "king of the gods"
+  },
+  {
+   "name": "Yama",
+   "who": "the god of death",
+   "meaning": "the Restrainer"
+  },
+  {
+   "name": "Kāma",
+   "who": "the god of desire",
+   "meaning": "desire",
+   "popupEndings": [
+    "Kāmadeva",
+    "Desire"
+   ]
+  },
+  {
+   "name": "Kubera",
+   "who": "god of wealth"
+  },
+  {
+   "name": "Sūrya",
+   "who": "the Sun"
+  },
+  {
+   "name": "Candra",
+   "who": "the Moon"
+  },
+  {
+   "name": "Vāyu",
+   "who": "the Wind"
+  },
+  {
+   "name": "Agni",
+   "who": "the Fire"
+  },
+  {
+   "name": "Gaṅgā",
+   "who": "the river goddess",
+   "meaning": "she who goes"
+  },
+  {
+   "name": "Yamunā",
+   "who": "the river goddess"
+  },
+  {
+   "name": "Nārada",
+   "who": "the sage who sings of Viṣṇu"
+  },
+  {
+   "name": "Vyāsa",
+   "who": "the sage who arranged the Vedas",
+   "meaning": "the Arranger"
+  },
+  {
+   "name": "Vālmīki",
+   "who": "the poet of the Rāmāyaṇa"
+  },
+  {
+   "name": "Dattātreya",
+   "who": "the son of Atri, Brahmā, Viṣṇu and Śiva in one",
+   "meaning": "given, son of Atri",
+   "popupEndings": [
+    "Datta"
+   ]
+  },
+  {
+   "name": "Sāī",
+   "who": "the saint of Śirḍī, unless the song means another master",
+   "meaning": "holy master; Lord",
+   "popupEndings": [
+    "Śirḍī Sāī Bābā",
+    "Sāī Bābā",
+    "Śirḍī Sāī",
+    "Lord Sāī"
+   ]
+  },
+  {
+   "name": "Sathya Sāī Bābā",
+   "who": "the teacher of Puṭṭaparti",
+   "notToConfuse": [
+    "Sāī"
+   ]
+  },
+  {
+   "name": "Rāmakṛṣṇa",
+   "who": "the saint of Dakṣiṇeśvar",
+   "popupEndings": [
+    "Rāmakṛṣṇa Paramahaṃsa",
+    "Śrī Rāmakṛṣṇa"
+   ]
+  },
+  {
+   "name": "Vivekānanda",
+   "who": "Rāmakṛṣṇa’s disciple",
+   "meaning": "joy in discernment",
+   "popupEndings": [
+    "Svāmī Vivekānanda"
+   ]
+  },
+  {
+   "name": "Ramaṇa",
+   "who": "the sage of Aruṇācala",
+   "meaning": "he who delights",
+   "popupEndings": [
+    "Ramaṇa Maharṣi"
+   ],
+   "notToConfuse": [
+    "Rāma"
+   ]
+  },
+  {
+   "name": "Caitanya",
+   "who": "the saint of Navadvīpa",
+   "meaning": "awareness",
+   "popupEndings": [
+    "Śrī Caitanya",
+    "Gaurāṅga"
+   ]
+  },
+  {
+   "name": "Kabīr",
+   "who": "the weaver poet",
+   "meaning": "the Great",
+   "popupEndings": [
+    "Kabīra"
+   ]
+  },
+  {
+   "name": "Nānak",
+   "who": "the first Guru; also the signature of the later Gurus",
+   "meaning": "signature of the Gurus; the song says which",
+   "popupEndings": [
+    "Gurū Nānak",
+    "Guru Nānak",
+    "Gurū Amar Dās",
+    "Gurū Arjan",
+    "Gurū Rām Dās"
+   ]
+  },
+  {
+   "name": "Mīrā",
+   "who": "the poet who loved Kṛṣṇa",
+   "popupEndings": [
+    "Mīrābāī"
+   ]
+  },
+  {
+   "name": "Tulsīdās",
+   "who": "the poet of the Rāmcaritmānas, who often signs himself Tulasī",
+   "meaning": "servant of the holy basil",
+   "popupEndings": [
+    "Tulasīdāsa"
+   ]
+  },
+  {
+   "name": "Tulasī",
+   "who": "the holy basil, and its goddess",
+   "notToConfuse": [
+    "Tulsīdās"
+   ]
+  },
+  {
+   "name": "Sūrdās",
+   "who": "the poet of Kṛṣṇa’s childhood",
+   "meaning": "servant of the Sun"
+  },
+  {
+   "name": "Tukārām",
+   "who": "the poet of Dehū",
+   "popupEndings": [
+    "Tukā"
+   ]
+  },
+  {
+   "name": "Nāmdev",
+   "who": "the poet of Paṇḍharpur",
+   "popupEndings": [
+    "Nāmadeva",
+    "Nāmadev"
+   ]
+  },
+  {
+   "name": "Jñāneśvar",
+   "who": "the poet of the Jñāneśvarī",
+   "meaning": "lord of knowledge"
+  },
+  {
+   "name": "Janābāī",
+   "who": "the poet who served in Nāmdev’s house",
+   "popupEndings": [
+    "Janī"
+   ]
+  },
+  {
+   "name": "Kāśī",
+   "who": "Vārāṇasī, Śiva’s city",
+   "meaning": "the Shining City",
+   "popupEndings": [
+    "Varanasi",
+    "Vārāṇasī"
+   ]
+  },
+  {
+   "name": "Ayodhyā",
+   "who": "Rāma’s city",
+   "meaning": "not to be fought"
+  },
+  {
+   "name": "Laṅkā",
+   "who": "Rāvaṇa’s island city"
+  },
+  {
+   "name": "Kailāsa",
+   "who": "Śiva’s mountain"
+  },
+  {
+   "name": "Vṛndāvana",
+   "who": "the forest of Kṛṣṇa’s play",
+   "meaning": "forest of holy basil"
+  },
+  {
+   "name": "Oṃ",
+   "who": "the sacred syllable"
+  }
+ ],
+ "words": [
+  {
+   "form": "māyā",
+   "language": "mr",
+   "senses": [
+    "the power that makes the world appear; illusion (Sanskrit)",
+    "affection, tenderness",
+    "wealth, savings (Persian māya; Molesworth and Dāte give it as a separate word)"
+   ],
+   "example": "akashi-zep-ghe-re-pakhara"
+  },
+  {
+   "form": "brahma",
+   "language": "sa",
+   "senses": [
+    "Brahman, the absolute reality (neuter)",
+    "Brahmā, the Creator, inside a compound"
+   ],
+   "example": "guru-stotram"
+  },
+  {
+   "form": "hara",
+   "language": "hi",
+   "senses": [
+    "Śiva",
+    "every, each (Persian har)",
+    "takes away",
+    "Hari, in Punjabi and Hindi spelling har"
+   ],
+   "example": "mere-man-prem-lago-har-teer"
+  },
+  {
+   "form": "śyām",
+   "language": "hi",
+   "senses": [
+    "Kṛṣṇa",
+    "dark blue"
+   ],
+   "example": "baso-mere-nainan-me-nandalal"
+  },
+  {
+   "form": "bhāg",
+   "language": "hi",
+   "senses": [
+    "fortune (bhāgya)",
+    "share",
+    "flee, run (bhāgnā)"
+   ],
+   "example": "mhane-ab-ki-bachay-de"
+  },
+  {
+   "form": "lāl",
+   "language": "hi",
+   "senses": [
+    "red (Persian)",
+    "darling child (lāla)",
+    "ruby"
+   ],
+   "example": "aarti-kijiye-hanuman-lala-ki"
+  },
+  {
+   "form": "pati",
+   "language": "pa",
+   "senses": [
+    "honour",
+    "husband, lord",
+    "leaf (patti)"
+   ],
+   "example": "japji-sahib"
+  },
+  {
+   "form": "rām",
+   "language": "hi",
+   "senses": [
+    "Rāma, son of Daśaratha",
+    "the formless One, in Nirguṇa song"
+   ],
+   "example": "kabira-soya-kya-kare"
+  }
+ ]
+}

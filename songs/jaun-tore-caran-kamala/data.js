@@ -81,11 +81,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāū̃ tōrē caran kamal par vārī",
-    "english": "{0,5:I offer myself wholly}{4: at }{1:your }{3:lotus }{2:feet}",
+    "english": "{0,5:I give myself away }{4:at }{1:your }{3:lotus }{2:feet,}",
     "words": [
       {
         "roman": "Jāū̃",
-        "gloss": "I go; I would go",
+        "gloss": "I go",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -109,13 +109,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "par",
-        "gloss": "upon; at",
+        "gloss": "upon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vārī",
-        "gloss": "surrendered offering; sacrificed self",
+        "gloss": "given in offering",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -152,7 +152,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hē gōpāl gōvind murārī",
-    "english": "{0:O }{1:Gopāla, }{2:Govinda, }{3:Murāri}",
+    "english": "{0:O }{1:Gopāla, }{2:Govinda, }{3:Murāri.}",
     "words": [
       {
         "roman": "Hē",
@@ -211,11 +211,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śaraṇāgat hū̃ dvār tihār",
-    "english": "{1:I have come }{0:for refuge }{3:to your }{2:door}",
+    "english": "{0,1:I have come for shelter }{3:to your }{2:door.}",
     "words": [
       {
         "roman": "Śaraṇāgat",
-        "gloss": "refuge-seeker; one who has come for shelter",
+        "gloss": "one who has come for shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -227,13 +227,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dvār",
-        "gloss": "doorway; threshold",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tihār",
-        "gloss": "your; at your",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -270,29 +270,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kitnā ghanā ban andhiyārā",
-    "english": "{0:How }{1:dense }is the {3:dark }{2:forest}",
+    "english": "{0:How }{1:thick }{2:the forest, }{3:how dark!}",
     "words": [
       {
         "roman": "Kitnā",
-        "gloss": "how; how very",
+        "gloss": "how",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghanā",
-        "gloss": "dense; thick",
+        "gloss": "thick",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ban",
-        "gloss": "forest; wilderness",
+        "gloss": "forest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "andhiyārā",
-        "gloss": "darkness; dark",
+        "gloss": "dark",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -335,11 +335,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ghultā maĩ sārā kā sārā",
-    "english": "{1:I }{0:am dissolving }{2,3,4:completely}",
+    "english": "{1:I }{0:am melting away, }{2,3,4:all of me.}",
     "words": [
       {
         "roman": "Ghultā",
-        "gloss": "dissolving; melting away",
+        "gloss": "melting away",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -351,7 +351,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sārā",
-        "gloss": "entire; all",
+        "gloss": "the whole",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -363,7 +363,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sārā",
-        "gloss": "entire; all",
+        "gloss": "the whole",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -406,7 +406,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tū hī mērā ēk ādhār",
-    "english": "{0:You }{1:alone }{2:are my }{3:sole }{4:support}",
+    "english": "{0,1:You are }{2:my }{3:one }{4:support.}",
     "words": [
       {
         "roman": "Tū",
@@ -416,7 +416,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone; only",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -428,13 +428,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ēk",
-        "gloss": "sole; single",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādhār",
-        "gloss": "support; foundation; prop",
+        "gloss": "support",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1207,17 +1207,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sananananana sanana pavan jhakōrā ātā",
-    "english": "{0:With a whistle, }{1:rushing, }{3:a gust of }{2:wind }{4:comes}",
+    "english": "{0:Whistling, }{1:rushing, }{3:a gust }{2:of wind }{4:comes;}",
     "words": [
       {
         "roman": "Sananananana",
-        "gloss": "howling; whistling sound of wind",
+        "gloss": "whistling of the wind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sanana",
-        "gloss": "whistling; rushing",
+        "gloss": "rushing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1229,13 +1229,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jhakōrā",
-        "gloss": "gust; violent blast",
+        "gloss": "gust",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātā",
-        "gloss": "comes; rushes in",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1272,11 +1272,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sanana pavan jhakōrā ātā",
-    "english": "{0:With a whistle, }{2:a gust of }{1:wind }{3:comes}",
+    "english": "{0:whistling, }{2:a gust }{1:of wind }{3:comes;}",
     "words": [
       {
         "roman": "Sanana",
-        "gloss": "whistling; rushing",
+        "gloss": "whistling",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1288,13 +1288,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jhakōrā",
-        "gloss": "gust; violent blast",
+        "gloss": "gust",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātā",
-        "gloss": "comes; rushes in",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1331,29 +1331,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hārā man kā̃patā ghabarātā",
-    "english": "{0:The defeated }{1:heart }{2:trembles }{3:in panic}",
+    "english": "{0:my beaten }{1:heart }{2:trembles }{3:and takes fright;}",
     "words": [
       {
         "roman": "Hārā",
-        "gloss": "defeated; weary; exhausted",
+        "gloss": "beaten",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "man",
-        "gloss": "heart; mind; inner feeling faculty",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā̃patā",
-        "gloss": "trembling; shuddering",
+        "gloss": "trembling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghabarātā",
-        "gloss": "growing alarmed; panicking; feeling agitated",
+        "gloss": "taking fright",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1396,23 +1396,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ṭūṭ rahā sā̃sō̃ kā tār",
-    "english": "{4:The thread }{3:of }{2:breaths }{1:is }{0:breaking}",
+    "english": "{4:the thread }{3:of }{2:my breath }{0,1:is snapping.}",
     "words": [
       {
         "roman": "Ṭūṭ",
-        "gloss": "snapping; breaking",
+        "gloss": "snapping",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahā",
-        "gloss": "is; continuously",
+        "gloss": "is, just now",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā̃sō̃",
-        "gloss": "of breaths",
+        "gloss": "breaths",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1424,7 +1424,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tār",
-        "gloss": "thread; cord; string",
+        "gloss": "thread",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1461,7 +1461,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mōrapaṅkh kī kiran jagākar",
-    "english": "{3:Awakening }{2:the glow }{1:of }{0:the peacock feather}",
+    "english": "{3:Wake }{2:the gleam }{1:of }{0:your peacock feather,}",
     "words": [
       {
         "roman": "Mōrapaṅkh",
@@ -1477,13 +1477,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kiran",
-        "gloss": "ray; radiant beam",
+        "gloss": "ray of light",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagākar",
-        "gloss": "having awakened; rousing; kindling",
+        "gloss": "waking",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1526,11 +1526,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jagākar mōrapaṅkh kī kiran jagākar",
-    "english": "{0:Awakening, }{4:awakening }{3:the glow }{2:of }{1:the peacock feather}",
+    "english": "{0:wake it, }{4:wake }{3:the gleam }{2:of }{1:your peacock feather,}",
     "words": [
       {
         "roman": "Jagākar",
-        "gloss": "having awakened; rousing; kindling",
+        "gloss": "waking",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1548,13 +1548,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kiran",
-        "gloss": "ray; radiant beam",
+        "gloss": "ray of light",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagākar",
-        "gloss": "having awakened; rousing; kindling",
+        "gloss": "waking",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1591,7 +1591,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Adharō̃ par muskān ugākar",
-    "english": "{2,3:Making a smile dawn }{1:upon }{0:your lips}",
+    "english": "{3:let }{2:a smile }{3:rise }{1:on }{0:your lips,}",
     "words": [
       {
         "roman": "Adharō̃",
@@ -1601,7 +1601,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "par",
-        "gloss": "upon; on",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1613,7 +1613,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ugākar",
-        "gloss": "causing to bloom; making dawn; bringing forth",
+        "gloss": "making spring up",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1662,23 +1662,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Har lē man kī pīr apār",
-    "english": "{1:Take }{0:away }{5:the boundless }{4:pain }{2,3:of the heart}",
+    "english": "{0,1:and take away }{2,3:the heart’s }{5:shoreless }{4:pain.}",
     "words": [
       {
         "roman": "Har",
-        "gloss": "take away; dispel; remove",
+        "gloss": "take away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lē",
-        "gloss": "take; seize for yourself",
+        "gloss": "take",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "man",
-        "gloss": "heart; mind; feeling self",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1690,13 +1690,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pīr",
-        "gloss": "pain; agony; deep sorrow",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apār",
-        "gloss": "boundless; shoreless; limitless",
+        "gloss": "without a shore",
         "concept_key": "",
         "preserve_in_english": false
       }

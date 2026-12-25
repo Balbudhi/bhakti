@@ -52,17 +52,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī rāma",
-    "english": "{0:Sri }{1:Rama}",
+    "english": "{0:Śrī }{1:Rāma}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "radiant; venerable; auspicious",
+        "gloss": "holy, radiant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Sītā’s husband, Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -111,7 +111,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "baiṭhe haiṁ rāma lakhana aru sītā",
-    "english": "{2:Rama, }{3:Lakshmana, }{4:and }{5:Sita }{1:are }{0:seated,}",
+    "english": "{2:Rāma, }{3:Lakṣmaṇa }{4:and }{5:Sītā }{0,1:are sitting}",
     "words": [
       {
         "roman": "baiṭhe",
@@ -127,13 +127,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Sītā’s husband, Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lakhana",
-        "gloss": "endowed with auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
+        "gloss": "marked with good signs; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -182,29 +182,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pañcavaṭī vara parana-kuṭī tara",
-    "english": "{3:Under the roof of }{1:a lovely }{2:leaf-thatched hut }{0:in Pañcavaṭī,}",
+    "english": "{0:in Pañcavaṭī, }{3:under }{1:a fine }{2:roof of leaves,}",
     "words": [
       {
         "roman": "pañcavaṭī",
-        "gloss": "Panchavati (the grove of five banyan trees)",
+        "gloss": "grove of the five banyans; Rāma’s forest home; Pañcavaṭī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vara",
-        "gloss": "splendid; excellent",
+        "gloss": "fine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parana-kuṭī",
-        "gloss": "leaf-thatched hut",
+        "gloss": "leaf hut",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tara",
-        "gloss": "beneath; under",
+        "gloss": "beneath",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -241,29 +241,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kahaiṁ kachu kathā punītā",
-    "english": "{0:they tell }{1:some }{3:holy }{2:stories.}",
+    "english": "{0:telling }{1:some }{3:holy }{2:tale.}",
     "words": [
       {
         "roman": "kahaiṁ",
-        "gloss": "they tell; he tells",
+        "gloss": "they tell",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kachu",
-        "gloss": "some; certain",
+        "gloss": "some",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kathā",
-        "gloss": "sacred stories; narratives",
+        "gloss": "story",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "punītā",
-        "gloss": "holy; purifying",
+        "gloss": "holy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -312,41 +312,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kapaṭa kuraṅga kanaka mani māyā lakhī",
-    "english": "{5:Seeing }{0:the deceitful, }{3:jewel-studded }{2:golden }{1:deer }{4:fashioned by deceptive magic,}",
+    "english": "{5:Seeing }{0:the false }{1:deer, }{2:golden, }{3:jewelled, }{4:spun of magic,}",
     "words": [
       {
         "roman": "kapaṭa",
-        "gloss": "deceitful; guileful",
+        "gloss": "false, deceiving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuraṅga",
-        "gloss": "deer; antelope",
+        "gloss": "deer",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kanaka",
-        "gloss": "golden; made of gold",
+        "gloss": "gold",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mani",
-        "gloss": "jewel-adorned; gem-studded",
+        "gloss": "jewels",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māyā",
-        "gloss": "deceptive magic; illusory appearance",
+        "gloss": "deceptive magic",
         "concept_key": "maya",
         "preserve_in_english": false
       },
       {
         "roman": "lakhī",
-        "gloss": "beheld; saw",
+        "gloss": "seeing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -395,41 +395,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "priya soṁ kahati ha~si ha~si bālā",
-    "english": "{3:smiling }{4:and laughing, }{5:the young woman }{2:speaks }{1:to }{0:her beloved:}",
+    "english": "{5:the young wife }{2:speaks }{1:to }{0:her love, }{3:laughing, }{4:laughing:}",
     "words": [
       {
         "roman": "priya",
-        "gloss": "beloved (husband, Rama)",
+        "gloss": "beloved husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "soṁ",
-        "gloss": "to; unto",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahati",
-        "gloss": "says; speaks",
+        "gloss": "says",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ha~si",
-        "gloss": "smiling; laughing",
+        "gloss": "laughing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ha~si",
-        "gloss": "smiling; laughing",
+        "gloss": "laughing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bālā",
-        "gloss": "young woman (Sita)",
+        "gloss": "young woman; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -472,29 +472,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāye pālibe joga mañju mṛga",
-    "english": "{0:“If we catch it, }{3:this lovely }{4:deer }{2:would make }{1:a fine pet;}",
+    "english": "{0:“Caught, }{3:the pretty }{4:deer }{2:would be worth }{1:keeping;}",
     "words": [
       {
         "roman": "pāye",
-        "gloss": "if obtained; if captured alive",
+        "gloss": "if caught",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pālibe",
-        "gloss": "to rear; to keep as pet",
+        "gloss": "keeping, rearing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "joga",
-        "gloss": "fit for; worthy of",
+        "gloss": "fit for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mañju",
-        "gloss": "charming; lovely",
+        "gloss": "lovely",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -531,23 +531,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mārehu~ mañjula chālā",
-    "english": "{0:and even if killed, }{2:its hide }{1:is beautiful.”}",
+    "english": "{0:even killed, }{2:its skin }{1:is lovely.”}",
     "words": [
       {
         "roman": "mārehu~",
-        "gloss": "even if killed; upon being struck down",
+        "gloss": "even if killed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mañjula",
-        "gloss": "beautiful; charming",
+        "gloss": "lovely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chālā",
-        "gloss": "deer-skin; pelt; hide",
+        "gloss": "skin, hide",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -596,11 +596,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "priyā bacana suni bihasi prema basa",
-    "english": "{2:Hearing }{1:the words }{0:of his beloved, }{3:smiling, }{5:swayed by }{4:love,}",
+    "english": "{2:Hearing }{0:his love’s }{1:words, }{3:he smiled, }{5:helpless with }{4:love,}",
     "words": [
       {
         "roman": "priyā",
-        "gloss": "beloved wife's (Sita's)",
+        "gloss": "beloved wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -612,7 +612,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "suni",
-        "gloss": "hearing; having heard",
+        "gloss": "hearing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -624,13 +624,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "prema",
-        "gloss": "love; affection",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "basa",
-        "gloss": "swayed by; under the power of",
+        "gloss": "in the power of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -667,11 +667,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gahi cāpa sara līnhe",
-    "english": "{0:he grasped }{1:his bow }{3:and took up }{2:his arrows.}",
+    "english": "{0:gripped }{1:his bow }{3:and took }{2:his arrows.}",
     "words": [
       {
         "roman": "gahi",
-        "gloss": "grasping; taking in hand",
+        "gloss": "grasping",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -689,7 +689,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "līnhe",
-        "gloss": "took up; seized",
+        "gloss": "took",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -732,17 +732,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "calyo bhāji phiri phiri citavata",
-    "english": "{0:It set off }{1:fleeing, }{4:glancing }{2:back }{3:again and again,}",
+    "english": "{0:Off it }{1:ran, }{4:looking }{2:back }{3:and back again:}",
     "words": [
       {
         "roman": "calyo",
-        "gloss": "went; set off",
+        "gloss": "set off",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāji",
-        "gloss": "fleeing; running away",
+        "gloss": "fleeing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -760,7 +760,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "citavata",
-        "gloss": "looking; glancing",
+        "gloss": "looking",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -797,29 +797,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "muni makha rakhavāre cīnhe",
-    "english": "{3:having recognized }{2:the guardian }{0:of the sages' }{1:sacrifices.}",
+    "english": "{3:it knew }{2:the guardian }{0:of the sages’ }{1:sacrifice.}",
     "words": [
       {
         "roman": "muni",
-        "gloss": "sages'; ascetics'",
+        "gloss": "sages",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "makha",
-        "gloss": "sacrifices; sacred rites",
+        "gloss": "fire sacrifice",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rakhavāre",
-        "gloss": "protector; guardian",
+        "gloss": "guardian; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cīnhe",
-        "gloss": "recognized; identified",
+        "gloss": "recognised",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -856,29 +856,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sohati madhura manohara mūrati",
-    "english": "{1:His sweet, }{2:captivating }{3:form }{0:looks splendid,}",
+    "english": "{0:How fair }{3:he looks, }{1:sweet, }{2:heart-stealing,}",
     "words": [
       {
         "roman": "sohati",
-        "gloss": "looks splendid; radiates beauty",
+        "gloss": "looks beautiful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madhura",
-        "gloss": "sweet; charming",
+        "gloss": "sweet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "manohara",
-        "gloss": "captivating; heart-stealing",
+        "gloss": "heart-stealing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mūrati",
-        "gloss": "form; bodily embodiment",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -915,7 +915,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hema harina ke pāche",
-    "english": "{2,3:in pursuit of }{0:the golden }{1:deer;}",
+    "english": "{2,3:chasing }{0:the golden }{1:deer!}",
     "words": [
       {
         "roman": "hema",
@@ -937,7 +937,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāche",
-        "gloss": "behind; after; in pursuit of",
+        "gloss": "behind",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -974,29 +974,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dhāvani navani bilokani bithakani",
-    "english": "{0:his running, }{1:stooping, }{2:glancing, }{3:and pausing}",
+    "english": "{0:The running, }{1:the stooping, }{2:the glancing, }{3:the stopping for breath}",
     "words": [
       {
         "roman": "dhāvani",
-        "gloss": "running; sprinting",
+        "gloss": "way of running",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "navani",
-        "gloss": "bending; stooping",
+        "gloss": "way of bending",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bilokani",
-        "gloss": "glancing; looking",
+        "gloss": "way of looking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bithakani",
-        "gloss": "pausing in fatigue; stopping short",
+        "gloss": "way of stopping, tired",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1033,29 +1033,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "base tulasi ura āche",
-    "english": "{0:have settled }{3:firmly }{1:in Tulsidas's }{2:heart.}",
+    "english": "{0:have made their home, }{3:and happily, }{1:in Tulsī’s }{2:heart.}",
     "words": [
       {
         "roman": "base",
-        "gloss": "have settled; dwell",
+        "gloss": "have settled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasi",
-        "gloss": "Tulsidas's",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ura",
-        "gloss": "heart; chest",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āche",
-        "gloss": "firmly; beautifully; deeply",
+        "gloss": "well",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1080,7 +1080,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aru sītā",
-    "english": "{0:And }{1:Sita.}",
+    "english": "{0:And }{1:Sītā}",
     "words": [
       {
         "roman": "aru",

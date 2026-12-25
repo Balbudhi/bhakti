@@ -100,17 +100,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bāla samaya rabi bhakṣa liyo taba tīnahu~ loka bhayo a~dhiyāro |",
-    "english": "In {0,1:childhood}, {3,4:you swallowed }{2:the sun}; {5:then }{6:all three }{7:worlds }{8:became }{9:dark.}",
+    "english": "{1:In }{0:childhood }{3,4:you swallowed }{2:the sun, }{5:and }{6:all three }{7:worlds }{8:went }{9:dark.}",
     "words": [
       {
         "roman": "bāla",
-        "gloss": "childhood; child",
+        "gloss": "child",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samaya",
-        "gloss": "time; season",
+        "gloss": "time",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -122,19 +122,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakṣa",
-        "gloss": "devouring; swallowing",
+        "gloss": "eating",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "liyo",
-        "gloss": "took; consumed (compound auxiliary)",
+        "gloss": "took",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taba",
-        "gloss": "then; at that time",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -146,19 +146,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "loka",
-        "gloss": "worlds; realms",
+        "gloss": "worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhayo",
-        "gloss": "became; turned into",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "a~dhiyāro",
-        "gloss": "darkness; enveloped in darkness",
+        "gloss": "dark",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -249,7 +249,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tāhi soṃ trāsa bhayo jaga ko yaha saṃkaṭa kāhu soṃ jāta na ṭāro ||",
-    "english": "{1:Because of }{0:that}, {2:dread }{3:filled }{4,5:the world}; {6:this }{7:calamity }{10,11:could not }{12:be warded off }{9:by }{8:anyone.}",
+    "english": "{1:From }{0:that, }{2:terror }{3:came }{5:upon }{4:the world; }{6:this was a }{7:trouble }{8:no one }{9,10,11:could }{12:turn back.}",
     "words": [
       {
         "roman": "tāhi",
@@ -259,19 +259,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "soṃ",
-        "gloss": "from; because of",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "trāsa",
-        "gloss": "terror; dread",
+        "gloss": "terror",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhayo",
-        "gloss": "arose; happened",
+        "gloss": "arose",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -295,7 +295,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃkaṭa",
-        "gloss": "calamity; crisis",
+        "gloss": "trouble, danger",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -313,7 +313,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāta",
-        "gloss": "goes; is able (potential passive)",
+        "gloss": "can be",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -325,7 +325,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṭāro",
-        "gloss": "averted; warded off",
+        "gloss": "turned back",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -398,47 +398,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "devana āni karī binatī taba chā~ṛi diyo rabi kaṣṭa nivāro |",
-    "english": "{0:The gods }{1:came }{2:and made }{3:supplication}; {4:then }{5,6:you released }{7:the sun }{9:and dispelled }{8:their distress.}",
+    "english": "{0:The gods }{1:came }{2:and made }{3:their plea; }{4:then }{5,6:you let go }{7:the sun }{9:and took away }{8:their pain.}",
     "words": [
       {
         "roman": "devana",
-        "gloss": "gods; devas",
+        "gloss": "the gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āni",
-        "gloss": "having come; arriving",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karī",
-        "gloss": "made; offered",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "binatī",
-        "gloss": "supplication; humble prayer",
+        "gloss": "plea",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taba",
-        "gloss": "then; thereupon",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chā~ṛi",
-        "gloss": "releasing; letting go",
+        "gloss": "letting go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diyo",
-        "gloss": "gave; did (compound auxiliary)",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -450,13 +450,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṣṭa",
-        "gloss": "distress; suffering",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāro",
-        "gloss": "dispelled; relieved",
+        "gloss": "took away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -511,7 +511,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ko nahiṃ jānata hai jaga meṃ kapi",
-    "english": "{0:Who }{4,5:in the world }{1:does not }{2,3:know}, {6:O monkey},",
+    "english": "{0:Who }{4,5:in the world }{1,3:does not }{2:know, }{6:great monkey,}",
     "words": [
       {
         "roman": "ko",
@@ -527,7 +527,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jānata",
-        "gloss": "knowing; knows",
+        "gloss": "knowing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -551,7 +551,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kapi",
-        "gloss": "O divine monkey (Hanuman)",
+        "gloss": "monkey; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -582,11 +582,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṃkaṭamocana nāma tihāro ||",
-    "english": "that {2:your }{1:name }is the {0:Reliever of Distress}?",
+    "english": "{2:that your }{1:name }{0:is Deliverer from Trouble?}",
     "words": [
       {
         "roman": "saṃkaṭamocana",
-        "gloss": "Reliever of Distress; Liberator from Crisis",
+        "gloss": "he who frees from trouble; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -671,11 +671,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bāli kī trāsa kapīsa basai giri jāta mahāprabhu paṃtha nihāro |",
-    "english": "{2:In fear }{1:of }{0:Vali}, {3:the monkey king }{4:dwelled }{5:on the mountain}, {9:and watched }{8:the path }{7:of the supreme Lord }{6:passing by.}",
+    "english": "{1:For }{2:fear }{0:of Vāli, }{3:the monkey king }{4:lived }{5:on a mountain, }{9:watching }{8:the road }{7:as the great Lord }{6:came by.}",
     "words": [
       {
         "roman": "bāli",
-        "gloss": "Vali (monkey king)",
+        "gloss": "monkey king, Sugrīva’s brother and enemy; Vāli",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -687,49 +687,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "trāsa",
-        "gloss": "terror; fear",
+        "gloss": "fear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapīsa",
-        "gloss": "king of monkeys (Sugriva)",
+        "gloss": "king of monkeys; Sugrīva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "basai",
-        "gloss": "dwelled; lived",
+        "gloss": "lived",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giri",
-        "gloss": "mountain (Rishyamukha)",
+        "gloss": "mountain; Ṛṣyamūka",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāta",
-        "gloss": "passing by; going",
+        "gloss": "going by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahāprabhu",
-        "gloss": "supreme Lord; Rāma",
+        "gloss": "great Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṃtha",
-        "gloss": "path; trail",
+        "gloss": "road",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nihāro",
-        "gloss": "gazed upon; watched",
+        "gloss": "watched",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -796,17 +796,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cauṃki mahāmuni sāpa diyo taba cāhie kauna bicāra bicāro ||",
-    "english": "{0:Alarmed} {1:by the great sage's }{3:}{2: curse}, {4:he }{8:pondered }{6:what }{7:course }{5:was required.}",
+    "english": "{0:Startled, }{1:a great sage }{3:had laid }{2:his curse; }{4:and now }{8:he wondered }{6:what }{7:plan }{5:would serve.}",
     "words": [
       {
         "roman": "cauṃki",
-        "gloss": "startled; becoming alarmed",
+        "gloss": "startled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahāmuni",
-        "gloss": "great sage; Mataṅga",
+        "gloss": "great sage; Mataṅga, whose curse kept Vāli off the mountain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -818,37 +818,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "diyo",
-        "gloss": "gave; pronounced",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taba",
-        "gloss": "then; under those circumstances",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cāhie",
-        "gloss": "is required; ought to be",
+        "gloss": "is needed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kauna",
-        "gloss": "what; which",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bicāra",
-        "gloss": "thought; deliberation; counsel",
+        "gloss": "plan",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bicāro",
-        "gloss": "deliberated; considered",
+        "gloss": "pondered",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -927,41 +927,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kai dvija rūpa livāe mahāprabhu so tuma dāsa ke soka nivāro |",
-    "english": "{0:Assuming }{2:the guise }{1:of a Brahmin}, {3:you brought }{4:the supreme Lord}; {5:thus }{6:you }{10:dispelled }{9:the sorrow }{8:of }{7:your servant.}",
+    "english": "{0:Taking }{2:the form }{1:of a Brahmin, }{3:you brought }{4:the great Lord; }{5:so }{6:you }{10:took away }{7,8:your servant’s }{9:grief.}",
     "words": [
       {
         "roman": "kai",
-        "gloss": "having assumed; making",
+        "gloss": "making",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvija",
-        "gloss": "twice-born; Brahmin",
+        "gloss": "Brahmin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūpa",
-        "gloss": "form; guise",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "livāe",
-        "gloss": "brought; escorted",
+        "gloss": "brought",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahāprabhu",
-        "gloss": "supreme Lord; Rāma",
+        "gloss": "great Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "that; in that way",
+        "gloss": "so",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -973,7 +973,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāsa",
-        "gloss": "servant; devotee (Sugriva)",
+        "gloss": "servant; Sugrīva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -985,13 +985,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "soka",
-        "gloss": "sorrow; grief",
+        "gloss": "grief",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāro",
-        "gloss": "dispelled; relieved",
+        "gloss": "took away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1070,11 +1070,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aṃgada ke saṃga lena gae siya khoja kapīsa yaha baina ucāro |",
-    "english": "{4:When they went }{1,2:with }{0:Angada }{3:to seek }{5,6:news of Sita}, {7:the monkey king }{10:proclaimed }{8:these }{9:words:}",
+    "english": "{4:They set out }{1,2:with }{0:Aṅgada }{3:to find }{5,6:some trace of Sītā; }{7:the monkey king }{10:spoke }{8:these }{9:words:}",
     "words": [
       {
         "roman": "aṃgada",
-        "gloss": "armlet; Vānara prince and Rāma’s ally; Aṅgada",
+        "gloss": "Vāli’s son, the monkey prince; Aṅgada",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1086,13 +1086,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃga",
-        "gloss": "company; along with",
+        "gloss": "company",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lena",
-        "gloss": "to take; to obtain",
+        "gloss": "to get",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1104,19 +1104,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "siya",
-        "gloss": "of the furrow-born one; Rāma’s consort; Sītā",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khoja",
-        "gloss": "search; trace; news",
+        "gloss": "trace, search",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapīsa",
-        "gloss": "king of monkeys (Sugriva)",
+        "gloss": "king of monkeys; Sugrīva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1128,13 +1128,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "baina",
-        "gloss": "word; speech; decree",
+        "gloss": "words",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ucāro",
-        "gloss": "uttered; proclaimed",
+        "gloss": "spoke",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1219,11 +1219,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jīvata nā bacihau hama so ju binā sudhi lāe ihā~ paga dhāro ||",
-    "english": "{5:“Whoever }{11:sets }{10:foot }{9:here }{6:without }{8:bringing }{7:news }{1:will not }{2:escape }{3,4:me }{0:alive.”}",
+    "english": "{3,4:“From me }{1:you will not }{2:escape }{0:alive }{5:if }{10,11:you set foot }{9:here }{6,8:without bringing }{7:news.”}",
     "words": [
       {
         "roman": "jīvata",
-        "gloss": "living; alive",
+        "gloss": "alive",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1235,25 +1235,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bacihau",
-        "gloss": "you shall be spared; you will survive",
+        "gloss": "you will escape",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hama",
-        "gloss": "us; me",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "from; at the hands of",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ju",
-        "gloss": "if; whoever",
+        "gloss": "if",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1265,7 +1265,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sudhi",
-        "gloss": "news; tidings",
+        "gloss": "news",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1283,13 +1283,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "paga",
-        "gloss": "foot; step",
+        "gloss": "foot",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhāro",
-        "gloss": "place; set",
+        "gloss": "set",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1362,29 +1362,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "heri thake taṭa siṃdhu sabai taba lāe siyā-sudhi prāna ubāro |",
-    "english": "{4:When all }{1:grew weary }{0:searching }{2:on the shore }{3:of the ocean}, {5:then }{6:you brought }{7:news of Sita }{9:and saved }{8:their lives.}",
+    "english": "{0:Searching, }{4:they all }{1:sank down weary }{2:on the shore }{3:of the sea; }{5:then }{6:you brought }{7:news of Sītā }{9:and saved }{8:their lives.}",
     "words": [
       {
         "roman": "heri",
-        "gloss": "searching; scouring",
+        "gloss": "searching",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thake",
-        "gloss": "became exhausted; grew weary",
+        "gloss": "grew weary",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taṭa",
-        "gloss": "shore; coast",
+        "gloss": "shore",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siṃdhu",
-        "gloss": "ocean; sea",
+        "gloss": "sea",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1396,7 +1396,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "taba",
-        "gloss": "then; at that juncture",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1408,19 +1408,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "siyā-sudhi",
-        "gloss": "news of furrow-born Sītā; Rāma’s consort",
+        "gloss": "news of Sītā, Rāma’s wife",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāna",
-        "gloss": "lives; life-breath",
+        "gloss": "life-breath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ubāro",
-        "gloss": "saved; rescued",
+        "gloss": "saved",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1499,29 +1499,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāvana trāsa daī siya ko saba rākṣasi soṃ kahi soka nivāro |",
-    "english": "{0:Rāvaṇa }{1,2:terrified }{3,4:Sītā }and {8:told }{5:all }{6,7:the demonesses, }“{10:Dispel }{9:her grief.}”",
+    "english": "{0:Rāvaṇa }{2:struck }{1:terror }{4:into }{3:Sītā }{8:and told }{5:all }{7:his }{6:demonesses, }{10:“Rid her }{9:of her grief.”}",
     "words": [
       {
         "roman": "rāvana",
-        "gloss": "king of Laṅkā and Rāma's adversary",
+        "gloss": "demon king of Laṅkā; Rāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "trāsa",
-        "gloss": "terror; intimidation",
+        "gloss": "terror",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "daī",
-        "gloss": "gave; inflicted",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siya",
-        "gloss": "furrow-born one; Rāma’s consort; Sītā",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1539,31 +1539,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "rākṣasi",
-        "gloss": "demonesses; rakshasis",
+        "gloss": "demonesses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "soṃ",
-        "gloss": "to; with",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahi",
-        "gloss": "having spoken; telling",
+        "gloss": "telling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "soka",
-        "gloss": "grief; sorrow, here Sītā’s grief",
+        "gloss": "grief",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāro",
-        "gloss": "dispel; remove (imperative in the quoted command)",
+        "gloss": "take away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1624,53 +1624,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tāhi samaya hanumāna mahāprabhu jāe mahā rajanīcara māro ||",
-    "english": "{0:At that }{1:time}, {2:Hanuman}, {3:the mighty lord}, {4:arrived }{7:and killed }{5:the mighty }{6:night-wanderer.}",
+    "english": "{0:At that very }{1:moment, }{2:Hanumān, }{3:great Lord, }{4:you came }{7:and killed }{5:the mighty }{6:demon.}",
     "words": [
       {
         "roman": "tāhi",
-        "gloss": "that",
+        "gloss": "that very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samaya",
-        "gloss": "time; very moment",
+        "gloss": "moment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "one with prominent jaws; Wind’s son and Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Rāma’s devoted servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahāprabhu",
-        "gloss": "mighty lord; great master",
+        "gloss": "great Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāe",
-        "gloss": "having gone; arriving",
+        "gloss": "going",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahā",
-        "gloss": "great; mighty",
+        "gloss": "great",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rajanīcara",
-        "gloss": "night-wanderer; demon (Akshayakumara)",
+        "gloss": "night-stalker, demon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māro",
-        "gloss": "struck down; killed",
+        "gloss": "killed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1749,23 +1749,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cāhata sīya asoka soṃ āgi su dai prabhu mudrikā soka nivāro |",
-    "english": "{1:When Sītā }{0:sought }{4:fire }{3:from }{2:the aśoka tree}, {5:then }{6:you gave her }{7:the Lord’s }{8:signet ring} {10:and dispelled }{9:her sorrow.}",
+    "english": "{1:Sītā }{0:was asking }{2,3:the aśoka tree }{4:for fire }{5:when }{6:you gave her }{7:the Lord’s }{8:ring }{10:and took away }{9:her grief.}",
     "words": [
       {
         "roman": "cāhata",
-        "gloss": "seeking; desiring",
+        "gloss": "wanting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sīya",
-        "gloss": "furrow-born one; Rāma’s consort; Sītā",
+        "gloss": "furrow; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "asoka",
-        "gloss": "the “sorrowless” aśoka tree; setting of Sītā's captivity",
+        "gloss": "the ‘no-sorrow’ tree with fire-red flowers",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1777,25 +1777,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "āgi",
-        "gloss": "fire; burning ember",
+        "gloss": "fire",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "su",
-        "gloss": "thereupon; then",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dai",
-        "gloss": "dropping; giving",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord's (Rama's)",
+        "gloss": "Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1807,13 +1807,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "soka",
-        "gloss": "sorrow; despair",
+        "gloss": "grief",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāro",
-        "gloss": "dispelled; relieved",
+        "gloss": "took away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1892,29 +1892,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bāna lagyo ura lachimana ke taba prāna taje suta rāvana māro |",
-    "english": "{5:When }{8,9:Ravana's son }{10:struck }{3,4:Lakshmana }{2:in the chest }{0,1:with his weapon, }{6:his life-breath }{7:departed.}",
+    "english": "{0:The arrow }{1:hit }{3,4:Lakṣmaṇa }{2:in the chest; }{5:then, }{10:struck down }{9:by Rāvaṇa’s }{8:son, }{7:he was leaving }{6:life.}",
     "words": [
       {
         "roman": "bāna",
-        "gloss": "arrow; spear (shakti missile)",
+        "gloss": "arrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagyo",
-        "gloss": "struck; pierced",
+        "gloss": "struck",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ura",
-        "gloss": "chest; breast",
+        "gloss": "chest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lachimana",
-        "gloss": "one bearing auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
+        "gloss": "marked with good signs; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1932,31 +1932,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "prāna",
-        "gloss": "life-breath; consciousness",
+        "gloss": "life-breath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taje",
-        "gloss": "left; parted; gave up",
+        "gloss": "gave up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suta",
-        "gloss": "son of",
+        "gloss": "son; Meghanāda",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāvana",
-        "gloss": "king of Laṅkā and Rāma's adversary",
+        "gloss": "demon king of Laṅkā; Rāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māro",
-        "gloss": "struck (by)",
+        "gloss": "struck",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2035,17 +2035,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lai gṛha baidya suṣena sameta tabai giri droṇa su bīra upāro ||",
-    "english": "{0:You brought }{2:the physician }{3:Suṣeṇa}, {1,4:house and all}; {5:then, }{8,9:mighty hero, }{10:you uprooted }{6:Mount }{7:Droṇa.}",
+    "english": "{0:You carried in }{2:the physician }{3:Suṣeṇa, }{1:house }{4:and all; }{5:at once, }{8:good }{9:hero, }{10:you tore up }{6:Mount }{7:Droṇa.}",
     "words": [
       {
         "roman": "lai",
-        "gloss": "taking; carrying",
+        "gloss": "bringing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gṛha",
-        "gloss": "house; dwelling",
+        "gloss": "house",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2057,19 +2057,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "suṣena",
-        "gloss": "physician summoned to treat Lakṣmaṇa",
+        "gloss": "Laṅkā’s physician; Suṣeṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sameta",
-        "gloss": "along with; together with",
+        "gloss": "together with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tabai",
-        "gloss": "thereupon; at once",
+        "gloss": "at once",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2081,25 +2081,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "droṇa",
-        "gloss": "mountain of the life-restoring herb",
+        "gloss": "mountain of healing herbs; Droṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "su",
-        "gloss": "that very; indeed",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bīra",
-        "gloss": "hero (Hanuman)",
+        "gloss": "hero",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "upāro",
-        "gloss": "uprooted; lifted up",
+        "gloss": "uprooted",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2172,29 +2172,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āni sajīvana hātha daī taba lachimana ke tuma prāna ubāro |",
-    "english": "{0:You brought }{1:the life-restoring herb} and {3:placed it }{2:in the physician’s hand}; {4:then }{7:you }{9:saved }{5,6:Lakṣmaṇa’s }{8:life.}",
+    "english": "{0:You brought }{1:the herb of life }{3:and put it }{2:in his hand; }{4:and so }{7:you }{9:saved }{5,6:Lakṣmaṇa’s }{8:life.}",
     "words": [
       {
         "roman": "āni",
-        "gloss": "having brought; fetching",
+        "gloss": "bringing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sajīvana",
-        "gloss": "life-restoring herb (Sanjivani)",
+        "gloss": "herb that restores life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hātha",
-        "gloss": "hand; into the hands",
+        "gloss": "hand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "daī",
-        "gloss": "gave; placed",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2206,7 +2206,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lachimana",
-        "gloss": "one bearing auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
+        "gloss": "marked with good signs; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2224,13 +2224,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "prāna",
-        "gloss": "life-breath; life",
+        "gloss": "life-breath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ubāro",
-        "gloss": "saved; revived",
+        "gloss": "saved",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2309,29 +2309,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāvana juddha ajāna kiyo taba nāga ki phā~sa sabai sira ḍāro |",
-    "english": "{0:When Ravana }{3:waged }{2:deceitful }{1:warfare}, {4:then }{10:he cast }{7:the noose }{6:of }{5:serpents }{9:over the heads }{8:of all.}",
+    "english": "{4:Then }{0:Rāvaṇa }{3:fought }{2:a blind, bewildering }{1:war }{10:and threw }{5,6:the serpent }{7:noose }{8:over every }{9:head.}",
     "words": [
       {
         "roman": "rāvana",
-        "gloss": "king of Laṅkā and Rāma's adversary",
+        "gloss": "demon king of Laṅkā; Rāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "juddha",
-        "gloss": "battle; warfare",
+        "gloss": "war",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ajāna",
-        "gloss": "deceitful; ambush; unknowable",
+        "gloss": "unknowing, bewildering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiyo",
-        "gloss": "waged; made",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2343,7 +2343,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāga",
-        "gloss": "serpent; venomous snake",
+        "gloss": "serpent",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2355,7 +2355,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "phā~sa",
-        "gloss": "noose; binding coils (Nagapasha)",
+        "gloss": "noose",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2367,13 +2367,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sira",
-        "gloss": "heads; over the heads",
+        "gloss": "head",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍāro",
-        "gloss": "cast; flung down",
+        "gloss": "threw",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2440,41 +2440,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīraghunātha sameta sabai dala moha bhayo yaha saṃkaṭa bhāro ||",
-    "english": "{1:Along with }{0:Lord Rāma}, {2:the entire }{3:army }{5:fell into }{4:a swoon}; {6:this }{8:was a grave }{7:crisis.}",
+    "english": "{0:Holy Raghunātha }{1:and }{2:his whole }{3:army }{5:fell into }{4:a swoon; }{6:this }{7:danger }{8:was grave.}",
     "words": [
       {
         "roman": "śrīraghunātha",
-        "gloss": "revered Lord of Raghu’s Lineage; Rāma",
+        "gloss": "holy lord of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sameta",
-        "gloss": "together with; along with",
+        "gloss": "together with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabai",
-        "gloss": "entire; all",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dala",
-        "gloss": "army; host",
+        "gloss": "army",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "moha",
-        "gloss": "stupefaction; swoon; delusion",
+        "gloss": "swoon, stupor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhayo",
-        "gloss": "befell; became",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2486,13 +2486,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃkaṭa",
-        "gloss": "crisis; peril",
+        "gloss": "trouble, danger",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāro",
-        "gloss": "heavy; grave; immense",
+        "gloss": "heavy, grave",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2559,59 +2559,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āni khagesa tabai hanumāna ju baṃdhana kāṭi sutrāsa nivāro |",
-    "english": "{0:Bringing }{1:the king of birds }{2:thereupon}, {4:O noble }{3:Hanuman}, {6:you severed }{5:the bonds }{8:and dispelled }{7:the dreadful terror.}",
+    "english": "{2:At once }{0:you fetched }{1:the king of birds, }{4:good }{3:Hanumān, }{6:cut }{5:the bonds }{8:and took away }{7:the terror.}",
     "words": [
       {
         "roman": "āni",
-        "gloss": "having brought; summoning",
+        "gloss": "bringing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khagesa",
-        "gloss": "king of birds; Garuḍa",
+        "gloss": "king of birds, enemy of snakes; Garuḍa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tabai",
-        "gloss": "thereupon; at that moment",
+        "gloss": "at once",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "one with prominent jaws; Wind’s son and Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Rāma’s devoted servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ju",
-        "gloss": "O honorable one; respected",
+        "gloss": "dear, respected",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baṃdhana",
-        "gloss": "bonds; serpent-ties",
+        "gloss": "bonds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāṭi",
-        "gloss": "having severed; cutting",
+        "gloss": "cutting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sutrāsa",
-        "gloss": "dreadful terror; acute distress",
+        "gloss": "great terror",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāro",
-        "gloss": "dispelled; banished",
+        "gloss": "took away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2672,17 +2672,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "baṃdhu sameta jabai ahirāvana lai raghunātha patāla sidhāro |",
-    "english": "{2:When }{3:Ahiravana }{4:took }{5:the Lord of the Raghus }{1:along with }{0:his brother }{7:and retreated }{6:to Patala},",
+    "english": "{2:When }{3:Ahirāvaṇa }{4:seized }{5:Raghunātha }{1:and }{0:his brother }{7:and went down }{6:to Pātāla,}",
     "words": [
       {
         "roman": "baṃdhu",
-        "gloss": "brother (Lakshmana)",
+        "gloss": "brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sameta",
-        "gloss": "together with; along with",
+        "gloss": "together with",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2694,31 +2694,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "ahirāvana",
-        "gloss": "underworld demon defeated by Hanumān",
+        "gloss": "sorcerer king of the underworld; Ahirāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lai",
-        "gloss": "taking; abducting",
+        "gloss": "taking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raghunātha",
-        "gloss": "Lord of the Raghus; Rāma",
+        "gloss": "lord of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "patāla",
-        "gloss": "netherworld; Patala",
+        "gloss": "the underworld",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sidhāro",
-        "gloss": "departed; retreated",
+        "gloss": "went off",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2797,47 +2797,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "debihi pūji bhalī vidhi soṃ bali deu sabai mili maṃtra bicāro ||",
-    "english": "{7:They all }{8:gathered }{10:and plotted}{9:}: “{1:Let us worship }{0:the Goddess }{2:with due }{3,4:rites} and {6:offer them as }{5:sacrifice.”}",
+    "english": "{7:all }{8:met }{10:and settled on }{9:a plan: }{1:“Worship }{0:the Goddess }{4:with }{2:proper }{3:rites }{6:and give her }{5:a sacrifice.”}",
     "words": [
       {
         "roman": "debihi",
-        "gloss": "to the Goddess",
+        "gloss": "the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūji",
-        "gloss": "having worshipped",
+        "gloss": "worshipping",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhalī",
-        "gloss": "proper; auspicious; elaborate",
+        "gloss": "good, proper",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vidhi",
-        "gloss": "manner; ritual prescription",
+        "gloss": "rite",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "soṃ",
-        "gloss": "with; according to",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bali",
-        "gloss": "sacrificial offering; victim",
+        "gloss": "sacrificial victim",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "deu",
-        "gloss": "let us offer; will sacrifice",
+        "gloss": "let us give",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2849,19 +2849,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mili",
-        "gloss": "gathering; uniting",
+        "gloss": "meeting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maṃtra",
-        "gloss": "counsel; sinister plot",
+        "gloss": "secret plan",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bicāro",
-        "gloss": "deliberated; plotted",
+        "gloss": "considered",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2928,17 +2928,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jāe sahāya bhayo taba hī ahirāvana sainya sameta saṃhāro |",
-    "english": "{0:You arrived }{2:and came }{1:to their aid }{3:at that }{4:very moment}, {8:destroying }{5:Ahirāvaṇa }{7:along with }{6:his army.}",
+    "english": "{0:You went }{1,2:to their rescue }{4:at that very }{3:moment }{8:and destroyed }{5:Ahirāvaṇa }{7:and }{6:his army.}",
     "words": [
       {
         "roman": "jāe",
-        "gloss": "having gone; arriving",
+        "gloss": "going",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahāya",
-        "gloss": "helper; rescuer; aid",
+        "gloss": "helper",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2956,31 +2956,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "right; at that very moment (emphatic)",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ahirāvana",
-        "gloss": "underworld demon defeated by Hanumān",
+        "gloss": "sorcerer king of the underworld; Ahirāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sainya",
-        "gloss": "army; demonic forces",
+        "gloss": "army",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sameta",
-        "gloss": "together with; along with",
+        "gloss": "together with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṃhāro",
-        "gloss": "annihilated; slaughtered",
+        "gloss": "destroyed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3053,29 +3053,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāja kie baṛa devana ke tuma bīra mahāprabhu dekhi bicāro |",
-    "english": "{5:You }{1:accomplished }{2:great }{0:deeds }{3,4:for the gods}, {6:O hero}, {7:O mighty Lord}; {8:now look upon me }{9:and consider:}",
+    "english": "{2:Great }{0:are the works }{5:you }{1:have done }{3,4:for the gods; }{6:hero, }{7:great Lord, }{8:look now }{9:and consider:}",
     "words": [
       {
         "roman": "kāja",
-        "gloss": "tasks; heroic deeds",
+        "gloss": "works",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kie",
-        "gloss": "accomplished; performed",
+        "gloss": "did",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baṛa",
-        "gloss": "great; immense",
+        "gloss": "great",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "devana",
-        "gloss": "gods; devas",
+        "gloss": "the gods",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3093,25 +3093,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bīra",
-        "gloss": "O hero",
+        "gloss": "hero",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahāprabhu",
-        "gloss": "O mighty lord",
+        "gloss": "great Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekhi",
-        "gloss": "having looked; behold",
+        "gloss": "looking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bicāro",
-        "gloss": "consider; reflect",
+        "gloss": "consider",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3196,23 +3196,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kauna so saṃkaṭa mora garība ko jo tumasoṃ nahiṃ jāta hai ṭāro ||",
-    "english": "{0,1:what }{2:distress }{5:can befall }{4:poor }{3:me }{6:that }{7:you }{8,9,10:cannot }{11:ward off?}",
+    "english": "{0,1:what }{2:trouble }{5:could there be for }{4:poor }{3:me }{6:that }{7:you }{8,9,10:could not }{11:turn back?}",
     "words": [
       {
         "roman": "kauna",
-        "gloss": "what; which",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "such; which (emphatic particle)",
+        "gloss": "sort of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṃkaṭa",
-        "gloss": "crisis; trouble; distress",
+        "gloss": "trouble, danger",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3224,19 +3224,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "garība",
-        "gloss": "poor one; humble servant",
+        "gloss": "poor man",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "of",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "which; that",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3254,7 +3254,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāta",
-        "gloss": "goes; is able (potential passive)",
+        "gloss": "can be",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3266,7 +3266,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṭāro",
-        "gloss": "averted; warded off",
+        "gloss": "turned back",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3333,29 +3333,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "begi haro hanumāna mahāprabhu jo kachu saṃkaṭa hoe hamāro |",
-    "english": "{0:Swiftly }{1:dispel}, {2:O Hanuman}, {3:O mighty lord}, {4,5:whatever }{6:crisis }{7:may be }{8:ours.}",
+    "english": "{0:Quickly }{1:take away, }{2:Hanumān, }{3:great Lord, }{4,5:whatever }{6:trouble }{7:is }{8:ours.}",
     "words": [
       {
         "roman": "begi",
-        "gloss": "swiftly; without delay",
+        "gloss": "quickly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haro",
-        "gloss": "dispel; take away; remove",
+        "gloss": "take away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hanumāna",
-        "gloss": "one with prominent jaws; Wind’s son and Rāma’s devotee; Hanumān",
+        "gloss": "strong-jawed one; Rāma’s devoted servant; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahāprabhu",
-        "gloss": "O mighty lord; O great master",
+        "gloss": "great Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3367,25 +3367,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kachu",
-        "gloss": "any; whatsoever",
+        "gloss": "any",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṃkaṭa",
-        "gloss": "crisis; distress; suffering",
+        "gloss": "trouble, danger",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hoe",
-        "gloss": "may be; exists",
+        "gloss": "may be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hamāro",
-        "gloss": "our; my",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       }

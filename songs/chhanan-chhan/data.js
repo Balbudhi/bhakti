@@ -526,23 +526,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paga ghūṅgharū bāndha maiṁ to nācūm̐ re",
-    "english": "{2:I have tied}{1: ankle bells}{0: to my feet}{3,4:—yes, I}{5: dance}{6:!}",
+    "english": "{1:With ankle bells }{2:tied }{0:to my feet, }{3,4:I }{5:dance, }{6:oh!}",
     "words": [
       {
         "roman": "paga",
-        "gloss": "foot; feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghūṅgharū",
-        "gloss": "ankle bell; chiming dance bell",
+        "gloss": "ankle bells",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāndha",
-        "gloss": "having tied; fastening",
+        "gloss": "having tied",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -554,7 +554,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed; truly",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -566,7 +566,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O (emphatic vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -633,7 +633,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiṁ to ho gaī prema dīvānī o sāīṁ terī",
-    "english": "{0:I}{1: have indeed}{2,3: become}{4,5: mad with love}{8: for you}{6:, O}{7: Sai}!",
+    "english": "{0,1:I }{2,3:have gone }{4,5:mad with love }{8:for you, }{6:O }{7:Sāī!}",
     "words": [
       {
         "roman": "maiṁ",
@@ -655,19 +655,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaī",
-        "gloss": "went; have (become)",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prema",
-        "gloss": "love; divine love",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīvānī",
-        "gloss": "mad woman; enraptured devotee",
+        "gloss": "a woman mad with love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -679,13 +679,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one she loves; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī",
-        "gloss": "your; of you",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -752,7 +752,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaba se hai dekhī terī bholī suratiyā bholī suratiyā",
-    "english": "{0,1:Ever since}{2,3: I beheld}{4: your}{5: innocent}{6: face}{7:, innocent}{8: face,}",
+    "english": "{0,1:Ever since }{2,3:I saw }{4:your }{5:innocent }{6:face, }{7:innocent }{8:face,}",
     "words": [
       {
         "roman": "jaba",
@@ -762,19 +762,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "since; from",
+        "gloss": "since",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "has (been)",
+        "gloss": "has",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekhī",
-        "gloss": "seen; beheld",
+        "gloss": "seen",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -786,25 +786,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bholī",
-        "gloss": "innocent; gentle; artless",
+        "gloss": "innocent, guileless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suratiyā",
-        "gloss": "face; charming countenance",
+        "gloss": "face",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bholī",
-        "gloss": "innocent; gentle; artless",
+        "gloss": "innocent, guileless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suratiyā",
-        "gloss": "face; charming countenance",
+        "gloss": "face",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -835,17 +835,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sudha-budha khoī morī",
-    "english": "{2:I}{1: have lost}{0: all sense of myself}",
+    "english": "{2:I }{1:have lost }{0:all sense of myself;}",
     "words": [
       {
         "roman": "sudha-budha",
-        "gloss": "conscious awareness and wits; presence of mind",
+        "gloss": "awareness, presence of mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khoī",
-        "gloss": "lost; departed",
+        "gloss": "lost",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -900,17 +900,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sudha-budha khoī morī ho gaī bāvariyā",
-    "english": "{2:I}{1: have lost}{0: all sense of myself}{3,4: and gone}{5: mad with love,}",
+    "english": "{2:I }{1:have lost }{0:all sense of myself }{3,4:and gone }{5:mad with love;}",
     "words": [
       {
         "roman": "sudha-budha",
-        "gloss": "conscious awareness and wits; presence of mind",
+        "gloss": "awareness, presence of mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khoī",
-        "gloss": "lost; departed",
+        "gloss": "lost",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -928,13 +928,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaī",
-        "gloss": "went; became",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāvariyā",
-        "gloss": "mad woman; ecstatic woman",
+        "gloss": "a woman mad with love",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -965,7 +965,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho gaī bāvariyā",
-    "english": "{0,1:I have gone}{2: mad with love,}",
+    "english": "{0,1:I have gone }{2:mad with love.}",
     "words": [
       {
         "roman": "ho",
@@ -975,13 +975,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaī",
-        "gloss": "went; became",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāvariyā",
-        "gloss": "mad woman; ecstatic woman",
+        "gloss": "a woman mad with love",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1024,11 +1024,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ nāma kī oṛha chunariyā",
-    "english": "{3:Draping}{4: the veil}{0,2: of Sai's}{1: name,}",
+    "english": "{3:Wearing }{4:the veil }{2:of }{0:Sāī’s }{1:name,}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one she loves; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1046,13 +1046,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "oṛha",
-        "gloss": "having draped; wrapping",
+        "gloss": "having wrapped on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chunariyā",
-        "gloss": "veil; head-scarf; dupatta",
+        "gloss": "veil",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1095,11 +1095,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ nāma kī oṛha chunariyā",
-    "english": "{3:Draping}{4: the veil}{0,2: of Sai's}{1: name,}",
+    "english": "{3:Wearing }{4:the veil }{2:of }{0:Sāī’s }{1:name,}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one she loves; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1117,13 +1117,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "oṛha",
-        "gloss": "having draped; wrapping",
+        "gloss": "having wrapped on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chunariyā",
-        "gloss": "veil; head-scarf; dupatta",
+        "gloss": "veil",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1160,7 +1160,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho gaī maiṁ jogana",
-    "english": "{2:I}{0,1: have become}{3: a female ascetic,}",
+    "english": "{2:I }{0,1:have become }{3:a jogan;}",
     "words": [
       {
         "roman": "ho",
@@ -1170,7 +1170,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaī",
-        "gloss": "went; became",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1182,7 +1182,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jogana",
-        "gloss": "female ascetic; yogini; mendicant devotee",
+        "gloss": "a woman who has left the world for love of the Lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1243,53 +1243,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "moha māyā āśā triṣṇā taja choṛa diyā saṁsāra",
-    "english": "{4:Renouncing}{0: delusion,}{1: māyā,}{2: expectation,}{3: and craving,}{5,6: I completely abandoned}{7: the world,}",
+    "english": "{4:giving up }{0:infatuation, }{1:māyā, }{2:hope }{3:and craving, }{5,6:I have left }{7:the world,}",
     "words": [
       {
         "roman": "moha",
-        "gloss": "delusion; worldly attachment",
+        "gloss": "infatuation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māyā",
-        "gloss": "a context-dependent power or condition of worldly appearance",
+        "gloss": "the world’s enchantment, which hides what is real",
         "concept_key": "maya",
         "preserve_in_english": true
       },
       {
         "roman": "āśā",
-        "gloss": "hope; worldly expectation",
+        "gloss": "hope",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "triṣṇā",
-        "gloss": "thirst; craving",
+        "gloss": "craving",
         "concept_key": "trsna",
         "preserve_in_english": false
       },
       {
         "roman": "taja",
-        "gloss": "having abandoned; renouncing",
+        "gloss": "giving up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "choṛa",
-        "gloss": "leave; cast off",
+        "gloss": "leave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diyā",
-        "gloss": "gave; completely (left)",
+        "gloss": "gave, did for good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṁsāra",
-        "gloss": "the world; worldly life",
+        "gloss": "world",
         "concept_key": "samsara",
         "preserve_in_english": false
       }
@@ -1320,23 +1320,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "choṛa diyā saṁsāra",
-    "english": "{0,1:I completely abandoned}{2: the world.}",
+    "english": "{0,1:I have left }{2:the world.}",
     "words": [
       {
         "roman": "choṛa",
-        "gloss": "leave; abandon",
+        "gloss": "leave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diyā",
-        "gloss": "gave; completely (left)",
+        "gloss": "gave, did for good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṁsāra",
-        "gloss": "the world; worldly life",
+        "gloss": "world",
         "concept_key": "samsara",
         "preserve_in_english": false
       }
@@ -1367,23 +1367,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koī na merā",
-    "english": "{0,1:No one}{2: is mine,}",
+    "english": "{0,1:No one }{2:is mine;}",
     "words": [
       {
         "roman": "koī",
-        "gloss": "anyone; someone",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not; no one",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "merā",
-        "gloss": "mine; of me",
+        "gloss": "mine",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1450,7 +1450,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koī na merā saṅgī sāthī hai tū merā ādhāra",
-    "english": "{2:I have}{0,1: no}{3: companion}{4: or friend;}{6: you}{5: are}{7: my}{8: support.}",
+    "english": "{2:I have }{0,1:no }{3:companion, }{4:no friend; }{6:you }{5:are }{7:my }{8:support,}",
     "words": [
       {
         "roman": "koī",
@@ -1460,7 +1460,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "na",
-        "gloss": "not; no",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1478,7 +1478,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāthī",
-        "gloss": "fellow traveler; friend",
+        "gloss": "friend on the road",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1502,7 +1502,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādhāra",
-        "gloss": "support; foundation; refuge",
+        "gloss": "support",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1533,7 +1533,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tū merā ādhāra",
-    "english": "{0:You}{1: are my}{2: support.}",
+    "english": "{0:you }{1:are my }{2:support.}",
     "words": [
       {
         "roman": "tū",
@@ -1549,7 +1549,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādhāra",
-        "gloss": "support; foundation; refuge",
+        "gloss": "support",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1598,7 +1598,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aba to lāgī mere mana meṁ",
-    "english": "{0:Now}{1: indeed}{2: it has taken hold}{5: in}{3: my}{4: mind,}",
+    "english": "{0,1:Now }{2:it has taken hold }{5:in }{3:my }{4:heart,}",
     "words": [
       {
         "roman": "aba",
@@ -1614,7 +1614,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāgī",
-        "gloss": "has attached; has taken hold; struck",
+        "gloss": "has taken hold",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1626,7 +1626,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mana",
-        "gloss": "mind; heart as the seat of feeling",
+        "gloss": "heart",
         "concept_key": "manas",
         "preserve_in_english": false
       },
@@ -1681,7 +1681,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aba to lāgī mere mana meṁ",
-    "english": "{0:Now}{1: indeed}{2: it has taken hold}{5: in}{3: my}{4: mind,}",
+    "english": "{0,1:Now }{2:it has taken hold }{5:in }{3:my }{4:heart,}",
     "words": [
       {
         "roman": "aba",
@@ -1697,7 +1697,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāgī",
-        "gloss": "has attached; has taken hold; struck",
+        "gloss": "has taken hold",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1709,7 +1709,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mana",
-        "gloss": "mind; heart as the seat of feeling",
+        "gloss": "heart",
         "concept_key": "manas",
         "preserve_in_english": false
       },
@@ -1752,11 +1752,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ nāma kī lagana",
-    "english": "{3:The longing}{2: for}{0: Sai's}{1: name.}",
+    "english": "{3:the longing }{2:for }{0:Sāī’s }{1:name.}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one she loves; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1774,7 +1774,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagana",
-        "gloss": "devotional yearning; absorption; deep attachment",
+        "gloss": "longing, absorption",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1829,11 +1829,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁ tuma mere kṛṣṇa kanhaiyā kaṇṭhanahāra mere",
-    "english": "{0:Sai,}{1: you are}{2: my}{3: Krishna}{4: Kanhaiya,}{6: my}{5: necklace,}",
+    "english": "{0:Sāī, }{1:you are }{2:my }{3:Kṛṣṇa, }{4:my Kanhaiyā, }{6:my }{5:own necklace;}",
     "words": [
       {
         "roman": "sāīṁ",
-        "gloss": "O holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; the one she loves; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1863,7 +1863,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṭhanahāra",
-        "gloss": "necklace; figuratively, someone held close and dear",
+        "gloss": "necklace; one held close at the throat",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1900,7 +1900,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "janama maraṇa kā",
-    "english": "{2:Of}{0: birth}{1: and death,}",
+    "english": "{2:of }{0:birth }{1:and death,}",
     "words": [
       {
         "roman": "janama",
@@ -1989,7 +1989,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "janama maraṇa kā phera miṭā de hātha meṁ hai tere",
-    "english": "{4,5:Erase}{3: the cycle}{2: of}{0: birth}{1: and death;}{8: it lies}{7: in}{9: your}{6: hands,}",
+    "english": "{4,5:wipe out }{3:the round }{2:of }{0:birth }{1:and death; }{8:it is }{7:in }{9:your }{6:hands,}",
     "words": [
       {
         "roman": "janama",
@@ -2011,25 +2011,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "phera",
-        "gloss": "cycle; round; circuit",
+        "gloss": "round",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "miṭā",
-        "gloss": "erase; efface; extinguish",
+        "gloss": "wipe out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "give; do for me (benefactive imperative)",
+        "gloss": "do it for me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hātha",
-        "gloss": "hand; hands",
+        "gloss": "hands",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2041,13 +2041,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "is; lies",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tere",
-        "gloss": "your; in your power",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2084,11 +2084,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hātha meṁ hai tere",
-    "english": "{2:It lies}{1: in}{3: your}{0: hands.}",
+    "english": "{2:it is }{1:in }{3:your }{0:hands.}",
     "words": [
       {
         "roman": "hātha",
-        "gloss": "hand; hands",
+        "gloss": "hands",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2100,7 +2100,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "is; lies",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2143,7 +2143,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nācūm̐ gāūm̐ mana bahalāūm̐",
-    "english": "{0:I dance,}{1: I sing,}{3: I gladden} my{2: mind,}",
+    "english": "{0:I dance, }{1:I sing, }{2,3:I gladden my heart.}",
     "words": [
       {
         "roman": "nācūm̐",
@@ -2159,13 +2159,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mana",
-        "gloss": "mind; heart as the seat of feeling",
+        "gloss": "heart",
         "concept_key": "manas",
         "preserve_in_english": false
       },
       {
         "roman": "bahalāūm̐",
-        "gloss": "I gladden; I delight; I divert",
+        "gloss": "I gladden",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2202,7 +2202,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nācūm̐ gāūm̐ mana bahalāūm̐",
-    "english": "{0:I dance,}{1: I sing,}{3: I gladden} my{2: mind,}",
+    "english": "{0:I dance, }{1:I sing, }{2,3:I gladden my heart.}",
     "words": [
       {
         "roman": "nācūm̐",
@@ -2218,13 +2218,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mana",
-        "gloss": "mind; heart as the seat of feeling",
+        "gloss": "heart",
         "concept_key": "manas",
         "preserve_in_english": false
       },
       {
         "roman": "bahalāūm̐",
-        "gloss": "I gladden; I delight; I divert",
+        "gloss": "I gladden",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2255,11 +2255,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ananta terī śaraṇa",
-    "english": "{0:Anant }{2:takes refuge }{1:in You.}",
+    "english": "{0:Anant }{2:takes shelter }{1:in you.}",
     "words": [
       {
         "roman": "ananta",
-        "gloss": "infinite; Anant, the poet’s signature",
+        "gloss": "infinite; the poet’s pen name; Anant Thorat",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2271,7 +2271,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇa",
-        "gloss": "refuge; shelter; sanctuary",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       }

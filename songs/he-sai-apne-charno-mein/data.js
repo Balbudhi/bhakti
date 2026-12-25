@@ -102,7 +102,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "He Sāī̃ apne caraṇõ mẽ ham sabko zarā sī jagah de",
-    "english": "{0:O }{1:Sai, }{2,3,4:at your own feet, }{10:give }{5,6:all of us }{7,8,9:a little place}",
+    "english": "{0:O }{1:Sāī, }{2,3,4:at your feet, }{10:give }{5,6:us all }{7,8,9:a little room.}",
     "words": [
       {
         "roman": "He",
@@ -215,7 +215,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhulā de ki ham kaun ha͠i,",
-    "english": "{0,1:Make us forget }{2,4:who }{3:we }{5:are, }",
+    "english": "{0,1:Make us forget }{2,4:who }{3:we }{5:are,}",
     "words": [
       {
         "roman": "Bhulā",
@@ -304,7 +304,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bas tere hī caraṇõ mẽ rahne de,",
-    "english": "{0:Just }{6:let us }{5:remain }{4:at }{1:your }{3:feet }{2:alone, }",
+    "english": "{0:just }{6:let us }{5:stay }{4:at }{1:your }{3:feet }{2:alone.}",
     "words": [
       {
         "roman": "Bas",
@@ -417,7 +417,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Raṅg sugandh bhar ke tū ham sabko phūl banā denā",
-    "english": "{2,3:Filling }{5,6:us }{0:with color }{1:and fragrance, }{4,8,9:make }{5,6:all of us }{7:into flowers}",
+    "english": "{2,3:Fill }{5:us }{0:with color }{1:and fragrance }{4,8,9:and turn }{6:us all }{7:into flowers;}",
     "words": [
       {
         "roman": "Raṅg",
@@ -439,7 +439,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "having (participle marker)",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -475,7 +475,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "denā",
-        "gloss": "give; make into (completed action)",
+        "gloss": "give; make into",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -524,7 +524,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ik rāt ke lie hī sahī,",
-    "english": "{5:Even if }{4:only }{3,2:for }{0:a single }{1:night, }",
+    "english": "{5:even if }{4:only }{2,3:for }{0:one }{1:night,}",
     "words": [
       {
         "roman": "Ik",
@@ -601,7 +601,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tere caraṇõ mẽ khilne de",
-    "english": "{3,4:Let us bloom }{2:at }{0:your }{1:feet.}",
+    "english": "{3,4:let us bloom }{2:at }{0:your }{1:feet.}",
     "words": [
       {
         "roman": "Tere",
@@ -714,7 +714,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ham gāte rahẽ guṇ tere sadā, ham ha͠ste rahẽ terī śaraṇ mẽ",
-    "english": "{0:May we }{5:always }{2:keep }{1:singing }{4:your }{3:praises, }{6:may we }{8:keep }{7:smiling }{11:in }{9:your }{10:refuge}",
+    "english": "{0:May we }{5:always }{2:be }{1:singing }{4:your }{3:praises, }{6:may we }{8:be }{7:laughing }{11:in }{9:your }{10:shelter;}",
     "words": [
       {
         "roman": "Ham",
@@ -833,7 +833,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ham se tum parīkṣā mat lenā,",
-    "english": "{4:Do not }{0,1,2:put us }{3,5:to the test, }",
+    "english": "{2,4:do not }{5:put }{0,1:us }{3:to the test,}",
     "words": [
       {
         "roman": "Ham",
@@ -910,7 +910,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ham hārẽge to ro dẽge,",
-    "english": "{0,1,2:If we lose, }{3,4:we will weep, }",
+    "english": "{0:we }{1,2:would lose, }{3,4:and burst into tears.}",
     "words": [
       {
         "roman": "Ham",
@@ -1017,7 +1017,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ham pāp-puṇya ko kyā jānẽ, bacā de hamẽ is uljhan se",
-    "english": "{0,3:What do we }{4:know }{1,2:of sin and merit? }{5,6,7:Save us }{10:from }{8:this }{9:entanglement}",
+    "english": "{3:What }{0:do we }{4:know }{1,2:of sin and merit? }{5,6,7:Save us }{10:from }{8:this }{9:tangle;}",
     "words": [
       {
         "roman": "Ham",
@@ -1033,7 +1033,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "to; regarding (accusative marker)",
+        "gloss": "to; regarding",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1124,7 +1124,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ham tere gīt sadā gāẽ,",
-    "english": "{0:May we }{3:always }{4:sing }{1:your }{2:songs, }",
+    "english": "{0:let us }{3:always }{4:sing }{1:your }{2:songs,}",
     "words": [
       {
         "roman": "Ham",
@@ -1207,7 +1207,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hamẽ terī hī yādõ mẽ khone de,",
-    "english": "{6:Let }{0:us }{5:lose ourselves }{4:in }{3:remembrance }{1:of you }{2:alone, }",
+    "english": "{6:let }{0:us }{5:be lost }{4:in }{3:thoughts }{1:of you }{2:alone.}",
     "words": [
       {
         "roman": "Hamẽ",
@@ -1223,13 +1223,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "only; alone",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yādõ",
-        "gloss": "remembrances; memories",
+        "gloss": "memories; thoughts",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1241,13 +1241,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "khone",
-        "gloss": "losing oneself; being absorbed",
+        "gloss": "being lost",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de,",
-        "gloss": "let; allow",
+        "gloss": "let",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1296,7 +1296,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ham sabko zarā sī jagah de",
-    "english": "{5:Give }{0,1:all of us }{2,3,4:a little place}",
+    "english": "{5:Give }{0,1:us all }{2,3,4:a little room.}",
     "words": [
       {
         "roman": "Ham",

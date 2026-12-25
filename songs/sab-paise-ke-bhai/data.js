@@ -40,7 +40,7 @@ window.SONG_LINES = {
     "source": "सब पैसा के भाई",
     "sourceLanguage": "hi",
     "roman": "Sab paisā ke bhāī",
-    "english": "{0:Everyone }is {1,2:money’s }{3:brother,}",
+    "english": "{0:Everyone is }{1,2:money’s }{3:brother,}",
     "words": [
       {
         "roman": "Sab",
@@ -52,7 +52,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "of; belonging to (money is pictured as their brother)"
+        "gloss": "of"
       },
       {
         "roman": "bhāī",
@@ -91,11 +91,11 @@ window.SONG_LINES = {
     "source": "भाई सब पैसा के भाई",
     "sourceLanguage": "hi",
     "roman": "Bhāī sab paisā ke bhāī",
-    "english": "{0:O brother, }{1:everyone }is {2,3:money’s }{4:brother,}",
+    "english": "{0:brother, }{1:everyone is }{2,3:money’s }{4:brother;}",
     "words": [
       {
         "roman": "Bhāī",
-        "gloss": "O brother [vocative]"
+        "gloss": "O brother"
       },
       {
         "roman": "sab",
@@ -107,7 +107,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "of; belonging to (money is pictured as their brother)"
+        "gloss": "of"
       },
       {
         "roman": "bhāī",
@@ -152,7 +152,7 @@ window.SONG_LINES = {
     "source": "दिल का साथी नहीं कोई",
     "sourceLanguage": "hi",
     "roman": "Dil kā sāthī nahīñ koī",
-    "english": "{3,4:There is no }{2:companion }{1:of }{0:the heart.}",
+    "english": "{0,1:the heart has }{3,4:no }{2:friend.}",
     "words": [
       {
         "roman": "Dil",
@@ -160,15 +160,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "kā",
-        "gloss": "of [masculine singular genitive postposition]"
+        "gloss": "of"
       },
       {
         "roman": "sāthī",
-        "gloss": "companion"
+        "gloss": "companion; friend"
       },
       {
         "roman": "nahīñ",
-        "gloss": "not / there is none"
+        "gloss": "not"
       },
       {
         "roman": "koī",
@@ -217,15 +217,15 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Khāne",
-        "gloss": "eating [oblique infinitive verbal noun]"
+        "gloss": "eating"
       },
       {
         "roman": "pīne",
-        "gloss": "drinking [oblique infinitive verbal noun]"
+        "gloss": "drinking"
       },
       {
         "roman": "ko",
-        "gloss": "for [dative postposition]"
+        "gloss": "for"
       },
       {
         "roman": "paisā",
@@ -233,11 +233,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "hove",
-        "gloss": "there is / exists [dialectal 3rd person singular present/subjunctive]"
+        "gloss": "there is"
       },
       {
         "roman": "to",
-        "gloss": "then / if"
+        "gloss": "then"
       }
     ],
     "grammarNote": "Paired oblique verbal nouns governed by postposition 'ko'. 'hove' is a dialectal 3sg form of honā.",
@@ -284,7 +284,7 @@ window.SONG_LINES = {
     "source": "जोरू बंदगी करे",
     "sourceLanguage": "hi",
     "roman": "Jorū bandagī kare",
-    "english": "{0:the wife }{2:offers }{1:humble service.}",
+    "english": "{0:the wife }{1:bows and }{2:serves;}",
     "words": [
       {
         "roman": "Jorū",
@@ -292,11 +292,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bandagī",
-        "gloss": "obeisance / respectful service"
+        "gloss": "bowing; humble service"
       },
       {
         "roman": "kare",
-        "gloss": "does / performs [3rd person singular]"
+        "gloss": "does"
       }
     ],
     "grammarNote": "Subject-Object-Verb (SOV) structure with habitual/present verb 'kare'.",
@@ -325,7 +325,7 @@ window.SONG_LINES = {
     "source": "एक दिन खाना नहीं मिले तो",
     "sourceLanguage": "hi",
     "roman": "Eka din khānā nahīñ mile to",
-    "english": "{5:If }{3,4:there is no }{2:food }{0,1:for even one day,}",
+    "english": "{5:if }{0:one }{1:day }{3,4:brings no }{2:food,}",
     "words": [
       {
         "roman": "Eka",
@@ -345,11 +345,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "mile",
-        "gloss": "is obtained / is received [3rd person singular subjunctive/present]"
+        "gloss": "is obtained"
       },
       {
         "roman": "to",
-        "gloss": "then / if"
+        "gloss": "then"
       }
     ],
     "grammarNote": "Dative-experiencer construction with unexpressed oblique beneficiary; 'Eka din' functions as an adverbial phrase of time.",
@@ -396,23 +396,23 @@ window.SONG_LINES = {
     "source": "फिर के जवाब करे",
     "sourceLanguage": "hi",
     "roman": "Phir ke javāb kare",
-    "english": "{0,1:she turns around }{2,3:and retorts.}",
+    "english": "{0,1:she turns round }{2,3:and snaps back.}",
     "words": [
       {
         "roman": "Phir",
-        "gloss": "turning / having turned"
+        "gloss": "turning"
       },
       {
         "roman": "ke",
-        "gloss": "having [-ing conjunctive participle marker]"
+        "gloss": "of"
       },
       {
         "roman": "javāb",
-        "gloss": "reply / retort"
+        "gloss": "answer; a sharp reply"
       },
       {
         "roman": "kare",
-        "gloss": "does / gives [3rd person singular]"
+        "gloss": "does"
       }
     ],
     "grammarNote": "Conjunctive participle 'Phir ke' modifying the compound verbal predicate 'javāb kare'. Subject is elided from v1-2.",
@@ -447,7 +447,7 @@ window.SONG_LINES = {
     "source": "भाई बंद और बहिन साले",
     "sourceLanguage": "hi",
     "roman": "Bhāī band aur bahin sāle",
-    "english": "{0:Brothers, }{1:kinsmen, }{3:sisters, }{2,4:and brothers-in-law—}",
+    "english": "{0:Brothers, }{1:kin, }{3:sisters }{2:and }{4:brothers-in-law:}",
     "words": [
       {
         "roman": "Bhāī",
@@ -455,7 +455,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "band",
-        "gloss": "kinsmen / relatives"
+        "gloss": "kinsmen"
       },
       {
         "roman": "aur",
@@ -508,31 +508,31 @@ window.SONG_LINES = {
     "source": "कौन किसी का नहीं रे प्यारे",
     "sourceLanguage": "hi",
     "roman": "Kaun kisī kā nahīñ re pyāre",
-    "english": "{0:no one }{2,3:belongs to }{1:anyone, }{4:O }{5:dear one!}",
+    "english": "{0,3:none }{1,2:belongs to anyone, }{4:my }{5:dear.}",
     "words": [
       {
         "roman": "Kaun",
-        "gloss": "who / no one [rhetorical]"
+        "gloss": "who"
       },
       {
         "roman": "kisī",
-        "gloss": "anyone's [oblique of koī]"
+        "gloss": "anyone's"
       },
       {
         "roman": "kā",
-        "gloss": "of [genitive postposition]"
+        "gloss": "of"
       },
       {
         "roman": "nahīñ",
-        "gloss": "not / is not"
+        "gloss": "not"
       },
       {
         "roman": "re",
-        "gloss": "O [vocative particle]"
+        "gloss": "O"
       },
       {
         "roman": "pyāre",
-        "gloss": "dear one / beloved"
+        "gloss": "dear one"
       }
     ],
     "grammarNote": "Rhetorical question with negative particle 'nahīñ' functioning as an emphatic negative statement ('None belongs to anyone'). 're pyāre' is a vocative phrase.",
@@ -579,23 +579,23 @@ window.SONG_LINES = {
     "source": "कहत कबीर सुन भाई",
     "sourceLanguage": "hi",
     "roman": "Kahat Kabīr sun bhāī",
-    "english": "{1:Kabīr }{0:says: }{2:listen, }{3:O brother!}",
+    "english": "{1:Kabīr }{0:says: }{2:listen, }{3:brother!}",
     "words": [
       {
         "roman": "Kahat",
-        "gloss": "says [imperfective participle / 3rd person singular present]"
+        "gloss": "says"
       },
       {
         "roman": "Kabīr",
-        "gloss": "poet-saint"
+        "gloss": "the poet"
       },
       {
         "roman": "sun",
-        "gloss": "listen [imperative 2nd person]"
+        "gloss": "listen"
       },
       {
         "roman": "bhāī",
-        "gloss": "O brother [vocative]"
+        "gloss": "O brother"
       }
     ],
     "grammarNote": "'Kahat' is archaic/dialectal 3sg present. 'sun' is bare 2nd person intimate/familiar imperative governing vocative 'bhāī'.",

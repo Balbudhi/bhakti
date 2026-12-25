@@ -85,7 +85,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "To kai lāj hamārī",
-    "english": "{3:My }{2:honor }rests {1:with }{0:you.}",
+    "english": "{3:My }{2:honor }{1:rests with }{0:you,}",
     "words": [
       {
         "roman": "To",
@@ -125,7 +125,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Prabh jīu",
-    "english": "{0,1:O revered Lord!}",
+    "english": "{0,1:dear Lord!}",
     "words": [
       {
         "roman": "Prabh",
@@ -133,7 +133,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīu",
-        "gloss": "reverential honorific address"
+        "gloss": "dear one; revered"
       }
     ],
     "nameTable": false,
@@ -177,7 +177,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṭh",
-        "gloss": "throat; with nīl, blue-throated; Śiva"
+        "gloss": "throat; blue-throated, Śiva"
       },
       {
         "roman": "Narhari",
@@ -309,7 +309,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāvan pavan ahārī",
-    "english": "{0:pure one, }{2:who feeds upon }{1:air!}",
+    "english": "{0:pure one, }{1,2:who live on air!}",
     "words": [
       {
         "roman": "Pāvan",
@@ -363,7 +363,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mādhav mahā jot Madhu mardan",
-    "english": "{0:Mādhava, }{1:great }{2:light, }{4:destroyer }of {3:Madhu,}",
+    "english": "{0:Mādhava, }{1:great }{2:light, }{4:destroyer }{3:of Madhu,}",
     "words": [
       {
         "roman": "Mādhav",
@@ -417,7 +417,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Mān",
-        "gloss": "pride; here, crusher of pride, with mardan (crusher) understood from the preceding line"
+        "gloss": "pride; “crusher” carries over from the line before"
       },
       {
         "roman": "Mukand",
@@ -497,7 +497,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nirbikh narak nivārī",
-    "english": "{0:without poison, }{2:who wards off }{1:hell!}",
+    "english": "{0:without poison, }{2:who keep us from }{1:hell!}",
     "words": [
       {
         "roman": "Nirbikh",
@@ -509,7 +509,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nivārī",
-        "gloss": "one who wards off; here, protects the supplicant from hell"
+        "gloss": "one who wards off"
       }
     ],
     "nameTable": false,
@@ -545,7 +545,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kripāsindh kāl trai darsī",
-    "english": "{0:Ocean of compassion, }{3:seer }of {2:the three }{1:times,}",
+    "english": "{0:Ocean of compassion, }{3:seer }{2:of the three }{1:times,}",
     "words": [
       {
         "roman": "Kripāsindh",
@@ -585,7 +585,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kukrit pranāsankārī",
-    "english": "{1:destroyer }of {0:evil deeds!}",
+    "english": "{1:destroyer }{0:of evil deeds!}",
     "words": [
       {
         "roman": "Kukrit",
@@ -659,7 +659,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Anbikār astārī",
-    "english": "{0:Unchanging, }{1:sword-bearer!}",
+    "english": "{0:unchanging, }{1:sword in hand!}",
     "words": [
       {
         "roman": "Anbikār",
@@ -703,7 +703,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hau matimand caran saranāgat",
-    "english": "{0:I, }{1:slow of understanding, }{3:come for refuge }at {2:your feet;}",
+    "english": "{0:I, }{1:slow of mind, }{3:come for refuge }{2:to your feet;}",
     "words": [
       {
         "roman": "Hau",
@@ -755,7 +755,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kar gahi lehu ubārī",
-    "english": "{1:take }{0:my hand }and {3:rescue }{2:me.}",
+    "english": "{1:take hold of }{0:my hand }{3:and rescue }{2:me.}",
     "words": [
       {
         "roman": "Kar",
@@ -767,7 +767,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lehu",
-        "gloss": "please do for me; imperative"
+        "gloss": "please do"
       },
       {
         "roman": "ubārī",
@@ -1187,18 +1187,18 @@ window.SONG_SEQUENCE = [
 window.SONG_TIMINGS = [
   {
     "start": 0.3,
-    "end": 6.0
+    "end": 6
   },
   {
-    "start": 6.0,
+    "start": 6,
     "end": 8.5
   },
   {
     "start": 8.5,
-    "end": 22.0
+    "end": 22
   },
   {
-    "start": 22.0,
+    "start": 22,
     "end": 24.4
   },
   {
@@ -1251,10 +1251,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 134.3,
-    "end": 145.0
+    "end": 145
   },
   {
-    "start": 145.0,
+    "start": 145,
     "end": 152.8
   },
   {
@@ -1335,10 +1335,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 318.8,
-    "end": 321.0
+    "end": 321
   },
   {
-    "start": 321.0,
+    "start": 321,
     "end": 331.6
   },
   {
@@ -1447,14 +1447,14 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 545.6,
-    "end": 547.0
+    "end": 547
   },
   {
-    "start": 547.0,
-    "end": 558.0
+    "start": 547,
+    "end": 558
   },
   {
-    "start": 558.0,
+    "start": 558,
     "end": 559.8
   },
   {
@@ -1479,10 +1479,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 595.5,
-    "end": 597.0
+    "end": 597
   },
   {
-    "start": 597.0,
+    "start": 597,
     "end": 613.3
   },
   {

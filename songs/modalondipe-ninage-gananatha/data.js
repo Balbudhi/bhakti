@@ -63,11 +63,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "modalondipe ninage gaṇanātha",
-    "english": "{0:First I bow} {1:to you}, {2:Gaṇanātha}.",
+    "english": "{0:First I bow}{1: to you,}{2: Gaṇanātha.}",
     "words": [
       {
         "roman": "modalondipe",
-        "gloss": "first I bow; sung contraction of modalu vandipe"
+        "gloss": "first I bow"
       },
       {
         "roman": "ninage",
@@ -111,7 +111,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vandipe ninage gaṇanātha gaṇanātha",
-    "english": "{0:I bow} {1:to you}, {2:Gaṇanātha}, {3:Gaṇanātha}.",
+    "english": "{0:I bow}{1: to you,}{2: Gaṇanātha,}{3: Gaṇanātha.}",
     "words": [
       {
         "roman": "vandipe",
@@ -157,7 +157,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vandipe ninage gaṇanātha",
-    "english": "{0:I bow} {1:to you}, {2:Gaṇanātha}.",
+    "english": "{0:I bow}{1: to you,}{2: Gaṇanātha.}",
     "words": [
       {
         "roman": "vandipe",
@@ -199,7 +199,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "banda vighna kaḷeyō",
-    "english": "{2:Remove} {1:the obstacle} {0:that has come}!",
+    "english": "{2:Clear away}{1: the obstacle}{0: that has come!}",
     "words": [
       {
         "roman": "banda",
@@ -211,7 +211,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaḷeyō",
-        "gloss": "remove it; affectionate imperative"
+        "gloss": "remove it"
       }
     ],
     "nameTable": false,
@@ -229,7 +229,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṇanātha",
-    "english": "{0:Gaṇanātha}!",
+    "english": "{0:Gaṇanātha!}",
     "words": [
       {
         "roman": "gaṇanātha",
@@ -275,7 +275,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hinde rāvaṇanu madadinda ninna pūjisade",
-    "english": "{0:Long ago}, {1:Rāvaṇa}, {2:out of pride}, {4:without worshipping} {3:you}…",
+    "english": "{0:Long ago}{1: Rāvaṇa,}{2: in his pride,}{4: did not worship}{3: you}",
     "words": [
       {
         "roman": "hinde",
@@ -291,7 +291,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ninna",
-        "gloss": "you; object of worship"
+        "gloss": "you"
       },
       {
         "roman": "pūjisade",
@@ -325,11 +325,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sanda raṇadali gaṇanātha",
-    "english": "{0:perished} {1:in battle}, {2:Gaṇanātha}.",
+    "english": "{0:and perished}{1: in battle,}{2: Gaṇanātha.}",
     "words": [
       {
         "roman": "sanda",
-        "gloss": "passed away; perished, with Rāvaṇa as the preceding subject"
+        "gloss": "perished"
       },
       {
         "roman": "raṇadali",
@@ -373,11 +373,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sanda raṇadali gaṇanātha gaṇanātha",
-    "english": "{0:perished} {1:in battle}, {2:Gaṇanātha}, {3:Gaṇanātha}.",
+    "english": "{0:and perished}{1: in battle,}{2: Gaṇanātha,}{3: Gaṇanātha.}",
     "words": [
       {
         "roman": "sanda",
-        "gloss": "passed away; perished, with Rāvaṇa as the preceding subject"
+        "gloss": "perished"
       },
       {
         "roman": "raṇadali",
@@ -425,11 +425,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "modalondipe ninage gaṇanātha gaṇanātha",
-    "english": "{0:First I bow} {1:to you}, {2:Gaṇanātha}, {3:Gaṇanātha}.",
+    "english": "{0:First I bow}{1: to you,}{2: Gaṇanātha,}{3: Gaṇanātha.}",
     "words": [
       {
         "roman": "modalondipe",
-        "gloss": "first I bow; sung contraction of modalu vandipe"
+        "gloss": "first I bow"
       },
       {
         "roman": "ninage",
@@ -483,7 +483,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ādiyalli dharmarāja pūjisida ninna pāda",
-    "english": "{2:Having} {0:first} {2:worshipped} {3:your} {4:feet}, {1:Dharmarāja}…",
+    "english": "{0:First of all,}{1: Dharmarāja}{2: worshipped}{3: your}{4: feet}",
     "words": [
       {
         "roman": "ādiyalli",
@@ -533,7 +533,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sādhisida rājya gaṇanātha",
-    "english": "{0:won back} {1:his kingdom}, {2:O Gaṇanātha}.",
+    "english": "{0:and won back}{1: his kingdom,}{2: Gaṇanātha.}",
     "words": [
       {
         "roman": "sādhisida",
@@ -581,7 +581,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sādhisida rājya gaṇanātha gaṇanātha",
-    "english": "{0:won back} {1:his kingdom}, {2:O Gaṇanātha}, {3:Gaṇanātha}.",
+    "english": "{0:and won back}{1: his kingdom,}{2: Gaṇanātha,}{3: Gaṇanātha.}",
     "words": [
       {
         "roman": "sādhisida",
@@ -639,7 +639,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maṅgaḷamūruti guru raṅgaviṭṭhalana pāda",
-    "english": "{0:O auspicious} {1:form}, {4:the feet }{3:of }{2:the teacher} {3:Raṅgaviṭṭhala}…",
+    "english": "{0:Auspicious}{1: one,}{4: the feet}{2: of the Guru,}{3: Raṅgaviṭṭhala—}",
     "words": [
       {
         "roman": "maṅgaḷa",
@@ -647,19 +647,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūruti",
-        "gloss": "form; address to Gaṇanātha"
+        "gloss": "form"
       },
       {
         "roman": "guru",
-        "gloss": "spiritual teacher; Raṅgaviṭṭhala"
+        "gloss": "spiritual teacher; Raṅgaviṭṭhala himself"
       },
       {
         "roman": "raṅgaviṭṭhalana",
-        "gloss": "of the Lord of Paṇḍharpur; Raṅgaviṭṭhala, Viṣṇu/Kṛṣṇa"
+        "gloss": "Raṅgaviṭṭhala, the poet’s own name for the Lord; Kṛṣṇa"
       },
       {
         "roman": "pāda",
-        "gloss": "feet; object of the following bestowal"
+        "gloss": "feet"
       }
     ],
     "nameTable": false,
@@ -689,15 +689,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hiṅgade pālisō gaṇanātha",
-    "english": "{1:grant them} {0:without ceasing}, {2:Gaṇanātha}.",
+    "english": "{1:grant me those}{0: without fail,}{2: Gaṇanātha.}",
     "words": [
       {
         "roman": "hiṅgade",
-        "gloss": "without ceasing or withdrawing"
+        "gloss": "without fail"
       },
       {
         "roman": "pālisō",
-        "gloss": "bestow; kindly grant them, referring to the preceding feet"
+        "gloss": "kindly grant them"
       },
       {
         "roman": "gaṇanātha",
@@ -737,15 +737,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hiṅgade pālisō gaṇanātha gaṇanātha",
-    "english": "{1:grant them} {0:without ceasing}, {2:Gaṇanātha}, {3:Gaṇanātha}.",
+    "english": "{1:grant me those}{0: without fail,}{2: Gaṇanātha,}{3: Gaṇanātha.}",
     "words": [
       {
         "roman": "hiṅgade",
-        "gloss": "without ceasing or withdrawing"
+        "gloss": "without fail"
       },
       {
         "roman": "pālisō",
-        "gloss": "bestow; kindly grant them, referring to the preceding feet"
+        "gloss": "kindly grant them"
       },
       {
         "roman": "gaṇanātha",
@@ -783,7 +783,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vandipe ninage gaṇanātha",
-    "english": "{0:I bow} {1:to you}, {2:Gaṇanātha}.",
+    "english": "{0:I bow}{1: to you,}{2: Gaṇanātha.}",
     "words": [
       {
         "roman": "vandipe",
@@ -963,10 +963,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 40.4,
-    "end": 46.0
+    "end": 46
   },
   {
-    "start": 46.0,
+    "start": 46,
     "end": 52.3
   },
   {
@@ -975,10 +975,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 63.2,
-    "end": 66.0
+    "end": 66
   },
   {
-    "start": 66.0,
+    "start": 66,
     "end": 71.8
   },
   {

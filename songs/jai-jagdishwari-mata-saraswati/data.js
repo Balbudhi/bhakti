@@ -61,17 +61,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Jagadīśvarī māta Sarasvatī",
-    "english": "{0:Victory to }{1:the Sovereign of the universe, }{2:Mother }{3:Sarasvatī!}",
+    "english": "{0:Victory to }{1:the Queen of the universe, }{2:Mother }{3:Sarasvatī!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory / all glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Jagadīśvarī",
-        "gloss": "Sovereign of the universe; Sarasvatī",
+        "gloss": "ruler of the universe; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -83,7 +83,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sarasvatī",
-        "gloss": "possessing flowing waters; Goddess of speech and learning; Sarasvatī",
+        "gloss": "flowing one; Goddess of speech and learning; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -149,7 +149,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śaraṇāgata pratipālanahārī",
-    "english": "{2:Protector of }{1:those who seek }{0:refuge!}",
+    "english": "{2:You who care for all }{1:who come to you }{0:for refuge!}",
     "words": [
       {
         "roman": "Śaraṇ",
@@ -159,13 +159,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āgata",
-        "gloss": "one who has come to, sought",
+        "gloss": "come to; having come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pratipālanahārī",
-        "gloss": "protectress / sustainer and nurturer (pratipālana + -hārī)",
+        "gloss": "protectress and nurturer",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -208,7 +208,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Candra bimba sama vadana virāje",
-    "english": "{2:Like }{1:the orb }{0:of the moon, }{3:Your face }{4:shines resplendent;}",
+    "english": "{3:Your face }{4:shines }{2:like }{1:the full disc }{0:of the moon;}",
     "words": [
       {
         "roman": "Candra",
@@ -218,25 +218,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bimba",
-        "gloss": "orb; the round form of the moon here",
+        "gloss": "disc",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sama",
-        "gloss": "like / resembling / equal to",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vadana",
-        "gloss": "face / countenance",
+        "gloss": "face",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "virāje",
-        "gloss": "shines / looks resplendent / is radiant",
+        "gloss": "shines in splendour",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -283,31 +283,31 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Śīśa",
-        "gloss": "on the head / crown of head",
+        "gloss": "on the head",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mukuṭa",
-        "gloss": "crown / diadem",
+        "gloss": "crown",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mālā",
-        "gloss": "garland / necklace",
+        "gloss": "garland",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gala",
-        "gloss": "on the neck / around the throat",
+        "gloss": "on the neck",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhārī",
-        "gloss": "wearing / bearing / adorned with",
+        "gloss": "wearing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -350,11 +350,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vīṇā vāma aṅga meṁ sohe",
-    "english": "{0:The veena }{4:shines beautifully }{3:along }{1:your left }{2:side,}",
+    "english": "{0:The vīṇā }{4:rests so gracefully }{1,3:at Your left }{2:side,}",
     "words": [
       {
         "roman": "Vīṇā",
-        "gloss": "lute / veena",
+        "gloss": "lute",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -366,19 +366,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "aṅga",
-        "gloss": "side / limb / body",
+        "gloss": "side; body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in / upon / along",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sohe",
-        "gloss": "looks beautiful / graces / shines",
+        "gloss": "looks beautiful",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -421,35 +421,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāma gīta dhvani madhura piyārī",
-    "english": "{2:the sound }{0:of Sāmaveda }{1:song }{3:is sweet }{4:and lovely.}",
+    "english": "{2:and the sound }{1:of the song }{0:of the Sāmaveda }{3:is sweet }{4:and dear.}",
     "words": [
       {
         "roman": "Sāma",
-        "gloss": "sacred melody",
+        "gloss": "Sāmaveda; the Veda of melodies",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gīta",
-        "gloss": "song / chanting",
+        "gloss": "song",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhvani",
-        "gloss": "sound / musical resonance",
+        "gloss": "sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madhura",
-        "gloss": "sweet / melodious",
+        "gloss": "sweet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "piyārī",
-        "gloss": "beloved / charming / dearly pleasing",
+        "gloss": "dear; lovely",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -486,7 +486,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śveta vasana kamalāsana sundara",
-    "english": "{0:In white }{1:garments, }{3:beautiful }{2:upon a lotus seat,}",
+    "english": "{0:In white }{1:robes, }{3:lovely }{2:on Your lotus seat,}",
     "words": [
       {
         "roman": "Śveta",
@@ -496,19 +496,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "vasana",
-        "gloss": "garments / attire",
+        "gloss": "garments",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kamalāsana",
-        "gloss": "lotus seat (kamala + āsana) / seated upon a lotus",
+        "gloss": "lotus seat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sundara",
-        "gloss": "beautiful / lovely",
+        "gloss": "beautiful",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -551,23 +551,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Saṅga sakhī śubha haṁsa savārī",
-    "english": "{0:accompanied by }{1:handmaidens, }{4:riding }{2:an auspicious }{3:swan.}",
+    "english": "{0:You come with }{1:Your companions, }{4:riding }{2:a radiant }{3:swan.}",
     "words": [
       {
         "roman": "Saṅga",
-        "gloss": "in company of / with / alongside",
+        "gloss": "together with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakhī",
-        "gloss": "female companions / handmaidens",
+        "gloss": "women companions",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śubha",
-        "gloss": "auspicious / radiant",
+        "gloss": "auspicious; radiant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -579,7 +579,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "savārī",
-        "gloss": "mount / vehicle / riding upon",
+        "gloss": "mount; riding",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -620,7 +620,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Brahmānanda",
-        "gloss": "poet-author's signature name / also bliss of Brahman",
+        "gloss": "bliss of Brahman; the poet’s signature; Svāmī Brahmānand",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -632,13 +632,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāsa",
-        "gloss": "servant / devotee",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumhāro",
-        "gloss": "your / belonging to you",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -675,11 +675,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dī darśana Parabrahma dulārī",
-    "english": "{0:Grant me }{1:the sight of you, }{3:O beloved }{2:of Parabrahman!}",
+    "english": "{0:let me }{1:see You, }{3:O beloved }{2:of Parabrahman!}",
     "words": [
       {
         "roman": "Dī",
-        "gloss": "give / grant / bestow (imperative)",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -691,13 +691,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Parabrahma",
-        "gloss": "Supreme Brahman / Absolute Reality",
+        "gloss": "the supreme, absolute reality",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dulārī",
-        "gloss": "beloved; dear one; darling (feminine)",
+        "gloss": "beloved; dear one; darling",
         "concept_key": "",
         "preserve_in_english": false
       }

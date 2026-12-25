@@ -67,11 +67,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāīṁ Rām Rām jap le,",
-    "english": "{3,4:Chant }{0,1,2:Sai Ram Ram, }",
+    "english": "{3,4:Chant }{0:Sāī }{1:Rām }{2:Rām,}",
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the one whose name is sung; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -89,13 +89,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jap",
-        "gloss": "chant; repeat",
+        "gloss": "chant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le,",
-        "gloss": "take (auxiliary marking reflexive benefit)",
+        "gloss": "do it, for your own good",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -132,11 +132,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Uljhan meṁ rahne vāle,",
-    "english": "{3:O you }{2:living }{1:in }{0:confusion, }",
+    "english": "{3:you who }{2:live }{1:in }{0:a tangle;}",
     "words": [
       {
         "roman": "Uljhan",
-        "gloss": "entanglement; confusion; perplexity",
+        "gloss": "tangle, confusion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -148,13 +148,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahne",
-        "gloss": "living; dwelling; remaining",
+        "gloss": "living",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāle,",
-        "gloss": "O one who / O dweller",
+        "gloss": "one who",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -227,11 +227,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāīṁ Rām ko manā le, Sāīṁ Rām Rām gā le",
-    "english": "{3,4:Propitiate }{0,1,2:Sai Ram, }{8,9:sing }{5,6,7:Sai Ram Ram}",
+    "english": "{3,4:win over }{0,1,2:Sāī Rām, }{8,9:sing }{5:Sāī }{6:Rām }{7:Rām.}",
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the one to be won over; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -243,25 +243,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "[accusative/dative marker]",
+        "gloss": "marks who is won over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "manā",
-        "gloss": "propitiate; win over; revere",
+        "gloss": "win over",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le,",
-        "gloss": "take (auxiliary marking reflexive benefit)",
+        "gloss": "take, do for yourself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the one whose name is sung; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -285,7 +285,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "le",
-        "gloss": "take (auxiliary marking reflexive benefit)",
+        "gloss": "take, do for yourself",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -346,7 +346,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mānav janam hai hīrā, isko saphal banā le",
-    "english": "{0:Human }{1:birth }{2:is }{3:a diamond, }{6,7:make }{4:it }{5:fruitful}",
+    "english": "{0:This human }{1:birth }{2:is }{3:a diamond; }{5,6,7:make }{4:it }{5:count.}",
     "words": [
       {
         "roman": "Mānav",
@@ -356,7 +356,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "janam",
-        "gloss": "birth; incarnation",
+        "gloss": "birth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -374,13 +374,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "isko",
-        "gloss": "this; it",
+        "gloss": "it",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saphal",
-        "gloss": "fruitful; meaningful; fulfilled",
+        "gloss": "fruitful",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -392,7 +392,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "le",
-        "gloss": "take (auxiliary marking reflexive benefit)",
+        "gloss": "do it, for your own good",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -435,11 +435,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Har sā̃s pe raṭe jā,",
-    "english": "{4:Keep }{3:repeating }{2:with }{0:every }{1:breath, }",
+    "english": "{2:With }{0:every }{1:breath }{4:keep }{3:repeating}",
     "words": [
       {
         "roman": "Har",
-        "gloss": "every; each",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -451,19 +451,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pe",
-        "gloss": "on; with; at",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raṭe",
-        "gloss": "repeating; chanting",
+        "gloss": "repeating",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jā,",
-        "gloss": "go on; keep (continuative auxiliary)",
+        "gloss": "go on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -494,11 +494,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāīṁ Rām bhole-bhāle,",
-    "english": "{0,1:Sai Ram, }{2:innocent and guileless, }",
+    "english": "{0,1:Sāī Rām, }{2:the simple-hearted.}",
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the simple-hearted one; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -510,7 +510,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhole-bhāle,",
-        "gloss": "innocent; guileless; simple-hearted and benevolent",
+        "gloss": "simple-hearted, guileless",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -595,17 +595,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāīṁ yād meṁ tū kho jā, Sāīṁ kā ab to ho jā",
-    "english": "{3,4,5:Lose yourself }{2:in }{0:Sai's }{1:remembrance, }{10,11:become }{6,7:Sai's own }{8,9:now}",
+    "english": "{3,4,5:Lose yourself }{2:in }{1:the thought }{0:of Sāī; }{8:now, }{9:at last, }{10,11:become }{6,7:Sāī’s own.}",
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the one remembered; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yād",
-        "gloss": "remembrance; memory",
+        "gloss": "memory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -617,7 +617,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tū",
-        "gloss": "you (singular)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -629,19 +629,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jā,",
-        "gloss": "go (auxiliary marking absorption/transition)",
+        "gloss": "go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the one to belong to; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (genitive marker)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -653,19 +653,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed; at least (emphatic particle)",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "be; become",
+        "gloss": "be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jā",
-        "gloss": "go (auxiliary marking transition)",
+        "gloss": "go",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -726,17 +726,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Melā calā-calī kā, śubh karm bīj bo jā",
-    "english": "{0:This is a fair }{2:where }{1:everyone must leave; }{6,7:sow }{5:the seeds }{3:of good }{4:deeds}",
+    "english": "{0:This fair }{2:is }{1:already packing up; }{6:sow }{5:the seeds }{3:of good }{4:deeds }{7:as you go.}",
     "words": [
       {
         "roman": "Melā",
-        "gloss": "fair; gathering",
+        "gloss": "fair",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "calā-calī",
-        "gloss": "departing; passing away; imminent departure",
+        "gloss": "the bustle of leaving",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -748,13 +748,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śubh",
-        "gloss": "auspicious; virtuous; good",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karm",
-        "gloss": "deeds; actions",
+        "gloss": "deeds",
         "concept_key": "karma",
         "preserve_in_english": false
       },
@@ -772,7 +772,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jā",
-        "gloss": "go (auxiliary marking departure / completion)",
+        "gloss": "go",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -815,11 +815,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bītī kā kyā hai śikvā,",
-    "english": "{2:What }{4:complaint }{3:is there }{0,1:of the past, }",
+    "english": "{2,3:Why }{4:complain }{1:of }{0:what is past?}",
     "words": [
       {
         "roman": "Bītī",
-        "gloss": "that which has passed; the past",
+        "gloss": "what has passed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -843,7 +843,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śikvā,",
-        "gloss": "complaint; grievance; lament",
+        "gloss": "complaint",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -886,35 +886,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āge ko pag baṛhā le,",
-    "english": "{3,4:Take }{2:a step }{0,1:forward, }",
+    "english": "{3,4:Take }{2:a step }{0,1:forward.}",
     "words": [
       {
         "roman": "Āge",
-        "gloss": "forward; ahead",
+        "gloss": "ahead",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to; toward",
+        "gloss": "toward",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pag",
-        "gloss": "step; footstep",
+        "gloss": "step",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baṛhā",
-        "gloss": "advance; extend; move forward",
+        "gloss": "advance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le,",
-        "gloss": "take (auxiliary marking reflexive benefit)",
+        "gloss": "do it, for your own good",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -975,35 +975,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jīvan kī avadhi thoṛī, prīti na Sāīṁ joṛī",
-    "english": "{2:The span }{1:of }{0:life }{3:is short; }{5:you have not }{7:formed a bond }{4:of love }{6:with Sāī.}",
+    "english": "{0,1:Life’s }{2:span }{3:is short, }{5:and you have not }{7:joined }{4:your love }{6:to Sāī.}",
     "words": [
       {
         "roman": "Jīvan",
-        "gloss": "life; lifespan",
+        "gloss": "life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avadhi",
-        "gloss": "span; duration; allotted period",
+        "gloss": "span",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thoṛī,",
-        "gloss": "short; brief; little",
+        "gloss": "short",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prīti",
-        "gloss": "love; devotional affection",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1015,13 +1015,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the one to be loved; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "joṛī",
-        "gloss": "joined; bound; attached",
+        "gloss": "joined",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1082,7 +1082,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mṛtyu kā kyā bharosā, ā jāe kab nigoṛī",
-    "english": "{2:What }{3:certainty }{0,1:is there about death—}{6:when }{7:that wretched one }{4,5:might arrive?}",
+    "english": "{2:Who }{3:can be sure }{1:of }{0:death? }{6:Any moment }{7:the wretch }{4,5:may come.}",
     "words": [
       {
         "roman": "Mṛtyu",
@@ -1104,7 +1104,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bharosā,",
-        "gloss": "certainty; trust; reliance",
+        "gloss": "certainty",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1116,19 +1116,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāe",
-        "gloss": "may arrive / go (subjunctive auxiliary)",
+        "gloss": "may",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kab",
-        "gloss": "when; at any unpredictable moment",
+        "gloss": "when",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nigoṛī",
-        "gloss": "wretched; supportless; accursed one",
+        "gloss": "wretched creature",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1171,7 +1171,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dṛg khol bol mū̃h se,",
-    "english": "{1:Open }{0:your eyes }and {2:speak }{3,4:aloud, }",
+    "english": "{1:Open }{0:your eyes, }{2:say }{3,4:aloud,}",
     "words": [
       {
         "roman": "Dṛg",
@@ -1187,7 +1187,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "speak; utter",
+        "gloss": "say",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1199,7 +1199,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "se,",
-        "gloss": "from; with",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1236,17 +1236,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jay Bābā Śirḍī vāle,",
-    "english": "{0:Victory }{1:to Baba }{2,3:of Shirdi, }",
+    "english": "{0:“Glory }{1:to Bābā }{2,3:of Śirḍī!”}",
     "words": [
       {
         "roman": "Jay",
-        "gloss": "victory; glory",
+        "gloss": "glory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bābā",
-        "gloss": "father; revered master",
+        "gloss": "father",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1258,7 +1258,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāle,",
-        "gloss": "O dweller of / O one of",
+        "gloss": "the one of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1319,7 +1319,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Terā Dās 'Dās' dātā, baṛ śraddhā se manātā",
-    "english": "{0:Your }{1:servant }{2:'Das', }{3:O Giver, }{7:reveres You }{6:with }{4:great }{5:faith}",
+    "english": "{0:Your }{1:servant }{2:‘Dās’, }{3:O Giver, }{7:entreats You }{6:with }{4:great }{5:faith.}",
     "words": [
       {
         "roman": "Terā",
@@ -1329,31 +1329,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "Dās",
-        "gloss": "servant; devotee",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "'Dās'",
-        "gloss": "poet's signature pen-name",
+        "gloss": "servant; the poet’s pen name; Dās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dātā,",
-        "gloss": "O Giver; O Benefactor",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baṛ",
-        "gloss": "great; deep; abundant",
+        "gloss": "great",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śraddhā",
-        "gloss": "faith; trusting devotional commitment",
+        "gloss": "faith",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1365,7 +1365,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "manātā",
-        "gloss": "reveres; propitiates; celebrates",
+        "gloss": "entreats",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1420,11 +1420,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Subh-o-śām maiṁ hameśā, carṇoṁ meṁ sar navātā",
-    "english": "{0:Morning and evening }{1:I }{2:always }{6:bow }{5:my head }{3,4:at Your feet}",
+    "english": "{0:Morning and evening, }{2:always, }{1:I }{6:bow }{5:my head }{4:at }{3:Your feet.}",
     "words": [
       {
         "roman": "Subh-o-śām",
-        "gloss": "morning and evening; day and night",
+        "gloss": "morning and evening",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1436,19 +1436,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hameśā,",
-        "gloss": "always; continuously",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "carṇoṁ",
-        "gloss": "feet (honorific holy feet)",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "at; in",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1460,7 +1460,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "navātā",
-        "gloss": "bows; lowers in reverence",
+        "gloss": "bows",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1497,7 +1497,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ab merī bhī banānā,",
-    "english": "{0:Now }{3:mend }{1:my plight }{2:as well, }",
+    "english": "{0:Now }{3:set }{1:mine }{3:right }{2:too,}",
     "words": [
       {
         "roman": "Ab",
@@ -1507,19 +1507,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "merī",
-        "gloss": "my (plight / ruined condition)",
+        "gloss": "mine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "also; too",
+        "gloss": "too",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banānā,",
-        "gloss": "mend; make right; resolve",
+        "gloss": "mend, set right",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1550,23 +1550,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bigṛī banāne vāle,",
-    "english": "{1,2:O Mender }{0:of ruined fortunes, }",
+    "english": "{2:You who }{1:set right }{0:what is ruined!}",
     "words": [
       {
         "roman": "Bigṛī",
-        "gloss": "that which is ruined; spoiled condition",
+        "gloss": "what is ruined",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banāne",
-        "gloss": "making; mending; restoring",
+        "gloss": "mending",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāle,",
-        "gloss": "O One who / O Redeemer",
+        "gloss": "the one who",
         "concept_key": "",
         "preserve_in_english": false
       }

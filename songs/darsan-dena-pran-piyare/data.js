@@ -34,23 +34,23 @@ window.SONG_LINES = {
     "source": "दरसन देना प्राण पियारे",
     "sourceLanguage": "hi",
     "roman": "darasana denā prāṇa piyāre",
-    "english": "{1:Grant }{0:me sight of You, }O {3:beloved }{2:of my life-breath!}",
+    "english": "{0,1:Let me see You, }{2:my life’s }{3:beloved!}",
     "words": [
       {
         "roman": "darasana",
-        "gloss": "vision / divine sight / darshan"
+        "gloss": "sight"
       },
       {
         "roman": "denā",
-        "gloss": "give / grant"
+        "gloss": "give"
       },
       {
         "roman": "prāṇa",
-        "gloss": "life-breath / life"
+        "gloss": "life; life-breath"
       },
       {
         "roman": "piyāre",
-        "gloss": "beloved / dear one"
+        "gloss": "beloved"
       }
     ],
     "grammarNote": "The infinitive 'denā' functions as a polite imperative. 'prāṇa piyāre' is a vocative nominal compound/phrase.",
@@ -85,15 +85,15 @@ window.SONG_LINES = {
     "source": "दरसन देना",
     "sourceLanguage": "hi",
     "roman": "darasana denā",
-    "english": "{1:Grant }{0:me sight of You!}",
+    "english": "{0,1:Let me see You!}",
     "words": [
       {
         "roman": "darasana",
-        "gloss": "vision / divine sight / darshan"
+        "gloss": "sight"
       },
       {
         "roman": "denā",
-        "gloss": "give / grant"
+        "gloss": "give"
       }
     ],
     "grammarNote": "Elliptical predicate phrase composed of noun object + infinitive-imperative verb.",
@@ -116,7 +116,7 @@ window.SONG_LINES = {
     "source": "नन्दलाला मेरे नैनन के प्यारे",
     "sourceLanguage": "hi",
     "roman": "nandalālā mere nainana ke pyāre",
-    "english": "{0:O Nandalala, }{4:beloved }{3:of }{1:my }{2:eyes!}",
+    "english": "{0:O Nandalāla, }{4:beloved }{3:of }{1:my }{2:eyes,}",
     "words": [
       {
         "roman": "nandalālā",
@@ -124,7 +124,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mere",
-        "gloss": "my / of mine"
+        "gloss": "my"
       },
       {
         "roman": "nainana",
@@ -136,7 +136,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pyāre",
-        "gloss": "beloved / darling"
+        "gloss": "beloved"
       }
     ],
     "grammarNote": "'nainana' is the Braj oblique plural of 'naina' (eyes), governed by the genitive postposition 'ke' in masculine agreement with 'pyāre'.",
@@ -177,23 +177,23 @@ window.SONG_LINES = {
     "source": "दीनानाथ दयाल सकल गुण",
     "sourceLanguage": "hi",
     "roman": "dīnānātha dayāla sakala guṇa",
-    "english": "{0,1:O merciful Lord of the humble, }full of {2:every }{3:virtue!}",
+    "english": "{0:O Lord of the poor, }{1:merciful, }{2:full of every }{3:virtue,}",
     "words": [
       {
         "roman": "dīnānātha",
-        "gloss": "Lord of the humble / destitute"
+        "gloss": "Lord of the poor and helpless"
       },
       {
         "roman": "dayāla",
-        "gloss": "compassionate / merciful"
+        "gloss": "compassionate"
       },
       {
         "roman": "sakala",
-        "gloss": "all / entire"
+        "gloss": "all"
       },
       {
         "roman": "guṇa",
-        "gloss": "virtues / qualities"
+        "gloss": "virtues"
       }
     ],
     "grammarNote": "'dīnānātha' is a tatpuruṣa compound (dīna + nātha). 'sakala guṇa' is an elliptical epithet representing 'sakala-guṇa-nidhāna' (abode of all virtues).",
@@ -228,11 +228,11 @@ window.SONG_LINES = {
     "source": "दीनानाथ",
     "sourceLanguage": "hi",
     "roman": "dīnānātha",
-    "english": "{0:O Lord of the humble!}",
+    "english": "{0:O Lord of the poor!}",
     "words": [
       {
         "roman": "dīnānātha",
-        "gloss": "Lord of the humble / destitute"
+        "gloss": "Lord of the poor and helpless"
       }
     ],
     "grammarNote": "Vocative tatpuruṣa compound isolated in musical improvisation.",
@@ -249,19 +249,19 @@ window.SONG_LINES = {
     "source": "दीनानाथ सकल गुण",
     "sourceLanguage": "hi",
     "roman": "dīnānātha sakala guṇa",
-    "english": "{0:O Lord of the humble, }full of {1:every }{2:virtue!}",
+    "english": "{0:O Lord of the poor, }{1:full of every }{2:virtue,}",
     "words": [
       {
         "roman": "dīnānātha",
-        "gloss": "Lord of the humble / destitute"
+        "gloss": "Lord of the poor and helpless"
       },
       {
         "roman": "sakala",
-        "gloss": "all / whole"
+        "gloss": "all"
       },
       {
         "roman": "guṇa",
-        "gloss": "virtues / qualities"
+        "gloss": "virtues"
       }
     ],
     "grammarNote": "Elliptical vocative phrase consisting of a compound title and an adjectival-noun phrase.",
@@ -290,27 +290,27 @@ window.SONG_LINES = {
     "source": "दीनानाथ दयाल दयाल सकल गुण",
     "sourceLanguage": "hi",
     "roman": "dīnānātha dayāla dayāla sakala guṇa",
-    "english": "{0:O Lord of the humble—}{1:merciful, }{2:merciful, }full of {3:every }{4:virtue!}",
+    "english": "{0:O Lord of the poor, }{1:merciful, }{2:merciful, }{3:full of every }{4:virtue,}",
     "words": [
       {
         "roman": "dīnānātha",
-        "gloss": "Lord of the humble / destitute"
+        "gloss": "Lord of the poor and helpless"
       },
       {
         "roman": "dayāla",
-        "gloss": "compassionate / merciful"
+        "gloss": "compassionate"
       },
       {
         "roman": "dayāla",
-        "gloss": "compassionate / merciful"
+        "gloss": "compassionate"
       },
       {
         "roman": "sakala",
-        "gloss": "all / entire"
+        "gloss": "all"
       },
       {
         "roman": "guṇa",
-        "gloss": "virtues / qualities"
+        "gloss": "virtues"
       }
     ],
     "grammarNote": "Reduplication of the adjective 'dayāla' serves as emotional and melodic intensification.",
@@ -351,19 +351,19 @@ window.SONG_LINES = {
     "source": "नवकिशोर सुंदर मुखवारे",
     "sourceLanguage": "hi",
     "roman": "navakiśora sundara mukhavāre",
-    "english": "{0:O ever-youthful one }with a {1:beautiful }{2:face!}",
+    "english": "{0:ever-fresh youth }{1:with the lovely }{2:face!}",
     "words": [
       {
         "roman": "navakiśora",
-        "gloss": "ever-youthful / fresh adolescent youth"
+        "gloss": "ever-youthful"
       },
       {
         "roman": "sundara",
-        "gloss": "beautiful / lovely"
+        "gloss": "beautiful"
       },
       {
         "roman": "mukhavāre",
-        "gloss": "one having a face / one of [such] countenance"
+        "gloss": "one having a face"
       }
     ],
     "grammarNote": "'navakiśora' is a karmadhāraya compound (nava + kiśora). 'mukhavāre' uses the Braj possessive/agentive suffix '-vāre' attached to 'mukha' (face).",
@@ -389,26 +389,40 @@ window.SONG_LINES = {
     ]
   },
   "manmohan-man-rukatan-roko": {
-    "source": "मनमोहन मन रुकतां रोको",
+    "source": "मनमोहन मन रुकत न रोको",
     "sourceLanguage": "hi",
-    "roman": "manomohana mana rukatāṁ roko",
-    "english": "{0:O Mind-Enchanter, }{3:restrain }{1:the mind }{2:as it falters!}",
+    "roman": "manomohana mana rukata na roko",
+    "english": "{0:Enchanter of the mind, }{1:my mind }{4:when held back }{3:will not }{2:stop;}",
     "words": [
       {
         "roman": "manomohana",
-        "gloss": "enchanter of the mind; Kṛṣṇa"
+        "gloss": "enchanter of the mind; Kṛṣṇa",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind / heart"
+        "gloss": "mind",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
-        "roman": "rukatāṁ",
-        "gloss": "while stopping / hesitating / halting"
+        "roman": "rukata",
+        "gloss": "while stopping",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "na",
+        "gloss": "stop",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "roko",
-        "gloss": "stop / restrain / hold"
+        "gloss": "held back",
+        "concept_key": "",
+        "preserve_in_english": false
       }
     ],
     "grammarNote": "'manomohana' is a vocative compound (mana + mohana). 'rukatāṁ' is an imperfective/adverbial participle of 'rukanā' with Braj nasalization; 'roko' is a direct second-person imperative.",
@@ -426,15 +440,21 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "रुकतां",
+        "text": "रुकत",
         "wordIndices": [
           2
         ]
       },
       {
-        "text": "रोको",
+        "text": "न",
         "wordIndices": [
           3
+        ]
+      },
+      {
+        "text": "रोको",
+        "wordIndices": [
+          4
         ]
       }
     ]
@@ -443,11 +463,11 @@ window.SONG_LINES = {
     "source": "दरसन की चित चाह हमारे",
     "sourceLanguage": "hi",
     "roman": "darasana kī cita cāha hamāre",
-    "english": "{4:In my }{2:heart }{3:is the longing }{1:to }{0:behold You.}",
+    "english": "{4:in my }{2:heart }{3:is the longing }{0,1:to see You.}",
     "words": [
       {
         "roman": "darasana",
-        "gloss": "vision / divine sight / darshan"
+        "gloss": "sight"
       },
       {
         "roman": "kī",
@@ -455,15 +475,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "cita",
-        "gloss": "mind / heart / consciousness"
+        "gloss": "heart"
       },
       {
         "roman": "cāha",
-        "gloss": "desire / longing / yearning"
+        "gloss": "longing"
       },
       {
         "roman": "hamāre",
-        "gloss": "our / my"
+        "gloss": "my"
       }
     ],
     "grammarNote": "'kī' is the feminine genitive postposition agreeing with feminine noun 'cāha'. 'cita' functions locatively ('in the mind') without an overt postposition; 'hamāre' is the Braj first-person possessive.",
@@ -504,19 +524,19 @@ window.SONG_LINES = {
     "source": "रसिक खुशाल मिलन की आशा",
     "sourceLanguage": "hi",
     "roman": "rasika khuśāla milana kī āśā",
-    "english": "{0:Rasik }{1:Khushal }{4:longs }{3:for }{2:union,}",
+    "english": "{0:Rasik }{1:Khuśāl }{4:hopes }{3:for }{2:the meeting;}",
     "words": [
       {
         "roman": "rasika",
-        "gloss": "connoisseur of relish / Rasik"
+        "gloss": "one who savours love; the poet’s name; Rasik"
       },
       {
         "roman": "khuśāla",
-        "gloss": "blissful / Khushal"
+        "gloss": "glad; the poet’s name; Khuśāl"
       },
       {
         "roman": "milana",
-        "gloss": "meeting / union"
+        "gloss": "meeting"
       },
       {
         "roman": "kī",
@@ -524,7 +544,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āśā",
-        "gloss": "hope / longing / expectation"
+        "gloss": "hope; longing"
       }
     ],
     "grammarNote": "'rasika khuśāla' forms the poet's signature compound/name. 'kī' agrees in feminine gender with 'āśā'.",
@@ -565,11 +585,11 @@ window.SONG_LINES = {
     "source": "आशा",
     "sourceLanguage": "hi",
     "roman": "āśā",
-    "english": "{0:Hope...}",
+    "english": "{0:hope…}",
     "words": [
       {
         "roman": "āśā",
-        "gloss": "hope / longing / expectation"
+        "gloss": "hope; longing"
       }
     ],
     "grammarNote": "Feminine singular abstract noun isolated during melodic development.",
@@ -586,27 +606,27 @@ window.SONG_LINES = {
     "source": "निसदिन सुमिरन ध्यान लगा रे",
     "sourceLanguage": "hi",
     "roman": "nisadina sumirana dhyāna lagā re",
-    "english": "{0:Night and day, }{3:apply yourself to }{1:remembrance }and {2:meditation}{4:!}",
+    "english": "{0:night and day, }{4:O heart, }{3:give yourself }{1:to remembering }{2:and to meditation.}",
     "words": [
       {
         "roman": "nisadina",
-        "gloss": "night and day / continuously"
+        "gloss": "night and day"
       },
       {
         "roman": "sumirana",
-        "gloss": "remembrance / recitation"
+        "gloss": "remembrance"
       },
       {
         "roman": "dhyāna",
-        "gloss": "meditation / contemplation"
+        "gloss": "meditation"
       },
       {
         "roman": "lagā",
-        "gloss": "fix / apply / attach"
+        "gloss": "apply, give yourself to"
       },
       {
         "roman": "re",
-        "gloss": "O! / hey!"
+        "gloss": "O, a call to the heart"
       }
     ],
     "grammarNote": "'nisadina' is an adverbial dvigu/dvandva compound (niśi + dina). 'sumirana dhyāna' is a coordinate nominal pair acting as the object of the imperative verb 'lagā'; 're' is a vocative discourse particle.",

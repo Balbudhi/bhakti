@@ -4,35 +4,29 @@ Known unfinished work, so nobody rediscovers it or takes it for a blocker. Remov
 it is settled. New songs are not listed here: the queue is `.transcription/local-bhajans.txt`
 and `python3 scripts/song.py todo`.
 
-**Older English that still reads like a draft.** The songs published before 24 November 2026
-began as pipeline drafts and were corrected rather than rewritten. 129 of them need the English
-written again under the current standard, and 156 more are worth a reading. The lists and how they
-were chosen are in [`data/translation-rework-2026-12-25.json`](../data/translation-rework-2026-12-25.json).
-Never touch owner-written English; ask which songs those are before starting.
+**Sung words still in doubt.** These remain after the reading of 25 December 2026, when every song published before 24 November was read against dictionaries, printed editions where they exist, and its recording. Each line carries the best supported reading. Fix one when a new source turns up.
 
-**Passages whose meaning is still open.** Songs marked `needs_source_review` in
-[`data/translation-review-status.json`](../data/translation-review-status.json), with the exact
-question and evidence in `data/translation-review-2026-11-25.json`. Fix one when you have a new
-source or are already working on that song; this is not a reason for a library-wide review. When
-one is settled, update its entry.
-
-**Doubtful readings noted on 23 November 2026**, not resolved in any later record. Check the
-current line first:
-
-| Song | Lines |
-|---|---|
-| `durga-apaduddharashtakam` | ākhilākrodhanā |
-| `harivarasanam` | l007 nartanālasam |
-| `endaro-mahanubhavulu` | l009, l017 |
-| `rajabidiyolaginda-kasturi-ranga` | l011, l018 |
-| `pavamana-jagada-prana` | l017 |
-| `pradnya-vivardhan-stotra` | 4b |
-| `narayani-stuti` | stavyaparā, saṅkhyeya |
-| `mangala-slokagalu` | l026, l027 |
-| `shyamala-dandakam` | l024, l026, l071 |
-| `madhyahna-aarti` | 034, 089, 137, 143, 153, 160–163 |
-| `kakad-aarti` | 198, 201, 216 |
-| `devimahatmya-chapter-12` | v011 |
+| Song | Line | Question |
+|---|---|---|
+| `baishi-pahacha` | 17-f, 17-m | Which seventeen *kaḷā* the seventeenth step means |
+| `chi-chi-naruladeti-jivanamu` | l008 | *kammi* (true) is in no dictionary |
+| `chittaja-guruda-neeku` | l007 | What is likened to emeralds |
+| `duniya-se-door` | tum-jaan-yogya | *jān yogya*, as it sounds, or *jān ayogya* (thinking me unworthy) |
+| `durga-apaduddharashtakam` | nyamekakhilakrodhana | *akrodhanā* (free of wrath), beside *krodhaniṣṭhā* |
+| `ganapat-vighna-haran` | ashta-siddha-nava-vidha | *nava vidhā*, as it sounds, or *nava nidhi* |
+| `jai-mahakali-aarti` | verse-3-2 | *dhyātī* |
+| `kaha-dhundhu-sai` | verse4-3 | *anantā*: the poet or the Lord |
+| `kya-tan-majhata` | v4-janam-janam-2 | *āsā* (hope) or *pāsā* (near) |
+| `luha-bohi-jae-tumo` | v1-sneha-prema-raaga-preeti | *saurāga* |
+| `main-dharu-tiharo-dhyan` | kalaram-kahe-sun-gandha | Who Gandhā is |
+| `namaskar-mera` | pushpanjali-charanon-men | *anantā*: the poet or the Lord |
+| `namo-namo-vindhyeshwari` | verse-15 | *Pāṭana* |
+| `saasa-haale` | l07 | *biśāṃtī* is in no dictionary |
+| `sai-tum-humse-jaldi-milo` | v1-4 | *diljale* |
+| `shej-aarti` | line-066 | *nirañjane* |
+| `shiv-ka-naam-japo-sansari` | vahin-madan-ki | *ujhārī* |
+| `siddh-bhajo-omkar-avadho` | charan-kaun-charan-dhara, pancha-jaane-nirankara | Who does what in both lines |
+| `sukh-ka-dukh-ka` | the Mainā story | No printed source found |
 
 **Six old trim records fail `audit_youtube_trims.py`** in the main checkout, where the private
 receipts are: `akashi-zep-ghe-re-pakhara`, `anuraniya-thokada`, `arunachala-akshara-mana-malai`,

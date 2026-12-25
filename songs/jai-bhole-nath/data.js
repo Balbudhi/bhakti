@@ -329,47 +329,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pārvatī jī ne ghor tapasyā karake jin trilocanī bhagavān śiv ko pāyā, sāre gaṇ, yakṣ, bhūt, pret jinake iśāroṁ par nācate haiṁ, vo triśūl aur ḍamarūdhārī bhagavān śiv apanī jaṭāoṁ meṁ gaṅgā ko dhāraṇ kie hue haiṁ aur apane bhaktoṁ par sadā amṛt barasāte rahate haiṁ.",
-    "english": "{7:The three-eyed }{8,9,10:Lord Shiva }{6:whom }{0,1,2:Parvati Ji }{11:attained }{5:having performed }{3:severe }{4:penance, }{19:at }{17:whose }{18:gestures }{12:all }{13:the ganas, }{14:yakshas, }{15:spirits, }{16:and phantoms }{20,21:dance, }{22:that }{23:trident- }{24:and }{25:damaru-bearing }{26,27:Lord Shiva }{33,34,35:holds }{31,32,36:the Ganga }{30:in }{28,29:his matted locks }{37:and }{41,44:perpetually }{43,45:showers }{42:nectar }{40:upon }{38:his }{39:devotees.}",
+    "english": "{7:The three-eyed }{8,9,10:Lord Śiva, }{6:whom }{0,1,2:Pārvatī Jī }{11:won }{5:by doing }{3:fierce }{4:penance; }{19:at }{17:whose }{18:signals }{12:all }{13:the gaṇas, }{14:yakṣas, }{15:ghosts }{16:and spirits of the dead }{20,21:dance: }{22:he, }{26,27:Lord Śiva, }{25:bearer }{23:of the trident }{24:and }{25:the ḍamarū, }{33,34,35,36:holds }{31,32:the Gaṅgā }{30:in }{28,29:his matted locks }{37:and }{41:forever }{43,44,45:rains }{42:nectar }{40:on }{38:his }{39:devotees.}",
     "words": [
       {
         "roman": "pārvatī",
-        "gloss": "mountain-born one; Śiva’s consort; Pārvatī",
+        "gloss": "daughter of the mountain; Śiva’s wife",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honorific particle",
+        "gloss": "respected one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ne",
-        "gloss": "ergative case marker",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghor",
-        "gloss": "intense; severe; rigorous",
+        "gloss": "fierce",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tapasyā",
-        "gloss": "austere penance; ascetic discipline",
+        "gloss": "penance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karake",
-        "gloss": "having performed",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jin",
-        "gloss": "which; whom (relative pronoun oblique plural/honorific)",
+        "gloss": "whom",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -381,25 +381,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavān",
-        "gloss": "Blessed Lord",
+        "gloss": "the Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "accusative postposition (object marker)",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāyā,",
-        "gloss": "attained; obtained,",
+        "gloss": "won",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -411,43 +411,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇ,",
-        "gloss": "attendant spirits; ganas,",
+        "gloss": "gaṇas, Śiva’s troop of attendants",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yakṣ,",
-        "gloss": "nature spirits; yakshas,",
+        "gloss": "yakṣas, nature spirits",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūt,",
-        "gloss": "spirits; ghosts,",
+        "gloss": "ghosts",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pret",
-        "gloss": "disembodied spirits; phantoms",
+        "gloss": "spirits of the dead",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jinake",
-        "gloss": "whose; at whose (relative possessive oblique honorific)",
+        "gloss": "whose",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "iśāroṁ",
-        "gloss": "gestures; signals; beckoning cues",
+        "gloss": "signals",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "par",
-        "gloss": "upon; at",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -459,13 +459,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "haiṁ,",
-        "gloss": "are,",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vo",
-        "gloss": "that; that very",
+        "gloss": "he",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -483,73 +483,73 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍamarūdhārī",
-        "gloss": "bearer of the pellet drum (damaru)",
+        "gloss": "bearer of the ḍamarū",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagavān",
-        "gloss": "Blessed Lord",
+        "gloss": "the Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apanī",
-        "gloss": "his own (reflexive possessive feminine)",
+        "gloss": "his own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaṭāoṁ",
-        "gloss": "matted locks of hair (oblique plural)",
+        "gloss": "matted locks",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in; within",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṅgā",
-        "gloss": "the sacred Ganges river, personified as a goddess",
+        "gloss": "the sacred river; goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "accusative postposition",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhāraṇ",
-        "gloss": "holding; bearing; carrying",
+        "gloss": "holding",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kie",
-        "gloss": "having done / placed (perfect participle)",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hue",
-        "gloss": "being (participial auxiliary)",
+        "gloss": "being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ",
-        "gloss": "are / is (honorific present)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -561,49 +561,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "apane",
-        "gloss": "his own (reflexive possessive oblique masculine plural)",
+        "gloss": "his own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaktoṁ",
-        "gloss": "devotees (oblique plural)",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "par",
-        "gloss": "upon",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadā",
-        "gloss": "always; perpetually",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "amṛt",
-        "gloss": "nectar of immortality; life-giving grace",
+        "gloss": "nectar of immortality",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "barasāte",
-        "gloss": "raining down; showering",
+        "gloss": "raining",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahate",
-        "gloss": "continuing to remain (frequentative/continuous aspect)",
+        "gloss": "keeping on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ.",
-        "gloss": "are / is (honorific present).",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -646,35 +646,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ḍamarū kā rūp maiṁ dharūṁ",
-    "english": "{3:May I }{4:assume }{1,2:the form of }{0:the damaru}",
+    "english": "{3:Let me }{4:take }{1,2:the form of }{0:your drum,}",
     "words": [
       {
         "roman": "ḍamarū",
-        "gloss": "small hourglass drum associated with Śiva",
+        "gloss": "Śiva’s small hourglass drum",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūp",
-        "gloss": "form; appearance",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiṁ",
-        "gloss": "I (first-person singular pronoun)",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharūṁ",
-        "gloss": "may I assume; let me take on (1st person singular subjunctive)",
+        "gloss": "let me take on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -717,35 +717,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mālā banake gale meṁ rahūṁ",
-    "english": "{1:May I become }{0:a garland }{4:and remain }{3:around }{2:your neck}",
+    "english": "{1:let me be }{0:a garland }{4:and rest }{3:around }{2:your neck.}",
     "words": [
       {
         "roman": "mālā",
-        "gloss": "garland; rosary",
+        "gloss": "garland",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banake",
-        "gloss": "having become (conjunctive participle)",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gale",
-        "gloss": "neck; throat (masculine oblique singular)",
+        "gloss": "neck",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in; around; upon",
+        "gloss": "around",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahūṁ",
-        "gloss": "may I remain; let me stay (1st person singular subjunctive)",
+        "gloss": "let me stay",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -788,35 +788,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay bhole nāth jay mahādev",
-    "english": "{0:Victory to }{1,2:Bholenath, }{3:victory to }{4:Mahadev}",
+    "english": "{0:Hail, }{1,2:Bholenāth! }{3:Hail, }{4:Mahādev!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhole",
-        "gloss": "innocent; guileless; simple-hearted (vocative/oblique)",
+        "gloss": "simple-hearted, guileless; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāth",
-        "gloss": "Lord; master; protector",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahādev",
-        "gloss": "Great God; Śiva",
+        "gloss": "great god; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -865,41 +865,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "janam janam kī pyās bujhā lūṁ",
-    "english": "{4,5:May I quench }{3:the thirst }{2:of }{0,1:birth after birth}",
+    "english": "{4,5:Let me quench }{3:the thirst }{2:of }{0,1:life after life.}",
     "words": [
       {
         "roman": "janam",
-        "gloss": "birth; lifetime",
+        "gloss": "birth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janam",
-        "gloss": "birth; lifetime (reduplication indicating repetition across lives)",
+        "gloss": "birth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pyās",
-        "gloss": "thirst; longing",
+        "gloss": "thirst",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bujhā",
-        "gloss": "quench; extinguish (causative verb stem)",
+        "gloss": "quenching",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lūṁ",
-        "gloss": "may I take for myself (1st person singular subjunctive auxiliary of lenā)",
+        "gloss": "let me",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -936,29 +936,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bam bam bhole nāth",
-    "english": "{0:Bam }{1:bam }{2,3:Bholenath}",
+    "english": "{0:Bam, }{1:bam, }{2,3:Bholenāth!}",
     "words": [
       {
         "roman": "bam",
-        "gloss": "sacred sound syllable associated with Shiva",
+        "gloss": "Śiva’s cry",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bam",
-        "gloss": "sacred sound syllable (reduplicated)",
+        "gloss": "Śiva’s cry",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhole",
-        "gloss": "innocent; guileless",
+        "gloss": "simple-hearted, guileless; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāth",
-        "gloss": "Lord; master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1037,71 +1037,71 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bam bam bhole... jay bhole nāth, bam bam bhole... jay mahādev",
-    "english": "{0:Bam }{1:bam }{2:Bhole... }{3:Victory to }{4,5:Bholenath, }{6:bam }{7:bam }{8:Bhole... }{9:Victory to }{10:Mahadev}",
+    "english": "{0:Bam, }{1:bam, }{2:Bhole... }{3:Hail, }{4,5:Bholenāth! }{6:Bam, }{7:bam, }{8:Bhole... }{9:Hail, }{10:Mahādev!}",
     "words": [
       {
         "roman": "bam",
-        "gloss": "sacred Shaiva sound syllable",
+        "gloss": "Śiva’s cry",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bam",
-        "gloss": "sacred Shaiva sound syllable",
+        "gloss": "Śiva’s cry",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhole...",
-        "gloss": "innocent Lord...",
+        "gloss": "simple-hearted, guileless; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhole",
-        "gloss": "innocent",
+        "gloss": "simple-hearted, guileless; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāth,",
-        "gloss": "Lord,",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bam",
-        "gloss": "sacred Shaiva sound syllable",
+        "gloss": "Śiva’s cry",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bam",
-        "gloss": "sacred Shaiva sound syllable",
+        "gloss": "Śiva’s cry",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhole...",
-        "gloss": "innocent Lord...",
+        "gloss": "simple-hearted, guileless; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahādev",
-        "gloss": "Great God; Śiva",
+        "gloss": "great god; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1144,23 +1144,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ban ke triśūl maiṁ rahūṁ",
-    "english": "{1:Having }{0:become }{2:the trident, }{3:may I }{4:remain}",
+    "english": "{3:Let me }{4:stay on }{0,1:as }{2:your trident,}",
     "words": [
       {
         "roman": "ban",
-        "gloss": "become (root verb stem)",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having (conjunctive particle)",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "triśūl",
-        "gloss": "trident (three-pointed staff)",
+        "gloss": "trident",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1172,7 +1172,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahūṁ",
-        "gloss": "may I remain; let me stay (1st person singular subjunctive)",
+        "gloss": "let me stay",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1209,29 +1209,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tere saṅg nācatā rahūṁ",
-    "english": "{2,3:May I continue dancing }{0,1:with you}",
+    "english": "{3:let me go on }{2:dancing }{1:with }{0:you.}",
     "words": [
       {
         "roman": "tere",
-        "gloss": "your (informal/intimate oblique second-person)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṅg",
-        "gloss": "with; in company of",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nācatā",
-        "gloss": "dancing (imperfective masculine participle)",
+        "gloss": "dancing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahūṁ",
-        "gloss": "may I continue to remain (1st person singular subjunctive auxiliary)",
+        "gloss": "let me stay",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1274,7 +1274,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhasm kā rūp maiṁ dharūṁ",
-    "english": "{3:May I }{4:assume }{1,2:the form of }{0:sacred ash}",
+    "english": "{3:Let me }{4:take }{1,2:the form of }{0:sacred ash}",
     "words": [
       {
         "roman": "bhasm",
@@ -1284,13 +1284,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūp",
-        "gloss": "form; appearance",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1302,7 +1302,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharūṁ",
-        "gloss": "may I assume; let me take on (1st person singular subjunctive)",
+        "gloss": "let me take on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1351,41 +1351,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rom rom meṁ lipaṭ ke rahūṁ",
-    "english": "{5:May I stay }{3,4:clinging }{2:to }{0,1:every pore of your skin}",
+    "english": "{5:and stay }{3,4:clinging }{2:to }{0,1:every hair of your body.}",
     "words": [
       {
         "roman": "rom",
-        "gloss": "hair of the body; bodily pore",
+        "gloss": "hair of the body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rom",
-        "gloss": "hair of the body (reduplicated: every single pore/hair)",
+        "gloss": "hair of the body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in; across; upon",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lipaṭ",
-        "gloss": "clinging; adhering; wrapping around (verb stem)",
+        "gloss": "clinging",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having (conjunctive particle)",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahūṁ",
-        "gloss": "may I remain; let me abide (1st person singular subjunctive)",
+        "gloss": "let me stay",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1428,23 +1428,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hiran kā rūp maiṁ dharūṁ",
-    "english": "{3:May I }{4:assume }{1,2:the form of }{0:a deer}",
+    "english": "{3:Let me }{4:take }{1,2:the form of }{0:a deer,}",
     "words": [
       {
         "roman": "hiran",
-        "gloss": "deer; antelope",
+        "gloss": "deer",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūp",
-        "gloss": "form; shape",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1456,7 +1456,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharūṁ",
-        "gloss": "may I assume; let me take on (1st person singular subjunctive)",
+        "gloss": "let me take on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1493,29 +1493,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "phir terā āsan banūṁ",
-    "english": "{0:Then }{3:may I become }{1:your }{2:meditation seat}",
+    "english": "{0:then }{3:let me become }{1:your }{2:seat.}",
     "words": [
       {
         "roman": "phir",
-        "gloss": "then; thereafter",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terā",
-        "gloss": "your (informal/intimate masculine possessive)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āsan",
-        "gloss": "seat; meditation mat (deer-skin)",
+        "gloss": "seat, the ascetic’s deerskin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banūṁ",
-        "gloss": "may I become; let me become (1st person singular subjunctive)",
+        "gloss": "let me become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1552,17 +1552,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nirmal dhārā maiṁ banūṁ",
-    "english": "{2:May I }{3:become }{0:a pure }{1:stream}",
+    "english": "{2:Let me }{3:become }{0:a clear }{1:stream,}",
     "words": [
       {
         "roman": "nirmal",
-        "gloss": "pure; clear; free from blemish",
+        "gloss": "clear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhārā",
-        "gloss": "stream; flowing current",
+        "gloss": "stream",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1574,7 +1574,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "banūṁ",
-        "gloss": "may I become; let me become (1st person singular subjunctive)",
+        "gloss": "let me become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1617,35 +1617,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṅgā banake jaṭā meṁ rahūṁ",
-    "english": "{1:May I become }{0:Gaṅgā }{4:and dwell }{3:in }{2:your matted locks}",
+    "english": "{1:let me be }{0:the Gaṅgā }{4:and live }{3:in }{2:your matted locks.}",
     "words": [
       {
         "roman": "gaṅgā",
-        "gloss": "the sacred Ganges river, personified as a goddess",
+        "gloss": "the sacred river; goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banake",
-        "gloss": "having become (conjunctive participle)",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaṭā",
-        "gloss": "matted locks of hair (oblique singular/collective)",
+        "gloss": "matted locks",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in; within",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahūṁ",
-        "gloss": "may I remain; let me dwell (1st person singular subjunctive)",
+        "gloss": "let me stay",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1688,7 +1688,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "candramā kī kiraṇ maiṁ banūṁ",
-    "english": "{3:May I }{4:become }{1,2:a ray of }{0:the moon}",
+    "english": "{3:Let me }{4:become }{1,2:a ray of }{0:the moon,}",
     "words": [
       {
         "roman": "candramā",
@@ -1698,13 +1698,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiraṇ",
-        "gloss": "ray; moonbeam",
+        "gloss": "ray",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1716,7 +1716,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "banūṁ",
-        "gloss": "may I become; let me become (1st person singular subjunctive)",
+        "gloss": "let me become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1759,23 +1759,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mukuṭ meṁ tere maiṁ rahūṁ",
-    "english": "{3:May I }{4:dwell }{1:in }{2:your }{0:crown}",
+    "english": "{3:let me }{4:live }{1:in }{2:your }{0:crown.}",
     "words": [
       {
         "roman": "mukuṭ",
-        "gloss": "crown; diadem; head-ornament",
+        "gloss": "crown",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in; upon",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tere",
-        "gloss": "your (informal/intimate masculine oblique)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1787,7 +1787,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahūṁ",
-        "gloss": "may I remain; let me dwell (1st person singular subjunctive)",
+        "gloss": "let me stay",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1830,17 +1830,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghuṅgharū banake pāyal meṁ rahūṁ",
-    "english": "{1:May I become }{0:a bell }{4:and remain }{3:on }{2:your anklet}",
+    "english": "{1:Let me be }{0:a tiny bell }{4:and stay }{3:on }{2:your anklet,}",
     "words": [
       {
         "roman": "ghuṅgharū",
-        "gloss": "small tinkling ankle-bell",
+        "gloss": "tiny ankle-bell",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banake",
-        "gloss": "having become (conjunctive participle)",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1852,13 +1852,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "meṁ",
-        "gloss": "in; on",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahūṁ",
-        "gloss": "may I remain; let me stay (1st person singular subjunctive)",
+        "gloss": "let me stay",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1901,35 +1901,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tāl banakar tere saṅg rahūṁ",
-    "english": "{1:May I become }{0:the rhythm }{4:and remain }{2,3:with you}",
+    "english": "{1:let me be }{0:the beat }{4:and stay }{2,3:with you.}",
     "words": [
       {
         "roman": "tāl",
-        "gloss": "musical rhythm; beat; cadence",
+        "gloss": "beat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banakar",
-        "gloss": "having become (conjunctive participle)",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tere",
-        "gloss": "your (informal/intimate oblique)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṅg",
-        "gloss": "with; alongside",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahūṁ",
-        "gloss": "may I remain; let me accompany (1st person singular subjunctive)",
+        "gloss": "let me stay",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1960,23 +1960,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṁ namaḥ śivāya",
-    "english": "{0:Om, }{1:salutations }{2:unto Shiva}",
+    "english": "{0:Oṃ, }{1:homage }{2:to Śiva}",
     "words": [
       {
         "roman": "oṁ",
-        "gloss": "sacred primordial syllable",
+        "gloss": "Oṃ, the sacred syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; homage; bowing down (indeclinable)",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śivāya",
-        "gloss": "to the auspicious one; Śiva",
+        "gloss": "to the auspicious one; to Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

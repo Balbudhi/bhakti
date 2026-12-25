@@ -97,11 +97,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīmandirara prathama pāhācaku āsi / banda'i he jagannātha nīḷācaḷabāsī",
-    "english": "{3:Having come}{1: to the first}{2: step}{0: of the sacred temple,}{4: I bow,}{5: O}{6: Jagannath,}{7: dweller of Nilachala.}",
+    "english": "{3:Coming }{1:to the first }{2:step }{0:of the holy temple, }{4:I bow to you, }{5:O }{6:Jagannātha, }{7:dweller on the Blue Mountain.}",
     "words": [
       {
         "roman": "śrīmandirara",
-        "gloss": "of the sacred temple",
+        "gloss": "of the holy temple at Purī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -125,7 +125,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "banda'i",
-        "gloss": "I praise / bow to",
+        "gloss": "I bow in praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -137,13 +137,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagannātha",
-        "gloss": "Lord of the universe; Jagannātha",
+        "gloss": "Lord of the world; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nīḷācaḷabāsī",
-        "gloss": "dweller of the Blue Mountain; Jagannātha",
+        "gloss": "dweller on the Blue Mountain, the temple hill at Purī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -216,7 +216,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dvitīẏa pāhāce prabhu smarili tumaku / mane dhyāyī se yugaḷa cakānayanaku",
-    "english": "{0:On the second}{1: step,}{2: O Lord,}{3: I remembered}{4: you,}{6: meditating}{5: in my mind}{7: on that}{8: pair of}{9: round eyes.}",
+    "english": "{0:On the second }{1:step, }{2:Lord, }{3:I remembered }{4:you, }{6:holding }{5:in my mind }{7:those }{8:two }{9:great round eyes.}",
     "words": [
       {
         "roman": "dvitīẏa",
@@ -238,7 +238,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "smarili",
-        "gloss": "I remembered / called to mind",
+        "gloss": "I remembered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -256,13 +256,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhyāyī",
-        "gloss": "having meditated upon",
+        "gloss": "meditating on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "those / that",
+        "gloss": "those",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -274,7 +274,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cakānayanaku",
-        "gloss": "to the round wheel-like eyes",
+        "gloss": "wheel-round eyes; Jagannātha’s great round eyes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -347,7 +347,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dvitīẏa pāhāce prabhu smarili tumaku / mane dhyāyī se yugaḷa cakānayanaku",
-    "english": "{0:On the second}{1: step,}{2: O Lord,}{3: I remembered}{4: you,}{6: meditating}{5: in my mind}{7: on that}{8: pair of}{9: round eyes.}",
+    "english": "{0:On the second }{1:step, }{2:Lord, }{3:I remembered }{4:you, }{6:holding }{5:in my mind }{7:those }{8:two }{9:great round eyes.}",
     "words": [
       {
         "roman": "dvitīẏa",
@@ -369,7 +369,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "smarili",
-        "gloss": "I remembered / called to mind",
+        "gloss": "I remembered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -387,13 +387,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhyāyī",
-        "gloss": "having meditated upon",
+        "gloss": "meditating on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "those / that",
+        "gloss": "those",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -405,7 +405,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cakānayanaku",
-        "gloss": "to the round wheel-like eyes",
+        "gloss": "wheel-round eyes; Jagannātha’s great round eyes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -472,29 +472,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tṛtīye jagābaḷiā subhadrāṅku smari / tini mūratiṅku duḥkha jaṇā'ili hari",
-    "english": "{0:On the third step,}{3: remembering}{1: Jaga, Balia,}{2: and Subhadra,}{6,7: I made my sorrow known}{4: to the three}{5: forms,}{8: O Hari.}",
+    "english": "{0:On the third, }{3:remembering }{1:Jagā, Baḷiā }{2:and Subhadrā, }{7:I told }{6:my sorrow }{4:to the three }{5:images, }{8:O Hari.}",
     "words": [
       {
         "roman": "tṛtīye",
-        "gloss": "on the third (step)",
+        "gloss": "on the third",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagābaḷiā",
-        "gloss": "Lord of the world and Strong One; Jagannātha and Balabhadra",
+        "gloss": "Jagā the Lord of the world and Baḷiā the strong; Jagannātha and his brother Balabhadra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "subhadrāṅku",
-        "gloss": "to the very auspicious one; Subhadrā",
+        "gloss": "the auspicious one; Subhadrā, their sister",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "smari",
-        "gloss": "having remembered / remembering",
+        "gloss": "having remembered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -506,25 +506,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūratiṅku",
-        "gloss": "to the deities / forms",
+        "gloss": "to the images",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duḥkha",
-        "gloss": "sorrow / distress",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaṇā'ili",
-        "gloss": "I submitted / made known",
+        "gloss": "I made known",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "O remover of evil and sin; Jagannātha",
+        "gloss": "remover of evil and suffering; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -591,7 +591,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caturtha siḍire caṛhi dekhili caupāśe / caturbāhu śrībiṣṇuṅku bhāḷili sarase",
-    "english": "{2:Climbing}{0: onto the fourth}{1: step,}{3: I looked}{4: on all four sides;}{7: I contemplated}{5: four-armed}{6: Sri Vishnu}{8: with delight.}",
+    "english": "{2:Climbing }{0:the fourth }{1:stair, }{3:I looked }{4:to all four sides }{7:and thought }{8:with delight }{6:of holy Viṣṇu, }{5:the four-armed.}",
     "words": [
       {
         "roman": "caturtha",
@@ -601,7 +601,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siḍire",
-        "gloss": "on the stair / step",
+        "gloss": "on the stair",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -613,13 +613,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dekhili",
-        "gloss": "I looked / saw",
+        "gloss": "I looked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caupāśe",
-        "gloss": "on all four sides / all around",
+        "gloss": "on all four sides",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -637,13 +637,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāḷili",
-        "gloss": "I contemplated / meditated upon",
+        "gloss": "I thought of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarase",
-        "gloss": "with devotional delight / sweetness",
+        "gloss": "joyfully",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -734,7 +734,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pañcama pāhāce caṛhi mo pañca indriẏa / prabhuṅku smari muṁ mane mane kali jaẏa",
-    "english": "{2:Climbing}{0: onto the fifth}{1: step,}{7: remembering}{6: the Lord,}{8: I}{11,12: conquered}{3: my}{4: five}{5: senses}{9,10: inwardly in my mind.}",
+    "english": "{2:Climbing }{0:the fifth }{1:step, }{7:remembering }{6:the Lord, }{8:I }{11,12:conquered }{3:my }{4:five }{5:senses }{9,10:silently, within my mind.}",
     "words": [
       {
         "roman": "pañcama",
@@ -768,7 +768,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "indriẏa",
-        "gloss": "sense faculty; one of the five senses",
+        "gloss": "senses",
         "concept_key": "indriya",
         "preserve_in_english": false
       },
@@ -798,19 +798,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mane",
-        "gloss": "in the mind (inwardly)",
+        "gloss": "in the mind; silently",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kali",
-        "gloss": "I did; I made",
+        "gloss": "I made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaẏa",
-        "gloss": "conquest / victory",
+        "gloss": "conquest",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -901,7 +901,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pañcama pāhāce caṛhi mo pañca indriẏa / prabhuṅku smari muṁ mane mane kali jaẏa",
-    "english": "{2:Climbing}{0: onto the fifth}{1: step,}{7: remembering}{6: the Lord,}{8: I}{11,12: conquered}{3: my}{4: five}{5: senses}{9,10: inwardly in my mind.}",
+    "english": "{2:Climbing }{0:the fifth }{1:step, }{7:remembering }{6:the Lord, }{8:I }{11,12:conquered }{3:my }{4:five }{5:senses }{9,10:silently, within my mind.}",
     "words": [
       {
         "roman": "pañcama",
@@ -935,7 +935,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "indriẏa",
-        "gloss": "sense faculty; one of the five senses",
+        "gloss": "senses",
         "concept_key": "indriya",
         "preserve_in_english": false
       },
@@ -965,19 +965,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mane",
-        "gloss": "in the mind (inwardly)",
+        "gloss": "in the mind; silently",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kali",
-        "gloss": "I did; I made",
+        "gloss": "I made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaẏa",
-        "gloss": "conquest / victory",
+        "gloss": "conquest",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1032,7 +1032,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ṣaṣṭha pāhācare ṣaḍaripuṅku tyāgili / mahābāhuṅkara mahākarmaku dhyā'ili",
-    "english": "{0:On the sixth}{1: step,}{3: I renounced}{2: the six inner enemies}{6: and meditated on}{5: the great deeds}{4: of the Great-Armed One.}",
+    "english": "{0:On the sixth }{1:step }{3:I cast off }{2:the six inner enemies }{6:and dwelt on }{5:the mighty deeds }{4:of the Mighty-Armed One.}",
     "words": [
       {
         "roman": "ṣaṣṭha",
@@ -1048,31 +1048,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṣaḍaripuṅku",
-        "gloss": "the six inner enemies (vices)",
+        "gloss": "the six inner enemies: desire, anger, greed, delusion, pride and envy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tyāgili",
-        "gloss": "I renounced / cast off",
+        "gloss": "I gave up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahābāhuṅkara",
-        "gloss": "of the Great-Armed Lord; Jagannātha",
+        "gloss": "of the mighty-armed one; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahākarmaku",
-        "gloss": "to the supreme cosmic deeds",
+        "gloss": "great deeds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyā'ili",
-        "gloss": "I meditated upon",
+        "gloss": "I meditated on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1139,17 +1139,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saptame dekhili tuma dibya cakānetra / sātaloke sātarraṅge tumaku sarbatra",
-    "english": "{0:On the seventh,}{1: I beheld}{2: your}{3: divine}{4: round eyes;}{5: in the seven worlds,}{6: in seven hues,}{7: you are}{8: everywhere.}",
+    "english": "{0:On the seventh }{1:I saw }{2:your }{3:divine }{4:round eyes: }{5:in the seven worlds, }{6:in seven colors, }{7:you, }{8:everywhere.}",
     "words": [
       {
         "roman": "saptame",
-        "gloss": "on the seventh (step)",
+        "gloss": "on the seventh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekhili",
-        "gloss": "I beheld / saw",
+        "gloss": "I saw",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1167,7 +1167,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cakānetra",
-        "gloss": "round wheel-like eyes",
+        "gloss": "wheel-round eyes; Jagannātha’s great round eyes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1179,7 +1179,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sātarraṅge",
-        "gloss": "in seven colors / modes",
+        "gloss": "in seven colors",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1258,41 +1258,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aṣṭame guhāri kali kāṭa aṣṭapāśa / māyāpīṛita bhaktara āhe abināśa",
-    "english": "{0:On the eighth,}{2: I made}{1: an earnest plea:}{3: sever}{4: the eight bonds}{6: of the devotee}{5: afflicted by deceptive worldly appearances,}{7: O}{8: Imperishable One.}",
+    "english": "{0:On the eighth }{2:I made }{1:my plea: }{3:cut }{4:the eight bonds }{6:of your devotee, }{5:tormented by illusion, }{7:O }{8:Imperishable One.}",
     "words": [
       {
         "roman": "aṣṭame",
-        "gloss": "on the eighth (step)",
+        "gloss": "on the eighth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guhāri",
-        "gloss": "earnest prayer / petition",
+        "gloss": "plea; cry for justice",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kali",
-        "gloss": "I did; I made",
+        "gloss": "I made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāṭa",
-        "gloss": "cut / sever (imperative)",
+        "gloss": "cut",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṣṭapāśa",
-        "gloss": "the eight bonds / fetters",
+        "gloss": "the eight bonds that tie the soul",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māyāpīṛita",
-        "gloss": "afflicted by deceptive worldly appearances",
+        "gloss": "tormented by illusion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1310,7 +1310,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "abināśa",
-        "gloss": "Imperishable One",
+        "gloss": "imperishable one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1377,41 +1377,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aṣṭame guhāri kali kāṭa aṣṭapāśa / māyāpīṛita bhaktara āhe abināśa",
-    "english": "{0:On the eighth,}{2: I made}{1: an earnest plea:}{3: sever}{4: the eight bonds}{6: of the devotee}{5: afflicted by deceptive worldly appearances,}{7: O}{8: Imperishable One.}",
+    "english": "{0:On the eighth }{2:I made }{1:my plea: }{3:cut }{4:the eight bonds }{6:of your devotee, }{5:tormented by illusion, }{7:O }{8:Imperishable One.}",
     "words": [
       {
         "roman": "aṣṭame",
-        "gloss": "on the eighth (step)",
+        "gloss": "on the eighth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guhāri",
-        "gloss": "earnest prayer / petition",
+        "gloss": "plea; cry for justice",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kali",
-        "gloss": "I did; I made",
+        "gloss": "I made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāṭa",
-        "gloss": "cut / sever (imperative)",
+        "gloss": "cut",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṣṭapāśa",
-        "gloss": "the eight bonds / fetters",
+        "gloss": "the eight bonds that tie the soul",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māyāpīṛita",
-        "gloss": "afflicted by deceptive worldly appearances",
+        "gloss": "tormented by illusion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1429,7 +1429,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "abināśa",
-        "gloss": "Imperishable One",
+        "gloss": "imperishable one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1508,7 +1508,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nabama pāhāce dṛśya hele nabagraha / yoṛahaste chanti ṭhiā cāhiṁ tuma muhaṁ",
-    "english": "{0:On the ninth}{1: step,}{4: the nine planetary deities}{3: became}{2: visible;}{6: they are}{7: standing}{5: with folded hands,}{8: gazing upon}{9: your}{10: face.}",
+    "english": "{0:On the ninth }{1:step }{4:the nine Planets }{2,3:came into view, }{6,7:standing there }{5:with folded hands, }{8:gazing at }{9:your }{10:face.}",
     "words": [
       {
         "roman": "nabama",
@@ -1524,31 +1524,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "dṛśya",
-        "gloss": "visible / in sight",
+        "gloss": "visible",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hele",
-        "gloss": "they became",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nabagraha",
-        "gloss": "the nine planetary deities",
+        "gloss": "the nine planetary gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yoṛahaste",
-        "gloss": "with folded hands / joined palms",
+        "gloss": "with folded hands",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chanti",
-        "gloss": "they are",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1560,7 +1560,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cāhiṁ",
-        "gloss": "looking toward / gazing at",
+        "gloss": "gazing at",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1633,53 +1633,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "daśame ādinṛsiṁhaṅku smarili jāṇa / daśamahābidyā bimaḷāṅku ye praṇāma",
-    "english": "{0:On the tenth,}{3: know that}{2: I remembered}{1: Adi Narasimha,}{6: and}{7: offered salutation}{5: to Goddess Bimala}{4: of the Ten Mahavidyas.}",
+    "english": "{0:On the tenth, }{3:know, }{2:I remembered }{1:the primal Nṛsiṃha }{6:and }{7:bowed }{5:to Bimaḷā }{4:of the ten Mahāvidyās.}",
     "words": [
       {
         "roman": "daśame",
-        "gloss": "on the tenth (step)",
+        "gloss": "on the tenth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādinṛsiṁhaṅku",
-        "gloss": "Original Man-Lion; Nṛsiṃha",
+        "gloss": "the first Man-Lion; Nṛsiṃha, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "smarili",
-        "gloss": "I remembered / meditated upon",
+        "gloss": "I remembered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāṇa",
-        "gloss": "know indeed / truly",
+        "gloss": "know",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "daśamahābidyā",
-        "gloss": "the Ten Great Wisdom Goddesses",
+        "gloss": "the ten great wisdoms; forms of the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bimaḷāṅku",
-        "gloss": "to the spotless one; Bimaḷā",
+        "gloss": "spotless one; the Goddess enthroned in the Purī temple",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ye",
-        "gloss": "indeed / and also",
+        "gloss": "and",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "praṇāma",
-        "gloss": "reverent bow / salutation",
+        "gloss": "bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1752,7 +1752,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ekādaśa sopānare caṛhili muṁ yebe / ekādaśī māhātmya smaraṇa kali tebe",
-    "english": "{4:When}{3: I}{2: climbed}{0: onto the eleventh}{1: step,}{9: then}{7,8: I called to mind}{6: the sacred glory}{5: of Ekādaśī.}",
+    "english": "{4:When }{3:I }{2:climbed }{0:the eleventh }{1:stair, }{9:then }{7,8:I called to mind }{6:the glory }{5:of Ekādaśī.}",
     "words": [
       {
         "roman": "ekādaśa",
@@ -1762,7 +1762,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sopānare",
-        "gloss": "on the step / flight of stairs",
+        "gloss": "on the stair",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1786,13 +1786,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ekādaśī",
-        "gloss": "of the eleventh lunar day (Ekadashi)",
+        "gloss": "the eleventh lunar day, kept as Viṣṇu’s fast",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māhātmya",
-        "gloss": "spiritual greatness / sacred glory",
+        "gloss": "glory; greatness",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1804,7 +1804,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kali",
-        "gloss": "I did; I made",
+        "gloss": "I made",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1883,7 +1883,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ekādaśa sopānare caṛhili muṁ yebe / ekādaśī māhātmya smaraṇa kari tebe",
-    "english": "{4:When}{3: I}{2: climbed}{0: onto the eleventh}{1: step,}{9: then}{7,8: I recalled}{6: the sacred glory}{5: of Ekādaśī.}",
+    "english": "{4:When }{3:I }{2:climbed }{0:the eleventh }{1:stair, }{9:then }{7,8:I called to mind }{6:the glory }{5:of Ekādaśī.}",
     "words": [
       {
         "roman": "ekādaśa",
@@ -1893,7 +1893,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sopānare",
-        "gloss": "on the step / flight of stairs",
+        "gloss": "on the stair",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1917,13 +1917,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ekādaśī",
-        "gloss": "of the eleventh lunar day (Ekadashi)",
+        "gloss": "the eleventh lunar day, kept as Viṣṇu’s fast",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māhātmya",
-        "gloss": "spiritual greatness / sacred glory",
+        "gloss": "glory; greatness",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1935,7 +1935,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kari",
-        "gloss": "having made / making",
+        "gloss": "having made",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2002,7 +2002,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dvādaśa pāhāce dārubrahmaṅku cintili / nabakaḷebara dekhibāku icchā kali",
-    "english": "{0:On the twelfth}{1: step,}{3: I contemplated}{2: Darubrahma,}{6,7: and I desired}{5: to witness}{4: Nabakalebara.}",
+    "english": "{0:On the twelfth }{1:step }{3:I thought of }{2:Dārubrahma }{6,7:and longed }{5:to see }{4:his Nabakaḷebara.}",
     "words": [
       {
         "roman": "dvādaśa",
@@ -2018,37 +2018,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "dārubrahmaṅku",
-        "gloss": "Supreme Reality embodied in sacred wood; Jagannātha",
+        "gloss": "the supreme reality in wood; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cintili",
-        "gloss": "I contemplated / thought upon",
+        "gloss": "I thought of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nabakaḷebara",
-        "gloss": "the periodic renewal of the sacred wooden deities",
+        "gloss": "new body; the festival when the deities’ wooden bodies are made anew",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekhibāku",
-        "gloss": "to see / witness",
+        "gloss": "to see",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "icchā",
-        "gloss": "desire / wish",
+        "gloss": "wish",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kali",
-        "gloss": "I did; I made",
+        "gloss": "I made",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2115,7 +2115,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caṛhi trayodaśa pāhāce kali juhāra / tuma abatāra rūpa nṛsiṁhābatāra",
-    "english": "{0:Climbing}{1: onto the thirteenth}{2: step,}{3,4: I bowed}{5: to you}{6,7: in your incarnate form,}{8: Nṛsiṃha.}",
+    "english": "{0:Climbing }{1:the thirteenth }{2:step, }{3,4:I bowed }{5:to your }{6:incarnate }{7:form, }{8:Nṛsiṃha, the Man-Lion.}",
     "words": [
       {
         "roman": "caṛhi",
@@ -2137,13 +2137,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kali",
-        "gloss": "I did; I made",
+        "gloss": "I made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "juhāra",
-        "gloss": "reverent bow / salutation",
+        "gloss": "bow with joined hands",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2155,7 +2155,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "abatāra",
-        "gloss": "incarnation / descent",
+        "gloss": "incarnation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2240,7 +2240,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caturddaśa pābacche caṛhi heli cakita / lāgilā yemanta cauda bhubana śrīkṣetra",
-    "english": "{2:Climbing}{0: onto the fourteenth}{1: step,}{3: I was}{4: astonished;}{5: it seemed}{6: as though}{9: Srikhetra}{7: were the fourteen}{8: worlds.}",
+    "english": "{2:Climbing }{0:the fourteenth }{1:stair, }{3:I stood }{4:amazed: }{5:it seemed }{6:as if }{9:Śrīkṣetra }{7:were all fourteen }{8:worlds.}",
     "words": [
       {
         "roman": "caturddaśa",
@@ -2250,7 +2250,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pābacche",
-        "gloss": "on the step",
+        "gloss": "on the stair",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2268,19 +2268,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "cakita",
-        "gloss": "astonished / filled with wonder",
+        "gloss": "amazed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lāgilā",
-        "gloss": "it seemed / appeared",
+        "gloss": "it seemed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yemanta",
-        "gloss": "as though / as if",
+        "gloss": "as if",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2292,13 +2292,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhubana",
-        "gloss": "cosmic realms / worlds",
+        "gloss": "worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrīkṣetra",
-        "gloss": "the sacred domain of Puri (Srikhetra)",
+        "gloss": "the holy field; Purī, Jagannātha’s city",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2371,7 +2371,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caturddaśa pābacche caṛhi heli cakita / lāgilā yemanta cauda bhubana śrīkṣetra",
-    "english": "{2:Climbing}{0: onto the fourteenth}{1: step,}{3: I was}{4: astonished;}{5: it seemed}{6: as though}{9: Srikhetra}{7: were the fourteen}{8: worlds.}",
+    "english": "{2:Climbing }{0:the fourteenth }{1:stair, }{3:I stood }{4:amazed: }{5:it seemed }{6:as if }{9:Śrīkṣetra }{7:were all fourteen }{8:worlds.}",
     "words": [
       {
         "roman": "caturddaśa",
@@ -2381,7 +2381,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pābacche",
-        "gloss": "on the step",
+        "gloss": "on the stair",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2399,19 +2399,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "cakita",
-        "gloss": "astonished / filled with wonder",
+        "gloss": "amazed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lāgilā",
-        "gloss": "it seemed / appeared",
+        "gloss": "it seemed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yemanta",
-        "gloss": "as though / as if",
+        "gloss": "as if",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2423,13 +2423,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhubana",
-        "gloss": "cosmic realms / worlds",
+        "gloss": "worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrīkṣetra",
-        "gloss": "the sacred domain of Puri (Srikhetra)",
+        "gloss": "the holy field; Purī, Jagannātha’s city",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2496,11 +2496,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "puṇi chiṛā heli pañcadaśa pāhācare / nīḷamādhabāṅku dhyāyī bigraha rūpare",
-    "english": "{0:Then}{1,2: I stood}{4: on the}{3: fifteenth}{4: step,}{6: meditating upon}{5: Nilamadhaba}{8: in the form}{7: of the sacred icon.}",
+    "english": "{0:Then }{1,2:I stood }{4:on the }{3:fifteenth }{4:step, }{6:contemplating }{5:Nīḷamādhaba }{8:in the form }{7:of the image.}",
     "words": [
       {
         "roman": "puṇi",
-        "gloss": "again / then",
+        "gloss": "then; again",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2512,7 +2512,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "heli",
-        "gloss": "I became / stood",
+        "gloss": "I became",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2530,25 +2530,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "nīḷamādhabāṅku",
-        "gloss": "blue descendant of Madhu; Nīḷamādhava; Viṣṇu",
+        "gloss": "blue Mādhava; Viṣṇu, worshipped in the forest before Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyāyī",
-        "gloss": "having meditated upon / meditating on",
+        "gloss": "meditating on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bigraha",
-        "gloss": "sacred consecrated icon / image",
+        "gloss": "consecrated image",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūpare",
-        "gloss": "in the form of",
+        "gloss": "in the form",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2621,7 +2621,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ṣoṛaśa pāhāce mātā ṣoṛaśa debīṅku / smarili sṛṣṭira mūḷa ṣoṛaśa śaktiṅku",
-    "english": "{0:On the sixteenth}{1: step,}{5: I remembered}{3: the sixteen}{2: Mother}{4: Goddesses,}{8: the sixteen}{7: primal}{9: divine powers}{6: of creation.}",
+    "english": "{0:On the sixteenth }{1:step }{5:I remembered }{3:the sixteen }{2:Mother }{4:Goddesses, }{8:the sixteen }{9:powers }{7:at the root }{6:of creation.}",
     "words": [
       {
         "roman": "ṣoṛaśa",
@@ -2637,7 +2637,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mātā",
-        "gloss": "Mother",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2649,13 +2649,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "debīṅku",
-        "gloss": "to the goddesses",
+        "gloss": "goddesses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "smarili",
-        "gloss": "I remembered / invoked",
+        "gloss": "I remembered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2667,7 +2667,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūḷa",
-        "gloss": "primal root / source",
+        "gloss": "root; source",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2679,7 +2679,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaktiṅku",
-        "gloss": "the divine powers",
+        "gloss": "divine powers",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2752,11 +2752,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kramaśaḥ caṛhili muṁ satara sopānare / satara kaḷānibṛttiṅku dhyāyī manare",
-    "english": "{0:Step by step}{2: I}{1: climbed}{4: onto the}{3: seventeenth}{4: stair,}{8: meditating}{9: in my mind}{7: on the}{5: seventeen}{6: kalas}{7: and their withdrawal.}",
+    "english": "{0:Step by step }{2:I }{1:climbed }{4:to the }{3:seventeenth }{4:stair, }{8:contemplating }{9:in my mind }{7:the stilling }{5:of the seventeen }{6:phases.}",
     "words": [
       {
         "roman": "kramaśaḥ",
-        "gloss": "gradually / step by step",
+        "gloss": "step by step",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2780,7 +2780,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sopānare",
-        "gloss": "on the step / flight of stairs",
+        "gloss": "on the stair",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2792,19 +2792,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaḷā",
-        "gloss": "arts or phases (kalās)",
+        "gloss": "phases; parts, like the moon’s digits",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nibṛttiṅku",
-        "gloss": "on the withdrawal; nivṛtti with the objective ending",
+        "gloss": "the stilling; the drawing back",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyāyī",
-        "gloss": "having meditated upon",
+        "gloss": "meditating on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2883,11 +2883,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kramaśaḥ caṛhili muṁ sataraha sopāne / sataraha kaḷānibṛttiṅku dhyāyī mane",
-    "english": "{0:Step by step}{2: I}{1: climbed}{4: onto the}{3: seventeenth}{4: stair,}{8: meditating}{9: in mind}{7: on the}{5: seventeen}{6: kalas}{7: and their withdrawal.}",
+    "english": "{0:Step by step }{2:I }{1:climbed }{4:to the }{3:seventeenth }{4:stair, }{8:contemplating }{9:in my mind }{7:the stilling }{5:of the seventeen }{6:phases.}",
     "words": [
       {
         "roman": "kramaśaḥ",
-        "gloss": "gradually / step by step",
+        "gloss": "step by step",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2911,7 +2911,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sopāne",
-        "gloss": "on the step / flight of stairs",
+        "gloss": "on the stair",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2923,19 +2923,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaḷā",
-        "gloss": "arts or phases (kalās)",
+        "gloss": "phases; parts, like the moon’s digits",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nibṛttiṅku",
-        "gloss": "on the withdrawal; nivṛtti with the objective ending",
+        "gloss": "the stilling; the drawing back",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyāyī",
-        "gloss": "having meditated upon",
+        "gloss": "meditating on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3008,7 +3008,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aṣṭādaśa mātṛkāgaṇa ye aṣṭādaśe / cauṣaṭhi yoginī tāṅka pāśe biśeṣe",
-    "english": "{3:On the eighteenth}{2: are indeed}{0: the eighteen}{1: Matrikas,}{4: with the sixty-four}{5: Yoginis}{8: prominently}{6,7: at their side.}",
+    "english": "{3:On the eighteenth }{2:are }{0:the eighteen }{1:Mother Goddesses, }{7:and beside }{6:them, }{8:above all, }{4:the sixty-four }{5:Yoginīs.}",
     "words": [
       {
         "roman": "aṣṭādaśa",
@@ -3018,19 +3018,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mātṛkāgaṇa",
-        "gloss": "host of Mother Goddesses (Matrikas)",
+        "gloss": "host of Mother Goddesses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ye",
-        "gloss": "who / indeed",
+        "gloss": "who; indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṣṭādaśe",
-        "gloss": "on the eighteenth (step)",
+        "gloss": "on the eighteenth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3042,7 +3042,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yoginī",
-        "gloss": "tantric goddesses",
+        "gloss": "fierce attendant goddesses; Yoginīs",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3054,13 +3054,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāśe",
-        "gloss": "beside / near",
+        "gloss": "beside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "biśeṣe",
-        "gloss": "especially / prominently",
+        "gloss": "especially",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3121,7 +3121,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "uṇe'iśa pāhācare patitapābana / mana byākuḷa ati labhibāku darśana",
-    "english": "{0:On the nineteenth}{1: step}{2: is Patitapābana;}{3: my heart}{4,5: yearns deeply}{6: to behold}{7: him.}",
+    "english": "{0:On the nineteenth }{1:step }{2:is Patitapābana: }{3:my heart }{5:aches }{4:with longing }{6:to win }{7:the sight of him.}",
     "words": [
       {
         "roman": "uṇe'iśa",
@@ -3137,37 +3137,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "patitapābana",
-        "gloss": "Purifier / Redeemer of the Fallen",
+        "gloss": "purifier of the fallen; Jagannātha’s image at the temple gate, seen by all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind / heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "byākuḷa",
-        "gloss": "restless with yearning / intensely anxious",
+        "gloss": "restless with longing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ati",
-        "gloss": "exceedingly / very",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "labhibāku",
-        "gloss": "to attain / obtain",
+        "gloss": "to gain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darśana",
-        "gloss": "sacred vision of the deity",
+        "gloss": "sight of the deity",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3234,7 +3234,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koṛie pāhāce koṛie praṇāma kali / nārāẏaṇa rūpe mahāprabhuṅku smarili",
-    "english": "{0:On the twentieth}{1: step,}{4: I offered}{2: twenty}{3: prostrations,}{8: and remembered}{7: Mahaprabhu}{6: in the form}{5: of Narayana.}",
+    "english": "{0:On the twentieth }{1:step }{4:I made }{2:twenty }{3:bows }{8:and remembered }{7:Mahāprabhu }{6:in the form }{5:of Nārāyaṇa.}",
     "words": [
       {
         "roman": "koṛie",
@@ -3256,37 +3256,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "praṇāma",
-        "gloss": "reverent bows / prostrations",
+        "gloss": "bows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kali",
-        "gloss": "I did; I made",
+        "gloss": "I made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nārāẏaṇa",
-        "gloss": "refuge of living beings; resting upon the primordial waters; Viṣṇu",
+        "gloss": "refuge of living beings; resting upon the primal waters; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūpe",
-        "gloss": "in the form of",
+        "gloss": "in the form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahāprabhuṅku",
-        "gloss": "Supreme Lord; Mahāprabhu",
+        "gloss": "great Lord; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "smarili",
-        "gloss": "I remembered / meditated upon",
+        "gloss": "I remembered",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3353,7 +3353,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koṛie pāhāce koṛie praṇāma kali / nārāẏaṇa rūpe mahāprabhuṅku smarili",
-    "english": "{0:On the twentieth}{1: step,}{4: I offered}{2: twenty}{3: prostrations,}{8: and remembered}{7: Mahaprabhu}{6: in the form}{5: of Narayana.}",
+    "english": "{0:On the twentieth }{1:step }{4:I made }{2:twenty }{3:bows }{8:and remembered }{7:Mahāprabhu }{6:in the form }{5:of Nārāyaṇa.}",
     "words": [
       {
         "roman": "koṛie",
@@ -3375,37 +3375,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "praṇāma",
-        "gloss": "reverent bows / prostrations",
+        "gloss": "bows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kali",
-        "gloss": "I did; I made",
+        "gloss": "I made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nārāẏaṇa",
-        "gloss": "refuge of living beings; resting upon the primordial waters; Viṣṇu",
+        "gloss": "refuge of living beings; resting upon the primal waters; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūpe",
-        "gloss": "in the form of",
+        "gloss": "in the form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahāprabhuṅku",
-        "gloss": "Supreme Lord; Mahāprabhu",
+        "gloss": "great Lord; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "smarili",
-        "gloss": "I remembered / meditated upon",
+        "gloss": "I remembered",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3472,7 +3472,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "eko'iśi pāhāce praṇāmī debadebī / ḍākili darśana di'a jagannātha swāmī",
-    "english": "{0:On the twenty-first}{1: step,}{2: having bowed to}{3: the gods and goddesses,}{4: I called out,}{6: grant}{5: a sacred vision of yourself,}{7: O Jagannātha}{8: Svāmī!}",
+    "english": "{0:On the twenty-first }{1:step, }{2:bowing to }{3:the gods and goddesses, }{4:I cried out: }{6:“Grant me }{5:the sight of you, }{7:Jagannātha, }{8:Master!”}",
     "words": [
       {
         "roman": "eko'iśi",
@@ -3488,43 +3488,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "praṇāmī",
-        "gloss": "having bowed to / saluting",
+        "gloss": "having bowed to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "debadebī",
-        "gloss": "gods and goddesses (all celestial beings)",
+        "gloss": "gods and goddesses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍākili",
-        "gloss": "I called out / cried",
+        "gloss": "I called out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darśana",
-        "gloss": "sacred vision of yourself",
+        "gloss": "sight of the deity",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "di'a",
-        "gloss": "grant / give (imperative)",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagannātha",
-        "gloss": "Lord of the universe; Jagannātha",
+        "gloss": "Lord of the world; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "swāmī",
-        "gloss": "Master / Lord",
+        "gloss": "master; lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3591,7 +3591,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bā'iśi pāhāce byākuḷa ho'ilā mana / dekhibāku tuma pābana cakānayana",
-    "english": "{0:On the twenty-second}{1: step,}{4: my heart}{3: became}{2: overwhelmed with longing}{5: to behold}{6: your}{7: sacred}{8: round eyes.}",
+    "english": "{0:On the twenty-second }{1:step }{4:my heart }{3:grew }{2:wild with longing }{5:to see }{6:your }{7:pure }{8:round eyes.}",
     "words": [
       {
         "roman": "bā'iśi",
@@ -3607,7 +3607,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "byākuḷa",
-        "gloss": "overwhelmed with longing / yearning",
+        "gloss": "restless with longing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3619,13 +3619,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mana",
-        "gloss": "mind / heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekhibāku",
-        "gloss": "to behold / gaze upon",
+        "gloss": "to see",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3637,13 +3637,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pābana",
-        "gloss": "sacred / purifying",
+        "gloss": "pure; purifying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cakānayana",
-        "gloss": "round wheel-like eyes",
+        "gloss": "wheel-round eyes; Jagannātha’s great round eyes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3716,47 +3716,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya jaya jagannātha anāthara nātha / agatira gati prabhu ati kṛpābanta",
-    "english": "{0:Glory,}{1: glory}{2: to Jagannath,}{4: protector}{3: of the shelterless,}{6: refuge}{5: of the helpless,}{8: O supremely}{9: merciful}{7: Lord!}",
+    "english": "{0:Hail, }{1:hail, }{2:Jagannātha, }{4:protector }{3:of the unprotected, }{6:way }{5:for those who have no way, }{7:Lord }{8:so full }{9:of mercy!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "glory / victory",
+        "gloss": "hail; victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "glory / victory (reduplication: all glory)",
+        "gloss": "hail; victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagannātha",
-        "gloss": "Lord of the universe; Jagannātha",
+        "gloss": "Lord of the world; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anāthara",
-        "gloss": "of the shelterless / destitute",
+        "gloss": "of those with no protector",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nātha",
-        "gloss": "protector / master",
+        "gloss": "protector; lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "agatira",
-        "gloss": "of those without refuge / helpless",
+        "gloss": "of those with nowhere to go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gati",
-        "gloss": "refuge / destination / path",
+        "gloss": "way; refuge",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3768,13 +3768,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ati",
-        "gloss": "exceedingly / supremely",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpābanta",
-        "gloss": "merciful / full of grace",
+        "gloss": "merciful",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -222,7 +222,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dāso'yamiti māṃ matvā kṣamasva parameśvari ||",
-    "english": "{2:Regard}{1: me}{0: as your servant}{3: and forgive}{1: me,}{4: supreme sovereign.}",
+    "english": "{2:Think of }{1:me }{0:as your servant }{3:and forgive }{1:me, }{4:supreme Queen.}",
     "words": [
       {
         "roman": "dāso'yamiti",
@@ -238,7 +238,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "matvā",
-        "gloss": "having regarded",
+        "gloss": "having thought",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -250,7 +250,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "parameśvari",
-        "gloss": "O supreme sovereign",
+        "gloss": "O supreme queen",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -304,7 +304,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "āvāhanaṃ",
-        "gloss": "calling the deity to be present: accusative",
+        "gloss": "calling the deity to be present",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -334,7 +334,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "visarjanam",
-        "gloss": "letting the invoked deity depart when worship ends: accusative",
+        "gloss": "letting the invoked deity depart when worship ends",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -384,7 +384,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pūjāṃ caiva na jānāmi kṣamyatāṃ parameśvari ||",
-    "english": "{1,2,3:Nor do I know}{0: how to worship.}{4: Forgive this,}{5: supreme sovereign.}",
+    "english": "{1,2,3:Nor do I know }{0:how to worship. }{4:Forgive this, }{5:supreme Queen.}",
     "words": [
       {
         "roman": "pūjāṃ",
@@ -418,7 +418,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "parameśvari",
-        "gloss": "O supreme sovereign",
+        "gloss": "O supreme queen",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -456,7 +456,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mantrahīnaṃ kriyāhīnaṃ bhaktihīnaṃ sureśvari |",
-    "english": "{0:Lacking mantra, }{1:lacking rite, }{2:lacking devotion, }{3:sovereign of the gods,}",
+    "english": "{0:Lacking mantra, }{1:lacking rite, }{2:lacking devotion, }{3:Queen of the gods,}",
     "words": [
       {
         "roman": "mantrahīnaṃ",
@@ -478,7 +478,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sureśvari",
-        "gloss": "O sovereign of the gods",
+        "gloss": "O queen of the gods",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -600,7 +600,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aparādhaśataṃ kṛtvā jagadambeti coccaret |",
-    "english": "If, after{1: committing}{0: a hundred offences,}{3: one cries,}{2: “Mother of the world!”—}",
+    "english": "{1:When someone has committed }{0:a hundred offences }{3:and then cries, }{2:“Mother of the world!”}",
     "words": [
       {
         "roman": "aparādhaśataṃ",
@@ -622,7 +622,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "coccaret",
-        "gloss": "and one might utter",
+        "gloss": "and should cry out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -678,7 +678,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yāṃ gatiṃ samavāpnoti na tāṃ brahmādayaḥ surāḥ ||",
-    "english": "{2:one reaches}{0,1: a state}{4: that even}{5,6: Brahmā and the other gods}{3: do not attain.}",
+    "english": "{2:one reaches }{0,1:a state }{4:that even }{5,6:Brahmā and the other gods }{3:do not reach.}",
     "words": [
       {
         "roman": "yāṃ",
@@ -694,7 +694,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "samavāpnoti",
-        "gloss": "one attains",
+        "gloss": "one reaches",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -834,7 +834,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "idānīmanukampyo'haṃ yathecchasi tathā kuru ||",
-    "english": "{0:Now }{2:I am }{1:one to be shown compassion. }{6:Do }{3,5:as }{4:you wish.}",
+    "english": "{0:Now }{2:I am }{1:yours to pity: }{6:do }{3,5:as }{4:you wish.}",
     "words": [
       {
         "roman": "idānīm",
@@ -844,7 +844,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "anukampyo",
-        "gloss": "to be shown compassion; anukampyaḥ",
+        "gloss": "one to be pitied, to be shown compassion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -856,7 +856,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yath",
-        "gloss": "as; yathā, vowel joined to icchasi",
+        "gloss": "as; yathā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -934,19 +934,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ajñānād",
-        "gloss": "through ignorance; ajñānāt, ablative",
+        "gloss": "through ignorance; ajñānāt",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vismṛter",
-        "gloss": "through forgetfulness; vismṛteḥ, ablative",
+        "gloss": "through forgetfulness; vismṛteḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhrāntyā",
-        "gloss": "through confusion; instrumental",
+        "gloss": "through confusion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1014,7 +1014,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tatsarvaṃ kṣamyatāṃ devi prasīda parameśvari ||",
-    "english": "{1:forgive }{0:it all, }{2:Goddess; }{3:be gracious, }{4:supreme sovereign.}",
+    "english": "{1:forgive }{0:it all, }{2:Goddess; }{3:be gracious, }{4:supreme Queen.}",
     "words": [
       {
         "roman": "tatsarvaṃ",
@@ -1042,7 +1042,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "parameśvari",
-        "gloss": "O supreme sovereign",
+        "gloss": "O supreme queen",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1114,7 +1114,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mātaḥ",
-        "gloss": "O Mother; vocative",
+        "gloss": "O Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1138,7 +1138,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vigrahe",
-        "gloss": "O you whose form is; vocative",
+        "gloss": "O you whose form is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1194,23 +1194,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gṛhāṇārcāmimāṃ prītyā prasīda parameśvari ||",
-    "english": "{0:accept }{2:this }{1:worship }{3:with affection; }{4:be gracious, }{5:supreme }{6:sovereign.}",
+    "english": "{0:accept }{2:this }{1:worship }{3:with affection; }{4:be gracious, }{5:supreme }{6:Queen.}",
     "words": [
       {
         "roman": "gṛhāṇ",
-        "gloss": "accept; gṛhāṇa, imperative",
+        "gloss": "accept; gṛhāṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ārcām",
-        "gloss": "worship; arcām, accusative",
+        "gloss": "worship; arcām",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "imāṃ",
-        "gloss": "this; accusative feminine",
+        "gloss": "this",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1228,13 +1228,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "param",
-        "gloss": "supreme; parama, vowel joined to īśvarī",
+        "gloss": "supreme; parama",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eśvari",
-        "gloss": "O sovereign; īśvari, vocative",
+        "gloss": "O queen; īśvari",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1300,7 +1300,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "guhy",
-        "gloss": "mystery, secret; guhya, vowel joined to ati",
+        "gloss": "mystery, secret; guhya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1324,7 +1324,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gṛhāṇ",
-        "gloss": "accept; gṛhāṇa, imperative",
+        "gloss": "accept; gṛhāṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1404,7 +1404,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "siddhirbhavatu me devi tvatprasādātsureśvari ||",
-    "english": "{1:May }{0:fulfillment }{1:come }{2:to me }{5:through }{4:your }{5:grace, }{3:Goddess, }{7:sovereign }{6:of the gods.}",
+    "english": "{1:May }{0:fulfillment }{1:come }{2:to me }{5:through }{4:your }{5:grace, }{3:Goddess, }{7:Queen }{6:of the gods.}",
     "words": [
       {
         "roman": "siddhir",
@@ -1414,7 +1414,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavatu",
-        "gloss": "may it come, may it be; imperative",
+        "gloss": "may it come, may it be",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1438,19 +1438,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "prasādāt",
-        "gloss": "through grace; ablative",
+        "gloss": "through grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sur",
-        "gloss": "god; sura, vowel joined to īśvarī",
+        "gloss": "god; sura",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eśvari",
-        "gloss": "O sovereign; īśvari, vocative",
+        "gloss": "O queen; īśvari",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1488,23 +1488,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sacciyā̃ jotā̃ vālī mātā",
-    "english": "{3:Mother }{2:of the }{0:true }{1:flames—}",
+    "english": "{3:Mother }{2:of the }{0:true }{1:flames,}",
     "words": [
       {
         "roman": "sacciyā̃",
-        "gloss": "true; genuine",
+        "gloss": "true",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jotā̃",
-        "gloss": "flames; lights",
+        "gloss": "flames",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vālī",
-        "gloss": "she associated with",
+        "gloss": "she of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1548,11 +1548,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "terī sadā hī jai",
-    "english": "{3:Victory }{0:to you }{1,2:forever!}",
+    "english": "{3:victory }{0:to you }{1,2:forever!}",
     "words": [
       {
         "roman": "terī",
-        "gloss": "your; links Mother with the cry of victory",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1570,7 +1570,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1626,35 +1626,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sab de manorath pūrṇ karan vālī mātā",
-    "english": "{6:Mother }{3,4,5:who fulfills }{0,1:everyone’s }{2:wishes—}",
+    "english": "{6:Mother }{3,4,5:who fulfills }{0,1:everyone’s }{2:wishes,}",
     "words": [
       {
         "roman": "sab",
-        "gloss": "all; everyone",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "manorath",
-        "gloss": "wishes; heartfelt aims",
+        "gloss": "wishes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūrṇ",
-        "gloss": "complete; fulfilled",
+        "gloss": "fulfilled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karan",
-        "gloss": "doing; making",
+        "gloss": "making",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1710,7 +1710,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sabko sadbuddhi den vālī mātā",
-    "english": "{4:Mother }{2,3:who gives }{0:everyone }{1:sound understanding—}",
+    "english": "{4:Mother }{2,3:who gives }{0:everyone }{1:good sense,}",
     "words": [
       {
         "roman": "sabko",
@@ -1720,7 +1720,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sadbuddhi",
-        "gloss": "sound understanding; good judgment",
+        "gloss": "good sense, right understanding",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1764,7 +1764,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bolo sacce",
-    "english": "{0:Call out: “}{1:The true…}",
+    "english": "{0:Call out: }{1:“To the true}",
     "words": [
       {
         "roman": "bolo",
@@ -1806,23 +1806,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "darbār kī jai",
-    "english": "{0:…court}{1,2:—hail!”}",
+    "english": "{0:court, }{1,2:victory!”}",
     "words": [
       {
         "roman": "darbār",
-        "gloss": "court; divine assembly",
+        "gloss": "court of the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of; linking the court with its acclamation",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "victory, hail",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -48,11 +48,11 @@ window.SONG_LINES = {
     "source": "आ...",
     "sourceLanguage": "hi",
     "roman": "ā...",
-    "english": "{0:Ah...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "ā...",
-        "gloss": "ah... (devotional melodic vocalization)",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -75,25 +75,25 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mā̃",
-        "gloss": "O Mother (vocative)",
+        "gloss": "Mother; Śāradā Devī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumako",
-        "gloss": "to you (dative pronoun)",
+        "gloss": "to you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaise",
-        "gloss": "how (interrogative adverb)",
+        "gloss": "how",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "batalāū̃",
-        "gloss": "can I tell / explain (first-person singular subjunctive verb)",
+        "gloss": "can I tell",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -130,53 +130,53 @@ window.SONG_LINES = {
     "source": "माँ तुमको कैसे बतलाऊँ मेरे हृदय की अंतर्वाणी",
     "sourceLanguage": "hi",
     "roman": "mā̃ tumako kaise batalāū̃ mere hṛdaya kī antarvāṇī",
-    "english": "{0:Mother, }{2:how }{3:can I express }{1:to you }{7:the inner voice }{6:of }{4:my }{5:heart?}",
+    "english": "{0:Mother, }{2:how }{3:can I tell }{1:you }{7:what the voice within }{4:my }{5:heart }{6:is saying?}",
     "words": [
       {
         "roman": "mā̃",
-        "gloss": "O Mother (vocative)",
+        "gloss": "Mother; Śāradā Devī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumako",
-        "gloss": "to you (dative pronoun)",
+        "gloss": "to you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaise",
-        "gloss": "how (interrogative adverb)",
+        "gloss": "how",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "batalāū̃",
-        "gloss": "can I tell / explain (first-person singular subjunctive verb)",
+        "gloss": "can I tell",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mere",
-        "gloss": "my (masculine oblique possessive pronoun)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hṛdaya",
-        "gloss": "heart (oblique masculine noun)",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "antarvāṇī",
-        "gloss": "inner voice / speech within (feminine noun)",
+        "gloss": "inner voice",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -237,29 +237,29 @@ window.SONG_LINES = {
     "source": "देख तुम्हारी करुणामय मूरत",
     "sourceLanguage": "hi",
     "roman": "dekha tumhārī karuṇāmaya mūrata",
-    "english": "{0:When I behold }{1:your }{2:compassionate }{3:form,}",
+    "english": "{0:When I look at }{1:your }{2:merciful }{3:form,}",
     "words": [
       {
         "roman": "dekha",
-        "gloss": "having seen / beholding (absolutive participle)",
+        "gloss": "seeing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumhārī",
-        "gloss": "your (feminine possessive pronoun)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karuṇāmaya",
-        "gloss": "filled with compassion / merciful (adjective)",
+        "gloss": "full of mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mūrata",
-        "gloss": "form / image / countenance (feminine noun)",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -296,35 +296,35 @@ window.SONG_LINES = {
     "source": "आँखों से केवल झरता पानी",
     "sourceLanguage": "hi",
     "roman": "ā̃khõ se kevala jharatā pānī",
-    "english": "{2:only }{4:tears }{3:stream }{0,1:from the eyes.}",
+    "english": "{2:nothing but }{4:water }{3:streams }{0,1:from my eyes.}",
     "words": [
       {
         "roman": "ā̃khõ",
-        "gloss": "eyes (feminine plural oblique noun)",
+        "gloss": "eyes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "from (ablative postposition)",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kevala",
-        "gloss": "only / merely (limiter / adverb)",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jharatā",
-        "gloss": "cascades / streams down (masculine singular imperfective participle)",
+        "gloss": "streams",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pānī",
-        "gloss": "water / tears (masculine singular noun)",
+        "gloss": "water, tears",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -367,65 +367,65 @@ window.SONG_LINES = {
     "source": "जब कहने को मन ललचाता हृदय प्रेम से गदगद होता",
     "sourceLanguage": "hi",
     "roman": "jaba kahane ko mana lalacātā hṛdaya prema se gadagada hotā",
-    "english": "{0:When }{3:the mind }{4:longs }{2:to }{1:speak, }{5:the heart }{8,9:chokes }{7:with }{6:love,}",
+    "english": "{0:When }{3:my mind }{4:longs }{1,2:to speak, }{5:my heart }{8,9:chokes }{7:with }{6:love,}",
     "words": [
       {
         "roman": "jaba",
-        "gloss": "when (relative temporal adverb)",
+        "gloss": "when",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahane",
-        "gloss": "to say / speak (masculine oblique infinitive)",
+        "gloss": "to speak",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "for / to (dative postposition)",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind / heart (masculine singular noun)",
+        "gloss": "mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lalacātā",
-        "gloss": "yearns / eagerly longs (masculine singular imperfective participle)",
+        "gloss": "longs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hṛdaya",
-        "gloss": "heart (masculine singular noun)",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prema",
-        "gloss": "love (masculine singular oblique noun)",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "with / by (instrumental postposition)",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gadagada",
-        "gloss": "overwhelmed / choked with emotion (adjective)",
+        "gloss": "choked with feeling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hotā",
-        "gloss": "becomes (masculine singular imperfective participle)",
+        "gloss": "becomes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -498,41 +498,41 @@ window.SONG_LINES = {
     "source": "शब्द कंठ से निकल ना पाता",
     "sourceLanguage": "hi",
     "roman": "śabda kaṇṭha se nikala nā pātā",
-    "english": "{4:no }{0:word }{5:can }{3:leave }{1,2:the throat.}",
+    "english": "{4:and no }{0:word }{3:can get out }{5:past }{1,2:my throat.}",
     "words": [
       {
         "roman": "śabda",
-        "gloss": "word / sound (masculine singular noun)",
+        "gloss": "word",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṇṭha",
-        "gloss": "throat (masculine singular oblique noun)",
+        "gloss": "throat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "from (ablative postposition)",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nikala",
-        "gloss": "emerge / come out (verb stem)",
+        "gloss": "come out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "not (negative particle)",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pātā",
-        "gloss": "is able to (masculine singular imperfective potential auxiliary)",
+        "gloss": "is able to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -581,41 +581,41 @@ window.SONG_LINES = {
     "source": "तुम हो माँ करुणा की खानी",
     "sourceLanguage": "hi",
     "roman": "tuma ho mā̃ karuṇā kī khānī",
-    "english": "{2:Mother, }{0:you }{1:are }{5:a mine }{4:of }{3:compassion.}",
+    "english": "{2:Mother, }{0:you }{1:are }{5:a mine }{4:of }{3:mercy.}",
     "words": [
       {
         "roman": "tuma",
-        "gloss": "you (second-person familiar pronoun)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "are (present second-person copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mā̃",
-        "gloss": "O Mother (vocative)",
+        "gloss": "Mother; Śāradā Devī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karuṇā",
-        "gloss": "compassion / mercy (feminine singular noun)",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khānī",
-        "gloss": "mine / inexhaustible treasure-store (feminine singular noun)",
+        "gloss": "mine, endless store",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -664,65 +664,65 @@ window.SONG_LINES = {
     "source": "शारदा माँ तुम हृदय निवासिनी जानती हो मेरी जीवन कहानी",
     "sourceLanguage": "hi",
     "roman": "śāradā mā̃ tuma hṛdaya nivāsinī jānatī ho merī jīvana kahānī",
-    "english": "{1:Mother }{0:Sharada, }{2:you }{3,4:dwell in the heart }{5,6:and know }{9:the story }{7,8:of my life.}",
+    "english": "{1:Mother }{0:Śāradā, }{2:you }{3,4:who live in the heart, }{5,6:you know }{9:the story }{7,8:of my life.}",
     "words": [
       {
         "roman": "śāradā",
-        "gloss": "Holy Mother; spiritual teacher Śāradā Devī",
+        "gloss": "autumnal one, a name of the Goddess of learning; the Mother addressed here; Śāradā Devī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother (vocative)",
+        "gloss": "Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tuma",
-        "gloss": "you (second-person familiar pronoun)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hṛdaya",
-        "gloss": "heart (noun / compound element)",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nivāsinī",
-        "gloss": "resident / dweller (feminine singular agent noun/adjective)",
+        "gloss": "one who lives in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jānatī",
-        "gloss": "knowing (feminine singular imperfective participle)",
+        "gloss": "knowing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "are (present second-person auxiliary)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "merī",
-        "gloss": "my (feminine possessive pronoun)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jīvana",
-        "gloss": "life (masculine noun / modifier)",
+        "gloss": "life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahānī",
-        "gloss": "story / narrative (feminine singular noun)",
+        "gloss": "story",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -795,35 +795,35 @@ window.SONG_LINES = {
     "source": "बरसा कर करुणा की धारा",
     "sourceLanguage": "hi",
     "roman": "barasā kara karuṇā kī dhārā",
-    "english": "{0,1:As you rain down }{4:a stream }{3:of }{2:compassion,}",
+    "english": "{0,1:Rain down }{2,3:your mercy’s }{4:stream}",
     "words": [
       {
         "roman": "barasā",
-        "gloss": "causing to rain / showering (causative verb stem)",
+        "gloss": "raining down",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "having done / by (absolutive auxiliary)",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karuṇā",
-        "gloss": "compassion / mercy (feminine singular noun)",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhārā",
-        "gloss": "stream / flow / shower (feminine singular noun)",
+        "gloss": "stream",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -866,29 +866,29 @@ window.SONG_LINES = {
     "source": "संतान को गोद उठाओ भवानी",
     "sourceLanguage": "hi",
     "roman": "santāna ko goda uṭhāo bhavānī",
-    "english": "{3:lift }{1:your }{0:child }{2:into your lap, }{4:O Bhavani.}",
+    "english": "{3:and lift }{0,1:your child }{2:into your lap, }{4:O Bhavānī.}",
     "words": [
       {
         "roman": "santāna",
-        "gloss": "child / offspring (masculine/feminine singular noun)",
+        "gloss": "child",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[your] (accusative postposition)",
+        "gloss": "object marker",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "goda",
-        "gloss": "lap / maternal embrace (feminine singular noun)",
+        "gloss": "lap",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhāo",
-        "gloss": "lift up / take into (second-person familiar imperative verb)",
+        "gloss": "lift",
         "concept_key": "",
         "preserve_in_english": false
       },

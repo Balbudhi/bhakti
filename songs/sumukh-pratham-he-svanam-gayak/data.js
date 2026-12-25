@@ -116,7 +116,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "he",
-        "gloss": "O; vocative address"
+        "gloss": "O"
       },
       {
         "roman": "sva",
@@ -132,7 +132,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pālaka",
-        "gloss": "protector: vocative"
+        "gloss": "protector"
       },
       {
         "roman": "sevaka",
@@ -144,7 +144,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāraka",
-        "gloss": "maker: vocative"
+        "gloss": "maker"
       }
     ],
     "nameTable": false,
@@ -206,19 +206,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "trāhi vināyaka bhāvikatāraka",
-    "english": "{0:Protect}, {1:Vināyaka}, {2:you who carry the devout across}!",
+    "english": "{0:Protect us, }{1:Vināyaka, }{2:you who carry the loving across!}",
     "words": [
       {
         "roman": "trāhi",
-        "gloss": "protect; save, second-person imperative"
+        "gloss": "protect"
       },
       {
         "roman": "vināyaka",
-        "gloss": "one with no leader above him; Gaṇeśa"
+        "gloss": "one with no leader above him; Gaṇeśa; Vināyaka"
       },
       {
         "roman": "bhāvikatāraka",
-        "gloss": "one who carries the devout across; deliverer of those devoted in heart"
+        "gloss": "one who carries the devoted across"
       }
     ],
     "nameTable": false,
@@ -312,7 +312,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "durjanaśikṣaka nijajanavīkṣaka",
-    "english": "{1:Instructor }{0:of the wicked}, {4:watcher over }{2:your own }{3:people}!",
+    "english": "{1:You who teach }{0:the wicked, }{4:who watch over }{2:your own }{3:people!}",
     "words": [
       {
         "roman": "durjana",
@@ -320,7 +320,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śikṣaka",
-        "gloss": "instructor; one who teaches them"
+        "gloss": "teacher, one who corrects"
       },
       {
         "roman": "nija",
@@ -415,7 +415,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lokavidhāraka saṃhārakāraka",
-    "english": "{0:Upholder of the world}, {1:bringer of destruction}!",
+    "english": "{0:You who hold up the world, }{1:you who bring its end!}",
     "words": [
       {
         "roman": "lokavidhāraka",
@@ -423,7 +423,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃhārakāraka",
-        "gloss": "maker of destruction; one who brings about dissolution"
+        "gloss": "bringer of destruction"
       }
     ],
     "nameTable": false,
@@ -459,23 +459,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aśeṣakāraka śaktividhāraka",
-    "english": "{1:Maker }{0:of all}, {3:bearer }{2:of power}!",
+    "english": "{1:Maker }{0:of all, }{3:holder }{2:of all power!}",
     "words": [
       {
         "roman": "aśeṣa",
-        "gloss": "all, without remainder"
+        "gloss": "all"
       },
       {
         "roman": "kāraka",
-        "gloss": "maker; creator"
+        "gloss": "maker"
       },
       {
         "roman": "śakti",
-        "gloss": "power; effective strength"
+        "gloss": "power"
       },
       {
         "roman": "vidhāraka",
-        "gloss": "bearer; holder"
+        "gloss": "holder"
       }
     ],
     "nameTable": false,
@@ -579,15 +579,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kalau sutāraka tvaṃ hi vināyaka",
-    "english": "{0:In the age of Kali}, {2:you} {3:are indeed} {1:an excellent deliverer}, {4:Vināyaka}.",
+    "english": "{0:In the age of Kali }{2:you }{3:are, truly, }{1:the one who carries us safely over, }{4:Vināyaka.}",
     "words": [
       {
         "roman": "kalau",
-        "gloss": "in the age of Kali; locative of Kali"
+        "gloss": "in the Kali age"
       },
       {
         "roman": "sutāraka",
-        "gloss": "excellent deliverer; one who carries across well"
+        "gloss": "one who carries across well"
       },
       {
         "roman": "tvaṃ",
@@ -595,11 +595,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "hi",
-        "gloss": "indeed; emphatic particle"
+        "gloss": "truly"
       },
       {
         "roman": "vināyaka",
-        "gloss": "one with no leader above him; Gaṇeśa"
+        "gloss": "one with no leader above him; Gaṇeśa; Vināyaka"
       }
     ],
     "nameTable": false,
@@ -639,11 +639,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pālaya",
-        "gloss": "protect; second-person imperative of pāl"
+        "gloss": "protect"
       },
       {
         "roman": "sevakam",
-        "gloss": "the servant; singular accusative, object of protect"
+        "gloss": "the servant"
       },
       {
         "roman": "akhila",
@@ -651,7 +651,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prahāraka",
-        "gloss": "striker: vocative agent noun"
+        "gloss": "striker"
       }
     ],
     "nameTable": false,
@@ -693,15 +693,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prathamaṃ maṅgalāyaiva gaṇeśaḥ smaryate budhaiḥ",
-    "english": "{2:Gaṇeśa} {3:is remembered} {0:first} {4:by the wise}, {1:precisely for auspiciousness}.",
+    "english": "{2:Gaṇeśa }{3:is remembered }{0:first }{4:by the wise, }{1:for the very sake of blessing.}",
     "words": [
       {
         "roman": "prathamaṃ",
-        "gloss": "first; adverbial order of remembrance"
+        "gloss": "first"
       },
       {
         "roman": "maṅgalāyaiva",
-        "gloss": "precisely for auspiciousness; maṅgalāya+eva"
+        "gloss": "for blessing itself; maṅgalāya + eva"
       },
       {
         "roman": "gaṇeśaḥ",
@@ -709,11 +709,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "smaryate",
-        "gloss": "is remembered; passive verb"
+        "gloss": "is remembered"
       },
       {
         "roman": "budhaiḥ",
-        "gloss": "by the wise; instrumental plural agent"
+        "gloss": "by the wise"
       }
     ],
     "nameTable": false,
@@ -775,7 +775,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvadevārcitatvācca gaṇeśaḥ prathamaḥ smṛtaḥ",
-    "english": "{3:And }{2:because he is worshipped }{0:by all }{1:the gods}, {4:Gaṇeśa} {6:is remembered as} {5:foremost}.",
+    "english": "{3:And }{2:because he is worshipped }{0:by all }{1:the gods, }{4:Gaṇeśa }{6:is remembered as }{5:the first.}",
     "words": [
       {
         "roman": "sarva",
@@ -783,11 +783,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "dev",
-        "gloss": "gods (deva)"
+        "gloss": "gods"
       },
       {
         "roman": "ārcitatvāc",
-        "gloss": "because of being worshipped: arcitatvāt, ablative of cause"
+        "gloss": "because of being worshipped"
       },
       {
         "roman": "ca",
@@ -795,15 +795,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśaḥ",
-        "gloss": "the lord of the divine hosts; Gaṇeśa"
+        "gloss": "lord of the divine hosts; Gaṇeśa"
       },
       {
         "roman": "prathamaḥ",
-        "gloss": "foremost; first in precedence"
+        "gloss": "first"
       },
       {
         "roman": "smṛtaḥ",
-        "gloss": "is remembered; is regarded"
+        "gloss": "remembered"
       }
     ],
     "nameTable": false,
@@ -851,15 +851,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "indrādīnāṃ tu devānāṃ vividhā nāyakāḥ khalu",
-    "english": "{1:But} {2:the gods}, {0:beginning with Indra}, {5:indeed have} {3:various} {4:leaders}.",
+    "english": "{0:Indra }{1:and the other }{2:gods, }{5:it is true, have }{4:leaders }{3:of many kinds;}",
     "words": [
       {
         "roman": "indrādīnāṃ",
-        "gloss": "beginning with Indra; of Indra and the others"
+        "gloss": "of Indra and the rest"
       },
       {
         "roman": "tu",
-        "gloss": "but; contrast with Gaṇeśa in the following line"
+        "gloss": "but"
       },
       {
         "roman": "devānāṃ",
@@ -867,15 +867,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "vividhā",
-        "gloss": "various; diverse, plural qualifying leaders"
+        "gloss": "various"
       },
       {
         "roman": "nāyakāḥ",
-        "gloss": "leaders; plural"
+        "gloss": "leaders"
       },
       {
         "roman": "khalu",
-        "gloss": "indeed; affirming the statement"
+        "gloss": "indeed"
       }
     ],
     "nameTable": false,
@@ -923,31 +923,31 @@ window.SONG_LINES = {
       }
     ],
     "roman": "na nāyako gaṇeśasya ko’pi ato’sau vināyakaḥ",
-    "english": "{2:Gaṇeśa} {0:has no} {1:leader} {3:at all}; {4:therefore he is} {5:Vināyaka}.",
+    "english": "{2:Gaṇeśa }{0:has no }{1:leader }{3:at all, }{4:and so he is }{5:Vināyaka.}",
     "words": [
       {
         "roman": "na",
-        "gloss": "not; negates the existence of a leader over Gaṇeśa"
+        "gloss": "not"
       },
       {
         "roman": "nāyako",
-        "gloss": "a leader; nominative singular before voiced g"
+        "gloss": "leader"
       },
       {
         "roman": "gaṇeśasya",
-        "gloss": "of the Lord of Śiva’s Attendant Hosts; Gaṇeśa"
+        "gloss": "of the lord of the divine hosts; Gaṇeśa"
       },
       {
         "roman": "ko’pi",
-        "gloss": "any at all; kaḥ+api"
+        "gloss": "anyone at all"
       },
       {
         "roman": "ato’sau",
-        "gloss": "therefore he; ataḥ+asau"
+        "gloss": "therefore he"
       },
       {
         "roman": "vināyakaḥ",
-        "gloss": "one with no leader above him; Gaṇeśa"
+        "gloss": "one with no leader above him; Gaṇeśa; Vināyaka"
       }
     ],
     "nameTable": false,
@@ -1245,10 +1245,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 314.3,
-    "end": 321.0
+    "end": 321
   },
   {
-    "start": 321.0,
+    "start": 321,
     "end": 327.4
   },
   {
@@ -1289,10 +1289,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 437.3,
-    "end": 450.0
+    "end": 450
   },
   {
-    "start": 450.0,
+    "start": 450,
     "end": 480.305
   }
 ];

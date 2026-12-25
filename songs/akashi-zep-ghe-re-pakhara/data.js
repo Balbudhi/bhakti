@@ -35,15 +35,15 @@ window.SONG_LINES = {
     "source": "आकाशी झेप घे रे पाखरा",
     "sourceLanguage": "mr",
     "roman": "ākāśī jhepa ghe re pākharā",
-    "english": "{1,2:Fly}{0: into the sky,}{3: O }{4:bird,}",
+    "english": "{2:Take }{1:wing }{0:into the sky, }{3:O }{4:bird!}",
     "words": [
       {
         "roman": "ākāśī",
-        "gloss": "in the sky"
+        "gloss": "into the sky"
       },
       {
         "roman": "jhepa",
-        "gloss": "leap / flight"
+        "gloss": "leap into flight"
       },
       {
         "roman": "ghe",
@@ -51,11 +51,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "vocative particle (O / hey)"
+        "gloss": "O"
       },
       {
         "roman": "pākharā",
-        "gloss": "O bird"
+        "gloss": "bird"
       }
     ],
     "grammarNote": "Imperative clause with 2nd-person singular verb 'ghe' and vocative address 're pākharā'. 'Ākāśī' is locative.",
@@ -96,15 +96,15 @@ window.SONG_LINES = {
     "source": "सोडी सोन्याचा पिंजरा",
     "sourceLanguage": "mr",
     "roman": "soḍī sonyācā pinjarā",
-    "english": "{0:leave}{1: the golden}{2: cage.}",
+    "english": "{0:Leave }{1:the golden }{2:cage.}",
     "words": [
       {
         "roman": "soḍī",
-        "gloss": "leave / abandon"
+        "gloss": "leave"
       },
       {
         "roman": "sonyācā",
-        "gloss": "of gold / golden"
+        "gloss": "golden"
       },
       {
         "roman": "pinjarā",
@@ -137,7 +137,7 @@ window.SONG_LINES = {
     "source": "तुजभवती वैभव, माया",
     "sourceLanguage": "mr",
     "roman": "tujabhavatī vaibhava, māyā",
-    "english": "{0:Around you are }{1:opulence }and {2:wealth,}",
+    "english": "{0:All around you }{1:are splendor }{2:and wealth,}",
     "words": [
       {
         "roman": "tujabhavatī",
@@ -145,11 +145,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaibhava",
-        "gloss": "splendor / opulence"
+        "gloss": "splendor"
       },
       {
         "roman": "māyā",
-        "gloss": "wealth; material riches",
+        "gloss": "wealth, property; this is the Marathi word for riches, not māyā, illusion",
         "concept_key": "maya",
         "preserve_in_english": false
       }
@@ -180,7 +180,7 @@ window.SONG_LINES = {
     "source": "फळ रसाळ मिळते खाया",
     "sourceLanguage": "mr",
     "roman": "phaḷa rasāḷa miḷate khāyā",
-    "english": "{1:juicy}{0: fruit}{2: is at hand}{3: to eat,}",
+    "english": "{1:luscious }{0:fruit }{2:is yours }{3:to eat.}",
     "words": [
       {
         "roman": "phaḷa",
@@ -188,11 +188,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "rasāḷa",
-        "gloss": "juicy / sweet"
+        "gloss": "juicy"
       },
       {
         "roman": "miḷate",
-        "gloss": "is available / is obtained"
+        "gloss": "is to be had"
       },
       {
         "roman": "khāyā",
@@ -231,15 +231,15 @@ window.SONG_LINES = {
     "source": "सुखलोलुप झाली काया",
     "sourceLanguage": "mr",
     "roman": "sukhalolupa jhālī kāyā",
-    "english": "{2:your body }{1:has grown }{0:addicted to pleasure.}",
+    "english": "{2:Your body }{1:has grown }{0:greedy for pleasure.}",
     "words": [
       {
         "roman": "sukhalolupa",
-        "gloss": "addicted to pleasure / indulgent"
+        "gloss": "greedy for pleasure"
       },
       {
         "roman": "jhālī",
-        "gloss": "became"
+        "gloss": "has become"
       },
       {
         "roman": "kāyā",
@@ -272,7 +272,7 @@ window.SONG_LINES = {
     "source": "हा कुठवर वेड्या घेशी आसरा",
     "sourceLanguage": "mr",
     "roman": "hā kuṭhavara veḍyā gheśī āsarā",
-    "english": "{1:How long,}{2: foolish one,}{3: will you seek}{4: shelter}{0: here?}",
+    "english": "{1:How long, }{2:silly one, }{3:will you keep taking }{0:this }{4:shelter?}",
     "words": [
       {
         "roman": "hā",
@@ -280,19 +280,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuṭhavara",
-        "gloss": "how long / up to what point"
+        "gloss": "how long"
       },
       {
         "roman": "veḍyā",
-        "gloss": "O foolish one"
+        "gloss": "silly one"
       },
       {
         "roman": "gheśī",
-        "gloss": "you will take / you take"
+        "gloss": "will you take"
       },
       {
         "roman": "āsarā",
-        "gloss": "shelter / refuge"
+        "gloss": "shelter"
       }
     ],
     "grammarNote": "Rhetorical interrogative clause; 'veḍyā' is vocative masculine singular; 'gheśī' is a 2nd-person singular poetic present/future form.",
@@ -333,15 +333,15 @@ window.SONG_LINES = {
     "source": "घर कसले ही तर कारा",
     "sourceLanguage": "mr",
     "roman": "ghara kasale hī tara kārā",
-    "english": "{1:What sort of }{0:home is this? }{2:This }{3:is really }{4:a prison!}",
+    "english": "{0:Home? }{1:What home? }{2:This }{3:is really }{4:a prison;}",
     "words": [
       {
         "roman": "ghara",
-        "gloss": "house / home"
+        "gloss": "home"
       },
       {
         "roman": "kasale",
-        "gloss": "what kind of / no real"
+        "gloss": "what kind of"
       },
       {
         "roman": "hī",
@@ -349,11 +349,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tara",
-        "gloss": "rather / on the contrary"
+        "gloss": "rather; really"
       },
       {
         "roman": "kārā",
-        "gloss": "prison / captivity"
+        "gloss": "prison"
       }
     ],
     "grammarNote": "Rhetorical contrastive statement; 'kasale' functions as a dismissive interrogative, and feminine 'hī' agrees with predicate noun 'kārā'.",
@@ -394,19 +394,19 @@ window.SONG_LINES = {
     "source": "विषसमान मोती चारा",
     "sourceLanguage": "mr",
     "roman": "viṣasamāna motī cārā",
-    "english": "{2:This feed }{1:of pearls }{0:is like poison,}",
+    "english": "{1:the pearls }{2:you are fed }{0:are like poison.}",
     "words": [
       {
         "roman": "viṣasamāna",
-        "gloss": "poison-like / equal to poison"
+        "gloss": "like poison"
       },
       {
         "roman": "motī",
-        "gloss": "pearls / precious food"
+        "gloss": "pearls"
       },
       {
         "roman": "cārā",
-        "gloss": "grain / feed"
+        "gloss": "birdfeed"
       }
     ],
     "grammarNote": "Nominal clause equating the fine feed ('motī cārā') with poison ('viṣasamāna') without an explicit copula.",
@@ -435,19 +435,19 @@ window.SONG_LINES = {
     "source": "मोहाचे बंधन द्वारा",
     "sourceLanguage": "mr",
     "roman": "mohāce bandhana dvārā",
-    "english": "{2:the doorway }{1:is a bond }{0:of attachment.}",
+    "english": "{0:Infatuation }{1:is the chain }{2:across the door.}",
     "words": [
       {
         "roman": "mohāce",
-        "gloss": "of attachment / of infatuation"
+        "gloss": "of infatuation"
       },
       {
         "roman": "bandhana",
-        "gloss": "bond / constraint"
+        "gloss": "bond; chain"
       },
       {
         "roman": "dvārā",
-        "gloss": "at the door / threshold"
+        "gloss": "at the door"
       }
     ],
     "grammarNote": "Nominal metaphor; genitive 'mohāce' modifies 'bandhana', identifying the doorway ('dvārā') as a bond of delusion.",
@@ -476,7 +476,7 @@ window.SONG_LINES = {
     "source": "तुज अडवितो हा कैसा उंबरा",
     "sourceLanguage": "mr",
     "roman": "tuja aḍavito hā kaisā umbarā",
-    "english": "{3:How}{2: does this}{4: threshold}{0,1: hold you back?}",
+    "english": "{3:How }{2:can this }{4:doorsill }{1:hold }{0:you }{1:back?}",
     "words": [
       {
         "roman": "tuja",
@@ -484,7 +484,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aḍavito",
-        "gloss": "stops / obstructs"
+        "gloss": "holds back"
       },
       {
         "roman": "hā",
@@ -492,11 +492,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaisā",
-        "gloss": "how / why"
+        "gloss": "how"
       },
       {
         "roman": "umbarā",
-        "gloss": "doorframe / threshold"
+        "gloss": "doorsill; threshold"
       }
     ],
     "grammarNote": "Interrogative clause where masculine subject 'hā umbarā' governs the present imperfective verb 'aḍavito', with 'tuja' as dative/accusative object.",
@@ -537,7 +537,7 @@ window.SONG_LINES = {
     "source": "तुज पंख दिले देवाने",
     "sourceLanguage": "mr",
     "roman": "tuja paṅkha dile devāne",
-    "english": "{3:The Divine}{2: has given}{0: you}{1: wings,}",
+    "english": "{3:God }{2:has given }{0:you }{1:wings:}",
     "words": [
       {
         "roman": "tuja",
@@ -588,19 +588,19 @@ window.SONG_LINES = {
     "source": "कर विहार सामर्थ्याने",
     "sourceLanguage": "mr",
     "roman": "kara vihāra sāmarthyāne",
-    "english": "{0,1:soar forth}{2: with all your strength!}",
+    "english": "{0,1:go soaring }{2:with all your strength!}",
     "words": [
       {
         "roman": "kara",
-        "gloss": "do / make"
+        "gloss": "do; make"
       },
       {
         "roman": "vihāra",
-        "gloss": "soaring / flight / roaming"
+        "gloss": "roaming free; soaring"
       },
       {
         "roman": "sāmarthyāne",
-        "gloss": "with strength / mightily"
+        "gloss": "with strength"
       }
     ],
     "grammarNote": "Imperative verbal compound 'vihāra kara' modified by instrumental adverbial noun 'sāmarthyāne'.",
@@ -629,11 +629,11 @@ window.SONG_LINES = {
     "source": "दरी डोंगर हिरवी राने",
     "sourceLanguage": "mr",
     "roman": "darī ḍoṅgara hiravī rāne",
-    "english": "{0:Valleys,}{1: mountains,}{2: green}{3: woods,}",
+    "english": "{0:Valleys, }{1:mountains, }{2:green }{3:forests,}",
     "words": [
       {
         "roman": "darī",
-        "gloss": "valleys / gorges"
+        "gloss": "valleys"
       },
       {
         "roman": "ḍoṅgara",
@@ -645,7 +645,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāne",
-        "gloss": "forests / meadows"
+        "gloss": "forests"
       }
     ],
     "grammarNote": "Coordinated nominal direct objects in asyndeton, governed by the action of crossing in the next line. 'Hiravī' agrees with neuter plural 'rāne'.",
@@ -680,7 +680,7 @@ window.SONG_LINES = {
     "source": "जा ओलांडुनिया सरिता सागरा",
     "sourceLanguage": "mr",
     "roman": "jā olāṇḍuniyā saritā sāgarā",
-    "english": "{0:go,}{1: cross}{2: the rivers}{3: and oceans!}",
+    "english": "{1:cross them all }{0:and go, }{2:over rivers, }{3:over seas!}",
     "words": [
       {
         "roman": "jā",
@@ -688,7 +688,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "olāṇḍuniyā",
-        "gloss": "having crossed over"
+        "gloss": "having crossed"
       },
       {
         "roman": "saritā",
@@ -696,7 +696,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāgarā",
-        "gloss": "oceans / seas"
+        "gloss": "seas"
       }
     ],
     "grammarNote": "Conjunctive participial construction with archaic/poetic absolutive suffix '-uniyā' ('olāṇḍuniyā') preceding imperative verb 'jā'.",
@@ -731,15 +731,15 @@ window.SONG_LINES = {
     "source": "कष्टाविण फळ ना मिळते",
     "sourceLanguage": "mr",
     "roman": "kaṣṭāviṇa phaḷa nā miḷate",
-    "english": "{0:Without toil,}{2: no}{1: fruit}{3: is gained,}",
+    "english": "{0:Without toil }{2:no }{1:fruit }{3:is won:}",
     "words": [
       {
         "roman": "kaṣṭāviṇa",
-        "gloss": "without toil / without effort"
+        "gloss": "without toil"
       },
       {
         "roman": "phaḷa",
-        "gloss": "fruit / reward"
+        "gloss": "fruit; reward"
       },
       {
         "roman": "nā",
@@ -747,7 +747,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "miḷate",
-        "gloss": "is obtained / is achieved"
+        "gloss": "is gained"
       }
     ],
     "grammarNote": "Gnomic present negative statement; 'kaṣṭāviṇa' is an oblique noun with postposition '-viṇa' (without).",
@@ -782,7 +782,7 @@ window.SONG_LINES = {
     "source": "तुज कळते परि ना वळते",
     "sourceLanguage": "mr",
     "roman": "tuja kaḷate pari nā vaḷate",
-    "english": "{0:you}{1: understand it,}{2: yet}{3: you do not}{4: act upon it;}",
+    "english": "{0:you }{1:know it, }{2:and yet }{3:you will not }{4:turn to it.}",
     "words": [
       {
         "roman": "tuja",
@@ -794,7 +794,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pari",
-        "gloss": "yet / but"
+        "gloss": "but"
       },
       {
         "roman": "nā",
@@ -802,7 +802,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaḷate",
-        "gloss": "is put into practice / turns into habit"
+        "gloss": "turns; is acted on"
       }
     ],
     "grammarNote": "Proverbial idiom of cognitive realization versus behavioral application; dative-experiencer construction with adversative coordinator 'pari'.",
@@ -843,7 +843,7 @@ window.SONG_LINES = {
     "source": "हृदयात व्यथा ही जळते",
     "sourceLanguage": "mr",
     "roman": "hṛdayāta vyathā hī jaḷate",
-    "english": "{2:this}{1: anguish}{3: burns}{0: within the heart,}",
+    "english": "{2:This }{1:pain }{3:burns }{0:in your heart:}",
     "words": [
       {
         "roman": "hṛdayāta",
@@ -851,7 +851,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vyathā",
-        "gloss": "agony / anguish"
+        "gloss": "pain"
       },
       {
         "roman": "hī",
@@ -894,7 +894,7 @@ window.SONG_LINES = {
     "source": "का जीव बिचारा होई बावरा",
     "sourceLanguage": "mr",
     "roman": "kā jīva bicārā hoī bāvarā",
-    "english": "{0:why }{2:does the poor }{1:soul }{3:become }{4:bewildered?}",
+    "english": "{0:why }{3:must }{2:the poor }{1:soul }{3:be }{4:so bewildered?}",
     "words": [
       {
         "roman": "kā",
@@ -902,13 +902,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīva",
-        "gloss": "individual living being; embodied self",
+        "gloss": "soul; living being",
         "concept_key": "jiva",
         "preserve_in_english": false
       },
       {
         "roman": "bicārā",
-        "gloss": "helpless / poor"
+        "gloss": "poor; helpless"
       },
       {
         "roman": "hoī",
@@ -916,7 +916,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāvarā",
-        "gloss": "bewildered / flustered"
+        "gloss": "bewildered; half mad"
       }
     ],
     "grammarNote": "Interrogative clause; 'hoī' is poetic 3rd-person singular present linking verb between subject 'jīva bicārā' and predicate adjective 'bāvarā'.",
@@ -957,19 +957,19 @@ window.SONG_LINES = {
     "source": "घामातून मोती फुलले",
     "sourceLanguage": "mr",
     "roman": "ghāmātūna motī phulale",
-    "english": "{0:From sweat,}{1: pearls}{2: have blossomed,}",
+    "english": "{0:Out of sweat }{1:pearls }{2:have bloomed,}",
     "words": [
       {
         "roman": "ghāmātūna",
-        "gloss": "from sweat / through labor"
+        "gloss": "out of sweat"
       },
       {
         "roman": "motī",
-        "gloss": "pearls / yield"
+        "gloss": "pearls"
       },
       {
         "roman": "phulale",
-        "gloss": "blossomed / sprouted"
+        "gloss": "have bloomed"
       }
     ],
     "grammarNote": "Metaphorical clause; ablative 'ghāmātūna' indicates origin, while plural/collective subject 'motī' governs perfective verb 'phulale'.",
@@ -998,19 +998,19 @@ window.SONG_LINES = {
     "source": "श्रमदेव घरी अवतरले",
     "sourceLanguage": "mr",
     "roman": "śramadeva gharī avatarale",
-    "english": "{0:the god of labor}{2: has come}{1: home,}",
+    "english": "{0:the god of labor }{2:has come down }{1:into the house.}",
     "words": [
       {
         "roman": "śramadeva",
-        "gloss": "the deity of labor"
+        "gloss": "god of labor"
       },
       {
         "roman": "gharī",
-        "gloss": "at home"
+        "gloss": "in the house"
       },
       {
         "roman": "avatarale",
-        "gloss": "manifested / descended"
+        "gloss": "has descended"
       }
     ],
     "grammarNote": "Honorific plural/perfective verb 'avatarale' agreeing with masculine compound subject 'śramadeva'; 'gharī' is locative.",
@@ -1039,19 +1039,19 @@ window.SONG_LINES = {
     "source": "घर प्रसन्नतेने नटले",
     "sourceLanguage": "mr",
     "roman": "ghara prasannatene naṭale",
-    "english": "{0:the home}{2: is adorned}{1: with joy,}",
+    "english": "{0:The house }{2:is dressed }{1:in gladness:}",
     "words": [
       {
         "roman": "ghara",
-        "gloss": "home / house"
+        "gloss": "house"
       },
       {
         "roman": "prasannatene",
-        "gloss": "with serenity / with cheerfulness"
+        "gloss": "with gladness"
       },
       {
         "roman": "naṭale",
-        "gloss": "adorned itself / flourished"
+        "gloss": "is decked out"
       }
     ],
     "grammarNote": "Intransitive perfective clause; neuter singular subject 'ghara' governs verb 'naṭale', modified by instrumental of manner 'prasannatene'.",
@@ -1080,7 +1080,7 @@ window.SONG_LINES = {
     "source": "हा योग जीवनी आला साजरा",
     "sourceLanguage": "mr",
     "roman": "hā yoga jīvanī ālā sājirā",
-    "english": "{0:This}{4: lovely}{1: moment}{3: has come}{2: into your life.}",
+    "english": "{0:this }{4:lovely }{1:hour }{3:has come }{2:into your life.}",
     "words": [
       {
         "roman": "hā",
@@ -1088,19 +1088,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "yoga",
-        "gloss": "auspicious occasion / conjunction"
+        "gloss": "happy meeting of fortunes; the right hour"
       },
       {
         "roman": "jīvanī",
-        "gloss": "in life"
+        "gloss": "into life"
       },
       {
         "roman": "ālā",
-        "gloss": "arrived / came"
+        "gloss": "has come"
       },
       {
         "roman": "sājirā",
-        "gloss": "beautiful / auspicious"
+        "gloss": "lovely"
       }
     ],
     "grammarNote": "Discontinuous subject phrase 'hā yoga ... sājirā' with masculine singular perfective verb 'ālā' and locative 'jīvanī'.",

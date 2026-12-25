@@ -38,53 +38,53 @@ window.SONG_LINES = {
     "source": "ଥରକୁ ଥର ମୁଁ ଅଧିଆ ପଡ଼ୁଛି ଗୁରୁବାରେ କୃପା କର",
     "sourceLanguage": "",
     "roman": "Tharaku thara muṃ adhiā paḍuchi gurubārē kṛpā kara",
-    "english": "{0,1:Time and again }{2:I }{3,4:lie prostrate in vigil; }{5:on Thursday, }{7:bestow }{6:grace.}",
+    "english": "{0:Time }{1:after time }{2:I }{4:lie }{3:face down in vigil; }{5:this Thursday, }{7:have }{6:mercy.}",
     "words": [
       {
         "roman": "Tharaku",
-        "gloss": "to time / again (dative form in reduplication)",
+        "gloss": "time after",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thara",
-        "gloss": "time / turn",
+        "gloss": "time; turn",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muṃ",
-        "gloss": "I (first-person singular nominative pronoun)",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "adhiā",
-        "gloss": "prostrate in devotional vigil / lying in supplication",
+        "gloss": "lying prostrate before a deity until the prayer is granted",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paḍuchi",
-        "gloss": "am lying / am falling (present continuous)",
+        "gloss": "am lying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gurubārē",
-        "gloss": "on Thursday (locative singular)",
+        "gloss": "on Thursday, the Guru’s day",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace / mercy / compassion",
+        "gloss": "mercy; grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "do / bestow (imperative)",
+        "gloss": "do; show",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -142,20 +142,20 @@ window.SONG_LINES = {
     ]
   },
   "refrain-2": {
-    "source": "ଗୋଳାଗି ଲାଗେ ମୁଁ ଚରଣେ ତୁମରି ସାଇ ମୋତେ ରକ୍ଷା କର",
+    "source": "ଓଳଗି ଲାଗେ ମୁଁ ଚରଣେ ତୁମରି ସାଇ ମୋତେ ରକ୍ଷା କର",
     "sourceLanguage": "",
-    "roman": "Gōḷāgi lāgē muṃ caraṇē tumari sāi mōtē rakṣā kara",
-    "english": "{2:I }{1:fall }{0:prostrate }{4:at your very }{3:feet; }{5:O Sāī, }{7,8:protect }{6:me.}",
+    "roman": "Oḷagi lāgē muṃ caraṇē tumari sāi mōtē rakṣā kara",
+    "english": "{0:In homage }{2:I }{1:touch }{4:your }{3:feet; }{5:Sāī, }{7,8:protect }{6:me.}",
     "words": [
       {
-        "roman": "Gōḷāgi",
-        "gloss": "prostrating / touching the feet in total surrender",
+        "roman": "Oḷagi",
+        "gloss": "bowing down in homage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lāgē",
-        "gloss": "cling / fall / attach (present habitual/continuous)",
+        "gloss": "touch; cling",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -167,25 +167,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "caraṇē",
-        "gloss": "at the divine feet (locative)",
+        "gloss": "at the feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumari",
-        "gloss": "of your very / your own (emphatic genitive)",
+        "gloss": "your very own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāi",
-        "gloss": "O revered spiritual master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mōtē",
-        "gloss": "me (accusative/dative pronoun)",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -197,7 +197,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kara",
-        "gloss": "do / grant (imperative)",
+        "gloss": "do; give",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -205,7 +205,7 @@ window.SONG_LINES = {
     "grammarNote": "'Gōḷāgi lāgē' functions as a compound verbal predicate of humble salutation. 'Tumari' has the emphatic suffix '-ri' on the second-person genitive base 'tuma'.",
     "sourceWords": [
       {
-        "text": "ଗୋଳାଗି",
+        "text": "ଓଳଗି",
         "wordIndices": [
           0
         ]
@@ -264,59 +264,59 @@ window.SONG_LINES = {
     "source": "କେତେ ଜନମର ପାପ ଯେ ମୋହର ଏବେ ବି ସରିନି ପରା",
     "sourceLanguage": "",
     "roman": "Kētē janamara pāpa jē mōhara ēbē bi sarini parā",
-    "english": "{2,3:The sins }{0:of so many }{1:births }{4:of mine }{8:have surely }{7:not ended }{6:even }{5:now.}",
+    "english": "{8:Surely }{2,3:the sins }{4:of my }{0:many }{1:births }{7:are not used up }{6:even }{5:now.}",
     "words": [
       {
         "roman": "Kētē",
-        "gloss": "how many / so many",
+        "gloss": "how many; so many",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janamara",
-        "gloss": "of births / of lifetimes (genitive)",
+        "gloss": "of births",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāpa",
-        "gloss": "sins / accumulated demerit",
+        "gloss": "sins",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jē",
-        "gloss": "which / indeed (emphatic/relative particle)",
+        "gloss": "that; oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mōhara",
-        "gloss": "my / of mine (genitive pronoun)",
+        "gloss": "mine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ēbē",
-        "gloss": "now / even now",
+        "gloss": "now",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bi",
-        "gloss": "also / even / still (emphatic enclitic)",
+        "gloss": "even",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarini",
-        "gloss": "has not ended / is not exhausted (negative finite verb)",
+        "gloss": "have not run out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parā",
-        "gloss": "surely / is it not so (assertive discourse particle)",
+        "gloss": "surely; you know",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -383,7 +383,7 @@ window.SONG_LINES = {
     "source": "ସବୁ ଜନମର ପାପ କାଟ ତୁମେ ନିଅ ମୋର ସାଗର ପାର",
     "sourceLanguage": "",
     "roman": "Sabu janamara pāpa kāṭā tumē nia mōra sāgara pāra",
-    "english": "{4:You, }{3:cut away }{2:the sins }{0:of all }{1:my births; }{5:take }{6:me }{8:across }{7:the ocean.}",
+    "english": "{4:You must }{3:cut away }{2:the sins }{0:of every }{1:birth }{5:and take }{6:me }{8:across }{7:the ocean.}",
     "words": [
       {
         "roman": "Sabu",
@@ -393,49 +393,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "janamara",
-        "gloss": "of births / of lifetimes",
+        "gloss": "of births",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāpa",
-        "gloss": "sins / demerits",
+        "gloss": "sins",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāṭā",
-        "gloss": "cut / sever (imperative)",
+        "gloss": "cut away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumē",
-        "gloss": "you (honorific 2nd person pronoun)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nia",
-        "gloss": "take / ferry (imperative)",
+        "gloss": "take",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mōra",
-        "gloss": "me / my (here object of crossing)",
+        "gloss": "me; mine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāgara",
-        "gloss": "ocean (of worldly existence)",
+        "gloss": "ocean of births and deaths",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāra",
-        "gloss": "across / to the other shore",
+        "gloss": "across; to the far shore",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -502,7 +502,7 @@ window.SONG_LINES = {
     "source": "ନ ହେଲେ ନାହିଁ ଫୁଲ ତୁମ ପାଦେ ତୁମ ପାଦେ ଧୂଳି ହୋଇ",
     "sourceLanguage": "",
     "roman": "Na hēlē nāhiṃ phula tuma pādē tuma pādē dhūḷi hōi",
-    "english": "{0,1,2:If I cannot be }{3:a flower }{4,5:at your feet, no matter; }{9:as }{8:dust }{6,7:at your feet,}",
+    "english": "{0,1:If I cannot be }{3:a flower }{4:at your }{5:feet, }{2:so be it: }{9:as }{8:dust }{6:at your }{7:feet}",
     "words": [
       {
         "roman": "Na",
@@ -512,19 +512,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hēlē",
-        "gloss": "if (it) becomes / if (it) is",
+        "gloss": "if it is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāhiṃ",
-        "gloss": "no / not (emphatic negative particle)",
+        "gloss": "no matter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phula",
-        "gloss": "a flower",
+        "gloss": "flower",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -536,7 +536,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pādē",
-        "gloss": "at the feet (locative)",
+        "gloss": "at the feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -548,7 +548,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pādē",
-        "gloss": "at the feet (locative)",
+        "gloss": "at the feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -560,7 +560,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hōi",
-        "gloss": "becoming / having become (conjunctive participle)",
+        "gloss": "being",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -632,54 +632,54 @@ window.SONG_LINES = {
   "verse-2-line-2": {
     "source": "ପରଶ ତୁମର ପାଉଥିବି ସଦା ତୁମ ସାଥେ ଥିବି ରହି",
     "sourceLanguage": "",
-    "roman": "Paraŕa tumara pāuthibi sadā tuma sāthē thibi rahi",
-    "english": "{2:I will continually receive }{1:your }{0:touch; }{3:I will always }{6,7:remain }{5:with }{4:you.}",
+    "roman": "Paraśa tumara pāuthibi sadā tuma sāthē thibi rahi",
+    "english": "{2:I will have }{1:your }{0:touch }{3:always, }{6,7:and stay on }{5:with }{4:you.}",
     "words": [
       {
-        "roman": "Paraŕa",
-        "gloss": "touch / tactile contact",
+        "roman": "Paraśa",
+        "gloss": "touch",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumara",
-        "gloss": "your / of yours",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāuthibi",
-        "gloss": "I will keep receiving / will continually get",
+        "gloss": "I will go on receiving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadā",
-        "gloss": "always / constantly",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tuma",
-        "gloss": "you / your",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāthē",
-        "gloss": "with / in company of",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "thibi",
-        "gloss": "I will be / will remain",
+        "gloss": "I will be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahi",
-        "gloss": "remaining / staying (conjunctive participle)",
+        "gloss": "staying",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -739,8 +739,8 @@ window.SONG_LINES = {
   "verse-3-line-1": {
     "source": "ତୁମ ବଡ଼ଦାଣ୍ଡ ଶିରିଡ଼ି ଗଳିରେ ଅଧିଆ ମୁଁ ପଡ଼ିଥାଏ",
     "sourceLanguage": "",
-    "roman": "Tuma baḍadāṇḍ siriḁi gaḷirē adhiā muṃ paḍithāē",
-    "english": "{0:In your }{1:grand road, }{3:the lane }{2:of Shirdi, }{5:I }{6:remain lying }{4:in devotional vigil;}",
+    "roman": "Tuma baḍadāṇḍa siriṛi gaḷirē adhiā muṃ paḍithāē",
+    "english": "{3:In the lane }{2:of Śirḍī, }{0:your }{1:Grand Road, }{5:I }{6:lie }{4:in vigil;}",
     "words": [
       {
         "roman": "Tuma",
@@ -749,26 +749,26 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "baḍadāṇḍ",
-        "gloss": "grand road / broad street",
+        "roman": "baḍadāṇḍa",
+        "gloss": "grand road, like the great street of Jagannātha’s chariots at Purī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "siriḁi",
-        "gloss": "Shirdi (place name)",
+        "roman": "siriṛi",
+        "gloss": "village in Maharashtra; home of Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaḷirē",
-        "gloss": "in the lane / by-lane (locative singular)",
+        "gloss": "in the lane",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "adhiā",
-        "gloss": "in devotional vigil / prostrate waiting",
+        "gloss": "lying prostrate before a deity until the prayer is granted",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -780,7 +780,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paḍithāē",
-        "gloss": "remain lying / stay fallen (habitual present)",
+        "gloss": "keep lying",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -835,7 +835,7 @@ window.SONG_LINES = {
     "source": "ତୁମ ଚରଣର ଧୂଳି ବୋଳି ହୋଇ ପବିତ୍ର ମୁଁ ହୋଇଯାଏ",
     "sourceLanguage": "",
     "roman": "Tuma caraṇara dhūḷi bōḷi hōi pabitra muṃ hōiyāē",
-    "english": "{3,4:Smearing myself with }{2:the dust }{0,1:of your feet, }{6:I }{7:become }{5:pure.}",
+    "english": "{3:smeared }{4:all over }{2:with the dust }{0:of your }{1:feet, }{6:I }{7:become }{5:pure.}",
     "words": [
       {
         "roman": "Tuma",
@@ -845,7 +845,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "caraṇara",
-        "gloss": "of the divine feet (genitive)",
+        "gloss": "of the feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -857,19 +857,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bōḷi",
-        "gloss": "smearing / rubbing onto the body",
+        "gloss": "smearing on the body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hōi",
-        "gloss": "having done / having become",
+        "gloss": "being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pabitra",
-        "gloss": "pure / sanctified",
+        "gloss": "pure",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -881,7 +881,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hōiyāē",
-        "gloss": "become / turn into (habitual/present indicative)",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -941,18 +941,18 @@ window.SONG_LINES = {
   "verse-4-line-1": {
     "source": "ଆହେ ଦୀନବନ୍ଧୁ ତୁମ ପରଶରେ ନିମ୍ବ ଯେ ମଧୁର ହେଲା",
     "sourceLanguage": "",
-    "roman": "Āhē dīnabandhu tuma paraŕarē nimba jē madhura hēlā",
-    "english": "{0:O }{1:friend of the destitute, }{2:by your }{3:touch }{4:the neem }{5:indeed }{7:became }{6:sweet;}",
+    "roman": "Āhē dīnabandhu tuma paraśarē nimba jē madhura hēlā",
+    "english": "{0:O }{1:friend of the poor, }{2:at your }{3:touch }{5:even }{4:the neem }{7:turned }{6:sweet,}",
     "words": [
       {
         "roman": "Āhē",
-        "gloss": "O (vocative interjection)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīnabandhu",
-        "gloss": "friend of the destitute / protector of the humble",
+        "gloss": "friend of the poor",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -963,20 +963,20 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "paraŕarē",
-        "gloss": "by the touch (instrumental/locative)",
+        "roman": "paraśarē",
+        "gloss": "at the touch",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nimba",
-        "gloss": "the neem tree / neem leaves",
+        "gloss": "neem, the bitter-leaved tree under which Sāī Bābā sat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jē",
-        "gloss": "indeed / which (emphatic particle)",
+        "gloss": "that; even",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -988,7 +988,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hēlā",
-        "gloss": "became (past tense)",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1049,17 +1049,17 @@ window.SONG_LINES = {
     "source": "ପୋଡ଼ା କପାଳ ମୋ ହୀନ ଜନମର ତୁମ କୃପା ନ ମିଳିଲା",
     "sourceLanguage": "",
     "roman": "Pōḍā kapāḷa mō hīna janamara tuma kṛpā na miḷilā",
-    "english": "{5:your }{6:grace }{7,8:did not reach }{0:the ill-fated }{1:brow }{2:of my }{3:lowly }{4:birth.}",
+    "english": "{0:but the burnt }{1:brow }{2:of my }{3:low }{4:birth }{5:your }{6:grace }{7:has not }{8:reached.}",
     "words": [
       {
         "roman": "Pōḍā",
-        "gloss": "burnt / wretched / ill-fated",
+        "gloss": "burnt; ill-fated",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapāḷa",
-        "gloss": "forehead / fate / destiny",
+        "gloss": "forehead, where fate is written; luck",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1071,13 +1071,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hīna",
-        "gloss": "lowly / wretched / debased",
+        "gloss": "low; wretched",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janamara",
-        "gloss": "of birth / of lifetime (genitive)",
+        "gloss": "of birth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1089,7 +1089,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace / mercy",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1101,7 +1101,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "miḷilā",
-        "gloss": "was received / was attained (past negative)",
+        "gloss": "was gained",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1168,53 +1168,53 @@ window.SONG_LINES = {
     "source": "ତୁମରି ସମାଧି ନିକଟେ ଗୁରୁ ହେ ସଭିଏଁ କରନ୍ତି ଆଳି",
     "sourceLanguage": "",
     "roman": "Tumari samādhi nikaṭē guru hē sabhiēṃ karanti āḷi",
-    "english": "{2:Near }{0:your very }{1:tomb-shrine, }{4:O }{3:Guru, }{5:everyone }{6:makes }{7:their heartfelt plea;}",
+    "english": "{2:Beside }{0:your }{1:tomb, }{4:O }{3:Guru, }{5:everyone }{6:comes }{7:pleading;}",
     "words": [
       {
         "roman": "Tumari",
-        "gloss": "your very / your own (emphatic genitive)",
+        "gloss": "your very own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samādhi",
-        "gloss": "tomb-shrine; the spiritual teacher’s final resting place",
+        "gloss": "tomb; Sāī Bābā’s burial shrine",
         "concept_key": "samadhi",
         "preserve_in_english": false
       },
       {
         "roman": "nikaṭē",
-        "gloss": "near / beside / in the presence of (locative)",
+        "gloss": "near",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guru",
-        "gloss": "O Guru / master (vocative)",
+        "gloss": "spiritual master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hē",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabhiēṃ",
-        "gloss": "everyone / all people",
+        "gloss": "everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karanti",
-        "gloss": "do / make / present (present 3rd person plural)",
+        "gloss": "do; make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āḷi",
-        "gloss": "loving complaint / heartfelt plea / supplication",
+        "gloss": "insistent, loving plea",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1275,59 +1275,59 @@ window.SONG_LINES = {
     "source": "ଜୁହାର କରେ ଯେ ଥରୁଟିଏ ତୁମକୁ ସବୁ ପାଏ ସିଏ ଜାଣି",
     "sourceLanguage": "",
     "roman": "Juhāra karē jē tharuṭiē tumaku sabu pāē siē jāṇi",
-    "english": "{2:whoever }{0,1:offers obeisance }{4:to you }{3:just once, }{7:that one }{8:surely }{6:receives }{5:everything.}",
+    "english": "{2:whoever }{0,1:bows }{4:to you }{3:a single time }{7,8:surely }{6:gains }{5:everything.}",
     "words": [
       {
         "roman": "Juhāra",
-        "gloss": "reverential salutation / folded-hands obeisance",
+        "gloss": "bow with joined hands",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karē",
-        "gloss": "makes / performs (3rd person singular present)",
+        "gloss": "makes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jē",
-        "gloss": "whoever / whoever that (relative pronoun)",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tharuṭiē",
-        "gloss": "just once / a single time (numeral with singular clitic)",
+        "gloss": "just once",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumaku",
-        "gloss": "to you (2nd person dative/accusative)",
+        "gloss": "to you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabu",
-        "gloss": "everything / all wishes",
+        "gloss": "everything",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāē",
-        "gloss": "receives / obtains (3rd person singular present)",
+        "gloss": "gains",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siē",
-        "gloss": "that person / he/she (correlative pronoun)",
+        "gloss": "that very one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāṇi",
-        "gloss": "knowingly / as known by all / surely (adverbial participle)",
+        "gloss": "as is known; surely",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1394,17 +1394,17 @@ window.SONG_LINES = {
     "source": "ସଭିଏଁ ତୁମର ତୁମେ ସଭିଙ୍କର ଅଭୟ ହସ୍ତେ ପାଳିଲ",
     "sourceLanguage": "",
     "roman": "Sabhiēṃ tumara tumē sabhiṅkara abhaya hastē pāḷila",
-    "english": "{0,1:Everyone is yours, }{2,3:you are everyone's; }{4:with the fear-dispelling }{5:hand }{6:you nurtured them.}",
+    "english": "{0:Everyone }{1:is yours, }{2:you are }{3:everyone’s; }{4:with your fear-dispelling }{5:hand }{6:you have cared for them.}",
     "words": [
       {
         "roman": "Sabhiēṃ",
-        "gloss": "everyone / all",
+        "gloss": "everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumara",
-        "gloss": "yours / of you",
+        "gloss": "yours",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1416,25 +1416,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sabhiṅkara",
-        "gloss": "everyone's / of all people (genitive plural)",
+        "gloss": "everyone’s",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "abhaya",
-        "gloss": "fear-dispelling / assurance of safety",
+        "gloss": "fear-dispelling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hastē",
-        "gloss": "with the hand (locative/instrumental)",
+        "gloss": "with the hand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāḷila",
-        "gloss": "you nurtured / protected / maintained (past 2nd person)",
+        "gloss": "have cared for; brought up",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1488,8 +1488,8 @@ window.SONG_LINES = {
   "verse-6-line-2": {
     "source": "ମୋ ବେଳକୁ କିଆଁ ଏତେ ଟାଣି ଓଟରା କଠୋର ପ୍ରାଣ ହୋଇଲ",
     "sourceLanguage": "",
-    "roman": "Mō bēḷaku kiāṃ ētē ṭāṇi ōṭara kaṭhōra prāṇa hōila",
-    "english": "{2:Why }{4,5:drag your feet }{3:so much }{0,1:when it is my turn? }{8:Have you become }{6,7:hard-hearted?}",
+    "roman": "Mō bēḷaku kiāṃ ētē ṭāṇi ōṭarā kaṭhōra prāṇa hōila",
+    "english": "{0:When my }{1:turn comes, }{2:why }{3:so much }{4:tugging }{5:and holding back? }{8:Have you grown }{6:hard }{7:of heart?}",
     "words": [
       {
         "roman": "Mō",
@@ -1499,19 +1499,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bēḷaku",
-        "gloss": "to/at the time of / for my turn (dative)",
+        "gloss": "at the time; when the turn comes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiāṃ",
-        "gloss": "why (interrogative adverb)",
+        "gloss": "why",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ētē",
-        "gloss": "so much / this much",
+        "gloss": "so much",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1522,26 +1522,26 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "ōṭara",
-        "gloss": "dragging / tugging / withholding reluctance",
+        "roman": "ōṭarā",
+        "gloss": "tugging; holding back",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṭhōra",
-        "gloss": "harsh / hard / unyielding",
+        "gloss": "hard",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇa",
-        "gloss": "hearted / life-force / soul",
+        "gloss": "heart; life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hōila",
-        "gloss": "did you become (past 2nd person)",
+        "gloss": "you have become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1608,17 +1608,17 @@ window.SONG_LINES = {
     "source": "ସାଇ ମୋତେ ରକ୍ଷା କର",
     "sourceLanguage": "",
     "roman": "Sāi mōtē rakṣā kara",
-    "english": "{0:O Sai, }{2,3:protect }{1:me.}",
+    "english": "{0:Sāī, }{2,3:protect }{1:me.}",
     "words": [
       {
         "roman": "Sāi",
-        "gloss": "O revered spiritual master; Śirḍī Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mōtē",
-        "gloss": "me (accusative/dative pronoun)",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1630,7 +1630,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kara",
-        "gloss": "do / grant (imperative)",
+        "gloss": "do; give",
         "concept_key": "",
         "preserve_in_english": false
       }

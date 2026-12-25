@@ -76,11 +76,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bheṭī lāgī jīvā lāgalīse āsa",
-    "english": "{4:Longing }{0,1:to meet you }{3:has taken hold }{2:of my soul;}",
+    "english": "{4:Longing}{0: to meet}{1: you}{3: has taken hold}{2: of my soul;}",
     "words": [
       {
         "roman": "bheṭī",
-        "gloss": "for a meeting; for an encounter",
+        "gloss": "for a meeting",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -92,7 +92,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīvā",
-        "gloss": "my soul; my life, here the self longing to meet Viṭṭhal",
+        "gloss": "my soul",
         "concept_key": "jiva",
         "preserve_in_english": false
       },
@@ -129,7 +129,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāhe rātrandivasa",
-    "english": "{0:it watches }{1:night and day}",
+    "english": "{0:it watches,}{1: night and day,}",
     "words": [
       {
         "roman": "pāhe",
@@ -164,7 +164,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāṭa tujhī",
-    "english": "{0:the path }{1:for your coming.}",
+    "english": "{0:the road}{1: you will come by.}",
     "words": [
       {
         "roman": "vāṭa",
@@ -211,7 +211,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paurṇimecā candramā cakorā jīvana",
-    "english": "{0,1:The full moon }{3:is life }{2:to the cakora bird,}",
+    "english": "{0:The full}{1: moon}{3: is life}{2: to the cakora bird;}",
     "words": [
       {
         "roman": "paurṇimecā",
@@ -227,7 +227,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cakorā",
-        "gloss": "for the cakora bird",
+        "gloss": "for the cakora, the bird said to live on moonlight",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -264,7 +264,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "taise mājhe mana",
-    "english": "{0:just so, }{1:my }{2:mind}",
+    "english": "{0:just so}{1: my}{2: mind}",
     "words": [
       {
         "roman": "taise",
@@ -317,7 +317,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o taise mājhe mana",
-    "english": "{0:oh, }{1:just so, }{2:my }{3:mind}",
+    "english": "{0:oh,}{1: just so}{2: my}{3: mind}",
     "words": [
       {
         "roman": "o",
@@ -364,7 +364,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāṭa pāhe",
-    "english": "{1:watches }{0:the path.}",
+    "english": "{1:watches}{0: the road.}",
     "words": [
       {
         "roman": "vāṭa",
@@ -411,7 +411,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "divāḷīcyā muḷā lekī āsāvalī",
-    "english": "Like {2:a married daughter }{3:longing }{0:at Diwali }{1:for an invitation to her mother’s home,}",
+    "english": "{0:For Diwali}{2: a married daughter}{3: longs}{1: to be sent for and brought home;}",
     "words": [
       {
         "roman": "divāḷīcyā",
@@ -421,7 +421,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "muḷā",
-        "gloss": "for the Diwali homecoming; for the occasion",
+        "gloss": "to be sent for; to be called home by her parents",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -433,7 +433,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āsāvalī",
-        "gloss": "has become full of yearning; has longed",
+        "gloss": "has grown full of longing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -458,7 +458,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lekī āsāvalī",
-    "english": "{0:the daughter }{1:longs,}",
+    "english": "{0:the daughter}{1: longs;}",
     "words": [
       {
         "roman": "lekī",
@@ -468,7 +468,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āsāvalī",
-        "gloss": "has become full of yearning; longs",
+        "gloss": "longs",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -493,17 +493,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāhatase vāṭulī",
-    "english": "{0:so I keep watching }{1:the little path}",
+    "english": "{0:so I keep watching}{1: the little road}",
     "words": [
       {
         "roman": "pāhatase",
-        "gloss": "I keep watching, in the comparison with the longing daughter",
+        "gloss": "I keep watching",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāṭulī",
-        "gloss": "little pathway; narrow road",
+        "gloss": "the little road",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -526,7 +526,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "paṇḍharīcī",
-        "gloss": "of Pandhari; of Pandharpur",
+        "gloss": "to Paṇḍharpur, Viṭṭhala’s town",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -569,7 +569,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhukeliyā bāḷā ati śoka karī",
-    "english": "{0:A hungry }{1:child }{4:cries }{2:in deep }{3:distress,}",
+    "english": "{0:A hungry}{1: child}{4: cries}{2: in deep}{3: distress,}",
     "words": [
       {
         "roman": "bhukeliyā",
@@ -628,7 +628,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāṭa pāhe parī",
-    "english": "{2:yet }{1:it watches }{0:the path}",
+    "english": "{2:yet}{1: watches}{0: the road}",
     "words": [
       {
         "roman": "vāṭa",
@@ -681,7 +681,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o vāṭa pāhe parī",
-    "english": "{0:oh, }{3:yet }{2:it watches }{1:the path}",
+    "english": "{0:oh,}{3: yet}{2: watches}{1: the road}",
     "words": [
       {
         "roman": "o",
@@ -757,7 +757,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā mhaṇe maja",
-    "english": "{0:Tukā }{1:says: }{2:I}",
+    "english": "{0:Tukā}{1: says:}{2: in me}",
     "words": [
       {
         "roman": "tukā",
@@ -798,11 +798,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lāgalīse bhūka",
-    "english": "{0:am gripped }{1:by hunger;}",
+    "english": "{1:hunger}{0: has taken hold;}",
     "words": [
       {
         "roman": "lāgalīse",
-        "gloss": "has struck; has taken hold",
+        "gloss": "has taken hold",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -833,7 +833,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dhāvunī śrīmukha",
-    "english": "{0:Come running—}{1:Your sacred face,}",
+    "english": "{0:come running}{1: with your blessed face}",
     "words": [
       {
         "roman": "dhāvunī",
@@ -868,7 +868,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dāvī devā",
-    "english": "{0:show it to me, }{1:O God!}",
+    "english": "{0:and show it to me,}{1: God!}",
     "words": [
       {
         "roman": "dāvī",

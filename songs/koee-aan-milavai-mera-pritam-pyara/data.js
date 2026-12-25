@@ -93,7 +93,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koī āṇi milāvai merā prītamu piārā",
-    "english": "{0:If someone }{1:brings }{3:my }{5:cherished }{4:Beloved }{2:to meet me,}",
+    "english": "{0:If someone }{1:would come and bring me }{2:to meet }{3:my }{5:dear }{4:Beloved,}",
     "words": [
       {
         "roman": "koī",
@@ -171,7 +171,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hau tisu pahi āpu vecāī",
-    "english": "{0,4:I would sell }{3:myself }{1,2:to that person,}",
+    "english": "{1,2:to that one }{0,4:I would sell }{3:myself,}",
     "words": [
       {
         "roman": "hau",
@@ -243,17 +243,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "darsanu hari dekhaṇ kai tāī",
-    "english": "{3,4:For the sake of }{0,2:beholding }{1:Hari.}",
+    "english": "{3,4:all for }{0,2:a sight }{1:of Hari.}",
     "words": [
       {
         "roman": "darsanu",
-        "gloss": "sacred beholding",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "remover of evil and suffering; Divine Beloved; Viṣṇu/Kṛṣṇa",
+        "gloss": "one who takes away suffering; the Divine Beloved; Hari",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -339,7 +339,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kripā kare tā satiguru mele hari hari nāmu dhiāī",
-    "english": "{1:If He bestows }{0:grace, }{2:then }{4:He unites me with }{3:the True Guru; }{8:I meditate }{7:on the name }{5:of Hari, }{6:Hari.}",
+    "english": "{0,1:If He is kind, }{2:then }{4:He brings me to }{3:the True Guru, }{8:and I meditate }{7:on the Name }{5:of Hari, }{6:Hari.}",
     "words": [
       {
         "roman": "kripā",
@@ -349,7 +349,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "bestows",
+        "gloss": "does, shows",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -361,37 +361,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "satiguru",
-        "gloss": "the true spiritual teacher",
+        "gloss": "the true guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mele",
-        "gloss": "unites with",
+        "gloss": "unites, brings to meet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "remover of evil and suffering; Divine Beloved; Viṣṇu/Kṛṣṇa",
+        "gloss": "one who takes away suffering; the Divine Beloved; Hari",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "remover of evil and suffering; Divine Beloved; Viṣṇu/Kṛṣṇa",
+        "gloss": "one who takes away suffering; the Divine Beloved; Hari",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāmu",
-        "gloss": "divine name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhiāī",
-        "gloss": "I meditate upon",
+        "gloss": "I meditate on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -465,7 +465,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "je sukhu dehi ta tujhahi arādhī dukhi bhī tujhai dhiāī",
-    "english": "{0:If }{2:You give }{1:comfort, }{3:then }{5:I adore }{4:You alone; }{7:even }{6:in suffering, }{9:I meditate }{8:upon You.}",
+    "english": "{0:If }{2:You give me }{1:joy, }{3:then }{4:it is You }{5:I adore; }{6:in sorrow }{7:too, }{8:it is You }{9:I remember.}",
     "words": [
       {
         "roman": "je",
@@ -475,7 +475,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sukhu",
-        "gloss": "comfort",
+        "gloss": "joy; comfort",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -523,7 +523,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhiāī",
-        "gloss": "I meditate",
+        "gloss": "meditate on; remember",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -603,7 +603,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "je bhukha dehi ta ita hī rājā dukha vici sūkha manāī",
-    "english": "{0:If }{2:You give }{1:hunger, }{3:then }{4,5:in that very hunger }{6:I remain sated; }{8:amid }{7:pain, }{10:I find }{9:joy.}",
+    "english": "{0:If }{2:You give me }{1:hunger, }{3:then }{4,5:on that very hunger }{6:I am filled; }{8:in the midst of }{7:pain }{10:I find }{9:joy.}",
     "words": [
       {
         "roman": "je",
@@ -741,7 +741,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tanu manu kāṭi kāṭi sabhu arapī vici aganī āpu jalāī",
-    "english": "{2:Cutting }{0:body }{1:and mind }{3:piece by piece, }{5:I offer }{4:all; }{6:in }{7:the fire, }{9:I burn }{8:myself.}",
+    "english": "{0:Body }{1:and mind }{2,3:I cut piece by piece }{5:and offer You }{4:all of it; }{6:in }{7:the fire }{9:I burn }{8:myself.}",
     "words": [
       {
         "roman": "tanu",
@@ -861,7 +861,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pakhā pherī pāṇī ḍhovā jo devahi so khāī",
-    "english": "{1:I wave }{0:the fan, }{3:I carry }{2:water; }{4:whatever }{5:You give, }{6:that }{7:I eat.}",
+    "english": "{1:I wave }{0:the fan, }{3:I carry }{2:the water; }{4:whatever }{5:You give, }{6:that }{7:I eat.}",
     "words": [
       {
         "roman": "pakhā",
@@ -975,11 +975,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nānaku garību ḍhahi paiā duārai hari meli lehu vaḍiāī",
-    "english": "{1:Humble }{0:Nānak }{2,3:has fallen }{4:at the threshold; }{5:O Hari, }{6,7:unite me with You—}{8:grant this gracious favor.}",
+    "english": "{1:Poor }{0:Nānak }{2,3:has fallen }{4:at Your door; }{5:Hari, }{6,7:join me to Yourself, }{8:grant me that grace.}",
     "words": [
       {
         "roman": "nānaku",
-        "gloss": "poetic signature of the Sikh Gurus; here Guru Rām Dās",
+        "gloss": "the poet’s signature; Gurū Rām Dās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1027,7 +1027,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaḍiāī",
-        "gloss": "gracious favor; beneficence here, rather than praise or greatness",
+        "gloss": "honour; a gracious gift",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1071,7 +1071,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koī āṇi milāvai merā prītamu",
-    "english": "{0:If someone }{1:brings }{3:my }{4:Beloved }{2:to meet me…}",
+    "english": "{0:If someone }{1:would come and bring me }{2:to meet }{3:my }{4:Beloved…}",
     "words": [
       {
         "roman": "koī",

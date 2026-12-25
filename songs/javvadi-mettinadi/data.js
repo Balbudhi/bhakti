@@ -60,7 +60,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "javvādi mettinadi",
-    "english": "{1:She has anointed herself with} {0:civet perfume}.",
+    "english": "{1:She has anointed herself with}{0: civet perfume.}",
     "words": [
       {
         "roman": "javvādi",
@@ -110,7 +110,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "adi tana javvanamē janne paṭṭinadi",
-    "english": "{0:She} {4:has consecrated} {1:her own} {2:youth} {3:as an offering}.",
+    "english": "{0:She}{4: has set apart}{1: her own}{2: youth}{3: as an offering to the god.}",
     "words": [
       {
         "roman": "adi",
@@ -126,7 +126,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "janne",
-        "gloss": "consecrated; dedicated to the deity"
+        "gloss": "consecrated; vowed to the god"
       },
       {
         "roman": "paṭṭinadi",
@@ -154,11 +154,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "muddula māṭaladi",
-    "english": "{1:Her words are} {0:affectionate}.",
+    "english": "{0:Sweet}{1: are her words.}",
     "words": [
       {
         "roman": "muddula",
-        "gloss": "affectionate; sweet"
+        "gloss": "sweet, loving"
       },
       {
         "roman": "māṭaladi",
@@ -204,7 +204,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "adi cekkuṭaddamula kānti nalarinadi",
-    "english": "{0:She} {4:glows with} {3:the radiance} {1:of her }{2:mirror-like }{1:cheeks}.",
+    "english": "{0:She}{4: blooms with}{3: the radiance}{2: of mirrors}{1: that are her cheeks.}",
     "words": [
       {
         "roman": "adi",
@@ -216,7 +216,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṭaddamula",
-        "gloss": "of the mirrors; addamu, mirror, with linking ṭ"
+        "gloss": "of mirrors"
       },
       {
         "roman": "kānti",
@@ -224,7 +224,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nalarinadi",
-        "gloss": "has bloomed; has shone"
+        "gloss": "has bloomed"
       }
     ],
     "nameTable": false,
@@ -248,11 +248,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaddari cūpuladi",
-    "english": "{1:Her glances are} {0:bold}.",
+    "english": "{0:Bold}{1: are her glances.}",
     "words": [
       {
         "roman": "gaddari",
-        "gloss": "bold; audacious"
+        "gloss": "bold"
       },
       {
         "roman": "cūpuladi",
@@ -298,7 +298,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "adi tana voddikalanē viraha molagiñcinadi",
-    "english": "{2:Through} {1:her own} {2:intimacies alone}, {0:she} {4:has made} {3:the longing of separation} {4:sprout}.",
+    "english": "{0:She}{4: has made}{3: the ache of parting}{4: sprout}{2: from}{1: her own}{2: moments of closeness.}",
     "words": [
       {
         "roman": "adi",
@@ -310,11 +310,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "voddikalanē",
-        "gloss": "through intimacies alone; through closeness"
+        "gloss": "from closeness itself"
       },
       {
         "roman": "viraha",
-        "gloss": "longing in separation"
+        "gloss": "the ache of being apart"
       },
       {
         "roman": "molagiñcinadi",
@@ -342,15 +342,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "emmelu eraganidi",
-    "english": "{1:She is unaware of} {0:her charms}.",
+    "english": "{1:She does not know}{0: her own charms.}",
     "words": [
       {
         "roman": "emmelu",
-        "gloss": "charms; graces; beauties"
+        "gloss": "charms"
       },
       {
         "roman": "eraganidi",
-        "gloss": "she who does not know; unaware"
+        "gloss": "she who does not know"
       }
     ],
     "nameTable": false,
@@ -392,7 +392,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "adi tana kemmōvi cirunavvu keralinadi",
-    "english": "{3:A slight smile} {4:has spread} {2:across} {0,1:her own} {2:red lips}.",
+    "english": "{0:On her}{1: own}{2: red lips}{3: a little smile}{4: has broken.}",
     "words": [
       {
         "roman": "adi",
@@ -412,7 +412,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "keralinadi",
-        "gloss": "has spread; has come forth"
+        "gloss": "has broken out"
       }
     ],
     "nameTable": false,
@@ -436,11 +436,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kammukonaga vēṅkaṭarāya",
-    "english": "{0:As you embrace her}, {1:Veṅkaṭarāya}…",
+    "english": "{0:As you fold her in your arms,}{1: Veṅkaṭarāya…}",
     "words": [
       {
         "roman": "kammukonaga",
-        "gloss": "as you enfold; as you embrace"
+        "gloss": "as you take her in your arms"
       },
       {
         "roman": "vēṅkaṭarāya",
@@ -492,11 +492,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kammukonaga vēṅkaṭarāya nī kammani kaugiṭa kalasiyunnadi",
-    "english": "{0:As you embrace her}, {1:Veṅkaṭarāya}, {5:she remains united} {2:in your} {3:sweet} {4:embrace}.",
+    "english": "{0:As you fold her in your arms,}{1: Veṅkaṭarāya,}{5: she stays, made one with you,}{2: in your}{3: sweet}{4: embrace.}",
     "words": [
       {
         "roman": "kammukonaga",
-        "gloss": "as you enfold; as you embrace"
+        "gloss": "as you take her in your arms"
       },
       {
         "roman": "vēṅkaṭarāya",
@@ -508,7 +508,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kammani",
-        "gloss": "sweet; delightful"
+        "gloss": "sweet"
       },
       {
         "roman": "kaugiṭa",
@@ -516,7 +516,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kalasiyunnadi",
-        "gloss": "she remains united; she has joined"
+        "gloss": "she stays, joined with you"
       }
     ],
     "nameTable": false,
@@ -663,10 +663,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 34.9,
-    "end": 43.0
+    "end": 43
   },
   {
-    "start": 43.0,
+    "start": 43,
     "end": 59.307
   },
   {
@@ -727,10 +727,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 242.2,
-    "end": 250.0
+    "end": 250
   },
   {
-    "start": 250.0,
+    "start": 250,
     "end": 266.907
   },
   {

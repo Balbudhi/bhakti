@@ -43,7 +43,7 @@ window.SONG_LINES = {
   "l01": {
     "source": "तम का जहाँ लेश नहीं, क्लेश नहीं, द्वेष नहीं",
     "roman": "tam kā jahā̃ leś nahī̃ kleś nahī̃ dveṣ nahī̃",
-    "english": "{2:Where} there is {4:no} {3:trace} {1:of} {0:darkness}, {6:no} {5:affliction}, {8:no} {7:hatred}.",
+    "english": "{2:Where }{4:there is no }{3:trace }{1:of }{0:darkness, }{6:no }{5:affliction, }{8:no }{7:hatred,}",
     "words": [
       {
         "roman": "tam",
@@ -143,11 +143,11 @@ window.SONG_LINES = {
   "l02": {
     "source": "काम नहीं, क्रोध नहीं, लोभ नहीं, मोह नहीं",
     "roman": "kām nahī̃ krodh nahī̃ lobh nahī̃ moh nahī̃",
-    "english": "{1:No} {0:desire}, {3:no} {2:anger}, {5:no} {4:greed}, {7:no} {6:deluded attachment}.",
+    "english": "{1:no }{0:lust, }{3:no }{2:anger, }{5:no }{4:greed, }{7:no }{6:delusion,}",
     "words": [
       {
         "roman": "kām",
-        "gloss": "desire"
+        "gloss": "lust, desire"
       },
       {
         "roman": "nahī̃",
@@ -171,7 +171,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "moh",
-        "gloss": "deluded attachment"
+        "gloss": "delusion"
       },
       {
         "roman": "nahī̃",
@@ -233,7 +233,7 @@ window.SONG_LINES = {
   "l03": {
     "source": "भाव है प्रधान जहाँ, छल का तो प्रवेश नहीं",
     "roman": "bhāv hai pradhān jahā̃ chal kā to praveś nahī̃",
-    "english": "{3:Where} {0:devotional feeling} {1:is} {2:foremost}, {4,5:deceit} {6:indeed} has {8:no} {7:entry}.",
+    "english": "{3:where }{0:love }{1:comes }{2:first, }{4,5:deceit }{6,8:has no }{7:way in.}",
     "words": [
       {
         "roman": "bhāv",
@@ -245,7 +245,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pradhān",
-        "gloss": "foremost"
+        "gloss": "chief, foremost"
       },
       {
         "roman": "jahā̃",
@@ -333,7 +333,7 @@ window.SONG_LINES = {
   "l04": {
     "source": "ये विषय नहीं शोध का, है विषय आत्मबोध का",
     "roman": "ye viṣay nahī̃ śodh kā hai viṣay ātmabodh kā",
-    "english": "{0:This} is {2:not} a {1:matter} {4:of} {3:research}; it {5:is} a {6:matter} {8:of} {7:realization of the self}.",
+    "english": "{0:This }{2:is no }{1:matter }{4:for }{3:research; }{5:it is }{6:a matter }{8:of }{7:knowing the Self.}",
     "words": [
       {
         "roman": "ye",
@@ -365,7 +365,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmabodh",
-        "gloss": "realization of the self"
+        "gloss": "knowing one’s own Self"
       },
       {
         "roman": "kā",
@@ -433,7 +433,7 @@ window.SONG_LINES = {
   "l05": {
     "source": "तो भजो, भजो, भजो, भजो, भजो",
     "roman": "to bhajo bhajo bhajo bhajo bhajo",
-    "english": "{0:Then} {1:worship}, {2:worship}, {3:worship}, {4:worship}, {5:worship}.",
+    "english": "{0:Then }{1:adore, }{2:adore, }{3:adore, }{4:adore, }{5:adore—}",
     "words": [
       {
         "roman": "to",
@@ -441,23 +441,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhajo",
-        "gloss": "worship"
+        "gloss": "adore, sing to"
       },
       {
         "roman": "bhajo",
-        "gloss": "worship"
+        "gloss": "adore, sing to"
       },
       {
         "roman": "bhajo",
-        "gloss": "worship"
+        "gloss": "adore, sing to"
       },
       {
         "roman": "bhajo",
-        "gloss": "worship"
+        "gloss": "adore, sing to"
       },
       {
         "roman": "bhajo",
-        "gloss": "worship"
+        "gloss": "adore, sing to"
       }
     ],
     "sourceWords": [
@@ -503,11 +503,11 @@ window.SONG_LINES = {
   "l06": {
     "source": "भजो जिनको भजते हैं, स्वयं त्रिपुरारि",
     "roman": "bhajo jinko bhajte haĩ svayaṃ tripurāri",
-    "english": "{0:Worship} {1:the one whom} {5:Tripurāri} {4:himself} {2,3:worships}.",
+    "english": "{0:adore }{1:the one whom }{5:Tripurāri }{4:himself }{2,3:adores.}",
     "words": [
       {
         "roman": "bhajo",
-        "gloss": "worship"
+        "gloss": "adore, sing to"
       },
       {
         "roman": "jinko",
@@ -515,11 +515,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhajte",
-        "gloss": "worships"
+        "gloss": "adores"
       },
       {
         "roman": "haĩ",
-        "gloss": "honorific auxiliary"
+        "gloss": "does"
       },
       {
         "roman": "svayaṃ",
@@ -527,7 +527,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tripurāri",
-        "gloss": "foe of the three cities; Śiva"
+        "gloss": "foe of the three cities; who himself worships Rāma; Śiva"
       }
     ],
     "sourceWords": [
@@ -573,7 +573,7 @@ window.SONG_LINES = {
   "l07": {
     "source": "हे खरारी, दूषणारी, रावणारी, राम",
     "roman": "he kharārī dūṣaṇārī rāvaṇārī rām",
-    "english": "{0:O} {1:Kharāri}, {2:Dūṣaṇāri}, {3:Rāvaṇāri}, {4:Rāma}.",
+    "english": "{0:O }{1:Foe of Khara, }{2:Foe of Dūṣaṇa, }{3:Foe of Rāvaṇa, }{4:Rāma!}",
     "words": [
       {
         "roman": "he",
@@ -633,7 +633,7 @@ window.SONG_LINES = {
   "l08": {
     "source": "जन्म कोटि ताप हर लें, कृपा रूप तारक",
     "roman": "janm koṭi tāp har lẽ kṛpā rūp tārak",
-    "english": "The {5,6:embodiment of grace}, the {7:deliverer}, {4:takes }{3:away} the {2:suffering} of {1:ten million} {0:births}.",
+    "english": "{5:Grace }{6:in person, }{7:he who carries us across, }{3,4:he takes away }{2:the burning }{1:of ten million }{0:births.}",
     "words": [
       {
         "roman": "janm",
@@ -645,7 +645,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāp",
-        "gloss": "suffering"
+        "gloss": "burning pain"
       },
       {
         "roman": "har",
@@ -653,7 +653,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lẽ",
-        "gloss": "honorific auxiliary completing takes away"
+        "gloss": "does it for us"
       },
       {
         "roman": "kṛpā",
@@ -661,11 +661,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "rūp",
-        "gloss": "embodiment"
+        "gloss": "form"
       },
       {
         "roman": "tārak",
-        "gloss": "deliverer"
+        "gloss": "one who carries across"
       }
     ],
     "sourceWords": [
@@ -723,7 +723,7 @@ window.SONG_LINES = {
   "l09": {
     "source": "ज्ञान, योग, जप, विराग, सबके मूल कारक",
     "roman": "jñān yog jap virāg sabke mūl kārak",
-    "english": "The {5:root} {6:cause} {4:of all these}: {0:knowledge}, {1:spiritual discipline}, {2:sacred repetition}, and {3:freedom from attachment}.",
+    "english": "{0:Knowledge, }{1:yoga, }{2:japa, }{3:dispassion: }{4:of them all }{5:he is the root }{6:and cause.}",
     "words": [
       {
         "roman": "jñān",
@@ -731,11 +731,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "yog",
-        "gloss": "spiritual discipline"
+        "gloss": "yoga"
       },
       {
         "roman": "jap",
-        "gloss": "repetition of a sacred name or formula"
+        "gloss": "repeating the holy Name"
       },
       {
         "roman": "virāg",
@@ -803,7 +803,7 @@ window.SONG_LINES = {
   "l10": {
     "source": "द्वैत भी, अद्वैत भी, हैं गुणातीत रघुवर",
     "roman": "dvait bhī advait bhī haĩ guṇātīt raghuvar",
-    "english": "{6:Raghuvar} {4:is} {1,3:both} {0:duality} and {2:nonduality}, and {5:beyond the qualities of nature}.",
+    "english": "{6:Raghuvar }{4:is }{0:two }{1:and yet }{2,3:not two; }{5:he is beyond the qualities of nature,}",
     "words": [
       {
         "roman": "dvait",
@@ -815,7 +815,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "advait",
-        "gloss": "nonduality"
+        "gloss": "non-duality"
       },
       {
         "roman": "bhī",
@@ -883,7 +883,7 @@ window.SONG_LINES = {
   "l11": {
     "source": "निर्विकार, कालातीत, नमन करें सुरवर",
     "roman": "nirvikār kālātīt naman karẽ survar",
-    "english": "{0:Unchanging}, {1:beyond time}; the {4:foremost gods} {2,3:bow in reverence}.",
+    "english": "{0:unchanging, }{1:beyond time; }{4:the greatest gods }{2,3:bow down to him.}",
     "words": [
       {
         "roman": "nirvikār",
@@ -895,15 +895,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "naman",
-        "gloss": "bowing in reverence"
+        "gloss": "bowing"
       },
       {
         "roman": "karẽ",
-        "gloss": "perform, honorific"
+        "gloss": "do"
       },
       {
         "roman": "survar",
-        "gloss": "foremost gods"
+        "gloss": "greatest of the gods"
       }
     ],
     "sourceWords": [
@@ -943,7 +943,7 @@ window.SONG_LINES = {
   "l12": {
     "source": "ये विषय नहीं शोध का, हैं विषय आत्मबोध का",
     "roman": "ye viṣay nahī̃ śodh kā haĩ viṣay ātmabodh kā",
-    "english": "{0:This} is {2:not} a {1:matter} {4:of} {3:research}; it {5:is} a {6:matter} {8:of} {7:realization of the self}.",
+    "english": "{0:This }{2:is no }{1:matter }{4:for }{3:research; }{5:it is }{6:a matter }{8:of }{7:knowing the Self.}",
     "words": [
       {
         "roman": "ye",
@@ -967,7 +967,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "haĩ",
-        "gloss": "is, honorific"
+        "gloss": "is"
       },
       {
         "roman": "viṣay",
@@ -975,7 +975,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmabodh",
-        "gloss": "realization of the self"
+        "gloss": "knowing one’s own Self"
       },
       {
         "roman": "kā",
@@ -1135,10 +1135,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 35.3,
-    "end": 41.0
+    "end": 41
   },
   {
-    "start": 41.0,
+    "start": 41,
     "end": 46.3
   },
   {
@@ -1147,10 +1147,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 53.6,
-    "end": 90.0
+    "end": 90
   },
   {
-    "start": 90.0,
+    "start": 90,
     "end": 95.3
   },
   {

@@ -39,15 +39,15 @@ window.SONG_LINES = {
   "l001": {
     "source": "ಶರಣು ಸಿದ್ಧಿವಿನಾಯಕ",
     "roman": "śaraṇu siddhivināyaka",
-    "english": "{0:I seek refuge}, {1:Siddhivināyaka}.",
+    "english": "{0:I seek refuge,}{1: Siddhivināyaka.}",
     "words": [
       {
         "roman": "śaraṇu",
-        "gloss": "I seek refuge; submissive salutation"
+        "gloss": "I seek refuge"
       },
       {
         "roman": "siddhivināyaka",
-        "gloss": "guide bestowing accomplishment; Gaṇeśa"
+        "gloss": "the guide who grants success; Gaṇeśa"
       }
     ],
     "sourceWords": [
@@ -69,11 +69,11 @@ window.SONG_LINES = {
   "l002": {
     "source": "ಶರಣು ವಿದ್ಯಾಪ್ರದಾಯಕ",
     "roman": "śaraṇu vidyāpradāyaka",
-    "english": "{0:I seek refuge}, {2:giver }{1:of knowledge}.",
+    "english": "{0:I seek refuge,}{2: giver }{1:of knowledge.}",
     "words": [
       {
         "roman": "śaraṇu",
-        "gloss": "I seek refuge; submissive salutation"
+        "gloss": "I seek refuge"
       },
       {
         "roman": "vidyā",
@@ -81,7 +81,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pradāyaka",
-        "gloss": "giver, bestower"
+        "gloss": "giver"
       }
     ],
     "sourceWords": [
@@ -109,15 +109,15 @@ window.SONG_LINES = {
   "l003": {
     "source": "ಶರಣು ಪಾರ್ವತಿ",
     "roman": "śaraṇu pārvati",
-    "english": "{0:I seek refuge}—{1:Pārvati}…",
+    "english": "{0:I seek refuge,}{1: Pārvatī…}",
     "words": [
       {
         "roman": "śaraṇu",
-        "gloss": "I seek refuge; submissive salutation"
+        "gloss": "I seek refuge"
       },
       {
         "roman": "pārvati",
-        "gloss": "daughter of the mountain; Pārvatī; first part of “Pārvatī’s son”"
+        "gloss": "daughter of the mountain; Gaṇeśa’s mother; Pārvatī"
       }
     ],
     "sourceWords": [
@@ -139,11 +139,11 @@ window.SONG_LINES = {
   "l004": {
     "source": "ಶರಣು ಪಾರ್ವತೀತನಯ ಮೂರುತಿ",
     "roman": "śaraṇu pārvatītanaya mūruti",
-    "english": "{0:I seek refuge}, {1:Pārvatī’s son} {2:in embodied form}.",
+    "english": "{0:I seek refuge,}{2: divine form,}{1: Pārvatī’s son.}",
     "words": [
       {
         "roman": "śaraṇu",
-        "gloss": "I seek refuge; submissive salutation"
+        "gloss": "I seek refuge"
       },
       {
         "roman": "pārvatītanaya",
@@ -151,7 +151,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūruti",
-        "gloss": "form; embodied divine person"
+        "gloss": "divine form"
       }
     ],
     "sourceWords": [
@@ -179,11 +179,11 @@ window.SONG_LINES = {
   "l005": {
     "source": "ಶರಣು ಮೂಷಿಕವಾಹನ",
     "roman": "śaraṇu mūṣikavāhana",
-    "english": "{0:I seek refuge}, {1:you whose mount is a mouse}.",
+    "english": "{0:I seek refuge,}{1: you who ride a mouse.}",
     "words": [
       {
         "roman": "śaraṇu",
-        "gloss": "I seek refuge; submissive salutation"
+        "gloss": "I seek refuge"
       },
       {
         "roman": "mūṣikavāhana",
@@ -209,11 +209,11 @@ window.SONG_LINES = {
   "l006": {
     "source": "ರಕ್ಷಿಸೆನ್ನನು ಲಂಬೋದರನೆ",
     "roman": "rakṣisennanu lambōdarane",
-    "english": "{0:Protect me}, {1:O large-bellied one}.",
+    "english": "{0:Protect me,}{1: big-bellied one,}",
     "words": [
       {
         "roman": "rakṣisennanu",
-        "gloss": "protect me; rakṣisu plus ennanu"
+        "gloss": "protect me"
       },
       {
         "roman": "lambōdarane",
@@ -239,15 +239,15 @@ window.SONG_LINES = {
   "l007": {
     "source": "ಇಕ್ಷುಚಾಪನ ಗೆದ್ದಿದಂತೆ",
     "roman": "ikṣucāpana geddidante",
-    "english": "{1:As you surpassed} {0:the bearer of the sugarcane bow}.",
+    "english": "{1:as you outshone}{0: the bearer of the sugarcane bow.}",
     "words": [
       {
         "roman": "ikṣucāpana",
-        "gloss": "the sugarcane-bow bearer; Kāma, as object of conquering"
+        "gloss": "bearer of the sugarcane bow; Kāma, god of love"
       },
       {
         "roman": "geddidante",
-        "gloss": "as you surpassed (here, Kāma in beauty)"
+        "gloss": "as you surpassed him, in beauty"
       }
     ],
     "sourceWords": [
@@ -269,7 +269,7 @@ window.SONG_LINES = {
   "l008": {
     "source": "ಪಕ್ಷಿವಾಹನ",
     "roman": "pakṣivāhana",
-    "english": "{0:The bird-mounted one}…",
+    "english": "{0:Rider of the bird…}",
     "words": [
       {
         "roman": "pakṣivāhana",
@@ -289,15 +289,15 @@ window.SONG_LINES = {
   "l009": {
     "source": "ಪಕ್ಷಿವಾಹನ ಶ್ರೀಪುರಂದರ",
     "roman": "pakṣivāhana śrīpurandara",
-    "english": "{0:The bird-mounted} {1:Śrīpurandara}…",
+    "english": "{0:Rider of the bird,}{1: Śrīpurandara…}",
     "words": [
       {
         "roman": "pakṣivāhana",
-        "gloss": "rider of the bird Garuḍa; Purandara Viṭṭhala, Viṣṇu"
+        "gloss": "rider of the bird Garuḍa; Viṣṇu"
       },
       {
         "roman": "śrīpurandara",
-        "gloss": "revered destroyer of strongholds; Purandara Viṭṭhala"
+        "gloss": "revered breaker of strongholds; Purandara Viṭṭhala, the poet’s own name for the Lord"
       }
     ],
     "sourceWords": [
@@ -319,15 +319,15 @@ window.SONG_LINES = {
   "l010": {
     "source": "ಪಕ್ಷಿವಾಹನ ಶ್ರೀಪುರಂದರ ವಿಠಲನ ನಿಜದಾಸನ",
     "roman": "pakṣivāhana śrīpurandara viṭhalana nijadāsana",
-    "english": "{3:The true servant} of {0:the bird-mounted} {1,2:Śrīpurandara Viṭṭhala}.",
+    "english": "{3:True servant of}{1: Śrīpurandara}{2: Viṭṭhala}{0: who rides the bird.}",
     "words": [
       {
         "roman": "pakṣivāhana",
-        "gloss": "rider of the bird Garuḍa; Purandara Viṭṭhala, Viṣṇu"
+        "gloss": "rider of the bird Garuḍa; Viṣṇu"
       },
       {
         "roman": "śrīpurandara",
-        "gloss": "revered destroyer of strongholds; Purandara Viṭṭhala"
+        "gloss": "revered breaker of strongholds; Purandara Viṭṭhala, the poet’s own name for the Lord"
       },
       {
         "roman": "viṭhalana",
@@ -369,11 +369,11 @@ window.SONG_LINES = {
   "l011": {
     "source": "ಶರಣು",
     "roman": "śaraṇu",
-    "english": "{0:I seek refuge}…",
+    "english": "{0:I seek refuge…}",
     "words": [
       {
         "roman": "śaraṇu",
-        "gloss": "I seek refuge; submissive salutation"
+        "gloss": "I seek refuge"
       }
     ],
     "sourceWords": [
@@ -389,15 +389,15 @@ window.SONG_LINES = {
   "l012": {
     "source": "ಶರಣು ಸಿದ್ಧಿ",
     "roman": "śaraṇu siddhi",
-    "english": "{0:I seek refuge}—{1:Siddhi}…",
+    "english": "{0:I seek refuge—}{1:Siddhi…}",
     "words": [
       {
         "roman": "śaraṇu",
-        "gloss": "I seek refuge; submissive salutation"
+        "gloss": "I seek refuge"
       },
       {
         "roman": "siddhi",
-        "gloss": "accomplishment; interrupted first member of the name Siddhivināyaka"
+        "gloss": "success; the beginning of the name Siddhivināyaka"
       }
     ],
     "sourceWords": [

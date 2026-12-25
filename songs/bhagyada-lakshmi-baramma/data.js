@@ -141,11 +141,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ōm trilōka janani, ōm jagat sṛṣṭikartē, ōm trimūrti mātē, ōṅkāra svarūpiṇi, pāhimāṃ pāhimāṃ pāhimāṃ",
-    "english": "{0:Oṃ, }{1,2:Mother of the three worlds, }{3:Oṃ, }{4,5:Creator of the universe, }{6:Oṃ, }{7,8:Mother of the three divine forms, }{9,10:Embodiment of Oṃ, }{11:protect me, }{12:protect me, }{13:protect me!}",
+    "english": "{0:Oṃ, }{2:Mother }{1:of the three worlds! }{3:Oṃ, }{5:Maker }{4:of the universe! }{6:Oṃ, }{8:Mother }{7:of the Trimūrti! }{10:You whose own form is }{9:the sound Oṃ, }{11:protect me, }{12:protect me, }{13:protect me!}",
     "words": [
       {
         "roman": "Ōm",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -157,13 +157,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "janani,",
-        "gloss": "mother,",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ōm",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -175,37 +175,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "sṛṣṭikartē,",
-        "gloss": "creator,",
+        "gloss": "maker",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ōm",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "trimūrti",
-        "gloss": "the three divine forms",
+        "gloss": "three forms; Brahmā, Viṣṇu and Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mātē,",
-        "gloss": "mother,",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ōṅkāra",
-        "gloss": "the sound Om",
+        "gloss": "the sound Oṃ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svarūpiṇi,",
-        "gloss": "embodiment,",
+        "gloss": "whose own form is",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -344,35 +344,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaganmātēyu mūla prakṛtiya svarūpiṇiyu dhanadhānya sampattugaḷannu karuṇisuva aiśvaryādi dēvatēyāda śrī mahālakṣmiya pūje vēda kāladindalū naḍedu bandide",
-    "english": "{13:The worship }{12:of }{11:Sri }{12:Mahalakshmi, }{1:the Mother }{0:of the Universe, }{4:the embodiment }{3:of }{2:primordial }{3:nature, }{10:the deity }{9:of prosperity }{8:who bestows }{5:wealth, }{6:grain, }{7:and riches, }{16,17:has continued }{15:ever since the }{14:Vedic }{15:era.}",
+    "english": "{13:The worship }{11:of holy }{12:Mahālakṣmī, }{1:Mother }{0:of the world, }{4:the very form }{3:of }{2:primal }{3:Nature, }{10:the goddess }{9:of prosperity and every fortune, }{8:who in her mercy gives }{5:wealth, }{6:grain }{7:and riches, }{16,17:has come down to us }{15:from the age }{14:of the Vedas.}",
     "words": [
       {
         "roman": "Jagan",
-        "gloss": "of the world; jagat before m",
+        "gloss": "of the world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mātēyu",
-        "gloss": "Mother; -u linking with what follows",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mūla",
-        "gloss": "primordial",
+        "gloss": "primal; root",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prakṛtiya",
-        "gloss": "of nature",
+        "gloss": "of Nature, the source of all things",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svarūpiṇiyu",
-        "gloss": "embodiment and",
+        "gloss": "own form",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -396,31 +396,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "karuṇisuva",
-        "gloss": "bestowing",
+        "gloss": "who gives in mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aiśvaryādi",
-        "gloss": "prosperity and all riches",
+        "gloss": "prosperity and the rest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dēvatēyāda",
-        "gloss": "who is the deity of",
+        "gloss": "who is the goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "auspicious",
+        "gloss": "holy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahālakṣmiya",
-        "gloss": "of great prosperity; Mahālakṣmī",
+        "gloss": "great goddess of fortune; Mahālakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -432,25 +432,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "vēda",
-        "gloss": "Vedic",
+        "gloss": "of the Vedas",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāladindalū",
-        "gloss": "from the time of",
+        "gloss": "from the time",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "naḍedu",
-        "gloss": "having proceeded",
+        "gloss": "having gone on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bandide",
-        "gloss": "has come along",
+        "gloss": "has come down",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -511,7 +511,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhāgyāda lakṣmī bāramma nammamma nī saubhāgyāda lakṣmī bāramma",
-    "english": "{1:O Lakshmi }{0:of fortune, }{2:come, Mother! }{3:Our Mother, }{4:you, }{6:O Lakshmi }{5:of auspicious fortune, }{7:come, Mother!}",
+    "english": "{1:Lakṣmī }{0:of good fortune, }{2:come, Mother! }{3:Our own Mother, }{4:you, }{6:Lakṣmī }{5:of blessed fortune, }{7:come, Mother!}",
     "words": [
       {
         "roman": "Bhāgyāda",
@@ -521,13 +521,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakṣmī",
-        "gloss": "good fortune; Goddess of prosperity; Lakṣmī",
+        "gloss": "goddess of good fortune; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāramma",
-        "gloss": "come, O mother",
+        "gloss": "come, Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -545,19 +545,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "saubhāgyāda",
-        "gloss": "of auspicious fortune",
+        "gloss": "of blessed fortune",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lakṣmī",
-        "gloss": "good fortune; Goddess of prosperity; Lakṣmī",
+        "gloss": "goddess of good fortune; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāramma",
-        "gloss": "come, O mother",
+        "gloss": "come, Mother",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -624,59 +624,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hejjeya mēlond hejjeyanikkuta gejjeya kālgaḷa dhvaniya tōruta",
-    "english": "{4:Taking }{0:one step }{1:after }{2,3:another, }{8:letting }{5:the ankle-bells }{6:on your feet }{7:ring,}",
+    "english": "{4:Setting }{0:step }{1:upon }{2,3:step, }{8:letting us hear }{7:the ring }{5:of the bells }{6:on your feet,}",
     "words": [
       {
         "roman": "Hejjeya",
-        "gloss": "of step",
+        "gloss": "of a step",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mēl",
-        "gloss": "upon; mēle, governing the preceding genitive",
+        "gloss": "upon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ond",
-        "gloss": "one; ondu, with the following step",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hejjeyan",
-        "gloss": "a step; hejjeyannu, object",
+        "gloss": "step",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ikkuta",
-        "gloss": "placing; setting down",
+        "gloss": "placing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gejjeya",
-        "gloss": "of ankle-bells",
+        "gloss": "of the ankle bells",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kālgaḷa",
-        "gloss": "of feet",
+        "gloss": "of the feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhvaniya",
-        "gloss": "the sound",
+        "gloss": "sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tōruta",
-        "gloss": "making heard",
+        "gloss": "letting be heard",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -737,17 +737,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sajjana sādhu pūjeya vēḷege majjigeyoḷagina beṇṇeyante",
-    "english": "{3:at the time }{2:of worship }{1:by }{0:virtuous }{1:saints, }{7:like }{6:butter }{5:from within }{4:buttermilk,}",
+    "english": "{3:at the hour }{2:of worship }{0:by the good }{1:and holy, }{7:come as }{6:the butter }{5:comes out of }{4:buttermilk.}",
     "words": [
       {
         "roman": "Sajjana",
-        "gloss": "of the virtuous",
+        "gloss": "of the good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sādhu",
-        "gloss": "saintly people",
+        "gloss": "holy people",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -759,31 +759,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "vēḷege",
-        "gloss": "at the time",
+        "gloss": "at the hour",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "majjigey",
-        "gloss": "buttermilk; majjige with glide y",
+        "gloss": "buttermilk",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "oḷagina",
-        "gloss": "from within; inner",
+        "gloss": "from inside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "beṇṇey",
-        "gloss": "butter; beṇṇe with glide y",
+        "gloss": "butter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ante",
-        "gloss": "like; as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -814,7 +814,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhāgyāda lakṣmī bāramma",
-    "english": "{1:O Lakshmi }{0:of fortune, }{2:come, Mother!}",
+    "english": "{1:Lakṣmī }{0:of good fortune, }{2:come, Mother!}",
     "words": [
       {
         "roman": "Bhāgyāda",
@@ -824,13 +824,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakṣmī",
-        "gloss": "good fortune; Goddess of prosperity; Lakṣmī",
+        "gloss": "goddess of good fortune; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāramma",
-        "gloss": "come, O mother",
+        "gloss": "come, Mother",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -885,7 +885,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kanaka vṛṣṭiya kareyuta bāre manakāmaneya siddhiya tōre",
-    "english": "{3:Come, }{2:showering }{1:rain }{0:of gold; }{6:let us see }{4:the heart’s desire }{5:fulfilled,}",
+    "english": "{3:Come }{2:pouring down }{1:a rain }{0:of gold; }{6:show us }{4:the heart’s desire }{5:come true;}",
     "words": [
       {
         "roman": "Kanaka",
@@ -901,7 +901,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kareyuta",
-        "gloss": "showering",
+        "gloss": "pouring down",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -913,7 +913,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "manakāmaneya",
-        "gloss": "of the heart's desire",
+        "gloss": "of the heart’s desire",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -980,11 +980,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dinakara kōṭi tējadi hoḷeyuva janakarāyana kumāri bēga",
-    "english": "{3:Shining }{2:with the brilliance }{1:of ten million }{0:suns, }{5:O daughter }{4:of King Janaka, }{6:quickly!}",
+    "english": "{3:shining }{2:with the blaze }{1:of ten million }{0:suns, }{5:daughter }{4:of King Janaka, }{6:come quickly!}",
     "words": [
       {
         "roman": "Dinakara",
-        "gloss": "of suns",
+        "gloss": "suns",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -996,7 +996,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tējadi",
-        "gloss": "with brilliance",
+        "gloss": "with a blaze",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1008,13 +1008,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "janakarāyana",
-        "gloss": "of King Janaka",
+        "gloss": "of King Janaka, father of Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kumāri",
-        "gloss": "daughter",
+        "gloss": "daughter; Lakṣmī as Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1075,7 +1075,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Attittagalade bhaktara maneyali nitya mahōtsava nitya sumaṅgaḷa",
-    "english": "{0:Without straying here or there, }{2:in the home }{1:of devotees, }{3:a constant }{4:great festival, }{5:a constant }{6:auspiciousness,}",
+    "english": "{0:Never straying this way or that, }{2:stay in the house }{1:of your devotees, }{3:daily }{4:high festival, }{5:daily }{6:blessing,}",
     "words": [
       {
         "roman": "Attittagalade",
@@ -1097,25 +1097,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "nitya",
-        "gloss": "constant",
+        "gloss": "daily",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahōtsava",
-        "gloss": "great celebration",
+        "gloss": "great festival",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nitya",
-        "gloss": "constant",
+        "gloss": "daily",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sumaṅgaḷa",
-        "gloss": "auspiciousness",
+        "gloss": "blessedness; good fortune",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1176,7 +1176,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Satyava tōruva sādhu sajjanara cittadi hoḷeyuva puttaḷi bombe",
-    "english": "{6:O golden }{7:figurine }{5:shining }{4:in the mind }{2:of saintly }{3:and virtuous people }{1:who reveal }{0:the truth!}",
+    "english": "{5:shining }{4:in the hearts }{2:of the holy }{3:and good }{1:who show us }{0:the truth, }{6:golden }{7:doll!}",
     "words": [
       {
         "roman": "Satyava",
@@ -1186,25 +1186,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "tōruva",
-        "gloss": "revealing",
+        "gloss": "who show",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sādhu",
-        "gloss": "saintly",
+        "gloss": "holy people",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sajjanara",
-        "gloss": "of virtuous people",
+        "gloss": "of the good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cittadi",
-        "gloss": "in the mind",
+        "gloss": "in the heart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1216,13 +1216,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "puttaḷi",
-        "gloss": "golden idol",
+        "gloss": "pure gold",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bombe",
-        "gloss": "figurine",
+        "gloss": "doll; figurine",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1277,11 +1277,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Saṅkhyeyillada bhāgyava koṭṭu kaṅkaṇa kaiya tiruvuta bāre",
-    "english": "{2:Having given }{0:boundless }{1:fortune, }{5:turning }{3:your bangled }{4:hand, }{6:come!}",
+    "english": "{2:Having given }{1:fortune }{0:beyond counting, }{6:come }{5:with a turn }{3:of your bangled }{4:wrist,}",
     "words": [
       {
         "roman": "Saṅkhyeyillada",
-        "gloss": "without number; boundless",
+        "gloss": "without number",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1299,13 +1299,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṅkaṇa",
-        "gloss": "bracelet-adorned",
+        "gloss": "bangle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaiya",
-        "gloss": "hand",
+        "gloss": "of the hand",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1372,17 +1372,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kuṅkumāṅkite paṅkaja lōcane veṅkaṭaramaṇana biṅkada rāṇi",
-    "english": "{1:O one marked }{0:with vermilion, }{2:lotus-}{3:eyed one, }{5:graceful }{6:queen }{4:of Lord Venkataramana!}",
+    "english": "{1:marked }{0:with vermilion, }{2:lotus-}{3:eyed, }{5:proud and graceful }{6:queen }{4:of Veṅkaṭaramaṇa!}",
     "words": [
       {
         "roman": "Kuṅkum",
-        "gloss": "vermilion; kuṅkuma, vowel joined to aṅkite",
+        "gloss": "red kuṅkuma powder worn on the brow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āṅkite",
-        "gloss": "O one marked; feminine vocative",
+        "gloss": "marked",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1394,19 +1394,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "lōcane",
-        "gloss": "eyed one",
+        "gloss": "eyed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "veṅkaṭaramaṇana",
-        "gloss": "of the beloved Lord of Veṅkaṭa; Viṣṇu",
+        "gloss": "the one who delights on Veṅkaṭa hill; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "biṅkada",
-        "gloss": "gracefully dignified",
+        "gloss": "of proud grace",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1467,7 +1467,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sakkare tuppada kāluve harisi śukravārada pūjeya vēḷege",
-    "english": "{2:Making a stream }{0:of sugar }{1:and ghee }{3:flow, }{6:at the time }{4:of Friday's }{5:worship,}",
+    "english": "{3:Setting }{2:streams }{0:of sugar }{1:and ghee }{3:flowing, }{6:come at the hour }{4:of Friday }{5:worship,}",
     "words": [
       {
         "roman": "Sakkare",
@@ -1477,25 +1477,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "tuppada",
-        "gloss": "of clarified butter",
+        "gloss": "of ghee",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāluve",
-        "gloss": "stream",
+        "gloss": "stream; channel",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harisi",
-        "gloss": "having caused to flow",
+        "gloss": "making flow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śukravārada",
-        "gloss": "of Friday",
+        "gloss": "of Friday, Lakṣmī’s day",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1507,7 +1507,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vēḷege",
-        "gloss": "at the time",
+        "gloss": "at the hour",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1562,41 +1562,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Akkareyuḷḷaḷagiri raṅgana cokka purandara viṭhalana rāṇi",
-    "english": "{6:O Queen }{1:of the }{0:loving }{1:Alagiri }{2:Ranga, }{3:the pure }{4:Purandara }{5:Vitthala!}",
+    "english": "{6:queen }{0:of loving }{1:Aḷagiri }{2:Raṅga, }{3:of the pure }{4:Purandara }{5:Viṭṭhala!}",
     "words": [
       {
         "roman": "Akkareyuḷḷ",
-        "gloss": "loving, having affection; akkareyuḷḷa",
+        "gloss": "full of love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aḷagiri",
-        "gloss": "of Alagiri; the place-name with the following Raṅga",
+        "gloss": "Aḷagiri, a hill shrine of Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raṅgana",
-        "gloss": "of Lakṣmī’s consort; Raṅga, Viṣṇu/Kṛṣṇa",
+        "gloss": "Raṅga, the Lord of Śrīraṅgam; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cokka",
-        "gloss": "pure",
+        "gloss": "pure; fine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "purandara",
-        "gloss": "destroyer of strongholds; Purandara Viṭṭhala",
+        "gloss": "breaker of forts; the poet Purandaradāsa’s signature name for his Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viṭhalana",
-        "gloss": "of the Lord of Paṇḍharpur; Viṭṭhala, Kṛṣṇa",
+        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },

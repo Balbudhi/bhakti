@@ -82,7 +82,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paṇḍharīcā vās candrabhāge snān",
-    "english": "{1:Dwelling} {0:in Paṇḍharī}, {3:bathing} {2:in the Candrabhāgā},",
+    "english": "{1:To live}{0: in Paṇḍharī,}{3: to bathe}{2: in the Candrabhāgā,}",
     "words": [
       {
         "roman": "paṇḍharīcā",
@@ -90,7 +90,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vās",
-        "gloss": "dwelling; residence"
+        "gloss": "living"
       },
       {
         "roman": "candrabhāge",
@@ -140,7 +140,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āṇik darśan āṇik darśan viṭhobāce",
-    "english": "{0:and} {1:the sight}… {2:and} {3:the sight}… {4:of Viṭhobā}—",
+    "english": "{0:and}{1: the sight…}{2: and}{3: the sight}{4: of Viṭhobā:}",
     "words": [
       {
         "roman": "āṇik",
@@ -202,7 +202,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "heci ghaḍo maj janmajanmāntarī",
-    "english": "{1:may} {0:this alone} {1:come} {2:to me} {4:in} {3:birth} {4:after birth}.",
+    "english": "{0:let this alone}{1: be granted}{2: me}{3: birth}{4: after birth.}",
     "words": [
       {
         "roman": "heci",
@@ -222,7 +222,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "janmāntarī",
-        "gloss": "in other births after it; janmāntara, locative"
+        "gloss": "in other births after it; janmāntara"
       }
     ],
     "nameTable": false,
@@ -270,11 +270,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māgaṇe śrīharī māgaṇe śrīharī nāhī duje",
-    "english": "{0:My request}, {1:O Śrī Hari}— {2:My request}, {3:O Śrī Hari}— {4:there is no} {5:other}.",
+    "english": "{0:My plea,}{1: Śrī Hari,}{2: my plea,}{3: Śrī Hari:}{4: there is no}{5: other.}",
     "words": [
       {
         "roman": "māgaṇe",
-        "gloss": "request; asking"
+        "gloss": "what I ask for"
       },
       {
         "roman": "śrīharī",
@@ -282,7 +282,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māgaṇe",
-        "gloss": "request; asking"
+        "gloss": "what I ask for"
       },
       {
         "roman": "śrīharī",
@@ -348,7 +348,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mukhī nām sadā santāñce darśan santāñce darśan",
-    "english": "{1:The name} {2:always} {0:on my lips}, {4:the sight} {3:of saints}, {6:the sight} {5:of saints},",
+    "english": "{1:The Name}{2: always}{0: on my lips,}{4: the sight}{3: of saints,}{6: the sight}{5: of saints,}",
     "words": [
       {
         "roman": "mukhī",
@@ -406,7 +406,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mukhī nām sadā",
-    "english": "{1:The name} {2:always} {0:on my lips},",
+    "english": "{1:the Name}{2: always}{0: on my lips,}",
     "words": [
       {
         "roman": "mukhī",
@@ -448,7 +448,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadā nām sadā",
-    "english": "{0:Always}, {1:the name}, {2:always},",
+    "english": "{0:always}{1: the Name,}{2: always,}",
     "words": [
       {
         "roman": "sadā",
@@ -508,7 +508,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "janī janārdan janī janārdan aisā bhāv",
-    "english": "{1:Janārdana} {0:among people}— {3:Janārdana} {2:among people}— {4:such} {5:a conviction},",
+    "english": "{1:Janārdana}{0: in all people,}{3: Janārdana}{2: in all people,}{4: such}{5: a feeling,}",
     "words": [
       {
         "roman": "janī",
@@ -532,7 +532,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāv",
-        "gloss": "conviction; inward disposition"
+        "gloss": "the heart’s own feeling, conviction"
       }
     ],
     "nameTable": false,
@@ -556,7 +556,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aisā bhāv",
-    "english": "{0:such} {1:a conviction},",
+    "english": "{0:such}{1: a feeling.}",
     "words": [
       {
         "roman": "aisā",
@@ -564,7 +564,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāv",
-        "gloss": "conviction; inward disposition"
+        "gloss": "the heart’s own feeling, conviction"
       }
     ],
     "nameTable": false,
@@ -606,7 +606,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmā mhaṇe tujhe nitya mahādvārī",
-    "english": "{0:Nāmā} {1:says}: {3:Daily}, {4:at} {2:your} {4:great gateway},",
+    "english": "{0:Nāmā}{1: says:}{3: every day}{2: at your}{4: great gate}",
     "words": [
       {
         "roman": "nāmā",
@@ -650,7 +650,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmā mhaṇe",
-    "english": "{0:Nāmā} {1:says}…",
+    "english": "{0:Nāmā}{1: says…}",
     "words": [
       {
         "roman": "nāmā",
@@ -694,7 +694,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmā nāmā mhaṇe tujhe",
-    "english": "{0:Nāmā}, {1:Nāmā} {2:says}: {3:your}…",
+    "english": "{0:Nāmā,}{1: Nāmā}{2: says:}{3: your…}",
     "words": [
       {
         "roman": "nāmā",
@@ -752,23 +752,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kīrtan gajarī kīrtan gajarī sapremāce",
-    "english": "{0:Devotional singing}, {1:resounding}… {2:Devotional singing}, {3:resounding}… {4:with love}.",
+    "english": "{0:songs of praise}{1: ringing out,}{2: songs of praise}{3: ringing out,}{4: full of love.}",
     "words": [
       {
         "roman": "kīrtan",
-        "gloss": "devotional singing; telling praise"
+        "gloss": "singing the Lord’s praise together"
       },
       {
         "roman": "gajarī",
-        "gloss": "with resounding acclaim"
+        "gloss": "ringing out loud"
       },
       {
         "roman": "kīrtan",
-        "gloss": "devotional singing; telling praise"
+        "gloss": "singing the Lord’s praise together"
       },
       {
         "roman": "gajarī",
-        "gloss": "with resounding acclaim"
+        "gloss": "ringing out loud"
       },
       {
         "roman": "sapremāce",
@@ -796,7 +796,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "candrabhāge snān",
-    "english": "{1:bathing} {0:in the Candrabhāgā},",
+    "english": "{1:To bathe}{0: in the Candrabhāgā…}",
     "words": [
       {
         "roman": "candrabhāge",
@@ -990,10 +990,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 157.4,
-    "end": 169.0
+    "end": 169
   },
   {
-    "start": 169.0,
+    "start": 169,
     "end": 191.8
   },
   {

@@ -69,23 +69,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mahārāja bhavānī brahmabhuvana kī rānī",
-    "english": "{0:Sovereign }{1:Bhavani, }{4:Queen }{3:of }{2:the realm of Brahma}",
+    "english": "{0:Great sovereign }{1:Bhavānī, }{4:queen }{3:of }{2:Brahmā’s universe}",
     "words": [
       {
         "roman": "Mahārāja",
-        "gloss": "great sovereign; majesty",
+        "gloss": "great sovereign",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhavānī",
-        "gloss": "wife of Bhava; Pārvatī, Śiva’s consort",
+        "gloss": "wife of Bhava, Śiva; the Goddess; Bhavānī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "brahmabhuvana",
-        "gloss": "the realm of Brahma; the cosmic universe",
+        "gloss": "the world Brahmā made",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -97,7 +97,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rānī",
-        "gloss": "queen; sovereign ruler",
+        "gloss": "queen",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -152,47 +152,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āge śaṅkara tāṇḍava karata haiṁ karata haiṁ",
-    "english": "{0:In front, }{1:Shankara }{3,4:performs }{2:the Tandava, }{5,6:he performs it}",
+    "english": "{0:Before you }{1:Śaṅkara }{3,4:dances }{2:the Tāṇḍava, }{5,6:he dances}",
     "words": [
       {
         "roman": "Āge",
-        "gloss": "in front; before [her]",
+        "gloss": "in front",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkara",
-        "gloss": "maker of well-being; Śaṅkara, Śiva",
+        "gloss": "giver of well-being; Bhavānī’s husband; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāṇḍava",
-        "gloss": "vigorous dance, especially Śiva's cosmic dance",
+        "gloss": "Śiva’s fierce cosmic dance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karata",
-        "gloss": "performing; doing",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ",
-        "gloss": "is / are (present auxiliary, honorific plural)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karata",
-        "gloss": "performing; doing (reduplicated / repeated)",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ",
-        "gloss": "is / are (present auxiliary)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -235,35 +235,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āge śaṅkara tāṇḍava karata haiṁ",
-    "english": "{0:In front, }{1:Shankara }{3,4:performs }{2:the Tandava}",
+    "english": "{0:Before you }{1:Śaṅkara }{3,4:dances }{2:the Tāṇḍava}",
     "words": [
       {
         "roman": "Āge",
-        "gloss": "in front; before [her]",
+        "gloss": "in front",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkara",
-        "gloss": "maker of well-being; Śaṅkara, Śiva",
+        "gloss": "giver of well-being; Bhavānī’s husband; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāṇḍava",
-        "gloss": "vigorous dance, especially Śiva's cosmic dance",
+        "gloss": "Śiva’s fierce cosmic dance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karata",
-        "gloss": "performing; doing",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ",
-        "gloss": "is / are (present auxiliary, honorific plural)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -300,29 +300,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śaṅkara tāṇḍava karata haiṁ",
-    "english": "{0:Shankara }{2,3:performs }{1:the Tandava}",
+    "english": "{0:Śaṅkara }{2,3:dances }{1:the Tāṇḍava}",
     "words": [
       {
         "roman": "Śaṅkara",
-        "gloss": "maker of well-being; Śaṅkara, Śiva",
+        "gloss": "giver of well-being; Bhavānī’s husband; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāṇḍava",
-        "gloss": "vigorous dance, especially Śiva's cosmic dance",
+        "gloss": "Śiva’s fierce cosmic dance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karata",
-        "gloss": "performing; doing",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ",
-        "gloss": "is / are (present auxiliary, honorific plural)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -347,17 +347,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tāṇḍava karata",
-    "english": "{1:Performing }{0:the Tandava}",
+    "english": "{1:Dancing }{0:the Tāṇḍava}",
     "words": [
       {
         "roman": "Tāṇḍava",
-        "gloss": "vigorous dance, especially Śiva's cosmic dance",
+        "gloss": "Śiva’s fierce cosmic dance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karata",
-        "gloss": "performing; doing",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -388,23 +388,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhāva karata śūlapānī",
-    "english": "{2:The trident-bearer }{1:conveys }{0:feeling through his dance}",
+    "english": "{2:Trident in hand, }{1:he acts out }{0:every feeling}",
     "words": [
       {
         "roman": "Bhāva",
-        "gloss": "dance gestures; expressive aesthetic moods / sentiments",
+        "gloss": "feeling shown through dance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karata",
-        "gloss": "performing; expressing",
+        "gloss": "making, acting out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śūlapānī",
-        "gloss": "trident-bearer; Śiva",
+        "gloss": "trident in hand; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -459,17 +459,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sura nara gandharva kī bhīḍa bhaī hai",
-    "english": "{4:A crowd }{3:of }{0:gods, }{1:mortals, }{2:and Gandharvas }{5,6:has gathered}",
+    "english": "{4:A crowd }{3:of }{0:gods, }{1:mortals }{2:and gandharvas }{5,6:has gathered}",
     "words": [
       {
         "roman": "Sura",
-        "gloss": "gods; celestial deities",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nara",
-        "gloss": "mortals; human beings",
+        "gloss": "human beings",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -487,19 +487,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhīḍa",
-        "gloss": "crowd; throng; gathering",
+        "gloss": "crowd",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaī",
-        "gloss": "has become; has formed",
+        "gloss": "has formed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is / has (present auxiliary)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -530,23 +530,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āge khaḍā daṇḍapānī",
-    "english": "{0:In front }{1:stands }{2:the staff-bearer}",
+    "english": "{0:Before you }{1:stands }{2:the bearer of the staff}",
     "words": [
       {
         "roman": "Āge",
-        "gloss": "in front; at the head",
+        "gloss": "in front",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khaḍā",
-        "gloss": "standing (masculine singular)",
+        "gloss": "standing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "daṇḍapānī",
-        "gloss": "the staff-bearer / guardian deity",
+        "gloss": "staff in hand; guardian who keeps order; Daṇḍapāṇi",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -589,35 +589,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sūradāsa prabhu pala pala nirakhata",
-    "english": "{0:Surdas's }{1:Lord }{4:beholds }{2:moment }{3:by moment}",
+    "english": "{0:Sūrdās’s }{1:Lord }{4:watches }{2:moment }{3:after moment,}",
     "words": [
       {
         "roman": "Sūradāsa",
-        "gloss": "Surdas (the poet-devotee)",
+        "gloss": "servant of the sun; poet of this song; Sūrdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; sovereign master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pala",
-        "gloss": "moment; instant",
+        "gloss": "moment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pala",
-        "gloss": "moment; instant (reduplicated: constantly / every moment)",
+        "gloss": "moment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirakhata",
-        "gloss": "gazes upon; beholds intently",
+        "gloss": "gazes at, watches",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -636,11 +636,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sūradāsa",
-    "english": "{0:Surdas}",
+    "english": "{0:Sūrdās}",
     "words": [
       {
         "roman": "Sūradāsa",
-        "gloss": "Surdas (the poet-devotee)",
+        "gloss": "servant of the sun; poet of this song; Sūrdās",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -665,17 +665,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sūradāsa prabhu",
-    "english": "{0:Surdas's }{1:Lord}",
+    "english": "{0:Sūrdās’s }{1:Lord}",
     "words": [
       {
         "roman": "Sūradāsa",
-        "gloss": "Surdas's; of Surdas",
+        "gloss": "servant of the sun; poet of this song; Sūrdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord; master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -700,17 +700,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhaktavatsala jagadānī",
-    "english": "{0:Affectionate to devotees, }{1:benefactor of the world}",
+    "english": "{0:tender to his devotees, }{1:giver to the world}",
     "words": [
       {
         "roman": "Bhaktavatsala",
-        "gloss": "loving toward devotees; affectionate to devotees",
+        "gloss": "tender to devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagadānī",
-        "gloss": "benefactor of the world; supreme giver to the universe",
+        "gloss": "giver to the world",
         "concept_key": "",
         "preserve_in_english": false
       }

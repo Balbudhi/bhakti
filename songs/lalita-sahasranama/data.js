@@ -1219,7 +1219,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhūrbhuvassuvaromiti digbandhaḥ",
-    "english": "{0:With “Earth, }{1:Sky, }{2:Heaven, }{3:Om” }{4:so spoken, }{5:the directions }{6:are sealed.}",
+    "english": "{0:With “Earth, }{1:Sky, }{2:Heaven, }{3:Oṃ” }{4:so spoken, }{5:the directions }{6:are sealed.}",
     "words": [
       {
         "roman": "bhūr",
@@ -28975,7 +28975,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmapārāyaṇaprītā nandividyā naṭeśvarī",
-    "english": "{2:pleased }{1:when we recite }{0:her names, }{3:Nandi’s }{4:mantra, }{6:sovereign }{5:of the dance.}",
+    "english": "{2:pleased }{1:when we recite }{0:her names, }{3:Nandī’s }{4:mantra, }{6:sovereign }{5:of the dance.}",
     "words": [
       {
         "roman": "nāma",
@@ -39512,10 +39512,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 390.76,
-    "end": 396.0
+    "end": 396
   },
   {
-    "start": 396.0,
+    "start": 396,
     "end": 401.06
   },
   {
@@ -39588,10 +39588,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 491.16,
-    "end": 497.0
+    "end": 497
   },
   {
-    "start": 497.0,
+    "start": 497,
     "end": 502.76
   },
   {
@@ -39776,10 +39776,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 755.8,
-    "end": 762.0
+    "end": 762
   },
   {
-    "start": 762.0,
+    "start": 762,
     "end": 767.9
   },
   {
@@ -39808,18 +39808,18 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 802.86,
-    "end": 808.0
+    "end": 808
   },
   {
-    "start": 808.0,
+    "start": 808,
     "end": 813.82
   },
   {
     "start": 813.82,
-    "end": 819.0
+    "end": 819
   },
   {
-    "start": 819.0,
+    "start": 819,
     "end": 824.86
   },
   {
@@ -39872,10 +39872,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 893.6,
-    "end": 899.0
+    "end": 899
   },
   {
-    "start": 899.0,
+    "start": 899,
     "end": 904.68
   },
   {
@@ -39900,10 +39900,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 932.86,
-    "end": 939.0
+    "end": 939
   },
   {
-    "start": 939.0,
+    "start": 939,
     "end": 945.42
   },
   {
@@ -40028,10 +40028,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 1114.32,
-    "end": 1120.0
+    "end": 1120
   },
   {
-    "start": 1120.0,
+    "start": 1120,
     "end": 1125.24
   },
   {
@@ -40112,18 +40112,18 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 1234.18,
-    "end": 1240.0
+    "end": 1240
   },
   {
-    "start": 1240.0,
+    "start": 1240,
     "end": 1245.88
   },
   {
     "start": 1245.88,
-    "end": 1252.0
+    "end": 1252
   },
   {
-    "start": 1252.0,
+    "start": 1252,
     "end": 1257.88
   },
   {
@@ -40296,10 +40296,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 1493.5,
-    "end": 1499.0
+    "end": 1499
   },
   {
-    "start": 1499.0,
+    "start": 1499,
     "end": 1504.76
   },
   {

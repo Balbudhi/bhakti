@@ -53,17 +53,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ghanashyāma sundarā",
-    "english": "{0:O cloud-dark one, }{1:beautiful one,}",
+    "english": "{0:Dark as a raincloud, }{1:beautiful one,}",
     "words": [
       {
         "roman": "Ghanashyāma",
-        "gloss": "O rain-cloud-dark one; Kṛṣṇa",
+        "gloss": "dark as a raincloud; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sundarā",
-        "gloss": "O beautiful one",
+        "gloss": "beautiful one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -118,23 +118,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ghanashyāma sundarā śrīdharā palakeṁ ravi ne kholīṁ",
-    "english": "{0:O cloud-dark one, }{1:beautiful one, }{2:bearer of Shri, }{4,5:the sun }{6:has opened }{3:its eyelids.}",
+    "english": "{0:Dark as a raincloud, }{1:beautiful one, }{2:bearer of Śrī, }{4,5:the sun }{6:has opened }{3:his eyes!}",
     "words": [
       {
         "roman": "Ghanashyāma",
-        "gloss": "O rain-cloud-dark one; Kṛṣṇa",
+        "gloss": "dark as a raincloud; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sundarā",
-        "gloss": "O beautiful one",
+        "gloss": "beautiful one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrīdharā",
-        "gloss": "O bearer of Śrī (Lakṣmī); Kṛṣṇa",
+        "gloss": "he who holds Śrī, Lakṣmī; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -146,13 +146,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ravi",
-        "gloss": "the sun",
+        "gloss": "sun",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ne",
-        "gloss": "ergative postposition",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -201,7 +201,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāgo he kṛṣṇa murārī giridhārī",
-    "english": "{0:Wake up, }{1:O }{2:Krishna, }{3:slayer of Mura, }{4:uplifter of the mountain!}",
+    "english": "{0:Wake up, }{1:O }{2:Kṛṣṇa, }{3:slayer of Mura, }{4:lifter of the mountain!}",
     "words": [
       {
         "roman": "Jāgo",
@@ -217,19 +217,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "dark-hued one; mountain-lifter and flute-bearer; Kṛṣṇa",
+        "gloss": "the dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "murārī",
-        "gloss": "enemy of Mura",
+        "gloss": "slayer of the demon Mura; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giridhārī",
-        "gloss": "lifter of Mount Govardhana; Kṛṣṇa",
+        "gloss": "lifter of the mountain; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -290,7 +290,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāgo he kṛṣṇa murārī jagāe pavana ye matavārī",
-    "english": "{0:Wake up, }{1:O }{2:Krishna, }{3:slayer of Mura; }{6:this }{7:intoxicating }{5:breeze }{4:awakens You.}",
+    "english": "{0:Wake up, }{1:O }{2:Kṛṣṇa, }{3:slayer of Mura! }{6:This }{7:tipsy }{5:breeze }{4:is calling You awake.}",
     "words": [
       {
         "roman": "Jāgo",
@@ -306,25 +306,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "dark-hued one; mountain-lifter and flute-bearer; Kṛṣṇa",
+        "gloss": "the dark one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "murārī",
-        "gloss": "slayer of Mura",
+        "gloss": "slayer of the demon Mura; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagāe",
-        "gloss": "awakens",
+        "gloss": "is waking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pavana",
-        "gloss": "breeze / wind",
+        "gloss": "breeze",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -336,7 +336,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "matavārī",
-        "gloss": "intoxicating / playful",
+        "gloss": "tipsy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -361,17 +361,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ghanashyāma sundarā",
-    "english": "{0:O cloud-dark one, }{1:beautiful one,}",
+    "english": "{0:Dark as a raincloud, }{1:beautiful one,}",
     "words": [
       {
         "roman": "Ghanashyāma",
-        "gloss": "O rain-cloud-dark one; Kṛṣṇa",
+        "gloss": "dark as a raincloud; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sundarā",
-        "gloss": "O beautiful one",
+        "gloss": "beautiful one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -394,7 +394,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "ah (vocalise / musical syllable)",
+        "gloss": "ah",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -437,17 +437,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Leke munivara hātha meṁ mālā",
-    "english": "{0:Holding }{4:prayer beads }{3:in }{2:hand, }{1:the exalted sages}",
+    "english": "{0:Taking }{4:their beads }{2,3:in hand, }{1:the great sages}",
     "words": [
       {
         "roman": "Leke",
-        "gloss": "having taken / holding",
+        "gloss": "taking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "munivara",
-        "gloss": "exalted sages",
+        "gloss": "great sages",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -465,7 +465,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mālā",
-        "gloss": "rosary / prayer beads",
+        "gloss": "prayer beads",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -514,7 +514,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nāma terā bhajate manana terā karate",
-    "english": "{2:chant }{1:Your }{0:name }and {3,5:contemplate }{4:You.}",
+    "english": "{2:sing }{1:Your }{0:name, }{5:keep turning }{3:their minds }{4:to You.}",
     "words": [
       {
         "roman": "Nāma",
@@ -530,25 +530,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhajate",
-        "gloss": "chant / worship",
+        "gloss": "sing in worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "manana",
-        "gloss": "contemplation",
+        "gloss": "turning over in the mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terā",
-        "gloss": "Your / upon You",
+        "gloss": "Your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karate",
-        "gloss": "perform / do",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -609,17 +609,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Akhila viśva ke bhakta tumhārā dhyāna sadā dharate",
-    "english": "{3:Devotees }{2:of }{0:the entire }{1:universe }{6:always }{5,7:fix their meditation }{4:upon You.}",
+    "english": "{3:Devotees }{2:of }{0:all }{1:the universe }{6:always }{7:hold }{4:You }{5:in their thoughts.}",
     "words": [
       {
         "roman": "Akhila",
-        "gloss": "all / whole",
+        "gloss": "whole",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viśva",
-        "gloss": "universe / world",
+        "gloss": "universe",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -643,19 +643,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhyāna",
-        "gloss": "meditation / focus",
+        "gloss": "meditation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadā",
-        "gloss": "always / ever",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharate",
-        "gloss": "hold / fix",
+        "gloss": "hold",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -722,7 +722,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mandira meṁ baja uṭhīṁ ghaṇṭiyāṁ śaṅkha bhī ye kahate",
-    "english": "{1:In }{0:the temple, }{4:bells }{2,3:have started ringing, }and {5:conch shells }{6:too }{8:declare }{7:this:}",
+    "english": "{0,1:In the temple }{4:the bells }{2,3:have burst out ringing, }{5:and the conches }{6:too }{8:are saying }{7:this:}",
     "words": [
       {
         "roman": "Mandira",
@@ -738,13 +738,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "baja",
-        "gloss": "ring / chime",
+        "gloss": "ringing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhīṁ",
-        "gloss": "burst into / started",
+        "gloss": "burst out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -756,13 +756,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkha",
-        "gloss": "conch shells",
+        "gloss": "conches",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "also / too",
+        "gloss": "too",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -774,7 +774,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kahate",
-        "gloss": "say / declare",
+        "gloss": "say",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -847,7 +847,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhora bhaī saba pañchī jāge yamunā kī jāgī hai lahara",
-    "english": "{0:Dawn }{1:has broken, }{2:all }{3:the birds }{4:have awakened, }and {9:the wave }{6:of }{5:the Yamuna }{8:has }{7:stirred.}",
+    "english": "{0:dawn }{1:has come, }{2:all }{3:the birds }{4:are awake, }{9:the waves }{5,6:of the Yamunā }{7,8:are awake.}",
     "words": [
       {
         "roman": "Bhora",
@@ -857,7 +857,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaī",
-        "gloss": "has occurred / has broken",
+        "gloss": "has come",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -875,13 +875,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāge",
-        "gloss": "have awakened",
+        "gloss": "wake",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yamunā",
-        "gloss": "sacred river associated with Kṛṣṇa's Braj",
+        "gloss": "Kṛṣṇa’s river in Braj",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -893,19 +893,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāgī",
-        "gloss": "has awakened / stirred",
+        "gloss": "woken",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "has / is",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lahara",
-        "gloss": "wave / ripple",
+        "gloss": "wave",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -966,7 +966,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mora mukuṭa pītāmbara dhārī jāgo dayā ke sāgara",
-    "english": "{3:O wearer }{0:of the peacock }{1:crown }{2:and yellow garments, }{7:ocean }{6:of }{5:mercy, }{4:wake up!}",
+    "english": "{3:Wearer of }{0:the peacock }{1:crown }{2:and yellow silk, }{4:wake up, }{7:ocean }{6:of }{5:mercy!}",
     "words": [
       {
         "roman": "Mora",
@@ -982,13 +982,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pītāmbara",
-        "gloss": "yellow silk garment",
+        "gloss": "yellow silk",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhārī",
-        "gloss": "wearer / bearer",
+        "gloss": "wearer",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1000,7 +1000,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dayā",
-        "gloss": "compassion / mercy",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1085,7 +1085,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Madhura rasīlī muralī kī dhuna kī sudhā barasāo hama para",
-    "english": "{7:Shower }{9:upon }{8:us }{6:the nectar }{5:of }{4:the melody }{0,3:of the sweet, }{1:delightful }{2:flute.}",
+    "english": "{7:Rain down }{9:on }{8:us }{6:the nectar }{5:of }{2,3:the flute’s }{0:sweet, }{1:honeyed }{4:tune.}",
     "words": [
       {
         "roman": "Madhura",
@@ -1095,7 +1095,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rasīlī",
-        "gloss": "delightful / melodious / nectarous",
+        "gloss": "full of nectar",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1113,7 +1113,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhuna",
-        "gloss": "tune / melody",
+        "gloss": "tune",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1131,7 +1131,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "barasāo",
-        "gloss": "shower / rain down",
+        "gloss": "pour like rain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1143,7 +1143,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "para",
-        "gloss": "upon / on",
+        "gloss": "upon",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1192,7 +1192,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tum jāgo to bhāgya bhī jāge",
-    "english": "{0:If You }{1:awaken, }{2:then }{3:fortune }{4:too }{5:awakens.}",
+    "english": "{0:When You }{1:wake, }{2:then }{3:our fortune }{5:wakes }{4:too,}",
     "words": [
       {
         "roman": "Tum",
@@ -1214,19 +1214,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāgya",
-        "gloss": "fortune / destiny",
+        "gloss": "good fortune",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "also / too",
+        "gloss": "too",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāge",
-        "gloss": "awakens",
+        "gloss": "wake",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1257,11 +1257,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mīrā ke giridhara",
-    "english": "{2:O Giridhar }{1:of }{0:Mira,}",
+    "english": "{0,1:Mīrā’s }{2:Giridhara;}",
     "words": [
       {
         "roman": "Mīrā",
-        "gloss": "poet-saint devoted to Kṛṣṇa",
+        "gloss": "poet-saint in love with Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1273,7 +1273,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "giridhara",
-        "gloss": "lifter of Mount Govardhana; Kṛṣṇa",
+        "gloss": "lifter of the mountain; Mīrā’s Beloved; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1322,7 +1322,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sātoṁ hī sura śahanāī ke kahate",
-    "english": "{0,1:All seven }{2:notes }{4:of }{3:the shehnai }{5:say:}",
+    "english": "{0,1:all seven }{2:notes }{3,4:of the śahnāī }{5:are saying:}",
     "words": [
       {
         "roman": "Sātoṁ",
@@ -1332,19 +1332,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "indeed / very",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sura",
-        "gloss": "musical notes",
+        "gloss": "notes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śahanāī",
-        "gloss": "shehnai (reed instrument)",
+        "gloss": "reed pipe of auspicious mornings",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1356,7 +1356,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kahate",
-        "gloss": "say / proclaim",
+        "gloss": "say",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1387,11 +1387,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Uṭho he vaṁśīdhara",
-    "english": "{0:Arise, }{1:O }{2:flute-bearer!}",
+    "english": "{0:“Get up, }{1:O }{2:flute-bearer!”}",
     "words": [
       {
         "roman": "Uṭho",
-        "gloss": "arise / get up",
+        "gloss": "get up",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1403,7 +1403,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaṁśīdhara",
-        "gloss": "flute-bearer; Kṛṣṇa",
+        "gloss": "he who holds the flute; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1428,17 +1428,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ghanashyāma sundarā",
-    "english": "{0:O cloud-dark one, }{1:beautiful one.}",
+    "english": "{0:Dark as a raincloud, }{1:beautiful one.}",
     "words": [
       {
         "roman": "Ghanashyāma",
-        "gloss": "O rain-cloud-dark one; Kṛṣṇa",
+        "gloss": "dark as a raincloud; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sundarā",
-        "gloss": "O beautiful one",
+        "gloss": "beautiful one",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -68,7 +68,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ śrī sāināthāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to }{1:holy }{2:Sāīnātha.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to }{1:holy }{2:Sāīnātha.}",
     "words": [
       {
         "roman": "oṃ",
@@ -84,13 +84,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāināthāya",
-        "gloss": "to the holy master and protector; Śirḍī Sāī Bābā: dative",
+        "gloss": "to the holy master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -127,7 +127,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ lakṣmīnārāyaṇāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to }{1:Lakṣmī-}{2:Nārāyaṇa.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to }{1:Lakṣmī-}{2:Nārāyaṇa.}",
     "words": [
       {
         "roman": "oṃ",
@@ -137,19 +137,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakṣmī",
-        "gloss": "fortune and prosperity; Viṣṇu’s consort; Lakṣmī",
+        "gloss": "fortune and prosperity; Viṣṇu’s wife; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nārāyaṇāya",
-        "gloss": "to the one resting upon the waters; Viṣṇu; dative",
+        "gloss": "to the one resting upon the waters; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -210,7 +210,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ kṛṣṇarāmaśivamārutyādirūpāya namaḥ",
-    "english": "{0:Oṃ, }{7:salutations }{6:to the one having the forms }{1:of Kṛṣṇa, }{2:Rāma, }{3:Śiva, }{4:Māruti, }{5:and others.}",
+    "english": "{0:Oṃ, }{7:I bow }{6:to him who takes the forms }{1:of Kṛṣṇa, }{2:Rāma, }{3:Śiva, }{4:Māruti, }{5:and the rest.}",
     "words": [
       {
         "roman": "oṃ",
@@ -220,25 +220,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "dark-hued one; Kṛṣṇa",
+        "gloss": "dark one; the beloved of Vraja; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Rāma",
+        "gloss": "delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiva",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "auspicious one; the great yogi; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māruty",
-        "gloss": "son of the Wind; Māruti, Hanumān; māruti before a vowel",
+        "gloss": "son of the Wind; Rāma’s helper; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -250,13 +250,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rūpāya",
-        "gloss": "to the one having the forms; dative",
+        "gloss": "to him whose forms are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -293,7 +293,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ śeṣaśāyine namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the one who reclines }{1:upon Śeṣa.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to him who reclines }{1:upon Śeṣa.}",
     "words": [
       {
         "roman": "oṃ",
@@ -309,13 +309,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śāyine",
-        "gloss": "to the one who reclines; Viṣṇu, invoked as Sāī: dative",
+        "gloss": "to him who reclines",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -364,7 +364,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ godāvarītaṭaśiraḍīvāsine namaḥ",
-    "english": "{0:Oṃ, }{5:salutations }{4:to the dweller }{3:in Śirḍī }{2:on the bank }{1:of the Godāvarī.}",
+    "english": "{0:Oṃ, }{5:I bow }{4:to the dweller }{3:in Śirḍī }{2:on the bank }{1:of the Godāvarī.}",
     "words": [
       {
         "roman": "oṃ",
@@ -392,13 +392,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāsine",
-        "gloss": "to the dweller; dative",
+        "gloss": "to the dweller",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -441,7 +441,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhaktahṛdālayāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the one whose temple is }{1:the devotee's }{2:heart.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him whose temple is }{1:the devotee’s }{2:heart.}",
     "words": [
       {
         "roman": "oṃ",
@@ -463,13 +463,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ālayāya",
-        "gloss": "to the one whose abode, temple is; dative",
+        "gloss": "to him whose temple is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -512,7 +512,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sarvahṛnnilayāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the indweller }{1:of all }{2:hearts.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him who lives }{1:in every }{2:heart.}",
     "words": [
       {
         "roman": "oṃ",
@@ -522,25 +522,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarva",
-        "gloss": "all",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hṛn",
-        "gloss": "heart; hṛd before n",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nilayāya",
-        "gloss": "to the indweller; nilaya, abode, dative",
+        "gloss": "to him who lives in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -577,7 +577,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhūtāvāsāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the abode }{1:of beings.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to the home }{1:of beings.}",
     "words": [
       {
         "roman": "oṃ",
@@ -587,19 +587,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhūt",
-        "gloss": "beings; bhūta",
+        "gloss": "beings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvāsāya",
-        "gloss": "to the abode: dative",
+        "gloss": "to the home",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -648,7 +648,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhūtabhaviṣyadbhāvavarjitāya namaḥ",
-    "english": "{0:Oṃ, }{5:salutations }{4:to the one free of }{1:past }{2:and future }{3:states of being.}",
+    "english": "{0:Oṃ, }{5:I bow }{4:to him who is free }{1:of past }{2:and future }{3:states of being.}",
     "words": [
       {
         "roman": "oṃ",
@@ -664,7 +664,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaviṣyad",
-        "gloss": "future; bhaviṣyat before bh",
+        "gloss": "future",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -676,13 +676,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "varjitāya",
-        "gloss": "to the one devoid of; dative",
+        "gloss": "to him who is free of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -719,7 +719,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ kālātītāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the one gone beyond }{1:time.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to him who has gone beyond }{1:time.}",
     "words": [
       {
         "roman": "oṃ",
@@ -729,19 +729,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāl",
-        "gloss": "time; kāla",
+        "gloss": "time",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātītāya",
-        "gloss": "to the one gone beyond; atīta, dative",
+        "gloss": "to him who has gone beyond",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -772,7 +772,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ kālāya namaḥ",
-    "english": "{0:Oṃ, }{2:salutations }{1:to }{1:Time.}",
+    "english": "{0:Oṃ, }{2:I bow }{1:to }{1:Time.}",
     "words": [
       {
         "roman": "oṃ",
@@ -782,13 +782,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kālāya",
-        "gloss": "to Time; to Death; to the all-destroying principle",
+        "gloss": "to Time, which ends all things",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -825,7 +825,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ kālakālāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the Death }{1:of Death.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to the Death }{1:of Death.}",
     "words": [
       {
         "roman": "oṃ",
@@ -841,13 +841,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kālāya",
-        "gloss": "to the Death of; Śiva’s title as slayer of Death: dative",
+        "gloss": "to the Death of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -890,7 +890,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ kāladarpadamanāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the subduer }{2:of the pride }{1:of Death.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to the subduer }{2:of the pride }{1:of Death.}",
     "words": [
       {
         "roman": "oṃ",
@@ -912,13 +912,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "damanāya",
-        "gloss": "to the subduer; dative",
+        "gloss": "to the subduer",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -955,7 +955,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ mṛtyuñjayāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the conqueror }{1:of death.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to the conqueror }{1:of death.}",
     "words": [
       {
         "roman": "oṃ",
@@ -965,19 +965,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mṛtyuñ",
-        "gloss": "death; mṛtyum, accusative",
+        "gloss": "death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayāya",
-        "gloss": "to the conqueror: dative",
+        "gloss": "to the conqueror",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1008,7 +1008,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ amartyāya namaḥ",
-    "english": "{0:Oṃ, }{2:salutations }{1:to the immortal one.}",
+    "english": "{0:Oṃ, }{2:I bow }{1:to the immortal one.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1018,13 +1018,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "amartyāya",
-        "gloss": "to the immortal one; to the deathless one",
+        "gloss": "to the immortal one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1074,7 +1074,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ martyābhayapradāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the bestower }{2:of fearlessness }{1:upon mortals.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him who gives }{1:mortals }{2:freedom from fear.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1084,25 +1084,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "marty",
-        "gloss": "mortals; martya joined a + a",
+        "gloss": "mortals",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ābhaya",
-        "gloss": "fearlessness; abhaya",
+        "gloss": "freedom from fear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pradāya",
-        "gloss": "to the bestower; dative",
+        "gloss": "to him who gives",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1139,7 +1139,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ jīvādhārāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the support }{1:of living beings.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to the support }{1:of living beings.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1149,19 +1149,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīv",
-        "gloss": "living beings; jīva",
+        "gloss": "living beings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādhārāya",
-        "gloss": "to the support: dative",
+        "gloss": "to the support",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1198,7 +1198,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sarvādhārāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the support }{1:of all.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to the support }{1:of all.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1208,19 +1208,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarv",
-        "gloss": "all; sarva",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādhārāya",
-        "gloss": "to the support: dative",
+        "gloss": "to the support",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1270,7 +1270,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhaktāvanasamarthāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the one capable }{2:of protecting }{1:devotees.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him who has the power }{2:to protect }{1:his devotees.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1280,25 +1280,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakt",
-        "gloss": "devotees; bhakta joined a + a",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvana",
-        "gloss": "protecting; avana",
+        "gloss": "protecting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samarthāya",
-        "gloss": "to the one capable; dative",
+        "gloss": "to him who is able",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1348,7 +1348,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhaktāvanapratijñāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the one vowed }{2:to protect }{1:devotees.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him who has vowed }{2:to protect }{1:his devotees.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1358,25 +1358,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakt",
-        "gloss": "devotees; bhakta joined a + a",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvana",
-        "gloss": "protecting; avana",
+        "gloss": "protecting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pratijñāya",
-        "gloss": "to the one pledged, vowed; dative",
+        "gloss": "to him who has vowed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1419,7 +1419,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ annavastradāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the giver }{1:of food }{2:and clothing.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to the giver }{1:of food }{2:and clothing.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1441,13 +1441,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāya",
-        "gloss": "to the giver; da, dative",
+        "gloss": "to the giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1490,7 +1490,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ ārogyakṣemadāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the bestower }{1:of health }{2:and well-being.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to the giver }{1:of health }{2:and well-being.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1506,19 +1506,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṣema",
-        "gloss": "well-being, security",
+        "gloss": "well-being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāya",
-        "gloss": "to the bestower; da, dative",
+        "gloss": "to the giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1561,7 +1561,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ dhanamāṅgalyapradāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the bestower }{1:of wealth }{2:and auspiciousness.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to the giver }{1:of wealth }{2:and good fortune.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1577,19 +1577,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṅgalya",
-        "gloss": "auspiciousness, auspicious fortune",
+        "gloss": "good fortune",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pradāya",
-        "gloss": "to the bestower; dative",
+        "gloss": "to the giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1632,7 +1632,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ ṛddhisiddhidāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the giver }{1:of prosperity }{2:and accomplishment.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to the giver }{1:of prosperity }{2:and accomplishment.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1654,13 +1654,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāya",
-        "gloss": "to the giver; da, dative",
+        "gloss": "to the giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1715,7 +1715,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ putramitrakalatrabandhudāya namaḥ",
-    "english": "{0:Oṃ, }{6:salutations }{5:to the bestower }{1:of children, }{2:friends, }{3:spouse, }{4:and kinsfolk.}",
+    "english": "{0:Oṃ, }{6:I bow }{5:to the giver }{1:of children, }{2:friends, }{3:spouse, }{4:and kin.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1725,7 +1725,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "putra",
-        "gloss": "children; sons",
+        "gloss": "children",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1737,25 +1737,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kalatra",
-        "gloss": "spouse; wife",
+        "gloss": "spouse",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bandhu",
-        "gloss": "kinsfolk",
+        "gloss": "kin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāya",
-        "gloss": "to the bestower; da, dative",
+        "gloss": "to the giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1798,7 +1798,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ yogakṣemavahāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the one who brings }{1:what is needed }{2:and safeguards it.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him who brings }{1:what we need }{2:and keeps it safe.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1808,25 +1808,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "yoga",
-        "gloss": "supply; gaining what is needed",
+        "gloss": "gaining what is needed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṣema",
-        "gloss": "security; safeguarding what is gained",
+        "gloss": "keeping safe what is gained",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vahāya",
-        "gloss": "to the bearer, the one who brings; dative",
+        "gloss": "to him who brings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1863,7 +1863,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ āpadbāndhavāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the kinsman }{1:in times of distress.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to the kinsman }{1:in times of trouble.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1873,19 +1873,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "āpad",
-        "gloss": "distress, calamity",
+        "gloss": "trouble, calamity",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāndhavāya",
-        "gloss": "to the kinsman; dative",
+        "gloss": "to the kinsman",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1922,7 +1922,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ mārgabandhave namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the companion }{1:on the path.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to the companion }{1:on the path.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1938,13 +1938,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bandhave",
-        "gloss": "to the kinsman, companion: dative",
+        "gloss": "to the companion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1999,7 +1999,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhuktimuktisvargāpavargadāya namaḥ",
-    "english": "{0:Oṃ, }{6:salutations }{5:to the giver }{1:of enjoyment, }{2:liberation, }{3:heaven, }{4:and supreme beatitude.}",
+    "english": "{0:Oṃ, }{6:I bow }{5:to the giver }{1:of enjoyment, }{2:liberation, }{3:heaven, }{4:and final release.}",
     "words": [
       {
         "roman": "oṃ",
@@ -2021,25 +2021,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "svarg",
-        "gloss": "heaven; svarga joined a + a",
+        "gloss": "heaven",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āpavarga",
-        "gloss": "supreme beatitude, final release; apavarga",
+        "gloss": "final release",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāya",
-        "gloss": "to the giver; da, dative",
+        "gloss": "to the giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2070,7 +2070,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ priyāya namaḥ",
-    "english": "{0:Oṃ, }{2:salutations }{1:to the beloved one.}",
+    "english": "{0:Oṃ, }{2:I bow }{1:to the beloved one.}",
     "words": [
       {
         "roman": "oṃ",
@@ -2086,7 +2086,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2123,7 +2123,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ prītivardhanāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the one who deepens }{1:loving affection.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to him who makes }{1:affection }{2:grow.}",
     "words": [
       {
         "roman": "oṃ",
@@ -2133,19 +2133,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "prīti",
-        "gloss": "loving affection",
+        "gloss": "affection, loving delight",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vardhanāya",
-        "gloss": "to the increaser; dative",
+        "gloss": "to him who makes grow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2182,7 +2182,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ antaryāmine namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{1:to the inner }{2:ruler.}",
+    "english": "{0:Oṃ, }{3:I bow }{1:to the inner }{2:ruler.}",
     "words": [
       {
         "roman": "oṃ",
@@ -2198,13 +2198,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "yāmine",
-        "gloss": "to the ruler, controller: dative",
+        "gloss": "to the ruler",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2247,7 +2247,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ saccidātmane namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the one whose self is }{1:Being }{2:and consciousness.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him whose very self is }{1:Being }{2:and Consciousness.}",
     "words": [
       {
         "roman": "oṃ",
@@ -2257,25 +2257,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sac",
-        "gloss": "Being; sat",
+        "gloss": "Being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cid",
-        "gloss": "consciousness; cit",
+        "gloss": "Consciousness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātmane",
-        "gloss": "to the one whose self is: dative",
+        "gloss": "to him whose self is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2312,7 +2312,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ nityānandāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the one whose bliss is }{1:eternal.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to him whose bliss is }{1:eternal.}",
     "words": [
       {
         "roman": "oṃ",
@@ -2322,19 +2322,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "nity",
-        "gloss": "eternal; nitya",
+        "gloss": "eternal",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānandāya",
-        "gloss": "to the one whose bliss is: dative",
+        "gloss": "to him whose bliss is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2377,7 +2377,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ paramasukhadāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the giver }{1:of supreme }{2:happiness.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to the giver }{1:of supreme }{2:happiness.}",
     "words": [
       {
         "roman": "oṃ",
@@ -2399,13 +2399,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāya",
-        "gloss": "to the giver; da, dative",
+        "gloss": "to the giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2442,7 +2442,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ parameśvarāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{1:to the Supreme }{2:Lord.}",
+    "english": "{0:Oṃ, }{3:I bow }{1:to the Supreme }{2:Lord.}",
     "words": [
       {
         "roman": "oṃ",
@@ -2452,19 +2452,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "param",
-        "gloss": "supreme; parama",
+        "gloss": "supreme",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eśvarāya",
-        "gloss": "to the Lord; īśvara, dative",
+        "gloss": "to the Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2501,7 +2501,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ parabrahmaṇe namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{1:to the supreme }{2:Brahman.}",
+    "english": "{0:Oṃ, }{3:I bow }{1:to the supreme }{2:Brahman.}",
     "words": [
       {
         "roman": "oṃ",
@@ -2517,13 +2517,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "brahmaṇe",
-        "gloss": "to the infinite reality; Brahman: dative",
+        "gloss": "to the infinite reality; Brahman",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2560,7 +2560,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ paramātmane namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{1:to the Supreme }{2:Self.}",
+    "english": "{0:Oṃ, }{3:I bow }{1:to the Supreme }{2:Self.}",
     "words": [
       {
         "roman": "oṃ",
@@ -2570,19 +2570,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "param",
-        "gloss": "supreme; parama",
+        "gloss": "supreme",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātmane",
-        "gloss": "to the Self: dative",
+        "gloss": "to the Self",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2619,7 +2619,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ jñānasvarūpiṇe namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the one whose own nature }{1:is knowledge.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to him whose own nature }{1:is knowledge.}",
     "words": [
       {
         "roman": "oṃ",
@@ -2635,13 +2635,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "svarūpiṇe",
-        "gloss": "to the embodiment; “whose own form is”, dative",
+        "gloss": "to him whose own nature is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2678,7 +2678,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ jagatpitre namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the father }{1:of the universe.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to the father }{1:of the universe.}",
     "words": [
       {
         "roman": "oṃ",
@@ -2694,13 +2694,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pitre",
-        "gloss": "to the father: dative",
+        "gloss": "to the father",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2749,7 +2749,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhaktānāṃ mātṛdhātṛpitāmahāya namaḥ",
-    "english": "{0:Oṃ, }{5:salutations }{2:to the mother, }{3:sustainer, }{4:and grandfather }{1:of devotees.}",
+    "english": "{0:Oṃ, }{5:I bow }{2:to the mother, }{3:sustainer, }{4:and grandfather }{1:of devotees.}",
     "words": [
       {
         "roman": "oṃ",
@@ -2777,13 +2777,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pitāmahāya",
-        "gloss": "to the grandfather; dative for all three members",
+        "gloss": "to the grandfather",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2833,7 +2833,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhaktābhayapradāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the bestower }{2:of fearlessness }{1:upon devotees.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him who gives }{1:his devotees }{2:freedom from fear.}",
     "words": [
       {
         "roman": "oṃ",
@@ -2843,25 +2843,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakt",
-        "gloss": "devotees; bhakta joined a + a",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ābhaya",
-        "gloss": "fearlessness; abhaya",
+        "gloss": "freedom from fear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pradāya",
-        "gloss": "to the bestower; dative",
+        "gloss": "to him who gives",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2898,7 +2898,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhaktaparādhīnāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the one subject }{1:to his devotees.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to him who is ruled }{1:by his devotees.}",
     "words": [
       {
         "roman": "oṃ",
@@ -2914,13 +2914,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "parādhīnāya",
-        "gloss": "to the one subject, dependent; dative",
+        "gloss": "to him who is under the sway of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2963,7 +2963,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhaktānugrahakātarāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the one restless }{2:to show grace }{1:to his devotees.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him who cannot wait }{2:to show grace }{1:to his devotees.}",
     "words": [
       {
         "roman": "oṃ",
@@ -2973,25 +2973,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakt",
-        "gloss": "devotees; bhakta joined a + a",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānugraha",
-        "gloss": "grace; anugraha",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kātarāya",
-        "gloss": "to the one restless, unable to hold back; kātara, dative",
+        "gloss": "to him who is restless, impatient",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3034,7 +3034,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ śaraṇāgatavatsalāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the one affectionate }{2:toward those who have come }{1:for refuge.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him who is tender }{2:with all who come }{1:for refuge.}",
     "words": [
       {
         "roman": "oṃ",
@@ -3044,7 +3044,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇ",
-        "gloss": "refuge; śaraṇa joined a + ā",
+        "gloss": "refuge",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3056,13 +3056,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vatsalāya",
-        "gloss": "to the one affectionate; dative",
+        "gloss": "to him who is tender, like a parent",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3105,7 +3105,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhaktiśaktipradāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the bestower }{1:of devotion }{2:and strength.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to the giver }{1:of devotion }{2:and strength.}",
     "words": [
       {
         "roman": "oṃ",
@@ -3127,13 +3127,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pradāya",
-        "gloss": "to the bestower; dative",
+        "gloss": "to the giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3176,7 +3176,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ jñānavairāgyadāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the giver }{1:of knowledge }{2:and dispassion.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to the giver }{1:of knowledge }{2:and dispassion.}",
     "words": [
       {
         "roman": "oṃ",
@@ -3198,13 +3198,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāya",
-        "gloss": "to the giver; da, dative",
+        "gloss": "to the giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3241,7 +3241,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ premapradāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the bestower }{1:of love.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to the giver }{1:of love.}",
     "words": [
       {
         "roman": "oṃ",
@@ -3257,13 +3257,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pradāya",
-        "gloss": "to the bestower: dative",
+        "gloss": "to the giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3336,7 +3336,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ saṃśaya hṛdayadaurbalya pāpakarma vāsanākṣayakarāya namaḥ",
-    "english": "{0:Oṃ, }{9:salutations }{8:to the one who }{7:destroys }{1:doubt, }{3:weakness }{2:of heart, }{4:sinful }{5:action }{6:and latent impressions.}",
+    "english": "{0:Oṃ, }{9:I bow }{8:to him who }{7:destroys }{1:doubt, }{3:weakness }{2:of heart, }{4:sinful }{5:deeds, }{6:and the traces they leave.}",
     "words": [
       {
         "roman": "oṃ",
@@ -3376,7 +3376,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāsanā",
-        "gloss": "impressions left in the mind by past acts",
+        "gloss": "traces past acts leave in the mind",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3388,13 +3388,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "karāya",
-        "gloss": "to the one who brings about: dative",
+        "gloss": "to him who brings about",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3437,7 +3437,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ hṛdayagranthibhedakāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the one who breaks open }{2:the knot }{1:of the heart.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him who breaks open }{2:the knot }{1:of the heart.}",
     "words": [
       {
         "roman": "oṃ",
@@ -3459,13 +3459,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhedakāya",
-        "gloss": "to the one who splits, breaks open; root bhid: dative",
+        "gloss": "to him who breaks open",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3502,7 +3502,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ karmadhvaṃsine namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the destroyer }{1:of karma.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to the destroyer }{1:of karma.}",
     "words": [
       {
         "roman": "oṃ",
@@ -3518,13 +3518,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhvaṃsine",
-        "gloss": "to the destroyer; dative",
+        "gloss": "to the destroyer",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3567,7 +3567,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ śuddhasattvasthitāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the one established }{1:in pure }{2:sattva.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him who rests }{1:in pure }{2:goodness.}",
     "words": [
       {
         "roman": "oṃ",
@@ -3583,19 +3583,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sattva",
-        "gloss": "the quality of clarity and goodness, first of nature’s three",
+        "gloss": "clarity and goodness, first of nature’s three qualities",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sthitāya",
-        "gloss": "to the one established in; dative",
+        "gloss": "to him who rests in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3644,7 +3644,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ guṇātītaguṇātmane namaḥ",
-    "english": "{0:Oṃ, }{5:salutations }{2:to the one beyond }{1:the qualities, }{4:whose very self is }{3:the qualities.}",
+    "english": "{0:Oṃ, }{5:I bow }{2:to him who is beyond }{1:the qualities, }{4:whose very self is }{3:the qualities.}",
     "words": [
       {
         "roman": "oṃ",
@@ -3654,31 +3654,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "guṇ",
-        "gloss": "the qualities; guṇa joined a + a",
+        "gloss": "nature’s three qualities",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātīta",
-        "gloss": "beyond; atīta",
+        "gloss": "beyond",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guṇ",
-        "gloss": "qualities; guṇa joined a + ā",
+        "gloss": "nature’s three qualities",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātmane",
-        "gloss": "to the one whose self is; ātman, dative",
+        "gloss": "to him whose self is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3721,7 +3721,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ anantakalyāṇaguṇāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the one endowed with }{1:infinite }{2:auspicious }{3:qualities.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him whose }{2:blessed }{3:qualities }{1:have no end.}",
     "words": [
       {
         "roman": "oṃ",
@@ -3731,25 +3731,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ananta",
-        "gloss": "infinite",
+        "gloss": "endless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kalyāṇa",
-        "gloss": "auspicious",
+        "gloss": "blessed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guṇāya",
-        "gloss": "to the one endowed with qualities; dative",
+        "gloss": "to him whose qualities are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3786,7 +3786,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ amitaparākramāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the one of }{1:immeasurable }{2:prowess.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to him whose might }{1:is beyond measure.}",
     "words": [
       {
         "roman": "oṃ",
@@ -3796,19 +3796,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "amita",
-        "gloss": "immeasurable",
+        "gloss": "beyond measure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parākramāya",
-        "gloss": "to the one of prowess; dative",
+        "gloss": "to him whose might is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3839,7 +3839,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ jayine namaḥ",
-    "english": "{0:Oṃ, }{2:salutations }{1:to the victorious one.}",
+    "english": "{0:Oṃ, }{2:I bow }{1:to the victorious one.}",
     "words": [
       {
         "roman": "oṃ",
@@ -3855,7 +3855,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3899,7 +3899,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ durdharṣākṣobhyāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the }{1:unassailable }{2:and imperturbable one.}",
+    "english": "{0:Oṃ, }{3:I bow }{1:to him whom none can assail }{2:and none can shake.}",
     "words": [
       {
         "roman": "oṃ",
@@ -3909,19 +3909,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "durdharṣ",
-        "gloss": "unassailable; durdharṣa joined a + a",
+        "gloss": "unassailable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ākṣobhyāya",
-        "gloss": "to the imperturbable one; akṣobhya, dative",
+        "gloss": "to the unshakable one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3952,7 +3952,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ aparājitāya namaḥ",
-    "english": "{0:Oṃ, }{2:salutations }{1:to the unconquered one.}",
+    "english": "{0:Oṃ, }{2:I bow }{1:to the unconquered one.}",
     "words": [
       {
         "roman": "oṃ",
@@ -3968,7 +3968,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4024,7 +4024,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ trilokeṣvavighātagataye namaḥ",
-    "english": "{0:Oṃ, }{5:salutations }{4:to the one whose course }{3:is unobstructed }{2:in the }{1:three }{2:worlds.}",
+    "english": "{0:Oṃ, }{5:I bow }{4:to him who moves }{3:unhindered }{2:through the }{1:three }{2:worlds.}",
     "words": [
       {
         "roman": "oṃ",
@@ -4040,25 +4040,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "lokeṣv",
-        "gloss": "in the worlds; lokeṣu, locative, before a vowel",
+        "gloss": "through the worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avighāta",
-        "gloss": "unobstructed",
+        "gloss": "unhindered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gataye",
-        "gloss": "to the one whose course is; dative",
+        "gloss": "to him whose movement is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4095,7 +4095,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ aśakyarahitāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the one for whom nothing }{1:is impossible.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to him for whom nothing }{1:is impossible.}",
     "words": [
       {
         "roman": "oṃ",
@@ -4105,19 +4105,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "aśakya",
-        "gloss": "the impossible; what cannot be done",
+        "gloss": "what cannot be done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahitāya",
-        "gloss": "to the one devoid of; dative",
+        "gloss": "to him who is without",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4160,7 +4160,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sarvaśaktimūrtaye namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the embodiment }{1:of all }{2:powers.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him in whom }{1:all }{2:powers }{3:take form.}",
     "words": [
       {
         "roman": "oṃ",
@@ -4182,13 +4182,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūrtaye",
-        "gloss": "to the embodiment; dative",
+        "gloss": "to the living form of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4225,7 +4225,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ surūpasundarāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the one }{1:of beautiful form }{2:and exquisite charm.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to the beautiful one }{1:of lovely form.}",
     "words": [
       {
         "roman": "oṃ",
@@ -4235,19 +4235,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "surūpa",
-        "gloss": "of beautiful form",
+        "gloss": "of lovely form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sundarāya",
-        "gloss": "to the one of exquisite charm; dative",
+        "gloss": "to the beautiful one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4278,7 +4278,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sulocanāya namaḥ",
-    "english": "{0:Oṃ, }{2:salutations }{1:to the beautiful-eyed one.}",
+    "english": "{0:Oṃ, }{2:I bow }{1:to the beautiful-eyed one.}",
     "words": [
       {
         "roman": "oṃ",
@@ -4288,13 +4288,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sulocanāya",
-        "gloss": "to the beautiful-eyed one",
+        "gloss": "to the one with beautiful eyes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4337,7 +4337,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bahurūpaviśvamūrtaye namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the }{1:multiform one }{3:whose body is }{2:the universe.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him }{1:of many forms, }{3:whose body is }{2:the universe.}",
     "words": [
       {
         "roman": "oṃ",
@@ -4347,7 +4347,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bahurūpa",
-        "gloss": "multiform; having many forms",
+        "gloss": "of many forms",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4359,13 +4359,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūrtaye",
-        "gloss": "to the one whose body is; dative",
+        "gloss": "to him whose body is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4402,7 +4402,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ arūpāvyaktāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the }{1:formless }{2:and unmanifest one.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to him }{1:without form, }{2:unseen.}",
     "words": [
       {
         "roman": "oṃ",
@@ -4412,19 +4412,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "arūp",
-        "gloss": "formless; arūpa",
+        "gloss": "formless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvyaktāya",
-        "gloss": "to the unmanifest one; avyakta, dative",
+        "gloss": "to the unmanifest one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4455,7 +4455,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ acintyāya namaḥ",
-    "english": "{0:Oṃ, }{2:salutations }{1:to the inconceivable one.}",
+    "english": "{0:Oṃ, }{2:I bow }{1:to him whom thought cannot reach.}",
     "words": [
       {
         "roman": "oṃ",
@@ -4471,7 +4471,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4502,7 +4502,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sūkṣmāya namaḥ",
-    "english": "{0:Oṃ, }{2:salutations }{1:to the subtle one.}",
+    "english": "{0:Oṃ, }{2:I bow }{1:to the subtle one.}",
     "words": [
       {
         "roman": "oṃ",
@@ -4518,7 +4518,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4561,7 +4561,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sarvāntaryāmine namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the }{2:inner }{3:ruler }{1:of all.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him who rules }{1:all }{2:from within.}",
     "words": [
       {
         "roman": "oṃ",
@@ -4571,25 +4571,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarv",
-        "gloss": "all; sarva joined a + a",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āntar",
-        "gloss": "inner, within; antar",
+        "gloss": "within",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yāmine",
-        "gloss": "to the ruler, controller; dative",
+        "gloss": "to the ruler",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4632,7 +4632,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ manovāgatītāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the one beyond }{1:mind }{2:and speech.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him who is beyond }{1:mind }{2:and speech.}",
     "words": [
       {
         "roman": "oṃ",
@@ -4642,25 +4642,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "mano",
-        "gloss": "mind; manas in compound",
+        "gloss": "mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāg",
-        "gloss": "speech; vāc before a vowel",
+        "gloss": "speech",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "atītāya",
-        "gloss": "to the one beyond; dative",
+        "gloss": "to him who is beyond",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4697,7 +4697,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ premamūrtaye namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the embodiment }{1:of love.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to him who is }{1:love }{2:in living form.}",
     "words": [
       {
         "roman": "oṃ",
@@ -4713,13 +4713,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūrtaye",
-        "gloss": "to the embodiment: dative",
+        "gloss": "to the living form of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4756,7 +4756,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sulabhadurlabhāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the one }{1:easily attained }{2:yet hard to attain.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to him }{1:who is easy to reach }{2:and hard to reach.}",
     "words": [
       {
         "roman": "oṃ",
@@ -4766,19 +4766,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sulabha",
-        "gloss": "easily attained",
+        "gloss": "easy to reach",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "durlabhāya",
-        "gloss": "to the one hard to attain; dative",
+        "gloss": "to him who is hard to reach",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4815,7 +4815,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ asahāyasahāyāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the helper }{1:of the helpless.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to the helper }{1:of the helpless.}",
     "words": [
       {
         "roman": "oṃ",
@@ -4831,13 +4831,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sahāyāya",
-        "gloss": "to the helper; dative",
+        "gloss": "to the helper",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4886,7 +4886,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ anāthanāthadīnabandhave namaḥ",
-    "english": "{0:Oṃ, }{5:salutations }{2:to the protector }{1:of the shelterless }{4:and friend }{3:of the afflicted.}",
+    "english": "{0:Oṃ, }{5:I bow }{2:to the protector }{1:of those who have none, }{4:the friend }{3:of the poor.}",
     "words": [
       {
         "roman": "oṃ",
@@ -4896,31 +4896,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "anātha",
-        "gloss": "the shelterless; without a protector",
+        "gloss": "those without a protector",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nātha",
-        "gloss": "protector, lord",
+        "gloss": "protector",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīna",
-        "gloss": "the afflicted",
+        "gloss": "the poor and suffering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bandhave",
-        "gloss": "to the friend; dative",
+        "gloss": "to the friend",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4963,7 +4963,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sarvabhārabhṛte namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the bearer }{1:of all }{2:burdens.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him who carries }{1:every }{2:burden.}",
     "words": [
       {
         "roman": "oṃ",
@@ -4973,25 +4973,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarva",
-        "gloss": "all",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāra",
-        "gloss": "burdens",
+        "gloss": "burden",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhṛte",
-        "gloss": "to the bearer; bhṛt, dative",
+        "gloss": "to him who carries",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5047,7 +5047,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ akarmānekakarmasukarmiṇe namaḥ",
-    "english": "{0:Oṃ, }{5:salutations }{4:to the }{1:actionless one }{4:who performs }{2:manifold }{4:noble }{3:deeds.}",
+    "english": "{0:Oṃ, }{5:I bow }{4:to him }{1:who does nothing, }{2:does many }{3:things, }{4:and does them nobly.}",
     "words": [
       {
         "roman": "oṃ",
@@ -5057,13 +5057,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "akarm",
-        "gloss": "actionless; akarman joined a + a",
+        "gloss": "without action",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āneka",
-        "gloss": "manifold; aneka",
+        "gloss": "many",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5075,13 +5075,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sukarmiṇe",
-        "gloss": "to the one who performs noble deeds; dative",
+        "gloss": "to him whose deeds are noble",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5124,7 +5124,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ puṇyaśravaṇakīrtanāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the one whom }{1:it is meritorious }{2:to hear of }{3:and praise.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him whom }{1:it is holy }{2:to hear of }{3:and to praise.}",
     "words": [
       {
         "roman": "oṃ",
@@ -5134,7 +5134,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "puṇya",
-        "gloss": "meritorious, purifying",
+        "gloss": "holy, purifying",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5146,13 +5146,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kīrtanāya",
-        "gloss": "to the one whose praise, glorification is; dative",
+        "gloss": "to him whose praise is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5183,7 +5183,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ tīrthāya namaḥ",
-    "english": "{0:Oṃ, }{2:salutations }{1:to the sacred ford.}",
+    "english": "{0:Oṃ, }{2:I bow }{1:to the holy crossing-place.}",
     "words": [
       {
         "roman": "oṃ",
@@ -5193,13 +5193,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tīrthāya",
-        "gloss": "to the holy ford / sacred crossing",
+        "gloss": "to the holy crossing-place, where pilgrims bathe",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5230,7 +5230,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ vāsudevāya namaḥ",
-    "english": "{0:Oṃ, }{2:salutations }{1:to Vāsudeva.}",
+    "english": "{0:Oṃ, }{2:I bow }{1:to Vāsudeva.}",
     "words": [
       {
         "roman": "oṃ",
@@ -5240,13 +5240,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāsudevāya",
-        "gloss": "to the son of Vasudeva; Kṛṣṇa invoked as Sāī",
+        "gloss": "to the son of Vasudeva; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5283,7 +5283,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ satāṃgataye namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the refuge }{1:of the good.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to the refuge }{1:of the good.}",
     "words": [
       {
         "roman": "oṃ",
@@ -5293,19 +5293,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "satāṃ",
-        "gloss": "of the good: genitive plural of sat",
+        "gloss": "of the good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gataye",
-        "gloss": "to the refuge, goal: dative",
+        "gloss": "to the refuge",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5342,7 +5342,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ satparāyaṇāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the highest resort }{1:of the good.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to the highest shelter }{1:of the good.}",
     "words": [
       {
         "roman": "oṃ",
@@ -5358,13 +5358,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "parāyaṇāya",
-        "gloss": "to the highest resort: dative",
+        "gloss": "to the highest shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5401,7 +5401,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ lokanāthāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the Lord }{1:of the worlds.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to the Lord }{1:of the worlds.}",
     "words": [
       {
         "roman": "oṃ",
@@ -5417,13 +5417,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāthāya",
-        "gloss": "to the lord, protector: dative",
+        "gloss": "to the lord, protector",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5460,7 +5460,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ pāvanānaghāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the }{1:purifying }{2:and sinless one.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to the sinless one }{1:who makes others pure.}",
     "words": [
       {
         "roman": "oṃ",
@@ -5470,19 +5470,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāvan",
-        "gloss": "purifying; pāvana",
+        "gloss": "purifying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānaghāya",
-        "gloss": "to the sinless one; anagha, dative",
+        "gloss": "to the sinless one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5519,7 +5519,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ amṛtāṃśave namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the one whose rays are }{1:nectar.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to him whose rays are }{1:nectar.}",
     "words": [
       {
         "roman": "oṃ",
@@ -5529,19 +5529,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "amṛt",
-        "gloss": "nectar; amṛta",
+        "gloss": "nectar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āṃśave",
-        "gloss": "to the one whose rays are, like the moon; aṃśu, dative",
+        "gloss": "to him whose rays are, like the moon’s",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5578,7 +5578,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhāskaraprabhāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the one with the brilliance }{1:of the sun.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to him who shines }{1:like the sun.}",
     "words": [
       {
         "roman": "oṃ",
@@ -5588,19 +5588,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāskara",
-        "gloss": "light-maker; sun",
+        "gloss": "light-maker; the sun",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhāya",
-        "gloss": "to the one with the brilliance; dative",
+        "gloss": "to him whose radiance is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5649,7 +5649,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ brahmacaryatapaścaryādisuvratāya namaḥ",
-    "english": "{0:Oṃ, }{5:salutations }{4:to the one of noble vows }{3:such as }{1:celibacy }{2:and ascetic practice.}",
+    "english": "{0:Oṃ, }{5:I bow }{4:to him who keeps noble vows: }{1:celibacy, }{2:austerity, }{3:and the rest.}",
     "words": [
       {
         "roman": "oṃ",
@@ -5665,25 +5665,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "tapaścary",
-        "gloss": "ascetic practice; tapaścaryā joined ā + ā",
+        "gloss": "austerity",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādi",
-        "gloss": "such as; beginning with",
+        "gloss": "and the rest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suvratāya",
-        "gloss": "to the one of noble vows; dative",
+        "gloss": "to him of noble vows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5726,7 +5726,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ satyadharmaparāyaṇāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the one wholly dedicated }{1:to truth }{2:and righteousness.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him who lives only }{1:for truth }{2:and righteousness.}",
     "words": [
       {
         "roman": "oṃ",
@@ -5748,13 +5748,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "parāyaṇāya",
-        "gloss": "to the one wholly devoted; dative",
+        "gloss": "to him who is wholly given to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5791,7 +5791,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ siddheśvarāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the Lord }{1:of the perfected.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to the Lord }{1:of the perfected.}",
     "words": [
       {
         "roman": "oṃ",
@@ -5801,19 +5801,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "siddh",
-        "gloss": "perfected ones; siddha",
+        "gloss": "perfected ones",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eśvarāya",
-        "gloss": "to the Lord; īśvara, dative",
+        "gloss": "to the Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5850,7 +5850,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ siddhasaṅkalpāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the one whose resolve }{1:is fulfilled.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to him whose every resolve }{1:comes true.}",
     "words": [
       {
         "roman": "oṃ",
@@ -5860,19 +5860,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "siddha",
-        "gloss": "fulfilled, accomplished",
+        "gloss": "fulfilled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṅkalpāya",
-        "gloss": "to the one whose resolve is; dative",
+        "gloss": "to him whose resolve is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5909,7 +5909,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ yogeśvarāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the Lord }{1:of yoga.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to the Lord }{1:of yoga.}",
     "words": [
       {
         "roman": "oṃ",
@@ -5919,19 +5919,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "yog",
-        "gloss": "the discipline of union; yoga",
+        "gloss": "the discipline of union",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eśvarāya",
-        "gloss": "to the Lord; īśvara, dative",
+        "gloss": "to the Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5962,7 +5962,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhagavate namaḥ",
-    "english": "{0:Oṃ, }{2:salutations }{1:to the Blessed Lord.}",
+    "english": "{0:Oṃ, }{2:I bow }{1:to the Blessed Lord.}",
     "words": [
       {
         "roman": "oṃ",
@@ -5972,13 +5972,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavate",
-        "gloss": "to the Blessed Lord; to the one endowed with divine majesty",
+        "gloss": "to the Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6015,7 +6015,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhaktavatsalāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the one tenderly affectionate }{1:toward devotees.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to him who is tender }{1:with his devotees.}",
     "words": [
       {
         "roman": "oṃ",
@@ -6031,13 +6031,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vatsalāya",
-        "gloss": "to the one tenderly affectionate; dative",
+        "gloss": "to him who loves tenderly, like a parent",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6074,7 +6074,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ satpuruṣāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{1:to the good and true }{2:person.}",
+    "english": "{0:Oṃ, }{3:I bow }{1:to the good and true }{2:person.}",
     "words": [
       {
         "roman": "oṃ",
@@ -6090,13 +6090,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "puruṣāya",
-        "gloss": "to the person: dative",
+        "gloss": "to the person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6133,7 +6133,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ puruṣottamāya namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{2:to the Supreme }{1:Person.}",
+    "english": "{0:Oṃ, }{3:I bow }{2:to the Supreme }{1:Person.}",
     "words": [
       {
         "roman": "oṃ",
@@ -6143,19 +6143,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "puruṣ",
-        "gloss": "person; puruṣa",
+        "gloss": "person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ottamāya",
-        "gloss": "to the highest; uttama; Viṣṇu’s title: dative",
+        "gloss": "to the highest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6198,7 +6198,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ satyatattvabodhakāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the one who makes }{1:true }{2:reality }{3:known.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him who awakens us }{1:to the true }{2:reality.}",
     "words": [
       {
         "roman": "oṃ",
@@ -6220,13 +6220,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bodhakāya",
-        "gloss": "to the one who makes known, awakens to: dative",
+        "gloss": "to him who awakens others to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6281,7 +6281,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ kāmādiṣaḍvairidhvaṃsine namaḥ",
-    "english": "{0:Oṃ, }{6:salutations }{5:to the destroyer }{3:of the six }{4:enemies }{2:beginning with }{1:desire.}",
+    "english": "{0:Oṃ, }{6:I bow }{5:to the destroyer }{3:of the six }{4:enemies, }{1:desire }{2:and the rest.}",
     "words": [
       {
         "roman": "oṃ",
@@ -6291,37 +6291,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "kām",
-        "gloss": "desire, lust; kāma joined a + ā",
+        "gloss": "desire",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādi",
-        "gloss": "beginning with",
+        "gloss": "and the rest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṣaḍ",
-        "gloss": "six; ṣaṣ before v",
+        "gloss": "six",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vairi",
-        "gloss": "enemies, here inner ones; vairin",
+        "gloss": "enemies within: desire, anger, greed, delusion, pride, envy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhvaṃsine",
-        "gloss": "to the destroyer; dative",
+        "gloss": "to the destroyer",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6370,7 +6370,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ abhedānandānubhavapradāya namaḥ",
-    "english": "{0:Oṃ, }{5:salutations }{4:to the bestower }{3:of the direct experience }{1:of non-dual }{2:bliss.}",
+    "english": "{0:Oṃ, }{5:I bow }{4:to him who gives }{3:the direct experience }{1:of undivided }{2:bliss.}",
     "words": [
       {
         "roman": "oṃ",
@@ -6380,31 +6380,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "abhed",
-        "gloss": "non-dual, without difference; abheda joined a + ā",
+        "gloss": "without division",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānand",
-        "gloss": "bliss; ānanda joined a + a",
+        "gloss": "bliss",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānubhava",
-        "gloss": "direct experience; anubhava",
+        "gloss": "direct experience",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pradāya",
-        "gloss": "to the bestower; dative",
+        "gloss": "to him who gives",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6447,7 +6447,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ samasarvasammatāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the }{1:equanimous one }{3:revered }{2:by all.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him }{1:who is even with all }{3:and honoured }{2:by all.}",
     "words": [
       {
         "roman": "oṃ",
@@ -6457,7 +6457,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sama",
-        "gloss": "equanimous, even",
+        "gloss": "even, impartial",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6469,13 +6469,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sammatāya",
-        "gloss": "to the one revered, accepted by; dative",
+        "gloss": "to him who is honoured",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6512,7 +6512,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ śrī dakṣiṇāmūrtaye namaḥ",
-    "english": "{0:Oṃ, }{3:salutations }{1:to holy }{2:Dakṣiṇāmūrti.}",
+    "english": "{0:Oṃ, }{3:I bow }{1:to holy }{2:Dakṣiṇāmūrti.}",
     "words": [
       {
         "roman": "oṃ",
@@ -6528,13 +6528,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dakṣiṇāmūrtaye",
-        "gloss": "to the benign Teacher; Śiva as the primordial silent Guru; Dakṣiṇāmūrti",
+        "gloss": "the silent teacher facing south; Śiva; Dakṣiṇāmūrti",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6577,7 +6577,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ śrī veṅkaṭeśaramaṇāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the beloved, }{1:holy }{2:Veṅkaṭeśa.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to the beloved, }{1:holy }{2:Veṅkaṭeśa.}",
     "words": [
       {
         "roman": "oṃ",
@@ -6599,13 +6599,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ramaṇāya",
-        "gloss": "to the beloved, the one who gives delight: dative",
+        "gloss": "to the beloved, giver of delight",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6648,7 +6648,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ adbhutānandacaryāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the one of }{1:wondrous }{2:and blissful }{3:conduct.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him whose ways are }{1:full of wonder }{2:and bliss.}",
     "words": [
       {
         "roman": "oṃ",
@@ -6658,25 +6658,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "adbhut",
-        "gloss": "wondrous; adbhuta joined a + ā",
+        "gloss": "wondrous",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānanda",
-        "gloss": "bliss; blissful",
+        "gloss": "bliss",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caryāya",
-        "gloss": "to the one whose conduct is; dative",
+        "gloss": "to him whose ways are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6719,7 +6719,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ prapannārtiharāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the remover }{2:of the distress }{1:of those who seek refuge.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him who takes away }{2:the pain }{1:of all who come for refuge.}",
     "words": [
       {
         "roman": "oṃ",
@@ -6729,25 +6729,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "prapann",
-        "gloss": "those who seek refuge, the surrendered; prapanna joined a + ā",
+        "gloss": "those who have come for refuge",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ārti",
-        "gloss": "distress, pain",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harāya",
-        "gloss": "to the remover; hara, dative",
+        "gloss": "to him who takes away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6802,7 +6802,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ saṃsārasarvaduḥkhakṣayakarāya namaḥ",
-    "english": "{0:Oṃ, }{6:salutations }{5:to the one who }{4:ends }{2:all }{3:the sorrows }{1:of worldly existence.}",
+    "english": "{0:Oṃ, }{6:I bow }{5:to him who }{4:ends }{2:all }{3:the sorrows }{1:of birth and death.}",
     "words": [
       {
         "roman": "oṃ",
@@ -6812,7 +6812,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃsāra",
-        "gloss": "worldly existence; the cycle of conditioned birth and death",
+        "gloss": "the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6824,25 +6824,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "duḥkha",
-        "gloss": "sorrow, suffering",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṣaya",
-        "gloss": "end, destruction",
+        "gloss": "end",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karāya",
-        "gloss": "to the one who causes; kara, dative",
+        "gloss": "to him who brings about",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6885,7 +6885,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sarvavitsarvatomukhāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the }{1:all-knowing one }{3:who faces }{2:in all directions.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him }{1:who knows all }{3:and faces }{2:every way.}",
     "words": [
       {
         "roman": "oṃ",
@@ -6895,25 +6895,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarvavit",
-        "gloss": "all-knowing, omniscient; sarvavid",
+        "gloss": "all-knowing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarvato",
-        "gloss": "in all directions, everywhere; sarvatas",
+        "gloss": "in every direction",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mukhāya",
-        "gloss": "to the one who faces; mukha, face, dative",
+        "gloss": "to him whose face is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6962,7 +6962,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sarvāntarbahiḥsthitāya namaḥ",
-    "english": "{0:Oṃ, }{5:salutations }{4:to the one residing }{2:inside }{3:and outside }{1:of all.}",
+    "english": "{0:Oṃ, }{5:I bow }{4:to him who lives }{2:inside }{3:and outside }{1:everything.}",
     "words": [
       {
         "roman": "oṃ",
@@ -6972,31 +6972,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarv",
-        "gloss": "all; sarva joined a + a",
+        "gloss": "everything",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āntar",
-        "gloss": "inside; antar",
+        "gloss": "inside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bahiḥ",
-        "gloss": "outside; bahis",
+        "gloss": "outside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sthitāya",
-        "gloss": "to the one residing; sthita, dative",
+        "gloss": "to him who abides",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7039,7 +7039,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sarvamaṅgalakarāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the creator }{1:of all }{2:auspiciousness.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him who brings }{1:every }{2:blessing.}",
     "words": [
       {
         "roman": "oṃ",
@@ -7049,25 +7049,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarva",
-        "gloss": "all",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maṅgala",
-        "gloss": "auspiciousness, well-being",
+        "gloss": "blessing, good fortune",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karāya",
-        "gloss": "to the creator; kara, dative",
+        "gloss": "to him who brings about",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7110,7 +7110,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sarvābhīṣṭapradāya namaḥ",
-    "english": "{0:Oṃ, }{4:salutations }{3:to the giver }{1:of all }{2:that is longed for.}",
+    "english": "{0:Oṃ, }{4:I bow }{3:to him who gives }{1:all }{2:that is longed for.}",
     "words": [
       {
         "roman": "oṃ",
@@ -7120,25 +7120,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarv",
-        "gloss": "all; sarva joined a + a",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ābhīṣṭa",
-        "gloss": "longed for, wished for; abhīṣṭa",
+        "gloss": "longed for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pradāya",
-        "gloss": "to the giver; prada, dative",
+        "gloss": "to him who gives",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7187,7 +7187,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ samarasasanmārgasthāpanāya namaḥ",
-    "english": "{0:Oṃ, }{5:salutations }{4:to the one who establishes }{2:the true }{3:path }{1:of harmonious oneness.}",
+    "english": "{0:Oṃ, }{5:I bow }{4:to him who lays }{2:the true }{3:path }{1:of oneness and harmony.}",
     "words": [
       {
         "roman": "oṃ",
@@ -7197,13 +7197,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "samarasa",
-        "gloss": "harmonious oneness; equal feeling",
+        "gloss": "harmony, being of one feeling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "san",
-        "gloss": "true, noble; sat before m",
+        "gloss": "true",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7215,13 +7215,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sthāpanāya",
-        "gloss": "to the establisher; sthāpana, dative",
+        "gloss": "to him who establishes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7276,7 +7276,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ śrī samartha sadguru sāināthāya namaḥ",
-    "english": "{0:Oṃ, }{6:salutations }{5:to }{1:holy, }{2:all-capable }{5:Sāīnātha, }{3:the true }{4:Guru.}",
+    "english": "{0:Oṃ, }{6:I bow }{5:to }{1:holy, }{2:mighty }{5:Sāīnātha, }{3:the true }{4:Guru.}",
     "words": [
       {
         "roman": "oṃ",
@@ -7292,13 +7292,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "samartha",
-        "gloss": "all-capable, able",
+        "gloss": "mighty, able to do all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sad",
-        "gloss": "true; sat",
+        "gloss": "true",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7310,13 +7310,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāināthāya",
-        "gloss": "to the holy master and protector; Śirḍī Sāī Bābā: dative",
+        "gloss": "to the holy master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; a reverent bow",
+        "gloss": "homage; a bow",
         "concept_key": "",
         "preserve_in_english": false
       }

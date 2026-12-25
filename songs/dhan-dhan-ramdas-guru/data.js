@@ -144,7 +144,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jini siriā tinai savāriā",
-    "english": "{0:He who }{1:created you, }{2:that very One }{3:has adorned you.}",
+    "english": "{0:He who }{1:created You }{2:has Himself }{3:adorned You.}",
     "words": [
       {
         "roman": "Jini",
@@ -160,7 +160,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tinai",
-        "gloss": "that very One; by that same One",
+        "gloss": "that very one; he himself",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -264,7 +264,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pūrī hoī karāmāti āpi sirjaṇhārai dhāriā",
-    "english": "{2:The miracle }{1:is }{0:complete; }{4:the Creator }{5:has placed }{3:Himself }{5:within you.}",
+    "english": "{2:The miracle }{1:is }{0:complete; }{4:the Creator }{5:has set }{3:His own self }{5:in You.}",
     "words": [
       {
         "roman": "Pūrī",
@@ -330,7 +330,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āpi sirjaṇhārai dhāriā",
-    "english": "{1:The Creator }{2:has placed }{0:Himself }{2:within you.}",
+    "english": "{1:The Creator }{2:has set }{0:His own self }{2:in You.}",
     "words": [
       {
         "roman": "Āpi",
@@ -378,7 +378,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sikhī atai saṅgatī",
-    "english": "{0:The disciples }{1:and }{2:the congregations}",
+    "english": "{0:The disciples }{1:and }{2:the gatherings}",
     "words": [
       {
         "roman": "Sikhī",
@@ -394,7 +394,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṅgatī",
-        "gloss": "by the congregations; by the spiritual gatherings",
+        "gloss": "the gatherings of the faithful",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -444,7 +444,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sikhī atai saṅgatī pārbrahmu kari namaskāriā",
-    "english": "{0:The disciples }{1:and }{2:the congregations }{5:have bowed to You, }{4:recognizing You as }{3:the supreme divine reality.}",
+    "english": "{0:The disciples }{1:and }{2:the gatherings }{4:have seen in You }{3:the Supreme Brahman }{5:and bowed.}",
     "words": [
       {
         "roman": "Sikhī",
@@ -460,13 +460,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṅgatī",
-        "gloss": "by the congregations; by the spiritual gatherings",
+        "gloss": "the gatherings of the faithful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pārbrahmu",
-        "gloss": "the supreme divine reality",
+        "gloss": "the boundless divine reality beyond all",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -510,11 +510,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pārbrahmu kari namaskāriā",
-    "english": "{1:Recognizing You as }{0:the supreme divine reality, }{2:they have bowed to You.}",
+    "english": "{1:They have seen in You }{0:the Supreme Brahman }{2:and bowed.}",
     "words": [
       {
         "roman": "Pārbrahmu",
-        "gloss": "the supreme divine reality",
+        "gloss": "the boundless divine reality beyond all",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -564,11 +564,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aṭalu athāhu atolu tū",
-    "english": "{3:You are }{0:steadfast, }{1:unfathomable, }{2:and unweighable.}",
+    "english": "{3:You are }{0:unshakable, }{1:unfathomable, }{2:beyond all weighing.}",
     "words": [
       {
         "roman": "Aṭalu",
-        "gloss": "immovable; steadfast; eternal",
+        "gloss": "unshakable; steadfast",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -648,11 +648,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aṭalu athāhu atolu tū terā antu na pārāvāriā",
-    "english": "{3:You are }{0:steadfast, }{1:unfathomable, }{2:and unweighable; }{6:there is no }{5:end }{4:to You, }{6:nor }{7:any near or far shore.}",
+    "english": "{3:You are }{0:unshakable, }{1:unfathomable, }{2:beyond all weighing; }{4:You have }{6:no }{5:end, }{7:no shore on this side or that.}",
     "words": [
       {
         "roman": "Aṭalu",
-        "gloss": "immovable; steadfast; eternal",
+        "gloss": "unshakable; steadfast",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -694,7 +694,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pārāvāriā",
-        "gloss": "near and far shore; bound; limit",
+        "gloss": "this shore and the far shore",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -732,7 +732,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Terā antu na pārāvāriā",
-    "english": "{2:There is no }{1:end }{0:to You, }{2:nor }{3:any near or far shore.}",
+    "english": "{0:You have }{2:no }{1:end, }{3:no shore on this side or that.}",
     "words": [
       {
         "roman": "Terā",
@@ -754,7 +754,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pārāvāriā",
-        "gloss": "near and far shore; bound; limit",
+        "gloss": "this shore and the far shore",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -798,7 +798,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jinī tū seviā bhāu kari",
-    "english": "{0:Those who }{2:have served }{1:You }{4:with }{3:loving devotion,}",
+    "english": "{0:Those who }{2:have served }{1:You }{4:with }{3:love,}",
     "words": [
       {
         "roman": "Jinī",
@@ -820,7 +820,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāu",
-        "gloss": "loving devotion; love; reverent affection",
+        "gloss": "love; devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -894,7 +894,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jinī tū seviā bhāu kari se tudhu pāri utāriā",
-    "english": "{6:You }{8:have carried }{5:those }{7:to the other shore }{0:who }{2:served }{1:You }{4:with }{3:loving devotion.}",
+    "english": "{0:Those who }{2:have served }{1:You }{4:with }{3:love, }{5:they are the ones }{6:You }{8:have carried }{7:across.}",
     "words": [
       {
         "roman": "Jinī",
@@ -916,7 +916,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāu",
-        "gloss": "loving devotion; love; reverent affection",
+        "gloss": "love; devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -984,7 +984,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Se tudhu pāri utāriā",
-    "english": "{1:You }{3:have carried }{0:them }{2:to the other shore.}",
+    "english": "{0:they are the ones }{1:You }{3:have carried }{2:across.}",
     "words": [
       {
         "roman": "Se",
@@ -1050,17 +1050,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Labu lobhu kāmu krodhu mohu",
-    "english": "{0:Craving, }{1:avarice, }{2:lust, }{3:wrath, }{4:and attachment}",
+    "english": "{0:Craving, }{1:greed, }{2:lust, }{3:anger, }{4:and infatuation}",
     "words": [
       {
         "roman": "Labu",
-        "gloss": "appetite; craving",
+        "gloss": "craving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lobhu",
-        "gloss": "avarice; hoarding desire",
+        "gloss": "greed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1072,13 +1072,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "krodhu",
-        "gloss": "wrath; anger",
+        "gloss": "anger",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mohu",
-        "gloss": "infatuation; emotional attachment",
+        "gloss": "infatuation; the delusion that binds",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1146,17 +1146,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Labu lobhu kāmu krodhu mohu māri kaḍhe tudhu saparvāriā",
-    "english": "{7:You }{5:have struck down }{6:and driven out }{0:craving, }{1:avarice, }{2:lust, }{3:wrath, }{4:and attachment, }{8:together with their whole family.}",
+    "english": "{0:Craving, }{1:greed, }{2:lust, }{3:anger, }{4:and infatuation: }{7:You }{5:have beaten them }{6:and driven them out, }{8:their whole clan with them.}",
     "words": [
       {
         "roman": "Labu",
-        "gloss": "appetite; craving",
+        "gloss": "craving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lobhu",
-        "gloss": "avarice; hoarding desire",
+        "gloss": "greed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1168,13 +1168,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "krodhu",
-        "gloss": "wrath; anger",
+        "gloss": "anger",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mohu",
-        "gloss": "infatuation; emotional attachment",
+        "gloss": "infatuation; the delusion that binds",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1198,7 +1198,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saparvāriā",
-        "gloss": "with all their family; along with their kin",
+        "gloss": "together with their whole family",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1236,7 +1236,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Māri kaḍhe tudhu saparvāriā",
-    "english": "{2:You }{0:have struck them down }{1:and driven them out, }{3:together with their whole family.}",
+    "english": "{2:You }{0:have beaten them }{1:and driven them out, }{3:their whole clan with them.}",
     "words": [
       {
         "roman": "Māri",
@@ -1258,7 +1258,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saparvāriā",
-        "gloss": "with all their family; along with their kin",
+        "gloss": "together with their whole family",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1392,7 +1392,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dhannu su terā thānu hai sacu terā paiskāriā",
-    "english": "{0:Blessed }{4:is }{1:that }{3:place }{2:of Yours; }{6:Your }{7:congregation }{5:is steadfast.}",
+    "english": "{0:Blessed }{4:is }{1:that }{3:place }{2:of Yours, }{5:and true }{6:is Your }{7:assembled court.}",
     "words": [
       {
         "roman": "Dhannu",
@@ -1426,7 +1426,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sacu",
-        "gloss": "steadfast; enduring",
+        "gloss": "true; lasting",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1438,7 +1438,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paiskāriā",
-        "gloss": "ceremonial array; here, the assembled congregation",
+        "gloss": "the splendour of a court; the congregation gathered round the Guru",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1470,11 +1470,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sacu terā paiskāriā",
-    "english": "{1:Your }{2:congregation }{0:is steadfast.}",
+    "english": "{0:True }{1:is Your }{2:assembled court.}",
     "words": [
       {
         "roman": "Sacu",
-        "gloss": "steadfast; enduring",
+        "gloss": "true; lasting",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1486,7 +1486,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paiskāriā",
-        "gloss": "ceremonial array; here, the assembled congregation",
+        "gloss": "the splendour of a court; the congregation gathered round the Guru",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1524,7 +1524,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nānaku tū lahaṇā tūhai",
-    "english": "{1:You are }{0:Nānak, }{3:and You indeed }{2:are Lehṇā.}",
+    "english": "{1:You are }{0:Nānak, }{3:and You are }{2:Lehṇā too.}",
     "words": [
       {
         "roman": "Nānaku",
@@ -1540,7 +1540,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lahaṇā",
-        "gloss": "Guru Aṅgad, second Sikh Guru (born Lehṇā)",
+        "gloss": "Guru Aṅgad, second Sikh Guru; born Lehṇā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1608,7 +1608,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nānaku tū lahaṇā tūhai guru amaru tū vīcāriā",
-    "english": "{1:You are }{0:Nānak, }{3:and You indeed }{2:are Lehṇā; }{7:I recognize }{6:You }as {4:Guru }{5:Amar Dās.}",
+    "english": "{1:You are }{0:Nānak, }{3:and You are }{2:Lehṇā too; }{6:in You }{7:I have come to see }{4:Guru }{5:Amar Dās.}",
     "words": [
       {
         "roman": "Nānaku",
@@ -1624,7 +1624,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lahaṇā",
-        "gloss": "Guru Aṅgad, second Sikh Guru (born Lehṇā)",
+        "gloss": "Guru Aṅgad, second Sikh Guru; born Lehṇā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1654,7 +1654,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vīcāriā",
-        "gloss": "contemplated; realized; recognized",
+        "gloss": "pondered; came to recognize",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1692,7 +1692,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Guru amaru tū vīcāriā",
-    "english": "{3:I recognize }{2:You }as {0:Guru }{1:Amar Dās.}",
+    "english": "{2:In You }{3:I have come to see }{0:Guru }{1:Amar Dās.}",
     "words": [
       {
         "roman": "Guru",
@@ -1714,7 +1714,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vīcāriā",
-        "gloss": "contemplated; realized; recognized",
+        "gloss": "pondered; came to recognize",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1758,7 +1758,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Guru diṭhā tā̃ manu sādhāriā",
-    "english": "{1:When }{0:the Guru }{1:is beheld, }{2:then }{3:the mind }{4:grows steady.}",
+    "english": "{1:When I saw }{0:the Guru, }{2:then }{3:my mind }{4:grew steady.}",
     "words": [
       {
         "roman": "Guru",

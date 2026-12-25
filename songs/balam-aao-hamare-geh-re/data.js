@@ -80,7 +80,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bālam āvo hamāre geh re",
-    "english": "{4:O }{0:beloved, }{1:come }to {2:my }{3:home.}",
+    "english": "{4:O }{0:beloved, }{1:come }{2:to my }{3:house;}",
     "words": [
       {
         "roman": "Bālam",
@@ -96,7 +96,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hamāre",
-        "gloss": "my; our (first-person possessive)",
+        "gloss": "my; our",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -108,7 +108,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O; [vocative particle]",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -152,7 +152,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tum bin dukhiyā deh re",
-    "english": "{1:Without }{0:you, }{3:my body }{2:aches, }{4:beloved.}",
+    "english": "{1:without }{0:you }{3:this body }{2:aches, }{4:beloved.}",
     "words": [
       {
         "roman": "Tum",
@@ -180,7 +180,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O; [exclamatory particle]",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -224,7 +224,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sab koī kahe tumhārī nārī",
-    "english": "{0,1:Everyone }{2:calls }me {3:your }{4:wife.}",
+    "english": "{0,1:Everyone }{2:calls me }{3:your }{4:wife,}",
     "words": [
       {
         "roman": "Sab",
@@ -290,7 +290,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Moko lāgat lāj re",
-    "english": "{2:Shame }{1:takes hold of }{0:me, }{3:beloved.}",
+    "english": "{2:and shame }{1:comes over }{0:me, }{3:beloved.}",
     "words": [
       {
         "roman": "Moko",
@@ -312,7 +312,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O; [exclamatory particle]",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -356,7 +356,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dil se nahī̃ dil lagāyā",
-    "english": "{3:Heart }has {2:not }{4:joined }{1:with }{0:heart—}",
+    "english": "{2:You have not }{4:joined }{3:heart }{1:to }{0:heart;}",
     "words": [
       {
         "roman": "Dil",
@@ -428,7 +428,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tab lag kaisā saneh re",
-    "english": "{1:until }{0:then, }{2:what kind of }{3:love }is this, {4:beloved?}",
+    "english": "{1:until }{0:then, }{2:what kind of }{3:love is this, }{4:beloved?}",
     "words": [
       {
         "roman": "Tab",
@@ -456,7 +456,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O; [exclamatory particle]",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -506,7 +506,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ann na bhāvai nīnd na āvai",
-    "english": "{0:Food }{1:does not }{2:appeal to me; }{3:sleep }{4:does not }{5:come.}",
+    "english": "{0:Food }{1:does not }{2:please me, }{3:sleep }{4:does not }{5:come;}",
     "words": [
       {
         "roman": "Ann",
@@ -522,7 +522,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāvai",
-        "gloss": "appeals to; pleases (here, food has no appeal)",
+        "gloss": "pleases; appeals",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -590,7 +590,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gṛh ban dharai na dhīr re",
-    "english": "{3:Neither }{0:at home }{3:nor }{1:in the forest }can I {2:keep }{4:calm, }{5:beloved.}",
+    "english": "{0:at home }{1:or in the forest, }{2:I find }{3:no }{4:calm, }{5:beloved.}",
     "words": [
       {
         "roman": "Gṛh",
@@ -624,7 +624,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O; [exclamatory particle]",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -668,11 +668,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāmin ko hai bālam pyārā",
-    "english": "{3:Her beloved }{2:is }{4:dear }{1:to }{0:a woman,}",
+    "english": "{1:To }{0:a woman in love }{3:her beloved }{2:is }{4:dear,}",
     "words": [
       {
         "roman": "Kāmin",
-        "gloss": "woman; female lover",
+        "gloss": "a woman in love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -746,11 +746,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho jyõ pyāse ko nīr re",
-    "english": "{0:oh, }{1:just as }{4:water }is {3:to }{2:the thirsty, }{5:beloved.}",
+    "english": "{0:oh, }{1:as }{4:water is }{3:to }{2:the thirsty, }{5:beloved.}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "oh (a sung exclamation)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -780,7 +780,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O; [exclamatory particle]",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -818,7 +818,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hai koī aisā par-upakārī",
-    "english": "{0:Is there }{1:anyone }{2:so }{3:kind}",
+    "english": "{0:Is there }{1:anyone }{2:so }{3:kind,}",
     "words": [
       {
         "roman": "Hai",
@@ -878,7 +878,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pivasõ kahai sunāy re",
-    "english": "{3:oh, }who would {1,2:carry this message }{0:to my beloved?}",
+    "english": "{3:oh, }{1,2:who will carry word }{0:to my beloved?}",
     "words": [
       {
         "roman": "Pivasõ",
@@ -900,7 +900,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O; [exclamatory particle]",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -950,7 +950,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ab to behāl Kabīr bhayo hai",
-    "english": "{0:Now }{1:indeed, }{3:Kabīr }{5:has }{4:become }{2:distraught;}",
+    "english": "{0:Now }{3:Kabīr }{1,5:is }{2,4:beside himself;}",
     "words": [
       {
         "roman": "Ab",
@@ -966,7 +966,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "behāl",
-        "gloss": "wretched; distraught; in a desperate condition",
+        "gloss": "distraught; in a desperate state",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -984,7 +984,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "is; has [auxiliary]",
+        "gloss": "is; has",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1028,7 +1028,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bin dekhe jīv jāy re",
-    "english": "{0:without }{1:seeing }you, {2:my life }{3:ebbs away, }{4:beloved.}",
+    "english": "{0:without }{1:seeing you, }{2:his life }{3:is ebbing away, }{4:beloved.}",
     "words": [
       {
         "roman": "Bin",
@@ -1044,7 +1044,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīv",
-        "gloss": "life; vitality (here, the life that is departing)",
+        "gloss": "life",
         "concept_key": "jiva",
         "preserve_in_english": false
       },
@@ -1056,7 +1056,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O; [exclamatory particle]",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       }

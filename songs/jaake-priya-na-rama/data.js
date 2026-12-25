@@ -72,17 +72,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāke priya na Rāma Vaidehī",
-    "english": "{0:Whoever }{1:holds }{2:no love for }{3:Rāma }{4:and Vaidehī,}",
+    "english": "{0:Those who }{1,2:do not love }{3:Rāma }{4:and Vaidehī,}",
     "words": [
       {
         "roman": "Jāke",
-        "gloss": "to whom / in whose eyes",
+        "gloss": "to whom",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "priya",
-        "gloss": "dear / beloved",
+        "gloss": "dear",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -94,13 +94,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "delightful one; Sītā’s husband, Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Vaidehī",
-        "gloss": "princess of Videha; Sītā",
+        "gloss": "princess of Videha; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -143,35 +143,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "So chā̃ḍiye koṭi bairī sama",
-    "english": "{0:that person }{1:should be abandoned }{4:like }{2:ten million }{3:enemies,}",
+    "english": "{1:leave }{0:them }{4:as you would }{2:ten million }{3:enemies,}",
     "words": [
       {
         "roman": "So",
-        "gloss": "that person / them",
+        "gloss": "that one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chā̃ḍiye",
-        "gloss": "should be abandoned / cast away",
+        "gloss": "should be left",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koṭi",
-        "gloss": "crore / ten million",
+        "gloss": "ten million",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bairī",
-        "gloss": "enemies / adversaries",
+        "gloss": "enemies",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sama",
-        "gloss": "like / equal to",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -202,23 +202,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jadyapi parama sanehī",
-    "english": "{0:even though }{1:deeply }{2:loving toward you.}",
+    "english": "{0:however }{1:deeply }{2:they love you.}",
     "words": [
       {
         "roman": "Jadyapi",
-        "gloss": "even though / although",
+        "gloss": "although",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parama",
-        "gloss": "deeply; exceedingly",
+        "gloss": "deeply",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sanehī",
-        "gloss": "loving; affectionate toward you",
+        "gloss": "loving",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -255,29 +255,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tajyo pitā Prahlāda Bibhīṣana",
-    "english": "{2:Prahlada }{0:abandoned }{1:his father, }{3:and Vibhishana}",
+    "english": "{2:Prahlāda }{0:left }{1:his father, }{3:Vibhīṣaṇa}",
     "words": [
       {
         "roman": "Tajyo",
-        "gloss": "abandoned / renounced",
+        "gloss": "left",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pitā",
-        "gloss": "father (Hiranyakashipu)",
+        "gloss": "father; Hiraṇyakaśipu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Prahlāda",
-        "gloss": "devotee saved by Narasiṃha",
+        "gloss": "demon prince who loved Viṣṇu; Prahlāda",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bibhīṣana",
-        "gloss": "terrifying one; Rāvaṇa’s brother and Rāma’s ally; Vibhīṣaṇa",
+        "gloss": "fearsome one; Rāvaṇa’s brother, Rāma’s ally; Vibhīṣaṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -308,23 +308,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bandhu Bharata mahatārī",
-    "english": "{0:his brother, }{1:and Bharata }{2:his mother;}",
+    "english": "{0:his brother, }{1:Bharata }{2:his mother;}",
     "words": [
       {
         "roman": "Bandhu",
-        "gloss": "brother (Ravana)",
+        "gloss": "brother; Rāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bharata",
-        "gloss": "Rāma's brother and devoted ruler of Ayodhyā",
+        "gloss": "Rāma’s devoted younger brother; Bharata",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahatārī",
-        "gloss": "mother (Kaikeyi)",
+        "gloss": "mother; Kaikeyī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -367,35 +367,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bali guru tajyo kanta Brajabanitani",
-    "english": "{0:Bali }{2:abandoned }{1:his guru, }{4:and the women of Braj }{3:their husbands,}",
+    "english": "{0:Bali }{2:left }{1:his guru, }{4:the women of Braj }{3:their husbands,}",
     "words": [
       {
         "roman": "Bali",
-        "gloss": "King Bali",
+        "gloss": "generous demon king who gave Viṣṇu all he had; Bali",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guru",
-        "gloss": "preceptor / spiritual teacher (Shukracharya)",
+        "gloss": "teacher; Śukra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tajyo",
-        "gloss": "abandoned / set aside",
+        "gloss": "left",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kanta",
-        "gloss": "husbands / spouses",
+        "gloss": "husbands",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Brajabanitani",
-        "gloss": "by the women of Braj (the Gopis)",
+        "gloss": "women of Braj, who loved Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -432,29 +432,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhaye muda-maṅgalakārī",
-    "english": "{0:and they became }{3:bringers }{1:of joy }{2:and auspicious blessing.}",
+    "english": "{0:and it all }{3:brought }{1:gladness }{2:and blessing.}",
     "words": [
       {
         "roman": "Bhaye",
-        "gloss": "they became / turned out to be",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muda",
-        "gloss": "joy",
+        "gloss": "gladness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maṅgala",
-        "gloss": "auspicious welfare",
+        "gloss": "blessing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kārī",
-        "gloss": "bringers of; making",
+        "gloss": "bringing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -497,35 +497,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nāte neha Rāma ke maniyata",
-    "english": "{0:Kinship }{1:and love }{4:are honored }{3:in relation to }{2:Rama—}",
+    "english": "{0:Every tie }{1:and every love }{4:is honoured }{3:for the sake of }{2:Rāma,}",
     "words": [
       {
         "roman": "Nāte",
-        "gloss": "ties of kinship / relationships",
+        "gloss": "ties of family",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "neha",
-        "gloss": "affections / love",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāma",
-        "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+        "gloss": "delightful one; Sītā’s husband, Viṣṇu’s avatāra; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "through / of / on account of",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maniyata",
-        "gloss": "are recognized / regarded as valid",
+        "gloss": "is honoured",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -562,29 +562,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Suhṛda susevya jahā̃ laũ",
-    "english": "{2,3:Only to that extent }{0:are they true friends }{1:and worthy of service.}",
+    "english": "{2,3:for all }{0:our friends }{1:and all who deserve our service.}",
     "words": [
       {
         "roman": "Suhṛda",
-        "gloss": "good-hearted friend / well-wisher",
+        "gloss": "good-hearted friends",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "susevya",
-        "gloss": "worthy of dedicated service / truly venerable",
+        "gloss": "worthy of service",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jahā̃",
-        "gloss": "to what extent; as far as (with laũ)",
+        "gloss": "as many",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "laũ",
-        "gloss": "up to / to whatever extent",
+        "gloss": "as far as",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -627,17 +627,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Añjana kahā ā̃khi jehi phūṭai",
-    "english": "{1:What use is }{0:an eye-salve }{3:that }{4:destroys }{2:the eye?}",
+    "english": "{1:What good is }{0:the salve }{3:that }{4:puts out }{2:the eye?}",
     "words": [
       {
         "roman": "Añjana",
-        "gloss": "collyrium / kohl (eye-salve)",
+        "gloss": "eye-salve, kohl",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahā",
-        "gloss": "what use is / what good is",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -649,13 +649,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jehi",
-        "gloss": "by which / from which",
+        "gloss": "by which",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phūṭai",
-        "gloss": "bursts / is destroyed",
+        "gloss": "bursts, is blinded",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -692,29 +692,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bahutaka kahaũ kahā̃ laũ",
-    "english": "{2,3:How much longer }{1:need I speak }{0:of this?}",
+    "english": "{0:So much }{1:I could say; }{2:how }{3:far shall I go?}",
     "words": [
       {
         "roman": "Bahutaka",
-        "gloss": "much / at great length",
+        "gloss": "a great deal",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahaũ",
-        "gloss": "should I say / can I speak",
+        "gloss": "may I say",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahā̃",
-        "gloss": "where / how far",
+        "gloss": "where",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "laũ",
-        "gloss": "up to / to what limit",
+        "gloss": "up to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -763,41 +763,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tulasī so saba bhā̃ti parama hita",
-    "english": "{0:Tulsīdās says: }{1:that person }{2:is in every }{3:way }{4:our greatest }{5:well-wisher,}",
+    "english": "{0:Tulsī: }{1:that one }{2:in every }{3:way }{4:is our highest }{5:good,}",
     "words": [
       {
         "roman": "Tulasī",
-        "gloss": "Tulsidas",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "that person / he",
+        "gloss": "that one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saba",
-        "gloss": "all / every",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhā̃ti",
-        "gloss": "manner / respects / ways",
+        "gloss": "way",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parama",
-        "gloss": "supreme / highest",
+        "gloss": "highest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hita",
-        "gloss": "benefactor / well-wisher",
+        "gloss": "good, well-wisher",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -834,29 +834,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pūjya prāna te pyāro",
-    "english": "{0:venerable }{3:and dearer }{2:than }{1:life-breath itself,}",
+    "english": "{0:worthy of worship }{3:and dearer }{2:than }{1:life,}",
     "words": [
       {
         "roman": "Pūjya",
-        "gloss": "venerable / worthy of worship",
+        "gloss": "worthy of worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāna",
-        "gloss": "life-breath / life",
+        "gloss": "life-breath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "te",
-        "gloss": "than / more than",
+        "gloss": "than",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pyāro",
-        "gloss": "dear / beloved",
+        "gloss": "dear",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -893,29 +893,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāsõ hoya saneha Rāma-pada",
-    "english": "{0:through whom }{2:love }{3:for Rama's feet }{1:is born;}",
+    "english": "{0:from whom }{2:love }{3:for Rāma’s feet }{1:is born:}",
     "words": [
       {
         "roman": "Jāsõ",
-        "gloss": "through whom / from whom",
+        "gloss": "from whom",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hoya",
-        "gloss": "arises / develops / comes to be",
+        "gloss": "comes to be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saneha",
-        "gloss": "love / affection / devotion",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāma-pada",
-        "gloss": "the feet of Rama",
+        "gloss": "the feet of Rāma, Sītā’s husband",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -946,23 +946,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Eto mato hamāro",
-    "english": "{0:this alone }{2:is my }{1:settled conviction.}",
+    "english": "{0:this }{2:is all my }{1:creed.}",
     "words": [
       {
         "roman": "Eto",
-        "gloss": "this much / this (alone)",
+        "gloss": "this much",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mato",
-        "gloss": "settled conviction / doctrine / view",
+        "gloss": "belief, conviction",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hamāro",
-        "gloss": "my / our",
+        "gloss": "our, my",
         "concept_key": "",
         "preserve_in_english": false
       }

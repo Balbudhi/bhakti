@@ -83,41 +83,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaikārā merī śerõvālī maiyā jī kā",
-    "english": "{0:Raise a cry of victory}{5: for}{1: my}{4: revered}{3: Mother}{2:, the lion-rider!}",
+    "english": "{0:A cry of victory }{5:for }{1:my }{4:dear }{3:Mother }{2:who rides the lion!}",
     "words": [
       {
         "roman": "Jaikārā",
-        "gloss": "a cry of victory or acclaim",
+        "gloss": "cry of victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "merī",
-        "gloss": "my (feminine)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śerõvālī",
-        "gloss": "lion-rider; Mother Goddess",
+        "gloss": "she of the lion; the Mother; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother (affectionate form of address)",
+        "gloss": "mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "revered; respectful honorific",
+        "gloss": "respectful, loving ending",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine singular agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1637,7 +1637,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhagat surath samādhi ko diyā var bhukti mukti kā",
-    "english": "{3:To}{0: the devotees}{1: Surath}{2: and Samādhi}{4: she granted}{5: the boon}{8: of}{6: worldly enjoyment}{7: and liberation.}",
+    "english": "{3:To }{0:her devotees }{1:Surath }{2:and Samādhi }{4:she gave }{5:a boon: }{8:the gift of }{6:this world’s joys }{7:and of liberation.}",
     "words": [
       {
         "roman": "Bhagat",
@@ -1647,37 +1647,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "surath",
-        "gloss": "the king named in the Devīmāhātmya, Surath (Suratha)",
+        "gloss": "king who won back his realm by worshipping the Goddess; Surath",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samādhi",
-        "gloss": "the merchant named alongside King Suratha, Samādhi; his name also means meditative absorption",
+        "gloss": "merchant who asked the Goddess for freedom; Samādhi",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to; marks the recipients",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diyā",
-        "gloss": "gave; granted",
+        "gloss": "gave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "var",
-        "gloss": "boon; blessing",
+        "gloss": "boon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhukti",
-        "gloss": "worldly enjoyment",
+        "gloss": "enjoyment of the world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1689,7 +1689,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine singular agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }

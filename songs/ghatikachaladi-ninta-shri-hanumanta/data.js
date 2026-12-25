@@ -66,7 +66,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghaṭikācaladi niṃta śrīhanumaṃta śrīhanumaṃta",
-    "english": "{2:Śrī Hanumanta}, {3:Śrī Hanumanta}, {1:standing} {0:on Ghaṭikācala}.",
+    "english": "{0:On Ghaṭikācala}{1: stands}{2: Śrī Hanumanta,}{3: Śrī Hanumanta.}",
     "words": [
       {
         "roman": "ghaṭikācaladi",
@@ -74,7 +74,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "niṃta",
-        "gloss": "standing; having taken one’s stand"
+        "gloss": "standing"
       },
       {
         "roman": "śrīhanumaṃta",
@@ -118,7 +118,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghaṭikācaladi niṃta paṭu hanumaṃtanu",
-    "english": "{2:The mighty} {3:Hanumanta}, {1:standing} {0:on Ghaṭikācala},",
+    "english": "{0:On Ghaṭikācala}{1: stands}{2: the mighty}{3: Hanumanta,}",
     "words": [
       {
         "roman": "ghaṭikācaladi",
@@ -126,11 +126,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "niṃta",
-        "gloss": "standing; stationed"
+        "gloss": "standing"
       },
       {
         "roman": "paṭu",
-        "gloss": "mighty; able"
+        "gloss": "mighty"
       },
       {
         "roman": "hanumaṃtanu",
@@ -164,19 +164,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paṭaneya māḍalutkaṭadi porevenendu",
-    "english": "{2:says, “I shall protect you} {1:resolutely} {0,1:when you recite.”}",
+    "english": "{2:saying, “I will protect you}{1: with all my might}{0: when you chant.”}",
     "words": [
       {
         "roman": "paṭaneya",
-        "gloss": "recitation; chanting the praise or name"
+        "gloss": "chanting"
       },
       {
         "roman": "māḍalutkaṭadi",
-        "gloss": "when one performs it, resolutely; māḍalu plus utkaṭadi"
+        "gloss": "when one does it; with full force"
       },
       {
         "roman": "porevenendu",
-        "gloss": "saying I shall protect; porevenu plus endu"
+        "gloss": "saying “I will protect”"
       }
     ],
     "nameTable": false,
@@ -224,7 +224,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghaṭikācaladi niṃta śrīhanumaṃta śrīhanumaṃta ā śrīhanumaṃta",
-    "english": "{2:Śrī Hanumanta}, {3:Śrī Hanumanta}, {4:ah}, {5:Śrī Hanumanta}, {1:standing} {0:on Ghaṭikācala}.",
+    "english": "{0:On Ghaṭikācala}{1: stands}{2: Śrī Hanumanta,}{3: Śrī Hanumanta,}{4: ah,}{5: Śrī Hanumanta.}",
     "words": [
       {
         "roman": "ghaṭikācaladi",
@@ -232,7 +232,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "niṃta",
-        "gloss": "standing; stationed"
+        "gloss": "standing"
       },
       {
         "roman": "śrīhanumaṃta",
@@ -244,7 +244,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ā",
-        "gloss": "ah; extended vocal address"
+        "gloss": "ah"
       },
       {
         "roman": "śrīhanumaṃta",
@@ -284,7 +284,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hanumaṃta hanumaṃta ghaṭikācaladi niṃta",
-    "english": "{0:Hanumanta}, {1:Hanumanta}, {3:standing} {2:on Ghaṭikācala}.",
+    "english": "{0:Hanumanta,}{1: Hanumanta,}{3: standing}{2: on Ghaṭikācala.}",
     "words": [
       {
         "roman": "hanumaṃta",
@@ -300,7 +300,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "niṃta",
-        "gloss": "standing; stationed"
+        "gloss": "standing"
       }
     ],
     "nameTable": false,
@@ -360,7 +360,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caturayugadi tānu ati balavaṃtanu caturmukhanayyana",
-    "english": "{2:He is} {3:exceedingly} {4:mighty} {1:in the }{0:four }{1:ages}. {5:Four-}{6:faced Brahmā’s }{7:father—}",
+    "english": "{1:Through all}{0: four}{1: ages}{2: he is}{3: mightily}{4: strong.}{5: Four-}{6:faced Brahmā’s}{7: father,}",
     "words": [
       {
         "roman": "catura",
@@ -368,7 +368,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yugadi",
-        "gloss": "in the ages of the world: locative"
+        "gloss": "through the ages of the world"
       },
       {
         "roman": "tānu",
@@ -376,11 +376,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ati",
-        "gloss": "exceedingly"
+        "gloss": "very"
       },
       {
         "roman": "balavaṃtanu",
-        "gloss": "mighty; strong"
+        "gloss": "mighty"
       },
       {
         "roman": "catur",
@@ -388,11 +388,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "mukhan",
-        "gloss": "faced; with catur, Brahmā"
+        "gloss": "whose faces are"
       },
       {
         "roman": "ayyana",
-        "gloss": "of the father; here Viṣṇu"
+        "gloss": "father; Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -428,23 +428,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "catura mūrutigaḷa caturatanadi bhajisi",
-    "english": "{3:he worships }{0:his four }{1:forms }{2:wisely},",
+    "english": "{0:in his four}{1: forms,}{3: he worships}{2: with wisdom,}",
     "words": [
       {
         "roman": "catura",
-        "gloss": "four; the forms belong to Brahmā’s father in the preceding line"
+        "gloss": "four"
       },
       {
         "roman": "mūrutigaḷa",
-        "gloss": "forms; manifestations, object of worship"
+        "gloss": "forms"
       },
       {
         "roman": "caturatanadi",
-        "gloss": "with understanding; wisely"
+        "gloss": "wisely"
       },
       {
         "roman": "bhajisi",
-        "gloss": "having worshipped; worshipping"
+        "gloss": "worshipping"
       }
     ],
     "nameTable": false,
@@ -492,7 +492,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caturmukhanāgi caturvidha phala koḍuta",
-    "english": "{2:becoming }{0:four-}{1:faced Brahmā}, {5:granting} {3:the fourfold} {4:fruit}.",
+    "english": "{2:becoming}{0: the four-}{1:faced Brahmā}{5: and granting}{3: the four}{4: rewards.}",
     "words": [
       {
         "roman": "catur",
@@ -500,7 +500,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mukhan",
-        "gloss": "faced; with catur, Brahmā"
+        "gloss": "faced; four-faced Brahmā"
       },
       {
         "roman": "āgi",
@@ -508,7 +508,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "caturvidha",
-        "gloss": "fourfold; of four kinds"
+        "gloss": "of four kinds: right conduct, wealth, love and liberation"
       },
       {
         "roman": "phala",
@@ -516,7 +516,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "koḍuta",
-        "gloss": "giving; granting"
+        "gloss": "granting"
       }
     ],
     "nameTable": false,
@@ -564,23 +564,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarasija bhavagōskara kalmaṣadūra vara cakratīrtha sara",
-    "english": "{0,1:For the sake of lotus-born Brahmā}, {2:free from stain}, {3:the blessed} {4:Cakratīrtha} {5:pool}—",
+    "english": "{0:For the lotus-}{1:born Brahmā’s sake,}{2: the stainless,}{3: blessed}{4: Cakratīrtha}{5: pool—}",
     "words": [
       {
         "roman": "sarasija",
-        "gloss": "lotus; qualifying the one born from it"
+        "gloss": "lotus"
       },
       {
         "roman": "bhavagōskara",
-        "gloss": "for the sake of the one born; together lotus-born Brahmā"
+        "gloss": "for the sake of the one born from it; Brahmā"
       },
       {
         "roman": "kalmaṣadūra",
-        "gloss": "far from stain; free from impurity"
+        "gloss": "far from stain"
       },
       {
         "roman": "vara",
-        "gloss": "excellent; blessed"
+        "gloss": "blessed"
       },
       {
         "roman": "cakratīrtha",
@@ -588,7 +588,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sara",
-        "gloss": "lake; pool"
+        "gloss": "pool"
       }
     ],
     "nameTable": false,
@@ -630,19 +630,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "merevācaladi nitya naraharigedurāgi",
-    "english": "{1:on the hill }{0:where it shines}, {2:always} {4:facing }{3:Narahari},",
+    "english": "{1:on the hill}{0: where it shines,}{2: forever}{4: facing}{3: Narahari,}",
     "words": [
       {
         "roman": "merev",
-        "gloss": "where it shines; mereva, the preceding pool is its subject"
+        "gloss": "where it shines"
       },
       {
         "roman": "ācaladi",
-        "gloss": "on the hill; acala, locative"
+        "gloss": "on the hill"
       },
       {
         "roman": "nitya",
-        "gloss": "always; continually"
+        "gloss": "always"
       },
       {
         "roman": "naraharig",
@@ -650,7 +650,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "edurāgi",
-        "gloss": "facing, being opposite"
+        "gloss": "facing"
       }
     ],
     "nameTable": false,
@@ -686,23 +686,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sthira yōgāsanadi varava koḍuveneṃdu",
-    "english": "{0:steadfast} {1:in a seat of meditation}, {3:saying, “I shall grant} {2:a boon.”}",
+    "english": "{0:steady}{1: in his yoga seat,}{3: he says, “I will grant}{2: your wish.”}",
     "words": [
       {
         "roman": "sthira",
-        "gloss": "steady; firm"
+        "gloss": "steady"
       },
       {
         "roman": "yōgāsanadi",
-        "gloss": "in a seated posture of meditation"
+        "gloss": "in a yoga seat"
       },
       {
         "roman": "varava",
-        "gloss": "a boon; a blessing, object"
+        "gloss": "a wish granted"
       },
       {
         "roman": "koḍuveneṃdu",
-        "gloss": "saying I shall give"
+        "gloss": "saying “I will give”"
       }
     ],
     "nameTable": false,
@@ -756,7 +756,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaṃkha cakrava dharisi bhaktara manada paṃkava pariharisi",
-    "english": "{2:Bearing} {0:the conch} {1:and discus}, {6:clearing} {5:the mud} {4:from the minds} {3:of devotees},",
+    "english": "{2:Holding}{0: conch}{1: and discus,}{6: clearing}{5: the mud}{4: from the minds}{3: of devotees,}",
     "words": [
       {
         "roman": "śaṃkha",
@@ -764,11 +764,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "cakrava",
-        "gloss": "discus, object of bearing"
+        "gloss": "discus"
       },
       {
         "roman": "dharisi",
-        "gloss": "bearing; holding"
+        "gloss": "holding"
       },
       {
         "roman": "bhaktara",
@@ -776,15 +776,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "manada",
-        "gloss": "of the mind; in their hearts"
+        "gloss": "of the mind"
       },
       {
         "roman": "paṃkava",
-        "gloss": "mud; defilement, object"
+        "gloss": "mud"
       },
       {
         "roman": "pariharisi",
-        "gloss": "removing; clearing away"
+        "gloss": "clearing away"
       }
     ],
     "nameTable": false,
@@ -826,11 +826,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paṃkajanābha śrīpuraṃdaraviṭhalana",
-    "english": "{0:lotus-}{1:naveled} {2:Śrī }{3:Purandara }{4:Viṭṭhala’s}",
+    "english": "{0:the lotus-}{1:navelled}{2: Śrī}{3: Purandara}{4: Viṭṭhala’s}",
     "words": [
       {
         "roman": "paṃkaja",
-        "gloss": "lotus; mud-born"
+        "gloss": "lotus, born of mud"
       },
       {
         "roman": "nābha",
@@ -842,7 +842,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "puraṃdara",
-        "gloss": "destroyer of strongholds; Purandara Viṭṭhala"
+        "gloss": "breaker of strongholds; Purandara Viṭṭhala, the poet’s own name for the Lord"
       },
       {
         "roman": "viṭhalana",
@@ -882,23 +882,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "biṃkada sēvaka saṃkaṭa kaḷeyuta",
-    "english": "{0:proud} {1:servant}, {3:dispelling} {2:distress}.",
+    "english": "{0:proud}{1: servant,}{3: taking away}{2: our troubles.}",
     "words": [
       {
         "roman": "biṃkada",
-        "gloss": "proud; taking joyful pride"
+        "gloss": "proud"
       },
       {
         "roman": "sēvaka",
-        "gloss": "servant; attendant"
+        "gloss": "servant"
       },
       {
         "roman": "saṃkaṭa",
-        "gloss": "distress; affliction"
+        "gloss": "trouble"
       },
       {
         "roman": "kaḷeyuta",
-        "gloss": "removing; dispelling"
+        "gloss": "removing"
       }
     ],
     "nameTable": false,
@@ -922,7 +922,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghaṭikācaladi niṃta",
-    "english": "{1:Standing} {0:on Ghaṭikācala}.",
+    "english": "{1:Standing}{0: on Ghaṭikācala.}",
     "words": [
       {
         "roman": "ghaṭikācaladi",
@@ -930,7 +930,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "niṃta",
-        "gloss": "standing; stationed"
+        "gloss": "standing"
       }
     ],
     "nameTable": false,
@@ -1064,18 +1064,18 @@ window.SONG_SEQUENCE = [
 window.SONG_TIMINGS = [
   {
     "start": 25.8,
-    "end": 48.0
+    "end": 48
   },
   {
-    "start": 48.0,
+    "start": 48,
     "end": 55.3
   },
   {
     "start": 55.3,
-    "end": 63.0
+    "end": 63
   },
   {
-    "start": 63.0,
+    "start": 63,
     "end": 77.3
   },
   {
@@ -1112,10 +1112,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 232.7,
-    "end": 240.0
+    "end": 240
   },
   {
-    "start": 240.0,
+    "start": 240,
     "end": 254.8
   },
   {
@@ -1124,10 +1124,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 287.5,
-    "end": 310.0
+    "end": 310
   },
   {
-    "start": 310.0,
+    "start": 310,
     "end": 317.5
   },
   {
@@ -1136,10 +1136,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 325.1,
-    "end": 336.0
+    "end": 336
   },
   {
-    "start": 336.0,
+    "start": 336,
     "end": 343.3
   },
   {

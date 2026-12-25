@@ -67,7 +67,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he dukh bhañjan māruti nandan",
-    "english": "{0:O }{1,2:dispeller of sorrow}, {3,4:son of the wind},",
+    "english": "{0:O }{2:breaker }{1:of sorrow, }{4:son }{3:of the Wind,}",
     "words": [
       {
         "roman": "he",
@@ -77,25 +77,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "dukh",
-        "gloss": "sorrow; suffering",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhañjan",
-        "gloss": "dispeller; shatterer",
+        "gloss": "breaker",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māruti",
-        "gloss": "of the wind (Marut)",
+        "gloss": "of the Wind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nandan",
-        "gloss": "son; delight",
+        "gloss": "son",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -132,17 +132,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sun lo merī pukār",
-    "english": "{0,1:hear }{2:my }{3:cry,}",
+    "english": "{0,1:hear }{2:my }{3:cry;}",
     "words": [
       {
         "roman": "sun",
-        "gloss": "hear",
+        "gloss": "hearing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lo",
-        "gloss": "take (compound auxiliary marker of completed reception)",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -154,7 +154,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pukār",
-        "gloss": "cry; plea; call",
+        "gloss": "cry",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -191,7 +191,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pavan sut vinatī bārambār",
-    "english": "{0,1:O son of the Wind}, {2:I plead with you }{3:again and again.}",
+    "english": "{1:son }{0:of the Wind, }{3:again and again }{2:I plead with you.}",
     "words": [
       {
         "roman": "pavan",
@@ -207,13 +207,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vinatī",
-        "gloss": "humble entreaty; supplication",
+        "gloss": "plea",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bārambār",
-        "gloss": "again and again; repeatedly",
+        "gloss": "again and again",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -262,7 +262,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aṣṭa siddhi nav nidhi ke dātā",
-    "english": "{5:Bestower }{4:of the }{0:eight }{1:spiritual perfections }and {2:nine }{3:treasures,}",
+    "english": "{5:Giver }{4:of }{0:the eight }{1:powers }{2:and nine }{3:treasures,}",
     "words": [
       {
         "roman": "aṣṭa",
@@ -272,7 +272,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siddhi",
-        "gloss": "spiritual perfections; yogic powers",
+        "gloss": "yogic powers",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -296,7 +296,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dātā",
-        "gloss": "giver; bestower",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -339,11 +339,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dukhiyoṃ ke tum bhāgya vidhātā",
-    "english": "{2:you }{4:shape }{3:the destiny }{0,1:of the afflicted.}",
+    "english": "{2:you }{4:write }{3:the fate }{0,1:of those who suffer.}",
     "words": [
       {
         "roman": "dukhiyoṃ",
-        "gloss": "of the suffering ones; of the afflicted",
+        "gloss": "those who suffer",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -361,13 +361,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāgya",
-        "gloss": "destiny; fortune",
+        "gloss": "fate",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vidhātā",
-        "gloss": "author; ordainer; creator",
+        "gloss": "one who writes destiny",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -404,11 +404,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "siyārām ke kāj saṃvāre",
-    "english": "{3:You accomplished }{2:the tasks }{1:of }{0:Sita and Rama;}",
+    "english": "{3:You set right }{2:the work }{1:of }{0:Sītā and Rāma;}",
     "words": [
       {
         "roman": "siyārām",
-        "gloss": "furrow-born one and delightful one; Divine Couple; Sītā and Rāma",
+        "gloss": "Sītā and Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -420,13 +420,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāj",
-        "gloss": "tasks; affairs; missions",
+        "gloss": "tasks",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṃvāre",
-        "gloss": "accomplished; arranged; mended",
+        "gloss": "set right",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -457,23 +457,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "merā kar uddhār",
-    "english": "{1:deliver }{0:me}{2:.}",
+    "english": "{1,2:rescue }{0:me.}",
     "words": [
       {
         "roman": "merā",
-        "gloss": "my / of me",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "do; make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uddhār",
-        "gloss": "deliverance; redemption; liberation",
+        "gloss": "rescue",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -516,17 +516,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aparam pār hai śakti tumhārī",
-    "english": "{0,1:Boundless }{2:is }{4:your }{3:power,}",
+    "english": "{0:Without end, }{1:without shore }{2:is }{4:your }{3:power;}",
     "words": [
       {
         "roman": "aparam",
-        "gloss": "boundless; shoreless",
+        "gloss": "without end",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pār",
-        "gloss": "shore; limit; beyond",
+        "gloss": "far shore",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -538,7 +538,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śakti",
-        "gloss": "power; potency",
+        "gloss": "power",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -587,7 +587,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum par rījhe avadh bihārī",
-    "english": "{3,4:the dweller of Ayodhya }{2:was delighted }{1:with }{0:you.}",
+    "english": "{4:he who plays }{3:in Ayodhyā }{2:lost his heart }{1:to }{0:you.}",
     "words": [
       {
         "roman": "tum",
@@ -597,25 +597,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "par",
-        "gloss": "upon; with",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rījhe",
-        "gloss": "was pleased; became delighted",
+        "gloss": "was charmed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avadh",
-        "gloss": "Rāma’s royal city; Ayodhyā",
+        "gloss": "Ayodhyā, Rāma’s city",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bihārī",
-        "gloss": "dweller; one who sports",
+        "gloss": "he who plays",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -658,29 +658,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhakti bhāv se dhyāū̃ tohe",
-    "english": "{0,1,2:With devotion }{3:I meditate upon }{4:you;}",
+    "english": "{2:With }{0:devotion }{1:in my heart }{3:I meditate on }{4:you;}",
     "words": [
       {
         "roman": "bhakti",
-        "gloss": "devotion; loving worship",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāv",
-        "gloss": "feeling; devotional sentiment",
+        "gloss": "feeling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "with; in",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyāū̃",
-        "gloss": "I meditate upon; I contemplate",
+        "gloss": "I meditate on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -723,29 +723,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kar dukhoṃ se pār",
-    "english": "{0:ferry me }{3:across }{1,2:sorrows.}",
+    "english": "{0:carry me }{2,3:past }{1:my sorrows.}",
     "words": [
       {
         "roman": "kar",
-        "gloss": "make; ferry; carry",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukhoṃ",
-        "gloss": "sorrows; distresses",
+        "gloss": "sorrows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "from; beyond",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pār",
-        "gloss": "across; to the other side",
+        "gloss": "far shore",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -782,23 +782,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "japū̃ nirantar nām tihārā",
-    "english": "{0:I chant }{3:your }{2:name }{1:continuously,}",
+    "english": "{0:I repeat }{3:your }{2:name }{1:without a break;}",
     "words": [
       {
         "roman": "japū̃",
-        "gloss": "I chant; I repeat",
+        "gloss": "I repeat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirantar",
-        "gloss": "incessantly; continuously; without pause",
+        "gloss": "without a break",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nām",
-        "gloss": "sacred invocation; devotional recitation",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -847,7 +847,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ab nahī̃ choṛū̃ terā dvārā",
-    "english": "{0:now }{1,2:I shall not leave }{3:your }{4:threshold.}",
+    "english": "{0:now }{1,2:I will not leave }{3:your }{4:door.}",
     "words": [
       {
         "roman": "ab",
@@ -863,7 +863,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "choṛū̃",
-        "gloss": "I shall leave; I abandon",
+        "gloss": "I leave",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -875,7 +875,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dvārā",
-        "gloss": "door; threshold; doorstep",
+        "gloss": "door",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -924,11 +924,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rām bhakt mohe śaraṇ meṃ lījai",
-    "english": "{0,1:O devotee of Rama}, {5:take }{2:me }{4:into }{3:your refuge,}",
+    "english": "{1:Devotee }{0:of Rāma, }{5:take }{2:me }{4:into }{3:your shelter,}",
     "words": [
       {
         "roman": "rām",
-        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "he who delights; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -946,19 +946,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇ",
-        "gloss": "refuge; shelter",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṃ",
-        "gloss": "in; into",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lījai",
-        "gloss": "please take; accept",
+        "gloss": "please take",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -995,11 +995,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhav sāgar se tār",
-    "english": "{2,3:ferry me across }{1:the ocean }{0:of worldly existence.}",
+    "english": "{3:carry me over }{1,2:the ocean }{0:of this world.}",
     "words": [
       {
         "roman": "bhav",
-        "gloss": "worldly existence; becoming",
+        "gloss": "this world of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1011,13 +1011,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "from; across",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tār",
-        "gloss": "ferry across; deliver; liberate",
+        "gloss": "carry over",
         "concept_key": "",
         "preserve_in_english": false
       }

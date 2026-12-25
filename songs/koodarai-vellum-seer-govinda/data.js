@@ -75,11 +75,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kūḍārai vellum sīr gōvindā",
-    "english": "{3:O }{2:glorious }{3:Govinda, }{1:you who conquer }{0:those who do not submit!}",
+    "english": "{2:Glorious}{3: Govinda,}{1: you who conquer}{0: those who will not join you!}",
     "words": [
       {
         "roman": "Kūḍārai",
-        "gloss": "those who do not submit [enemies / dissenting ones]",
+        "gloss": "those who will not join you; foes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -141,11 +141,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kūḍārai vellum sīr gōvindā undaṉṉai",
-    "english": "{3:O }{2:glorious }{3:Govinda, }{1:you who conquer }{0:those who do not submit—}{4:it is of you}",
+    "english": "{2:Glorious}{3: Govinda,}{1: you who conquer}{0: those who will not join you,}{4: it is you}",
     "words": [
       {
         "roman": "Kūḍārai",
-        "gloss": "those who do not submit [enemies / dissenting ones]",
+        "gloss": "those who will not join you; foes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -169,7 +169,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "undaṉṉai",
-        "gloss": "you yourself, the object of the following singing",
+        "gloss": "you yourself",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -201,11 +201,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāḍip paṟai koṇḍu",
-    "english": "{0:we sing} {2:and receive} {1:the drum,}",
+    "english": "{0:we sing,}{2: and we take}{1: the drum…}",
     "words": [
       {
         "roman": "Pāḍip",
-        "gloss": "singing; the women sing of Govinda",
+        "gloss": "singing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -217,7 +217,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "koṇḍu",
-        "gloss": "receiving; taking",
+        "gloss": "taking",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -267,11 +267,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāḍip paṟai koṇḍu yām peṟum sammāṉam",
-    "english": "{0:we sing} {2:and receive} {1:the drum;} {5:the honors} {3:we} {4:receive are:}",
+    "english": "{0:we sing,}{2: and we take}{1: the drum;}{5: and the gifts of honour}{3: we}{4: win,}",
     "words": [
       {
         "roman": "Pāḍip",
-        "gloss": "singing; the women sing of Govinda",
+        "gloss": "singing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -283,7 +283,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "koṇḍu",
-        "gloss": "receiving; taking",
+        "gloss": "taking",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -295,13 +295,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "peṟum",
-        "gloss": "that [we] receive",
+        "gloss": "that we win",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sammāṉam",
-        "gloss": "honors [marks of distinction / gifts of honor]",
+        "gloss": "gifts of honour",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -327,17 +327,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nāḍu pugaḻum",
-    "english": "{1:praised }{0:by the whole land,}",
+    "english": "{0:the whole land}{1: praising…}",
     "words": [
       {
         "roman": "Nāḍu",
-        "gloss": "the land [the entire country / realm]",
+        "gloss": "the whole land",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pugaḻum",
-        "gloss": "praising [extolling]",
+        "gloss": "praising",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -375,29 +375,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nāḍu pugaḻum parisiṉāl naṉṟāga",
-    "english": "{2:in a manner} {1:praised} {0:by the whole land,} {3:splendidly,}",
+    "english": "{2:in a way}{0: the whole land}{1: will praise,}{3: and splendidly, are these:}",
     "words": [
       {
         "roman": "Nāḍu",
-        "gloss": "the land [the entire country / realm]",
+        "gloss": "the whole land",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pugaḻum",
-        "gloss": "praising [extolling]",
+        "gloss": "praising",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parisiṉāl",
-        "gloss": "in a manner or way; here, one praised by the land",
+        "gloss": "in such a way",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "naṉṟāga",
-        "gloss": "finely [splendidly / excellently]",
+        "gloss": "splendidly",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -447,23 +447,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sūḍagamē tōḷ vaḷaiyē tōḍē sevippūvē",
-    "english": "{0:bracelets, }{1,2:armlets, }{3:ear-studs, }{4:flower-shaped earrings,}",
+    "english": "{0:bracelets,}{1: bands}{2: for our arms,}{3: ear-studs,}{4: flowers for our ears,}",
     "words": [
       {
         "roman": "Sūḍagamē",
-        "gloss": "bracelets [wristlets]",
+        "gloss": "bracelets",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tōḷ",
-        "gloss": "upper arm [shoulder]",
+        "gloss": "upper arm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vaḷaiyē",
-        "gloss": "armlets [arm-bangles]",
+        "gloss": "arm-bands",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -519,7 +519,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāḍagamē eṉṟanaiya palkalaṉum yām aṇivōm",
-    "english": "{0:anklets—}{1:all such }{2:varied ornaments }{3:we }{4:will wear;}",
+    "english": "{0:anklets,}{1: and all such}{2: jewels, so many;}{3: we}{4: will wear them.}",
     "words": [
       {
         "roman": "Pāḍagamē",
@@ -529,13 +529,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "eṉṟanaiya",
-        "gloss": "such as these [and all similar]",
+        "gloss": "such as these",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "palkalaṉum",
-        "gloss": "many ornaments [all varied jewels]",
+        "gloss": "many jewels",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -547,7 +547,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aṇivōm",
-        "gloss": "we will wear [we will adorn ourselves with]",
+        "gloss": "we will wear",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -597,17 +597,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āḍai uḍuppōm adhaṉ piṉṉē pāṟcōṟu",
-    "english": "{1:We will wear }{0:garments;} {3:after }{2:that,} {4:over rice cooked in milk,}",
+    "english": "{1:We will put on}{0: our clothes;}{3: and after}{2: that}{4: comes rice in milk,}",
     "words": [
       {
         "roman": "Āḍai",
-        "gloss": "garments [robes]",
+        "gloss": "clothes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uḍuppōm",
-        "gloss": "we will wear [we will clothe ourselves in]",
+        "gloss": "we will put on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -619,7 +619,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "piṉṉē",
-        "gloss": "after [thereafter]",
+        "gloss": "after",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -675,41 +675,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mūḍa ney peydhu muḻaṅgai vaḻi vāra",
-    "english": "{2:pouring }{1:ghee }{0:to cover it, }{5:so that it flows }{4:down along }{3:our elbows,}",
+    "english": "{1:ghee}{2: poured}{0: to cover it,}{5: running}{4: down}{3: our elbows,}",
     "words": [
       {
         "roman": "Mūḍa",
-        "gloss": "so as to cover [submerging / overflowing]",
+        "gloss": "so as to cover it",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ney",
-        "gloss": "ghee [clarified butter]",
+        "gloss": "ghee, clarified butter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "peydhu",
-        "gloss": "having poured",
+        "gloss": "poured",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muḻaṅgai",
-        "gloss": "elbow; here, the eaters’ elbows",
+        "gloss": "elbow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vaḻi",
-        "gloss": "along [down the path of]",
+        "gloss": "down along",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāra",
-        "gloss": "to stream down [to trickle / flow]",
+        "gloss": "to run down",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -747,29 +747,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kūḍi irundhu kuḷirndhēlōr embāvāy",
-    "english": "{0:together} {1:we will sit,} {2:cool and refreshed—heed this,} {3:O our maiden.}",
+    "english": "{0:and all together}{1: we will sit,}{2: cool and content. Hear this,}{3: O maiden of ours!}",
     "words": [
       {
         "roman": "Kūḍi",
-        "gloss": "uniting [coming together]",
+        "gloss": "coming together",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "irundhu",
-        "gloss": "remaining [sitting together]",
+        "gloss": "sitting together",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuḷirndhēlōr",
-        "gloss": "being cooled and refreshed; ēlōr is the refrain exhortation, rendered “heed this”",
+        "gloss": "cool and content; and “hear this”, the call of the refrain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "embāvāy",
-        "gloss": "O our maiden [O young girl / our lady]",
+        "gloss": "O maiden of ours",
         "concept_key": "",
         "preserve_in_english": false
       }

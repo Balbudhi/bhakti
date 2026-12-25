@@ -76,47 +76,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāma rāma rāma bhajo rāma bhajo bhāī",
-    "english": "{3:Chant }{0,1,2:Rama, Rama, Rama, }{5:chant }{4:Rama, }{6:O brother!}",
+    "english": "{3:Call on }{0:Rāma, }{1:Rāma, }{2:Rāma, }{5:call on }{4:Rāma, }{6:brother!}",
     "words": [
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "the delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "the delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "the delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhajo",
-        "gloss": "chant; worship; praise (imperative)",
+        "gloss": "worship, call on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "the delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhajo",
-        "gloss": "chant; worship (imperative)",
+        "gloss": "worship, call on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāī",
-        "gloss": "O brother (vocative)",
+        "gloss": "brother",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -165,41 +165,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāma bhajana hīna janama sadā dukhadāyī",
-    "english": "{3:A life }{2:devoid of }{1:devotion to }{0:Rama }{4:is always }{5:sorrow-bringing}",
+    "english": "{3:A life }{2:without }{1:the worship }{0:of Rāma }{4:always }{5:brings sorrow.}",
     "words": [
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "the delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhajana",
-        "gloss": "worship; chanting; devotional singing",
+        "gloss": "worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hīna",
-        "gloss": "bereft of; devoid of; lacking",
+        "gloss": "without",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janama",
-        "gloss": "birth; human life",
+        "gloss": "life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadā",
-        "gloss": "always; perpetually",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dukhadāyī",
-        "gloss": "sorrow-bringing; painful; misery-causing",
+        "gloss": "bringing sorrow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -260,17 +260,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ati durlabha manuja deha sahaja hī meṁ pāī",
-    "english": "{7:You attained }{0:this exceedingly }{1:rare }{2:human }{3:body }{4,5,6:with utter ease}",
+    "english": "{0:So }{1:hard to win, }{2:this human }{3:body, }{7:and you were given it }{6:with }{5:such }{4:ease!}",
     "words": [
       {
         "roman": "ati",
-        "gloss": "exceedingly; extremely",
+        "gloss": "exceedingly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "durlabha",
-        "gloss": "rare; difficult to attain",
+        "gloss": "hard to obtain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -282,31 +282,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "deha",
-        "gloss": "body; embodiment",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahaja",
-        "gloss": "effortlessly; naturally; easily",
+        "gloss": "easily",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "indeed; just (emphatic particle)",
+        "gloss": "just",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in; with (postposition)",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāī",
-        "gloss": "obtained; attained; received",
+        "gloss": "obtained",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -361,47 +361,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mūrakha raco rāma bhūla viṣayana mana lāī",
-    "english": "{0:O fool, }{3:forgetting }{2:Rama, }{1:you remain absorbed }{4:in sense-objects, }{5,6:your mind fixed there}",
+    "english": "{0:Fool, }{3:you forgot }{2:Rāma }{1:and lost yourself }{4:in pleasures, }{6:fixing }{5:your mind there.}",
     "words": [
       {
         "roman": "mūrakha",
-        "gloss": "fool; foolish person (vocative/attributive)",
+        "gloss": "fool",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raco",
-        "gloss": "remains absorbed; steeped; engrossed",
+        "gloss": "steeped, absorbed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "the delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūla",
-        "gloss": "forgetting; having forgotten",
+        "gloss": "having forgotten",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viṣayana",
-        "gloss": "in sense-objects; in worldly pursuits",
+        "gloss": "in the pleasures of the senses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind; attention; heart",
+        "gloss": "mind, heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lāī",
-        "gloss": "applying; attaching; fixing",
+        "gloss": "fixing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -450,7 +450,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bālakapana duḥkha aneka bhogata hī bitāī",
-    "english": "{5:You spent }{0:childhood }{4:constantly }{3:enduring }{2:manifold }{1:sorrows}",
+    "english": "{0:Childhood }{5:you spent }{4:only }{3:suffering }{2:so many }{1:sorrows,}",
     "words": [
       {
         "roman": "bālakapana",
@@ -460,31 +460,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "duḥkha",
-        "gloss": "pain; distress; misery",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aneka",
-        "gloss": "many; manifold; various",
+        "gloss": "many",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhogata",
-        "gloss": "enduring; undergoing; suffering",
+        "gloss": "enduring",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "while; constantly (emphatic/continuous)",
+        "gloss": "just",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bitāī",
-        "gloss": "spent; passed; wasted",
+        "gloss": "spent",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -503,7 +503,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bālakapana",
-    "english": "{0:Childhood}",
+    "english": "{0:childhood…}",
     "words": [
       {
         "roman": "bālakapana",
@@ -562,47 +562,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "strī suta dhana kī apāra cintā taruṇāī",
-    "english": "{6:In youth, }{4:boundless }{5:anxiety }{3:for }{0:wife, }{1:son, }{2:and wealth}",
+    "english": "{6:youth }{5:in worry }{4:without a shore }{3:over }{0:wife, }{1:son }{2:and money.}",
     "words": [
       {
         "roman": "strī",
-        "gloss": "wife; woman",
+        "gloss": "wife",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suta",
-        "gloss": "son; progeny",
+        "gloss": "son",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhana",
-        "gloss": "wealth; property",
+        "gloss": "wealth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apāra",
-        "gloss": "boundless; shoreless; immense",
+        "gloss": "shoreless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cintā",
-        "gloss": "anxiety; worry; preoccupation",
+        "gloss": "anxiety",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taruṇāī",
-        "gloss": "youth; young adulthood",
+        "gloss": "youth",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -657,11 +657,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāma nāma japata trividha tāpa jaga nasāī",
-    "english": "{2:Upon chanting }{1:the name }{0:of Rama, }{5:the world's }{3:threefold }{4:afflictions }{6:are destroyed}",
+    "english": "{2:Repeat }{0:Rāma’s }{1:name }{5:and the world’s }{3:threefold }{4:burning }{6:is gone.}",
     "words": [
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "the delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -673,31 +673,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "japata",
-        "gloss": "upon chanting; while repeating",
+        "gloss": "by repeating",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "trividha",
-        "gloss": "threefold; of three kinds",
+        "gloss": "threefold: from oneself, from others, from fate",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāpa",
-        "gloss": "afflictions; burning miseries",
+        "gloss": "burning pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaga",
-        "gloss": "of the world; worldly",
+        "gloss": "of the world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nasāī",
-        "gloss": "are destroyed; perish; vanish",
+        "gloss": "vanishes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -752,11 +752,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāma nāma maṅgala karana saba vidhi sukhadāī",
-    "english": "{1:The name }{0:of Rama }{2,3:brings auspiciousness }{6:and bestows joy }{4,5:in every way}",
+    "english": "{0:Rāma’s }{1:name }{3:brings }{2:blessing }{6:and gives joy }{4:in every }{5:way.}",
     "words": [
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "the delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -768,31 +768,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "maṅgala",
-        "gloss": "auspiciousness; blessing; welfare",
+        "gloss": "blessing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karana",
-        "gloss": "causing; making; bringing about",
+        "gloss": "causing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saba",
-        "gloss": "all; every",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vidhi",
-        "gloss": "manner; way; respect",
+        "gloss": "manner",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukhadāī",
-        "gloss": "joy-giving; comfort-bestowing",
+        "gloss": "giving joy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -841,41 +841,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prema magana mana te sakala kāmanā",
-    "english": "{4:All }{5:desires }{3:from }{2:a mind }{0,1:immersed in love...}",
+    "english": "{3:From }{2:a heart }{1:drowned }{0:in love }{4:every }{5:craving…}",
     "words": [
       {
         "roman": "prema",
-        "gloss": "love; devotion",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "magana",
-        "gloss": "immersed; absorbed",
+        "gloss": "immersed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind; heart",
+        "gloss": "mind, heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "te",
-        "gloss": "from (ablative postposition)",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakala",
-        "gloss": "all; entire",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāmanā",
-        "gloss": "desires; cravings",
+        "gloss": "desires",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -894,11 +894,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāmanā",
-    "english": "{0:Desires...}",
+    "english": "{0:craving…}",
     "words": [
       {
         "roman": "kāmanā",
-        "gloss": "desires; cravings",
+        "gloss": "desires",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -953,47 +953,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prema magana mana te sakala kāmanā bihāī",
-    "english": "{3:With }{2:the mind }{0,1:immersed in love, }{6:one casts away }{4:all }{5:desires}",
+    "english": "{3:from }{2:a heart }{1:drowned }{0:in love }{4:every }{5:craving }{6:falls away.}",
     "words": [
       {
         "roman": "prema",
-        "gloss": "love; devotion",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "magana",
-        "gloss": "immersed; absorbed",
+        "gloss": "immersed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind; heart",
+        "gloss": "mind, heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "te",
-        "gloss": "from (ablative postposition)",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakala",
-        "gloss": "all; entire",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāmanā",
-        "gloss": "desires; cravings",
+        "gloss": "desires",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bihāī",
-        "gloss": "abandoned; cast off; shed",
+        "gloss": "left behind",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1030,23 +1030,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "joi japata rāma nāma",
-    "english": "{0:Whosoever }{1:chants }{3:the name }{2:of Rama,}",
+    "english": "{0:Whoever }{1:repeats }{2:Rāma’s }{3:name,}",
     "words": [
       {
         "roman": "joi",
-        "gloss": "whosoever; whichever person (relative pronoun)",
+        "gloss": "whosoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "japata",
-        "gloss": "chants; repeats (present/imperfective)",
+        "gloss": "repeats",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "the delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1083,23 +1083,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "soī mukti pāī",
-    "english": "{0:that very one }{2:attains }{1:liberation}",
+    "english": "{0:that one }{2:finds }{1:freedom.}",
     "words": [
       {
         "roman": "soī",
-        "gloss": "that very person; they alone (correlative pronoun)",
+        "gloss": "that very person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mukti",
-        "gloss": "liberation; spiritual freedom; release",
+        "gloss": "freedom, liberation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāī",
-        "gloss": "attains; receives; finds",
+        "gloss": "found",
         "concept_key": "",
         "preserve_in_english": false
       }

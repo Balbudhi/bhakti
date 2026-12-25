@@ -41,11 +41,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "[Ālāpa]",
-    "english": "{0:[Melodic prelude]}",
+    "english": "{0:[Ālāp]}",
     "words": [
       {
         "roman": "[Ālāpa]",
-        "gloss": "vocal improvisation; melodic prelude",
+        "gloss": "slow opening sung without words",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -88,35 +88,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Śiva Śaṅkara jaya Gaṅgādhara",
-    "english": "{0:Hail }{1:Shiva }{2:Shankara, }{3:hail }{4:the bearer of the Ganga,}",
+    "english": "{0:Hail }{1:Śiva }{2:Śaṅkara, }{3:hail }{4:the bearer of the Gaṅgā,}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śiva",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "the gracious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śaṅkara",
-        "gloss": "maker of well-being; Śaṅkara, Śiva",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Gaṅgādhara",
-        "gloss": "bearer of the Gaṅgā; Śiva",
+        "gloss": "he who bears the Gaṅgā on his head; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -147,23 +147,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Karuṇākara karatāra hare",
-    "english": "{0:O compassionate one, }{1:Creator, }{2:O Lord!}",
+    "english": "{0:compassionate one, }{1:Creator, }{2:Hara!}",
     "words": [
       {
         "roman": "Karuṇākara",
-        "gloss": "abounding in compassion; merciful",
+        "gloss": "source of compassion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karatāra",
-        "gloss": "creator; maker",
+        "gloss": "creator",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hare",
-        "gloss": "O remover of distress; Śiva",
+        "gloss": "Hara, he who takes away sorrow; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -200,29 +200,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Kailāśī jaya Avināśī",
-    "english": "{0:Hail }{1:the dweller of Kailash, }{2:hail }{3:the Imperishable One,}",
+    "english": "{0:Hail }{1:him who lives on Kailāsa, }{2:hail }{3:him who never dies,}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kailāśī",
-        "gloss": "dweller of Mount Kailāsa; Śiva",
+        "gloss": "he who lives on Kailāsa; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Avināśī",
-        "gloss": "imperishable one; indestructible Lord",
+        "gloss": "imperishable",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -253,23 +253,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sukharāśī sukhasāra hare",
-    "english": "{0:Store of joy, }{1:essence of bliss, }{2:O Lord!}",
+    "english": "{0:storehouse of joy, }{1:essence of joy, }{2:Hara!}",
     "words": [
       {
         "roman": "Sukharāśī",
-        "gloss": "heap of bliss; treasure-store of joy",
+        "gloss": "heap, store of joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukhasāra",
-        "gloss": "essence of happiness; supreme bliss",
+        "gloss": "essence of joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hare",
-        "gloss": "O remover of sorrow; Śiva",
+        "gloss": "Hara, he who takes away sorrow; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -306,29 +306,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Śaśiśēkhara jaya Ḍamarūdhara",
-    "english": "{0:Hail }{1:the moon-crested one, }{2:hail }{3:the holder of the damaru,}",
+    "english": "{0:Hail }{1:the moon-crowned one, }{2:hail }{3:him who holds the drum,}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śaśiśēkhara",
-        "gloss": "moon-crested one; Śiva",
+        "gloss": "with the moon on his crown; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Ḍamarūdhara",
-        "gloss": "holder of the hourglass drum",
+        "gloss": "holder of the hourglass drum; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -365,29 +365,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya prēmāgāra hare",
-    "english": "{0:Hail, }{1:hail, }{2:abode of love, }{3:O Lord!}",
+    "english": "{0:hail, }{1:hail, }{2:house of love, }{3:Hara!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prēmāgāra",
-        "gloss": "abode of love; treasure-house of divine love",
+        "gloss": "house of love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hare",
-        "gloss": "O remover of sorrow; Śiva",
+        "gloss": "Hara, he who takes away sorrow; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -424,29 +424,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Tripurārī jaya Madahārī",
-    "english": "{0:Hail }{1:the foe of Tripura, }{2:hail }{3:the destroyer of pride,}",
+    "english": "{0:Hail }{1:the foe of the Three Cities, }{2:hail }{3:him who humbles pride,}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Tripurārī",
-        "gloss": "foe of the three demon cities; Śiva",
+        "gloss": "destroyer of the demons’ three cities; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Madahārī",
-        "gloss": "destroyer of arrogance / ego-intoxication",
+        "gloss": "he who takes away pride",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -483,29 +483,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Amita ananta apāra hare",
-    "english": "{0:Immeasurable, }{1:infinite, }{2:shoreless, }{3:O Lord!}",
+    "english": "{0:measureless, }{1:endless, }{2:shoreless, }{3:Hara!}",
     "words": [
       {
         "roman": "Amita",
-        "gloss": "unmeasured; boundless",
+        "gloss": "measureless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ananta",
-        "gloss": "endless; infinite",
+        "gloss": "endless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apāra",
-        "gloss": "shoreless; boundless",
+        "gloss": "without a far shore",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hare",
-        "gloss": "O remover of distress; Śiva",
+        "gloss": "Hara, he who takes away sorrow; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -542,29 +542,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Rāmēśvara jaya Nāgēśvara",
-    "english": "{0:Hail }{1:Rameshvara, }{2:hail }{3:Nageshvara,}",
+    "english": "{0:Hail }{1:Rāmeśvara, }{2:hail }{3:Nāgeśvara,}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmēśvara",
-        "gloss": "Lord of Rāma; Rāmeśvaram Jyotirliṅga; Śiva",
+        "gloss": "Rāma’s Lord; Śiva of the southern shore; Rāmeśvara",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Nāgēśvara",
-        "gloss": "Lord of serpents; Nāgeśvara Jyotirliṅga; Śiva",
+        "gloss": "lord of serpents; Śiva of the Nāgeśvara shrine",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -595,23 +595,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vaidyanātha Kēdāra hare",
-    "english": "{0:Vaidyanatha, }{1:Kedara, }{2:O Lord!}",
+    "english": "{0:Vaidyanātha, }{1:Kedāra, }{2:Hara!}",
     "words": [
       {
         "roman": "Vaidyanātha",
-        "gloss": "Lord of physicians; Vaidyanātha Jyotirliṅga; Śiva",
+        "gloss": "lord of physicians; Śiva of the Vaidyanātha shrine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kēdāra",
-        "gloss": "Himalayan shrine; Kedāra; Śiva",
+        "gloss": "Śiva of the Himalayan shrine; Kedāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hare",
-        "gloss": "O remover of affliction; Śiva",
+        "gloss": "Hara, he who takes away sorrow; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -648,29 +648,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāśīpati Śrī Viśvanātha jaya",
-    "english": "{0:Guardian-ruler of Kashi, }{1:holy }{2:Vishvanatha, }{3:hail!}",
+    "english": "{0:Lord of Kāśī, }{1:holy }{2:Viśvanātha, }{3:hail!}",
     "words": [
       {
         "roman": "Kāśīpati",
-        "gloss": "guardian of Kāśī, Varanasi; Śiva",
+        "gloss": "lord of Kāśī, the holy city; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śrī",
-        "gloss": "venerable; radiant; holy",
+        "gloss": "holy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Viśvanātha",
-        "gloss": "Lord of the universe; Śiva",
+        "gloss": "lord of the universe; Śiva of Kāśī; Viśvanātha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -701,23 +701,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mṛtyuñjaya avikāra hare",
-    "english": "{0:Conqueror of death, }{1:changeless one, }{2:O Lord!}",
+    "english": "{0:Conqueror of death, }{1:never changing, }{2:Hara!}",
     "words": [
       {
         "roman": "Mṛtyuñjaya",
-        "gloss": "conqueror of death",
+        "gloss": "conqueror of death; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avikāra",
-        "gloss": "changeless; devoid of modification",
+        "gloss": "unchanging",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hare",
-        "gloss": "O remover of death and sorrow; Śiva",
+        "gloss": "Hara, he who takes away sorrow; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -844,119 +844,119 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hē jaya Śiva Śaṅkara jaya Śiva Śaṅkara jaya Śiva Śaṅkara jaya Śiva Śaṅkara jaya Śiva Śaṅkara jaya Śiva Śaṅkara",
-    "english": "{0:O, }{1:hail }{2:Shiva }{3:Shankara, }{4:hail }{5:Shiva }{6:Shankara, }{7:hail }{8:Shiva }{9:Shankara, }{10:hail }{11:Shiva }{12:Shankara, }{13:hail }{14:Shiva }{15:Shankara, }{16:hail }{17:Shiva }{18:Shankara!}",
+    "english": "{0:O, }{1:hail }{2:Śiva }{3:Śaṅkara, }{4:hail }{5:Śiva }{6:Śaṅkara, }{7:hail }{8:Śiva }{9:Śaṅkara, }{10:hail }{11:Śiva }{12:Śaṅkara, }{13:hail }{14:Śiva }{15:Śaṅkara, }{16:hail }{17:Śiva }{18:Śaṅkara!}",
     "words": [
       {
         "roman": "Hē",
-        "gloss": "O; vocative interjection",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śiva",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "the gracious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śaṅkara",
-        "gloss": "maker of well-being; Śaṅkara, Śiva",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śiva",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "the gracious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śaṅkara",
-        "gloss": "maker of well-being; Śaṅkara, Śiva",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śiva",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "the gracious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śaṅkara",
-        "gloss": "maker of well-being; Śaṅkara, Śiva",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śiva",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "the gracious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śaṅkara",
-        "gloss": "maker of well-being; Śaṅkara, Śiva",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śiva",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "the gracious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śaṅkara",
-        "gloss": "maker of well-being; Śaṅkara, Śiva",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śiva",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "the gracious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śaṅkara",
-        "gloss": "maker of well-being; Śaṅkara, Śiva",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -987,23 +987,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Śiva Śaṅkara",
-    "english": "{0:Hail }{1:Shiva }{2:Shankara, }",
+    "english": "{0:Hail }{1:Śiva }{2:Śaṅkara}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory; hail",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śiva",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "the gracious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śaṅkara",
-        "gloss": "maker of well-being; Śaṅkara, Śiva",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

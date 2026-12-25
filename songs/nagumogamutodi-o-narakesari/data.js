@@ -78,7 +78,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nagumogamutōḍi ō narakēsarī",
-    "english": "{3:O} {4:Narakēsarī}, {2:with} {0:a smiling} {1:face}!",
+    "english": "{3:O }{4:Narakēsarī }{2:with the }{0:smiling }{1:face!}",
     "words": [
       {
         "roman": "nagu",
@@ -90,15 +90,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "tōḍi",
-        "gloss": "with; having"
+        "gloss": "with"
       },
       {
         "roman": "ō",
-        "gloss": "O; direct address"
+        "gloss": "O"
       },
       {
         "roman": "narakēsarī",
-        "gloss": "Man-Lion; Nṛsiṃha; Viṣṇu"
+        "gloss": "man-lion; Nṛsiṃha, Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -128,19 +128,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nagarūpa garuḍādri narakēsarī",
-    "english": "{0:Mountain-formed} {2:Narakēsarī} {1:of Garuḍa Hill}!",
+    "english": "{2:Narakēsarī }{1:of Garuḍa’s Hill, }{0:shaped like a mountain!}",
     "words": [
       {
         "roman": "nagarūpa",
-        "gloss": "mountain-formed; having the form of a mountain"
+        "gloss": "mountain-shaped"
       },
       {
         "roman": "garuḍādri",
-        "gloss": "of Garuḍa Hill, the sacred hill associated with Garuḍa"
+        "gloss": "of the hill sacred to Garuḍa, the eagle Viṣṇu rides"
       },
       {
         "roman": "narakēsarī",
-        "gloss": "Man-Lion; Nṛsiṃha; Viṣṇu"
+        "gloss": "man-lion; Nṛsiṃha, Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -204,7 +204,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "amitadānavaharaṇa ādinarakēsarī",
-    "english": "{2:Destroyer of} {0:countless} {1:demons}, {3:primordial} {4:Narakēsarī}!",
+    "english": "{3:Primal }{4:Narakēsarī, }{2:who swept away }{0:countless }{1:demons!}",
     "words": [
       {
         "roman": "amita",
@@ -216,15 +216,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "haraṇa",
-        "gloss": "destroyer"
+        "gloss": "one who takes away; destroyer"
       },
       {
         "roman": "ādi",
-        "gloss": "primordial"
+        "gloss": "first; primal"
       },
       {
         "roman": "narakēsarī",
-        "gloss": "Man-Lion; Viṣṇu"
+        "gloss": "man-lion; Nṛsiṃha, Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -260,15 +260,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namita brahmādi sura narakēsarī",
-    "english": "{3:Narakēsarī}, {0:saluted by} {2:the gods}, {1:Brahmā and the others}!",
+    "english": "{3:Narakēsarī, }{0:to whom }{1:Brahmā }{2:and all the gods }{0:bow!}",
     "words": [
       {
         "roman": "namita",
-        "gloss": "bowed to; saluted"
+        "gloss": "bowed to"
       },
       {
         "roman": "brahmādi",
-        "gloss": "the creator Brahmā and the other gods"
+        "gloss": "Brahmā the creator and the rest"
       },
       {
         "roman": "sura",
@@ -276,7 +276,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "narakēsarī",
-        "gloss": "Man-Lion; Nṛsiṃha; Viṣṇu"
+        "gloss": "man-lion; Nṛsiṃha, Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -324,23 +324,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kamalāgravāmāṅka kanaka narakēsarī",
-    "english": "{4:Golden} {5:Narakēsarī}, {0:with Kamalā} {1:at the front} {2:of your left} {3:lap}!",
+    "english": "{4:Golden }{5:Narakēsarī, }{0:with Kamalā }{1:before you }{2:on your left }{3:lap!}",
     "words": [
       {
         "roman": "kamalā",
-        "gloss": "with the lotus Goddess; Kamalā, Lakṣmī"
+        "gloss": "the lotus goddess; Lakṣmī"
       },
       {
         "roman": "gra",
-        "gloss": "front; agra, joined ā + a"
+        "gloss": "in front"
       },
       {
         "roman": "vām",
-        "gloss": "left; vāma, joined a + a"
+        "gloss": "left"
       },
       {
         "roman": "āṅka",
-        "gloss": "lap; aṅka"
+        "gloss": "lap"
       },
       {
         "roman": "kanaka",
@@ -348,7 +348,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "narakēsarī",
-        "gloss": "Man-Lion; Nṛsiṃha; Viṣṇu"
+        "gloss": "man-lion; Nṛsiṃha, Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -384,23 +384,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namō namō paramēśa narakēsarī",
-    "english": "{0:Salutations}, {1:salutations}, {2:supreme Lord}, {3:Narakēsarī}!",
+    "english": "{0:I bow, }{1:I bow, }{2:supreme Lord }{3:Narakēsarī!}",
     "words": [
       {
         "roman": "namō",
-        "gloss": "salutation"
+        "gloss": "homage; I bow"
       },
       {
         "roman": "namō",
-        "gloss": "salutation again"
+        "gloss": "homage; I bow"
       },
       {
         "roman": "paramēśa",
-        "gloss": "O supreme Lord"
+        "gloss": "supreme Lord"
       },
       {
         "roman": "narakēsarī",
-        "gloss": "Man-Lion; Nṛsiṃha; Viṣṇu"
+        "gloss": "man-lion; Nṛsiṃha, Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -436,23 +436,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaraṇāgata trāṇa saumya narakēsarī",
-    "english": "{2:Gentle} {3:Narakēsarī}, {1:protector} {0:of those who seek refuge}!",
+    "english": "{2:Gentle }{3:Narakēsarī, }{1:guardian }{0:of all who come for shelter!}",
     "words": [
       {
         "roman": "śaraṇāgata",
-        "gloss": "those who have sought refuge"
+        "gloss": "those who have come for shelter"
       },
       {
         "roman": "trāṇa",
-        "gloss": "protector"
+        "gloss": "protection; protector"
       },
       {
         "roman": "saumya",
-        "gloss": "gentle, gracious"
+        "gloss": "gentle"
       },
       {
         "roman": "narakēsarī",
-        "gloss": "Man-Lion; Nṛsiṃha; Viṣṇu"
+        "gloss": "man-lion; Nṛsiṃha, Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -488,23 +488,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "naraka mōcana nāma narakēsarī",
-    "english": "{3:Narakēsarī}, {2:whose name} {1:releases one} {0:from hell}!",
+    "english": "{3:Narakēsarī, }{2:whose name }{1:sets us free }{0:from hell!}",
     "words": [
       {
         "roman": "naraka",
-        "gloss": "from hell"
+        "gloss": "hell"
       },
       {
         "roman": "mōcana",
-        "gloss": "releasing"
+        "gloss": "setting free"
       },
       {
         "roman": "nāma",
-        "gloss": "whose name"
+        "gloss": "name"
       },
       {
         "roman": "narakēsarī",
-        "gloss": "Man-Lion; Nṛsiṃha; Viṣṇu"
+        "gloss": "man-lion; Nṛsiṃha, Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -546,7 +546,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hari namō śrī vēṅkaṭādri narakēsarī",
-    "english": "{1:Salutations}, {0:Hari}, {4:Narakēsarī} {3:of} {2:revered} {3:Vēṅkaṭa Hill}!",
+    "english": "{1:I bow, }{0:Hari, }{4:Narakēsarī }{2:of holy }{3:Vēṅkaṭa Hill!}",
     "words": [
       {
         "roman": "hari",
@@ -554,19 +554,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "namō",
-        "gloss": "salutation"
+        "gloss": "homage; I bow"
       },
       {
         "roman": "śrī",
-        "gloss": "auspicious, revered"
+        "gloss": "holy"
       },
       {
         "roman": "vēṅkaṭādri",
-        "gloss": "of Vēṅkaṭa Hill"
+        "gloss": "the Vēṅkaṭa hill at Tirupati"
       },
       {
         "roman": "narakēsarī",
-        "gloss": "Man-Lion; Nṛsiṃha; Viṣṇu"
+        "gloss": "man-lion; Nṛsiṃha, Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -602,23 +602,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "narasiṃha jaya jayatu narakēsarī",
-    "english": "{1:Victory}, {0:Narasiṃha}! {2:May you be victorious}, {3:Narakēsarī}!",
+    "english": "{1:Victory, }{0:Narasiṃha! }{2:Be victorious, }{3:Narakēsarī!}",
     "words": [
       {
         "roman": "narasiṃha",
-        "gloss": "Man-Lion; Viṣṇu"
+        "gloss": "man-lion; Viṣṇu"
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail"
+        "gloss": "victory"
       },
       {
         "roman": "jayatu",
-        "gloss": "may there be victory"
+        "gloss": "may he be victorious"
       },
       {
         "roman": "narakēsarī",
-        "gloss": "Man-Lion; Nṛsiṃha; Viṣṇu"
+        "gloss": "man-lion; Nṛsiṃha, Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -781,10 +781,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 26.5,
-    "end": 33.0
+    "end": 33
   },
   {
-    "start": 33.0,
+    "start": 33,
     "end": 39.1
   },
   {
@@ -885,10 +885,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 235.708,
-    "end": 242.0
+    "end": 242
   },
   {
-    "start": 242.0,
+    "start": 242,
     "end": 249.262
   }
 ];

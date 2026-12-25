@@ -41,23 +41,23 @@ window.SONG_LINES = {
     "source": "मत कर मोह तू",
     "sourceLanguage": "hi",
     "roman": "mata kara moha tū",
-    "english": "{0,3:Do not }{1:harbor }{2:deluded infatuation.}",
+    "english": "{0,3:Do not }{1:give in }{2:to infatuation;}",
     "words": [
       {
         "roman": "mata",
-        "gloss": "do not [prohibitive particle]"
+        "gloss": "do not"
       },
       {
         "roman": "kara",
-        "gloss": "do / make [imperative 2sg familiar]"
+        "gloss": "do; give"
       },
       {
         "roman": "moha",
-        "gloss": "deluded infatuation; the fascination that clouds discernment and binds one in worldly attachment"
+        "gloss": "infatuation; the delusion that binds"
       },
       {
         "roman": "tū",
-        "gloss": "you [2sg nominative pronoun]"
+        "gloss": "you"
       }
     ],
     "grammarNote": "Prohibitive particle 'mata' with informal imperative verb 'kara' and postposed subject pronoun 'tū'.",
@@ -92,7 +92,7 @@ window.SONG_LINES = {
     "source": "हरि भजन को मान ले",
     "sourceLanguage": "hi",
     "roman": "hari bhajana ko māna le",
-    "english": "{3,4:Take }{1,2:the worship }{0:of Hari }{3,4:to heart.}",
+    "english": "{3,4:take to heart }{1,2:the worship }{0:of Hari.}",
     "words": [
       {
         "roman": "hari",
@@ -100,19 +100,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhajana",
-        "gloss": "devotional worship / singing of praises"
+        "gloss": "devotional worship"
       },
       {
         "roman": "ko",
-        "gloss": "to / [accusative-dative marker]"
+        "gloss": "to; for"
       },
       {
         "roman": "māna",
-        "gloss": "heed / accept / esteem [verb stem]"
+        "gloss": "accept; take to heart"
       },
       {
         "roman": "le",
-        "gloss": "take [imperative auxiliary indicating self-benefaction]"
+        "gloss": "take"
       }
     ],
     "grammarNote": "Compound verb 'māna lenā' in imperative form 'māna le' conveying an action done for the agent's own sake; direct object marked by 'ko'.",
@@ -153,7 +153,7 @@ window.SONG_LINES = {
     "source": "हरि भजन को मान रे",
     "sourceLanguage": "hi",
     "roman": "hari bhajana ko māna re",
-    "english": "{3:Value }{1,2:the worship }{0:of Hari}{4:!}",
+    "english": "{4:Friend, }{3:take to heart }{1,2:the worship }{0:of Hari.}",
     "words": [
       {
         "roman": "hari",
@@ -161,19 +161,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhajana",
-        "gloss": "devotional worship / singing of praises"
+        "gloss": "devotional worship"
       },
       {
         "roman": "ko",
-        "gloss": "to / [accusative postposition]"
+        "gloss": "to; for"
       },
       {
         "roman": "māna",
-        "gloss": "value; esteem; heed (imperative)"
+        "gloss": "accept; take to heart"
       },
       {
         "roman": "re",
-        "gloss": "vocative/emphatic particle calling the listener’s attention"
+        "gloss": "O; friend"
       }
     ],
     "grammarNote": "Simple imperative 'māna' with direct object marked by 'ko' and closing vocative enclitic 're'.",
@@ -214,27 +214,27 @@ window.SONG_LINES = {
     "source": "नयन दिये दरसन करने को",
     "sourceLanguage": "hi",
     "roman": "nayana diye darasana karane ko",
-    "english": "{0:Eyes }{1:were given }{4:to }{2,3:behold the divine.}",
+    "english": "{0:Eyes }{1:were given you }{4:to }{2,3:see him,}",
     "words": [
       {
         "roman": "nayana",
-        "gloss": "eyes [masculine plural]"
+        "gloss": "eyes"
       },
       {
         "roman": "diye",
-        "gloss": "gave / were given [masculine plural perfective]"
+        "gloss": "were given"
       },
       {
         "roman": "darasana",
-        "gloss": "vision / sacred beholding"
+        "gloss": "sight of the divine"
       },
       {
         "roman": "karane",
-        "gloss": "to do / doing [oblique infinitive]"
+        "gloss": "to do"
       },
       {
         "roman": "ko",
-        "gloss": "for / in order to [purposive postposition]"
+        "gloss": "to; for"
       }
     ],
     "grammarNote": "Ergative/passive alignment with implied agent; plural direct object 'nayana' agrees with plural perfective verb 'diye'; purposive infinitive construction 'karane ko'.",
@@ -275,27 +275,27 @@ window.SONG_LINES = {
     "source": "श्रवण दिये सुन ज्ञान रे",
     "sourceLanguage": "hi",
     "roman": "śravaṇa diye suna jñāna re",
-    "english": "{0:Ears }{1:were given }{2:to listen to }{3:spiritual wisdom}{4:!}",
+    "english": "{0:ears }{1:were given you }{2:to hear }{3:wisdom, }{4:friend;}",
     "words": [
       {
         "roman": "śravaṇa",
-        "gloss": "ears / faculty of hearing [masculine plural]"
+        "gloss": "ears"
       },
       {
         "roman": "diye",
-        "gloss": "gave / were given [masculine plural perfective]"
+        "gloss": "gave"
       },
       {
         "roman": "suna",
-        "gloss": "listen / hear [imperative / truncated purposive infinitive]"
+        "gloss": "hear"
       },
       {
         "roman": "jñāna",
-        "gloss": "spiritual wisdom / knowledge"
+        "gloss": "spiritual wisdom"
       },
       {
         "roman": "re",
-        "gloss": "O [vocative particle]"
+        "gloss": "O; friend"
       }
     ],
     "grammarNote": "Dual-clause structure: first clause has plural subject 'śravaṇa' agreeing with 'diye'; second clause uses bare stem/imperative 'suna' governing direct object 'jñāna'.",
@@ -336,15 +336,15 @@ window.SONG_LINES = {
     "source": "वदन दिया हरि गुण गाने को",
     "sourceLanguage": "hi",
     "roman": "vadana diyā hari guṇa gāne ko",
-    "english": "{0:A mouth }{1:was given }{5:to }{4:sing }{2:Hari’s }{3:praises.}",
+    "english": "{0:a mouth }{1:was given you }{5:to }{4:sing }{2:Hari’s }{3:praises,}",
     "words": [
       {
         "roman": "vadana",
-        "gloss": "mouth / face / speech [masculine singular]"
+        "gloss": "mouth"
       },
       {
         "roman": "diyā",
-        "gloss": "gave / was given [masculine singular perfective]"
+        "gloss": "gave"
       },
       {
         "roman": "hari",
@@ -352,15 +352,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "guṇa",
-        "gloss": "qualities / praises / virtues [masculine plural]"
+        "gloss": "qualities"
       },
       {
         "roman": "gāne",
-        "gloss": "to sing / singing [oblique infinitive]"
+        "gloss": "to sing"
       },
       {
         "roman": "ko",
-        "gloss": "for / in order to [purposive postposition]"
+        "gloss": "to; for"
       }
     ],
     "grammarNote": "Masculine singular noun 'vadana' agrees with singular perfective verb 'diyā'; 'hari guṇa' is the direct object of the oblique infinitive 'gāne'.",
@@ -407,19 +407,19 @@ window.SONG_LINES = {
     "source": "हाथ दिये कर दान रे",
     "sourceLanguage": "hi",
     "roman": "hātha diye kara dāna re",
-    "english": "{0:Hands }{1:were given }{2:to give }{3:in charity}{4:!}",
+    "english": "{0:hands }{1:were given you }{2:to give }{3:to others, }{4:friend.}",
     "words": [
       {
         "roman": "hātha",
-        "gloss": "hands [masculine plural]"
+        "gloss": "hands"
       },
       {
         "roman": "diye",
-        "gloss": "gave / were given [masculine plural perfective]"
+        "gloss": "gave"
       },
       {
         "roman": "kara",
-        "gloss": "give; perform (kar dan: give in charity)"
+        "gloss": "do; give"
       },
       {
         "roman": "dāna",
@@ -427,7 +427,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O [vocative particle]"
+        "gloss": "O; friend"
       }
     ],
     "grammarNote": "Masculine plural noun 'hātha' agrees with 'diye'; 'kara dāna' functions as an elliptical purposive or direct imperative command followed by vocative 're'.",
@@ -468,27 +468,27 @@ window.SONG_LINES = {
     "source": "कहत कबीर सुनो भाई साधो",
     "sourceLanguage": "hi",
     "roman": "kahata kabīra suno bhāī sādho",
-    "english": "{1:Kabīr }{0:says: }{2:listen, }{3:O brothers, }{4:O seekers!}",
+    "english": "{1:Kabīr }{0:says: }{2:listen, }{3:brother }{4:seekers,}",
     "words": [
       {
         "roman": "kahata",
-        "gloss": "says / is saying [imperfective participle / present habitual]"
+        "gloss": "says"
       },
       {
         "roman": "kabīra",
-        "gloss": "poet-saint"
+        "gloss": "the poet"
       },
       {
         "roman": "suno",
-        "gloss": "listen [imperative 2pl / polite-familiar]"
+        "gloss": "listen"
       },
       {
         "roman": "bhāī",
-        "gloss": "brother / brothers [vocative]"
+        "gloss": "brother"
       },
       {
         "roman": "sādho",
-        "gloss": "O seekers / O holy practitioners [vocative plural]"
+        "gloss": "seekers; holy ones"
       }
     ],
     "grammarNote": "Archaic/Braj imperfective participle 'kahata' functioning as present finite verb; 'suno' is plural imperative; 'sādho' is vocative plural of 'sādhu'.",
@@ -533,7 +533,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kabīra...",
-        "gloss": "poet-saint"
+        "gloss": "the poet"
       }
     ],
     "grammarNote": "Proper noun with melismatic prolongation.",
@@ -550,23 +550,23 @@ window.SONG_LINES = {
     "source": "सुनो भाई साधो साधो",
     "sourceLanguage": "hi",
     "roman": "suno bhāī sādho sādho",
-    "english": "{0:Listen, }{1:O brothers, }{2:O seekers—}{3:O seekers!}",
+    "english": "{0:listen, }{1:brother }{2:seekers, }{3:seekers,}",
     "words": [
       {
         "roman": "suno",
-        "gloss": "listen [imperative 2pl]"
+        "gloss": "listen"
       },
       {
         "roman": "bhāī",
-        "gloss": "brother / brothers [vocative]"
+        "gloss": "brother"
       },
       {
         "roman": "sādho",
-        "gloss": "O seekers [vocative plural]"
+        "gloss": "seekers; holy ones"
       },
       {
         "roman": "sādho",
-        "gloss": "O seekers [repeated vocative plural]"
+        "gloss": "seekers; holy ones"
       }
     ],
     "grammarNote": "Imperative 'suno' with compound vocative phrase featuring emphatic reduplication of 'sādho'.",
@@ -601,15 +601,15 @@ window.SONG_LINES = {
     "source": "साधो... साधो...",
     "sourceLanguage": "hi",
     "roman": "sādho... sādho...",
-    "english": "{0:O seekers... }{1:O seekers... }",
+    "english": "{0:O seekers… }{1:O seekers…}",
     "words": [
       {
         "roman": "sādho...",
-        "gloss": "O seekers... [vocative plural with sustain]"
+        "gloss": "seekers; holy ones"
       },
       {
         "roman": "sādho...",
-        "gloss": "O seekers... [vocative plural with sustain]"
+        "gloss": "seekers; holy ones"
       }
     ],
     "grammarNote": "Successive vocative plural tokens of 'sādhu' with musical extensions.",
@@ -632,11 +632,11 @@ window.SONG_LINES = {
     "source": "कंचन निपजत खान रे",
     "sourceLanguage": "hi",
     "roman": "kañcana nipajata khāna re",
-    "english": "{0:Gold }{1:comes }{2:from the mine}{3:!}",
+    "english": "{0:gold }{1:comes }{2:out of a mine, }{3:friend.}",
     "words": [
       {
         "roman": "kañcana",
-        "gloss": "gold [masculine singular]"
+        "gloss": "gold"
       },
       {
         "roman": "nipajata",
@@ -644,11 +644,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "khāna",
-        "gloss": "mine / quarry / deep source [locative/ablative sense]"
+        "gloss": "mine"
       },
       {
         "roman": "re",
-        "gloss": "O [vocative/emphatic particle]"
+        "gloss": "O; friend"
       }
     ],
     "grammarNote": "Habitual/present participle 'nipajata' with subject 'kañcana' and bare locative/ablative noun 'khāna' (in/from the mine), typical of Braj/Old Hindi syntax lacking an explicit postposition.",

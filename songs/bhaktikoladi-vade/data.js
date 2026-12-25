@@ -68,15 +68,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktikoladi vāḍē paramātmuḍu",
-    "english": "{2:The supreme Self} {1:is the very one who responds} {0:in proportion to devotion}.",
+    "english": "{0:As much as one’s devotion,}{1: so much is he,}{2: the supreme Self.}",
     "words": [
       {
         "roman": "bhaktikoladi",
-        "gloss": "in proportion to devotion"
+        "gloss": "in the measure of one’s devotion"
       },
       {
         "roman": "vāḍē",
-        "gloss": "he himself; that very one"
+        "gloss": "just so is he"
       },
       {
         "roman": "paramātmuḍu",
@@ -128,11 +128,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhukti mukti tānē yiccu bhuvi paramātmuḍu",
-    "english": "{5:The supreme Self} {2:himself} {3:gives} {0:enjoyment} {1:and liberation} {4:in the world}.",
+    "english": "{0:The joys of life}{1: and liberation}{2: he himself}{3: gives,}{4: here on earth,}{5: the supreme Self.}",
     "words": [
       {
         "roman": "bhukti",
-        "gloss": "enjoyment; worldly sustenance and enjoyment"
+        "gloss": "the enjoyment of life"
       },
       {
         "roman": "mukti",
@@ -182,7 +182,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paṭṭinavāri cēbiḍḍa paramātmuḍu",
-    "english": "{2:The supreme Self is} {1:a child in the hands} {0:of those who take hold of him}.",
+    "english": "{1:A child in the hands}{0: of those who hold him,}{2: the supreme Self.}",
     "words": [
       {
         "roman": "paṭṭinavāri",
@@ -190,7 +190,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cēbiḍḍa",
-        "gloss": "a child in the hand; a child held in the arms"
+        "gloss": "a child in the hands"
       },
       {
         "roman": "paramātmuḍu",
@@ -224,7 +224,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paṭṭapagati velugu paramātmuḍu",
-    "english": "{2:The supreme Self is} {1:the light} {0:of broad daylight}.",
+    "english": "{1:The light}{0: of broad day,}{2: the supreme Self.}",
     "words": [
       {
         "roman": "paṭṭapagati",
@@ -272,19 +272,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yeṭṭayeduṭanē vunnāḍu yide paramātmuḍu",
-    "english": "{2:Here is} {3:the supreme Self}—{1:he stands} {0:right before us}.",
+    "english": "{0:Right before our eyes}{1: he stands,}{2: here he is,}{3: the supreme Self.}",
     "words": [
       {
         "roman": "yeṭṭayeduṭanē",
-        "gloss": "right before one; directly in front"
+        "gloss": "right in front of us"
       },
       {
         "roman": "vunnāḍu",
-        "gloss": "he is; he stands"
+        "gloss": "he stands"
       },
       {
         "roman": "yide",
-        "gloss": "here; behold this"
+        "gloss": "here he is"
       },
       {
         "roman": "paramātmuḍu",
@@ -318,7 +318,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "palukulalōni tēṭa paramātmuḍu",
-    "english": "{2:The supreme Self is} {1:the clarity} {0:within words}.",
+    "english": "{1:The clear sense}{0: within our words,}{2: the supreme Self.}",
     "words": [
       {
         "roman": "palukulalōni",
@@ -326,7 +326,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tēṭa",
-        "gloss": "clarity; lucid sense"
+        "gloss": "clearness; the plain sense"
       },
       {
         "roman": "paramātmuḍu",
@@ -360,15 +360,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "phaliyiñcu nindariki paramātmuḍu",
-    "english": "{2:The supreme Self} {0:brings fulfillment} {1:to everyone}.",
+    "english": "{0:He bears fruit}{1: for everyone,}{2: the supreme Self.}",
     "words": [
       {
         "roman": "phaliyiñcu",
-        "gloss": "bears fruit; brings fulfillment"
+        "gloss": "bears fruit"
       },
       {
         "roman": "nindariki",
-        "gloss": "to all these people; to everyone"
+        "gloss": "for all these people"
       },
       {
         "roman": "paramātmuḍu",
@@ -408,11 +408,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "balimi śrī vēṅkaṭādri paramātmuḍu",
-    "english": "{3:The supreme Self} {1,2:of revered Veṅkaṭādri} {0:is might}.",
+    "english": "{0:Might itself,}{1: on holy}{2: Veṅkaṭādri,}{3: the supreme Self.}",
     "words": [
       {
         "roman": "balimi",
-        "gloss": "might; strength"
+        "gloss": "might"
       },
       {
         "roman": "śrī",
@@ -448,15 +448,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktikoladi vāḍē",
-    "english": "{1:He is the very one who responds} {0:in proportion to devotion}…",
+    "english": "{0:As much as one’s devotion,}{1: so much is he…}",
     "words": [
       {
         "roman": "bhaktikoladi",
-        "gloss": "in proportion to devotion"
+        "gloss": "in the measure of one’s devotion"
       },
       {
         "roman": "vāḍē",
-        "gloss": "he himself; that very one"
+        "gloss": "just so is he"
       }
     ],
     "nameTable": false,
@@ -474,11 +474,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktikoladi",
-    "english": "{0:In proportion to devotion}…",
+    "english": "{0:As much as one’s devotion…}",
     "words": [
       {
         "roman": "bhaktikoladi",
-        "gloss": "in proportion to devotion"
+        "gloss": "in the measure of one’s devotion"
       }
     ],
     "nameTable": false,
@@ -508,15 +508,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "baṭṭabayaṭi ghanamu paramātmuḍu",
-    "english": "{2:The supreme Self is} {1:greatness} {0:in plain sight}.",
+    "english": "{1:Greatness}{0: out in the open,}{2: the supreme Self.}",
     "words": [
       {
         "roman": "baṭṭabayaṭi",
-        "gloss": "in plain sight; openly exposed"
+        "gloss": "out in the open"
       },
       {
         "roman": "ghanamu",
-        "gloss": "greatness; grandeur"
+        "gloss": "greatness"
       },
       {
         "roman": "paramātmuḍu",
@@ -556,11 +556,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yelimi jīvula prāṇamī paramātmuḍu",
-    "english": "{2:This} {3:supreme Self is} {0:the joy} {2:and life-breath} {1:of living beings}.",
+    "english": "{0:The joy}{2: and the very breath}{1: of all that lives,}{3: the supreme Self.}",
     "words": [
       {
         "roman": "yelimi",
-        "gloss": "joy; delight"
+        "gloss": "joy"
       },
       {
         "roman": "jīvula",
@@ -568,7 +568,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prāṇamī",
-        "gloss": "the life-breath; this"
+        "gloss": "the very life-breath"
       },
       {
         "roman": "paramātmuḍu",
@@ -686,10 +686,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 402.1,
-    "end": 420.0
+    "end": 420
   },
   {
-    "start": 420.0,
+    "start": 420,
     "end": 437.3
   },
   {

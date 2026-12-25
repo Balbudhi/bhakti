@@ -127,11 +127,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rahanā nahīṁ isa desa meṁ",
-    "english": "{0,1:There is no staying }{4:in }{2:this }{3:land}",
+    "english": "{0,1:There is no staying }{4:in }{2:this }{3:land.}",
     "words": [
       {
         "roman": "rahanā",
-        "gloss": "to stay; dwelling",
+        "gloss": "staying",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -149,7 +149,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "desa",
-        "gloss": "land; country",
+        "gloss": "land",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -222,11 +222,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rahanā nahīṁ isa desa meṁ, desa ye vīrānā hai",
-    "english": "{0,1:There is no staying }{4:in }{2:this }{3:land, }{6:this }{5:land }{8:is }{7:a desolate wilderness}",
+    "english": "{0,1:There is no staying }{4:in }{2:this }{3:land; }{6:this }{5:land }{8:is }{7:a wilderness.}",
     "words": [
       {
         "roman": "rahanā",
-        "gloss": "to stay; dwelling",
+        "gloss": "staying",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -244,7 +244,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "desa",
-        "gloss": "land; country",
+        "gloss": "land",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -256,7 +256,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "desa",
-        "gloss": "land; country",
+        "gloss": "land",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -268,7 +268,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vīrānā",
-        "gloss": "desolate wilderness; barren waste",
+        "gloss": "desolate wilderness",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -311,11 +311,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "desa ye vīrānā hai",
-    "english": "{1:This }{0:land }{3:is }{2:a desolate wilderness}",
+    "english": "{1:This }{0:land }{3:is }{2:a wilderness.}",
     "words": [
       {
         "roman": "desa",
-        "gloss": "land; country",
+        "gloss": "land",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -327,7 +327,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vīrānā",
-        "gloss": "desolate wilderness; barren waste",
+        "gloss": "desolate wilderness",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -376,7 +376,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ye sansāra kāgaza kī puṛiyā",
-    "english": "{0:This }{1:world }is {4:a packet }{3:of }{2:paper}",
+    "english": "{0:This }{1:world, }{4:a twist }{3:of }{2:paper:}",
     "words": [
       {
         "roman": "ye",
@@ -386,7 +386,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sansāra",
-        "gloss": "world; worldly existence, here portrayed as fragile and perishable",
+        "gloss": "world",
         "concept_key": "samsara",
         "preserve_in_english": false
       },
@@ -404,7 +404,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "puṛiyā",
-        "gloss": "small folded packet; paper pouch",
+        "gloss": "small folded paper packet",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -447,35 +447,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "būnda paṛē ḍhala jānā hai",
-    "english": "{1:Let }{0:a drop of water }{1:fall, }and {4:it is bound }{2,3:to wash away}",
+    "english": "{0:a drop }{1:falls }{2,3,4:and it is washed away.}",
     "words": [
       {
         "roman": "būnda",
-        "gloss": "drop (of water)",
+        "gloss": "drop of water",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṛē",
-        "gloss": "upon falling; when falling",
+        "gloss": "falling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍhala",
-        "gloss": "flow down; run down; decline",
+        "gloss": "dissolve, run",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jānā",
-        "gloss": "to go; (as auxiliary) undergoing completion",
+        "gloss": "will go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is; is destined to",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -512,7 +512,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ye sansāra jhāṛō-jhīṅkhara",
-    "english": "{0:This }{1:world }is {2:a thicket }{3:of thorny bushes}",
+    "english": "{0:This }{1:world, }{3:thorns }{2:and scrub:}",
     "words": [
       {
         "roman": "ye",
@@ -522,19 +522,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sansāra",
-        "gloss": "world; worldly existence, here portrayed as fragile and perishable",
+        "gloss": "world",
         "concept_key": "samsara",
         "preserve_in_english": false
       },
       {
         "roman": "jhāṛō-",
-        "gloss": "thicket; bushes",
+        "gloss": "bushes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jhīṅkhara",
-        "gloss": "thorny, dry scrub",
+        "gloss": "dry thorn scrub",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -577,7 +577,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āga lagē jala jānā hai",
-    "english": "{1:Let it catch }{0:fire, }and {4:it is bound }{2,3:to burn down}",
+    "english": "{0:fire }{1:catches }{2,3,4:and it burns away.}",
     "words": [
       {
         "roman": "āga",
@@ -587,25 +587,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagē",
-        "gloss": "upon catching; when catching",
+        "gloss": "catching",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jala",
-        "gloss": "burning",
+        "gloss": "burn",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jānā",
-        "gloss": "to go; (as auxiliary) undergoing completion",
+        "gloss": "will go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is; is destined to",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -648,35 +648,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kahata kabīra sunō bhāī sādhō",
-    "english": "{0:Says }{1:Kabīr, }{2:listen, }{3:O brother }{4:seekers}",
+    "english": "{0:Says }{1:Kabīr: }{2:listen, }{3:brother }{4:sādhus,}",
     "words": [
       {
         "roman": "kahata",
-        "gloss": "says; declares",
+        "gloss": "says",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kabīra",
-        "gloss": "poet-saint",
+        "gloss": "great; the weaver-poet of Vārāṇasī; Kabīr",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sunō",
-        "gloss": "listen; hear",
+        "gloss": "listen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāī",
-        "gloss": "O brother; O brothers",
+        "gloss": "brothers",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sādhō",
-        "gloss": "O seekers; O spiritual practitioners",
+        "gloss": "holy seekers",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -713,23 +713,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sataguru nāma ṭhikānā hai",
-    "english": "{0:The true Guru's }{1:Name }{3:is }{2:the refuge}",
+    "english": "{0:the True Guru’s }{1:Name }{3:is }{2:the place to rest.}",
     "words": [
       {
         "roman": "sataguru",
-        "gloss": "true Guru; authentic spiritual teacher",
+        "gloss": "true teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāma",
-        "gloss": "Name; divine Name",
+        "gloss": "the holy Name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭhikānā",
-        "gloss": "resting place; refuge; destination",
+        "gloss": "resting place",
         "concept_key": "",
         "preserve_in_english": false
       },

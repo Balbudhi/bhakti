@@ -96,7 +96,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāko rākhe sāiyāṁ māra sake nā koya",
-    "english": "{0:Whom }{2:the Master }{1:protects, }{5,6:no one }{4:can }{3:kill.}",
+    "english": "{0:The one }{2:the Master }{1:keeps, }{5,6:no one }{4:can }{3:kill;}",
     "words": [
       {
         "roman": "Jāko",
@@ -106,19 +106,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "rākhe",
-        "gloss": "protects",
+        "gloss": "keeps, protects",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāiyāṁ",
-        "gloss": "Master",
+        "gloss": "the Master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māra",
-        "gloss": "kill; slay",
+        "gloss": "kill",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -203,7 +203,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bāla na bāṅkā kara sake jo jaga bairī hoya",
-    "english": "{5:Even if }{6:the world }{8:becomes }{7:an enemy, }{1,4:it cannot }{2,3:harm }{0:a single hair.}",
+    "english": "{0:not a hair }{1,4:can }{2,3:be harmed, }{5:though }{6:all the world }{8:turn }{7:enemy.}",
     "words": [
       {
         "roman": "Bāla",
@@ -219,7 +219,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāṅkā",
-        "gloss": "crooked",
+        "gloss": "bent",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -255,7 +255,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hoya",
-        "gloss": "becomes",
+        "gloss": "should become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -316,11 +316,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bābā merī rakṣā karanā Sāīṁ merī rakṣā karanā",
-    "english": "{0:Baba, }{2,3:protect }{1:me; }{4:Sai, }{6,7:protect }{5:me.}",
+    "english": "{0:Bābā, }{2,3:watch over }{1:me; }{4:Sāī, }{6,7:watch over }{5:me.}",
     "words": [
       {
         "roman": "Bābā",
-        "gloss": "father; revered master",
+        "gloss": "father; loving name for the Guru; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -338,13 +338,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "karanā",
-        "gloss": "do",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -362,7 +362,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karanā",
-        "gloss": "do",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -429,7 +429,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāha tumhārī dekha dekha merī akhiyāṁ bhara bhara āīṁ",
-    "english": "{2,3:Watching and watching }{1:for your }{0:coming, }{4:my }{5:eyes }{6,7,8:fill with tears again and again.}",
+    "english": "{2:Watching, }{3:watching }{1:your }{0:road, }{4:my }{5:eyes }{6,7,8:have filled and filled with tears.}",
     "words": [
       {
         "roman": "Rāha",
@@ -469,13 +469,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhara",
-        "gloss": "filling",
+        "gloss": "full",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhara",
-        "gloss": "filling",
+        "gloss": "full",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -554,7 +554,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aba to darśana de do Bābā o Śiraḍī ke Sāīṁ",
-    "english": "{0,1:Now at least }{3,4:grant me }{2:a sacred vision of you, }{5:Baba—}{6:O }{9:Sai }{8:of }{7:Shirdi.}",
+    "english": "{0:Now }{1:at least }{3,4:let me }{2:see you, }{5:Bābā, }{6:O }{9:Sāī }{8:of }{7:Śirḍī.}",
     "words": [
       {
         "roman": "Aba",
@@ -570,7 +570,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "darśana",
-        "gloss": "sacred vision",
+        "gloss": "sight of you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -582,25 +582,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "do",
-        "gloss": "grant",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bābā",
-        "gloss": "father; revered master",
+        "gloss": "father; loving name for the Guru; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "o",
-        "gloss": "oh",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śiraḍī",
-        "gloss": "Shirdi",
+        "gloss": "Śirḍī, Sāī Bābā’s town",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -612,7 +612,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -649,17 +649,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O Śiraḍī ke Sāīṁ",
-    "english": "{0:O }{3:Sai }{2:of }{1:Shirdi.}",
+    "english": "{0:O }{3:Sāī }{2:of }{1:Śirḍī.}",
     "words": [
       {
         "roman": "O",
-        "gloss": "oh",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śiraḍī",
-        "gloss": "Shirdi",
+        "gloss": "Śirḍī, Sāī Bābā’s town",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -671,7 +671,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -738,7 +738,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Baccoṁ kī kara dekhabhāla Sāīṁ baccoṁ kā kara dhyāna",
-    "english": "{2,3:Take care }{0,1:of the children, }{4:Sai; }{7:pay }{8:heed }{5,6:to the children.}",
+    "english": "{2,3:Look after }{0,1:your children, }{4:Sāī, }{7:keep }{5,6:your children }{8:in mind.}",
     "words": [
       {
         "roman": "Baccoṁ",
@@ -754,7 +754,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kara",
-        "gloss": "do",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -766,7 +766,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -784,13 +784,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kara",
-        "gloss": "pay",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyāna",
-        "gloss": "heed",
+        "gloss": "attention",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -845,7 +845,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bacce ākhira bacce haiṁ tū Sāīṁ dīnadayāla",
-    "english": "{0:Children }{1:after all }{3:are }{2:children; }{4:you, }{5:Sai, }{6:are merciful to the humble.}",
+    "english": "{0:Children, }{1:after all, }{3:are }{2:children; }{4:you, }{5:Sāī, }{6:are kind to the poor.}",
     "words": [
       {
         "roman": "Bacce",
@@ -879,13 +879,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīnadayāla",
-        "gloss": "merciful to the humble",
+        "gloss": "kind to the poor",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -916,7 +916,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tū Sāīṁ dīnadayāla",
-    "english": "{0:You, }{1:Sai, }{2:are merciful to the humble.}",
+    "english": "{0:You, }{1:Sāī, }{2:are kind to the poor.}",
     "words": [
       {
         "roman": "Tū",
@@ -926,13 +926,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīnadayāla",
-        "gloss": "merciful to the humble",
+        "gloss": "kind to the poor",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -999,7 +999,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiṁ to hūṁ majabūra Sāīṁ hai terī kyā majabūrī",
-    "english": "{0,1:I, at least, }{2:am }{3:helpless, }{4:Sai—}{7:what }{5,8:holds }{6:you }{8:back?}",
+    "english": "{0:I }{2:am }{3:helpless, }{1:yes, }{4:Sāī; }{7:what }{8:helplessness }{5:is }{6:yours?}",
     "words": [
       {
         "roman": "Maiṁ",
@@ -1027,7 +1027,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1051,7 +1051,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "majabūrī",
-        "gloss": "constraint",
+        "gloss": "helplessness, being bound",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1130,7 +1130,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hātha pakaḍa lo śaraṇa meṁ le lo kara do āśā pūrī",
-    "english": "{2:Take }{1:hold }{0:of my hand, }{5,6:take me }{4:into }{3:refuge, }{7,8,10:fulfill }{9:my hope.}",
+    "english": "{1,2:Take hold of }{0:my hand, }{5,6:take me }{4:into }{3:your shelter, }{7,8:let }{9:my hope }{10:come true.}",
     "words": [
       {
         "roman": "Hātha",
@@ -1182,7 +1182,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "do",
-        "gloss": "grant",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1231,7 +1231,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kara do āśā pūrī",
-    "english": "{0,1,3:Fulfill }{2:my hope.}",
+    "english": "{0,1:Let }{2:my hope }{3:come true.}",
     "words": [
       {
         "roman": "Kara",
@@ -1241,7 +1241,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "do",
-        "gloss": "grant",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1296,11 +1296,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāīṁ kara do āśā pūrī",
-    "english": "{0:Sai, }{1,2,4:fulfill }{3:my hope.}",
+    "english": "{0:Sāī, }{1,2:let }{3:my hope }{4:come true.}",
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1312,7 +1312,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "do",
-        "gloss": "grant",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1385,11 +1385,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hālata merī dekha dekha kara haṁsane lagā zamānā",
-    "english": "{2,3,4:Again and again, seeing }{1:my }{0:plight, }{7:the world }{6:began }{5:to laugh.}",
+    "english": "{2:Seeing, }{3,4:seeing }{1:my }{0:state, }{7:the world }{6:has begun }{5:to laugh.}",
     "words": [
       {
         "roman": "Hālata",
-        "gloss": "condition",
+        "gloss": "state",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1413,7 +1413,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kara",
-        "gloss": "having",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1486,7 +1486,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Lākhoṁ karoḍoṁ hāthoṁ vāle merī lāja bacānā",
-    "english": "{3:O One with }{0:millions }{1:upon millions }{2:of hands, }{6:protect }{4:my }{5:honor.}",
+    "english": "{3:You with }{0:a hundred thousand, }{1:ten million }{2:hands, }{6:save }{4:my }{5:honor.}",
     "words": [
       {
         "roman": "Lākhoṁ",
@@ -1508,7 +1508,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāle",
-        "gloss": "O possessor of",
+        "gloss": "O you who have",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1526,7 +1526,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bacānā",
-        "gloss": "protect",
+        "gloss": "please save",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1557,7 +1557,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Merī lāja bacānā",
-    "english": "{2:Protect }{0:my }{1:honor.}",
+    "english": "{2:Save }{0:my }{1:honor.}",
     "words": [
       {
         "roman": "Merī",
@@ -1573,7 +1573,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bacānā",
-        "gloss": "protect",
+        "gloss": "please save",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1610,11 +1610,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāīṁ merī lāja bacānā",
-    "english": "{0:Sai, }{3:protect }{1:my }{2:honor.}",
+    "english": "{0:Sāī, }{3:save }{1:my }{2:honor.}",
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1632,7 +1632,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bacānā",
-        "gloss": "protect",
+        "gloss": "please save",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1705,7 +1705,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mujha sā koī pāpī tere dara pe na āyā hogā",
-    "english": "{2,7:Surely no }{3:sinner }{1:like }{0:me }{9:has ever }{8:come }{4:to your }{5,6:threshold,}",
+    "english": "{7,9:Surely never }{8:has there come }{5,6:to }{4:your door }{2:any }{3:sinner }{1:like }{0:me,}",
     "words": [
       {
         "roman": "Mujha",
@@ -1763,7 +1763,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hogā",
-        "gloss": "must have; likely has; conjectural perfect auxiliary",
+        "gloss": "surely has",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1824,7 +1824,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aura jo āyā hogā khālī lauṭāyā na hogā",
-    "english": "{0:and }{1:whoever }{2,3:has come, }{6,7:surely has not been }{5:sent back }{4:empty-handed.}",
+    "english": "{0:and }{1:no one who }{2,3:ever came }{6,7:can have been }{5:sent away }{4:empty-handed,}",
     "words": [
       {
         "roman": "Aura",
@@ -1846,7 +1846,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hogā",
-        "gloss": "must have; conjectural perfect auxiliary",
+        "gloss": "surely has",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1858,7 +1858,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lauṭāyā",
-        "gloss": "turned back",
+        "gloss": "sent back",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1870,7 +1870,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hogā",
-        "gloss": "must have been; conjectural perfect auxiliary",
+        "gloss": "surely has",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1901,11 +1901,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Lauṭāyā na hogā",
-    "english": "{1,2:They would not have been }{0:turned back.}",
+    "english": "{1,2:can never have been }{0:sent away.}",
     "words": [
       {
         "roman": "Lauṭāyā",
-        "gloss": "turned back",
+        "gloss": "sent back",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1917,7 +1917,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hogā",
-        "gloss": "would have been",
+        "gloss": "could have been",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1954,17 +1954,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāīṁ lauṭāyā na hogā",
-    "english": "{0:Sai, }{2,3:they would not have been }{1:turned back.}",
+    "english": "{0:Sāī, }{2,3:can never have been }{1:sent away.}",
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lauṭāyā",
-        "gloss": "turned back",
+        "gloss": "sent back",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1976,7 +1976,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hogā",
-        "gloss": "would have been",
+        "gloss": "could have been",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2019,17 +2019,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bābā Sāīṁ merī rakṣā karanā",
-    "english": "{0:Baba }{1:Sai, }{3,4:protect }{2:me.}",
+    "english": "{0:Bābā }{1:Sāī, }{3,4:watch over }{2:me.}",
     "words": [
       {
         "roman": "Bābā",
-        "gloss": "father; revered master",
+        "gloss": "father; loving name for the Guru; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2047,7 +2047,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karanā",
-        "gloss": "do",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2084,11 +2084,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bābā merī rakṣā karanā",
-    "english": "{0:Baba, }{2,3:protect }{1:me.}",
+    "english": "{0:Bābā, }{2,3:watch over }{1:me.}",
     "words": [
       {
         "roman": "Bābā",
-        "gloss": "father; revered master",
+        "gloss": "father; loving name for the Guru; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2106,7 +2106,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karanā",
-        "gloss": "do",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -92,11 +92,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhal gītīṃ gāvā viṭṭhal cittīṃ dhyāvā",
-    "english": "{2:Sing} {0:Viṭṭhal} {1:in song}; {5:contemplate} {3:Viṭṭhal} {4:in the heart}.",
+    "english": "{2:Sing }{0:Viṭṭhal }{1:in song, }{5:hold }{3:Viṭṭhal }{4:in your heart.}",
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
+        "gloss": "Viṭṭhala of Paṇḍharpur; Kṛṣṇa, who stands on a brick waiting for his devotee"
       },
       {
         "roman": "gītīṃ",
@@ -104,19 +104,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "gāvā",
-        "gloss": "should be sung; sing"
+        "gloss": "sing; let him be sung"
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
+        "gloss": "Viṭṭhala of Paṇḍharpur; Kṛṣṇa, who stands on a brick waiting for his devotee"
       },
       {
         "roman": "cittīṃ",
-        "gloss": "in the heart or mind"
+        "gloss": "in the heart"
       },
       {
         "roman": "dhyāvā",
-        "gloss": "should be contemplated; contemplate"
+        "gloss": "meditate on; let him be dwelt upon"
       }
     ],
     "nameTable": false,
@@ -152,11 +152,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhal ubhā pahāvā viṭevarī",
-    "english": "{2:Behold} {0:Viṭṭhal} {1:standing} {3:upon the brick}.",
+    "english": "{2:See }{0:Viṭṭhal }{1:standing }{3:on the brick.}",
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
+        "gloss": "Viṭṭhala of Paṇḍharpur; Kṛṣṇa, who stands on a brick waiting for his devotee"
       },
       {
         "roman": "ubhā",
@@ -164,11 +164,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "pahāvā",
-        "gloss": "should be seen; behold"
+        "gloss": "see; let him be seen"
       },
       {
         "roman": "viṭevarī",
-        "gloss": "upon the brick"
+        "gloss": "on the brick"
       }
     ],
     "nameTable": false,
@@ -204,23 +204,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "anāthāñcā bandhu viṭṭhal kṛpāsindhu",
-    "english": "{2:Viṭṭhal}, {1:kinsman} {0:of the unprotected}, {3:ocean of compassion},",
+    "english": "{1:Brother }{0:to those who have no one, }{2:Viṭṭhal, }{3:ocean of mercy,}",
     "words": [
       {
         "roman": "anāthāñcā",
-        "gloss": "of those without protection or a guardian"
+        "gloss": "of those with no protector"
       },
       {
         "roman": "bandhu",
-        "gloss": "a kinsman; a brother"
+        "gloss": "brother; kinsman"
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
+        "gloss": "Viṭṭhala of Paṇḍharpur; Kṛṣṇa, who stands on a brick waiting for his devotee"
       },
       {
         "roman": "kṛpāsindhu",
-        "gloss": "an ocean of compassion"
+        "gloss": "ocean of mercy"
       }
     ],
     "nameTable": false,
@@ -250,19 +250,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "toḍī bhavabandhu yamapāś",
-    "english": "{0:breaks} {1:the bond of worldly existence} {2:and Yama’s noose}.",
+    "english": "{0:breaks }{1:the bonds of birth and death }{2:and the noose of Yama.}",
     "words": [
       {
         "roman": "toḍī",
-        "gloss": "breaks; cuts"
+        "gloss": "breaks"
       },
       {
         "roman": "bhavabandhu",
-        "gloss": "the bond of worldly existence and rebirth"
+        "gloss": "the bonds of worldly life, birth after birth"
       },
       {
         "roman": "yamapāś",
-        "gloss": "noose of Yama, the restrainer and lord of death"
+        "gloss": "noose of Yama, god of death"
       }
     ],
     "nameTable": false,
@@ -304,27 +304,27 @@ window.SONG_LINES = {
       }
     ],
     "roman": "toci śaraṇāṅgatā hā viṭṭhal muktidātā",
-    "english": "{2:This} {3:Viṭṭhal}—{0:he indeed is} {4:the giver of liberation} {1:to those who seek refuge}.",
+    "english": "{0:It is he, }{2:this }{3:Viṭṭhal, }{4:who gives freedom }{1:to all who come for shelter;}",
     "words": [
       {
         "roman": "toci",
-        "gloss": "he indeed; emphatic ci"
+        "gloss": "he himself"
       },
       {
         "roman": "śaraṇāṅgatā",
-        "gloss": "to those who seek refuge"
+        "gloss": "to those who come for shelter"
       },
       {
         "roman": "hā",
-        "gloss": "this; demonstrative"
+        "gloss": "this"
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
+        "gloss": "Viṭṭhala of Paṇḍharpur; Kṛṣṇa, who stands on a brick waiting for his devotee"
       },
       {
         "roman": "muktidātā",
-        "gloss": "giver of liberation from worldly bondage"
+        "gloss": "giver of liberation"
       }
     ],
     "nameTable": false,
@@ -360,23 +360,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "toci śaraṇāṅgatā viṭṭhal muktidātā",
-    "english": "{2:Viṭṭhal}—{0:he indeed is} {3:the giver of liberation} {1:to those who seek refuge}.",
+    "english": "{0:it is he, }{2:Viṭṭhal, }{3:who gives freedom }{1:to all who come for shelter,}",
     "words": [
       {
         "roman": "toci",
-        "gloss": "he indeed; emphatic ci"
+        "gloss": "he himself"
       },
       {
         "roman": "śaraṇāṅgatā",
-        "gloss": "to those who seek refuge"
+        "gloss": "to those who come for shelter"
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
+        "gloss": "Viṭṭhala of Paṇḍharpur; Kṛṣṇa, who stands on a brick waiting for his devotee"
       },
       {
         "roman": "muktidātā",
-        "gloss": "giver of liberation from worldly bondage"
+        "gloss": "giver of liberation"
       }
     ],
     "nameTable": false,
@@ -412,15 +412,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhal jyā santāṃsamāgameṃ",
-    "english": "{0:Viṭṭhal}—{3:in }{1:whatever }{3:company }{2:of saints}.",
+    "english": "{0:Viṭṭhal }{1:who is }{3:in the company }{2:of the saints.}",
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "the deity of Paṇḍharpur, standing on a brick"
+        "gloss": "Viṭṭhala of Paṇḍharpur; Kṛṣṇa, who stands on a brick waiting for his devotee"
       },
       {
         "roman": "jyā",
-        "gloss": "whatever; oblique relative specifying the company"
+        "gloss": "who"
       },
       {
         "roman": "santāṃ",
@@ -470,11 +470,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhal guṇanidhī viṭṭhal sarva siddhī",
-    "english": "{0:Viṭṭhal is} {1:the treasure-house of virtues}; {2:Viṭṭhal is} {3:all} {4:attainments}.",
+    "english": "{0:Viṭṭhal }{1:is the treasure-house of goodness, }{2:Viṭṭhal }{3:is every }{4:perfection.}",
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
+        "gloss": "Viṭṭhala of Paṇḍharpur; Kṛṣṇa, who stands on a brick waiting for his devotee"
       },
       {
         "roman": "guṇanidhī",
@@ -482,15 +482,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
+        "gloss": "Viṭṭhala of Paṇḍharpur; Kṛṣṇa, who stands on a brick waiting for his devotee"
       },
       {
         "roman": "sarva",
-        "gloss": "all"
+        "gloss": "every"
       },
       {
         "roman": "siddhī",
-        "gloss": "accomplishments; spiritual attainments"
+        "gloss": "attainment; perfection"
       }
     ],
     "nameTable": false,
@@ -514,11 +514,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhal guṇanidhī",
-    "english": "{0:Viṭṭhal is} {1:the treasure-house of virtues}.",
+    "english": "{0:Viṭṭhal }{1:is the treasure-house of goodness.}",
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
+        "gloss": "Viṭṭhala of Paṇḍharpur; Kṛṣṇa, who stands on a brick waiting for his devotee"
       },
       {
         "roman": "guṇanidhī",
@@ -558,19 +558,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhal viṭṭhal viṭṭhal guṇanidhī",
-    "english": "{0:Viṭṭhal}. {1:Viṭṭhal}. {2:Viṭṭhal is} {3:the treasure-house of virtues}.",
+    "english": "{0:Viṭṭhal, }{1:Viṭṭhal, }{2:Viṭṭhal }{3:is the treasure-house of goodness.}",
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
+        "gloss": "Viṭṭhala of Paṇḍharpur; Kṛṣṇa, who stands on a brick waiting for his devotee"
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
+        "gloss": "Viṭṭhala of Paṇḍharpur; Kṛṣṇa, who stands on a brick waiting for his devotee"
       },
       {
         "roman": "viṭṭhal",
-        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
+        "gloss": "Viṭṭhala of Paṇḍharpur; Kṛṣṇa, who stands on a brick waiting for his devotee"
       },
       {
         "roman": "guṇanidhī",
@@ -604,11 +604,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhal guṇanidhī guṇanidhī",
-    "english": "{0:Viṭṭhal is} {1:the treasure-house of virtues}. {2:Treasure-house of virtues}.",
+    "english": "{0:Viṭṭhal }{1:is the treasure-house of goodness, }{2:the treasure-house of goodness.}",
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "Lord of Paṇḍharpur; Viṭṭhala, Viṣṇu/Kṛṣṇa"
+        "gloss": "Viṭṭhala of Paṇḍharpur; Kṛṣṇa, who stands on a brick waiting for his devotee"
       },
       {
         "roman": "guṇanidhī",
@@ -646,19 +646,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lāgalī samādhī viṭṭhalnāme",
-    "english": "{2:Through Viṭṭhal’s name}, {0:I have entered} {1:deep absorption}.",
+    "english": "{2:In Viṭṭhal’s name }{0:I have sunk }{1:into deep stillness.}",
     "words": [
       {
         "roman": "lāgalī",
-        "gloss": "has arisen; has set in"
+        "gloss": "has set in"
       },
       {
         "roman": "samādhī",
-        "gloss": "absorbed contemplation"
+        "gloss": "samādhi; complete absorption"
       },
       {
         "roman": "viṭṭhalnāme",
-        "gloss": "through the name of Viṭṭhala, Paṇḍharpur’s form of Kṛṣṇa"
+        "gloss": "in the name of Viṭṭhal"
       }
     ],
     "nameTable": false,
@@ -700,23 +700,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhalāce nām ghetā jhāle sukh",
-    "english": "{2:On uttering} {0:Viṭṭhal’s} {1:name}, {4:joy} {3:arose}.",
+    "english": "{2:As I took }{0:Viṭṭhal’s }{1:name, }{4:joy }{3:came,}",
     "words": [
       {
         "roman": "viṭṭhalāce",
-        "gloss": "of the Lord of Paṇḍharpur; Viṭṭhala, Kṛṣṇa"
+        "gloss": "of Viṭṭhala of Paṇḍharpur"
       },
       {
         "roman": "nām",
-        "gloss": "the divine name"
+        "gloss": "name"
       },
       {
         "roman": "ghetā",
-        "gloss": "on taking; while uttering"
+        "gloss": "on taking; as one says"
       },
       {
         "roman": "jhāle",
-        "gloss": "arose; came to be"
+        "gloss": "came to be"
       },
       {
         "roman": "sukh",
@@ -744,15 +744,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "goḍāvale mukh",
-    "english": "{1:The mouth} {0:became sweet}.",
+    "english": "{1:and my mouth }{0:grew sweet,}",
     "words": [
       {
         "roman": "goḍāvale",
-        "gloss": "became sweet"
+        "gloss": "grew sweet"
       },
       {
         "roman": "mukh",
-        "gloss": "the mouth"
+        "gloss": "mouth"
       }
     ],
     "nameTable": false,
@@ -776,11 +776,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā mhaṇe",
-    "english": "{0:Tukā} {1:says}:",
+    "english": "{1:says }{0:Tukā.}",
     "words": [
       {
         "roman": "tukā",
-        "gloss": "the poet Tukārām, using his signature name"
+        "gloss": "Tukārām, the poet"
       },
       {
         "roman": "mhaṇe",

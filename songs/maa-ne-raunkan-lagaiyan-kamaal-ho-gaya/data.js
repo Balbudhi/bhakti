@@ -77,7 +77,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaikārā jagdīā̃ jotā̃ vālī dā",
-    "english": "{0:A cry of victory}{3,4: to her of}{1: the burning}{2: flames!}",
+    "english": "{0:Raise the cry of victory }{3,4:for her }{1:of the burning }{2:flames!}",
     "words": [
       {
         "roman": "jaikārā",
@@ -87,7 +87,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagdīā̃",
-        "gloss": "burning; shining, feminine plural",
+        "gloss": "burning",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -105,7 +105,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dā",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -171,7 +171,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -239,11 +239,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o mā̃ ne rauṇkā̃ lagāīā̃ kamāl ho giā",
-    "english": "{0:Oh,}{1,2: Mother}{4: has brought}{3: festive splendor}{5,6,7:—what a marvel!}",
+    "english": "{0:Oh, }{1,2:Mother }{4:has brought }{3:such festive joy: }{5,6,7:what a wonder!}",
     "words": [
       {
         "roman": "o",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "Oh!",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -255,37 +255,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rauṇkā̃",
-        "gloss": "festive splendor; lively brightness",
+        "gloss": "festive joy; brightness and bustle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāīā̃",
-        "gloss": "brought about; set up, feminine plural completed action",
+        "gloss": "brought about",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kamāl",
-        "gloss": "a marvel; something wondrous",
+        "gloss": "a wonder",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become; with giā, the event or resulting state comes about",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giā",
-        "gloss": "completes ho giā: has come about or become",
+        "gloss": "has become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -341,7 +341,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃ ne rauṇkā̃ lagāīā̃ kamāl ho giā",
-    "english": "{0,1:Mother}{3: has brought}{2: festive splendor}{4,5,6:—what a marvel!}",
+    "english": "{0,1:Mother }{3:has brought }{2:such festive joy: }{4,5,6:what a wonder!}",
     "words": [
       {
         "roman": "mā̃",
@@ -351,37 +351,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rauṇkā̃",
-        "gloss": "festive splendor; lively brightness",
+        "gloss": "festive joy; brightness and bustle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāīā̃",
-        "gloss": "brought about; set up, feminine plural completed action",
+        "gloss": "brought about",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kamāl",
-        "gloss": "a marvel; something wondrous",
+        "gloss": "a wonder",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become; with giā, the event or resulting state comes about",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giā",
-        "gloss": "completes ho giā: has come about or become",
+        "gloss": "has become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -437,7 +437,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ral ke kẖuśīā̃ manāīā̃ kamāl ho giā",
-    "english": "{0,1:Together}{3: we celebrated}{2: in joy}{4,5,6:—what a marvel!}",
+    "english": "{0,1:All together }{3:we celebrated }{2:with joy: }{4,5,6:what a wonder!}",
     "words": [
       {
         "roman": "ral",
@@ -447,7 +447,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "having; links the preceding action to the main clause",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -459,25 +459,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "manāīā̃",
-        "gloss": "celebrated, feminine plural completed action",
+        "gloss": "celebrated",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kamāl",
-        "gloss": "a marvel; something wondrous",
+        "gloss": "a wonder",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become; with giā, the event or resulting state comes about",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giā",
-        "gloss": "completes ho giā: has come about or become",
+        "gloss": "has become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -539,11 +539,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o ral ke kẖuśīā̃ manāīā̃ kamāl ho giā",
-    "english": "{0:Oh,}{1,2: together}{4: we celebrated}{3: in joy}{5,6,7:—what a marvel!}",
+    "english": "{0:Oh, }{1,2:all together }{4:we celebrated }{3:with joy: }{5,6,7:what a wonder!}",
     "words": [
       {
         "roman": "o",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "Oh!",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -555,7 +555,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "having; links the preceding action to the main clause",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -567,25 +567,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "manāīā̃",
-        "gloss": "celebrated, feminine plural completed action",
+        "gloss": "celebrated",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kamāl",
-        "gloss": "a marvel; something wondrous",
+        "gloss": "a wonder",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become; with giā, the event or resulting state comes about",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giā",
-        "gloss": "completes ho giā: has come about or become",
+        "gloss": "has become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -623,11 +623,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o mā̃ ne rauṇkā̃",
-    "english": "{0:Oh,}{1,2: Mother}{3:—festive splendor…}",
+    "english": "{0:Oh, }{1,2:Mother… }{3:such festive joy…}",
     "words": [
       {
         "roman": "o",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "Oh!",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -639,13 +639,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rauṇkā̃",
-        "gloss": "festive splendor; lively brightness",
+        "gloss": "festive joy; brightness and bustle",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -681,7 +681,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho",
-        "gloss": "may there be; optative of victory",
+        "gloss": "may there be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -713,7 +713,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃ ne rauṇkā̃",
-    "english": "{0,1:Mother}{2:—festive splendor…}",
+    "english": "{0,1:Mother… }{2:such festive joy…}",
     "words": [
       {
         "roman": "mā̃",
@@ -723,13 +723,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rauṇkā̃",
-        "gloss": "festive splendor; lively brightness",
+        "gloss": "festive joy; brightness and bustle",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -797,7 +797,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lāl raṅg de bannh ke paṭke āe bhagat pyāre",
-    "english": "{3,4:Having tied on}{0,1,2: red}{5: scarves,}{7,8: the dear devotees}{6: have come.}",
+    "english": "{3,4:With }{0,1,2:red }{5:scarves }{3:tied on, }{7,8:the dear devotees }{6:have come;}",
     "words": [
       {
         "roman": "lāl",
@@ -813,7 +813,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "of; linking red color with the scarves",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -825,13 +825,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "having; conjunctive marker after bannh",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṭke",
-        "gloss": "scarves; lengths of cloth tied on as part of dress",
+        "gloss": "scarves",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -881,7 +881,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āe bhagat pyāre,",
-    "english": "{1,2:The dear devotees}{0: have come;}",
+    "english": "{1,2:the dear devotees }{0:have come;}",
     "words": [
       {
         "roman": "āe",
@@ -965,7 +965,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ḍhol te ḍagge bhaṅgaṛe pā ke khuśīā̃ manāũde sāre",
-    "english": "{0,1,2:To the beat of the drum,}{8: everyone}{3,4,5: dances bhangra}{6,7: and celebrates.}",
+    "english": "{0,1,2:to the beat of the ḍhol }{8:they all }{3,4,5:dance the bhangra }{6,7:and rejoice.}",
     "words": [
       {
         "roman": "ḍhol",
@@ -993,13 +993,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pā",
-        "gloss": "perform; do, in the expression for dancing bhangra",
+        "gloss": "perform",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having; conjunctive marker after pā",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1017,7 +1017,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāre",
-        "gloss": "all; everyone",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1049,7 +1049,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kẖuśīā̃ manāũde sāre,",
-    "english": "{2:Everyone}{1: celebrates}{0: joyfully;}",
+    "english": "{2:They all }{1:rejoice }{0:and make merry;}",
     "words": [
       {
         "roman": "kẖuśīā̃",
@@ -1065,7 +1065,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāre,",
-        "gloss": "all; everyone",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1121,7 +1121,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "deṇ mā̃ nū̃ vadhāīā̃ kamāl ho giā",
-    "english": "{0:To offer}{3: congratulations}{2: to }{1:Mother}{4,5,6:—what a marvel!}",
+    "english": "{0:to give }{1,2:Mother }{3:their congratulations: }{4,5,6:what a wonder!}",
     "words": [
       {
         "roman": "deṇ",
@@ -1137,7 +1137,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nū̃",
-        "gloss": "to; marks the recipient",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1149,19 +1149,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kamāl",
-        "gloss": "a marvel; something wondrous",
+        "gloss": "a wonder",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become; with giā, the event or resulting state comes about",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giā",
-        "gloss": "completes ho giā: has come about or become",
+        "gloss": "has become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1223,7 +1223,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āe deṇ mā̃ nū̃ vadhāīā̃ kamāl ho giā",
-    "english": "{0:They have come}{1: to offer}{4: congratulations}{3: to }{2:Mother}{5,6,7:—what a marvel!}",
+    "english": "{0:They have come }{1:to give }{2,3:Mother }{4:their congratulations: }{5,6,7:what a wonder!}",
     "words": [
       {
         "roman": "āe",
@@ -1245,7 +1245,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nū̃",
-        "gloss": "to; marks the recipient",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1257,19 +1257,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kamāl",
-        "gloss": "a marvel; something wondrous",
+        "gloss": "a wonder",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become; with giā, the event or resulting state comes about",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giā",
-        "gloss": "completes ho giā: has come about or become",
+        "gloss": "has become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1343,7 +1343,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pūjā kītī jagg vī kītā, kītā mā̃ dā pāṭh hai",
-    "english": "{0:Worship}{1: was offered,}{2: a sacrifice}{3: too}{4: was performed;}{6,7: Mother’s}{8: sacred text}{5,9: has been recited.}",
+    "english": "{0:The worship }{1:was done, }{2:the fire rite }{3:too }{4:was done, }{6,7:Mother’s }{8:sacred text }{5,9:has been read;}",
     "words": [
       {
         "roman": "pūjā",
@@ -1353,13 +1353,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kītī",
-        "gloss": "performed; did, feminine singular",
+        "gloss": "done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagg",
-        "gloss": "sacrificial rite; here ritual sacrifice, not jag, the world",
+        "gloss": "fire rite; sacrifice",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1371,13 +1371,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kītā,",
-        "gloss": "performed; did, masculine singular",
+        "gloss": "done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kītā",
-        "gloss": "performed; did, masculine singular",
+        "gloss": "done",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1389,7 +1389,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dā",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1401,7 +1401,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "is; auxiliary of the completed action",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1445,11 +1445,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kītā mā̃ dā pāṭh hai,",
-    "english": "{1,2:Mother’s}{3: sacred text}{0,4: has been recited;}",
+    "english": "{1,2:Mother’s }{3:sacred text }{0,4:has been read;}",
     "words": [
       {
         "roman": "kītā",
-        "gloss": "performed; did, masculine singular",
+        "gloss": "done",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1461,7 +1461,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dā",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1473,7 +1473,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai,",
-        "gloss": "is; auxiliary of the completed action",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1547,7 +1547,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "us gufā de viccõ maiyā rāṇī āī bhagto āp hai",
-    "english": "{2,3:From within }{0:that }{1:cave,}{4: Mother }{5:the Queen}{6,9: has come}{8: herself,}{7: O devotees.}",
+    "english": "{2,3:from within }{0:that }{1:cave, }{7:O devotees, }{4:Mother }{5:the Queen }{8:herself }{6,9:has come.}",
     "words": [
       {
         "roman": "us",
@@ -1563,7 +1563,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1587,13 +1587,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āī",
-        "gloss": "came; has come, feminine singular",
+        "gloss": "came",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagto",
-        "gloss": "O devotees!; vocative plural",
+        "gloss": "O devotees!",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1605,7 +1605,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "is; auxiliary of the completed action",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1643,17 +1643,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āī bhagto āp hai,",
-    "english": "{0,3:She has come}{2: herself,}{1: O devotees;}",
+    "english": "{2:She herself }{0,3:has come, }{1:O devotees;}",
     "words": [
       {
         "roman": "āī",
-        "gloss": "came; has come, feminine singular",
+        "gloss": "came",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagto",
-        "gloss": "O devotees!; vocative plural",
+        "gloss": "O devotees!",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1665,7 +1665,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai,",
-        "gloss": "is; auxiliary of the completed action",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1703,11 +1703,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o mā̃ ne mehrā̃",
-    "english": "{0:Oh,}{1,2: Mother}{3:—graces…}",
+    "english": "{0:Oh, }{1,2:Mother… }{3:her mercies…}",
     "words": [
       {
         "roman": "o",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "Oh!",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1719,13 +1719,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mehrā̃",
-        "gloss": "graces; acts of kindness",
+        "gloss": "mercies; kindnesses",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1757,7 +1757,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃ ne mehrā̃",
-    "english": "{0,1:Mother}{2:—graces…}",
+    "english": "{0,1:Mother… }{2:her mercies…}",
     "words": [
       {
         "roman": "mā̃",
@@ -1767,13 +1767,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mehrā̃",
-        "gloss": "graces; acts of kindness",
+        "gloss": "mercies; kindnesses",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1829,7 +1829,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃ ne mehrā̃ varasāīā̃ kamāl ho giā",
-    "english": "{0,1:Mother}{3: has showered}{2: graces}{4,5,6:—what a marvel!}",
+    "english": "{0,1:Mother }{3:has rained down }{2:her mercies: }{4,5,6:what a wonder!}",
     "words": [
       {
         "roman": "mā̃",
@@ -1839,37 +1839,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mehrā̃",
-        "gloss": "graces; acts of kindness",
+        "gloss": "mercies; kindnesses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "varasāīā̃",
-        "gloss": "showered; rained down, feminine plural",
+        "gloss": "showered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kamāl",
-        "gloss": "a marvel; something wondrous",
+        "gloss": "a wonder",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become; with giā, the event or resulting state comes about",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giā",
-        "gloss": "completes ho giā: has come about or become",
+        "gloss": "has become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1931,11 +1931,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o mā̃ ne mehrā̃ varasāīā̃ kamāl ho giā",
-    "english": "{0:Oh,}{1,2: Mother}{4: has showered}{3: graces}{5,6,7:—what a marvel!}",
+    "english": "{0:Oh, }{1,2:Mother }{4:has rained down }{3:her mercies: }{5,6,7:what a wonder!}",
     "words": [
       {
         "roman": "o",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "Oh!",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1947,37 +1947,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mehrā̃",
-        "gloss": "graces; acts of kindness",
+        "gloss": "mercies; kindnesses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "varasāīā̃",
-        "gloss": "showered; rained down, feminine plural",
+        "gloss": "showered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kamāl",
-        "gloss": "a marvel; something wondrous",
+        "gloss": "a wonder",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become; with giā, the event or resulting state comes about",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giā",
-        "gloss": "completes ho giā: has come about or become",
+        "gloss": "has become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2057,11 +2057,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kañjak rūp 'c ā ke mā̃ ne sabh nū̃ darś dikhāyā",
-    "english": "{3,4:Coming}{0,1,2: in the form of a young girl,}{5,6: Mother}{10: showed}{9: her divine presence}{8: to }{7:everyone.}",
+    "english": "{3,4:Coming }{0,1,2:as a little girl, }{5,6:Mother }{10:let }{7,8:everyone }{9:see her;}",
     "words": [
       {
         "roman": "kañjak",
-        "gloss": "a young girl; here the girl revered as the Goddess",
+        "gloss": "a little girl, honoured as the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2073,19 +2073,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "'c",
-        "gloss": "in; contracted vic",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "come; in ā ke, having come",
+        "gloss": "come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having; links the preceding action to the main clause",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2097,7 +2097,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2109,13 +2109,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nū̃",
-        "gloss": "to; marks the recipient",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darś",
-        "gloss": "sight; the sight of the divine presence",
+        "gloss": "the sight of her",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2195,7 +2195,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sabh nū̃ darś dikhāyā, mā̃ ne sabh nū̃ darś dikhāyā",
-    "english": "{3:She showed}{2: her divine presence}{1: to }{0:everyone;}{4,5: Mother}{9: showed}{8: her divine presence}{7: to }{6:everyone.}",
+    "english": "{3:she let }{0,1:everyone }{2:see her; }{4,5:Mother }{9:let }{6,7:everyone }{8:see her.}",
     "words": [
       {
         "roman": "sabh",
@@ -2205,13 +2205,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nū̃",
-        "gloss": "to; marks the recipient",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darś",
-        "gloss": "sight; the sight of the divine presence",
+        "gloss": "the sight of her",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2229,7 +2229,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2241,13 +2241,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nū̃",
-        "gloss": "to; marks the recipient",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darś",
-        "gloss": "sight; the sight of the divine presence",
+        "gloss": "the sight of her",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2321,17 +2321,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "halvā pūṛī caṇe dā bhagto mā̃ nū̃ bhog lagāyā",
-    "english": "{4:O devotees,}{3,7: an offering of}{0: sweet pudding,}{1: fried breads}{2: and chickpeas}{8: was set}{5,6: before Mother.}",
+    "english": "{4:O devotees, }{0:halvā, }{1:pūrīs }{2:and chickpeas }{3,7,8:were offered }{5,6:to Mother;}",
     "words": [
       {
         "roman": "halvā",
-        "gloss": "sweet pudding; halva",
+        "gloss": "halvā; sweet pudding",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūṛī",
-        "gloss": "fried, puffed bread; puri",
+        "gloss": "pūrīs; puffed fried breads",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2343,13 +2343,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dā",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagto",
-        "gloss": "O devotees!; vocative plural",
+        "gloss": "O devotees!",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2361,7 +2361,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nū̃",
-        "gloss": "to; marks the recipient",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2373,7 +2373,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagāyā",
-        "gloss": "presented; set before, here offered as food",
+        "gloss": "set before; offered",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2411,7 +2411,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃ nū̃ bhog lagāyā,",
-    "english": "{2:A food offering}{3: was set}{0,1: before Mother;}",
+    "english": "{2:the feast }{3:was offered }{0,1:to Mother;}",
     "words": [
       {
         "roman": "mā̃",
@@ -2421,7 +2421,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nū̃",
-        "gloss": "to; marks the recipient",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2433,7 +2433,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagāyā,",
-        "gloss": "presented; set before, here offered as food",
+        "gloss": "set before; offered",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2471,11 +2471,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o mā̃ ne maujā̃",
-    "english": "{0:Oh,}{1,2: Mother}{3:—delights…}",
+    "english": "{0:Oh, }{1,2:Mother… }{3:such delights…}",
     "words": [
       {
         "roman": "o",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "Oh!",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2487,7 +2487,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2555,11 +2555,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o mā̃ ne maujā̃ luṭāīā̃ kamāl ho giā",
-    "english": "{0:Oh,}{1,2: Mother}{4: has lavished}{3: delights}{5,6,7:—what a marvel!}",
+    "english": "{0:Oh, }{1,2:Mother }{4:has lavished }{3:such delights: }{5,6,7:what a wonder!}",
     "words": [
       {
         "roman": "o",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "Oh!",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2571,7 +2571,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2589,19 +2589,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kamāl",
-        "gloss": "a marvel; something wondrous",
+        "gloss": "a wonder",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become; with giā, the event or resulting state comes about",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giā",
-        "gloss": "completes ho giā: has come about or become",
+        "gloss": "has become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2681,17 +2681,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o kẖair jholī vic pā ke mā̃ ne bhar ditte bhaṇḍāre",
-    "english": "{0:Oh,}{4,5: placing}{1: alms}{2,3: in the outspread cloth,}{6,7: Mother}{8,9: has filled}{10: the storehouses.}",
+    "english": "{0:Oh, }{4,5:dropping }{1:her bounty }{2,3:in our laps, }{6,7:Mother }{8,9:has filled }{10:the storehouses;}",
     "words": [
       {
         "roman": "o",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "Oh!",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kẖair",
-        "gloss": "alms; a charitable gift, here Mother’s bounty",
+        "gloss": "alms; bounty",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2715,7 +2715,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "having; links the preceding action to the main clause",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2727,7 +2727,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2739,7 +2739,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ditte",
-        "gloss": "completes bhar ditte: filled fully",
+        "gloss": "filled up",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2813,11 +2813,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho bhar ditte bhaṇḍāre, mā̃ ne bhar ditte bhaṇḍāre",
-    "english": "{0:Oh,}{1,2: she has filled}{3: the storehouses;}{4,5: Mother}{6,7: has filled}{8: the storehouses.}",
+    "english": "{0:oh, }{1,2:she has filled }{3:the storehouses, }{4,5:Mother }{6,7:has filled }{8:the storehouses.}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "Oh; sung exclamation",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2829,7 +2829,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ditte",
-        "gloss": "completes bhar ditte: filled fully",
+        "gloss": "filled up",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2847,7 +2847,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2859,7 +2859,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ditte",
-        "gloss": "completes bhar ditte: filled fully",
+        "gloss": "filled up",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2927,7 +2927,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhagat lagāũde mā̃ dīā̃ bheṭā̃ gūñj rahe jaikāre",
-    "english": "{0:Devotees}{1: sing}{4: devotional songs}{2,3: to Mother;}{7: cries of victory}{5,6: resound.}",
+    "english": "{0:The devotees }{1:sing }{2,3:Mother’s }{4:songs, }{5,6,7:and the cries of victory ring out;}",
     "words": [
       {
         "roman": "bhagat",
@@ -2937,7 +2937,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagāũde",
-        "gloss": "offer; here sing devotional offerings",
+        "gloss": "offer; sing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2949,13 +2949,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dīā̃",
-        "gloss": "of; feminine plural possessive linker",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bheṭā̃",
-        "gloss": "offerings; here devotional songs offered to Mother",
+        "gloss": "songs offered to the Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2967,7 +2967,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahe",
-        "gloss": "are; continuing-action auxiliary",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3029,11 +3029,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho gūñj rahe jaikāre, gūñj rahe jaikāre",
-    "english": "{0:Oh,}{3: cries of victory}{1,2: resound;}{6: cries of victory}{4,5: resound.}",
+    "english": "{0:oh, }{3:the cries of victory }{1,2:ring out, }{6:the cries of victory }{4,5:ring out.}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "Oh; sung exclamation",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3045,7 +3045,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahe",
-        "gloss": "are; continuing-action auxiliary",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3063,7 +3063,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahe",
-        "gloss": "are; continuing-action auxiliary",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3101,7 +3101,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaikārā śerā̃vālī dā",
-    "english": "{0:A cry of victory}{1,2: to the Lion-riding Mother!}",
+    "english": "{0:Raise the cry of victory }{1,2:for the lion-riding Mother!}",
     "words": [
       {
         "roman": "jaikārā",
@@ -3117,7 +3117,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dā",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3161,11 +3161,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o mā̃ de dar te",
-    "english": "{0:Oh,}{4: at }{1,2:Mother’s }{3:threshold}…",
+    "english": "{0:Oh, }{4:at }{1,2:Mother’s }{3:door…}",
     "words": [
       {
         "roman": "o",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "Oh!",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3177,7 +3177,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3263,11 +3263,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o mā̃ de dar te har koī nihāl ho giā",
-    "english": "{0:Oh,}{4: at }{1,2:Mother’s }{3:threshold,}{5,6: everyone}{9: has }{8:become }{7:blessed and fulfilled.}",
+    "english": "{0:Oh, }{4:at }{1,2:Mother’s }{3:door }{5,6:everyone }{8,9:has found }{7:their joy complete.}",
     "words": [
       {
         "roman": "o",
-        "gloss": "Oh!; sung exclamation",
+        "gloss": "Oh!",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3279,7 +3279,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3303,25 +3303,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "koī",
-        "gloss": "someone; with har, everyone",
+        "gloss": "someone; everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nihāl",
-        "gloss": "blessed and fulfilled; overjoyed",
+        "gloss": "blissful; wholly fulfilled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become; with giā, the event or resulting state comes about",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giā",
-        "gloss": "completes ho giā: has come about or become",
+        "gloss": "has become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3383,7 +3383,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃ de dar te oh nihāl ho giā",
-    "english": "{3:At }{0,1:Mother’s }{2:threshold,}{4: that person}{7: has }{6:become }{5:blessed and fulfilled.}",
+    "english": "{3:At }{0,1:Mother’s }{2:door }{4:they }{6,7:have found }{5:their joy complete.}",
     "words": [
       {
         "roman": "mā̃",
@@ -3393,7 +3393,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "of; possessive linker",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3411,25 +3411,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "oh",
-        "gloss": "that person; he or she",
+        "gloss": "that one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nihāl",
-        "gloss": "blessed and fulfilled; overjoyed",
+        "gloss": "blissful; wholly fulfilled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become; with giā, the event or resulting state comes about",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giā",
-        "gloss": "completes ho giā: has come about or become",
+        "gloss": "has become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3485,7 +3485,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃ ne rauṇkā̃ lavāīā̃ kamāl ho giā",
-    "english": "{0,1:Mother}{2,3: has had festive splendor brought about}{4,5,6:—what a marvel!}",
+    "english": "{0,1:Mother }{3:has set going }{2:such festive joy: }{4,5,6:what a wonder!}",
     "words": [
       {
         "roman": "mā̃",
@@ -3495,37 +3495,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rauṇkā̃",
-        "gloss": "festive splendor; lively brightness",
+        "gloss": "festive joy; brightness and bustle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lavāīā̃",
-        "gloss": "caused to be set up; brought about through others, causative",
+        "gloss": "had set going",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kamāl",
-        "gloss": "a marvel; something wondrous",
+        "gloss": "a wonder",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become; with giā, the event or resulting state comes about",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giā",
-        "gloss": "completes ho giā: has come about or become",
+        "gloss": "has become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3587,7 +3587,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃ ne rauṇkā̃ lagāīā̃ kamāl ho... ho... giā...",
-    "english": "{0,1:Mother}{3: has brought}{2: festive splendor;}{4: a marvel}{5,6,7: has... has... happened…}",
+    "english": "{0,1:Mother }{3:has brought }{2:such festive joy: }{4:what a wonder }{5:this… }{6:this… }{7:is…}",
     "words": [
       {
         "roman": "mā̃",
@@ -3597,43 +3597,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "marks the agent of the completed action",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rauṇkā̃",
-        "gloss": "festive splendor; lively brightness",
+        "gloss": "festive joy; brightness and bustle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāīā̃",
-        "gloss": "brought about; set up, feminine plural completed action",
+        "gloss": "brought about",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kamāl",
-        "gloss": "a marvel; something wondrous",
+        "gloss": "a wonder",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho...",
-        "gloss": "become; with giā, the event or resulting state comes about",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho...",
-        "gloss": "become; with giā, the event or resulting state comes about",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giā...",
-        "gloss": "completes ho giā: has come about or become",
+        "gloss": "has become",
         "concept_key": "",
         "preserve_in_english": false
       }

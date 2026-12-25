@@ -134,7 +134,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hī śivā hī śivā pralayahutabhavā acalavaibhavā caṃḍikā dhūmā caṃḍikā dhūmā",
-    "english": "{0:She is }{1:Śivā}, {2:she is }{3:Śivā}, {6:born }{5:from the sacrificial offering }{4:at cosmic dissolution}, {8:of }{7:unshaken }{8:majesty}—{9:Caṇḍikā}, {10:Dhūmā}, {11:Caṇḍikā}, {12:Dhūmā}.",
+    "english": "{0:She is}{1: Śivā,}{2: she is}{3: Śivā,}{6: born}{5: from the offering}{4: at the end of all things,}{7: unshaken}{8: in her majesty,}{9: Caṇḍikā,}{10: Dhūmā,}{11: Caṇḍikā,}{12: Dhūmā.}",
     "words": [
       {
         "roman": "hī",
@@ -234,11 +234,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "manu yaṃtra taṃtra śivaśaktī parākram sīmā",
-    "english": "{5:The utmost reach} {4:of the power} {0:of sacred formulas}, {1:ritual diagrams}, {2:sacred systems of practice}, {3:Śiva and Śakti}.",
+    "english": "{5:The farthest reach}{4: of the power}{0: of mantra,}{1: of yantra,}{2: of tantra,}{3: of Śiva and Śakti.}",
     "words": [
       {
         "roman": "manu",
-        "gloss": "sacred formula; mantra in this ritual sequence"
+        "gloss": "mantra, sacred formula"
       },
       {
         "roman": "yaṃtra",
@@ -336,7 +336,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dhagadhagit dhagadhagit gātra suracakit kulākulanamit viśvapralayāṃbā",
-    "english": "{2:Her body} {0:blazes}, {1:blazes}, {4:astonishing }{3:the gods}; {7:reverenced }{5:by Kula }{6:and Akula}, {10:Mother }{9:at }{8:the world’s }{9:dissolution}.",
+    "english": "{0:Blazing,}{1: blazing}{2: is her body;}{3: the gods}{4: stand amazed;}{5: Kula}{6: and Akula}{7: bow to her,}{10: Mother}{9: at the end}{8: of the world.}",
     "words": [
       {
         "roman": "dhagadhagit",
@@ -360,11 +360,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kul",
-        "gloss": "Kula, Śakti; joined a + a"
+        "gloss": "Kula; Śakti"
       },
       {
         "roman": "ākula",
-        "gloss": "Akula, Śiva; joined a + a"
+        "gloss": "Akula; Śiva"
       },
       {
         "roman": "namit",
@@ -376,7 +376,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pralay",
-        "gloss": "dissolution; pralaya, joined a + a"
+        "gloss": "dissolution"
       },
       {
         "roman": "āṃbā",
@@ -410,7 +410,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viśvapralayāṃbā",
-    "english": "{2:Mother }{1:at }{0:the world’s }{1:dissolution}.",
+    "english": "{2:Mother}{1: at the end}{0: of the world.}",
     "words": [
       {
         "roman": "viśva",
@@ -418,7 +418,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pralay",
-        "gloss": "dissolution; pralaya, joined a + a"
+        "gloss": "dissolution"
       },
       {
         "roman": "āṃbā",
@@ -470,7 +470,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "agha kṛtrim bhakṣiṇī jīv prāṇ śivasāṃbā",
-    "english": "{2:Devourer} {0:of evil} {1:and artifice}; {3:the life} {4:and breath} {5:of Sāmba Śiva}.",
+    "english": "{2:She devours}{0: sin}{1: and falsehood;}{3: she is the life}{4: and breath}{5: of Sāmba Śiva.}",
     "words": [
       {
         "roman": "agha",
@@ -566,7 +566,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kitī veṣ kitī veṣ karisī jagapoṣ dev jayaghoṣ stavitī rudrāṇī",
-    "english": "{0:How many} {1:guises}, {2:how many} {3:guises} {4:you assume}, {5:nourishing the world}! {6:The gods} {8:praise} {9:Rudrāṇī} {7:with shouts of acclaim}.",
+    "english": "{0:How many}{1: guises,}{2: how many}{3: guises}{4: you put on,}{5: nourishing the world!}{6: The gods}{7: shout victory}{8: and praise}{9: Rudrāṇī.}",
     "words": [
       {
         "roman": "kitī",
@@ -630,7 +630,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "stavitī rudrāṇī",
-    "english": "{0:They praise} {1:Rudrāṇī}.",
+    "english": "{0:They praise}{1: Rudrāṇī.}",
     "words": [
       {
         "roman": "stavitī",
@@ -686,7 +686,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kadhī vidhavā kadhī saubhāgya mukuṭ mahārāṇī",
-    "english": "{0:Sometimes} {1:a widow}, {2:sometimes} {5:the great queen}, {4:the crown} {3:of marital good fortune}.",
+    "english": "{0:Now}{1: a widow,}{2: now}{5: the great queen,}{4: crown}{3: of wedded fortune.}",
     "words": [
       {
         "roman": "kadhī",
@@ -770,7 +770,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maṇīpadak maṇīpadak hār śubh tilak rathadhvaj kāk hṛtkamalavāsī",
-    "english": "{0:Jeweled pendants}, {1:jeweled pendants}, {2:necklaces}, {3:an auspicious} {4:forehead mark}; {6:a crow} {5:on the chariot-banner}; {7:dwelling in the heart-lotus}.",
+    "english": "{0:Jewelled pendants,}{1: jewelled pendants,}{2: necklaces,}{3: the auspicious}{4: mark on her brow,}{6: a crow}{5: on the banner of her chariot,}{7: living in the lotus of the heart.}",
     "words": [
       {
         "roman": "maṇīpadak",
@@ -832,7 +832,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jagatatrayavāsī",
-    "english": "{2:Dwelling }{1:in the three }{0:worlds}.",
+    "english": "{2:Living}{1: in all three}{0: worlds.}",
     "words": [
       {
         "roman": "jagata",
@@ -886,7 +886,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kitī śākinī ḍākinī pādasevanī dāsī",
-    "english": "{0:How many} {1:Śākinīs} {2:and Ḍākinīs}, {4:handmaids} {3:serving at her feet}!",
+    "english": "{0:How many}{1: Śākinīs}{2: and Ḍākinīs}{3: serve at her feet}{4: as her maids!}",
     "words": [
       {
         "roman": "kitī",
@@ -948,7 +948,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "siṃhāsanī siṃhāsanī śrī dhūmāvatī sadguṇaśīlā",
-    "english": "{0:On the throne}, {1:on the throne}, {2:revered} {3:Dhūmāvatī}, {4:of virtuous character}.",
+    "english": "{0:On her throne,}{1: on her throne,}{2: Śrī}{3: Dhūmāvatī,}{4: noble in nature.}",
     "words": [
       {
         "roman": "siṃhāsanī",
@@ -992,7 +992,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "guṇaśīlā guṇaśīlā",
-    "english": "{0:Of virtuous character}, {1:of virtuous character}.",
+    "english": "{0:Noble in nature,}{1: noble in nature.}",
     "words": [
       {
         "roman": "guṇaśīlā",
@@ -1036,7 +1036,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāmasavya kāmeśvarī lalitā śāmalā",
-    "english": "{0:To left and right}, {1:Kāmeśvarī}, {2:Lalitā}, {3:Śāmalā}.",
+    "english": "{0:On either side}{1: Kāmeśvarī,}{2: Lalitā,}{3: Śāmalā.}",
     "words": [
       {
         "roman": "vāmasavya",
@@ -1070,7 +1070,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śāmalā",
-    "english": "{0:Śāmalā}.",
+    "english": "{0:Śāmalā.}",
     "words": [
       {
         "roman": "śāmalā",
@@ -1116,7 +1116,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "parivār chinnamastā navacaṃḍī bagaḷā śrībālā",
-    "english": "{0:The attendant circle}: {1:Chinnamastā}, {2:the nine Caṇḍīs}, {3:Bagaḷā}, {4:Śrī Bālā}.",
+    "english": "{0:Around her}{1: Chinnamastā,}{2: the nine Caṇḍīs,}{3: Bagaḷā,}{4: Śrī Bālā.}",
     "words": [
       {
         "roman": "parivār",
@@ -1154,7 +1154,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrībālā",
-    "english": "{0:Śrī Bālā}.",
+    "english": "{0:Śrī Bālā.}",
     "words": [
       {
         "roman": "śrībālā",
@@ -1218,23 +1218,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "atighor atighor ghor durvār sṛṣṭisaṃhār sahaj kari līlā",
-    "english": "{0:Exceedingly terrible}, {1:exceedingly terrible}, {2:terrible}, {3:irresistible}; {6:she performs} {4:creation and destruction} {5:with natural ease}, {7:as play}.",
+    "english": "{0:Most terrible,}{1: most terrible,}{2: terrible,}{3: not to be withstood,}{4: she makes and unmakes the world}{5: with such ease,}{6: she does it}{7: as play.}",
     "words": [
       {
         "roman": "atighor",
-        "gloss": "exceedingly terrible; intensely fearsome"
+        "gloss": "most terrible"
       },
       {
         "roman": "atighor",
-        "gloss": "exceedingly terrible; intensely fearsome"
+        "gloss": "most terrible"
       },
       {
         "roman": "ghor",
-        "gloss": "terrible; fearsome"
+        "gloss": "terrible"
       },
       {
         "roman": "durvār",
-        "gloss": "irresistible; impossible to check"
+        "gloss": "irresistible"
       },
       {
         "roman": "sṛṣṭisaṃhār",
@@ -1242,15 +1242,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "sahaj",
-        "gloss": "spontaneously; with natural ease"
+        "gloss": "with natural ease"
       },
       {
         "roman": "kari",
-        "gloss": "does; performs"
+        "gloss": "performs"
       },
       {
         "roman": "līlā",
-        "gloss": "play; free activity of the deity"
+        "gloss": "play"
       }
     ],
     "nameTable": false,
@@ -1280,7 +1280,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sahaj kari līlā",
-    "english": "{1:She performs} {2:her play} {0:with natural ease}.",
+    "english": "{0:With such ease}{1: she plays}{2: her play.}",
     "words": [
       {
         "roman": "sahaj",
@@ -1340,7 +1340,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "udayāsta madhya prauḍh vṛddha mugdhā bālā",
-    "english": "{0:At rising and setting}, {1:and in between}: {2:mature}, {3:aged}, {4:an innocent maiden}, {5:a girl}.",
+    "english": "{0:At the rising, at the setting,}{1: in between:}{2: a grown woman,}{3: an old woman,}{4: an innocent maiden,}{5: a little girl.}",
     "words": [
       {
         "roman": "udayāsta",
@@ -1418,7 +1418,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ṣaṭcakra ṣaṭcakra arcanāpātra sudīkṣā maṃtra harṣa madhudhārā",
-    "english": "{0:In the six subtle centers}, {1:in the six subtle centers}, {2:the worthy recipient of worship}; {3:auspicious initiation}, {4:sacred formula}, {6:a stream of the honey} {5:of joy}.",
+    "english": "{0:In the six centres,}{1: in the six centres,}{2: the one we worship;}{3: blessed initiation,}{4: mantra,}{5: joy’s}{6: stream of honey.}",
     "words": [
       {
         "roman": "ṣaṭcakra",
@@ -1470,7 +1470,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "harṣa madhudhārā",
-    "english": "{1:A stream of the honey} {0:of joy}.",
+    "english": "{0:Joy’s}{1: stream of honey.}",
     "words": [
       {
         "roman": "harṣa",
@@ -1526,7 +1526,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvātma śaktī laya śuddha śāṃbhavī mudrā",
-    "english": "{2:Absorption} {1:of power} {0:in the Self of all}; {3:the pure} {4:Śāmbhavī} {5:contemplative seal}.",
+    "english": "{1:Power}{2: melting}{0: into the Self of all,}{3: the pure}{4: Śāmbhavī}{5: seal.}",
     "words": [
       {
         "roman": "sarvātma",
@@ -1538,7 +1538,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "laya",
-        "gloss": "dissolution; absorption"
+        "gloss": "dissolving, absorption"
       },
       {
         "roman": "śuddha",
@@ -1546,11 +1546,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "śāṃbhavī",
-        "gloss": "of Śambhu, the source of well-being; contemplative practice associated with Śiva"
+        "gloss": "of Śambhu, Śiva; the Śāmbhavī practice of yoga"
       },
       {
         "roman": "mudrā",
-        "gloss": "seal; a gesture or yogic stance of contemplation"
+        "gloss": "seal, a yogic stance"
       }
     ],
     "nameTable": false,
@@ -1622,7 +1622,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "guru vandū guru vandū amṛta pūrṇeṃdū yoni cidbiṃdū manonmanī kāmā",
-    "english": "{1:I bow to} {0:the guru}, {3:I bow to} {2:the guru}—{4:nectarean} {5:full moon}; {6:womb}, {7:point of consciousness}; {9:desire} {8:in the state beyond mind}.",
+    "english": "{1:I bow to}{0: the guru,}{3: I bow to}{2: the guru,}{5: full moon}{4: of nectar;}{6: the womb,}{7: the point of consciousness,}{9: desire}{8: where the mind is left behind.}",
     "words": [
       {
         "roman": "guru",
@@ -1686,7 +1686,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "manonmanī kāmā",
-    "english": "{1:Desire} {0:in the state beyond mind}.",
+    "english": "{1:Desire}{0: where the mind is left behind.}",
     "words": [
       {
         "roman": "manonmanī",
@@ -1730,7 +1730,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gūḍhātmaśaktī āliṃgan cidratī vāmā",
-    "english": "{1:Embrace} {0:of the hidden Self’s power}; {2:delight in consciousness}; {3:the beautiful woman}.",
+    "english": "{1:The embrace}{0: of the hidden Self’s power,}{2: love’s delight in consciousness,}{3: the beautiful woman.}",
     "words": [
       {
         "roman": "gūḍhātmaśaktī",
@@ -1806,7 +1806,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "balihavan balihavan dṛśya paśuhanan bodhaghaṭ pūrṇa śākta satpūjā",
-    "english": "{0:Offering and fire oblation}, {1:offering and fire oblation}—{3:slaying the sacrificial beast} {2:of the perceived world}; {4:the vessel of awareness} {5:full}: {7:true worship} {6:of Śakti}.",
+    "english": "{0:Offering and fire,}{1: offering and fire:}{2: the world we see}{3: is the beast that is slain,}{4: the jar of awareness}{5: is full:}{6: this is Śakti’s}{7: true worship.}",
     "words": [
       {
         "roman": "balihavan",
@@ -1862,7 +1862,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śākta satpūjā",
-    "english": "{1:True worship} {0:of Śakti}.",
+    "english": "{0:Śakti’s}{1: true worship.}",
     "words": [
       {
         "roman": "śākta",
@@ -1912,7 +1912,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahāsmaśānī śiva pretāsanī prasanna hutajā",
-    "english": "{0:In the great cremation ground}, {2:seated on the corpse} {1:of Śiva}, {3:gracious}, {4:born from the sacrificial offering}.",
+    "english": "{0:On the great burning ground,}{2: seated on the corpse}{1: of Śiva,}{3: gracious,}{4: born from the offering.}",
     "words": [
       {
         "roman": "mahāsmaśānī",
@@ -1986,7 +1986,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahākālī mahākālī trikuṭagirivāsinī hī śivā",
-    "english": "{0:Mahākālī}, {1:Mahākālī}, {4:dwelling }{3:on Mount }{2:Trikuṭa}—{5:she is }{6:Śivā}.",
+    "english": "{0:Mahākālī,}{1: Mahākālī,}{4: who lives on}{3: Mount}{2: Trikuṭa:}{5: she is}{6: Śivā.}",
     "words": [
       {
         "roman": "mahākālī",
@@ -2038,7 +2038,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hī śivā",
-    "english": "{0,1:She is Śivā}.",
+    "english": "{0,1:She is Śivā.}",
     "words": [
       {
         "roman": "hī",
@@ -2094,7 +2094,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ucchiṣṭasudhāgamadāyinī hī śivā",
-    "english": "{3:She who grants }{2:the flow }{0:of remnant-}{1:nectar}—{4:she is }{5:Śivā}.",
+    "english": "{3:She who gives}{2: the flow}{1: of nectar}{0: left from the offering:}{4: she is}{5: Śivā.}",
     "words": [
       {
         "roman": "ucchiṣṭa",
@@ -2102,7 +2102,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sudh",
-        "gloss": "nectar; sudhā, joined ā + ā"
+        "gloss": "nectar"
       },
       {
         "roman": "āgama",
@@ -2154,7 +2154,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saubhāgya vaṃśavardhinī hī śivā",
-    "english": "{0:Marital good fortune}, {1:she who increases the lineage}—{2,3:she is Śivā}.",
+    "english": "{0:Wedded good fortune,}{1: she who makes the family line grow:}{2: she is}{3: Śivā.}",
     "words": [
       {
         "roman": "saubhāgya",
@@ -2260,7 +2260,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīstavan śrīstavan dhūp jap manan parāṃbā śaraṇ cijjvalajjvālā",
-    "english": "{1:Praise }{0:of the goddess}, {3:praise }{2:of the goddess}, {4:incense}, {5:sacred repetition}, {6:contemplation}; {9:refuge in} {7:the supreme }{8:Mother}, {12:the flame }{11:blazing }{10:with consciousness}.",
+    "english": "{1:Praise}{0: of the Goddess,}{3: praise}{2: of the Goddess,}{4: incense,}{5: the chanted name,}{6: reflection;}{9: refuge in}{7: the supreme}{8: Mother,}{12: the flame}{11: that blazes}{10: with consciousness.}",
     "words": [
       {
         "roman": "śrī",
@@ -2284,7 +2284,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jap",
-        "gloss": "repetition of a sacred formula"
+        "gloss": "repeating the sacred name"
       },
       {
         "roman": "manan",
@@ -2292,7 +2292,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "par",
-        "gloss": "supreme; parā, joined ā + a"
+        "gloss": "supreme"
       },
       {
         "roman": "āṃbā",
@@ -2304,11 +2304,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "cij",
-        "gloss": "consciousness; cit, t changed to j before j"
+        "gloss": "consciousness"
       },
       {
         "roman": "jvalaj",
-        "gloss": "blazing; jvalat, t changed to j before j"
+        "gloss": "blazing"
       },
       {
         "roman": "jvālā",
@@ -2342,15 +2342,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cijjvalajjvālā",
-    "english": "{2:The flame }{1:blazing }{0:with consciousness}.",
+    "english": "{2:The flame}{1: that blazes}{0: with consciousness.}",
     "words": [
       {
         "roman": "cij",
-        "gloss": "consciousness; cit, t changed to j before j"
+        "gloss": "consciousness"
       },
       {
         "roman": "jvalaj",
-        "gloss": "blazing; jvalat, t changed to j before j"
+        "gloss": "blazing"
       },
       {
         "roman": "jvālā",
@@ -2396,7 +2396,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "priya śaṃkar cinmārtāṃḍa vīrya pratipālā",
-    "english": "{0:Whose beloved is} {1:Śaṅkara}, {4:preserving} {3:the generative power} {2:of the sun of consciousness}.",
+    "english": "{0:She whose beloved is}{1: Śaṅkara,}{4: who keeps alive}{3: the strength}{2: of the sun of consciousness.}",
     "words": [
       {
         "roman": "priya",
@@ -2747,10 +2747,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 76.4,
-    "end": 79.0
+    "end": 79
   },
   {
-    "start": 79.0,
+    "start": 79,
     "end": 84.4
   },
   {
@@ -2819,10 +2819,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 173.9,
-    "end": 179.0
+    "end": 179
   },
   {
-    "start": 179.0,
+    "start": 179,
     "end": 187.4
   },
   {
@@ -2835,10 +2835,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 194.8,
-    "end": 203.0
+    "end": 203
   },
   {
-    "start": 203.0,
+    "start": 203,
     "end": 205.2
   },
   {
@@ -2859,18 +2859,18 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 224.6,
-    "end": 226.0
+    "end": 226
   },
   {
-    "start": 226.0,
+    "start": 226,
     "end": 231.3
   },
   {
     "start": 231.3,
-    "end": 233.0
+    "end": 233
   },
   {
-    "start": 233.0,
+    "start": 233,
     "end": 241.3
   },
   {
@@ -2895,14 +2895,14 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 273.3,
-    "end": 275.0
+    "end": 275
   },
   {
-    "start": 275.0,
-    "end": 279.0
+    "start": 275,
+    "end": 279
   },
   {
-    "start": 279.0,
+    "start": 279,
     "end": 280.3
   },
   {

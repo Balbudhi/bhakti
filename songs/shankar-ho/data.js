@@ -344,23 +344,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jo bhī prāṇī bhagavān śiv kī bhakti sacce man se kartā hai, uskī sārī icchāeṁ pūrī ho jātī haiṁ. vo manvāñchit phal pātā hai. brahmā aur viṣṇu bhī jinkā dhyān lagāte haiṁ, vo mahātapasvī bhav-bhañjan svayaṁ bhav-sāgar pār karāeṅge. vo baṛe bhole haiṁ, baṛe dayālu haiṁ, baṛe kṛpālu haiṁ.",
-    "english": "{0,1,2:Whoever}{6,10,11: worships}{3,4,5: Lord Śiva}{9: with}{7: a sincere}{8: heart}{12,18: has}{13: every}{14: wish}{15,16,17: fulfilled.}{19,22,23: They receive}{20,21: the fruit their heart desires.}{28: He is the one on whom}{27: even}{24,25,26: Brahmā and Viṣṇu}{29,30,31: meditate;}{32,33: that great ascetic,}{34: destroyer of worldly bondage,}{35: will himself}{37,38: ferry them across}{36: the ocean of worldly existence.}{39: He }{42:is}{40: utterly}{41: simple-hearted,}{43: deeply}{44,45: compassionate,}{46: and abundantly}{47,48: gracious.}",
+    "english": "{0,1,2:Whoever }{6,10,11:worships }{3,4,5:Lord Śiva }{9:with }{7:a true }{8:heart }{12,18:has }{13:every }{14:wish }{15,16,17:fulfilled, }{19,22,23:and receives }{20,21:the fruit their heart desires. }{28:He on whom }{27:even }{24,25,26:Brahmā and Viṣṇu }{29,30,31:meditate, }{32,33:that great ascetic, }{34:breaker of this world’s bonds, }{35:will himself }{37,38:carry them across }{36:the ocean of this world. }{39:He }{42:is }{40:so }{41:simple-hearted, }{43:so }{44,45:compassionate, }{46:so }{47,48:gracious.}",
     "words": [
       {
         "roman": "jo",
-        "gloss": "whichever / whoever",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "even / also",
+        "gloss": "even",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇī",
-        "gloss": "living being / creature",
+        "gloss": "living being",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -372,7 +372,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; the great yogi; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -384,43 +384,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion / worship",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sacce",
-        "gloss": "true / sincere",
+        "gloss": "true",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "man",
-        "gloss": "heart / mind",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "with / from",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kartā",
-        "gloss": "does / performs",
+        "gloss": "the maker",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai,",
-        "gloss": "is (auxiliary: performs)",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uskī",
-        "gloss": "his / their",
+        "gloss": "their",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -432,13 +432,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "icchāeṁ",
-        "gloss": "wishes / desires",
+        "gloss": "wish",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūrī",
-        "gloss": "fulfilled / complete",
+        "gloss": "fulfilled",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -450,7 +450,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jātī",
-        "gloss": "go (auxiliary: become completely)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -462,37 +462,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "vo",
-        "gloss": "that person / he",
+        "gloss": "that person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "manvāñchit",
-        "gloss": "heart-desired / wished-for",
+        "gloss": "desired by the heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phal",
-        "gloss": "fruit / reward",
+        "gloss": "fruit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pātā",
-        "gloss": "receives / obtains",
+        "gloss": "receives",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai.",
-        "gloss": "is (auxiliary: obtains)",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "brahmā",
-        "gloss": "creator deity of the cosmic triad",
+        "gloss": "the Creator; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -504,43 +504,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṣṇu",
-        "gloss": "deity who preserves cosmic order",
+        "gloss": "all-pervading one; the Preserver; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "even / also",
+        "gloss": "even",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jinkā",
-        "gloss": "upon whom / whose",
+        "gloss": "on whom",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyān",
-        "gloss": "meditation / deep contemplation",
+        "gloss": "meditation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāte",
-        "gloss": "fix / place",
+        "gloss": "fix",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ,",
-        "gloss": "do (auxiliary: meditate upon)",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vo",
-        "gloss": "that / he",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -552,19 +552,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhav-bhañjan",
-        "gloss": "destroyer of worldly bondage",
+        "gloss": "breaker of the bonds of this world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svayaṁ",
-        "gloss": "himself / in person",
+        "gloss": "himself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhav-sāgar",
-        "gloss": "ocean of worldly existence",
+        "gloss": "ocean of this world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -576,7 +576,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karāeṅge.",
-        "gloss": "will cause to cross / will ferry across",
+        "gloss": "will take",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -588,55 +588,55 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṛe",
-        "gloss": "exceedingly / very",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhole",
-        "gloss": "innocent / simple-hearted",
+        "gloss": "simple-hearted, guileless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ,",
-        "gloss": "is (honorific)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baṛe",
-        "gloss": "exceedingly / very",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayālu",
-        "gloss": "merciful / compassionate",
+        "gloss": "compassionate",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ,",
-        "gloss": "is (honorific)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baṛe",
-        "gloss": "exceedingly / very",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpālu",
-        "gloss": "gracious / benevolent",
+        "gloss": "gracious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ.",
-        "gloss": "is (honorific)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -673,7 +673,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum śaṅkar ho avināśī",
-    "english": "{0:You}{2: are}{1: Shankar,}{3: imperishable,}",
+    "english": "{0:You }{2:are }{1:Śaṅkara, }{3:the Undying,}",
     "words": [
       {
         "roman": "tum",
@@ -695,7 +695,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "avināśī",
-        "gloss": "imperishable / indestructible",
+        "gloss": "undying; imperishable",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -744,7 +744,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sab jan ke tum śubhkārī ho",
-    "english": "{3,5:you}{4: bring auspiciousness}{0,1,2: to all,}",
+    "english": "{3,5:you }{4:bring good }{0,1,2:to everyone.}",
     "words": [
       {
         "roman": "sab",
@@ -754,13 +754,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jan",
-        "gloss": "people / living beings",
+        "gloss": "people",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of / for",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -772,7 +772,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śubhkārī",
-        "gloss": "beneficent / bringer of auspiciousness",
+        "gloss": "bringer of good",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -815,11 +815,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dīnadayālu more prabhu jī",
-    "english": "{0:Compassionate to the humble,}{1: my}{2,3: revered Lord,}",
+    "english": "{0:Merciful to the poor, }{1:my }{2,3:dear Lord,}",
     "words": [
       {
         "roman": "dīnadayālu",
-        "gloss": "compassionate to the humble / merciful to the destitute",
+        "gloss": "compassionate to the humble",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -831,13 +831,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord / Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honored (honorific particle)",
+        "gloss": "dear; revered",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -868,11 +868,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śiv śaṅkar avināśī",
-    "english": "{0:Shiva}{1: Shankar,}{2: imperishable,}",
+    "english": "{0:Śiva }{1:Śaṅkara, }{2:the Undying,}",
     "words": [
       {
         "roman": "śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; the great yogi; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -884,7 +884,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "avināśī",
-        "gloss": "imperishable / indestructible",
+        "gloss": "undying; imperishable",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -927,23 +927,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prabhu jī śiv śaṅkar avināśī",
-    "english": "{0,1:Revered Lord,}{2: Shiva}{3: Shankar,}{4: imperishable,}",
+    "english": "{0,1:dear Lord }{2:Śiva }{3:Śaṅkara, }{4:the Undying.}",
     "words": [
       {
         "roman": "prabhu",
-        "gloss": "Lord / Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honored (honorific particle)",
+        "gloss": "dear; revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiv",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "auspicious one; the great yogi; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -955,7 +955,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "avināśī",
-        "gloss": "imperishable",
+        "gloss": "undying; imperishable",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -998,7 +998,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bholenāth kī bhakti kare jo",
-    "english": "{4:Whoever}{2,3: worships}{0,1: Bholenath,}",
+    "english": "{4:Whoever }{2,3:worships }{0,1:Bholenāth}",
     "words": [
       {
         "roman": "bholenāth",
@@ -1014,19 +1014,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion / worship",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kare",
-        "gloss": "does / performs",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "whoever / he who",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1063,29 +1063,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "manvāñchit phal pāve vo",
-    "english": "{2,3:they receive}{0,1: the fruit their heart desires.}",
+    "english": "{2,3:receives }{0,1:the fruit their heart desires.}",
     "words": [
       {
         "roman": "manvāñchit",
-        "gloss": "heart-desired / wished-for",
+        "gloss": "heart-desired",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phal",
-        "gloss": "fruit / reward",
+        "gloss": "fruit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāve",
-        "gloss": "obtains / receives",
+        "gloss": "obtains",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vo",
-        "gloss": "that person / he",
+        "gloss": "that person",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1146,7 +1146,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum hī gagan ho tum hī agan ho",
-    "english": "{0:You }{1:alone}{2,3: are the sky,}{4: you }{5:alone}{6,7: are the fire,}",
+    "english": "{0,1:You }{3:are }{2:the sky, }{4,5:you }{7:are }{6:the fire,}",
     "words": [
       {
         "roman": "tum",
@@ -1156,13 +1156,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone / indeed (emphatic)",
+        "gloss": "alone; none but you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gagan",
-        "gloss": "sky / ether / space",
+        "gloss": "sky",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1180,7 +1180,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone / indeed (emphatic)",
+        "gloss": "alone; none but you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1235,7 +1235,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sab jan ke maṅgalkārī ho",
-    "english": "{4:you}{3: bring well-being}{0,1,2: to all.}",
+    "english": "{4:you }{3:bring blessing }{0,1,2:to everyone.}",
     "words": [
       {
         "roman": "sab",
@@ -1245,19 +1245,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jan",
-        "gloss": "people / beings",
+        "gloss": "people",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of / for",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maṅgalkārī",
-        "gloss": "bringer of welfare / auspiciousness-bestowing",
+        "gloss": "bringer of welfare",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1306,7 +1306,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum śaṅkar avināśī prabhu jī",
-    "english": "{0:You are}{1: Shankar,}{2: imperishable,}{3,4: revered Lord,}",
+    "english": "{0:You are }{1:Śaṅkara, }{2:the Undying, }{3,4:dear Lord,}",
     "words": [
       {
         "roman": "tum",
@@ -1322,7 +1322,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "avināśī",
-        "gloss": "imperishable",
+        "gloss": "undying; imperishable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1334,7 +1334,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jī",
-        "gloss": "honored (honorific particle)",
+        "gloss": "dear; revered",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1365,7 +1365,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum śaṅkar avināśī",
-    "english": "{0:You are}{1: Shankar,}{2: imperishable,}",
+    "english": "{0:you are }{1:Śaṅkara, }{2:the Undying.}",
     "words": [
       {
         "roman": "tum",
@@ -1381,7 +1381,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "avināśī",
-        "gloss": "imperishable",
+        "gloss": "undying; imperishable",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1430,7 +1430,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum ho kartā tum ho hartā",
-    "english": "{0:You }{1:are}{2: the creator,}{3: you }{4:are}{5: the destroyer,}",
+    "english": "{0:You }{1:are }{2:the maker, }{3:you }{4:are }{5:the destroyer,}",
     "words": [
       {
         "roman": "tum",
@@ -1446,7 +1446,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kartā",
-        "gloss": "the creator / the doer",
+        "gloss": "the maker",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1464,7 +1464,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hartā",
-        "gloss": "the destroyer / the remover (of troubles/life)",
+        "gloss": "the destroyer",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1507,7 +1507,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum prabhu sabke rakhvāle ho",
-    "english": "{0:You,}{1: Lord,}{3,4: are the protector}{2: of all.}",
+    "english": "{0:you, }{1:Lord, }{3,4:watch over }{2:us all.}",
     "words": [
       {
         "roman": "tum",
@@ -1523,13 +1523,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sabke",
-        "gloss": "of everyone / of all",
+        "gloss": "of everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rakhvāle",
-        "gloss": "protector / guardian / keeper",
+        "gloss": "protector",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1572,29 +1572,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "brahmā viṣṇu dhyān lagāveṁ",
-    "english": "{0:Brahmā}{1: and Viṣṇu}{2,3: meditate on you,}",
+    "english": "{0:Brahmā }{1:and Viṣṇu }{2,3:meditate on you;}",
     "words": [
       {
         "roman": "brahmā",
-        "gloss": "creator deity of the cosmic triad",
+        "gloss": "the Creator; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viṣṇu",
-        "gloss": "deity who preserves cosmic order",
+        "gloss": "all-pervading one; the Preserver; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyān",
-        "gloss": "meditation / contemplation",
+        "gloss": "meditation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāveṁ",
-        "gloss": "fix / engage in",
+        "gloss": "fix",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1637,17 +1637,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sabko sukh tum dete ho",
-    "english": "{2,3,4:you give}{1: happiness}{0: to all.}",
+    "english": "{2,3,4:you give }{1:joy }{0:to all.}",
     "words": [
       {
         "roman": "sabko",
-        "gloss": "to all / to everyone",
+        "gloss": "to all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukh",
-        "gloss": "happiness / peace / comfort",
+        "gloss": "happiness",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1659,13 +1659,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dete",
-        "gloss": "give / bestow",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "do (habitual auxiliary: give)",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1702,7 +1702,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum bhav-bhañjan śubhkārī ho",
-    "english": "{0:You }{3:are}{1: the destroyer of worldly bondage,}{2: the bringer of auspiciousness,}",
+    "english": "{0:You }{3:are }{1:the breaker of this world’s bonds, }{2:the bringer of good;}",
     "words": [
       {
         "roman": "tum",
@@ -1712,13 +1712,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhav-bhañjan",
-        "gloss": "destroyer of worldly bondage / shatterer of transmigration",
+        "gloss": "breaker of the bonds of this world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śubhkārī",
-        "gloss": "beneficent / bringer of auspiciousness",
+        "gloss": "bringer of good",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1761,11 +1761,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhav-sāgar tum pār karāvo",
-    "english": "{1:You}{2,3: ferry us across}{0: the ocean of worldly existence.}",
+    "english": "{1,3:carry us }{2:across }{0:the ocean of this world.}",
     "words": [
       {
         "roman": "bhav-sāgar",
-        "gloss": "ocean of worldly existence",
+        "gloss": "ocean of this world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1783,7 +1783,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karāvo",
-        "gloss": "ferry / cause to cross",
+        "gloss": "take",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1832,11 +1832,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāśī meṁ kailāś meṁ ho tum",
-    "english": "{5:You }{4:are}{0,1: in Kashi}{2,3: and Kailash,}",
+    "english": "{5:You }{4:are }{0,1:in Kāśī }{2,3:and on Kailāsa,}",
     "words": [
       {
         "roman": "kāśī",
-        "gloss": "Varanasi / sacred city of Shiva",
+        "gloss": "Kāśī; Śiva’s holy city, Vārāṇasī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1848,7 +1848,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kailāś",
-        "gloss": "sacred mountain abode",
+        "gloss": "Śiva’s mountain home; Kailāsa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1909,29 +1909,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sakal jagat ke hitkārī ho",
-    "english": "{4:you are}{3: the benefactor}{2: of}{0: the entire}{1: universe.}",
+    "english": "{4:you are }{3:the friend }{2:of }{0:the whole }{1:world.}",
     "words": [
       {
         "roman": "sakal",
-        "gloss": "all / entire",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagat",
-        "gloss": "world / universe",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of / for",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hitkārī",
-        "gloss": "benefactor / well-wisher / one who does good",
+        "gloss": "one who does good; well-wisher",
         "concept_key": "",
         "preserve_in_english": false
       },

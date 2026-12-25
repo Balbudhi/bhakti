@@ -38,7 +38,7 @@ window.SONG_LINES = {
   "l001": {
     "source": "ஓம் நமச்சிவாய",
     "roman": "ōm namaccivāya",
-    "english": "{0:Oṃ}, {1:obeisance to Śiva}.",
+    "english": "{0:Oṃ, }{1:homage to Śiva.}",
     "words": [
       {
         "roman": "ōm",
@@ -46,7 +46,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaccivāya",
-        "gloss": "obeisance to the auspicious one; Śiva; five-syllable salutation"
+        "gloss": "homage to Śiva; the five-syllable mantra"
       }
     ],
     "sourceWords": [
@@ -68,15 +68,15 @@ window.SONG_LINES = {
   "l002": {
     "source": "நமச்சிவாய வாழ்க",
     "roman": "namaccivāya vāḻka",
-    "english": "{1:May} “{0:Obeisance to Śiva}” {1:flourish}!",
+    "english": "{1:Long live }{0:“Homage to Śiva”!}",
     "words": [
       {
         "roman": "namaccivāya",
-        "gloss": "obeisance to the auspicious one; Śiva; five-syllable salutation"
+        "gloss": "homage to Śiva; the five-syllable mantra"
       },
       {
         "roman": "vāḻka",
-        "gloss": "may it flourish; hail"
+        "gloss": "long may it live"
       }
     ],
     "sourceWords": [
@@ -98,19 +98,19 @@ window.SONG_LINES = {
   "l003": {
     "source": "நாதன் தாள் வாழ்க",
     "roman": "nātaṉ tāḷ vāḻka",
-    "english": "{2:May} {0:the Lord’s} {1:feet} {2:flourish}!",
+    "english": "{2:Long live }{0:the Lord’s }{1:feet!}",
     "words": [
       {
         "roman": "nātaṉ",
-        "gloss": "master; protector; sovereign ruler"
+        "gloss": "of the Lord"
       },
       {
         "roman": "tāḷ",
-        "gloss": "sacred feet"
+        "gloss": "feet"
       },
       {
         "roman": "vāḻka",
-        "gloss": "may they flourish; hail"
+        "gloss": "long may they live"
       }
     ],
     "sourceWords": [
@@ -138,11 +138,11 @@ window.SONG_LINES = {
   "l004": {
     "source": "இமைப்பொழுதும் என் நெஞ்சில்",
     "roman": "imaippoḻutum eṉ neñcil",
-    "english": "{0:Even for the blink of an eye}, {2:within} {1:my} {2:heart}—",
+    "english": "{2:From }{1:my }{2:heart, }{0:even for the blink of an eye,}",
     "words": [
       {
         "roman": "imaippoḻutum",
-        "gloss": "even for an instant; even for the blink of an eye"
+        "gloss": "even for the blink of an eye"
       },
       {
         "roman": "eṉ",
@@ -150,7 +150,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "neñcil",
-        "gloss": "in the heart; inside the mind-heart"
+        "gloss": "in the heart"
       }
     ],
     "sourceWords": [
@@ -178,7 +178,7 @@ window.SONG_LINES = {
   "l005": {
     "source": "நீங்காதான் தாள் வாழ்க",
     "roman": "nīṅkātāṉ tāḷ vāḻka",
-    "english": "{2:may} {1:the feet} of {0:the one who never departs} {2:flourish}!",
+    "english": "{0:he never parts: }{2:long live }{1:his feet!}",
     "words": [
       {
         "roman": "nīṅkātāṉ",
@@ -186,11 +186,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāḷ",
-        "gloss": "sacred feet"
+        "gloss": "feet"
       },
       {
         "roman": "vāḻka",
-        "gloss": "may they flourish; hail"
+        "gloss": "long may they live"
       }
     ],
     "sourceWords": [
@@ -218,27 +218,27 @@ window.SONG_LINES = {
   "l006": {
     "source": "நமச்சிவாய வாழ்க நாதன் தாள் வாழ்க",
     "roman": "namaccivāya vāḻka nātaṉ tāḷ vāḻka",
-    "english": "{1:May} “{0:Obeisance to Śiva}” {1:flourish}! {4:May} the {2:Lord’s} {3:feet} {4:flourish}!",
+    "english": "{1:Long live }{0:“Homage to Śiva”! }{4:Long live }{2:the Lord’s }{3:feet!}",
     "words": [
       {
         "roman": "namaccivāya",
-        "gloss": "obeisance to the auspicious one; Śiva; five-syllable salutation"
+        "gloss": "homage to Śiva; the five-syllable mantra"
       },
       {
         "roman": "vāḻka",
-        "gloss": "may it flourish; hail"
+        "gloss": "long may it live"
       },
       {
         "roman": "nātaṉ",
-        "gloss": "master; protector; sovereign ruler"
+        "gloss": "of the Lord"
       },
       {
         "roman": "tāḷ",
-        "gloss": "sacred feet"
+        "gloss": "feet"
       },
       {
         "roman": "vāḻka",
-        "gloss": "may they flourish; hail"
+        "gloss": "long may they live"
       }
     ],
     "sourceWords": [
@@ -278,11 +278,11 @@ window.SONG_LINES = {
   "l007": {
     "source": "இமைப்பொழுதும் என் நெஞ்சில் நீங்காதான் தாள் வாழ்க",
     "roman": "imaippoḻutum eṉ neñcil nīṅkātāṉ tāḷ vāḻka",
-    "english": "{4:May the feet }{3:of the One who never leaves }{1:my }{2:heart, }{0:even for a blink, }{5:flourish!}",
+    "english": "{5:Long live }{4:the feet }{3:of the One who never parts }{2:from }{1:my }{2:heart, }{0:even for the blink of an eye!}",
     "words": [
       {
         "roman": "imaippoḻutum",
-        "gloss": "even for an instant; even for the blink of an eye"
+        "gloss": "even for the blink of an eye"
       },
       {
         "roman": "eṉ",
@@ -290,7 +290,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "neñcil",
-        "gloss": "in the heart; inside the mind-heart"
+        "gloss": "in the heart"
       },
       {
         "roman": "nīṅkātāṉ",
@@ -298,11 +298,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāḷ",
-        "gloss": "sacred feet"
+        "gloss": "feet"
       },
       {
         "roman": "vāḻka",
-        "gloss": "may they flourish; hail"
+        "gloss": "long may they live"
       }
     ],
     "sourceWords": [
@@ -348,7 +348,7 @@ window.SONG_LINES = {
   "l008": {
     "source": "கோகழி யாண்ட குருமணிதன் தாள்வாழ்க",
     "roman": "kōkaḻi yāṇṭa kurumaṇitaṉ tāḷvāḻka",
-    "english": "{3:May} the {3:feet} of {2:the jewel of a teacher} {1:who ruled in} {0:Kōkaḻi} {3:flourish}!",
+    "english": "{3:Long live the feet }{2:of the jewel of a teacher }{1:who ruled in }{0:Kōkaḻi!}",
     "words": [
       {
         "roman": "kōkaḻi",
@@ -356,15 +356,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "yāṇṭa",
-        "gloss": "who ruled and claimed lordship over [me]"
+        "gloss": "who ruled"
       },
       {
         "roman": "kurumaṇitaṉ",
-        "gloss": "jewel among teachers; Śiva as spiritual Teacher"
+        "gloss": "the jewel among teachers; Śiva as guru"
       },
       {
         "roman": "tāḷvāḻka",
-        "gloss": "sacred feet; may they flourish; hail"
+        "gloss": "long may the feet live"
       }
     ],
     "sourceWords": [
@@ -398,31 +398,31 @@ window.SONG_LINES = {
   "l009": {
     "source": "ஆகம மாகிநின் றண்ணிப்பான் தாள்வாழ்க",
     "roman": "ākamamākiniṉṟaṇṇippāṉ tāḷvāḻka",
-    "english": "{5:May }{4:the feet} of {3:the one who }{2:abides }{1:as }{0:the revealed scriptures }{3:and draws near} {5:flourish}!",
+    "english": "{5:Long live }{4:the feet }{3:of the One who tastes so sweet, }{2:standing before us }{1:as }{0:the Āgama scriptures!}",
     "words": [
       {
         "roman": "ākamam",
-        "gloss": "the Āgamas, the revealed Śaiva scriptures"
+        "gloss": "the Āgamas, scriptures Śiva himself revealed"
       },
       {
         "roman": "āki",
-        "gloss": "being, having become"
+        "gloss": "being"
       },
       {
         "roman": "niṉṟ",
-        "gloss": "standing; abiding (niṉṟu)"
+        "gloss": "standing"
       },
       {
         "roman": "aṇṇippāṉ",
-        "gloss": "the one who comes close; draws near"
+        "gloss": "the one who is sweet"
       },
       {
         "roman": "tāḷ",
-        "gloss": "sacred feet"
+        "gloss": "feet"
       },
       {
         "roman": "vāḻka",
-        "gloss": "may they flourish; hail"
+        "gloss": "long may they live"
       }
     ],
     "sourceWords": [
@@ -489,23 +489,23 @@ window.SONG_LINES = {
   "l010": {
     "source": "ஏகன் அநேகன் இறைவனடி வாழ்க",
     "roman": "ēkaṉ anēkaṉ iṟaivaṉaṭi vāḻka",
-    "english": "{0:The One, }{1:the Many, }{2:the Sovereign Lord—}{2:may his feet }{3:flourish!}",
+    "english": "{3:Long live }{2:the feet of the Lord }{0:who is One }{1:and is Many!}",
     "words": [
       {
         "roman": "ēkaṉ",
-        "gloss": "the One; the Singular"
+        "gloss": "the One"
       },
       {
         "roman": "anēkaṉ",
-        "gloss": "the Many; the Manifold"
+        "gloss": "the Many"
       },
       {
         "roman": "iṟaivaṉaṭi",
-        "gloss": "sovereign Lord; sacred foot; feet"
+        "gloss": "feet of the Lord"
       },
       {
         "roman": "vāḻka",
-        "gloss": "may they flourish; hail"
+        "gloss": "long may they live"
       }
     ],
     "sourceWords": [
@@ -539,23 +539,23 @@ window.SONG_LINES = {
   "l011": {
     "source": "வேகங் கெடுத்தாண்ட வேந்தனடி வெல்க",
     "roman": "vēkaṅ keṭuttāṇṭa vēntaṉaṭi velka",
-    "english": "{2:May the feet }{2:of the King }{1:who quelled }{0:turbulent rush }{1:and ruled me }{3:triumph!}",
+    "english": "{3:Victory to }{2:the feet of the King }{1:who stilled }{0:my rushing mind }{1:and made me his!}",
     "words": [
       {
         "roman": "vēkaṅ",
-        "gloss": "turbulent rush; mental agitation"
+        "gloss": "rush, agitation of the mind"
       },
       {
         "roman": "keṭuttāṇṭa",
-        "gloss": "who quelled and claimed lordship over [me]"
+        "gloss": "who ended it and took me under his rule"
       },
       {
         "roman": "vēntaṉaṭi",
-        "gloss": "king; sovereign ruler; sacred foot; feet"
+        "gloss": "the king’s feet"
       },
       {
         "roman": "velka",
-        "gloss": "may they conquer; may they triumph"
+        "gloss": "may they win"
       }
     ],
     "sourceWords": [
@@ -589,23 +589,23 @@ window.SONG_LINES = {
   "l012": {
     "source": "பிறப்பறுக்கும் பிஞ்ஞகன்றன் பெய்கழல்கள் வெல்க",
     "roman": "piṟappaṟukkum piññakaṉṟaṉ peykaḻalkaḷ velka",
-    "english": "{2:May the adorned ankleted feet }{1:of the crested Lord, }{0:which sever rebirth, }{3:triumph!}",
+    "english": "{3:Victory to }{2:the ankleted feet }{1:of the Lord of matted locks }{0:who cuts away birth!}",
     "words": [
       {
         "roman": "piṟappaṟukkum",
-        "gloss": "which severs the cycle of rebirth"
+        "gloss": "who cuts off birth"
       },
       {
         "roman": "piññakaṉṟaṉ",
-        "gloss": "of the one crested with braided hair; Śiva"
+        "gloss": "of the one with matted, ornamented hair; Śiva"
       },
       {
         "roman": "peykaḻalkaḷ",
-        "gloss": "the adorned hero-ankleted feet"
+        "gloss": "feet wearing the hero’s anklet"
       },
       {
         "roman": "velka",
-        "gloss": "may they conquer; may they triumph"
+        "gloss": "may they win"
       }
     ],
     "sourceWords": [
@@ -639,15 +639,15 @@ window.SONG_LINES = {
   "l013": {
     "source": "புறத்தார்க்குச் சேயோன்றன் பூங்கழல்கள் வெல்க",
     "roman": "puṟattārkkuc cēyōṉṟaṉ pūṅkaḻalkaḷ velka",
-    "english": "{2:May the flower-like ankleted feet }{1:of the One distant }{0:to outsiders }{3:triumph!}",
+    "english": "{3:Victory to }{2:the flowerlike ankleted feet }{1:of the One who is far }{0:from those who stand outside!}",
     "words": [
       {
         "roman": "puṟattārkkuc",
-        "gloss": "to those who remain on the outside; to the externalists"
+        "gloss": "for outsiders"
       },
       {
         "roman": "cēyōṉṟaṉ",
-        "gloss": "of the distant one; of the unreachable one"
+        "gloss": "of the distant one"
       },
       {
         "roman": "pūṅkaḻalkaḷ",
@@ -655,7 +655,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "velka",
-        "gloss": "may they conquer; may they triumph"
+        "gloss": "may they win"
       }
     ],
     "sourceWords": [
@@ -689,7 +689,7 @@ window.SONG_LINES = {
   "l014": {
     "source": "கரங்குவிவார் உள்மகிழுங் கோன்கழல்கள் வெல்க",
     "roman": "karaṅkuvivār uḷmakiḻuṅ kōṉkaḻalkaḷ velka",
-    "english": "{2:May the ankleted feet of the King, }{1:who delights within }{0:those who fold their hands, }{3:triumph!}",
+    "english": "{3:Victory to }{2:the ankleted feet of the King }{1:who delights in the hearts }{0:of those who join their hands!}",
     "words": [
       {
         "roman": "karaṅkuvivār",
@@ -697,7 +697,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "uḷmakiḻuṅ",
-        "gloss": "who delights within the heart"
+        "gloss": "who delights within"
       },
       {
         "roman": "kōṉkaḻalkaḷ",
@@ -705,7 +705,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "velka",
-        "gloss": "may they conquer; may they triumph"
+        "gloss": "may they win"
       }
     ],
     "sourceWords": [
@@ -739,23 +739,23 @@ window.SONG_LINES = {
   "l015": {
     "source": "சிரங்குவிவார் ஓங்குவிக்குஞ் சீரோன் கழல்வெல்க",
     "roman": "ciraṅkuvivār ōṅkuvikkuñ cīrōṉ kaḻalvelka",
-    "english": "{3:May the ankleted foot }{2:of the Glorious One, }{1:who raises high }{0:those who bow their heads, }{3:triumph!}",
+    "english": "{3:Victory to the ankleted feet }{2:of the Glorious One }{1:who lifts up high }{0:those who bow their heads!}",
     "words": [
       {
         "roman": "ciraṅkuvivār",
-        "gloss": "those who bow their heads in surrender"
+        "gloss": "those who bow their heads"
       },
       {
         "roman": "ōṅkuvikkuñ",
-        "gloss": "who elevates; who raises high"
+        "gloss": "who raises high"
       },
       {
         "roman": "cīrōṉ",
-        "gloss": "the glorious one; the one endowed with excellence"
+        "gloss": "the glorious one"
       },
       {
         "roman": "kaḻalvelka",
-        "gloss": "ankleted foot; may it conquer; may it triumph"
+        "gloss": "may the ankleted feet win"
       }
     ],
     "sourceWords": [
@@ -789,23 +789,23 @@ window.SONG_LINES = {
   "l016": {
     "source": "ஈசனடி போற்றி எந்தையடி போற்றி",
     "roman": "īcaṉaṭi pōṟṟi entaiyaṭi pōṟṟi",
-    "english": "{1:Praise} to {0:the feet} of {0:the Lord}! {3:Praise} to {2:the feet} of {2:my Father}!",
+    "english": "{1:Praise to }{0:the Lord’s feet! }{3:Praise to }{2:my Father’s feet!}",
     "words": [
       {
         "roman": "īcaṉaṭi",
-        "gloss": "sacred feet of the Sovereign Lord; Śiva"
+        "gloss": "the Lord’s feet"
       },
       {
         "roman": "pōṟṟi",
-        "gloss": "praise; hail; salutations"
+        "gloss": "praise"
       },
       {
         "roman": "entaiyaṭi",
-        "gloss": "sacred feet of my Father; Śiva"
+        "gloss": "my Father’s feet"
       },
       {
         "roman": "pōṟṟi",
-        "gloss": "praise; hail; salutations"
+        "gloss": "praise"
       }
     ],
     "sourceWords": [
@@ -839,23 +839,23 @@ window.SONG_LINES = {
   "l017": {
     "source": "தேசனடி போற்றி சிவன்சேவடி போற்றி",
     "roman": "tēcaṉaṭi pōṟṟi civaṉcēvaṭi pōṟṟi",
-    "english": "{1:Praise to }{0:the feet }{0:of the Radiant One! }{3:Praise to }{2:the red sacred feet }{2:of Śiva!}",
+    "english": "{1:Praise to }{0:the feet of the Radiant One! }{3:Praise to }{2:the red feet of Śiva!}",
     "words": [
       {
         "roman": "tēcaṉaṭi",
-        "gloss": "the luminous one; embodiment of radiance; sacred foot; feet"
+        "gloss": "the radiant one’s feet"
       },
       {
         "roman": "pōṟṟi",
-        "gloss": "praise; hail; salutations"
+        "gloss": "praise"
       },
       {
         "roman": "civaṉcēvaṭi",
-        "gloss": "auspicious red sacred feet of the Auspicious One; Śiva"
+        "gloss": "Śiva’s beautiful red feet"
       },
       {
         "roman": "pōṟṟi",
-        "gloss": "praise; hail; salutations"
+        "gloss": "praise"
       }
     ],
     "sourceWords": [
@@ -889,23 +889,23 @@ window.SONG_LINES = {
   "l018": {
     "source": "நேயத்தே நின்ற நிமலனடி போற்றி",
     "roman": "nēyattē niṉṟa nimalaṉaṭi pōṟṟi",
-    "english": "{3:Praise to }{2:the feet }{2:of the Stainless One }{1:who abides }{0:in loving devotion!}",
+    "english": "{3:Praise to }{2:the feet of the Pure One }{1:who stands }{0:in love!}",
     "words": [
       {
         "roman": "nēyattē",
-        "gloss": "in loving devotion; in love itself"
+        "gloss": "in love"
       },
       {
         "roman": "niṉṟa",
-        "gloss": "who abided; who stood"
+        "gloss": "who stood, who stays"
       },
       {
         "roman": "nimalaṉaṭi",
-        "gloss": "sacred feet of the stainless one; Śiva"
+        "gloss": "the pure one’s feet"
       },
       {
         "roman": "pōṟṟi",
-        "gloss": "praise; hail; salutations"
+        "gloss": "praise"
       }
     ],
     "sourceWords": [
@@ -939,23 +939,23 @@ window.SONG_LINES = {
   "l019": {
     "source": "மாயப் பிறப்பறுக்கும் மன்னனடி போற்றி",
     "roman": "māyap piṟappaṟukkum maṉṉaṉaṭi pōṟṟi",
-    "english": "{3:Praise} to {2:the feet} of {2:the King} {1:who cuts away births} {0:bound in delusive appearance}!",
+    "english": "{3:Praise to }{2:the feet of the King }{1:who cuts away }{0:this illusory }{1:birth!}",
     "words": [
       {
         "roman": "māyap",
-        "gloss": "delusive appearance; the condition of worldly birth in this phrase"
+        "gloss": "illusory"
       },
       {
         "roman": "piṟappaṟukkum",
-        "gloss": "which severs the cycle of rebirth"
+        "gloss": "who cuts off birth"
       },
       {
         "roman": "maṉṉaṉaṭi",
-        "gloss": "king; sovereign ruler; sacred foot; feet"
+        "gloss": "the king’s feet"
       },
       {
         "roman": "pōṟṟi",
-        "gloss": "praise; hail; salutations"
+        "gloss": "praise"
       }
     ],
     "sourceWords": [
@@ -989,23 +989,23 @@ window.SONG_LINES = {
   "l020": {
     "source": "சீரார் பெருந்துறைநம் தேவனடி போற்றி",
     "roman": "cīrār peruntuṟainam tēvaṉaṭi pōṟṟi",
-    "english": "{3:Praise to }{2:the feet }{1:of our }{2:God }{0:of glorious }{1:Peruntuṟai!}",
+    "english": "{3:Praise to }{2:the feet of }{1:our }{2:God }{1:in }{0:glorious }{1:Peruntuṟai!}",
     "words": [
       {
         "roman": "cīrār",
-        "gloss": "filled with glory; majestic"
+        "gloss": "full of glory"
       },
       {
         "roman": "peruntuṟainam",
-        "gloss": "sacred shrine of Tirupperuntuṟai (Great Haven); our"
+        "gloss": "our; Tirupperuntuṟai, “the great landing-place,” where Śiva took the poet as his own"
       },
       {
         "roman": "tēvaṉaṭi",
-        "gloss": "God; divine Lord; sacred foot; feet"
+        "gloss": "God’s feet"
       },
       {
         "roman": "pōṟṟi",
-        "gloss": "praise; hail; salutations"
+        "gloss": "praise"
       }
     ],
     "sourceWords": [
@@ -1039,23 +1039,23 @@ window.SONG_LINES = {
   "l021": {
     "source": "ஆராத இன்பம் அருளுமலை போற்றி",
     "roman": "ārāta iṉpam aruḷumalai pōṟṟi",
-    "english": "{3:Praise to }{2:the Mountain }{2:who bestows }{0:inexhaustible }{1:bliss!}",
+    "english": "{3:Praise to }{2:the Mountain who gives }{1:the bliss }{0:no one ever tires of!}",
     "words": [
       {
         "roman": "ārāta",
-        "gloss": "never cloying; never exhausted"
+        "gloss": "that never satiates"
       },
       {
         "roman": "iṉpam",
-        "gloss": "bliss; spiritual joy"
+        "gloss": "bliss"
       },
       {
         "roman": "aruḷumalai",
-        "gloss": "who grants; bestowing; a mountain; Śiva pictured as immense and steadfast"
+        "gloss": "a mountain that gives in grace; Śiva"
       },
       {
         "roman": "pōṟṟi",
-        "gloss": "praise; hail; salutations"
+        "gloss": "praise"
       }
     ],
     "sourceWords": [
@@ -1089,23 +1089,23 @@ window.SONG_LINES = {
   "l022": {
     "source": "சிவனவன்என் சிந்தையுள் நின்ற அதனால்",
     "roman": "civaṉavaṉeṉ cintaiyuḷ niṉṟa ataṉāl",
-    "english": "{3:Because }{0:Śiva himself }{2:stood }{1:within }{0:my }{1:mind,}",
+    "english": "{3:Because }{0:he, Śiva, }{2:came to stand }{1:within }{0:my }{1:mind,}",
     "words": [
       {
         "roman": "civaṉavaṉeṉ",
-        "gloss": "he, the auspicious one; that very Śiva; my"
+        "gloss": "he, Śiva, in my"
       },
       {
         "roman": "cintaiyuḷ",
-        "gloss": "inside the mind; within the thought-heart"
+        "gloss": "within the mind"
       },
       {
         "roman": "niṉṟa",
-        "gloss": "because he stood; having abided"
+        "gloss": "stood, stayed"
       },
       {
         "roman": "ataṉāl",
-        "gloss": "therefore; because of that"
+        "gloss": "because of that"
       }
     ],
     "sourceWords": [
@@ -1139,7 +1139,7 @@ window.SONG_LINES = {
   "l023": {
     "source": "அவனருளாலே அவன்தாள் வணங்கிச்",
     "roman": "avaṉaruḷālē avaṉtāḷ vaṇaṅkic",
-    "english": "{2:bowing before }{1:his }{1:feet }{0:by his own grace alone,}",
+    "english": "{0:by his grace alone }{2:I bow }{1:at his feet,}",
     "words": [
       {
         "roman": "avaṉaruḷālē",
@@ -1147,11 +1147,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "avaṉtāḷ",
-        "gloss": "his; sacred feet"
+        "gloss": "his feet"
       },
       {
         "roman": "vaṇaṅkic",
-        "gloss": "having bowed down; having worshipped"
+        "gloss": "bowing"
       }
     ],
     "sourceWords": [
@@ -1179,23 +1179,23 @@ window.SONG_LINES = {
   "l024": {
     "source": "சிந்தை மகிழச் சிவபுராணந்தன்னை",
     "roman": "cintai makiḻac civapurāṇantaṉṉai",
-    "english": "{0:so that the mind }{1:may rejoice, }{2:this Civapurāṇam }{3:itself,}",
+    "english": "{1:and to gladden }{0:the mind, }{2,3:this Civapurāṇam}",
     "words": [
       {
         "roman": "cintai",
-        "gloss": "mind; heart"
+        "gloss": "the mind"
       },
       {
         "roman": "makiḻac",
-        "gloss": "so as to rejoice; to gladden"
+        "gloss": "so that it rejoices"
       },
       {
         "roman": "civapurāṇan",
-        "gloss": "sacred lore of the auspicious one; Śiva; Civapurāṇam"
+        "gloss": "the ancient lore of Śiva; the name of this hymn"
       },
       {
         "roman": "taṉṉai",
-        "gloss": "itself: accusative"
+        "gloss": "marks the thing told"
       }
     ],
     "sourceWords": [
@@ -1236,23 +1236,23 @@ window.SONG_LINES = {
   "l025": {
     "source": "முந்தை வினைமுழுதும் ஓய உரைப்பன்யான்",
     "roman": "muntai viṉaimuḻutum ōya uraippaṉyāṉ",
-    "english": "{2:So that} {1:all} {0:past} {1:deeds and their effects} may cease, {3:I} {3:shall recite}.",
+    "english": "{3:I shall sing, }{2:so that }{1:every deed }{0:of my past }{2:may come to rest.}",
     "words": [
       {
         "roman": "muntai",
-        "gloss": "ancient; prior; past"
+        "gloss": "former, past"
       },
       {
         "roman": "viṉaimuḻutum",
-        "gloss": "past actions and the consequences that bind the speaker; completely; all; in its entirety"
+        "gloss": "the whole of my deeds and what they bring"
       },
       {
         "roman": "ōya",
-        "gloss": "to cease; to wear away; to be extinguished"
+        "gloss": "so that they cease"
       },
       {
         "roman": "uraippaṉyāṉ",
-        "gloss": "I shall recite; I will speak; I"
+        "gloss": "I shall tell"
       }
     ],
     "sourceWords": [
@@ -1286,23 +1286,23 @@ window.SONG_LINES = {
   "l026": {
     "source": "கண்ணுதலான் தன்கருணைக் கண்காட்ட வந்தெய்தி",
     "roman": "kaṇṇutalāṉ taṉkaruṇaik kaṇkāṭṭa vanteyti",
-    "english": "{0:As the Forehead-Eyed Lord }{2:showed }{1:His compassionate }{2:eye, }{3:having come and drawn near,}",
+    "english": "{0:The One with an eye in his forehead }{2:turned }{1:his own look of compassion }{2:on me, }{3:and I came near,}",
     "words": [
       {
         "roman": "kaṇṇutalāṉ",
-        "gloss": "one with an eye on his forehead; Śiva"
+        "gloss": "one with an eye in his forehead; Śiva"
       },
       {
         "roman": "taṉkaruṇaik",
-        "gloss": "His own compassionate; of His grace"
+        "gloss": "his own compassion"
       },
       {
         "roman": "kaṇkāṭṭa",
-        "gloss": "showing [His] eye; looking upon [me] with grace"
+        "gloss": "as he showed his eye, his glance"
       },
       {
         "roman": "vanteyti",
-        "gloss": "having arrived and approached; having reached"
+        "gloss": "having come and reached him"
       }
     ],
     "sourceWords": [
@@ -1336,19 +1336,19 @@ window.SONG_LINES = {
   "l027": {
     "source": "எண்ணுதற் கெட்டா எழிலார் கழலிறைஞ்சி",
     "roman": "eṇṇutaṟkeṭṭā eḻilār kaḻaliṟaiñci",
-    "english": "{2:bowing before }{1:the beautiful }{2:ankleted feet }{0:beyond the reach of thought,}",
+    "english": "{2:bowing before the ankleted feet }{1:so full of beauty, }{0:so far beyond thought.}",
     "words": [
       {
         "roman": "eṇṇutaṟkeṭṭā",
-        "gloss": "to conceive; for mental reckoning; to think upon; beyond reach; ungraspable; unreachable"
+        "gloss": "beyond the reach of thinking"
       },
       {
         "roman": "eḻilār",
-        "gloss": "beauty-filled; majestic; resplendent"
+        "gloss": "full of beauty"
       },
       {
         "roman": "kaḻaliṟaiñci",
-        "gloss": "ankleted sacred feet; holy feet; having bowed before; having reverently worshipped"
+        "gloss": "bowing to the ankleted feet"
       }
     ],
     "sourceWords": [
@@ -1382,23 +1382,23 @@ window.SONG_LINES = {
   "l028": {
     "source": "விண்ணிறைந்து மண்ணிறைந்து மிக்காய் விளங்கொளியாய்",
     "roman": "viṇṇiṟaintu maṇṇiṟaintu mikkāy viḷaṅkoḷiyāy",
-    "english": "{0:Filling heaven, }{1:filling earth, }{2:O You who transcend, }{3:O resplendent light,}",
+    "english": "{0:You fill heaven, }{1:you fill the earth, }{2:and you are more than these, }{3:O shining light,}",
     "words": [
       {
         "roman": "viṇṇiṟaintu",
-        "gloss": "sky; heaven; ether; having filled; pervading"
+        "gloss": "filling the sky"
       },
       {
         "roman": "maṇṇiṟaintu",
-        "gloss": "earth; physical realm; having filled; pervading"
+        "gloss": "filling the earth"
       },
       {
         "roman": "mikkāy",
-        "gloss": "O You who transcend; O You who surpass [both]"
+        "gloss": "you who exceed them"
       },
       {
         "roman": "viḷaṅkoḷiyāy",
-        "gloss": "O resplendent light; O shining radiance"
+        "gloss": "O shining light"
       }
     ],
     "sourceWords": [
@@ -1432,7 +1432,7 @@ window.SONG_LINES = {
   "l029": {
     "source": "எண்ணிறந் தெல்லையிலா தானே நின்பெருஞ்சீர்",
     "roman": "eṇṇiṟantellaiyilātāṉē niṉperuñcīr",
-    "english": "{3:O One }{1:beyond }{0:count, }{3:without }{2:limit! }{4:Your }{5:great }{6:glory}",
+    "english": "{1:beyond }{0:all number, }{3:without }{2:any limit! }{4:Your }{5:great }{6:glory—}",
     "words": [
       {
         "roman": "eṇṇ",
@@ -1444,7 +1444,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ellai",
-        "gloss": "limit; boundary"
+        "gloss": "limit"
       },
       {
         "roman": "yilātāṉē",
@@ -1452,15 +1452,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "niṉ",
-        "gloss": "your; of You"
+        "gloss": "your"
       },
       {
         "roman": "peruñ",
-        "gloss": "great, immense (perum)"
+        "gloss": "great"
       },
       {
         "roman": "cīr",
-        "gloss": "glory; sacred excellence"
+        "gloss": "glory"
       }
     ],
     "sourceWords": [
@@ -1546,11 +1546,11 @@ window.SONG_LINES = {
   "l030": {
     "source": "பொல்லா வினையேன் புகழுமா றொன்றறியேன்",
     "roman": "pollā viṉaiyēṉ pukaḻumāṟoṉṟaṟiyēṉ",
-    "english": "{2:I, burdened with} {0:evil }{1:deeds}, {6:know not }{5:one} {4:way }{3:to praise}.",
+    "english": "{2:I, with my }{0:wretched }{1:deeds, }{6:do not know }{5:a single }{4:way }{3:to praise it.}",
     "words": [
       {
         "roman": "pollā",
-        "gloss": "wretched; evil; vile"
+        "gloss": "wretched, evil"
       },
       {
         "roman": "viṉai",
@@ -1558,11 +1558,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "yēṉ",
-        "gloss": "I who bear: self-description"
+        "gloss": "I who have them"
       },
       {
         "roman": "pukaḻum",
-        "gloss": "to praise, extol: participle"
+        "gloss": "to praise"
       },
       {
         "roman": "āṟ",
@@ -1570,7 +1570,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "oṉṟ",
-        "gloss": "one; with the negative, not one (oṉṟu)"
+        "gloss": "even one"
       },
       {
         "roman": "aṟiyēṉ",
@@ -1635,23 +1635,23 @@ window.SONG_LINES = {
   "l031": {
     "source": "புல்லாகிப் பூடாய்ப் புழுவாய் மரமாகி",
     "roman": "pullākip pūṭāyp puḻuvāy maramāki",
-    "english": "{0:Becoming grass, }{1:becoming a shrub, }{2:becoming a worm, }{3:becoming a tree,}",
+    "english": "{0:As grass, }{1:as shrub, }{2:as worm, }{3:as tree,}",
     "words": [
       {
         "roman": "pullākip",
-        "gloss": "having become grass"
+        "gloss": "becoming grass"
       },
       {
         "roman": "pūṭāyp",
-        "gloss": "having become a shrub; having become a small plant"
+        "gloss": "becoming a shrub"
       },
       {
         "roman": "puḻuvāy",
-        "gloss": "having become a worm"
+        "gloss": "becoming a worm"
       },
       {
         "roman": "maramāki",
-        "gloss": "having become a tree"
+        "gloss": "becoming a tree"
       }
     ],
     "sourceWords": [
@@ -1685,19 +1685,19 @@ window.SONG_LINES = {
   "l032": {
     "source": "பல்விருக மாகிப் பறவையாய்ப் பாம்பாகிக்",
     "roman": "palvirukamākip paṟavaiyāyp pāmpākik",
-    "english": "{2:becoming }{0:manifold }{1:beasts, }{4:becoming }{3:birds, }{6:becoming }{5:serpents,}",
+    "english": "{2:as }{0:every kind of }{1:beast, }{4:as }{3:bird, }{6:as }{5:snake,}",
     "words": [
       {
         "roman": "pal",
-        "gloss": "manifold; many"
+        "gloss": "many"
       },
       {
         "roman": "virukam",
-        "gloss": "beasts; animals"
+        "gloss": "beasts"
       },
       {
         "roman": "ākip",
-        "gloss": "having become (āki)"
+        "gloss": "becoming"
       },
       {
         "roman": "paṟavai",
@@ -1705,15 +1705,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "yāyp",
-        "gloss": "having become (āy)"
+        "gloss": "becoming"
       },
       {
         "roman": "pāmp",
-        "gloss": "snakes; serpents (pāmpu)"
+        "gloss": "snake"
       },
       {
         "roman": "ākik",
-        "gloss": "having become (āki)"
+        "gloss": "becoming"
       }
     ],
     "sourceWords": [
@@ -1786,23 +1786,23 @@ window.SONG_LINES = {
   "l033": {
     "source": "கல்லாய் மனிதராய்ப் பேயாய்க் கணங்களாய்",
     "roman": "kallāy maṉitarāyp pēyāyk kaṇaṅkaḷāy",
-    "english": "{0:becoming stone, }{1:becoming humans, }{2:becoming ghouls, }{3:becoming celestial hosts,}",
+    "english": "{0:as stone, }{1:as human, }{2:as ghoul, }{3:as spirit hosts,}",
     "words": [
       {
         "roman": "kallāy",
-        "gloss": "having become stone; having become rock"
+        "gloss": "becoming stone"
       },
       {
         "roman": "maṉitarāyp",
-        "gloss": "having become humans; having become people"
+        "gloss": "becoming human"
       },
       {
         "roman": "pēyāyk",
-        "gloss": "having become spirits; having become ghouls"
+        "gloss": "becoming a ghoul"
       },
       {
         "roman": "kaṇaṅkaḷāy",
-        "gloss": "having become celestial hosts; having become attendants"
+        "gloss": "becoming the hosts of spirits"
       }
     ],
     "sourceWords": [
@@ -1836,19 +1836,19 @@ window.SONG_LINES = {
   "l034": {
     "source": "வல்லசுர ராகி முனிவராய்த் தேவராய்ச்",
     "roman": "vallacurarāki muṉivarāyt tēvarāyc",
-    "english": "{0:becoming mighty antigods}, {1:becoming sages}, {2:becoming gods},",
+    "english": "{0:as mighty demon, }{1:as sage, }{2:as god,}",
     "words": [
       {
         "roman": "vallacurarāki",
-        "gloss": "having become mighty asuras, the powerful opponents of the gods"
+        "gloss": "becoming mighty asuras, the rivals of the gods"
       },
       {
         "roman": "muṉivarāyt",
-        "gloss": "having become sages; having become ascetics"
+        "gloss": "becoming sages"
       },
       {
         "roman": "tēvarāyc",
-        "gloss": "having become gods; having become celestial deities"
+        "gloss": "becoming gods"
       }
     ],
     "sourceWords": [
@@ -1882,19 +1882,19 @@ window.SONG_LINES = {
   "l035": {
     "source": "செல்லாஅ நின்றஇத் தாவர சங்கமத்துள்",
     "roman": "cellāa niṉṟaittāvara caṅkamattuḷ",
-    "english": "{1,2:within these stationary and moving beings} {0,1:that continue on},",
+    "english": "{0,1:on and on, }{2:among }{1:all that stands still }{2:and all that moves,}",
     "words": [
       {
         "roman": "cellāa",
-        "gloss": "continuing on; with the following niṉṟa forms a continuative expression"
+        "gloss": "going on without end"
       },
       {
         "roman": "niṉṟaittāvara",
-        "gloss": "remaining; completes the continuative expression; these stationary; these immobile"
+        "gloss": "going on, these unmoving things"
       },
       {
         "roman": "caṅkamattuḷ",
-        "gloss": "among the moving [beings]; inside the mobile [creation]"
+        "gloss": "among the moving things"
       }
     ],
     "sourceWords": [
@@ -1928,31 +1928,31 @@ window.SONG_LINES = {
   "l036": {
     "source": "எல்லாப் பிறப்பும் பிறந்திளைத்தேன் எம்பெருமான்",
     "roman": "ellāp piṟappum piṟantiḷaittēṉ emperumāṉ",
-    "english": "{2:having been born }{0:in every single }{1:birth, }{3:I grew weary, }{5:O }{4:my }{5:Master!}",
+    "english": "{2:I have been born }{0:in every }{1:birth, }{3:and I am worn out, }{4:my }{5:great Lord!}",
     "words": [
       {
         "roman": "ellāp",
-        "gloss": "all; every"
+        "gloss": "every"
       },
       {
         "roman": "piṟappum",
-        "gloss": "births; every single embodiment"
+        "gloss": "birth"
       },
       {
         "roman": "piṟant",
-        "gloss": "having been born (piṟantu)"
+        "gloss": "having been born"
       },
       {
         "roman": "iḷaittēṉ",
-        "gloss": "I grew weary, was exhausted"
+        "gloss": "I grew weary"
       },
       {
         "roman": "em",
-        "gloss": "my; our"
+        "gloss": "my"
       },
       {
         "roman": "perumāṉ",
-        "gloss": "O Master; O Lord"
+        "gloss": "great Lord"
       }
     ],
     "sourceWords": [
@@ -2012,23 +2012,23 @@ window.SONG_LINES = {
   "l037": {
     "source": "மெய்யேஉன் பொன்னடிகள் கண்டின்று வீடுற்றேன்",
     "roman": "meyyēuṉ poṉṉaṭikaḷ kaṇṭiṉṟu vīṭuṟṟēṉ",
-    "english": "{0:Truly, }{2:beholding }{0:Your }{1:golden feet }{2:today, }{3:I attained liberation!}",
+    "english": "{0:In truth, }{2:today I have seen }{0:your }{1:golden feet }{3:and won my freedom!}",
     "words": [
       {
         "roman": "meyyēuṉ",
-        "gloss": "truly; in truth; of a certainty; your; of You"
+        "gloss": "truly, your"
       },
       {
         "roman": "poṉṉaṭikaḷ",
-        "gloss": "golden sacred feet; holy feet"
+        "gloss": "golden feet"
       },
       {
         "roman": "kaṇṭiṉṟu",
-        "gloss": "having seen today; beholding now"
+        "gloss": "seeing, today"
       },
       {
         "roman": "vīṭuṟṟēṉ",
-        "gloss": "I attained liberation; I reached final release"
+        "gloss": "I reached release"
       }
     ],
     "sourceWords": [
@@ -2062,27 +2062,27 @@ window.SONG_LINES = {
   "l038": {
     "source": "உய்யஎன் உள்ளத்துள் ஓங்கார மாய்நின்ற",
     "roman": "uyyaeṉ uḷḷattuḷ ōṅkāramāyniṉṟa",
-    "english": "{6:You who stood }{5:as }{4:the syllable Oṃ} {3:within} {1:my} {2:heart}, {0:so that I might be saved},",
+    "english": "{6:You who stood }{3:within }{1:my }{2:heart }{5:as }{4:Oṃ }{0:so that I might live,}",
     "words": [
       {
         "roman": "uyya",
-        "gloss": "to be saved; so that [I] may live"
+        "gloss": "so that I am saved, live"
       },
       {
         "roman": "eṉ",
-        "gloss": "my; of me"
+        "gloss": "my"
       },
       {
         "roman": "uḷḷatt",
-        "gloss": "heart-mind; inner being (uḷḷam, oblique)"
+        "gloss": "heart"
       },
       {
         "roman": "uḷ",
-        "gloss": "inside, within"
+        "gloss": "within"
       },
       {
         "roman": "ōṅkāram",
-        "gloss": "Oṃ, the sacred syllable resonating within the heart"
+        "gloss": "the sacred syllable Oṃ"
       },
       {
         "roman": "āy",
@@ -2090,7 +2090,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "niṉṟa",
-        "gloss": "who stood; abiding; who remains"
+        "gloss": "who stood"
       }
     ],
     "sourceWords": [
@@ -2157,23 +2157,23 @@ window.SONG_LINES = {
   "l039": {
     "source": "மெய்யா விமலா விடைப்பாகா வேதங்கள்",
     "roman": "meyyā vimalā viṭaippākā vētaṅkaḷ",
-    "english": "{0:O Truth! }{1:O Stainless One! }{2:O Rider of the bull! }{3:The Vedas,}",
+    "english": "{0:O Truth! }{1:O Pure One! }{2:O Rider of the bull! }{3:The Vedas}",
     "words": [
       {
         "roman": "meyyā",
-        "gloss": "O Truth; O True Reality!"
+        "gloss": "O true one"
       },
       {
         "roman": "vimalā",
-        "gloss": "O Stainless One; O Pure One!"
+        "gloss": "O stainless one"
       },
       {
         "roman": "viṭaippākā",
-        "gloss": "O Rider of the bull; O Master of the sacred bull!"
+        "gloss": "you who ride the bull; Śiva"
       },
       {
         "roman": "vētaṅkaḷ",
-        "gloss": "the Vedas; the sacred scriptures"
+        "gloss": "the Vedas"
       }
     ],
     "sourceWords": [
@@ -2207,23 +2207,23 @@ window.SONG_LINES = {
   "l040": {
     "source": "ஐயா எனஓங்கி ஆழ்ந்தகன்ற நுண்ணியனே",
     "roman": "aiyā eṉaōṅki āḻntakaṉṟa nuṇṇiyaṉē",
-    "english": "{1:as they call} “{0:Master}”—{3:O subtle one}, {1:rising high}, {2:extending deep and wide}!",
+    "english": "{1:call you }{0:Master, }{1:you who rise so high, }{2:who reach so deep and wide, }{3:O subtle one!}",
     "words": [
       {
         "roman": "aiyā",
-        "gloss": "O Master!; O Sovereign!; O Father!"
+        "gloss": "O Master"
       },
       {
         "roman": "eṉaōṅki",
-        "gloss": "as they say, rising high; eṉa plus ōṅki, the latter describing the Lord"
+        "gloss": "saying so, rising high"
       },
       {
         "roman": "āḻntakaṉṟa",
-        "gloss": "extending deep and spreading wide"
+        "gloss": "deep and wide"
       },
       {
         "roman": "nuṇṇiyaṉē",
-        "gloss": "O Subtle One!; O Ineffably Fine One!"
+        "gloss": "O subtle one"
       }
     ],
     "sourceWords": [
@@ -2257,19 +2257,19 @@ window.SONG_LINES = {
   "l041": {
     "source": "வெய்யாய் தணியாய் இயமான னாம்விமலா",
     "roman": "veyyāy taṇiyāy iyamāṉaṉāmvimalā",
-    "english": "{0:O You who are heat, }{1:You who are coolness, }{3:who are }{2:the sacrificer, }{4:O Stainless One!}",
+    "english": "{0:You are heat, }{1:you are coolness, }{3:you are }{2:the one who offers the sacrifice, }{4:O Pure One!}",
     "words": [
       {
         "roman": "veyyāy",
-        "gloss": "O hot one; one who is heat"
+        "gloss": "you who are heat"
       },
       {
         "roman": "taṇiyāy",
-        "gloss": "O cool one; one who is coolness"
+        "gloss": "you who are coolness"
       },
       {
         "roman": "iyamāṉaṉ",
-        "gloss": "the sacrificer; Śiva in the embodied sacrificer’s aspect"
+        "gloss": "the sacrificer, one of Śiva’s eight forms"
       },
       {
         "roman": "ām",
@@ -2277,7 +2277,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vimalā",
-        "gloss": "O Stainless One; O Pure One"
+        "gloss": "O stainless one"
       }
     ],
     "sourceWords": [
@@ -2325,11 +2325,11 @@ window.SONG_LINES = {
   "l042": {
     "source": "பொய்யா யினவெல்லாம் போயகல வந்தருளி",
     "roman": "poyyāyiṉavellām pōyakala vantaruḷi",
-    "english": "{6:graciously }{5:coming }{4:so that }{2:all }{1:that is }{0:false }{3:may depart }{4:and disperse,}",
+    "english": "{6:You }{5:came }{6:in grace, }{4:so that }{2:all }{1:that is }{0:false }{3:might go }{4:and vanish,}",
     "words": [
       {
         "roman": "poyy",
-        "gloss": "false, unreal (poy)"
+        "gloss": "false"
       },
       {
         "roman": "āyiṉa",
@@ -2337,23 +2337,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "vellām",
-        "gloss": "all; everything (ellām)"
+        "gloss": "all"
       },
       {
         "roman": "pōy",
-        "gloss": "having departed; going away"
+        "gloss": "going away"
       },
       {
         "roman": "akala",
-        "gloss": "so as to disperse; to be dispelled"
+        "gloss": "so that it is gone"
       },
       {
         "roman": "vant",
-        "gloss": "having come (vantu)"
+        "gloss": "coming"
       },
       {
         "roman": "aruḷi",
-        "gloss": "bestowing grace; graciously"
+        "gloss": "in grace"
       }
     ],
     "sourceWords": [
@@ -2426,19 +2426,19 @@ window.SONG_LINES = {
   "l043": {
     "source": "மெய்ஞ்ஞான மாகி மிளிர்கின்ற மெய்ச்சுடரே",
     "roman": "meyññāṉamāki miḷirkiṉṟa meyccuṭarē",
-    "english": "{0:becoming true wisdom, }{1:O shining }{2:True Flame!}",
+    "english": "{0:and as true wisdom }{1:you gleam, }{2:O flame of truth!}",
     "words": [
       {
         "roman": "meyññāṉamāki",
-        "gloss": "having become true wisdom; manifesting as authentic spiritual knowledge"
+        "gloss": "being true wisdom"
       },
       {
         "roman": "miḷirkiṉṟa",
-        "gloss": "shining; radiant; gleaming"
+        "gloss": "gleaming"
       },
       {
         "roman": "meyccuṭarē",
-        "gloss": "O True Flame!; O Light of Reality!"
+        "gloss": "O flame of truth"
       }
     ],
     "sourceWords": [
@@ -2472,15 +2472,15 @@ window.SONG_LINES = {
   "l044": {
     "source": "எஞ்ஞானம் இல்லாதேன் இன்பப் பெருமானே",
     "roman": "eññāṉam illātēṉ iṉpap perumāṉē",
-    "english": "{1:I have no} {0:knowledge at all}, {3:O great Lord} {2:of bliss}!",
+    "english": "{1:I have }{0:no wisdom at all, }{3:O great Lord }{2:of bliss!}",
     "words": [
       {
         "roman": "eññāṉam",
-        "gloss": "any knowledge at all"
+        "gloss": "wisdom of any kind"
       },
       {
         "roman": "illātēṉ",
-        "gloss": "I who have none"
+        "gloss": "I who am without"
       },
       {
         "roman": "iṉpap",
@@ -2522,23 +2522,23 @@ window.SONG_LINES = {
   "l045": {
     "source": "அஞ்ஞானம் தன்னை அகல்விக்கும் நல்லறிவே",
     "roman": "aññāṉam taṉṉai akalvikkum nallaṟivē",
-    "english": "{3:O noble awareness }{2:who dispels }{0:spiritual ignorance }{1:itself!}",
+    "english": "{3:O good knowledge }{2:that drives away }{0:ignorance }{1:itself!}",
     "words": [
       {
         "roman": "aññāṉam",
-        "gloss": "ignorance of reality"
+        "gloss": "ignorance"
       },
       {
         "roman": "taṉṉai",
-        "gloss": "itself; emphatic object marker in this phrase"
+        "gloss": "itself"
       },
       {
         "roman": "akalvikkum",
-        "gloss": "dispelling; causing to depart"
+        "gloss": "that drives away"
       },
       {
         "roman": "nallaṟivē",
-        "gloss": "O true awareness; O noble wisdom"
+        "gloss": "O good knowledge"
       }
     ],
     "sourceWords": [
@@ -2572,23 +2572,23 @@ window.SONG_LINES = {
   "l046": {
     "source": "ஆக்கம் அளவிறுதி இல்லாய் அனைத்துலகும்",
     "roman": "ākkam aḷaviṟuti illāy aṉaittulakum",
-    "english": "{2:O you without} {0:origin}, {1:continuance or end}, {3:all the worlds}—",
+    "english": "{2:You have no }{0:beginning, }{1:no span, no end. }{3:All the worlds}",
     "words": [
       {
         "roman": "ākkam",
-        "gloss": "creation; origination"
+        "gloss": "coming into being"
       },
       {
         "roman": "aḷaviṟuti",
-        "gloss": "continuance and ending; aḷavu plus iṟuti in the threefold existence sequence"
+        "gloss": "duration and end"
       },
       {
         "roman": "illāy",
-        "gloss": "O one devoid of; O one who is without"
+        "gloss": "you who are without"
       },
       {
         "roman": "aṉaittulakum",
-        "gloss": "all the worlds; the entire universe"
+        "gloss": "all the worlds"
       }
     ],
     "sourceWords": [
@@ -2622,23 +2622,23 @@ window.SONG_LINES = {
   "l047": {
     "source": "ஆக்குவாய் காப்பாய் அழிப்பாய் அருள்தருவாய்",
     "roman": "ākkuvāy kāppāy aḻippāy aruḷtaruvāy",
-    "english": "{0:You create, }{1:You protect, }{2:You destroy, }{3:You bestow grace,}",
+    "english": "{0:you create, }{1:you protect, }{2:you destroy, }{3:and you give them grace.}",
     "words": [
       {
         "roman": "ākkuvāy",
-        "gloss": "you create; you bring forth"
+        "gloss": "you create"
       },
       {
         "roman": "kāppāy",
-        "gloss": "you protect; you preserve"
+        "gloss": "you protect"
       },
       {
         "roman": "aḻippāy",
-        "gloss": "you dissolve; you destroy"
+        "gloss": "you destroy"
       },
       {
         "roman": "aruḷtaruvāy",
-        "gloss": "you bestow grace"
+        "gloss": "you give grace"
       }
     ],
     "sourceWords": [
@@ -2672,11 +2672,11 @@ window.SONG_LINES = {
   "l048": {
     "source": "போக்குவாய் என்னைப் புகுவிப்பாய் நின்தொழும்பில்",
     "roman": "pōkkuvāy eṉṉaip pukuvippāy niṉtoḻumpil",
-    "english": "{0:You send} {1:me} forth; {2:you bring me} {3:into your service},",
+    "english": "{0:You send }{1:me }{0:out, }{2:and you bring me in }{3:to serve you.}",
     "words": [
       {
         "roman": "pōkkuvāy",
-        "gloss": "you send forth; contextually into embodied existence"
+        "gloss": "you send away, into the world"
       },
       {
         "roman": "eṉṉaip",
@@ -2684,11 +2684,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "pukuvippāy",
-        "gloss": "you cause to enter; you usher in"
+        "gloss": "you make me enter"
       },
       {
         "roman": "niṉtoḻumpil",
-        "gloss": "into your service; the state of being your servant"
+        "gloss": "into your service"
       }
     ],
     "sourceWords": [
@@ -2722,23 +2722,23 @@ window.SONG_LINES = {
   "l049": {
     "source": "நாற்றத்தின் நேரியாய் சேயாய் நணியானே",
     "roman": "nāṟṟattiṉ nēriyāy cēyāy naṇiyāṉē",
-    "english": "{1:O one subtle as} {0:fragrance}, {2:far away} and {3:near}!",
+    "english": "{1:You are subtle }{0:as fragrance, }{2:you are far away, }{3:you are near,}",
     "words": [
       {
         "roman": "nāṟṟattiṉ",
-        "gloss": "fragrance, whose subtle presence supplies the comparison"
+        "gloss": "like fragrance"
       },
       {
         "roman": "nēriyāy",
-        "gloss": "O subtle one; nēriyaṉ is explained as nuṇṇiyaṉ"
+        "gloss": "O subtle one"
       },
       {
         "roman": "cēyāy",
-        "gloss": "O distant one; O one far off"
+        "gloss": "O distant one"
       },
       {
         "roman": "naṇiyāṉē",
-        "gloss": "O near one; O one who is intimate"
+        "gloss": "O near one"
       }
     ],
     "sourceWords": [
@@ -2772,23 +2772,23 @@ window.SONG_LINES = {
   "l050": {
     "source": "மாற்றம் மனங்கழிய நின்ற மறையோனே",
     "roman": "māṟṟam maṉaṅkaḻiya niṉṟa maṟaiyōṉē",
-    "english": "{3:O Lord of scripture }{2:who stands }{1:transcending }{0:speech }{1:and mind!}",
+    "english": "{3:O Lord of the scriptures, }{2:standing }{1:where no }{0:word }{1:or thought can go!}",
     "words": [
       {
         "roman": "māṟṟam",
-        "gloss": "speech; utterance"
+        "gloss": "speech"
       },
       {
         "roman": "maṉaṅkaḻiya",
-        "gloss": "mind to pass beyond; surpassing thought"
+        "gloss": "beyond the mind"
       },
       {
         "roman": "niṉṟa",
-        "gloss": "who stood; who abides"
+        "gloss": "who stands"
       },
       {
         "roman": "maṟaiyōṉē",
-        "gloss": "O Lord of scripture; O hidden essence"
+        "gloss": "O Lord of the Vedas"
       }
     ],
     "sourceWords": [
@@ -2822,11 +2822,11 @@ window.SONG_LINES = {
   "l051": {
     "source": "கறந்தபால் கன்னலொடு நெய்கலந்தாற் போலச்",
     "roman": "kaṟantapāl kaṉṉaloṭu neykalantāṟpōlac",
-    "english": "{5:Like }{0:freshly drawn }{1:milk }{4:blended }{2:with cane sugar }{3:and ghee,}",
+    "english": "{5:As }{0:fresh-drawn }{1:milk }{4:blends }{2:with cane sugar }{3:and ghee,}",
     "words": [
       {
         "roman": "kaṟanta",
-        "gloss": "freshly milked; drawn"
+        "gloss": "freshly drawn"
       },
       {
         "roman": "pāl",
@@ -2838,15 +2838,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "ney",
-        "gloss": "clarified butter, ghee"
+        "gloss": "ghee"
       },
       {
         "roman": "kalant",
-        "gloss": "mixed, blended (kalantu)"
+        "gloss": "blended"
       },
       {
         "roman": "āṟpōlac",
-        "gloss": "like, as when (āl + pōla)"
+        "gloss": "just as"
       }
     ],
     "sourceWords": [
@@ -2912,23 +2912,23 @@ window.SONG_LINES = {
   "l052": {
     "source": "சிறந்தடியார் சிந்தனையுள் தேனூறி நின்று",
     "roman": "ciṟantaṭiyār cintaṉaiyuḷ tēṉūṟi niṉṟu",
-    "english": "{3:abiding }{1:within the thoughts }{0:of noble devotees, }{2:welling up as honey,}",
+    "english": "{3:you stay }{1:in the thoughts }{0:of your finest devotees, }{2:welling up as honey,}",
     "words": [
       {
         "roman": "ciṟantaṭiyār",
-        "gloss": "distinguished devotees; eminent servants"
+        "gloss": "excellent devotees"
       },
       {
         "roman": "cintaṉaiyuḷ",
-        "gloss": "within the heart-mind; inside the thoughts"
+        "gloss": "in their thoughts"
       },
       {
         "roman": "tēṉūṟi",
-        "gloss": "welling up like honey; oozing nectar"
+        "gloss": "welling up as honey"
       },
       {
         "roman": "niṉṟu",
-        "gloss": "abiding; having stood"
+        "gloss": "staying"
       }
     ],
     "sourceWords": [
@@ -2962,15 +2962,15 @@ window.SONG_LINES = {
   "l053": {
     "source": "பிறந்த பிறப்பறுக்கும் எங்கள் பெருமானே",
     "roman": "piṟanta piṟappaṟukkum eṅkaḷ perumāṉē",
-    "english": "{3:O }{2:our }{3:Great Lord }{1:who severs }{0:recurring }{1:births!}",
+    "english": "{1:and cut away the birth }{0:we are born to, }{2:our }{3:great Lord!}",
     "words": [
       {
         "roman": "piṟanta",
-        "gloss": "arisen; successive"
+        "gloss": "that one has been born into"
       },
       {
         "roman": "piṟappaṟukkum",
-        "gloss": "severing the cycle of rebirth"
+        "gloss": "you who cut off birth"
       },
       {
         "roman": "eṅkaḷ",
@@ -3012,27 +3012,27 @@ window.SONG_LINES = {
   "l054": {
     "source": "நிறங்கள் ஓர் ஐந்துடையாய் விண்ணோர்கள் ஏத்த",
     "roman": "niṟaṅkaḷ ōr aintuṭaiyāy viṇṇōrkaḷ ētta",
-    "english": "{2:O Possessor of }{2:five }{1:distinct }{0:hues, }{3:while the celestials }{4:praise,}",
+    "english": "{2:You have }{1,2:five }{0:colours. }{3:While the heavenly ones }{4:sang your praise,}",
     "words": [
       {
         "roman": "niṟaṅkaḷ",
-        "gloss": "colors; hues"
+        "gloss": "colours"
       },
       {
         "roman": "ōr",
-        "gloss": "distinct; unique"
+        "gloss": "with “five”: a set of"
       },
       {
         "roman": "aintuṭaiyāy",
-        "gloss": "O possessor of five; O you who have five"
+        "gloss": "you who have five"
       },
       {
         "roman": "viṇṇōrkaḷ",
-        "gloss": "the celestials; heavenly beings"
+        "gloss": "the heavenly ones"
       },
       {
         "roman": "ētta",
-        "gloss": "while praising; to extol"
+        "gloss": "while they praise"
       }
     ],
     "sourceWords": [
@@ -3072,39 +3072,39 @@ window.SONG_LINES = {
   "l055": {
     "source": "மறைந்திருந்தாய் எம்பெருமான் வல்வினையேன் தன்னை",
     "roman": "maṟaintiruntāy emperumāṉ valviṉaiyēṉ taṉṉai",
-    "english": "{1:You remained }{0:hidden}, {2:my }{3:great Lord}! {6:I, burdened with }{4:forceful }{5:deeds}, {7:myself}—",
+    "english": "{1:you stayed }{0:hidden, }{2:my }{3:great Lord. }{7:And I, }{6:with my }{4:hard }{5:deeds,}",
     "words": [
       {
         "roman": "maṟaint",
-        "gloss": "hidden, concealed (maṟaintu)"
+        "gloss": "hidden"
       },
       {
         "roman": "iruntāy",
-        "gloss": "you remained, stayed"
+        "gloss": "you were, you stayed"
       },
       {
         "roman": "em",
-        "gloss": "my; our"
+        "gloss": "my"
       },
       {
         "roman": "perumāṉ",
-        "gloss": "sovereign Lord, great one"
+        "gloss": "great Lord"
       },
       {
         "roman": "val",
-        "gloss": "forceful"
+        "gloss": "hard, powerful"
       },
       {
         "roman": "viṉai",
-        "gloss": "deeds and their binding consequences"
+        "gloss": "deeds and what they bring"
       },
       {
         "roman": "yēṉ",
-        "gloss": "I who bear: first person"
+        "gloss": "I who have them"
       },
       {
         "roman": "taṉṉai",
-        "gloss": "myself; me"
+        "gloss": "me"
       }
     ],
     "sourceWords": [
@@ -3183,19 +3183,19 @@ window.SONG_LINES = {
   "l056": {
     "source": "மறைந்திட மூடிய மாய இருளை",
     "roman": "maṟaintiṭa mūṭiya māya iruḷai",
-    "english": "{1:was covered by} {3:the darkness} {2:of delusion} {0:and hidden away},",
+    "english": "{0:was hidden too, }{1:covered }{3:in the dark }{2:of delusion,}",
     "words": [
       {
         "roman": "maṟaintiṭa",
-        "gloss": "so as to conceal; the speaker is concealed"
+        "gloss": "so as to be hidden"
       },
       {
         "roman": "mūṭiya",
-        "gloss": "that enveloped; which covered"
+        "gloss": "that covered me"
       },
       {
         "roman": "māya",
-        "gloss": "delusion; obscuring unawareness in this bodily-bondage passage"
+        "gloss": "delusion"
       },
       {
         "roman": "iruḷai",
@@ -3233,23 +3233,23 @@ window.SONG_LINES = {
   "l057": {
     "source": "அறம்பாவம் என்னும் அருங்கயிற்றால் கட்டி",
     "roman": "aṟampāvam eṉṉum aruṅkayiṟṟāl kaṭṭi",
-    "english": "{3:bound} {2:with the hard-to-break cord} {1:called} {0:virtue and wrongdoing},",
+    "english": "{3:tied up }{2:in the tough rope }{1:called }{0:virtue and sin,}",
     "words": [
       {
         "roman": "aṟampāvam",
-        "gloss": "virtue and wrongdoing; merit and demerit"
+        "gloss": "virtue and sin"
       },
       {
         "roman": "eṉṉum",
-        "gloss": "called; named"
+        "gloss": "called"
       },
       {
         "roman": "aruṅkayiṟṟāl",
-        "gloss": "with a hard-to-break cord"
+        "gloss": "with a rope hard to break"
       },
       {
         "roman": "kaṭṭi",
-        "gloss": "having bound"
+        "gloss": "tied"
       }
     ],
     "sourceWords": [
@@ -3283,23 +3283,23 @@ window.SONG_LINES = {
   "l058": {
     "source": "புறந்தோல் போர்த்தெங்கும் புழுவழுக்கு மூடி",
     "roman": "puṟantōl pōrtteṅkum puḻuvaḻukku mūṭi",
-    "english": "{1:clothed with} {0:outer skin}, {3:concealing} {2:worms and filth} {1:throughout},",
+    "english": "{1:wrapped all over }{0:in an outer skin }{3:that hides }{2:the worms and filth,}",
     "words": [
       {
         "roman": "puṟantōl",
-        "gloss": "outer skin; surface hide"
+        "gloss": "the outer skin"
       },
       {
         "roman": "pōrtteṅkum",
-        "gloss": "having covered over; having draped; everywhere; on all sides"
+        "gloss": "wrapped, on every side"
       },
       {
         "roman": "puḻuvaḻukku",
-        "gloss": "worms and filth; what the skin-covered body contains"
+        "gloss": "worms and filth"
       },
       {
         "roman": "mūṭi",
-        "gloss": "covering over; concealing, not covering with"
+        "gloss": "covering up"
       }
     ],
     "sourceWords": [
@@ -3333,11 +3333,11 @@ window.SONG_LINES = {
   "l059": {
     "source": "மலஞ்சோரும் ஒன்பது வாயில் குடிலை",
     "roman": "malañcōrum oṉpatu vāyil kuṭilai",
-    "english": "{3:within the hut} {2:with} {1:nine} {2:gates}, {0:leaking waste}.",
+    "english": "{3:in this hut }{2:with }{1:nine }{2:doors, }{0:all leaking filth.}",
     "words": [
       {
         "roman": "malañcōrum",
-        "gloss": "dripping waste; leaking impurities"
+        "gloss": "dripping filth"
       },
       {
         "roman": "oṉpatu",
@@ -3345,11 +3345,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāyil",
-        "gloss": "gated; having portals"
+        "gloss": "doors"
       },
       {
         "roman": "kuṭilai",
-        "gloss": "the bodily hut; the cottage"
+        "gloss": "the hut that is the body"
       }
     ],
     "sourceWords": [
@@ -3383,23 +3383,23 @@ window.SONG_LINES = {
   "l060": {
     "source": "மலங்கப் புலனைந்தும் வஞ்சனையைச் செய்ய",
     "roman": "malaṅkap pulaṉaintum vañcaṉaiyaic ceyya",
-    "english": "{3:As} {1:all five senses} work {2:deceit} {0:to bewilder me},",
+    "english": "{1:All five senses }{3:play }{2:their tricks }{0:to bewilder me,}",
     "words": [
       {
         "roman": "malaṅkap",
-        "gloss": "so that I become bewildered; me is supplied by the continuing speaker"
+        "gloss": "so that I am bewildered"
       },
       {
         "roman": "pulaṉaintum",
-        "gloss": "all five sense faculties"
+        "gloss": "all five senses"
       },
       {
         "roman": "vañcaṉaiyaic",
-        "gloss": "deceit; treacherous snare"
+        "gloss": "trickery"
       },
       {
         "roman": "ceyya",
-        "gloss": "while executing; while working"
+        "gloss": "as they do"
       }
     ],
     "sourceWords": [
@@ -3433,11 +3433,11 @@ window.SONG_LINES = {
   "l061": {
     "source": "விலங்கு மனத்தால் விமலா உனக்கு",
     "roman": "vilaṅku maṉattāl vimalā uṉakku",
-    "english": "{1:with a mind} {0:that turns away}, {2:O stainless one}, {3:with you}—",
+    "english": "{1:and my mind }{0:turns away, }{2:O Pure One. }{3:For you,}",
     "words": [
       {
         "roman": "vilaṅku",
-        "gloss": "turning away; straying from the Lord"
+        "gloss": "turning away"
       },
       {
         "roman": "maṉattāl",
@@ -3445,11 +3445,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "vimalā",
-        "gloss": "O Stainless One; O Pure One"
+        "gloss": "O stainless one"
       },
       {
         "roman": "uṉakku",
-        "gloss": "unto you; toward you"
+        "gloss": "for you, towards you"
       }
     ],
     "sourceWords": [
@@ -3483,11 +3483,11 @@ window.SONG_LINES = {
   "l062": {
     "source": "கலந்த அன்பாகிக் கசிந்துள் ளுருகும்",
     "roman": "kalanta aṉpākik kacintuḷ ḷurukum",
-    "english": "{0,1:to mingle in love}, {2:grow tender} and {3:melt} {2:within}—",
+    "english": "{1:the love }{0:that flows into yours, }{2:grows tender }{3:and melts }{2:within—}",
     "words": [
       {
         "roman": "kalanta",
-        "gloss": "mingled; joined with the addressed Lord"
+        "gloss": "mingled, joined"
       },
       {
         "roman": "aṉpākik",
@@ -3495,11 +3495,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kacintuḷ",
-        "gloss": "softening; growing tender; within"
+        "gloss": "growing tender, within"
       },
       {
         "roman": "ḷurukum",
-        "gloss": "melting"
+        "gloss": "that melts"
       }
     ],
     "sourceWords": [
@@ -3533,23 +3533,23 @@ window.SONG_LINES = {
   "l063": {
     "source": "நலந்தான் இலாத சிறியேற்கு நல்கி",
     "roman": "nalantāṉ ilāta ciṟiyēṟku nalki",
-    "english": "{0:that goodness} {1:I lack}; {3:you showed grace} {2:to this lowly one},",
+    "english": "{0:that goodness }{1:I never had. }{2:Yet to me, so small, }{3:you gave yourself:}",
     "words": [
       {
         "roman": "nalantāṉ",
-        "gloss": "that very goodness; the mingled love and inner melting just described"
+        "gloss": "that goodness, the love that melts"
       },
       {
         "roman": "ilāta",
-        "gloss": "lacking; the negation governs the preceding relative clause"
+        "gloss": "lacking"
       },
       {
         "roman": "ciṟiyēṟku",
-        "gloss": "to lowly me; first-person humble self-reference"
+        "gloss": "to me, a small person"
       },
       {
         "roman": "nalki",
-        "gloss": "having bestowed grace; having granted"
+        "gloss": "giving in love"
       }
     ],
     "sourceWords": [
@@ -3583,7 +3583,7 @@ window.SONG_LINES = {
   "l064": {
     "source": "நிலந்தன்மேல் வந்தருளி நீள்கழல்கள் காட்டி",
     "roman": "nilantaṉmēl vantaruḷi nīḷkaḻalkaḷ kāṭṭi",
-    "english": "{1:graciously coming} {0:upon the earth} and {3:showing} {2:your long ankleted feet},",
+    "english": "{1:you came in grace }{0:down to the earth }{3:and showed }{2:your long ankleted feet}",
     "words": [
       {
         "roman": "nilantaṉmēl",
@@ -3591,15 +3591,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "vantaruḷi",
-        "gloss": "having graciously arrived; having graciously come"
+        "gloss": "graciously coming"
       },
       {
         "roman": "nīḷkaḻalkaḷ",
-        "gloss": "long; extended ankleted feet"
+        "gloss": "long ankleted feet"
       },
       {
         "roman": "kāṭṭi",
-        "gloss": "having revealed; having shown"
+        "gloss": "showing"
       }
     ],
     "sourceWords": [
@@ -3633,7 +3633,7 @@ window.SONG_LINES = {
   "l065": {
     "source": "நாயிற் கடையாய்க் கிடந்த அடியேற்கு",
     "roman": "nāyiṟ kaṭaiyāyk kiṭanta aṭiyēṟku",
-    "english": "{3:Unto me, the servant }{2:who lay }{1:lower }{0:than a dog,}",
+    "english": "{3:to me, your servant, }{2:who lay there }{1:lower }{0:than a dog,}",
     "words": [
       {
         "roman": "nāyiṟ",
@@ -3641,15 +3641,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṭaiyāyk",
-        "gloss": "as the lowest; as base"
+        "gloss": "as the lowest"
       },
       {
         "roman": "kiṭanta",
-        "gloss": "who lay; who was lying"
+        "gloss": "who lay"
       },
       {
         "roman": "aṭiyēṟku",
-        "gloss": "unto me, the base servant"
+        "gloss": "to me, the servant"
       }
     ],
     "sourceWords": [
@@ -3683,7 +3683,7 @@ window.SONG_LINES = {
   "l066": {
     "source": "தாயிற் சிறந்த தயாவான தத்துவனே",
     "roman": "tāyiṟ ciṟanta tayāvāṉa tattuvaṉē",
-    "english": "{3:O embodiment of true reality, }{2:whose compassion }{1:surpasses }{0:a mother’s!}",
+    "english": "{3:O Truth }{2:whose tenderness }{1:is greater than }{0:a mother’s!}",
     "words": [
       {
         "roman": "tāyiṟ",
@@ -3691,15 +3691,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "ciṟanta",
-        "gloss": "more excellent; surpassing"
+        "gloss": "greater, finer"
       },
       {
         "roman": "tayāvāṉa",
-        "gloss": "possessing compassion; merciful"
+        "gloss": "that is tenderness"
       },
       {
         "roman": "tattuvaṉē",
-        "gloss": "O Embodiment of True Reality"
+        "gloss": "O Truth, O Reality"
       }
     ],
     "sourceWords": [
@@ -3733,23 +3733,23 @@ window.SONG_LINES = {
   "l067": {
     "source": "மாசற்ற ஜோதி மலர்ந்த மலர்ச்சுடரே",
     "roman": "mācaṟṟa jōti malarnta malarccuṭarē",
-    "english": "{0:O spotless }{1:radiance, }{2:O blossomed }{3:flower-flame!}",
+    "english": "{0:O spotless }{1:light! }{3:O flower of flame }{2:in full bloom!}",
     "words": [
       {
         "roman": "mācaṟṟa",
-        "gloss": "flawless; spotless"
+        "gloss": "spotless"
       },
       {
         "roman": "jōti",
-        "gloss": "radiance; light"
+        "gloss": "light"
       },
       {
         "roman": "malarnta",
-        "gloss": "blossomed; unfolded"
+        "gloss": "that has bloomed"
       },
       {
         "roman": "malarccuṭarē",
-        "gloss": "O blossoming flame; O floral radiance"
+        "gloss": "O flower-flame"
       }
     ],
     "sourceWords": [
@@ -3783,23 +3783,23 @@ window.SONG_LINES = {
   "l068": {
     "source": "தேசனே தேனார் அமுதே சிவபுரனே",
     "roman": "tēcaṉē tēṉār amutē civapuraṉē",
-    "english": "{0:O radiant one}, {1:honey-filled} {2:nectar}, {3:Lord of Civapuram}!",
+    "english": "{0:O Radiant One! }{1:O honey-sweet }{2:nectar! }{3:O Lord of Civapuram!}",
     "words": [
       {
         "roman": "tēcaṉē",
-        "gloss": "O Effulgent One; O Splendor"
+        "gloss": "O radiant one"
       },
       {
         "roman": "tēṉār",
-        "gloss": "honey-filled; sweet"
+        "gloss": "full of honey"
       },
       {
         "roman": "amutē",
-        "gloss": "O nectar; O ambrosia"
+        "gloss": "O nectar"
       },
       {
         "roman": "civapuraṉē",
-        "gloss": "Lord of Civapuram, the Divine Realm; auspicious Śiva"
+        "gloss": "Lord of Śiva’s own city"
       }
     ],
     "sourceWords": [
@@ -3833,23 +3833,23 @@ window.SONG_LINES = {
   "l069": {
     "source": "பாசமாம் பற்றறுத்துப் பாரிக்கும் ஆரியனே",
     "roman": "pācamām paṟṟaṟuttup pārikkum āriyaṉē",
-    "english": "{3:O noble teacher}, {1:cutting} {0:the ties of bondage} and {2:nurturing us}!",
+    "english": "{3:O noble teacher, }{1:you cut }{0,1:the ties that bind us }{2:and make us grow.}",
     "words": [
       {
         "roman": "pācamām",
-        "gloss": "bondage; the ties that hold the soul"
+        "gloss": "that is bondage"
       },
       {
         "roman": "paṟṟaṟuttup",
-        "gloss": "having severed the clinging; cutting off attachment"
+        "gloss": "cutting the attachment"
       },
       {
         "roman": "pārikkum",
-        "gloss": "causing to grow; nurturing knowledge in the traditional explanation"
+        "gloss": "who makes it grow"
       },
       {
         "roman": "āriyaṉē",
-        "gloss": "O teacher; venerable spiritual guide"
+        "gloss": "O noble teacher"
       }
     ],
     "sourceWords": [
@@ -3883,23 +3883,23 @@ window.SONG_LINES = {
   "l070": {
     "source": "நேச அருள்புரிந்து நெஞ்சில் வஞ்சங்கெட",
     "roman": "nēca aruḷpurintu neñcil vañcaṅkeṭa",
-    "english": "{0,1:Bestowing loving grace }{3:so that deceit }{2:in the heart }{3:perishes,}",
+    "english": "{1:You gave }{0:your loving }{1:grace, }{3:so that the deceit }{2:in my heart }{3:would die,}",
     "words": [
       {
         "roman": "nēca",
-        "gloss": "loving; of affection"
+        "gloss": "loving"
       },
       {
         "roman": "aruḷpurintu",
-        "gloss": "having granted grace; bestowing grace"
+        "gloss": "giving grace"
       },
       {
         "roman": "neñcil",
-        "gloss": "in the heart; in the mind"
+        "gloss": "in the heart"
       },
       {
         "roman": "vañcaṅkeṭa",
-        "gloss": "so that deceit perishes; for falsehood to be destroyed"
+        "gloss": "so that deceit dies"
       }
     ],
     "sourceWords": [
@@ -3933,23 +3933,23 @@ window.SONG_LINES = {
   "l071": {
     "source": "பேராது நின்ற பெருங்கருணைப் பேராறே",
     "roman": "pērātu niṉṟa peruṅkaruṇaip pērāṟē",
-    "english": "{0,1:O ever-present }{3:mighty river }{2:of immense compassion!}",
+    "english": "{0,1:and you never went away, }{3:O great river }{2:of boundless compassion!}",
     "words": [
       {
         "roman": "pērātu",
-        "gloss": "without departing; unmovingly; steadfastly"
+        "gloss": "without leaving"
       },
       {
         "roman": "niṉṟa",
-        "gloss": "who abided; who stood"
+        "gloss": "that stays"
       },
       {
         "roman": "peruṅkaruṇaip",
-        "gloss": "of immense compassion"
+        "gloss": "of great compassion"
       },
       {
         "roman": "pērāṟē",
-        "gloss": "O mighty river; O great flood"
+        "gloss": "O great river"
       }
     ],
     "sourceWords": [
@@ -3983,23 +3983,23 @@ window.SONG_LINES = {
   "l072": {
     "source": "ஆரா அமுதே அளவில்லாப் பெம்மானே",
     "roman": "ārā amutē aḷavillāp pemmāṉē",
-    "english": "{1:O nectar} {0:one never tires of}! {2:O boundless} {3:great Lord}!",
+    "english": "{1:O nectar }{0:I never tire of! }{3:O great Lord }{2:beyond all measure!}",
     "words": [
       {
         "roman": "ārā",
-        "gloss": "never cloying; one never has enough of its sweetness"
+        "gloss": "that never satiates"
       },
       {
         "roman": "amutē",
-        "gloss": "O nectar; O ambrosia"
+        "gloss": "O nectar"
       },
       {
         "roman": "aḷavillāp",
-        "gloss": "measureless; boundless"
+        "gloss": "measureless"
       },
       {
         "roman": "pemmāṉē",
-        "gloss": "O Great Master; O Sovereign Lord"
+        "gloss": "O great Lord"
       }
     ],
     "sourceWords": [
@@ -4033,19 +4033,19 @@ window.SONG_LINES = {
   "l073": {
     "source": "ஓராதார் உள்ளத் தொளிக்கும் ஒளியானே",
     "roman": "ōrātār uḷḷattoḷikkum oḷiyāṉē",
-    "english": "{2:O Supreme Light, }{1:who hides }{1:within the heart }{0:of those who do not contemplate!}",
+    "english": "{2:O Light }{1:that hides in the hearts }{0:of those who give you no thought!}",
     "words": [
       {
         "roman": "ōrātār",
-        "gloss": "those who do not contemplate; the unreflecting"
+        "gloss": "those who do not think of him"
       },
       {
         "roman": "uḷḷattoḷikkum",
-        "gloss": "in the heart of; in the mind of; who hides; concealing Himself"
+        "gloss": "hiding within the heart"
       },
       {
         "roman": "oḷiyāṉē",
-        "gloss": "O Embodiment of Light; O Supreme Light"
+        "gloss": "O you who are light"
       }
     ],
     "sourceWords": [
@@ -4079,23 +4079,23 @@ window.SONG_LINES = {
   "l074": {
     "source": "நீராய் உருக்கியென் ஆருயிராய் நின்றானே",
     "roman": "nīrāy urukkiyeṉ āruyirāy niṉṟāṉē",
-    "english": "{1:Melting me }{0:into water, }{3:O You who abide }{1:as my }{2:precious life!}",
+    "english": "{1:You melted me }{0:into water, }{3:and you stay }{1:as my }{2:own dear life.}",
     "words": [
       {
         "roman": "nīrāy",
-        "gloss": "as water; like water"
+        "gloss": "as water"
       },
       {
         "roman": "urukkiyeṉ",
-        "gloss": "having melted [me]; liquefying; my"
+        "gloss": "melting me, as my"
       },
       {
         "roman": "āruyirāy",
-        "gloss": "as the precious life; as the dear soul"
+        "gloss": "as the dear life"
       },
       {
         "roman": "niṉṟāṉē",
-        "gloss": "O You who abide; O You who stood"
+        "gloss": "you who stay"
       }
     ],
     "sourceWords": [
@@ -4129,23 +4129,23 @@ window.SONG_LINES = {
   "l075": {
     "source": "இன்பமும் துன்பமும் இல்லானே உள்ளானே",
     "roman": "iṉpamum tuṉpamum illāṉē uḷḷāṉē",
-    "english": "{2:O You who are without }{0:joy }{1:and sorrow, }{3:O You who possess them!}",
+    "english": "{2:You have no }{0:joy }{1:and no sorrow, }{3:and you have them both.}",
     "words": [
       {
         "roman": "iṉpamum",
-        "gloss": "both joy; pleasure"
+        "gloss": "joy"
       },
       {
         "roman": "tuṉpamum",
-        "gloss": "and sorrow; pain"
+        "gloss": "and sorrow"
       },
       {
         "roman": "illāṉē",
-        "gloss": "O one without joy or sorrow in himself"
+        "gloss": "you who are without them"
       },
       {
         "roman": "uḷḷāṉē",
-        "gloss": "O one who has them in relation to living beings"
+        "gloss": "you who have them"
       }
     ],
     "sourceWords": [
@@ -4179,23 +4179,23 @@ window.SONG_LINES = {
   "l076": {
     "source": "அன்பருக்கு அன்பனே யாவையுமாய் அல்லையுமாய்",
     "roman": "aṉparukku aṉpaṉē yāvaiyumāy allaiyumāy",
-    "english": "{1:O Beloved }{0:unto the devotees, }{2:becoming all things }{3:and also being none of them,}",
+    "english": "{1:You love }{0:those who love you. }{2:You are everything, }{3:and you are none of it.}",
     "words": [
       {
         "roman": "aṉparukku",
-        "gloss": "unto the loving devotees"
+        "gloss": "to those who love"
       },
       {
         "roman": "aṉpaṉē",
-        "gloss": "O Beloved; O Friend"
+        "gloss": "O loving one"
       },
       {
         "roman": "yāvaiyumāy",
-        "gloss": "becoming all things; as everything"
+        "gloss": "becoming all things"
       },
       {
         "roman": "allaiyumāy",
-        "gloss": "and also being none of them; being other"
+        "gloss": "and being none of them"
       }
     ],
     "sourceWords": [
@@ -4229,23 +4229,23 @@ window.SONG_LINES = {
   "l077": {
     "source": "ஜோதியனே துன்னிருளே தோன்றாப் பெருமையனே",
     "roman": "jōtiyaṉē tuṉṉiruḷē tōṉṟāp perumaiyaṉē",
-    "english": "{0:O Luminous One! }{1:O dense darkness! }{3:O One of }{2:unmanifest }{3:greatness!}",
+    "english": "{0:O Light! }{1:O thick darkness! }{3:O greatness }{2:that never shows itself!}",
     "words": [
       {
         "roman": "jōtiyaṉē",
-        "gloss": "O Luminous One; O Embodiment of Radiance"
+        "gloss": "O one of light"
       },
       {
         "roman": "tuṉṉiruḷē",
-        "gloss": "O dense darkness; O deep gloom"
+        "gloss": "O dense darkness"
       },
       {
         "roman": "tōṉṟāp",
-        "gloss": "unmanifest; unappearing"
+        "gloss": "that does not appear"
       },
       {
         "roman": "perumaiyaṉē",
-        "gloss": "O Possessor of greatness/majesty"
+        "gloss": "O one of greatness"
       }
     ],
     "sourceWords": [
@@ -4279,23 +4279,23 @@ window.SONG_LINES = {
   "l078": {
     "source": "ஆதியனே அந்தம் நடுவாகி அல்லானே",
     "roman": "ātiyaṉē antam naṭuvāki allāṉē",
-    "english": "{0:O Beginning! }{2:Becoming }{1:the end }{2:and the middle, }{3:O You who are none of these!}",
+    "english": "{0:O Beginning! }{2:You are }{1:the end }{2:and the middle, }{3:and you are none of these.}",
     "words": [
       {
         "roman": "ātiyaṉē",
-        "gloss": "O Primordial Beginning; O Origin"
+        "gloss": "O one who is the beginning"
       },
       {
         "roman": "antam",
-        "gloss": "the end; conclusion"
+        "gloss": "the end"
       },
       {
         "roman": "naṭuvāki",
-        "gloss": "becoming the middle; being the center"
+        "gloss": "being the middle"
       },
       {
         "roman": "allāṉē",
-        "gloss": "O You who are beyond all of these; O You who are none of these"
+        "gloss": "you who are not these"
       }
     ],
     "sourceWords": [
@@ -4329,23 +4329,23 @@ window.SONG_LINES = {
   "l079": {
     "source": "ஈர்த்தென்னை யாட்கொண்ட எந்தை பெருமானே",
     "roman": "īrtteṉṉai yāṭkoṇṭa entai perumāṉē",
-    "english": "{0:Having drawn me }{1:and claimed me as Your servant, }{2:O my Father, }{3:Sovereign Master!}",
+    "english": "{0:You drew me close }{1:and made me your servant, }{2:my Father, }{3:my great Lord!}",
     "words": [
       {
         "roman": "īrtteṉṉai",
-        "gloss": "having drawn me; dragging me"
+        "gloss": "having drawn me"
       },
       {
         "roman": "yāṭkoṇṭa",
-        "gloss": "who took as servant; who claimed as His own"
+        "gloss": "who took me as servant"
       },
       {
         "roman": "entai",
-        "gloss": "my Father; our Father"
+        "gloss": "my father"
       },
       {
         "roman": "perumāṉē",
-        "gloss": "O Sovereign Master; O Great Lord"
+        "gloss": "O great Lord"
       }
     ],
     "sourceWords": [
@@ -4379,23 +4379,23 @@ window.SONG_LINES = {
   "l080": {
     "source": "கூர்த்த மெய்ஞ்ஞானத்தால் கொண்டுணர்வார் தங்கருத்தில்",
     "roman": "kūrtta meyññāṉattāl koṇṭuṇarvār taṅkaruttil",
-    "english": "{3:Within the thought} of {2:those who grasp and understand} with {0:keen} {1:true knowledge}—",
+    "english": "{3:In the thought }{2:of those who grasp and know you }{0:with keen }{1:and true wisdom,}",
     "words": [
       {
         "roman": "kūrtta",
-        "gloss": "keen; sharp; honed"
+        "gloss": "keen"
       },
       {
         "roman": "meyññāṉattāl",
-        "gloss": "with true knowledge; instrumental ending -āl"
+        "gloss": "with true wisdom"
       },
       {
         "roman": "koṇṭuṇarvār",
-        "gloss": "those who grasp and realize"
+        "gloss": "those who grasp and know"
       },
       {
         "roman": "taṅkaruttil",
-        "gloss": "in their own contemplation; in their thought"
+        "gloss": "in their thought"
       }
     ],
     "sourceWords": [
@@ -4429,23 +4429,23 @@ window.SONG_LINES = {
   "l081": {
     "source": "நோக்கரிய நோக்கே நுணுக்கரிய நுண்ணுணர்வே",
     "roman": "nōkkariya nōkkē nuṇukkariya nuṇṇuṇarvē",
-    "english": "{1:O vision} {0:hard to behold}, {3:subtle awareness} {2:that cannot be made subtler}!",
+    "english": "{1:you are the sight }{0:so hard to see, }{3:the subtle awareness }{2:nothing can refine.}",
     "words": [
       {
         "roman": "nōkkariya",
-        "gloss": "hard to behold; difficult to see"
+        "gloss": "hard to look upon"
       },
       {
         "roman": "nōkkē",
-        "gloss": "O Vision; O Sight"
+        "gloss": "O sight"
       },
       {
         "roman": "nuṇukkariya",
-        "gloss": "not susceptible to being made subtler; subtle in its own nature"
+        "gloss": "that cannot be made subtler"
       },
       {
         "roman": "nuṇṇuṇarvē",
-        "gloss": "O subtle consciousness; O fine awareness"
+        "gloss": "O subtle awareness"
       }
     ],
     "sourceWords": [
@@ -4479,23 +4479,23 @@ window.SONG_LINES = {
   "l082": {
     "source": "போக்கும் வரவும் புணர்வுமிலாப் புண்ணியனே",
     "roman": "pōkkum varavum puṇarvumilāp puṇṇiyaṉē",
-    "english": "{3:O Holy One, }{2:devoid of }{0:going, }{1:coming, }{2:and union!}",
+    "english": "{3:O Holy One, }{0:you never go, }{1:you never come, }{2:you are joined to nothing!}",
     "words": [
       {
         "roman": "pōkkum",
-        "gloss": "going; departure, contextually death"
+        "gloss": "going"
       },
       {
         "roman": "varavum",
-        "gloss": "coming; arrival, contextually birth"
+        "gloss": "coming"
       },
       {
         "roman": "puṇarvumilāp",
-        "gloss": "without involvement; contact with worldly experience"
+        "gloss": "without any joining"
       },
       {
         "roman": "puṇṇiyaṉē",
-        "gloss": "O Holy One; O Embodiment of Virtue"
+        "gloss": "O holy one"
       }
     ],
     "sourceWords": [
@@ -4529,11 +4529,11 @@ window.SONG_LINES = {
   "l083": {
     "source": "காக்கும் எம் காவலனே காண்பரிய பேரொளியே",
     "roman": "kākkum em kāvalaṉē kāṇpariya pēroḷiyē",
-    "english": "{2:O guardian }{0:who protects }{1:us, }{4:O vast radiance }{3:hard to behold!}",
+    "english": "{2:O Guardian }{0:who keeps }{1:us safe! }{4:O vast light }{3:so hard to see!}",
     "words": [
       {
         "roman": "kākkum",
-        "gloss": "protecting; who preserves"
+        "gloss": "guarding"
       },
       {
         "roman": "em",
@@ -4541,15 +4541,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāvalaṉē",
-        "gloss": "O guardian; O protector"
+        "gloss": "O guardian"
       },
       {
         "roman": "kāṇpariya",
-        "gloss": "hard to behold; difficult to see"
+        "gloss": "hard to see"
       },
       {
         "roman": "pēroḷiyē",
-        "gloss": "O supreme radiance; O vast light"
+        "gloss": "O vast light"
       }
     ],
     "sourceWords": [
@@ -4589,27 +4589,27 @@ window.SONG_LINES = {
   "l084": {
     "source": "ஆற்றின்ப வெள்ளமே அத்தா மிக்காய் நின்ற",
     "roman": "āṟṟiṉpa veḷḷamē attā mikkāy niṉṟa",
-    "english": "{1:O flood} {0:of river-like bliss}, {2:Father}, {4:standing} {3:above all},",
+    "english": "{1:O flood }{0:of bliss, wide as a river! }{2:O Father! }{4:You stand }{3:above it all,}",
     "words": [
       {
         "roman": "āṟṟiṉpa",
-        "gloss": "bliss as a river; āṟu retains the flowing-water image"
+        "gloss": "bliss that is a river"
       },
       {
         "roman": "veḷḷamē",
-        "gloss": "O surging flood"
+        "gloss": "O flood"
       },
       {
         "roman": "attā",
-        "gloss": "O father; O master"
+        "gloss": "O father"
       },
       {
         "roman": "mikkāy",
-        "gloss": "having surpassed; being transcendent"
+        "gloss": "you who exceed all"
       },
       {
         "roman": "niṉṟa",
-        "gloss": "standing; abiding"
+        "gloss": "standing"
       }
     ],
     "sourceWords": [
@@ -4649,23 +4649,23 @@ window.SONG_LINES = {
   "l085": {
     "source": "தோற்றச் சுடரொளியாய்ச் சொல்லாத நுண்ணுணர்வாய்",
     "roman": "tōṟṟac cuṭaroḷiyāyc collāta nuṇṇuṇarvāy",
-    "english": "{1:as the luminous flaming light }{0:of manifestation, }{2:as unspoken }{3:subtle awareness,}",
+    "english": "{1:the blazing light }{0:in all that appears, }{3:the subtle awareness }{2:no word can tell,}",
     "words": [
       {
         "roman": "tōṟṟac",
-        "gloss": "of manifestation; manifest"
+        "gloss": "of what appears"
       },
       {
         "roman": "cuṭaroḷiyāyc",
-        "gloss": "as luminous flaming light"
+        "gloss": "as blazing light"
       },
       {
         "roman": "collāta",
-        "gloss": "ineffable; unspoken"
+        "gloss": "unspoken"
       },
       {
         "roman": "nuṇṇuṇarvāy",
-        "gloss": "as subtle inner consciousness; as minute awareness"
+        "gloss": "as subtle awareness"
       }
     ],
     "sourceWords": [
@@ -4699,23 +4699,23 @@ window.SONG_LINES = {
   "l086": {
     "source": "மாற்றமாம் வையகத்தின் வெவ்வேறே வந்தறிவாம்",
     "roman": "māṟṟamām vaiyakattiṉ vevvēṟē vantaṟivām",
-    "english": "{3:coming as awareness}, {2:in diverse ways}, {1:within the world} {0:of change}—",
+    "english": "{3:and you come as knowledge }{2:in many different ways }{1:in this world }{0:of change.}",
     "words": [
       {
         "roman": "māṟṟamām",
-        "gloss": "of change; marked by changing conditions"
+        "gloss": "that is change"
       },
       {
         "roman": "vaiyakattiṉ",
-        "gloss": "of the world; within this earthly universe"
+        "gloss": "of this world"
       },
       {
         "roman": "vevvēṟē",
-        "gloss": "variously; in diverse ways"
+        "gloss": "in different ways"
       },
       {
         "roman": "vantaṟivām",
-        "gloss": "coming and being awareness; vantu plus aṟivām"
+        "gloss": "coming as knowledge"
       }
     ],
     "sourceWords": [
@@ -4749,19 +4749,19 @@ window.SONG_LINES = {
   "l087": {
     "source": "தேற்றனே தேற்றத் தெளிவே என் சிந்தனையுள்",
     "roman": "tēṟṟaṉē tēṟṟat teḷivē eṉ cintaṉaiyuḷ",
-    "english": "{0:O certitude, }{2:O lucidity }{1:of conviction, }{3:within my }{4:thought,}",
+    "english": "{0:O Certainty! }{2:O clearness }{1:in all that is certain! }{4:In }{3:my }{4:thought}",
     "words": [
       {
         "roman": "tēṟṟaṉē",
-        "gloss": "O certitude; O one who brings firm conviction"
+        "gloss": "O certain one"
       },
       {
         "roman": "tēṟṟat",
-        "gloss": "of conviction; of certainty"
+        "gloss": "of certainty"
       },
       {
         "roman": "teḷivē",
-        "gloss": "O spotless lucidity; O absolute clarity"
+        "gloss": "O clearness"
       },
       {
         "roman": "eṉ",
@@ -4769,7 +4769,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cintaṉaiyuḷ",
-        "gloss": "within contemplation; inside thought"
+        "gloss": "in my thought"
       }
     ],
     "sourceWords": [
@@ -4809,15 +4809,15 @@ window.SONG_LINES = {
   "l088": {
     "source": "ஊற்றான உண்ணார் அமுதே உடையானே",
     "roman": "ūṟṟāṉa uṇṇār amutē uṭaiyāṉē",
-    "english": "{2:O} {1:rare} {2:nectar} {1:to drink}, {0:welling as a spring}, {3:O master}!",
+    "english": "{0:you are the spring that wells up, }{1:the rare }{2:nectar }{1:I drink, }{3:O you who own me!}",
     "words": [
       {
         "roman": "ūṟṟāṉa",
-        "gloss": "being a spring; welling up"
+        "gloss": "that is a spring"
       },
       {
         "roman": "uṇṇār",
-        "gloss": "to drink; to savour; rare; precious"
+        "gloss": "precious to drink"
       },
       {
         "roman": "amutē",
@@ -4825,7 +4825,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "uṭaiyāṉē",
-        "gloss": "O master; possessor"
+        "gloss": "O owner, master"
       }
     ],
     "sourceWords": [
@@ -4859,23 +4859,23 @@ window.SONG_LINES = {
   "l089": {
     "source": "வேற்று விகார விடக்குடம்பின் உட்கிடப்ப",
     "roman": "vēṟṟu vikāra viṭakkuṭampiṉ uṭkiṭappa",
-    "english": "{3:To lie within} {2:this body of flesh}, {0:other than myself} and {1:subject to change}—",
+    "english": "{3:To lie inside }{2:this body of meat, }{0:not my own }{1:and always changing—}",
     "words": [
       {
         "roman": "vēṟṟu",
-        "gloss": "other; the body is different from the self"
+        "gloss": "foreign, other"
       },
       {
         "roman": "vikāra",
-        "gloss": "changing; subject to alteration"
+        "gloss": "changing"
       },
       {
         "roman": "viṭakkuṭampiṉ",
-        "gloss": "of the body made of flesh"
+        "gloss": "of the body of flesh"
       },
       {
         "roman": "uṭkiṭappa",
-        "gloss": "to lie inside; infinitive completed by I cannot endure next"
+        "gloss": "to lie inside"
       }
     ],
     "sourceWords": [
@@ -4909,11 +4909,11 @@ window.SONG_LINES = {
   "l090": {
     "source": "ஆற்றேன் எம் ஐயா அரனேயோ என்றென்று",
     "roman": "āṟṟēṉ em aiyā araṉēyō eṉṟeṉṟu",
-    "english": "{0:I cannot endure}! “{1:Our} {2:Master}! {3:O Aran}!” {4:again and again}—",
+    "english": "{0:I cannot bear it! }{4:Crying again and again, }{1:“Our }{2:Master! }{3:O Haraṉ!”}",
     "words": [
       {
         "roman": "āṟṟēṉ",
-        "gloss": "I cannot bear; I am unable to endure"
+        "gloss": "I cannot bear it"
       },
       {
         "roman": "em",
@@ -4921,15 +4921,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "aiyā",
-        "gloss": "O Master; O Father"
+        "gloss": "O Master"
       },
       {
         "roman": "araṉēyō",
-        "gloss": "O destroyer; Araṉ, Śiva"
+        "gloss": "the one who takes away; Śiva; Hara"
       },
       {
         "roman": "eṉṟeṉṟu",
-        "gloss": "crying out repeatedly; saying again and again"
+        "gloss": "saying it again and again"
       }
     ],
     "sourceWords": [
@@ -4969,23 +4969,23 @@ window.SONG_LINES = {
   "l091": {
     "source": "போற்றிப் புகழ்ந்திருந்து பொய்கெட்டு மெய்யானார்",
     "roman": "pōṟṟip pukaḻntiruntu poykeṭṭu meyyāṉār",
-    "english": "{0:Worshipping} and {1:remaining in praise}, {2:their falsehood gone}, {3:those who became true}—",
+    "english": "{0:they worship }{1:and praise you; }{2:their falsehood dies }{3:and they become true.}",
     "words": [
       {
         "roman": "pōṟṟip",
-        "gloss": "worshipping; paying reverence"
+        "gloss": "worshipping"
       },
       {
         "roman": "pukaḻntiruntu",
-        "gloss": "having extolled; remaining in praise"
+        "gloss": "staying in praise"
       },
       {
         "roman": "poykeṭṭu",
-        "gloss": "falsehood or false understanding having ceased"
+        "gloss": "falsehood gone"
       },
       {
         "roman": "meyyāṉār",
-        "gloss": "those who became true; those established in true understanding"
+        "gloss": "those who became true"
       }
     ],
     "sourceWords": [
@@ -5019,23 +5019,23 @@ window.SONG_LINES = {
   "l092": {
     "source": "மீட்டிங்கு வந்து வினைப்பிறவி சாராமே",
     "roman": "mīṭṭiṅku vantu viṉaippiṟavi cārāmē",
-    "english": "{3:so they do not enter} {2:birth caused by deeds}, {1:returning} {0:here} {0:again}—",
+    "english": "{3:So that they need never }{1:come }{0:here again }{2:to the birth their deeds bring on,}",
     "words": [
       {
         "roman": "mīṭṭiṅku",
-        "gloss": "again; once more; here; into this earthly realm"
+        "gloss": "again, here"
       },
       {
         "roman": "vantu",
-        "gloss": "having come; returning"
+        "gloss": "coming"
       },
       {
         "roman": "viṉaippiṟavi",
-        "gloss": "rebirth brought about by deeds and their consequences"
+        "gloss": "the birth that deeds bring"
       },
       {
         "roman": "cārāmē",
-        "gloss": "without reaching; so as not to undergo"
+        "gloss": "not to reach it"
       }
     ],
     "sourceWords": [
@@ -5069,31 +5069,31 @@ window.SONG_LINES = {
   "l093": {
     "source": "கள்ளப் புலக்குரம்பை கட்டழிக்க வல்லானே",
     "roman": "kaḷḷap pulakkurampaikaṭṭaḻikka vallāṉē",
-    "english": "{5:O mighty one who can }{3,4:dismantle }{0:this deceitful }{2:hut }{1:of the senses!}",
+    "english": "{5:you have the power }{4:to tear down }{0:this thieving }{2:hut }{1:of the senses, }{3:bonds and all!}",
     "words": [
       {
         "roman": "kaḷḷap",
-        "gloss": "deceitful; treacherous"
+        "gloss": "deceitful, thieving"
       },
       {
         "roman": "pulak",
-        "gloss": "of the senses (pulam)"
+        "gloss": "of the senses"
       },
       {
         "roman": "kurampai",
-        "gloss": "hut; shack"
+        "gloss": "hut"
       },
       {
         "roman": "kaṭṭ",
-        "gloss": "structure; bond (kaṭṭu)"
+        "gloss": "the bonds that hold it"
       },
       {
         "roman": "aḻikka",
-        "gloss": "to dismantle; to shatter"
+        "gloss": "to destroy"
       },
       {
         "roman": "vallāṉē",
-        "gloss": "O capable one; O mighty one"
+        "gloss": "you who are able"
       }
     ],
     "sourceWords": [
@@ -5153,23 +5153,23 @@ window.SONG_LINES = {
   "l094": {
     "source": "நள்ளிருளில் நட்டம் பயின்றாடும் நாதனே",
     "roman": "naḷḷiruḷil naṭṭam payiṉṟāṭum nātaṉē",
-    "english": "{3:O Lord }{2:who continually dances }{1:the cosmic dance }{0:in deep darkness!}",
+    "english": "{3:O Lord }{2:who dances and dances }{1:your dance }{0:in the dead of night!}",
     "words": [
       {
         "roman": "naḷḷiruḷil",
-        "gloss": "in deep midnight darkness; in cosmic dissolution's darkness"
+        "gloss": "in thick darkness"
       },
       {
         "roman": "naṭṭam",
-        "gloss": "cosmic dance; sacred rhythmic dance"
+        "gloss": "the dance"
       },
       {
         "roman": "payiṉṟāṭum",
-        "gloss": "practicing and performing; dancing continually"
+        "gloss": "who dances it over and over"
       },
       {
         "roman": "nātaṉē",
-        "gloss": "O supreme master; O Lord"
+        "gloss": "O Lord"
       }
     ],
     "sourceWords": [
@@ -5203,23 +5203,23 @@ window.SONG_LINES = {
   "l095": {
     "source": "தில்லையுட் கூத்தனே தென்பாண்டி நாட்டானே",
     "roman": "tillaiyuṭ kūttaṉē teṉpāṇṭi nāṭṭāṉē",
-    "english": "{1:O Dancer }{0:within Tillai, }{3:O Lord }{2:of the southern Pāṇḍya }{3:land!}",
+    "english": "{1:O Dancer }{0:in Tillai! }{3:O Lord of the land }{2:of the southern Pāṇḍyas!}",
     "words": [
       {
         "roman": "tillaiyuṭ",
-        "gloss": "within Tillai (Chidambaram sacred space)"
+        "gloss": "in Tillai, the old name of Chidambaram"
       },
       {
         "roman": "kūttaṉē",
-        "gloss": "O cosmic dancer"
+        "gloss": "O dancer"
       },
       {
         "roman": "teṉpāṇṭi",
-        "gloss": "southern Pāṇḍya realm"
+        "gloss": "the southern Pāṇḍya country"
       },
       {
         "roman": "nāṭṭāṉē",
-        "gloss": "O ruler of the land; O native of the realm"
+        "gloss": "you whose land it is"
       }
     ],
     "sourceWords": [
@@ -5253,23 +5253,23 @@ window.SONG_LINES = {
   "l096": {
     "source": "அல்லற் பிறவி அறுப்பானே ஓவென்று",
     "roman": "allaṟ piṟavi aṟuppāṉē ōveṉṟu",
-    "english": "{2:O severer }{0:of sorrowful }{1:birth! }{3:Crying out, 'Oh!',}",
+    "english": "{2:O you who cut away }{0:this sorrowful }{1:birth! }{3:Those who cry “O!”}",
     "words": [
       {
         "roman": "allaṟ",
-        "gloss": "of affliction; distressing"
+        "gloss": "sorrowful"
       },
       {
         "roman": "piṟavi",
-        "gloss": "birth; cycle of worldly life"
+        "gloss": "birth"
       },
       {
         "roman": "aṟuppāṉē",
-        "gloss": "O severer; O one who cuts away"
+        "gloss": "you who cut off"
       },
       {
         "roman": "ōveṉṟu",
-        "gloss": "crying 'Oh!'; calling out with exclamation"
+        "gloss": "crying “O!”"
       }
     ],
     "sourceWords": [
@@ -5303,23 +5303,23 @@ window.SONG_LINES = {
   "l097": {
     "source": "சொல்லற் கரியானைச் சொல்லித் திருவடிக்கீழ்",
     "roman": "collaṟ kariyāṉaic collit tiruvaṭikkīḻ",
-    "english": "{2:reciting the praise }{1:of the One difficult }{0:to describe, }{3:beneath His sacred feet,}",
+    "english": "{2:and tell }{1:of the One }{0:whom no telling }{1:can reach, }{3:beneath his holy feet,}",
     "words": [
       {
         "roman": "collaṟ",
-        "gloss": "to describe; for speaking"
+        "gloss": "for telling"
       },
       {
         "roman": "kariyāṉaic",
-        "gloss": "the ineffable One; the One difficult to speak of"
+        "gloss": "the one too hard for it"
       },
       {
         "roman": "collit",
-        "gloss": "having spoken; having recited"
+        "gloss": "telling"
       },
       {
         "roman": "tiruvaṭikkīḻ",
-        "gloss": "beneath the sacred holy feet"
+        "gloss": "beneath the holy feet"
       }
     ],
     "sourceWords": [
@@ -5353,23 +5353,23 @@ window.SONG_LINES = {
   "l098": {
     "source": "சொல்லிய பாட்டின் பொருளுணர்ந்து சொல்லுவார்",
     "roman": "colliya pāṭṭiṉ poruḷuṇarntu colluvār",
-    "english": "{3:those who recite, }{2:having understood the meaning }{1:of the hymn }{0:sung,}",
+    "english": "{3:who sing }{1:this hymn }{0:sung to him, }{2:and know what it means,}",
     "words": [
       {
         "roman": "colliya",
-        "gloss": "that has been sung; that was spoken"
+        "gloss": "that was sung"
       },
       {
         "roman": "pāṭṭiṉ",
-        "gloss": "of the hymn; of the song"
+        "gloss": "of the hymn"
       },
       {
         "roman": "poruḷuṇarntu",
-        "gloss": "having realized the meaning; comprehending the essence"
+        "gloss": "knowing the meaning"
       },
       {
         "roman": "colluvār",
-        "gloss": "those who recite; they who speak"
+        "gloss": "those who sing"
       }
     ],
     "sourceWords": [
@@ -5403,23 +5403,23 @@ window.SONG_LINES = {
   "l099": {
     "source": "செல்வர் சிவபுரத்தின் உள்ளார் சிவனடிக்கீழ்",
     "roman": "celvar civapurattiṉ uḷḷār civaṉaṭikkīḻ",
-    "english": "{0:they are blessed}, {2:dwelling} {1:in Civapuram}, {3:beneath Śiva’s feet},",
+    "english": "{0:are truly rich. }{1:In Civapuram }{2:they will live, }{3:beneath Śiva’s feet,}",
     "words": [
       {
         "roman": "celvar",
-        "gloss": "blessed or wealthy ones; spiritual wealth in this concluding promise"
+        "gloss": "people of wealth, the blessed"
       },
       {
         "roman": "civapurattiṉ",
-        "gloss": "in Civapuram, the Divine Realm of the auspicious Śiva"
+        "gloss": "of Civapuram, Śiva’s own city"
       },
       {
         "roman": "uḷḷār",
-        "gloss": "those who dwell within"
+        "gloss": "those who are within"
       },
       {
         "roman": "civaṉaṭikkīḻ",
-        "gloss": "beneath the sacred feet of the auspicious one; Śiva"
+        "gloss": "beneath Śiva’s feet"
       }
     ],
     "sourceWords": [
@@ -5453,23 +5453,23 @@ window.SONG_LINES = {
   "l100": {
     "source": "பல்லோரும் ஏத்தப் பணிந்து திருச்சிற்றம்பலம்",
     "roman": "pallōrum ēttap paṇintu tirucciṟṟampalam",
-    "english": "{2:bowing}, {1:praised by} {0:many}. {3:Tirucciṟṟampalam}.",
+    "english": "{2:bowing low, }{0:while everyone }{1:sings their praise. }{3:Tirucciṟṟampalam!}",
     "words": [
       {
         "roman": "pallōrum",
-        "gloss": "many people; the praising agents"
+        "gloss": "everyone"
       },
       {
         "roman": "ēttap",
-        "gloss": "as they praise; their object is the reciters just named"
+        "gloss": "as they praise"
       },
       {
         "roman": "paṇintu",
-        "gloss": "bowing in worship; the reciters bow beneath Śiva’s feet"
+        "gloss": "bowing"
       },
       {
         "roman": "tirucciṟṟampalam",
-        "gloss": "the sacred little hall at Tillai; a traditional Śaiva invocation"
+        "gloss": "the sacred little hall at Tillai, where Śiva dances"
       }
     ],
     "sourceWords": [
@@ -5503,11 +5503,11 @@ window.SONG_LINES = {
   "l101": {
     "source": "திருச்சிற்றம்பலம்",
     "roman": "tirucciṟṟampalam",
-    "english": "{0:Tirucciṟṟampalam}.",
+    "english": "{0:Tirucciṟṟampalam!}",
     "words": [
       {
         "roman": "tirucciṟṟampalam",
-        "gloss": "the sacred little hall at Tillai; a traditional Śaiva invocation"
+        "gloss": "the sacred little hall at Tillai, where Śiva dances"
       }
     ],
     "sourceWords": [
@@ -6850,10 +6850,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 680.7,
-    "end": 686.0
+    "end": 686
   },
   {
-    "start": 686.0,
+    "start": 686,
     "end": 690.6
   },
   {
@@ -6914,14 +6914,14 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 764.1,
-    "end": 769.0
+    "end": 769
   },
   {
-    "start": 769.0,
-    "end": 774.0
+    "start": 769,
+    "end": 774
   },
   {
-    "start": 774.0,
+    "start": 774,
     "end": 778.9
   },
   {
@@ -6942,34 +6942,34 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 820.9,
-    "end": 826.0
+    "end": 826
   },
   {
-    "start": 826.0,
+    "start": 826,
     "end": 831.08
   },
   {
     "start": 831.08,
-    "end": 836.0
+    "end": 836
   },
   {
-    "start": 836.0,
-    "end": 841.0
+    "start": 836,
+    "end": 841
   },
   {
-    "start": 841.0,
-    "end": 846.0
+    "start": 841,
+    "end": 846
   },
   {
-    "start": 846.0,
-    "end": 851.0
+    "start": 846,
+    "end": 851
   },
   {
-    "start": 851.0,
-    "end": 856.0
+    "start": 851,
+    "end": 856
   },
   {
-    "start": 856.0,
+    "start": 856,
     "end": 860.9
   },
   {
@@ -7014,10 +7014,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 914.2,
-    "end": 919.0
+    "end": 919
   },
   {
-    "start": 919.0,
+    "start": 919,
     "end": 923.7
   },
   {
@@ -7154,10 +7154,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 1140.45,
-    "end": 1145.0
+    "end": 1145
   },
   {
-    "start": 1145.0,
+    "start": 1145,
     "end": 1164.1
   },
   {

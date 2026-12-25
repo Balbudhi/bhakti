@@ -54,7 +54,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "[Nōm-Tōm Ālāpa]",
-    "english": "{0:[Nom-Tom }{1:alap]}",
+    "english": "{0:[Nom-tom }{1:ālāp]}",
     "words": [
       {
         "roman": "[Nōm-Tōm",
@@ -107,7 +107,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghana ghamaṇḍa nabha garajata ghorā",
-    "english": "{1:Proud }{0:clouds }{3:thunder }{4:dreadfully }{2:in the sky,}",
+    "english": "{1:Towering }{0:clouds }{3:thunder }{4:terribly }{2:in the sky;}",
     "words": [
       {
         "roman": "ghana",
@@ -117,7 +117,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghamaṇḍa",
-        "gloss": "swollen; massed; proud",
+        "gloss": "massed and towering; swollen with pride",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -135,7 +135,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghorā",
-        "gloss": "terribly; dreadfully",
+        "gloss": "terribly",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -178,29 +178,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "priyā hīna ḍarapata mana morā",
-    "english": "{1:Bereft of }{0:my beloved, }{4:my }{3:heart }{2:trembles in fear.}",
+    "english": "{1:without }{0:my beloved, }{4:my }{3:heart }{2:is afraid.}",
     "words": [
       {
         "roman": "priyā",
-        "gloss": "beloved [Sita]",
+        "gloss": "beloved; Rāma’s wife; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hīna",
-        "gloss": "bereft of; without",
+        "gloss": "without",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍarapata",
-        "gloss": "fears; trembles in fear",
+        "gloss": "is afraid",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind; heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -255,7 +255,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dāmini damaka raha na ghana māhīṁ",
-    "english": "{1:The flash }{0:of lightning }{3:does not }{2:abide }{5:within }{4:the clouds,}",
+    "english": "{0:The lightning’s }{1:flash }{3:does not }{2:stay }{5:in }{4:the clouds,}",
     "words": [
       {
         "roman": "dāmini",
@@ -338,11 +338,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "khala kai prīti jathā thira nāhīṁ",
-    "english": "{3:just as }{2:the friendship }{1:of }{0:the wicked }{5:is not }{4:steady.}",
+    "english": "{3:just as }{0:a scoundrel’s }{1,2:love }{5:is never }{4:steady.}",
     "words": [
       {
         "roman": "khala",
-        "gloss": "of the wicked; villain",
+        "gloss": "scoundrel; the wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -409,7 +409,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "baraṣahiṁ jalada bhūmi niarāēm̐",
-    "english": "{1:Clouds }{0:pour rain }{3:as they draw near }{2:the earth,}",
+    "english": "{1:The clouds }{0:pour rain, }{3:drawing low }{2:to the earth,}",
     "words": [
       {
         "roman": "baraṣahiṁ",
@@ -474,7 +474,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jathā navahiṁ budha bidyā pāēm̐",
-    "english": "{0:just as }{2:the wise }{1:humble themselves }{4:upon gaining }{3:knowledge.}",
+    "english": "{0:as }{2:the wise }{1:bow low }{4:when they gain }{3:learning.}",
     "words": [
       {
         "roman": "jathā",
@@ -545,7 +545,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "būm̐da aghāta sahahiṁ giri kaiseṁ",
-    "english": "{3:Mountains }{2:bear }{1:the blows }{0:of raindrops}{4:—}",
+    "english": "{4:See how }{3:the mountains }{2:bear }{1:the blows }{0:of raindrops,}",
     "words": [
       {
         "roman": "būm̐da",
@@ -573,7 +573,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaiseṁ",
-        "gloss": "how; in the manner that",
+        "gloss": "how",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -626,7 +626,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "khala",
-        "gloss": "of the wicked",
+        "gloss": "scoundrel; the wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -699,7 +699,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chudra nadī bhari cali torāī",
-    "english": "{0:Shallow }{1:rivulets }{2:fill to the brim }{3:and rush along, }{4:breaking their banks,}",
+    "english": "{0:Little }{1:streams }{2:fill up }{3:and rush along, }{4:breaking their banks,}",
     "words": [
       {
         "roman": "chudra",
@@ -727,7 +727,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "torāī",
-        "gloss": "breaking [banks]",
+        "gloss": "breaking the banks",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -770,7 +770,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jasa thorehum̐ dhana khala itarāī",
-    "english": "{0:just as }{3:the wicked person }{4:puts on airs }{1:over even a little }{2:wealth.}",
+    "english": "{0:as }{3:a scoundrel }{4:struts }{1:over the least bit }{2:of wealth.}",
     "words": [
       {
         "roman": "jasa",
@@ -792,7 +792,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khala",
-        "gloss": "the wicked; vile person",
+        "gloss": "scoundrel; the wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -841,7 +841,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhūmi parata bhā ḍhābara pānī",
-    "english": "{1:Upon falling }{0:on the earth, }{4:the water }{2:became }{3:muddy,}",
+    "english": "{4:The water, }{1:falling }{0:on the earth, }{2:turned }{3:muddy,}",
     "words": [
       {
         "roman": "bhūmi",
@@ -906,7 +906,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "janu jīvahi māyā lapaṭānī",
-    "english": "{0:as though }{2:the power of worldly appearance }{3:clung }{1:to the embodied soul.}",
+    "english": "{0:as though }{2:illusion }{3:had wrapped itself }{1:around the soul.}",
     "words": [
       {
         "roman": "janu",
@@ -916,13 +916,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīvahi",
-        "gloss": "to the embodied soul",
+        "gloss": "the living soul",
         "concept_key": "jiva",
         "preserve_in_english": false
       },
       {
         "roman": "māyā",
-        "gloss": "the power of worldly appearance",
+        "gloss": "māyā; the power that veils and deludes",
         "concept_key": "maya",
         "preserve_in_english": false
       },
@@ -971,7 +971,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "samiṭi samiṭi jala bharahiṁ talāvā",
-    "english": "{0:Gathering }{1:and gathering, }{2:water }{3:fills }{4:the lake,}",
+    "english": "{0:Gathering, }{1:gathering, }{2:the water }{3:fills }{4:the lake,}",
     "words": [
       {
         "roman": "samiṭi",
@@ -1042,7 +1042,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jimi sadaguna sajjana pahiṁ āvā",
-    "english": "{0:just as }{1:noble virtues }{4:come }{3:unto }{2:a virtuous person.}",
+    "english": "{0:just as }{1:good qualities }{4:come }{3:to }{2:a good person.}",
     "words": [
       {
         "roman": "jimi",
@@ -1052,25 +1052,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sadaguna",
-        "gloss": "noble virtues; good qualities",
+        "gloss": "good qualities",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sajjana",
-        "gloss": "a virtuous person; noble soul",
+        "gloss": "good person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pahiṁ",
-        "gloss": "unto; near; to",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvā",
-        "gloss": "come; gather",
+        "gloss": "come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1113,7 +1113,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saritā jala jalanidhi mahum̐ jāī",
-    "english": "{0:The river }{1:water, }{4:entering }{3:into }{2:the ocean,}",
+    "english": "{0:The river’s }{1:water, }{4:going }{3:into }{2:the ocean,}",
     "words": [
       {
         "roman": "saritā",
@@ -1190,7 +1190,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hoi acala jimi jiva hari pāī",
-    "english": "{0:becomes }{1:still, }{2:as does }{3:the soul }{5:upon attaining }{4:Hari.}",
+    "english": "{0:grows }{1:still, }{2:as }{3:the soul does }{5:on finding }{4:Hari.}",
     "words": [
       {
         "roman": "hoi",
@@ -1200,7 +1200,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "acala",
-        "gloss": "unmoving; still; steadfast",
+        "gloss": "still, unmoving",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1212,19 +1212,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jiva",
-        "gloss": "individual living being; embodied self",
+        "gloss": "the living soul",
         "concept_key": "jiva",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "remover of evil and suffering; Viṣṇu",
+        "gloss": "who takes away sin and sorrow; Viṣṇu; Hari",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāī",
-        "gloss": "upon attaining; having found",
+        "gloss": "on finding",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1279,7 +1279,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghana ghamaṇḍa nabha garajata ghorā [layakārī / bola-tāna]",
-    "english": "{1:Proud }{0:clouds }{3:thunder }{4:dreadfully }{2:in the sky }{5:[rhythmic variations / }{6:bol-tan]}",
+    "english": "{1:Towering }{0:clouds }{3:thunder }{4:terribly }{2:in the sky }{5:[rhythmic play }{6:on the words]}",
     "words": [
       {
         "roman": "ghana",
@@ -1289,7 +1289,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghamaṇḍa",
-        "gloss": "swollen; massed; proud",
+        "gloss": "massed and towering; swollen with pride",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1307,13 +1307,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghorā",
-        "gloss": "terribly; dreadfully",
+        "gloss": "terribly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "[layakārī",
-        "gloss": "rhythmic play / variations",
+        "gloss": "rhythmic play",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1350,23 +1350,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ā... ra na...",
-    "english": "{0:Aa... }{1:ra }{2:na...}",
+    "english": "{0:Ā… }{1:ra }{2:na…}",
     "words": [
       {
         "roman": "ā...",
-        "gloss": "syllable for vocalization",
+        "gloss": "a singing syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ra",
-        "gloss": "syllable for vocalization",
+        "gloss": "a singing syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na...",
-        "gloss": "syllable for vocalization",
+        "gloss": "a singing syllable",
         "concept_key": "",
         "preserve_in_english": false
       }

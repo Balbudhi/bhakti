@@ -44,11 +44,11 @@ window.SONG_LINES = {
   "l001": {
     "source": "నానాటి బదుకు నాటకము",
     "roman": "nānāṭi baduku nāṭakamu",
-    "english": "{1:Life}, {0:day after day}, {2:is a play}.",
+    "english": "{1:Life,}{0: day after day,}{2: is a play.}",
     "words": [
       {
         "roman": "nānāṭi",
-        "gloss": "day after day; everyday"
+        "gloss": "day after day"
       },
       {
         "roman": "baduku",
@@ -56,7 +56,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāṭakamu",
-        "gloss": "a theatrical play; a drama"
+        "gloss": "a play on a stage"
       }
     ],
     "sourceWords": [
@@ -84,15 +84,15 @@ window.SONG_LINES = {
   "l002": {
     "source": "కానక కన్నది కైవల్యము",
     "roman": "kānaka kannadi kaivalyamu",
-    "english": "{1:What is seen} {0:without seeing} {2:is liberation}.",
+    "english": "{1:What is seen}{0: without seeing}{2: is liberation.}",
     "words": [
       {
         "roman": "kānaka",
-        "gloss": "without seeing; paired paradoxically with kannadi, “what is seen”"
+        "gloss": "without seeing"
       },
       {
         "roman": "kannadi",
-        "gloss": "what is seen; here, perceived without ordinary sight"
+        "gloss": "what is seen"
       },
       {
         "roman": "kaivalyamu",
@@ -124,11 +124,11 @@ window.SONG_LINES = {
   "l003": {
     "source": "నాటకము",
     "roman": "nāṭakamu",
-    "english": "{0:A play}.",
+    "english": "{0:A play.}",
     "words": [
       {
         "roman": "nāṭakamu",
-        "gloss": "a theatrical play; a drama"
+        "gloss": "a play on a stage"
       }
     ],
     "sourceWords": [
@@ -144,7 +144,7 @@ window.SONG_LINES = {
   "l004": {
     "source": "పుట్టుటయు నిజము పోవుటయు నిజము",
     "roman": "puṭṭuṭayu nijamu pōvuṭayu nijamu",
-    "english": "{0:Birth} {1:is certain}; {2:death} {3:is certain}.",
+    "english": "{0:Being born}{1: is real;}{2: passing away}{3: is real.}",
     "words": [
       {
         "roman": "puṭṭuṭayu",
@@ -152,7 +152,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nijamu",
-        "gloss": "true; a certainty here: birth and death are the sure facts framing life’s drama"
+        "gloss": "true, real"
       },
       {
         "roman": "pōvuṭayu",
@@ -160,7 +160,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nijamu",
-        "gloss": "true; a certainty here: birth and death are the sure facts framing life’s drama"
+        "gloss": "true, real"
       }
     ],
     "sourceWords": [
@@ -194,19 +194,19 @@ window.SONG_LINES = {
   "l005": {
     "source": "నట్టనడిమి పని నాటకము",
     "roman": "naṭṭanaḍimi pani nāṭakamu",
-    "english": "{1:What we do} {0:in between} {2:is a play}.",
+    "english": "{1:All we do}{0: in between}{2: is a play.}",
     "words": [
       {
         "roman": "naṭṭanaḍimi",
-        "gloss": "right in between: between birth and death"
+        "gloss": "right in between"
       },
       {
         "roman": "pani",
-        "gloss": "the activity; the business"
+        "gloss": "the business, what is done"
       },
       {
         "roman": "nāṭakamu",
-        "gloss": "a theatrical play; a drama"
+        "gloss": "a play on a stage"
       }
     ],
     "sourceWords": [
@@ -234,15 +234,15 @@ window.SONG_LINES = {
   "l006": {
     "source": "యెట్టనెదుట గలదీ ప్రపంచము",
     "roman": "yeṭṭaneduṭa galadī prapañcamu",
-    "english": "{2:This world} {1:stands} {0:right before us}.",
+    "english": "{2:This world}{1: stands}{0: right before us.}",
     "words": [
       {
         "roman": "yeṭṭaneduṭa",
-        "gloss": "right before us; plainly in front"
+        "gloss": "right before us"
       },
       {
         "roman": "galadī",
-        "gloss": "this which exists; galadi + ī"
+        "gloss": "this that exists"
       },
       {
         "roman": "prapañcamu",
@@ -274,15 +274,15 @@ window.SONG_LINES = {
   "l007": {
     "source": "కట్టకడపటిది కైవల్యము",
     "roman": "kaṭṭakaḍapaṭidi kaivalyamu",
-    "english": "{3:Liberation} {2:is what lies} {1:at the} {0:very} {1:end}.",
+    "english": "{2:What lies}{1: at the}{0: very}{1: end}{3: is liberation.}",
     "words": [
       {
         "roman": "kaṭṭa",
-        "gloss": "very; intensifies end"
+        "gloss": "very"
       },
       {
         "roman": "kaḍapaṭi",
-        "gloss": "at the end; final"
+        "gloss": "at the end"
       },
       {
         "roman": "di",
@@ -324,19 +324,19 @@ window.SONG_LINES = {
   "l008": {
     "source": "తెగదు పాపము తీరదు పుణ్యము",
     "roman": "tegadu pāpamu tīradu puṇyamu",
-    "english": "{1:Sin} {0:does not cease}; {3:merit} {2:is not exhausted}.",
+    "english": "{1:Sin}{0: never breaks off;}{3: merit}{2: never runs out.}",
     "words": [
       {
         "roman": "tegadu",
-        "gloss": "does not break off; does not cease"
+        "gloss": "does not break off"
       },
       {
         "roman": "pāpamu",
-        "gloss": "sin; wrongdoing"
+        "gloss": "sin"
       },
       {
         "roman": "tīradu",
-        "gloss": "does not run out; is not exhausted"
+        "gloss": "does not run out"
       },
       {
         "roman": "puṇyamu",
@@ -374,7 +374,7 @@ window.SONG_LINES = {
   "l009": {
     "source": "నగినగి కాలము నాటకము",
     "roman": "naginagi kālamu nāṭakamu",
-    "english": "{1:Time}, {0:laughing on and on}, {2:is a play}.",
+    "english": "{0:Laughing and laughing,}{1: time}{2: is a play.}",
     "words": [
       {
         "roman": "naginagi",
@@ -386,7 +386,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāṭakamu",
-        "gloss": "a theatrical play; a drama"
+        "gloss": "a play on a stage"
       }
     ],
     "sourceWords": [
@@ -414,7 +414,7 @@ window.SONG_LINES = {
   "l010": {
     "source": "యెగువనే శ్రీవేంకటేశ్వరుడేలిక",
     "roman": "yeguvanē śrīvēṅkaṭēśvaruḍēlika",
-    "english": "{0:High above}, {1:Śrī} {2:Veṅkaṭēśvara} {3:reigns}.",
+    "english": "{0:High above,}{1: Śrī}{2: Veṅkaṭēśvara}{3: is king.}",
     "words": [
       {
         "roman": "yeguvanē",
@@ -430,7 +430,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ēlika",
-        "gloss": "ruler"
+        "gloss": "ruler, king"
       }
     ],
     "sourceWords": [
@@ -464,7 +464,7 @@ window.SONG_LINES = {
   "l011": {
     "source": "గగనము మీదిది కైవల్యము",
     "roman": "gaganamu mīdidi kaivalyamu",
-    "english": "{2:Liberation} {1:lies beyond} {0:the sky}.",
+    "english": "{1:Beyond}{0: the sky}{1: lies}{2: liberation.}",
     "words": [
       {
         "roman": "gaganamu",
@@ -472,7 +472,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mīdidi",
-        "gloss": "that which is above or beyond"
+        "gloss": "what lies beyond"
       },
       {
         "roman": "kaivalyamu",

@@ -77,7 +77,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Jahā̃",
-        "gloss": "where; in which place",
+        "gloss": "where",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -95,19 +95,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "is; [auxiliary present]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ambar",
-        "gloss": "sky; firmament",
+        "gloss": "sky",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[accusative marker]; to",
+        "gloss": "marks what is touched",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -166,7 +166,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādmī",
-        "gloss": "man; human being",
+        "gloss": "man",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -178,19 +178,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "is; [auxiliary present]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "īśvar",
-        "gloss": "God; the Supreme Lord",
+        "gloss": "God",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[accusative marker]; to",
+        "gloss": "marks what is touched",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -233,17 +233,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāī̃ vahā̃ tumhārā prakāś hai",
-    "english": "{0:O Sai, }{1:there }{4:is }{2:your }{3:light.}",
+    "english": "{1:there, }{0:Sāī, }{4:is }{2:your }{3:light.}",
     "words": [
       {
         "roman": "Sāī̃",
-        "gloss": "O revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vahā̃",
-        "gloss": "there; at that place",
+        "gloss": "there",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -255,7 +255,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prakāś",
-        "gloss": "light; radiance",
+        "gloss": "light",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -280,11 +280,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā...",
-    "english": "{0:Ah...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "melodic syllable; vocal exclamation [alaap]",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -337,13 +337,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Jahā̃",
-        "gloss": "where; in which place",
+        "gloss": "where",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pyār",
-        "gloss": "love; affection",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -355,19 +355,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "is; [auxiliary present]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tyāg",
-        "gloss": "renunciation; sacrifice",
+        "gloss": "renunciation, giving up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[accusative marker]; to",
+        "gloss": "marks what is touched",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -416,7 +416,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aur man chūtā hai prāṇ ko",
-    "english": "{0:and }{1:the mind }{2,3:touches }{4,5:the life-breath,}",
+    "english": "{0:and }{1:the mind }{2,3:touches }{4,5:the breath of life,}",
     "words": [
       {
         "roman": "Aur",
@@ -426,7 +426,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "man",
-        "gloss": "mind; inner consciousness",
+        "gloss": "mind",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -438,19 +438,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "is; [auxiliary present]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṇ",
-        "gloss": "life-breath; vital life force",
+        "gloss": "breath of life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[accusative marker]; to",
+        "gloss": "marks what is touched",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -493,17 +493,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāī̃ vahā̃ tumhārā ādarś hai",
-    "english": "{0:O Sai, }{1:there }{4:is }{2:your }{3:ideal.}",
+    "english": "{1:there, }{0:Sāī, }{4:is }{2:your }{3:ideal.}",
     "words": [
       {
         "roman": "Sāī̃",
-        "gloss": "O revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vahā̃",
-        "gloss": "there; at that place",
+        "gloss": "there",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -515,7 +515,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādarś",
-        "gloss": "ideal; exemplar",
+        "gloss": "ideal",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -540,11 +540,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hū̃...",
-    "english": "{0:Mm...}",
+    "english": "{0:Hū̃…}",
     "words": [
       {
         "roman": "Hū̃...",
-        "gloss": "meditative vocal humming",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -593,17 +593,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jahā̃ karm chūtā hai puṇya ko",
-    "english": "{0:Where }{1:action }{2,3:touches }{4,5:spiritual merit,}",
+    "english": "{0:Where }{1:the deed }{2,3:touches }{4,5:goodness,}",
     "words": [
       {
         "roman": "Jahā̃",
-        "gloss": "where; in which place",
+        "gloss": "where",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karm",
-        "gloss": "action; deeds",
+        "gloss": "deed",
         "concept_key": "karma",
         "preserve_in_english": false
       },
@@ -615,19 +615,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "is; [auxiliary present]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "puṇya",
-        "gloss": "spiritual merit; sacred virtue",
+        "gloss": "goodness, merit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[accusative marker]; to",
+        "gloss": "marks what is touched",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -676,7 +676,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aur dharm chūtā hai bhakti ko",
-    "english": "{0:and }{1:righteous conduct }{2,3:touches }{4,5:devotion,}",
+    "english": "{0:and }{1:duty }{2,3:touches }{4,5:devotion,}",
     "words": [
       {
         "roman": "Aur",
@@ -686,7 +686,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharm",
-        "gloss": "righteous conduct",
+        "gloss": "duty, right living",
         "concept_key": "dharma",
         "preserve_in_english": false
       },
@@ -698,19 +698,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "is; [auxiliary present]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion; loving adoration",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[accusative marker]; to",
+        "gloss": "marks what is touched",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -753,17 +753,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāī̃ vahā̃ tumhārā āśiṣ hai",
-    "english": "{0:O Sai, }{1:there }{4:is }{2:your }{3:blessing.}",
+    "english": "{1:there, }{0:Sāī, }{4:is }{2:your }{3:blessing.}",
     "words": [
       {
         "roman": "Sāī̃",
-        "gloss": "O revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vahā̃",
-        "gloss": "there; at that place",
+        "gloss": "there",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -775,7 +775,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āśiṣ",
-        "gloss": "blessing; benediction",
+        "gloss": "blessing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -800,11 +800,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā...",
-    "english": "{0:Ah...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "melodic syllable; vocal exclamation [alaap]",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -853,41 +853,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jahā̃ Rām chūte haĩ Rahīm ko",
-    "english": "{0:Where }{1:Ram }{2,3:touches }{4,5:Rahim,}",
+    "english": "{0:Where }{1:Rāma }{2,3:touches }{4,5:Rahīm,}",
     "words": [
       {
         "roman": "Jahā̃",
-        "gloss": "where; in which place",
+        "gloss": "where",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rām",
-        "gloss": "delightful one; Divine Lord; Rāma",
+        "gloss": "the delightful one; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chūte",
-        "gloss": "touch [honorific plural]",
+        "gloss": "touch",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haĩ",
-        "gloss": "are [honorific plural auxiliary]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rahīm",
-        "gloss": "Merciful One; God in Islam",
+        "gloss": "the merciful one; Allāh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[accusative marker]; to",
+        "gloss": "marks what is touched",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -958,7 +958,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "is; [auxiliary present]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -970,7 +970,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "[accusative marker]; to",
+        "gloss": "marks what is touched",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1013,17 +1013,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāī̃ vahā̃ tumhārā vās hai",
-    "english": "{0:O Sai, }{1:there }{4:is }{2:your }{3:abode.}",
+    "english": "{1:there, }{0:Sāī, }{4:is }{2:your }{3:home.}",
     "words": [
       {
         "roman": "Sāī̃",
-        "gloss": "O revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vahā̃",
-        "gloss": "there; at that place",
+        "gloss": "there",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1035,7 +1035,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vās",
-        "gloss": "abode; dwelling; residence",
+        "gloss": "dwelling",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1090,17 +1090,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jahā̃ ek chūtā hai anek ko",
-    "english": "{0:Where }{1:the One }{2,3:touches }{4,5:the many,}",
+    "english": "{0:Where }{1:the one }{2,3:touches }{4,5:the many,}",
     "words": [
       {
         "roman": "Jahā̃",
-        "gloss": "where; in which place",
+        "gloss": "where",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ek",
-        "gloss": "the One; unity",
+        "gloss": "the one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1112,19 +1112,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "is; [auxiliary present]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anek",
-        "gloss": "the many; plurality",
+        "gloss": "the many",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[accusative marker]; to",
+        "gloss": "marks what is touched",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1173,7 +1173,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aur anek chūte haĩ ek ko",
-    "english": "{0:and }{1:the many }{2,3:touch }{4,5:the One,}",
+    "english": "{0:and }{1:the many }{2,3:touch }{4,5:the one,}",
     "words": [
       {
         "roman": "Aur",
@@ -1183,31 +1183,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "anek",
-        "gloss": "the many; plurality",
+        "gloss": "the many",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chūte",
-        "gloss": "touch [plural]",
+        "gloss": "touch",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haĩ",
-        "gloss": "are [plural auxiliary]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ek",
-        "gloss": "the One; unity",
+        "gloss": "the one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[accusative marker]; to",
+        "gloss": "marks what is touched",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1250,17 +1250,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāī̃ vahī tumhārā svarūp hai",
-    "english": "{0:O Sai, }{1:that itself }{4:is }{2:your }{3:true form.}",
+    "english": "{1:that itself, }{0:Sāī, }{4:is }{2:your }{3:true form.}",
     "words": [
       {
         "roman": "Sāī̃",
-        "gloss": "O revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vahī",
-        "gloss": "that very thing; that itself",
+        "gloss": "that itself",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1272,7 +1272,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svarūp",
-        "gloss": "true essential nature; intrinsic form",
+        "gloss": "true form",
         "concept_key": "",
         "preserve_in_english": false
       },

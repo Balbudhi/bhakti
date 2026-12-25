@@ -65,25 +65,25 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "he",
-        "gloss": "O; vocative vocable",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "ah; melodic vocable",
+        "gloss": "ah",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "o",
-        "gloss": "oh; melodic vocable",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "e",
-        "gloss": "eh; melodic vocable",
+        "gloss": "eh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -120,23 +120,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vighna haraṇa gajavadana gajānana",
-    "english": "{1:Remover}{1: of }{0:obstacles}, {2:elephant-faced one}, {3:Gajānana}",
+    "english": "{1:Remover of }{0:obstacles, }{2:elephant-faced one, }{3:Gajānana}",
     "words": [
       {
         "roman": "vighna",
-        "gloss": "obstacle; hindrance",
+        "gloss": "obstacles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haraṇa",
-        "gloss": "remover; removing",
+        "gloss": "remover",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gajavadana",
-        "gloss": "elephant-faced one",
+        "gloss": "elephant-faced one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -185,7 +185,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he vighna haraṇa gajavadana gajānana",
-    "english": "{0:O }{2:remover}{2: of }{1:obstacles}, {3:elephant-faced one}, {4:Gajānana}",
+    "english": "{0:O }{2:remover of }{1:obstacles, }{3:elephant-faced one, }{4:Gajānana}",
     "words": [
       {
         "roman": "he",
@@ -195,19 +195,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "vighna",
-        "gloss": "obstacle; hindrance",
+        "gloss": "obstacles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haraṇa",
-        "gloss": "remover; removing",
+        "gloss": "remover",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gajavadana",
-        "gloss": "elephant-faced one",
+        "gloss": "elephant-faced one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -262,23 +262,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karahu kṛpā mope he śiva nandana",
-    "english": "{0:Bestow }{1:grace }{2:upon me}, {3:O }{5:son}{5: of }{4:Shiva}",
+    "english": "{0:Show }{1:your grace }{2:to me, }{3:O }{5:son of }{4:Śiva}",
     "words": [
       {
         "roman": "karahu",
-        "gloss": "bestow; do",
+        "gloss": "please show",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace; mercy; compassion",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mope",
-        "gloss": "upon me",
+        "gloss": "to me",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -290,13 +290,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiva",
-        "gloss": "the auspicious one; deity of transformation",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nandana",
-        "gloss": "son; delighter",
+        "gloss": "son",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -327,23 +327,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vighna haraṇa gajavadana",
-    "english": "{1:Remover}{1: of }{0:obstacles}, {2:elephant-faced one}",
+    "english": "{1:Remover of }{0:obstacles, }{2:elephant-faced one}",
     "words": [
       {
         "roman": "vighna",
-        "gloss": "obstacle; hindrance",
+        "gloss": "obstacles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haraṇa",
-        "gloss": "remover; removing",
+        "gloss": "remover",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gajavadana",
-        "gloss": "elephant-faced one",
+        "gloss": "elephant-faced one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -554,203 +554,203 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pa ni re ga re ni pa dha pa dha re sā sā ga ga re ni pa sā re ga vighna haraṇa gajavadana pa ga ga re re sā vighna haraṇa gajavadana",
-    "english": "{0:Pa }{1:Ni }{2:Re }{3:Ga }{4:Re }{5:Ni }{6:Pa }{7:Dha }{8:Pa }{9:Dha }{10:Re }{11:Sā }{12:Sā }{13:Ga }{14:Ga }{15:Re }{16:Ni }{17:Pa }{18:Sā }{19:Re }{20:Ga}, {22:remover}{22: of }{21:obstacles}, {23:elephant-faced one}, {24:Pa }{25:Ga }{26:Ga }{27:Re }{28:Re }{29:Sā}, {31:remover}{31: of }{30:obstacles}, {32:elephant-faced one}",
+    "english": "{0:Pa }{1:Ni }{2:Re }{3:Ga }{4:Re }{5:Ni }{6:Pa }{7:Dha }{8:Pa }{9:Dha }{10:Re }{11:Sā }{12:Sā }{13:Ga }{14:Ga }{15:Re }{16:Ni }{17:Pa }{18:Sā }{19:Re }{20:Ga, }{22:remover of }{21:obstacles, }{23:elephant-faced one, }{24:Pa }{25:Ga }{26:Ga }{27:Re }{28:Re }{29:Sā, }{31:remover of }{30:obstacles, }{32:elephant-faced one}",
     "words": [
       {
         "roman": "pa",
-        "gloss": "fifth scale degree (Pañcama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ni",
-        "gloss": "seventh scale degree (Niṣāda)",
+        "gloss": "seventh note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga",
-        "gloss": "third scale degree (Gāndhāra)",
+        "gloss": "third note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ni",
-        "gloss": "seventh scale degree (Niṣāda)",
+        "gloss": "seventh note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pa",
-        "gloss": "fifth scale degree (Pañcama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dha",
-        "gloss": "sixth scale degree (Dhaivata)",
+        "gloss": "sixth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pa",
-        "gloss": "fifth scale degree (Pañcama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dha",
-        "gloss": "sixth scale degree (Dhaivata)",
+        "gloss": "sixth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā",
-        "gloss": "tonic scale degree (Ṣaḍja)",
+        "gloss": "first note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā",
-        "gloss": "tonic scale degree (Ṣaḍja)",
+        "gloss": "first note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga",
-        "gloss": "third scale degree (Gāndhāra)",
+        "gloss": "third note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga",
-        "gloss": "third scale degree (Gāndhāra)",
+        "gloss": "third note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ni",
-        "gloss": "seventh scale degree (Niṣāda)",
+        "gloss": "seventh note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pa",
-        "gloss": "fifth scale degree (Pañcama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā",
-        "gloss": "tonic scale degree (Ṣaḍja)",
+        "gloss": "first note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga",
-        "gloss": "third scale degree (Gāndhāra)",
+        "gloss": "third note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vighna",
-        "gloss": "obstacle; hindrance",
+        "gloss": "obstacles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haraṇa",
-        "gloss": "remover; removing",
+        "gloss": "remover",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gajavadana",
-        "gloss": "elephant-faced one",
+        "gloss": "elephant-faced one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pa",
-        "gloss": "fifth scale degree (Pañcama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga",
-        "gloss": "third scale degree (Gāndhāra)",
+        "gloss": "third note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga",
-        "gloss": "third scale degree (Gāndhāra)",
+        "gloss": "third note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā",
-        "gloss": "tonic scale degree (Ṣaḍja)",
+        "gloss": "first note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vighna",
-        "gloss": "obstacle; hindrance",
+        "gloss": "obstacles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haraṇa",
-        "gloss": "remover; removing",
+        "gloss": "remover",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gajavadana",
-        "gloss": "elephant-faced one",
+        "gloss": "elephant-faced one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -799,17 +799,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ṛddhi siddhi nava nidhi ke dātā",
-    "english": "{5:Bestower}{4: of }{0:prosperity}, {1:attainment}, and the {2:nine }{3:treasures}",
+    "english": "{5:Giver }{4:of }{0:plenty, }{1:of success, }{2:of the nine }{3:treasures,}",
     "words": [
       {
         "roman": "ṛddhi",
-        "gloss": "prosperity; abundance",
+        "gloss": "plenty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siddhi",
-        "gloss": "attainment; spiritual perfection",
+        "gloss": "success, fulfilment",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -833,7 +833,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dātā",
-        "gloss": "giver; bestower",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -882,17 +882,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saba jaga ke tū buddhi vidhātā",
-    "english": "{3:You are the }{5:creator}{5: of }{4:intellect }{2:for the }{0:whole }{1:world}",
+    "english": "{3:you are }{5:the maker of }{4:understanding }{2:for }{0:all }{1:the world.}",
     "words": [
       {
         "roman": "saba",
-        "gloss": "all; whole",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaga",
-        "gloss": "world; universe",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -910,13 +910,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "buddhi",
-        "gloss": "intellect; faculty of discernment",
+        "gloss": "understanding",
         "concept_key": "buddhi",
         "preserve_in_english": false
       },
       {
         "roman": "vidhātā",
-        "gloss": "creator; ordainer; disposer",
+        "gloss": "maker",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -953,7 +953,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaṅkara nandana āpa nirañjana",
-    "english": "{1:Son}{1: of }{0:Shankara}, {2:you }{3:are stainless}",
+    "english": "{0:Śaṅkara’s }{1:son, }{2:you }{3:are spotless;}",
     "words": [
       {
         "roman": "śaṅkara",
@@ -963,7 +963,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nandana",
-        "gloss": "son; delighter",
+        "gloss": "son",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -975,7 +975,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nirañjana",
-        "gloss": "stainless; spotless; pure",
+        "gloss": "spotless, untouched by illusion",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1018,7 +1018,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktana ke tū jaga vandana",
-    "english": "{2:You are }{4:revered }{1:by }{0:devotees }{3:and the whole world.}",
+    "english": "{2:you are }{0,1:your devotees’ own, }{3:the one the world }{4:bows to.}",
     "words": [
       {
         "roman": "bhaktana",
@@ -1028,7 +1028,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "of; by",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1040,13 +1040,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaga",
-        "gloss": "world; universe",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vandana",
-        "gloss": "revered one; object of worship",
+        "gloss": "one bowed to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1131,77 +1131,77 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ga re sā ni pa ga re sā re vighna haraṇa gajavadana",
-    "english": "{0:Ga }{1:Re }{2:Sā }{3:Ni }{4:Pa }{5:Ga }{6:Re }{7:Sā }{8:Re}, {10:remover}{10: of }{9:obstacles}, {11:elephant-faced one}",
+    "english": "{0:Ga }{1:Re }{2:Sā }{3:Ni }{4:Pa }{5:Ga }{6:Re }{7:Sā }{8:Re, }{10:remover of }{9:obstacles, }{11:elephant-faced one}",
     "words": [
       {
         "roman": "ga",
-        "gloss": "third scale degree (Gāndhāra)",
+        "gloss": "third note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā",
-        "gloss": "tonic scale degree (Ṣaḍja)",
+        "gloss": "first note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ni",
-        "gloss": "seventh scale degree (Niṣāda)",
+        "gloss": "seventh note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pa",
-        "gloss": "fifth scale degree (Pañcama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga",
-        "gloss": "third scale degree (Gāndhāra)",
+        "gloss": "third note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā",
-        "gloss": "tonic scale degree (Ṣaḍja)",
+        "gloss": "first note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vighna",
-        "gloss": "obstacle; hindrance",
+        "gloss": "obstacles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haraṇa",
-        "gloss": "remover; removing",
+        "gloss": "remover",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gajavadana",
-        "gloss": "elephant-faced one",
+        "gloss": "elephant-faced one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1250,41 +1250,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ga re sā re vighna haraṇa",
-    "english": "{0:Ga }{1:Re }{2:Sā }{3:Re}, {5:remover}{5: of }{4:obstacles}",
+    "english": "{0:Ga }{1:Re }{2:Sā }{3:Re, }{5:remover of }{4:obstacles}",
     "words": [
       {
         "roman": "ga",
-        "gloss": "third scale degree (Gāndhāra)",
+        "gloss": "third note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā",
-        "gloss": "tonic scale degree (Ṣaḍja)",
+        "gloss": "first note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vighna",
-        "gloss": "obstacle; hindrance",
+        "gloss": "obstacles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haraṇa",
-        "gloss": "remover; removing",
+        "gloss": "remover",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1411,119 +1411,119 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ga re sā ga re sā pa ga re sā ni pa ga re sā re vighna haraṇa gajavadana",
-    "english": "{0:Ga }{1:Re }{2:Sā }{3:Ga }{4:Re }{5:Sā }{6:Pa }{7:Ga }{8:Re }{9:Sā }{10:Ni }{11:Pa }{12:Ga }{13:Re }{14:Sā }{15:Re}, {17:remover}{17: of }{16:obstacles}, {18:elephant-faced one}",
+    "english": "{0:Ga }{1:Re }{2:Sā }{3:Ga }{4:Re }{5:Sā }{6:Pa }{7:Ga }{8:Re }{9:Sā }{10:Ni }{11:Pa }{12:Ga }{13:Re }{14:Sā }{15:Re, }{17:remover of }{16:obstacles, }{18:elephant-faced one}",
     "words": [
       {
         "roman": "ga",
-        "gloss": "third scale degree (Gāndhāra)",
+        "gloss": "third note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā",
-        "gloss": "tonic scale degree (Ṣaḍja)",
+        "gloss": "first note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga",
-        "gloss": "third scale degree (Gāndhāra)",
+        "gloss": "third note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā",
-        "gloss": "tonic scale degree (Ṣaḍja)",
+        "gloss": "first note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pa",
-        "gloss": "fifth scale degree (Pañcama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga",
-        "gloss": "third scale degree (Gāndhāra)",
+        "gloss": "third note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā",
-        "gloss": "tonic scale degree (Ṣaḍja)",
+        "gloss": "first note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ni",
-        "gloss": "seventh scale degree (Niṣāda)",
+        "gloss": "seventh note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pa",
-        "gloss": "fifth scale degree (Pañcama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga",
-        "gloss": "third scale degree (Gāndhāra)",
+        "gloss": "third note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā",
-        "gloss": "tonic scale degree (Ṣaḍja)",
+        "gloss": "first note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vighna",
-        "gloss": "obstacle; hindrance",
+        "gloss": "obstacles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haraṇa",
-        "gloss": "remover; removing",
+        "gloss": "remover",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gajavadana",
-        "gloss": "elephant-faced one",
+        "gloss": "elephant-faced one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1626,95 +1626,95 @@ window.SONG_LINES = {
       }
     ],
     "roman": "re ga pa ni ga re ni pa ga re sā re vighna haraṇa gajavadana",
-    "english": "{0:Re }{1:Ga }{2:Pa }{3:Ni }{4:Ga }{5:Re }{6:Ni }{7:Pa }{8:Ga }{9:Re }{10:Sā }{11:Re}, {13:remover}{13: of }{12:obstacles}, {14:elephant-faced one}",
+    "english": "{0:Re }{1:Ga }{2:Pa }{3:Ni }{4:Ga }{5:Re }{6:Ni }{7:Pa }{8:Ga }{9:Re }{10:Sā }{11:Re, }{13:remover of }{12:obstacles, }{14:elephant-faced one}",
     "words": [
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga",
-        "gloss": "third scale degree (Gāndhāra)",
+        "gloss": "third note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pa",
-        "gloss": "fifth scale degree (Pañcama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ni",
-        "gloss": "seventh scale degree (Niṣāda)",
+        "gloss": "seventh note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga",
-        "gloss": "third scale degree (Gāndhāra)",
+        "gloss": "third note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ni",
-        "gloss": "seventh scale degree (Niṣāda)",
+        "gloss": "seventh note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pa",
-        "gloss": "fifth scale degree (Pañcama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ga",
-        "gloss": "third scale degree (Gāndhāra)",
+        "gloss": "third note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā",
-        "gloss": "tonic scale degree (Ṣaḍja)",
+        "gloss": "first note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "second scale degree (Ṛṣabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vighna",
-        "gloss": "obstacle; hindrance",
+        "gloss": "obstacles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haraṇa",
-        "gloss": "remover; removing",
+        "gloss": "remover",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gajavadana",
-        "gloss": "elephant-faced one",
+        "gloss": "elephant-faced one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1769,23 +1769,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vighna haraṇa gajavadana gajānana he vighna haraṇa",
-    "english": "{1:Remover}{1: of }{0:obstacles}, {2:elephant-faced one}, {3:Gajānana}, {4:O }{6:remover}{6: of }{5:obstacles}",
+    "english": "{1:Remover of }{0:obstacles, }{2:elephant-faced one, }{3:Gajānana, }{4:O }{6:remover of }{5:obstacles}",
     "words": [
       {
         "roman": "vighna",
-        "gloss": "obstacle; hindrance",
+        "gloss": "obstacles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haraṇa",
-        "gloss": "remover; removing",
+        "gloss": "remover",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gajavadana",
-        "gloss": "elephant-faced one",
+        "gloss": "elephant-faced one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1803,13 +1803,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vighna",
-        "gloss": "obstacle; hindrance",
+        "gloss": "obstacles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haraṇa",
-        "gloss": "remover; removing",
+        "gloss": "remover",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1840,23 +1840,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vighna haraṇa gaja",
-    "english": "{1:Remover}{1: of }{0:obstacles}, {2:elephant—}",
+    "english": "{1:Remover of }{0:obstacles, }{2:elephant—}",
     "words": [
       {
         "roman": "vighna",
-        "gloss": "obstacle; hindrance",
+        "gloss": "obstacles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haraṇa",
-        "gloss": "remover; removing",
+        "gloss": "remover",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaja",
-        "gloss": "elephant; elephant-faced one (truncated)",
+        "gloss": "elephant",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1879,7 +1879,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ā",
-        "gloss": "ah; vocal fade-out vocable",
+        "gloss": "ah",
         "concept_key": "",
         "preserve_in_english": false
       }

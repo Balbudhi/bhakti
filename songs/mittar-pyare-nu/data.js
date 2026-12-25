@@ -66,7 +66,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "vocal exclamation; melodic prelude syllable",
+        "gloss": "melodic prelude syllable",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -122,7 +122,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mitra pi'ārē nū hālu murīdāṁ dā kahiṇā ॥",
-    "english": "{6:Tell }{1:the beloved }{0,2:Friend }{3:the plight }{4,5:of the disciples.}",
+    "english": "{6:Tell }{1:our dear }{0,2:Friend }{3:the plight }{4,5:of his disciples.}",
     "words": [
       {
         "roman": "Mitra",
@@ -132,7 +132,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pi'ārē",
-        "gloss": "beloved; dear",
+        "gloss": "dear; beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -200,7 +200,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hālu murīdāṁ dā kahiṇā ॥",
-    "english": "{3:Tell }{0:the plight }{1,2:of the disciples.}",
+    "english": "{3:Tell him }{0:the plight }{1,2:of his disciples.}",
     "words": [
       {
         "roman": "Hālu",
@@ -296,11 +296,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tudhu binu rōgu rajā'ī'āṁ dā ōḍhaṇ nāga nivāsāṁ dē rahiṇā ॥",
-    "english": "{1:Without }{0:You, }{3,4,5:wrapping oneself in quilts }{2:is sickness; }{7,8,9:living at home }{6:is living among snakes.}",
+    "english": "{1:Without }{0:you, }{5:being wrapped }{3,4:in quilts }{2:is sickness, }{7,8:and life at home }{9:is living }{6:among snakes.}",
     "words": [
       {
         "roman": "Tudhu",
-        "gloss": "You",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -416,7 +416,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sūla surāhī khañjaru pi'ālā biṅgu kasā'ī'āṁ dā sahiṇā ॥",
-    "english": "{1:The flask }{0:is a spike, }{3:the cup }{2:a dagger; }{7:one endures }{5,6:the butchers’ }{4:curved knife.}",
+    "english": "{1:The flask }{0:is a spike, }{3:the cup }{2:a dagger, }{7:and we endure }{5,6:the butchers’ }{4:curved knife.}",
     "words": [
       {
         "roman": "Sūla",
@@ -530,11 +530,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Yāraṛē dā sānū satharu caṅgā bhaṭha khēṛi'āṁ dā rahiṇā ॥",
-    "english": "{0,1:The dear Friend’s }{3:straw bed }{4:is good }{2:to us; }{5:to the furnace with }{8:life }{6,7:among the Kheras!}",
+    "english": "{0,1:The dear Friend’s }{3:bed of straw }{4:is best }{2:for us; }{5:to the furnace with }{8:life }{6,7:among the Kheṛās!}",
     "words": [
       {
         "roman": "Yāraṛē",
-        "gloss": "dear friend; beloved (affectionate form of yār)",
+        "gloss": "dear friend",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -552,25 +552,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "satharu",
-        "gloss": "straw bed; pallet laid on the ground",
+        "gloss": "bed of straw spread on the ground",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caṅgā",
-        "gloss": "good; preferable; pleasant",
+        "gloss": "good; the better one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaṭha",
-        "gloss": "furnace; here an exclamation rejecting something: to the furnace with it",
+        "gloss": "furnace; a cry of rejection, let it burn",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khēṛi'āṁ",
-        "gloss": "the Kheras; the clan in the Hīr–Rāñjhā love story",
+        "gloss": "the Kheṛās, the clan Hīr was married into against her will",
         "concept_key": "",
         "preserve_in_english": false
       },

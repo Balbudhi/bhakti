@@ -96,53 +96,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Suntā hai guru gyānī gyānī gyānī gyānī gyānī",
-    "english": "The {3:wise, }{4:wise, }{5:wise, }{6:wise, }{7:wise }{2:guru }{0,1:hears}",
+    "english": "{3:The wise, }{4:wise, }{5:wise, }{6:wise, }{7:wise }{2:guru }{0,1:is listening:}",
     "words": [
       {
         "roman": "Suntā",
-        "gloss": "hears; listens",
+        "gloss": "listens",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is; does [present auxiliary]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guru",
-        "gloss": "spiritual teacher; master",
+        "gloss": "teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gyānī",
-        "gloss": "knowing one; wise one",
+        "gloss": "wise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gyānī",
-        "gloss": "knowing one; wise one",
+        "gloss": "wise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gyānī",
-        "gloss": "knowing one; wise one",
+        "gloss": "wise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gyānī",
-        "gloss": "knowing one; wise one",
+        "gloss": "wise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gyānī",
-        "gloss": "knowing one; wise one",
+        "gloss": "wise",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -346,41 +346,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pahilē āē āē āē pahilē āē",
-    "english": "{0:First }{1:came, }{2:came, }{3:came, }{4:first }{5:came}",
+    "english": "{0:First }{1:it came, }{2:came, }{3:came, }{4:first }{5:it came}",
     "words": [
       {
         "roman": "Pahilē",
-        "gloss": "at first; first; in the beginning",
+        "gloss": "first",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āē",
-        "gloss": "came; arrived [perfective]",
+        "gloss": "came",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āē",
-        "gloss": "came; arrived",
+        "gloss": "came",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āē",
-        "gloss": "came; arrived",
+        "gloss": "came",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pahilē",
-        "gloss": "at first; first; in the beginning",
+        "gloss": "first",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āē",
-        "gloss": "came; arrived",
+        "gloss": "came",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -447,35 +447,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nād bindu sē pīchē jamāyā pānī pānī ho jī",
-    "english": "{2:From }{0:primal sound }and {1:seed-point, }{3:afterward }{5:water, }{6:water }{4:was condensed, }{7:O }{8:dear one}",
+    "english": "{2:out of }{0:sound }{1:and seed; }{3:then }{5:the water }{4:was set, }{6:the water, }{7:O }{8:friend.}",
     "words": [
       {
         "roman": "Nād",
-        "gloss": "primal sound; resonance",
+        "gloss": "primal sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bindu",
-        "gloss": "seed point; primal droplet",
+        "gloss": "seed-point",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sē",
-        "gloss": "from; out of",
+        "gloss": "out of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pīchē",
-        "gloss": "thereafter; afterward; behind",
+        "gloss": "afterward",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jamāyā",
-        "gloss": "condensed; coagulated; set",
+        "gloss": "was set, as milk sets into curd",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -499,7 +499,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jī",
-        "gloss": "dear one; a respectful or affectionate form of address",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -596,35 +596,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sab ghaṭ pūran pūru rahyā hai alakh puruṣa nirbānī ho jī bānī ho jī",
-    "english": "{6:The imperceptible, }{8:wordless }{7:Being }{5:is }{2:fully }{3,4:present }{0:in every }{1:vessel, }{9:O }{10:dear one—}{11:wordless, }{12:O }{13:dear one.}",
+    "english": "{0:In every }{1:vessel }{2,3:he is full, }{4,5:he lives, }{6:the unseen }{7:Being }{8:beyond speech, }{9:O }{10:friend, }{11:beyond speech, }{12:O }{13:friend.}",
     "words": [
       {
         "roman": "Sab",
-        "gloss": "all; every",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghaṭ",
-        "gloss": "vessel; body; inner heart",
+        "gloss": "vessel; here the body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūran",
-        "gloss": "fully; completely; entirely",
+        "gloss": "full",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūru",
-        "gloss": "filling; pervading",
+        "gloss": "filling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahyā",
-        "gloss": "remained; continues [aspectual auxiliary]",
+        "gloss": "has stayed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -636,19 +636,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "alakh",
-        "gloss": "unseen; imperceptible; uncharacterizable",
+        "gloss": "unseen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "puruṣa",
-        "gloss": "Being; the divine presence that fills every vessel",
+        "gloss": "being; the One who fills every vessel",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirbānī",
-        "gloss": "wordless; beyond speech",
+        "gloss": "beyond speech",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -660,13 +660,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jī",
-        "gloss": "dear one; a respectful or affectionate form of address",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bānī",
-        "gloss": "wordless: the sung ending of nirbānī repeated as a melodic echo",
+        "gloss": "the end of “nirbānī”, beyond speech, sung again",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -678,7 +678,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jī",
-        "gloss": "dear one; a respectful or affectionate form of address",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -733,47 +733,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kahē Kabīrā ā ā Kabīrā ā ā",
-    "english": "{0:Says }{1:Kabīr, }{2:ah, }{3:ah, }{4:Kabīr, }{5:ah, }{6:ah}",
+    "english": "{0:Says }{1:Kabīr, }{2:ā… }{3:ā… }{4:Kabīr, }{5:ā… }{6:ā…}",
     "words": [
       {
         "roman": "Kahē",
-        "gloss": "says; speaks",
+        "gloss": "says",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kabīrā",
-        "gloss": "poet-saint",
+        "gloss": "great; the weaver-poet of Vārāṇasī; Kabīr",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "[melismatic vocal syllable]",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "[melismatic vocal syllable]",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kabīrā",
-        "gloss": "poet-saint",
+        "gloss": "great; the weaver-poet of Vārāṇasī; Kabīr",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "[melismatic vocal syllable]",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "[melismatic vocal syllable]",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -846,65 +846,65 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kahē Kabīr sunō bhāī sādhō jāyē agam kī bānī rē",
-    "english": "{0:Says }{1:Kabīr: }{2:listen, }{3:O brothers, }{4:O seekers—}{8:the word }{7:of the }{6:unfathomable }{5:goes forth, }{9:O!}",
+    "english": "{0:Says }{1:Kabīr: }{2:listen, }{3:brother }{4:sādhus, }{5:it goes on, }{8:the word }{7:of }{6:the Unreachable, }{9:oh!}",
     "words": [
       {
         "roman": "Kahē",
-        "gloss": "says; speaks",
+        "gloss": "says",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kabīr",
-        "gloss": "poet-saint",
+        "gloss": "great; the weaver-poet of Vārāṇasī; Kabīr",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sunō",
-        "gloss": "listen; hear [imperative]",
+        "gloss": "listen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāī",
-        "gloss": "O brothers; brother",
+        "gloss": "brothers",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sādhō",
-        "gloss": "seekers; spiritual practitioners",
+        "gloss": "holy seekers",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāyē",
-        "gloss": "goes; goes forth",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "agam",
-        "gloss": "inaccessible; unfathomable; transcendent",
+        "gloss": "unreachable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of [feminine genitive marker]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bānī",
-        "gloss": "speech; word; voice",
+        "gloss": "word",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rē",
-        "gloss": "O [vocative particle]",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -947,35 +947,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāyē agam kī bānī rē",
-    "english": "{3:The word }{2:of the }{1:unfathomable }{0:goes forth, }{4:O!}",
+    "english": "{0:It goes on, }{3:the word }{2:of }{1:the Unreachable, }{4:oh!}",
     "words": [
       {
         "roman": "Jāyē",
-        "gloss": "goes; goes forth",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "agam",
-        "gloss": "inaccessible; unfathomable; transcendent",
+        "gloss": "unreachable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of [feminine genitive marker]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bānī",
-        "gloss": "speech; word; voice",
+        "gloss": "word",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rē",
-        "gloss": "O [vocative particle]",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1030,7 +1030,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Din bhar rē jō nazar bhar dēkhē",
-    "english": "{2:O, }{3:whoever }{6:gazes }{4,5:their fill }{0,1:all day long…}",
+    "english": "{2:Oh, }{3:whoever }{0,1:all day long }{6:looks }{4,5:with a full gaze…}",
     "words": [
       {
         "roman": "Din",
@@ -1040,37 +1040,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhar",
-        "gloss": "throughout; entire; full",
+        "gloss": "through the whole of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rē",
-        "gloss": "O [vocative particle]",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jō",
-        "gloss": "whoever; who [relative pronoun]",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nazar",
-        "gloss": "gaze; vision; sight",
+        "gloss": "gaze",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhar",
-        "gloss": "to the full; nazar bhar: to one’s heart’s content",
+        "gloss": "filling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dēkhē",
-        "gloss": "sees; beholds; gazes",
+        "gloss": "looks",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1185,7 +1185,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Din bhar rē jō nazar bhar dēkhē ajar amar vo niśānī ho jī vo niśānī ho jī",
-    "english": "{2:O, }{3:for whoever }{6:gazes }{4,5:their fill }{0,1:all day long—}{7:no aging, }{8:no dying: }{9:that is }{10:the sign, }{11:O }{12:dear one, }{13:that }{14:sign, }{15:O }{16:dear one.}",
+    "english": "{2:Oh, }{3:whoever }{0,1:all day long }{6:looks }{4,5:with a full gaze: }{7:unaging, }{8:undying, }{9:that is }{10:the sign, }{11:O }{12:friend, }{13:that is }{14:the sign, }{15:O }{16:friend.}",
     "words": [
       {
         "roman": "Din",
@@ -1195,61 +1195,61 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhar",
-        "gloss": "throughout; entire; full",
+        "gloss": "through the whole of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rē",
-        "gloss": "O [vocative particle]",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jō",
-        "gloss": "whoever; who [relative pronoun]",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nazar",
-        "gloss": "gaze; vision; sight",
+        "gloss": "gaze",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhar",
-        "gloss": "to the full; nazar bhar: to one’s heart’s content",
+        "gloss": "filling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dēkhē",
-        "gloss": "sees; beholds; gazes",
+        "gloss": "looks",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ajar",
-        "gloss": "unaging; free from aging or decay",
+        "gloss": "unaging",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "amar",
-        "gloss": "deathless; free from dying",
+        "gloss": "undying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vo",
-        "gloss": "that [demonstrative pronoun]",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niśānī",
-        "gloss": "sign; mark of what is realized",
+        "gloss": "sign",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1261,19 +1261,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jī",
-        "gloss": "dear one; a respectful or affectionate form of address",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vo",
-        "gloss": "that [demonstrative pronoun]",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niśānī",
-        "gloss": "sign; mark of what is realized",
+        "gloss": "sign",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1285,7 +1285,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jī",
-        "gloss": "dear one; a respectful or affectionate form of address",
+        "gloss": "dear one",
         "concept_key": "",
         "preserve_in_english": false
       }

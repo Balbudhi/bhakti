@@ -66,7 +66,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vinnapālu vinavale vintavintalu",
-    "english": "{1:Hear} {0:the petitions}, {2:wondrous and varied}.",
+    "english": "{1:Hear}{0: these pleas,}{2: wonder upon wonder.}",
     "words": [
       {
         "roman": "vinnapālu",
@@ -114,7 +114,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pannagapu dōmatera paiketta vēḷāyyā",
-    "english": "{3:It is time, Lord}, {2:to lift} {0:the serpent’s} {1:mosquito curtain}.",
+    "english": "{3:It is time, Lord,}{2: to lift}{0: the serpent’s}{1: mosquito curtain.}",
     "words": [
       {
         "roman": "pannagapu",
@@ -166,7 +166,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tellavārē jāmekke dēvatalu munulu",
-    "english": "{0:Dawn has broken}; {1:the watch has advanced}. {2:The gods} {3:and sages}—",
+    "english": "{0:Day has broken;}{1: the hour has moved on.}{2: The gods}{3: and sages—}",
     "words": [
       {
         "roman": "tellavārē",
@@ -174,7 +174,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāmekke",
-        "gloss": "the watch has advanced"
+        "gloss": "the night-watch has passed"
       },
       {
         "roman": "dēvatalu",
@@ -218,7 +218,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "allanalla nantaninta nadivō vārē",
-    "english": "{2:look,} {3:there they are}, {1:here and there}, {0:gently, gently}.",
+    "english": "{2:look,}{3: there they are,}{1: here and there,}{0: softly, softly.}",
     "words": [
       {
         "roman": "allanalla",
@@ -226,7 +226,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nantaninta",
-        "gloss": "there and here; distributive places"
+        "gloss": "here and there"
       },
       {
         "roman": "nadivō",
@@ -276,7 +276,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "callani tammi rēkula sārasapu kannulu",
-    "english": "{4:Your eyes}, {3:lotuslike}, {0:cool as} {1:lotus} {2:petals},",
+    "english": "{4:Your eyes,}{3: true lotuses,}{0: cool as}{1: lotus}{2: petals,}",
     "words": [
       {
         "roman": "callani",
@@ -339,7 +339,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mellamellane vicci mēlukonavēlayyā",
-    "english": "{0:very gently} {1:open them} {2:and awaken, }{3:Lord}.",
+    "english": "{0:gently, gently}{1: open them}{2: and wake,}{3: Lord.}",
     "words": [
       {
         "roman": "mellamellane",
@@ -351,7 +351,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mēlukonavēl",
-        "gloss": "please awaken (mēlukonavēla)"
+        "gloss": "will you not wake?"
       },
       {
         "roman": "ayyā",
@@ -391,7 +391,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "poṅkapu śēṣādulu tumburu nāradādulu",
-    "english": "{0:Splendid} {1:Śeṣa and the others}, {2:Tumburu}, {3:Nārada and the others},",
+    "english": "{0:Splendid}{1: Śeṣa and his companions,}{2: Tumburu,}{3: Nārada and the rest,}",
     "words": [
       {
         "roman": "poṅkapu",
@@ -399,7 +399,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śēṣādulu",
-        "gloss": "that which remains; serpent supporting Viṣṇu; Śeṣa and the others"
+        "gloss": "he who remains; the serpent on whom Viṣṇu rests; Śeṣa and the others"
       },
       {
         "roman": "tumburu",
@@ -462,7 +462,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paṅkajabhavādulu nī pādālu cēri",
-    "english": "{1:Brahmā, born }{0:from the lotus, }{2:and the others}, {5:having approached} {3:your} {4:feet},",
+    "english": "{1:Brahmā, born}{0: of the lotus,}{2: and all the others}{5: have come}{3: to your}{4: feet}",
     "words": [
       {
         "roman": "paṅkaja",
@@ -470,7 +470,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhav",
-        "gloss": "born from; with “lotus”, Brahmā (bhava)"
+        "gloss": "born from; with “lotus”, Brahmā"
       },
       {
         "roman": "ādulu",
@@ -486,7 +486,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cēri",
-        "gloss": "having approached"
+        "gloss": "having come near"
       }
     ],
     "nameTable": false,
@@ -559,7 +559,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aṅkalanunnāru lēci alamēlumaṅganu vēṅkaṭēśuḍa reppalu vicci cūci lēvayyā",
-    "english": "{1:They are }{0:close by}. {4:O Vēṅkaṭeśa}, {2:rise}, {6:open} {5:your eyelids}, {7:look at} {3:Alamēlumaṅga}, {8:and arise}.",
+    "english": "{1:and are}{0: close beside you.}{4: Vēṅkaṭeśa,}{2: rouse yourself,}{6: open}{5: your eyelids,}{7: look at}{3: Alamēlumaṅga}{8: and rise, Lord.}",
     "words": [
       {
         "roman": "aṅkalan",
@@ -575,7 +575,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "alamēlumaṅganu",
-        "gloss": "lady on the lotus; Veṅkaṭeśa’s consort, object of looking; Padmāvatī"
+        "gloss": "lady on the lotus; Veṅkaṭeśa’s consort; Padmāvatī"
       },
       {
         "roman": "vēṅkaṭēśuḍa",
@@ -699,18 +699,18 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 131.8,
-    "end": 141.0
+    "end": 141
   },
   {
-    "start": 141.0,
+    "start": 141,
     "end": 150.5
   },
   {
     "start": 150.5,
-    "end": 187.0
+    "end": 187
   },
   {
-    "start": 187.0,
+    "start": 187,
     "end": 196.1
   },
   {

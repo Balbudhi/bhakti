@@ -83,11 +83,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yasyāṅke ca vibhāti bhūdharasutā devāpagā mastake",
-    "english": "{0:On whose lap }{2:shines }{3:the daughter of the mountain}{1:, and }{5:on his head }{4:the river of the gods,}",
+    "english": "{0:On whose lap }{2:shines }{3:the mountain’s daughter, }{1:and }{5:on his head }{4:the river of the gods,}",
     "words": [
       {
         "roman": "yasyāṅke",
-        "gloss": "on whose lap (yasya + aṅke)",
+        "gloss": "on whose lap",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -99,13 +99,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vibhāti",
-        "gloss": "shines / appears radiant",
+        "gloss": "shines",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūdharasutā",
-        "gloss": "daughter of the mountain; Pārvatī",
+        "gloss": "daughter of the mountain; Śiva’s wife; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -190,29 +190,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhāle bālavidhurgale ca garalaṃ yasyorasi vyālarāṭ",
-    "english": "{0:On the forehead }{1:the crescent }{2:moon}{4:, and }{3:in the throat }{5:poison, }{7:on }{6:whose }{7:chest }{9:the king }{8:of serpents,}",
+    "english": "{0:on his brow }{1:the young }{2:moon, }{3:in his throat }{5:poison, }{4:and }{7:on }{6:whose }{7:chest }{9:the king }{8:of snakes:}",
     "words": [
       {
         "roman": "bhāle",
-        "gloss": "on the forehead",
+        "gloss": "on the brow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāla",
-        "gloss": "young; with moon, the crescent",
+        "gloss": "young, crescent",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vidhur",
-        "gloss": "moon; vidhuḥ, nominative before g",
+        "gloss": "moon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gale",
-        "gloss": "in the throat; locative",
+        "gloss": "in the throat",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -224,31 +224,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "garalaṃ",
-        "gloss": "poison / venom",
+        "gloss": "poison",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yasy",
-        "gloss": "whose; yasya, vowel joined to urasi",
+        "gloss": "whose",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "orasi",
-        "gloss": "on the chest; urasi, locative",
+        "gloss": "on the chest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vyāla",
-        "gloss": "serpent",
+        "gloss": "snake",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāṭ",
-        "gloss": "king; rāj, here Vāsuki",
+        "gloss": "king",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -315,17 +315,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "so'yaṃ bhūtivibhūṣaṇaḥ suravaraḥ sarvādhipaḥ sarvadā",
-    "english": "{1:This }{0:very Lord, }{3:adorned }{2:with sacred ash, }{5:foremost }{4:among the gods, }{7:sovereign lord }{6:of all, }{8:always,}",
+    "english": "{1:this }{0:same Lord, }{3:adorned }{2:with ash, }{5:best }{4:of the gods, }{7:master }{6:of all }{8:for ever,}",
     "words": [
       {
         "roman": "so",
-        "gloss": "that very one; saḥ",
+        "gloss": "he, that one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "'yaṃ",
-        "gloss": "this; ayam, its a elided after o",
+        "gloss": "this",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -337,37 +337,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "vibhūṣaṇaḥ",
-        "gloss": "adorned with; having as ornament",
+        "gloss": "adorned",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sura",
-        "gloss": "god",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "varaḥ",
-        "gloss": "foremost, best",
+        "gloss": "best",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarv",
-        "gloss": "all; sarva, vowel joined to adhipa",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādhipaḥ",
-        "gloss": "sovereign lord; adhipaḥ",
+        "gloss": "master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarvadā",
-        "gloss": "always / at all times",
+        "gloss": "for ever",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -422,35 +422,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śarvaḥ sarvagataḥ śivaḥ śaśinibhaḥ śrīśaṅkaraḥ pātu mām",
-    "english": "{0:Sharva, }{1:all-pervading, }{2:Shiva, }{3:luminous like the moon—}{5:may }{4:Shri Shankara }{5:protect }{6:me.}",
+    "english": "{0:Śarva, }{1:present everywhere, }{2:Śiva, }{3:bright as the moon—}{5:may }{4:holy Śaṅkara }{5:protect }{6:me.}",
     "words": [
       {
         "roman": "śarvaḥ",
-        "gloss": "destroyer of affliction; Śiva",
+        "gloss": "the archer who destroys; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarvagataḥ",
-        "gloss": "omnipresent / all-pervading",
+        "gloss": "present everywhere",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śivaḥ",
-        "gloss": "the auspicious one",
+        "gloss": "the gracious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaśinibhaḥ",
-        "gloss": "luminous like the moon",
+        "gloss": "bright as the moon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrīśaṅkaraḥ",
-        "gloss": "revered bringer of peace; Śaṅkara, Śiva",
+        "gloss": "holy giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -493,11 +493,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīśaṅkaraḥ pātu mām",
-    "english": "{1:May }{0:Shri Shankara }{1:protect }{2:me.}",
+    "english": "{1:May }{0:holy Śaṅkara }{1:protect }{2:me.}",
     "words": [
       {
         "roman": "śrīśaṅkaraḥ",
-        "gloss": "revered bringer of peace; Śaṅkara, Śiva",
+        "gloss": "holy giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -546,29 +546,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ḍamarū hara kara bāje",
-    "english": "{0:The hourglass drum }{3:sounds }{2:in }{1:Hara's }{2:hand.}",
+    "english": "{0:The ḍamarū drum }{3:sounds }{2:in the hand }{1:of Hara.}",
     "words": [
       {
         "roman": "ḍamarū",
-        "gloss": "hourglass drum associated with Śiva",
+        "gloss": "Śiva’s small hourglass drum",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "of the remover or destroyer; Hara, Śiva",
+        "gloss": "he who takes away; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "in the hand",
+        "gloss": "hand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāje",
-        "gloss": "sounds / plays",
+        "gloss": "sounds",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -611,7 +611,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "triśūla kara dhara bhasma bhūṣaṇa",
-    "english": "{2:He holds }{0:the trident }{1:in hand, }{3:with sacred ash }{4:as ornament;}",
+    "english": "{2:He holds }{0:the trident }{1:in his hand, }{3:ash }{4:is his ornament,}",
     "words": [
       {
         "roman": "triśūla",
@@ -621,13 +621,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kara",
-        "gloss": "in hand",
+        "gloss": "hand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhara",
-        "gloss": "holding / bearer",
+        "gloss": "holding",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -639,7 +639,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhūṣaṇa",
-        "gloss": "ornament / adorning",
+        "gloss": "ornament",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -676,29 +676,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vyāla māla gale virāje",
-    "english": "{1:A garland }{0:of serpents }{3:shines resplendent }{2:around his neck.}",
+    "english": "{1:a garland }{0:of snakes }{3:gleams }{2:at his neck.}",
     "words": [
       {
         "roman": "vyāla",
-        "gloss": "serpent",
+        "gloss": "snake",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māla",
-        "gloss": "garland / necklace",
+        "gloss": "garland",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gale",
-        "gloss": "around the neck",
+        "gloss": "at the neck",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "virāje",
-        "gloss": "shines / is resplendently present",
+        "gloss": "gleams",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -787,73 +787,73 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "re",
-        "gloss": "solfege syllable Re (Rishabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ma",
-        "gloss": "solfege syllable Ma (Madhyama)",
+        "gloss": "fourth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pa",
-        "gloss": "solfege syllable Pa (Panchama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dha",
-        "gloss": "solfege syllable Dha (Dhaivata)",
+        "gloss": "sixth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ma",
-        "gloss": "solfege syllable Ma (Madhyama)",
+        "gloss": "fourth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pa",
-        "gloss": "solfege syllable Pa (Panchama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "solfege syllable Re (Rishabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ma",
-        "gloss": "solfege syllable Ma (Madhyama)",
+        "gloss": "fourth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā",
-        "gloss": "solfege syllable Sa (Shadja)",
+        "gloss": "first note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "solfege syllable Re (Rishabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dha",
-        "gloss": "solfege syllable Dha (Dhaivata)",
+        "gloss": "sixth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā",
-        "gloss": "solfege syllable Sa (Shadja)",
+        "gloss": "first note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -936,67 +936,67 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "re",
-        "gloss": "solfege syllable Re (Rishabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ma",
-        "gloss": "solfege syllable Ma (Madhyama)",
+        "gloss": "fourth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pa",
-        "gloss": "solfege syllable Pa (Panchama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dha",
-        "gloss": "solfege syllable Dha (Dhaivata)",
+        "gloss": "sixth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dha",
-        "gloss": "solfege syllable Dha (Dhaivata)",
+        "gloss": "sixth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ma",
-        "gloss": "solfege syllable Ma (Madhyama)",
+        "gloss": "fourth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pa",
-        "gloss": "solfege syllable Pa (Panchama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pa",
-        "gloss": "solfege syllable Pa (Panchama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ma",
-        "gloss": "solfege syllable Ma (Madhyama)",
+        "gloss": "fourth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "solfege syllable Re (Rishabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā",
-        "gloss": "solfege syllable Sa (Shadja)",
+        "gloss": "first note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1033,7 +1033,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pañcavadana pināka kara dhara",
-    "english": "{0:Five-faced one, }{3:holding }{1:the bow Pinaka }{2:in hand,}",
+    "english": "{0:Five-faced, }{1:Pināka }{3:held }{2:in his hand,}",
     "words": [
       {
         "roman": "pañcavadana",
@@ -1043,19 +1043,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pināka",
-        "gloss": "the divine bow Pinaka",
+        "gloss": "Śiva’s bow, Pināka",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "in hand",
+        "gloss": "hand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhara",
-        "gloss": "holding / bearer",
+        "gloss": "holding",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1086,23 +1086,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vṛṣabha vāhana bhūtanātha",
-    "english": "{1:Whose vehicle is }{0:the bull, }{2:Lord of all beings,}",
+    "english": "{1:riding }{0:the bull, }{2:lord of spirits,}",
     "words": [
       {
         "roman": "vṛṣabha",
-        "gloss": "bull (Nandi)",
+        "gloss": "bull; Nandī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāhana",
-        "gloss": "having as mount / vehicle",
+        "gloss": "having as mount",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūtanātha",
-        "gloss": "lord of spirits / master of all beings",
+        "gloss": "lord of spirits and of all beings; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1139,11 +1139,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vyāla kuṇḍala śravaṇa śobhita",
-    "english": "{3:Adorned with }{0:serpent }{1:earrings }{2:upon his ears,}",
+    "english": "{0:snakes }{1:for earrings }{3:adorning }{2:his ears,}",
     "words": [
       {
         "roman": "vyāla",
-        "gloss": "serpent",
+        "gloss": "snake",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1155,13 +1155,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śravaṇa",
-        "gloss": "on the ears",
+        "gloss": "ears",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śobhita",
-        "gloss": "adorned / beautified",
+        "gloss": "adorned",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1198,29 +1198,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "analpa rūpa hara hara",
-    "english": "{0:Of boundless }{1:form, }{2:Hara, }{3:Hara!}",
+    "english": "{0:immense }{1:in form, }{2:Hara, }{3:Hara!}",
     "words": [
       {
         "roman": "analpa",
-        "gloss": "boundless / immense / non-finite",
+        "gloss": "not small, immense",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūpa",
-        "gloss": "of form / bodily manifestation",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "remover or destroyer; Hara, Śiva",
+        "gloss": "he who takes away; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "remover or destroyer; Hara, Śiva; repeated praise",
+        "gloss": "he who takes away; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1375,139 +1375,139 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "dha",
-        "gloss": "solfege syllable Dha (Dhaivata)",
+        "gloss": "sixth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dha",
-        "gloss": "solfege syllable Dha (Dhaivata)",
+        "gloss": "sixth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dha",
-        "gloss": "solfege syllable Dha (Dhaivata)",
+        "gloss": "sixth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dha",
-        "gloss": "solfege syllable Dha (Dhaivata)",
+        "gloss": "sixth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dha",
-        "gloss": "solfege syllable Dha (Dhaivata)",
+        "gloss": "sixth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pa",
-        "gloss": "solfege syllable Pa (Panchama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pa",
-        "gloss": "solfege syllable Pa (Panchama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pa",
-        "gloss": "solfege syllable Pa (Panchama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pa",
-        "gloss": "solfege syllable Pa (Panchama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dha",
-        "gloss": "solfege syllable Dha (Dhaivata)",
+        "gloss": "sixth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ma",
-        "gloss": "solfege syllable Ma (Madhyama)",
+        "gloss": "fourth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "solfege syllable Re (Rishabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "solfege syllable Re (Rishabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dha",
-        "gloss": "solfege syllable Dha (Dhaivata)",
+        "gloss": "sixth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dha",
-        "gloss": "solfege syllable Dha (Dhaivata)",
+        "gloss": "sixth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā",
-        "gloss": "solfege syllable Sa (Shadja)",
+        "gloss": "first note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sā",
-        "gloss": "solfege syllable Sa (Shadja)",
+        "gloss": "first note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "solfege syllable Re (Rishabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "solfege syllable Re (Rishabha)",
+        "gloss": "second note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ma",
-        "gloss": "solfege syllable Ma (Madhyama)",
+        "gloss": "fourth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ma",
-        "gloss": "solfege syllable Ma (Madhyama)",
+        "gloss": "fourth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pa",
-        "gloss": "solfege syllable Pa (Panchama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pa",
-        "gloss": "solfege syllable Pa (Panchama)",
+        "gloss": "fifth note of the scale",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1580,65 +1580,65 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ḍamarū hara kara ḍamarū hara kara ḍamarū hara kara bāje",
-    "english": "{0:The hourglass drum }{2:in }{1:Hara's }{2:hand, }{3:the hourglass drum }{5:in }{4:Hara's }{5:hand, }{6:the hourglass drum }{8:in }{7:Hara's }{8:hand }{9:sounds.}",
+    "english": "{0:The ḍamarū drum }{2:in the hand }{1:of Hara, }{3:the ḍamarū drum }{5:in the hand }{4:of Hara, }{6:the ḍamarū drum }{9:sounds }{8:in the hand }{7:of Hara.}",
     "words": [
       {
         "roman": "ḍamarū",
-        "gloss": "hourglass drum associated with Śiva",
+        "gloss": "Śiva’s small hourglass drum",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "of the remover or destroyer; Hara, Śiva",
+        "gloss": "he who takes away; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "in the hand",
+        "gloss": "hand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍamarū",
-        "gloss": "hourglass drum associated with Śiva",
+        "gloss": "Śiva’s small hourglass drum",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "of the remover or destroyer; Hara, Śiva",
+        "gloss": "he who takes away; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "in the hand",
+        "gloss": "hand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍamarū",
-        "gloss": "hourglass drum associated with Śiva",
+        "gloss": "Śiva’s small hourglass drum",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "of the remover or destroyer; Hara, Śiva",
+        "gloss": "he who takes away; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "in the hand",
+        "gloss": "hand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāje",
-        "gloss": "sounds / rings out",
+        "gloss": "sounds",
         "concept_key": "",
         "preserve_in_english": false
       }

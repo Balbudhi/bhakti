@@ -80,7 +80,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Madhura madhura hari nāma sāī nāma",
-    "english": "{0:Sweet, }{1:sweet }{3:is the name of }{2:Hari, }{5:the name of }{4:Sai.}",
+    "english": "{0:Sweet, }{1:sweet }{3:is the name of }{2:Hari, }{5:the name of }{4:Sāī;}",
     "words": [
       {
         "roman": "Madhura",
@@ -90,13 +90,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "madhura",
-        "gloss": "sweet (reduplicated for intensity)",
+        "gloss": "sweet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "remover of suffering; Viṣṇu",
+        "gloss": "he who takes away sorrow; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -108,7 +108,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -157,7 +157,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kamala vadana hari caraṇa sumaṅgala",
-    "english": "{0:Lotus-}{1:faced }{2:Hari, }{3:whose feet }{4:are all-auspicious,}",
+    "english": "{0:lotus-}{1:faced }{2:Hari, }{3:whose feet }{4:are all blessing.}",
     "words": [
       {
         "roman": "Kamala",
@@ -167,13 +167,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vadana",
-        "gloss": "face / countenance",
+        "gloss": "face",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "remover of suffering; Viṣṇu",
+        "gloss": "he who takes away sorrow; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -185,7 +185,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sumaṅgala",
-        "gloss": "all-auspicious / exceedingly auspicious",
+        "gloss": "richly blessed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -222,29 +222,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śaraṇa śaraṇa sāī rāma",
-    "english": "{0:Refuge, }{1:refuge, }{2:Sai }{3:Rama!}",
+    "english": "{0:Shelter, }{1:shelter, }{2:Sāī }{3:Rāma!}",
     "words": [
       {
         "roman": "Śaraṇa",
-        "gloss": "refuge / shelter",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaraṇa",
-        "gloss": "refuge / shelter (repeated for earnest surrender)",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "he who delights; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -275,23 +275,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ramāramaṇa hari tāpaharaṇa",
-    "english": "{0:Beloved of Lakshmi, }{1:Hari, }{2:remover of afflictions,}",
+    "english": "{0:Lakṣmī’s beloved, }{1:Hari, }{2:who takes away our burning pain:}",
     "words": [
       {
         "roman": "Ramāramaṇa",
-        "gloss": "delighter of Ramā, Lakṣmī",
+        "gloss": "beloved of Ramā, Lakṣmī; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hari",
-        "gloss": "remover of suffering; Viṣṇu",
+        "gloss": "he who takes away sorrow; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāpaharaṇa",
-        "gloss": "dispeller of afflictions / remover of distress (tāpa + haraṇa)",
+        "gloss": "remover of burning pain",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -322,17 +322,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhavatāraṇa prabhu nāma",
-    "english": "{1:The Lord’s }{2:name }{0:ferries across worldly existence.}",
+    "english": "{1:the Lord’s }{2:name }{0:carries us across this world.}",
     "words": [
       {
         "roman": "Bhavatāraṇa",
-        "gloss": "delivering from worldly existence / ferrying across the cycle of becoming (bhava + tāraṇa)",
+        "gloss": "carrying across this world of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord / Master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -44,11 +44,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā...",
-    "english": "{0:Ah...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "melodic vocable; introductory vocalization",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -85,23 +85,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āratī gajavadana vināyaka kī",
-    "english": "{0:Worship with lights }{3:for }{1:the elephant-faced }{2:Vināyaka,}",
+    "english": "{0:Āratī }{3:for }{1:elephant-faced }{2:Vināyaka,}",
     "words": [
       {
         "roman": "Āratī",
-        "gloss": "ritual waving of light before a deity; the hymn sung with it",
+        "gloss": "the waving of lamps, and its song",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gajavadana",
-        "gloss": "elephant-faced one; Gaṇeśa",
+        "gloss": "elephant-faced one; the god of this āratī; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vināyaka",
-        "gloss": "guide and remover of obstacles; Gaṇeśa",
+        "gloss": "leader, remover of obstacles; the god of this āratī; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -150,29 +150,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sura muni pūjita gaṇanāyaka kī",
-    "english": "{4:For }{3:the lord of divine retinues, }{2:worshiped by }{0:gods }{1:and sages.}",
+    "english": "{4:for }{3:the lord of the Gaṇas, }{2:whom }{0:gods }{1:and sages }{2:worship.}",
     "words": [
       {
         "roman": "Sura",
-        "gloss": "gods; celestials",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muni",
-        "gloss": "sages; ascetics",
+        "gloss": "sages",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūjita",
-        "gloss": "worshiped; revered",
+        "gloss": "worshipped",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṇanāyaka",
-        "gloss": "leader of the divine attendants; Gaṇeśa",
+        "gloss": "leader of Śiva’s attendants; the god of this āratī; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -209,17 +209,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ekadanta śaśibhāla gajānana",
-    "english": "{0:Single-tusked one, }{1:crescent-moon-browed, }{2:elephant-faced,}",
+    "english": "{0:One-tusked, }{1:moon-browed, }{2:elephant-headed,}",
     "words": [
       {
         "roman": "Ekadanta",
-        "gloss": "single-tusked one",
+        "gloss": "one-tusked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaśibhāla",
-        "gloss": "one bearing the crescent moon upon his forehead",
+        "gloss": "one with the moon on his brow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -268,7 +268,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vighnavināśaka śubha guṇa kānana",
-    "english": "{1:Destroyer }{0:of obstacles, }{4:a forest }{2:of auspicious }{3:virtues,}",
+    "english": "{1:destroyer }{0:of obstacles, }{4:a forest }{2:of all good }{3:qualities,}",
     "words": [
       {
         "roman": "Vighna",
@@ -284,19 +284,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "śubha",
-        "gloss": "auspicious; benevolent",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guṇa",
-        "gloss": "virtue; good quality",
+        "gloss": "qualities",
         "concept_key": "guna",
         "preserve_in_english": false
       },
       {
         "roman": "kānana",
-        "gloss": "forest; abundant grove",
+        "gloss": "forest",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -339,11 +339,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śiva suta vandya māna caturānana",
-    "english": "{1:Son }{0:of Śiva, }{2:worthy of veneration, }{3:honored by }{4:the four-faced one,}",
+    "english": "{0:Śiva’s }{1:son, }{2:worthy of praise, }{3:honoured by }{4:four-faced Brahmā,}",
     "words": [
       {
         "roman": "Śiva",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "auspicious one; Gaṇeśa’s father; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -355,19 +355,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "vandya",
-        "gloss": "praiseworthy; worthy of veneration",
+        "gloss": "worthy of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māna",
-        "gloss": "honored by; respected by",
+        "gloss": "honored by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caturānana",
-        "gloss": "four-faced one; Brahmā",
+        "gloss": "four-faced one; the creator who honours Gaṇeśa; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -404,11 +404,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Duḥkha vināśaka sukhadāyaka kī",
-    "english": "{3:For }{1:the destroyer }{0:of sorrow }{2:and bestower of joy.}",
+    "english": "{3:he }{1:who ends }{0:sorrow }{2:and gives joy.}",
     "words": [
       {
         "roman": "Duḥkha",
-        "gloss": "sorrow; distress; suffering",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -420,7 +420,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sukhadāyaka",
-        "gloss": "bestower of joy; granter of happiness",
+        "gloss": "giver of joy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -469,35 +469,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ṛddhi siddhi svāmī samartha ati",
-    "english": "{2:Lord of }{0:Ṛddhi }{1:and Siddhi, }{4:supremely }{3:capable,}",
+    "english": "{2:Lord of }{0:Ṛddhi }{1:and Siddhi, }{4:all-}{3:powerful,}",
     "words": [
       {
         "roman": "Ṛddhi",
-        "gloss": "prosperity; abundance (personified)",
+        "gloss": "prosperity; one of Gaṇeśa’s two consorts",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siddhi",
-        "gloss": "spiritual accomplishment; attainment (personified)",
+        "gloss": "attainment; one of Gaṇeśa’s two consorts",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svāmī",
-        "gloss": "master; lord; consort",
+        "gloss": "lord, husband",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samartha",
-        "gloss": "capable; powerful; all-competent",
+        "gloss": "able, powerful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ati",
-        "gloss": "exceedingly; supremely",
+        "gloss": "exceedingly",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -540,35 +540,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vimala bhakti dātā suvimala mati",
-    "english": "{2:Giver of }{0:pure }{1:devotion }{3:and immaculate }{4:intellect,}",
+    "english": "{2:giver of }{0:pure }{1:devotion }{3:and the clearest }{4:mind,}",
     "words": [
       {
         "roman": "Vimala",
-        "gloss": "pure; spotless; stainless",
+        "gloss": "pure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion; loving adoration",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dātā",
-        "gloss": "giver; bestower",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suvimala",
-        "gloss": "supremely pure; immaculate",
+        "gloss": "quite spotless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mati",
-        "gloss": "intellect; understanding; mind",
+        "gloss": "mind, understanding",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -617,41 +617,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Agha vana dahana amala avigata gati",
-    "english": "{2:Fire consuming }{1:the forest of }{0:sin, }{3:stainless, }{4:unfathomable }{5:in nature,}",
+    "english": "{2:fire }{1:to the forest }{0:of sin, }{3:stainless, }{5:his ways }{4:past knowing,}",
     "words": [
       {
         "roman": "Agha",
-        "gloss": "sin; fault; wrongdoing",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vana",
-        "gloss": "forest; thicket",
+        "gloss": "forest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dahana",
-        "gloss": "burning; consuming fire",
+        "gloss": "burning",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "amala",
-        "gloss": "taintless; immaculate",
+        "gloss": "stainless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "avigata",
-        "gloss": "unfathomable; unmanifest; unchanging",
+        "gloss": "unknowable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gati",
-        "gloss": "movement; state; way; refuge",
+        "gloss": "way",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -694,29 +694,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vidyā vinaya vibhava dāyaka kī",
-    "english": "{4:For }{3:the bestower of }{0:knowledge, }{1:humility, }{2:and glory.}",
+    "english": "{4:he }{3:who gives }{0:learning, }{1:humility }{2:and wealth.}",
     "words": [
       {
         "roman": "Vidyā",
-        "gloss": "knowledge; sacred learning",
+        "gloss": "learning",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vinaya",
-        "gloss": "humility; refined conduct",
+        "gloss": "humility",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vibhava",
-        "gloss": "glory; prosperity; divine power",
+        "gloss": "wealth, splendour",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāyaka",
-        "gloss": "bestower; granter",
+        "gloss": "giver",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -759,11 +759,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Piṅgala nayana viśāla śuṇḍadhara",
-    "english": "{0:Tawny-}{1:eyed, }{3:bearer of a }{2:massive }{3:trunk,}",
+    "english": "{0:Tawny-}{1:eyed, }{2:great-}{3:trunked,}",
     "words": [
       {
         "roman": "Piṅgala",
-        "gloss": "tawny; reddish-amber",
+        "gloss": "tawny",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -775,13 +775,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "viśāla",
-        "gloss": "large; massive; expansive",
+        "gloss": "great",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śuṇḍadhara",
-        "gloss": "bearer of the trunk",
+        "gloss": "one with a trunk",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -818,29 +818,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dhūmravarṇa śuci vajrāṅkuśa kara",
-    "english": "{0:Smoke-colored, }with the {1:sacred }{2:adamantine goad }{3:in hand,}",
+    "english": "{0:smoke-coloured, }{2:the thunderbolt goad }{1:bright }{3:in his hand,}",
     "words": [
       {
         "roman": "Dhūmravarṇa",
-        "gloss": "smoke-colored one; having a smoky complexion",
+        "gloss": "smoke-coloured",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śuci",
-        "gloss": "pure; radiant; sacred",
+        "gloss": "bright, pure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vajrāṅkuśa",
-        "gloss": "adamantine elephant-goad",
+        "gloss": "elephant-goad hard as thunderbolt",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "in hand; hand",
+        "gloss": "hand",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -877,29 +877,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Lambodara bādhā vipatti hara",
-    "english": "{0:Large-bellied one, }{3:dispeller of }{1:afflictions }and {2:calamities,}",
+    "english": "{0:big-bellied, }{3:sweeping away }{1:troubles }{2:and calamities,}",
     "words": [
       {
         "roman": "Lambodara",
-        "gloss": "large-bellied one; pot-bellied one",
+        "gloss": "large-bellied one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bādhā",
-        "gloss": "obstructions; afflictions",
+        "gloss": "troubles, hindrances",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vipatti",
-        "gloss": "calamity; misfortune; adversity",
+        "gloss": "calamity",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hara",
-        "gloss": "remover; dispeller; taker away",
+        "gloss": "one who takes away",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -948,35 +948,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sura vandita saba vidhi lāyaka kī",
-    "english": "{5:For the one }{1:revered by }{0:gods, }{4:worthy }{2:in every }{3:way.}",
+    "english": "{5:he }{1:to whom }{0:the gods }{1:bow, }{4:worthy }{2:in every }{3:way.}",
     "words": [
       {
         "roman": "Sura",
-        "gloss": "gods; celestials",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vandita",
-        "gloss": "praised; revered; saluted",
+        "gloss": "bowed to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saba",
-        "gloss": "all; every",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vidhi",
-        "gloss": "manner; way; respect",
+        "gloss": "way",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lāyaka",
-        "gloss": "worthy; deserving; capable",
+        "gloss": "worthy",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -34,11 +34,11 @@ window.SONG_META = {
 window.SONG_LINES = {
   "invocation": {
     "roman": "Jai karā sherān wālī maiyā jī dā... Bol sache darbār kī jai",
-    "english": "{0:Hail }{5:to }{3,4:the Mother}{2: who rides }{1:the lion...}{6: Chant:}{10: Glory}{7,9: to the true}{8: court!}",
+    "english": "{0:Raise the cry of victory }{5:for }{3,4:the Mother }{2:who rides }{1:the lion! }{6:Call out: }{10:victory }{9:to }{7:the true }{8:court!}",
     "words": [
       {
         "roman": "Jai karā",
-        "gloss": "Hail, victory chant"
+        "gloss": "raise the cry of victory"
       },
       {
         "roman": "sherān",
@@ -46,7 +46,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "wālī",
-        "gloss": "bearer of, rider of"
+        "gloss": "she who rides"
       },
       {
         "roman": "maiyā",
@@ -54,11 +54,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jī",
-        "gloss": "honorific"
+        "gloss": "revered one"
       },
       {
         "roman": "dā",
-        "gloss": "of"
+        "gloss": "of; for"
       },
       {
         "roman": "Bol",
@@ -160,7 +160,7 @@ window.SONG_LINES = {
   },
   "refrain_a": {
     "roman": "Duniyā de dukhān mainū baḍā hī satāyā mā",
-    "english": "The {0,1:world's }{2:sorrows }have {4,5:greatly }{6:tormented }{3:me, }{7:Mother.}",
+    "english": "{0,1:The world’s }{2:sorrows }{6:have tormented }{3:me }{4,5:so, }{7:Mother;}",
     "words": [
       {
         "roman": "Duniyā",
@@ -184,7 +184,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "only, indeed (emphatic)"
+        "gloss": "indeed"
       },
       {
         "roman": "satāyā",
@@ -250,7 +250,7 @@ window.SONG_LINES = {
   },
   "refrain_b": {
     "roman": "Jad vī terī loṛ paī, tere kol āyā mā",
-    "english": "{0,1:Whenever }{2,3,4:I needed You, }{7:I came }{5,6:to You, }{8:Mother.}",
+    "english": "{0,1:whenever }{2,3,4:I needed You, }{7:I came }{5,6:to You, }{8:Mother.}",
     "words": [
       {
         "roman": "Jad",
@@ -262,7 +262,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "terī",
-        "gloss": "Your"
+        "gloss": "your"
       },
       {
         "roman": "loṛ",
@@ -274,7 +274,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tere",
-        "gloss": "Your"
+        "gloss": "your"
       },
       {
         "roman": "kol",
@@ -350,7 +350,7 @@ window.SONG_LINES = {
   },
   "refrain_c": {
     "roman": "Duniyā de dukhān mainū baḍā hī ruwāyā mā",
-    "english": "The {0,1:world's }{2:sorrows }have {6:made }{3:me }{6:weep }{4,5:so much, }{7:Mother.}",
+    "english": "{0,1:The world’s }{2:sorrows }{6:have made }{3:me }{6:weep }{4,5:so, }{7:Mother;}",
     "words": [
       {
         "roman": "Duniyā",
@@ -374,7 +374,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "only, indeed (emphatic)"
+        "gloss": "indeed"
       },
       {
         "roman": "ruwāyā",
@@ -440,7 +440,7 @@ window.SONG_LINES = {
   },
   "v1a": {
     "roman": "Māwān wālā pyār bas jag 'ch anokhā ae",
-    "english": "{3:Only }a {0,1:mother's }{2:love }{7:is }{6:unique }{5:in }the {4:world.}",
+    "english": "{4,5:In this world }{3:only }{0,1:a mother’s }{2:love }{7:is }{6:like no other;}",
     "words": [
       {
         "roman": "Māwān",
@@ -464,7 +464,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "'ch",
-        "gloss": "in (contraction of vicc)"
+        "gloss": "in"
       },
       {
         "roman": "anokhā",
@@ -530,7 +530,7 @@ window.SONG_LINES = {
   },
   "v1b": {
     "roman": "Bākī sārā zindagī 'ch dhokhā hī dhokhā ae",
-    "english": "{1:All }the {0:rest }{3:in }{2:life }{7:is }{5:nothing but }{4,6:betrayal.}",
+    "english": "{1:all }{0:the rest }{3:of }{2:life }{7:is }{4,5,6:deceit upon deceit.}",
     "words": [
       {
         "roman": "Bākī",
@@ -554,7 +554,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "only (emphatic)"
+        "gloss": "only"
       },
       {
         "roman": "dhokhā",
@@ -644,7 +644,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "apneyān",
-        "gloss": "my own (people)"
+        "gloss": "my own people"
       },
       {
         "roman": "ruwāyā",
@@ -710,7 +710,7 @@ window.SONG_LINES = {
   },
   "v2a": {
     "roman": "Ik vārī maiyā merī bigḍī sawār de",
-    "english": "{2:Mother,}{5,6: set right}{3: my}{4: ruined state}{0,1: just once.}",
+    "english": "{0,1:Just once, }{2:Mother, }{5,6:set right }{4:all that has gone wrong }{3:for me.}",
     "words": [
       {
         "roman": "Ik",
@@ -730,7 +730,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bigḍī",
-        "gloss": "ruined (state)"
+        "gloss": "gone wrong; ruined"
       },
       {
         "roman": "sawār",
@@ -738,7 +738,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "give (auxiliary verb)"
+        "gloss": "do so"
       }
     ],
     "source": "ਇਕ ਵਾਰੀ ਮਈਆ ਮੇਰੀ ਬਿਗੜੀ ਸਵਾਰ ਦੇ",
@@ -790,7 +790,7 @@ window.SONG_LINES = {
   },
   "v2b": {
     "roman": "Patthar baṇā de sānū sohṇe darbār de",
-    "english": "{1,2:Make }{3:me }a {0:stone }{6:of }Your {4:beautiful }{5:court.}",
+    "english": "{1,2:Make }{3:me }{0:a stone }{6:in }{4:Your beautiful }{5:court,}",
     "words": [
       {
         "roman": "Patthar",
@@ -802,11 +802,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "give (auxiliary)"
+        "gloss": "do so"
       },
       {
         "roman": "sānū",
-        "gloss": "us (me)"
+        "gloss": "me; us"
       },
       {
         "roman": "sohṇe",
@@ -870,7 +870,7 @@ window.SONG_LINES = {
   },
   "v2c": {
     "roman": "Bhull chukk terā pair, sāḍe utte āyā mā",
-    "english": "So that {2,3:You }{6:may step }{5:upon }{4:me, }{0,1:even by accident, }{7:Mother.}",
+    "english": "{0,1:so that, even by mistake, }{2:Your }{3:foot }{6:may fall }{4,5:on me, }{7:Mother.}",
     "words": [
       {
         "roman": "Bhull",
@@ -882,7 +882,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "terā",
-        "gloss": "Your"
+        "gloss": "your"
       },
       {
         "roman": "pair",
@@ -890,7 +890,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāḍe",
-        "gloss": "us (me)"
+        "gloss": "me; us"
       },
       {
         "roman": "utte",
@@ -960,7 +960,7 @@ window.SONG_LINES = {
   },
   "v3a": {
     "roman": "Jad vī tū denī ae mā, nā de ke jatānī ae",
-    "english": "{0,1:Whenever }{2:You }{3,4:give, }{5:Mother, }{6,8,9:You do not make a show }{7:of Your giving.}",
+    "english": "{0,1:Whenever }{2:You }{3,4:give, }{5:Mother, }{6:You never }{8,9:remind us }{7:of the gift.}",
     "words": [
       {
         "roman": "Jad",
@@ -972,7 +972,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tū",
-        "gloss": "You"
+        "gloss": "you"
       },
       {
         "roman": "denī",
@@ -980,7 +980,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ae",
-        "gloss": "do"
+        "gloss": "is"
       },
       {
         "roman": "mā",
@@ -996,11 +996,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jatānī",
-        "gloss": "show off, remind"
+        "gloss": "remind someone of a favour; make a show of it"
       },
       {
         "roman": "ae",
-        "gloss": "do"
+        "gloss": "is"
       }
     ],
     "source": "ਜਦ ਵੀ ਤੂੰ ਦੇਣੀ ਏ ਮਾਂ, ਨਾ ਦੇ ਕੇ ਜਤਾਨੀ ਏ",
@@ -1076,7 +1076,7 @@ window.SONG_LINES = {
   },
   "v3b": {
     "roman": "Sab bachcheyān dī maiyā lāj bachānī ae",
-    "english": "{3:Mother, }You {5,6:preserve }{0,1,2:every child's }{4:honor.}",
+    "english": "{5,6:You guard }{4:the honor }{0,1,2:of every child, }{3:Mother.}",
     "words": [
       {
         "roman": "Sab",
@@ -1104,7 +1104,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ae",
-        "gloss": "do"
+        "gloss": "is"
       }
     ],
     "source": "ਸਭ ਬੱਚਿਆਂ ਦੀ ਮਈਆ ਲਾਜ ਬਚਾਨੀ ਏ",
@@ -1156,7 +1156,7 @@ window.SONG_LINES = {
   },
   "v3c": {
     "roman": "Taiyon tainū maiyā rāṇī... apṇā banāyā mā",
-    "english": "{0:That's why, }{2:Mother }{3:Queen, }I have {5:made }{1:You }{4:my own, }{6:Mother.}",
+    "english": "{0:That is why, }{2:Mother }{3:Queen, }{4,5:I have made }{1:You }{4:my own, }{6:Mother.}",
     "words": [
       {
         "roman": "Taiyon",
@@ -1164,7 +1164,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tainū",
-        "gloss": "You"
+        "gloss": "you"
       },
       {
         "roman": "maiyā",
@@ -1236,7 +1236,7 @@ window.SONG_LINES = {
   },
   "v4a": {
     "roman": "Ik vārī maiyā sāḍī bigṛī sawār de",
-    "english": "{2:Mother, }{5,6:set right }{3:my }{4:ruined state }just {0,1:once.}",
+    "english": "{0,1:Just once, }{2:Mother, }{5,6:set right }{4:all that has gone wrong }{3:for me.}",
     "words": [
       {
         "roman": "Ik",
@@ -1252,11 +1252,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāḍī",
-        "gloss": "our (my)"
+        "gloss": "my; our"
       },
       {
         "roman": "bigṛī",
-        "gloss": "ruined state, what has gone wrong"
+        "gloss": "gone wrong; ruined"
       },
       {
         "roman": "sawār",
@@ -1264,7 +1264,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "give"
+        "gloss": "do so"
       }
     ],
     "source": "ਇਕ ਵਾਰੀ ਮਈਆ ਸਾਡੀ ਬਿਗੜੀ ਸਵਾਰ ਦੇ",
@@ -1316,7 +1316,7 @@ window.SONG_LINES = {
   },
   "v4b": {
     "roman": "Godī 'ch biṭhā ke sānū māwān wālā pyār de",
-    "english": "{2:Seat}{4: me}{0,1: in Your lap}{3: and}{8: give me}{5,6: a mother's}{7: love.}",
+    "english": "{2:Seat }{4:me }{0,1:in Your lap }{3:and }{8:give me }{5,6:a mother’s }{7:love.}",
     "words": [
       {
         "roman": "Godī",
@@ -1336,7 +1336,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sānū",
-        "gloss": "us (me)"
+        "gloss": "me; us"
       },
       {
         "roman": "māwān",

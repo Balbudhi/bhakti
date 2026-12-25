@@ -733,7 +733,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "praṇavamandiraṃ svāmi kīrtanapriyam",
-    "english": "{2:O Lord, }{1:whose temple }{0:is the syllable Om, }{4:fond }{3:of songs of praise,}",
+    "english": "{2:O Lord, }{1:whose temple }{0:is the syllable Oṃ, }{4:fond }{3:of songs of praise,}",
     "words": [
       {
         "roman": "praṇava",

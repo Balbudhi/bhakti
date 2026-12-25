@@ -37,17 +37,17 @@ window.SONG_LINES = {
     "source": "हे रोम-रोम में बसने वाले राम, आ...",
     "sourceLanguage": "hi",
     "roman": "he rom-rom mẽ basne vāle rām, ā...",
-    "english": "{0:O} {5:Ram} {3,4:who dwells} {2:in} {1:every pore,} {6:ah...}",
+    "english": "{0:O }{5:Rāma, }{3,4:you who live }{2:in }{1:every pore, }{6:ah…}",
     "words": [
       {
         "roman": "he",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rom-rom",
-        "gloss": "every pore / hair of the body",
+        "gloss": "every pore",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -59,13 +59,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "basne",
-        "gloss": "dwelling / residing (inflected infinitive)",
+        "gloss": "dwelling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāle",
-        "gloss": "one who (agentive suffix)",
+        "gloss": "one who",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -77,7 +77,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ā...",
-        "gloss": "[vocalic improvisation / ālāp]",
+        "gloss": "ah",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -132,17 +132,17 @@ window.SONG_LINES = {
     "source": "हे रोम-रोम में बसने वाले राम",
     "sourceLanguage": "hi",
     "roman": "he rom-rom mẽ basne vāle rām",
-    "english": "{0:O} {5:Ram} {3,4:who dwells} {2:in} {1:every pore,}",
+    "english": "{0:O }{5:Rāma, }{3,4:you who live }{2:in }{1:every pore,}",
     "words": [
       {
         "roman": "he",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rom-rom",
-        "gloss": "every pore / hair of the body",
+        "gloss": "every pore",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -154,13 +154,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "basne",
-        "gloss": "dwelling / residing (inflected infinitive)",
+        "gloss": "dwelling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāle",
-        "gloss": "one who (agentive suffix)",
+        "gloss": "one who",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -215,35 +215,35 @@ window.SONG_LINES = {
     "source": "जगत के स्वामी हे अंतर्यामी",
     "sourceLanguage": "hi",
     "roman": "jagat ke svāmī he antaryāmī",
-    "english": "{2:Master} {0,1:of the world,} {3:O} {4:inner ruler,}",
+    "english": "{2:Master }{0,1:of the world, }{3,4:knower of every heart,}",
     "words": [
       {
         "roman": "jagat",
-        "gloss": "world / universe",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (masculine honorific genitive)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svāmī",
-        "gloss": "master / lord (vocative)",
+        "gloss": "master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "he",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "antaryāmī",
-        "gloss": "inner ruler / knower of the inner heart (vocative)",
+        "gloss": "knower of every heart; ruler within",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -286,29 +286,29 @@ window.SONG_LINES = {
     "source": "मैं तुझसे क्या माँगूँ",
     "sourceLanguage": "hi",
     "roman": "maĩ tujhse kyā māṅgū̃",
-    "english": "{2:what} {0,3:should I ask} {1:of you?}",
+    "english": "{2:what }{0,3:should I ask }{1:of you?}",
     "words": [
       {
         "roman": "maĩ",
-        "gloss": "I (1st person singular pronoun)",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tujhse",
-        "gloss": "from you (2nd person pronoun + ablative postposition 'se')",
+        "gloss": "from you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kyā",
-        "gloss": "what (interrogative pronoun)",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māṅgū̃",
-        "gloss": "should I ask / petition (1st person singular subjunctive)",
+        "gloss": "should I ask",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -349,7 +349,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ā...",
-        "gloss": "[vocalic improvisation / ālāp]",
+        "gloss": "ah",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -368,41 +368,41 @@ window.SONG_LINES = {
     "source": "आस का बंधन तोड़ चुकी हूँ",
     "sourceLanguage": "hi",
     "roman": "ās kā bandhan toṛ cukī hū̃",
-    "english": "{3,4,5:I have broken} {2:the bond} {1:of }{0:hope,}",
+    "english": "{3,4,5:I have broken }{2:the bond }{1:of }{0:hope,}",
     "words": [
       {
         "roman": "ās",
-        "gloss": "hope / worldly expectation / craving",
+        "gloss": "hope; expectation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bandhan",
-        "gloss": "bond / fetter / tie",
+        "gloss": "bond",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "toṛ",
-        "gloss": "having broken / snapping (verb stem)",
+        "gloss": "break",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cukī",
-        "gloss": "completed (perfective auxiliary, feminine singular)",
+        "gloss": "have done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hū̃",
-        "gloss": "I am (1st person auxiliary)",
+        "gloss": "I am",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -451,17 +451,17 @@ window.SONG_LINES = {
     "source": "तुझ पर सब कुछ छोड़ चुकी हूँ",
     "sourceLanguage": "hi",
     "roman": "tujh par sab kuch choṛ cukī hū̃",
-    "english": "{4,5,6:I have left} {2,3:everything} {0,1:to you,}",
+    "english": "{4,5,6:I have left }{2,3:everything }{0,1:to you;}",
     "words": [
       {
         "roman": "tujh",
-        "gloss": "you (2nd person singular oblique)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "par",
-        "gloss": "on / upon (locative postposition)",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -473,25 +473,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuch",
-        "gloss": "everything / anything (indefinite pronoun, with 'sab': everything whatsoever)",
+        "gloss": "everything",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "choṛ",
-        "gloss": "having left / relinquished (verb stem)",
+        "gloss": "leave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cukī",
-        "gloss": "completed (perfective auxiliary, feminine singular)",
+        "gloss": "have done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hū̃",
-        "gloss": "I am (1st person auxiliary)",
+        "gloss": "I am",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -546,41 +546,41 @@ window.SONG_LINES = {
     "source": "नाथ मेरे मैं क्यों कुछ सोचूँ",
     "sourceLanguage": "hi",
     "roman": "nāth mere maĩ kyõ kuch socū̃",
-    "english": "{1:My }{0:Lord,} {3:why} {2,5:should I think} {4:of anything?}",
+    "english": "{1:my }{0:Lord, }{3:why }{2,5:should I think }{4:of anything?}",
     "words": [
       {
         "roman": "nāth",
-        "gloss": "Lord / protector / master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mere",
-        "gloss": "my (masculine vocative/possessive)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maĩ",
-        "gloss": "I (1st person singular pronoun)",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kyõ",
-        "gloss": "why (interrogative adverb)",
+        "gloss": "why",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuch",
-        "gloss": "anything / something (indefinite pronoun)",
+        "gloss": "anything",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "socū̃",
-        "gloss": "should I think / worry / deliberate (1st person singular subjunctive)",
+        "gloss": "should I think",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -629,29 +629,29 @@ window.SONG_LINES = {
     "source": "तू जाने तेरा काम",
     "sourceLanguage": "hi",
     "roman": "tū jāne terā kām",
-    "english": "{0:You} {1:know} {2:your }{3:work.}",
+    "english": "{0:You }{1:know }{2:your own }{3:work.}",
     "words": [
       {
         "roman": "tū",
-        "gloss": "you (2nd person intimate singular pronoun)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāne",
-        "gloss": "knows / may know (3rd/2nd person subjunctive/habitual present)",
+        "gloss": "knows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terā",
-        "gloss": "your (2nd person singular possessive)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kām",
-        "gloss": "work / task / doing",
+        "gloss": "work",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -688,41 +688,41 @@ window.SONG_LINES = {
     "source": "तेरे चरण की धूल जो पाए",
     "sourceLanguage": "hi",
     "roman": "tere caraṇ kī dhūl jo pāe",
-    "english": "{4:Whoever} {5:receives} {3:the dust} {2:of }{0:your }{1:feet,}",
+    "english": "{4:Whoever }{5:finds }{3:the dust }{2:of }{0:your }{1:feet,}",
     "words": [
       {
         "roman": "tere",
-        "gloss": "your (2nd person singular possessive, masculine oblique)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇ",
-        "gloss": "feet / sacred feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhūl",
-        "gloss": "dust (feminine singular)",
+        "gloss": "dust",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "whoever / that which (relative pronoun)",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāe",
-        "gloss": "obtains / receives (3rd person singular subjunctive/habitual)",
+        "gloss": "obtains",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -771,35 +771,35 @@ window.SONG_LINES = {
     "source": "वो कंकर हीरा हो जाए",
     "sourceLanguage": "hi",
     "roman": "vo kaṅkar hīrā ho jāe",
-    "english": "{0:that }{1:pebble} {3,4:becomes} {2:a diamond.}",
+    "english": "{0:that }{1:pebble }{3,4:becomes }{2:a diamond;}",
     "words": [
       {
         "roman": "vo",
-        "gloss": "that (correlative/demonstrative pronoun)",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṅkar",
-        "gloss": "pebble / stone (masculine singular)",
+        "gloss": "pebble",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hīrā",
-        "gloss": "diamond (masculine singular)",
+        "gloss": "diamond",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become (verb stem)",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāe",
-        "gloss": "goes / becomes (telic/completive auxiliary, 3rd person singular)",
+        "gloss": "becomes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -842,35 +842,35 @@ window.SONG_LINES = {
     "source": "भाग मेरे जो मैंने पाया",
     "sourceLanguage": "hi",
     "roman": "bhāg mere jo maĩne pāyā",
-    "english": "{0,1:Blessed is my fortune} {2:that} {3,4:I have found}",
+    "english": "{1:my }{0:good fortune, }{2:that }{3,4:I have found}",
     "words": [
       {
         "roman": "bhāg",
-        "gloss": "fortune / good destiny (masculine plural/singular)",
+        "gloss": "good fortune",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mere",
-        "gloss": "my (masculine possessive)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "that / which (relative conjunction/pronoun)",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maĩne",
-        "gloss": "I (1st person singular pronoun with ergative marker 'ne')",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāyā",
-        "gloss": "found / attained (perfective masculine singular)",
+        "gloss": "found",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -913,29 +913,29 @@ window.SONG_LINES = {
     "source": "इन चरणों में धाम",
     "sourceLanguage": "hi",
     "roman": "in caraṇõ mẽ dhām",
-    "english": "{3:an abode} {2:at }{0:these }{1:feet.}",
+    "english": "{3:a home }{2:at }{0:these }{1:feet.}",
     "words": [
       {
         "roman": "in",
-        "gloss": "these (proximal demonstrative plural oblique)",
+        "gloss": "these",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇõ",
-        "gloss": "feet (masculine plural oblique)",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mẽ",
-        "gloss": "in / at (locative postposition)",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhām",
-        "gloss": "abode / sanctuary / dwelling place",
+        "gloss": "home; sanctuary",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -972,35 +972,35 @@ window.SONG_LINES = {
     "source": "भेद तेरा कोई क्या पहचाने",
     "sourceLanguage": "hi",
     "roman": "bhed terā koī kyā pahcāne",
-    "english": "{3:How could} {2:anyone} {4:fathom} {1:your }{0:mystery?}",
+    "english": "{3:How could }{2:anyone }{4:fathom }{1:your }{0:mystery?}",
     "words": [
       {
         "roman": "bhed",
-        "gloss": "secret / mystery / divine essence",
+        "gloss": "secret",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terā",
-        "gloss": "your (2nd person singular possessive)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "anyone / someone (indefinite pronoun)",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kyā",
-        "gloss": "how / what (interrogative used rhetorically as 'how could')",
+        "gloss": "how; what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pahcāne",
-        "gloss": "recognize / fathom (3rd person singular subjunctive/habitual)",
+        "gloss": "recognize",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1043,41 +1043,41 @@ window.SONG_LINES = {
     "source": "जो तुझ-सा हो वो तुझे जाने",
     "sourceLanguage": "hi",
     "roman": "jo tujh-sā ho vo tujhe jāne",
-    "english": "{0:One who} {2:is} {1:like you,} {3:that one} {5:knows} {4:you.}",
+    "english": "{0:One who }{2:is }{1:like you, }{3:only he }{5:can know }{4:you.}",
     "words": [
       {
         "roman": "jo",
-        "gloss": "whoever / one who (relative pronoun)",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tujh-sā",
-        "gloss": "like you (2nd person pronoun + similitude suffix '-sā')",
+        "gloss": "like you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "is / might be (3rd person singular subjunctive/present)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vo",
-        "gloss": "that one (correlative pronoun)",
+        "gloss": "that one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tujhe",
-        "gloss": "you (2nd person singular accusative/dative pronoun)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāne",
-        "gloss": "knows / can know (3rd person singular subjunctive/habitual)",
+        "gloss": "knows",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1126,41 +1126,41 @@ window.SONG_LINES = {
     "source": "तेरे किए को हम क्या देवें",
     "sourceLanguage": "hi",
     "roman": "tere kiye ko ham kyā devẽ",
-    "english": "{3,4,5:How can we give }{0,1,2:what you have done—}",
+    "english": "{3:How can we }{4,5:give }{0:your }{1,2:doings}",
     "words": [
       {
         "roman": "tere",
-        "gloss": "your (2nd person singular possessive masculine oblique)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiye",
-        "gloss": "doing / done act / deed (substantivized participle, masculine oblique)",
+        "gloss": "what is done; deeds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to / for (dative/accusative postposition)",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ham",
-        "gloss": "we (1st person plural pronoun)",
+        "gloss": "we",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kyā",
-        "gloss": "what (interrogative pronoun)",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "devẽ",
-        "gloss": "should we give / assign (1st person plural subjunctive)",
+        "gloss": "should we give",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1213,13 +1213,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bhale-bure",
-        "gloss": "of good and bad / good and evil (dvandva compound, masculine oblique)",
+        "gloss": "of good and bad",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },

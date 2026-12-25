@@ -173,11 +173,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "khaḍgaṁ cakragadeṣucāpaparighāñchūlaṁ bhuśuṇḍīṁ śiraḥ śaṅkhaṁ sandadhatīṁ karaistrinayanāṁ sarvāṅgabhūṣāvṛtām |",
-    "english": "{10:She bears}{11: in her hands}{0: a sword,}{1: discus,}{2: mace,}{3: arrows,}{4: bow,}{5: iron bar}{6: and trident,}{7: a bhuśuṇḍī sling,}{8: a head}{9: and a conch;}{13: she is}{12: three-}{13:eyed,}{17: adorned}{16: with ornaments}{15: over}{14: every}{15: limb.}",
+    "english": "{0:Sword, }{1:discus, }{2:mace, }{3:arrows, }{4:bow, }{5:iron club, }{6:trident, }{7:sling, }{8:a severed head }{9:and a conch }{10:she holds }{11:in her hands; }{12:three-}{13:eyed, }{17:covered }{16:with jewels }{14:on every }{15:limb,}",
     "words": [
       {
         "roman": "khaḍgaṁ",
-        "gloss": "a sword",
+        "gloss": "sword",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -189,13 +189,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gad",
-        "gloss": "mace; gadā, vowel joined to iṣu",
+        "gloss": "mace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eṣu",
-        "gloss": "arrows; iṣu",
+        "gloss": "arrows",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -207,43 +207,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "parighāñ",
-        "gloss": "iron bar; parighān before ś",
+        "gloss": "iron club",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chūlaṁ",
-        "gloss": "trident; śūlam, accusative",
+        "gloss": "trident",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhuśuṇḍīṁ",
-        "gloss": "bhuśuṇḍī, a leather sling for hurling stones; accusative",
+        "gloss": "bhuśuṇḍī, a sling for hurling stones",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiraḥ",
-        "gloss": "a head",
+        "gloss": "head",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkhaṁ",
-        "gloss": "a conch",
+        "gloss": "conch",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sandadhatīṁ",
-        "gloss": "bearing; holding",
+        "gloss": "holding",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karais",
-        "gloss": "with her hands; karaiḥ before t",
+        "gloss": "in her hands",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -255,31 +255,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "nayanāṁ",
-        "gloss": "-eyed; accusative feminine",
+        "gloss": "eyed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarv",
-        "gloss": "every; sarva, vowel joined to aṅga",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āṅga",
-        "gloss": "limb; aṅga",
+        "gloss": "limb",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūṣ",
-        "gloss": "ornament; bhūṣā, vowel joined to āvṛta",
+        "gloss": "ornament",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvṛtām",
-        "gloss": "covered, adorned; accusative feminine",
+        "gloss": "covered",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -389,17 +389,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nīlāśmadyutimāsyapādadaśakāṁ seve mahākālikāṁ yāmastautsvapite harau kamalajo hantuṁ madhuṁ kaiṭabham ||",
-    "english": "{5:I worship}{6: Mahākālikā,}{1: radiant}{0: as sapphire,}{4: with ten}{2: faces}{4: and ten}{3: feet,}{7: whom}{11: lotus}-{12:born Brahmā}{8: praised}{9: while}{10: Hari}{9: slept,}{13: for the slaying of}{14: Madhu}{15: and Kaiṭabha.}",
+    "english": "{1:glowing }{0:like sapphire, }{4:with ten }{2:faces }{4:and ten }{3:feet: }{5:I worship }{6:Mahākālikā, }{7:whom }{11:the lotus-}{12:born Brahmā }{8:praised }{9:while }{10:Hari }{9:slept, }{13:that she might slay }{14:Madhu }{15:and Kaiṭabha.}",
     "words": [
       {
         "roman": "nīlāśma",
-        "gloss": "sapphire, “blue stone”; nīla + aśman",
+        "gloss": "sapphire; blue stone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dyutim",
-        "gloss": "radiance; having such radiance",
+        "gloss": "with the glow of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -417,43 +417,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "daśakāṁ",
-        "gloss": "having ten of each; accusative feminine",
+        "gloss": "having ten",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "seve",
-        "gloss": "I worship; I serve",
+        "gloss": "I worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahākālikāṁ",
-        "gloss": "great dark Goddess; Mahākālikā",
+        "gloss": "great dark goddess; Mahākālī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yām",
-        "gloss": "whom; feminine accusative",
+        "gloss": "whom",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "astaut",
-        "gloss": "praised; imperfect",
+        "gloss": "praised",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svapite",
-        "gloss": "while sleeping; locative absolute",
+        "gloss": "while he slept",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harau",
-        "gloss": "remover of distress; Viṣṇu; locative",
+        "gloss": "remover of evil and suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -465,25 +465,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "jo",
-        "gloss": "born from; jaḥ, with lotus the creator Brahmā",
+        "gloss": "born; with lotus, Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hantuṁ",
-        "gloss": "for the slaying of",
+        "gloss": "to slay",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madhuṁ",
-        "gloss": "one of the paired demons",
+        "gloss": "a demon born while Viṣṇu slept; Madhu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaiṭabham",
-        "gloss": "Kaiṭabha, the other of the paired demons",
+        "gloss": "Madhu’s demon companion; Kaiṭabha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -599,71 +599,71 @@ window.SONG_LINES = {
       }
     ],
     "roman": "akṣasrakparaśuṁ gadeṣukuliśaṁ padmaṁ dhanuṣkuṇḍikāṁ daṇḍaṁ śaktimasiṁ ca carma jalajaṁ ghaṇṭāṁ surābhājanam |",
-    "english": "{0:Rosary,}{1: axe,}{2: mace,}{3: arrows}{4: and thunderbolt;}{5: lotus,}{6: bow}{7: and water pot;}{8: staff,}{9: spear,}{10: sword}{11: and}{12: hide shield;}{13: conch,}{14: bell}{16: and a vessel}{15: of wine;}",
+    "english": "{0:Rosary, }{1:axe, }{2:mace, }{3:arrows, }{4:thunderbolt, }{5:lotus, }{6:bow }{7:and water pot, }{8:staff, }{9:spear, }{10:sword }{11:and }{12:shield, }{13:conch, }{14:bell }{15:and wine }{16:cup,}",
     "words": [
       {
         "roman": "akṣasrak",
-        "gloss": "rosary, garland of beads; akṣa + sraj",
+        "gloss": "rosary; string of beads",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paraśuṁ",
-        "gloss": "axe; accusative",
+        "gloss": "axe",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gad",
-        "gloss": "mace; gadā, vowel joined to iṣu",
+        "gloss": "mace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eṣu",
-        "gloss": "arrows; iṣu",
+        "gloss": "arrows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuliśaṁ",
-        "gloss": "thunderbolt; accusative",
+        "gloss": "thunderbolt",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padmaṁ",
-        "gloss": "a lotus",
+        "gloss": "lotus",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhanuṣ",
-        "gloss": "bow; dhanus before k",
+        "gloss": "bow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuṇḍikāṁ",
-        "gloss": "water pot; accusative",
+        "gloss": "water pot",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "daṇḍaṁ",
-        "gloss": "a staff",
+        "gloss": "staff",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaktim",
-        "gloss": "spear; accusative",
+        "gloss": "spear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "asiṁ",
-        "gloss": "sword; accusative",
+        "gloss": "sword",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -675,19 +675,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "carma",
-        "gloss": "a hide shield",
+        "gloss": "hide shield",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jalajaṁ",
-        "gloss": "water-born; here a conch",
+        "gloss": "water-born; conch",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghaṇṭāṁ",
-        "gloss": "a bell",
+        "gloss": "bell",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -699,7 +699,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhājanam",
-        "gloss": "vessel; accusative",
+        "gloss": "cup; vessel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -803,11 +803,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śūlaṁ pāśasudarśane ca dadhatīṁ hastaiḥ prasannānanāṁ seve sairibhamardinīmiha mahālakṣmīṁ sarojasthitām ||",
-    "english": "{3:And}{0: trident,}{1: noose}{2: and Sudarśana discus.}{8: I worship}{12: Mahālakṣmī}{11: here,}{4: who bears these}{5: in her hands,}{7: with a}{6: serene}{7: face,}{10: crusher}{9: of the buffalo demon,}{14: upon}{13: a lotus.}",
+    "english": "{0:trident, }{1:noose }{3:and }{2:the discus Sudarśana }{4:she holds }{5:in her hands, }{6:serene }{7:of face: }{8:I worship }{11:here }{10:the crusher }{9:of the buffalo demon, }{12:Mahālakṣmī }{14:upon }{13:her lotus.}",
     "words": [
       {
         "roman": "śūlaṁ",
-        "gloss": "a trident",
+        "gloss": "trident",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -819,7 +819,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sudarśane",
-        "gloss": "beautiful vision; Viṣṇu’s discus, Sudarśana; dual accusative",
+        "gloss": "fair to see; Sudarśana, Viṣṇu’s discus",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -831,7 +831,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dadhatīṁ",
-        "gloss": "bearing; holding",
+        "gloss": "holding",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -843,31 +843,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "prasann",
-        "gloss": "serene; prasanna, vowel joined to ānana",
+        "gloss": "serene; gracious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānanāṁ",
-        "gloss": "-faced; accusative feminine",
+        "gloss": "faced",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "seve",
-        "gloss": "I worship; I serve",
+        "gloss": "I worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sairibha",
-        "gloss": "buffalo, here Mahiṣāsura",
+        "gloss": "buffalo; the demon Mahiṣa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mardinīm",
-        "gloss": "crusher; accusative feminine",
+        "gloss": "she who crushes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -879,19 +879,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahālakṣmīṁ",
-        "gloss": "great prosperity; Mahālakṣmī",
+        "gloss": "great goddess of fortune; Mahālakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saroja",
-        "gloss": "lotus, “lake-born”",
+        "gloss": "lotus",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sthitām",
-        "gloss": "situated upon; accusative feminine",
+        "gloss": "resting upon",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1013,7 +1013,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghaṇṭāśūlahalāni śaṅkhamusale cakraṁ dhanuḥ sāyakaṁ hastābjairdadhatīṁ ghanāntavilasacchītāṁśutulyaprabhām |",
-    "english": "{10:She bears}{0: bell,}{1: trident}{2: and plough,}{3: conch}{4: and pestle,}{5: discus,}{6: bow}{7: and arrow}{9: in her lotus}-{8:hands;}{17: her radiance is}{16: like}{14: the cool}-{15:rayed moon}{13: shining}{12: after}{11: the rains.}",
+    "english": "{0:Bell, }{1:trident, }{2:plough, }{3:conch, }{4:pestle, }{5:discus, }{6:bow }{7:and arrow }{10:she holds }{9:in the lotuses }{8:of her hands, }{17:her radiance }{16:like }{14:the cool-}{15:rayed moon }{13:shining }{12:at the end }{11:of the rains;}",
     "words": [
       {
         "roman": "ghaṇṭā",
@@ -1029,7 +1029,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "halāni",
-        "gloss": "plough; plural closing the list",
+        "gloss": "plough",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1041,85 +1041,85 @@ window.SONG_LINES = {
       },
       {
         "roman": "musale",
-        "gloss": "pestle; dual accusative",
+        "gloss": "pestle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cakraṁ",
-        "gloss": "a discus",
+        "gloss": "discus",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhanuḥ",
-        "gloss": "a bow",
+        "gloss": "bow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāyakaṁ",
-        "gloss": "an arrow",
+        "gloss": "arrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hast",
-        "gloss": "hand; hasta, vowel joined to abja",
+        "gloss": "hand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ābjair",
-        "gloss": "with lotuses; abjaiḥ, “lotus-hands”, instrumental",
+        "gloss": "with lotuses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dadhatīṁ",
-        "gloss": "bearing; accusative feminine",
+        "gloss": "holding",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghan",
-        "gloss": "rain-cloud, the rains; ghana",
+        "gloss": "rain clouds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānta",
-        "gloss": "end, after; anta",
+        "gloss": "end",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vilasac",
-        "gloss": "shining; vilasat before ś",
+        "gloss": "shining",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chīt",
-        "gloss": "cool; śīta",
+        "gloss": "cool",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āṁśu",
-        "gloss": "ray; aṁśu, with cool the moon",
+        "gloss": "ray; with cool, the moon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulya",
-        "gloss": "like, equal to",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhām",
-        "gloss": "radiance; having such radiance, accusative feminine",
+        "gloss": "with the radiance of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1229,11 +1229,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaurīdehasamudbhavāṁ trijagatāmādhārabhūtāṁ mahāpūrvāmatra sarasvatīmanubhaje śumbhādidaityārdinīm ||",
-    "english": "{9:Here}{11: I worship}{7,8,10: Mahāsarasvatī}, {2:arisen}{1: from}{0: Gaurī’s}{1: body,}{5,6: foundation}{4: of the}{3: three}{4: worlds,}{15: destroyer}{12: of Śumbha}{13: and the other}{14: Daityas.}",
+    "english": "{2:born }{1:from the body }{0:of Gaurī, }{5,6:the ground }{3:of the three }{4:worlds, }{15:destroyer }{12:of Śumbha }{13:and the other }{14:Daityas: }{9:here }{11:I worship }{7,8,10:Mahāsarasvatī.}",
     "words": [
       {
         "roman": "gaurī",
-        "gloss": "fair one; Pārvatī",
+        "gloss": "the fair one; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1245,7 +1245,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "samudbhavāṁ",
-        "gloss": "arisen from; accusative feminine",
+        "gloss": "born from",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1257,31 +1257,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagatām",
-        "gloss": "of the worlds; genitive plural",
+        "gloss": "of the worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādhāra",
-        "gloss": "foundation",
+        "gloss": "ground; support",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūtāṁ",
-        "gloss": "being; accusative feminine",
+        "gloss": "being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahā",
-        "gloss": "“Great”, the prefix Mahā",
+        "gloss": "great; the first part of her name, Mahā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūrvām",
-        "gloss": "having as its first part; accusative feminine",
+        "gloss": "having as its first part",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1293,37 +1293,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarasvatīm",
-        "gloss": "Sarasvatī, Goddess of knowledge; accusative",
+        "gloss": "goddess of knowledge and speech; Sarasvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anubhaje",
-        "gloss": "I worship reverently",
+        "gloss": "I worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śumbh",
-        "gloss": "Śumbha, the demon; vowel joined to ādi",
+        "gloss": "the demon Śumbha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādi",
-        "gloss": "and the others; beginning with",
+        "gloss": "and the rest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "daity",
-        "gloss": "Daityas, descendants of Diti; daitya, vowel joined to ardinī",
+        "gloss": "Daityas, sons of Diti; demons",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ārdinīm",
-        "gloss": "destroyer; ardinīm, accusative feminine",
+        "gloss": "she who destroys",
         "concept_key": "",
         "preserve_in_english": false
       }

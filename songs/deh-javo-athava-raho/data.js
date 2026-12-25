@@ -84,7 +84,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "deh jāo athavā rāho",
-    "english": "{1:Let} {0:the body} {1:go} {2:or} {3:remain};",
+    "english": "{1:Let }{0:the body }{1:go }{2:or }{3:let it stay.}",
     "words": [
       {
         "roman": "deh",
@@ -92,7 +92,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāo",
-        "gloss": "let it go; let it perish"
+        "gloss": "let it go"
       },
       {
         "roman": "athavā",
@@ -100,7 +100,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāho",
-        "gloss": "let it remain"
+        "gloss": "let it stay"
       }
     ],
     "nameTable": false,
@@ -130,19 +130,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāṇḍuraṅgī dṛḍh bhāvo",
-    "english": "{2:devotion} {0:to Pāṇḍuraṅga} is {1:firm}.",
+    "english": "{2:My devotion }{0:to Pāṇḍuraṅga }{1:stands firm.}",
     "words": [
       {
         "roman": "pāṇḍuraṅgī",
-        "gloss": "in the pale-white-hued one; Viṭṭhala"
+        "gloss": "in Viṭṭhala of Paṇḍharpur; Pāṇḍuraṅga"
       },
       {
         "roman": "dṛḍh",
-        "gloss": "firm; steadfast"
+        "gloss": "firm"
       },
       {
         "roman": "bhāvo",
-        "gloss": "devotion; inward feeling"
+        "gloss": "devotion"
       }
     ],
     "nameTable": false,
@@ -178,11 +178,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caraṇ na soḍīṃ sarvathā",
-    "english": "{1,3:Under no circumstances} {2:will I let go} of {0:your feet};",
+    "english": "{2:I will }{1,3:never, never }{2:let go of }{0:your feet;}",
     "words": [
       {
         "roman": "caraṇ",
-        "gloss": "feet, those of the deity"
+        "gloss": "feet"
       },
       {
         "roman": "na",
@@ -190,11 +190,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "soḍīṃ",
-        "gloss": "I let go; abandon"
+        "gloss": "I let go"
       },
       {
         "roman": "sarvathā",
-        "gloss": "in any way; under any circumstances"
+        "gloss": "ever, in any way"
       }
     ],
     "nameTable": false,
@@ -224,11 +224,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āṇ tujhī paṇḍharīnāthā",
-    "english": "{0:I swear} {1:by you}, {2:O lord of Paṇḍharī}.",
+    "english": "{0:I swear it }{1:by you, }{2:lord of Paṇḍharī.}",
     "words": [
       {
         "roman": "āṇ",
-        "gloss": "oath; solemn appeal in your name"
+        "gloss": "oath"
       },
       {
         "roman": "tujhī",
@@ -272,11 +272,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vadanīṃ tujheṃ maṅgal nām",
-    "english": "{1:Your} {2:auspicious} {3:name} {0:in my mouth},",
+    "english": "{1:Your }{2:blessed }{3:name }{0:on my lips,}",
     "words": [
       {
         "roman": "vadanīṃ",
-        "gloss": "in the mouth; on the lips"
+        "gloss": "in the mouth"
       },
       {
         "roman": "tujheṃ",
@@ -284,11 +284,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "maṅgal",
-        "gloss": "auspicious"
+        "gloss": "auspicious, blessed"
       },
       {
         "roman": "nām",
-        "gloss": "the divine name"
+        "gloss": "name"
       }
     ],
     "nameTable": false,
@@ -312,15 +312,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maṅgal nām",
-    "english": "{0:the auspicious} {1:name},",
+    "english": "{0:your blessed }{1:name,}",
     "words": [
       {
         "roman": "maṅgal",
-        "gloss": "auspicious"
+        "gloss": "auspicious, blessed"
       },
       {
         "roman": "nām",
-        "gloss": "the divine name"
+        "gloss": "name"
       }
     ],
     "nameTable": false,
@@ -350,7 +350,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hṛdayīṃ akhaṇḍit prem",
-    "english": "{1:unbroken} {2:love} {0:in my heart}.",
+    "english": "{1:unbroken }{2:love }{0:in my heart.}",
     "words": [
       {
         "roman": "hṛdayīṃ",
@@ -358,7 +358,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "akhaṇḍit",
-        "gloss": "unbroken; uninterrupted"
+        "gloss": "unbroken"
       },
       {
         "roman": "prem",
@@ -392,11 +392,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmā mhaṇe keśavarājā",
-    "english": "{0:Nāmā} {1:says}: {2:O king Keśava},",
+    "english": "{0:Nāmā }{1:says: }{2:King Keśava,}",
     "words": [
       {
         "roman": "nāmā",
-        "gloss": "the poet Nāmdev signing the poem"
+        "gloss": "the poet Nāmdev, signing his song"
       },
       {
         "roman": "mhaṇe",
@@ -404,7 +404,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "keśavarājā",
-        "gloss": "O fine-haired King; Viṣṇu/Kṛṣṇa"
+        "gloss": "O king with beautiful hair; Kṛṣṇa, whom the poet calls; Keśava"
       }
     ],
     "nameTable": false,
@@ -446,23 +446,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kelā paṇ hā cālavī mājhā",
-    "english": "{3:Help me keep} {2:this} {1:pledge} {4:of mine}, {0:which I have made}.",
+    "english": "{0:I have made }{2:this }{1:vow }{4:of mine; }{3:help me keep it.}",
     "words": [
       {
         "roman": "kelā",
-        "gloss": "made; undertaken"
+        "gloss": "made"
       },
       {
         "roman": "paṇ",
-        "gloss": "pledge; solemn undertaking"
+        "gloss": "vow"
       },
       {
         "roman": "hā",
-        "gloss": "this; demonstrative qualifying the pledge"
+        "gloss": "this"
       },
       {
         "roman": "cālavī",
-        "gloss": "sustain; keep going, imperative"
+        "gloss": "keep it going"
       },
       {
         "roman": "mājhā",

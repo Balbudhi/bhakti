@@ -70,11 +70,11 @@ window.SONG_LINES = {
   "l002": {
     "source": "के मेरी बिनती यही है माँ",
     "roman": "ke merī bintī yahī hai mā̃",
-    "english": "{0,1:My} {2:plea} {4:is} {3:just this}, {5:Mother}.",
+    "english": "{0,1:My }{2:plea }{4:is }{3:only this, }{5:Mother.}",
     "words": [
       {
         "roman": "ke",
-        "gloss": "connective pickup introducing the plea or desired statement"
+        "gloss": "that; leads into the plea"
       },
       {
         "roman": "merī",
@@ -82,11 +82,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bintī",
-        "gloss": "plea; humble request"
+        "gloss": "plea"
       },
       {
         "roman": "yahī",
-        "gloss": "precisely this; this alone"
+        "gloss": "only this"
       },
       {
         "roman": "hai",
@@ -94,7 +94,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; address to the goddess"
+        "gloss": "Mother; the Goddess"
       }
     ],
     "sourceWords": [
@@ -140,11 +140,11 @@ window.SONG_LINES = {
   "l003": {
     "source": "के मेरी बिनती यही है माँ के दिल में तेरी याद बसे",
     "roman": "ke merī bintī yahī hai mā̃ ke dil mẽ terī yād base",
-    "english": "{0,1:My} {2:plea} {4:is} {3:just this}, {5:Mother}: {6:that} {9:your} {10:remembrance} {11:may dwell} {8:in} the {7:heart}.",
+    "english": "{0,1:My }{2:plea }{4:is }{3:only this, }{5:Mother: }{6:that }{9,10:the thought of you }{11:may live }{8:in }{7:my heart.}",
     "words": [
       {
         "roman": "ke",
-        "gloss": "connective pickup introducing the plea or desired statement"
+        "gloss": "that"
       },
       {
         "roman": "merī",
@@ -152,11 +152,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bintī",
-        "gloss": "plea; humble request"
+        "gloss": "plea"
       },
       {
         "roman": "yahī",
-        "gloss": "precisely this; this alone"
+        "gloss": "only this"
       },
       {
         "roman": "hai",
@@ -164,11 +164,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; address to the goddess"
+        "gloss": "Mother"
       },
       {
         "roman": "ke",
-        "gloss": "that; vernacular clause-linking form of ki"
+        "gloss": "that"
       },
       {
         "roman": "dil",
@@ -180,7 +180,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "terī",
-        "gloss": "your; of you"
+        "gloss": "your"
       },
       {
         "roman": "yād",
@@ -188,7 +188,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "base",
-        "gloss": "may dwell; may abide"
+        "gloss": "may live"
       }
     ],
     "sourceWords": [
@@ -270,7 +270,7 @@ window.SONG_LINES = {
   "l004": {
     "source": "मेरी बिनती यही है माँ के दिल में तेरी याद बसे",
     "roman": "merī bintī yahī hai mā̃ ke dil mẽ terī yād base",
-    "english": "{0:My} {1:plea} {3:is} {2:just this}, {4:Mother}: {5:that} {8:your} {9:remembrance} {10:may dwell} {7:in} the {6:heart}.",
+    "english": "{0:My }{1:plea }{3:is }{2:only this, }{4:Mother: }{5:that }{8,9:the thought of you }{10:may live }{7:in }{6:my heart.}",
     "words": [
       {
         "roman": "merī",
@@ -278,11 +278,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bintī",
-        "gloss": "plea; humble request"
+        "gloss": "plea"
       },
       {
         "roman": "yahī",
-        "gloss": "precisely this; this alone"
+        "gloss": "only this"
       },
       {
         "roman": "hai",
@@ -290,11 +290,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; address to the goddess"
+        "gloss": "Mother"
       },
       {
         "roman": "ke",
-        "gloss": "that; vernacular clause-linking form of ki"
+        "gloss": "that"
       },
       {
         "roman": "dil",
@@ -306,7 +306,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "terī",
-        "gloss": "your; of you"
+        "gloss": "your"
       },
       {
         "roman": "yād",
@@ -314,7 +314,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "base",
-        "gloss": "may dwell; may abide"
+        "gloss": "may live"
       }
     ],
     "sourceWords": [
@@ -390,11 +390,11 @@ window.SONG_LINES = {
   "l005": {
     "source": "हो मेरी बिनती यही है माँ के दिल में तेरी याद बसे",
     "roman": "ho merī bintī yahī hai mā̃ ke dil mẽ terī yād base",
-    "english": "{0:O}, {1:my} {2:plea} {4:is} {3:just this}, {5:Mother}: {6:that} {9:your} {10:remembrance} {11:may dwell} {8:in} the {7:heart}.",
+    "english": "{0:Oh, }{1:my }{2:plea }{4:is }{3:only this, }{5:Mother: }{6:that }{9,10:the thought of you }{11:may live }{8:in }{7:my heart.}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "O; sung exclamation"
+        "gloss": "oh"
       },
       {
         "roman": "merī",
@@ -402,11 +402,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bintī",
-        "gloss": "plea; humble request"
+        "gloss": "plea"
       },
       {
         "roman": "yahī",
-        "gloss": "precisely this; this alone"
+        "gloss": "only this"
       },
       {
         "roman": "hai",
@@ -414,11 +414,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; address to the goddess"
+        "gloss": "Mother"
       },
       {
         "roman": "ke",
-        "gloss": "that; vernacular clause-linking form of ki"
+        "gloss": "that"
       },
       {
         "roman": "dil",
@@ -430,7 +430,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "terī",
-        "gloss": "your; of you"
+        "gloss": "your"
       },
       {
         "roman": "yād",
@@ -438,7 +438,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "base",
-        "gloss": "may dwell; may abide"
+        "gloss": "may live"
       }
     ],
     "sourceWords": [
@@ -520,11 +520,11 @@ window.SONG_LINES = {
   "l006": {
     "source": "के पल पल तेरा नाम जपूँ के दिल में और कोई ना बसे",
     "roman": "ke pal pal terā nām japū̃ ke dil mẽ aur koī nā base",
-    "english": "{0,5:May I repeat} {3:your} {4:name} {1:moment} by {2:moment}, {6:that} {9,10,11:no one else} {12:may dwell} {8:in} the {7:heart}.",
+    "english": "{0,5:May I repeat }{3:your }{4:name }{1:moment }{2:by moment, }{6:and }{9,10,11:no one else }{12:live }{8:in }{7:my heart.}",
     "words": [
       {
         "roman": "ke",
-        "gloss": "connective pickup introducing the plea or desired statement"
+        "gloss": "that; leads into the plea"
       },
       {
         "roman": "pal",
@@ -536,19 +536,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "terā",
-        "gloss": "your; of you"
+        "gloss": "your"
       },
       {
         "roman": "nām",
-        "gloss": "the name"
+        "gloss": "name"
       },
       {
         "roman": "japū̃",
-        "gloss": "may I repeat in prayer"
+        "gloss": "may I repeat"
       },
       {
         "roman": "ke",
-        "gloss": "that; vernacular clause-linking form of ki"
+        "gloss": "that"
       },
       {
         "roman": "dil",
@@ -560,7 +560,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aur",
-        "gloss": "other; else"
+        "gloss": "else"
       },
       {
         "roman": "koī",
@@ -572,7 +572,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "base",
-        "gloss": "may dwell; may abide"
+        "gloss": "may live"
       }
     ],
     "sourceWords": [
@@ -660,11 +660,11 @@ window.SONG_LINES = {
   "l007": {
     "source": "हो पल पल तेरा नाम जपूँ के दिल में और कोई ना बसे",
     "roman": "ho pal pal terā nām japū̃ ke dil mẽ aur koī nā base",
-    "english": "{0:O}, {5:may I repeat} {3:your} {4:name} {1:moment} by {2:moment}, {6:that} {9,10,11:no one else} {12:may dwell} {8:in} the {7:heart}.",
+    "english": "{0:Oh, }{5:may I repeat }{3:your }{4:name }{1:moment }{2:by moment, }{6:and }{9,10,11:no one else }{12:live }{8:in }{7:my heart.}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "O; sung exclamation"
+        "gloss": "oh"
       },
       {
         "roman": "pal",
@@ -676,19 +676,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "terā",
-        "gloss": "your; of you"
+        "gloss": "your"
       },
       {
         "roman": "nām",
-        "gloss": "the name"
+        "gloss": "name"
       },
       {
         "roman": "japū̃",
-        "gloss": "may I repeat in prayer"
+        "gloss": "may I repeat"
       },
       {
         "roman": "ke",
-        "gloss": "that; vernacular clause-linking form of ki"
+        "gloss": "that"
       },
       {
         "roman": "dil",
@@ -700,7 +700,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aur",
-        "gloss": "other; else"
+        "gloss": "else"
       },
       {
         "roman": "koī",
@@ -712,7 +712,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "base",
-        "gloss": "may dwell; may abide"
+        "gloss": "may live"
       }
     ],
     "sourceWords": [
@@ -800,7 +800,7 @@ window.SONG_LINES = {
   "l008": {
     "source": "पल पल तेरा नाम जपूँ के दिल में और कोई ना बसे",
     "roman": "pal pal terā nām japū̃ ke dil mẽ aur koī nā base",
-    "english": "{4:May I repeat} {2:your} {3:name} {0:moment} by {1:moment}, {5:that} {8,9,10:no one else} {11:may dwell} {7:in} the {6:heart}.",
+    "english": "{4:May I repeat }{2:your }{3:name }{0:moment }{1:by moment, }{5:and }{8,9,10:no one else }{11:live }{7:in }{6:my heart.}",
     "words": [
       {
         "roman": "pal",
@@ -812,19 +812,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "terā",
-        "gloss": "your; of you"
+        "gloss": "your"
       },
       {
         "roman": "nām",
-        "gloss": "the name"
+        "gloss": "name"
       },
       {
         "roman": "japū̃",
-        "gloss": "may I repeat in prayer"
+        "gloss": "may I repeat"
       },
       {
         "roman": "ke",
-        "gloss": "that; vernacular clause-linking form of ki"
+        "gloss": "that"
       },
       {
         "roman": "dil",
@@ -836,7 +836,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aur",
-        "gloss": "other; else"
+        "gloss": "else"
       },
       {
         "roman": "koī",
@@ -848,7 +848,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "base",
-        "gloss": "may dwell; may abide"
+        "gloss": "may live"
       }
     ],
     "sourceWords": [
@@ -930,11 +930,11 @@ window.SONG_LINES = {
   "l009": {
     "source": "के मेरी बिनती",
     "roman": "ke merī bintī",
-    "english": "{0,1:My} {2:plea}",
+    "english": "{0,1:My }{2:plea…}",
     "words": [
       {
         "roman": "ke",
-        "gloss": "connective pickup introducing the plea or desired statement"
+        "gloss": "that; leads into the plea"
       },
       {
         "roman": "merī",
@@ -942,7 +942,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bintī",
-        "gloss": "plea; humble request"
+        "gloss": "plea"
       }
     ],
     "sourceWords": [
@@ -970,15 +970,15 @@ window.SONG_LINES = {
   "l010": {
     "source": "जय हो",
     "roman": "jay ho",
-    "english": "{0,1:May there be victory}!",
+    "english": "{0,1:Victory to you!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "victory"
       },
       {
         "roman": "ho",
-        "gloss": "may there be; optative"
+        "gloss": "may there be"
       }
     ],
     "sourceWords": [
@@ -1000,31 +1000,31 @@ window.SONG_LINES = {
   "l011": {
     "source": "हो तेरी यादों के सहारे मैया",
     "roman": "ho terī yādõ ke sahāre maiyā",
-    "english": "{0:O}, {3,4:relying on} {2:memories} {1:of you}, {5:Mother},",
+    "english": "{0:Oh, }{3,4:leaning on }{2:memories }{1:of you, }{5:Mother,}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "O; sung exclamation"
+        "gloss": "oh"
       },
       {
         "roman": "terī",
-        "gloss": "your; of you"
+        "gloss": "your"
       },
       {
         "roman": "yādõ",
-        "gloss": "memories; recollections"
+        "gloss": "memories"
       },
       {
         "roman": "ke",
-        "gloss": "of; links memories with their support"
+        "gloss": "of"
       },
       {
         "roman": "sahāre",
-        "gloss": "support; relying on"
+        "gloss": "with the support"
       },
       {
         "roman": "maiyā",
-        "gloss": "Mother; affectionate address"
+        "gloss": "dear Mother"
       }
     ],
     "sourceWords": [
@@ -1070,7 +1070,7 @@ window.SONG_LINES = {
   "l012": {
     "source": "ये जीवन गुज़ारूँ मैं",
     "roman": "ye jīvan guzārū̃ maĩ",
-    "english": "{2,3:May I spend} {0:this} {1:life}.",
+    "english": "{2,3:may I pass }{0:this }{1:life.}",
     "words": [
       {
         "roman": "ye",
@@ -1082,7 +1082,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guzārū̃",
-        "gloss": "may I spend; may I pass"
+        "gloss": "may I pass"
       },
       {
         "roman": "maĩ",
@@ -1120,15 +1120,15 @@ window.SONG_LINES = {
   "l013": {
     "source": "कैसी भी हूँ कहीं भी हूँ माँ",
     "roman": "kaisī bhī hū̃ kahī̃ bhī hū̃ mā̃",
-    "english": "{0,1:However} {2:I may be}, {3,4:wherever} {5:I may be}, {6:Mother},",
+    "english": "{0,1,2:Whatever I am, }{3,4,5:wherever I am, }{6:Mother,}",
     "words": [
       {
         "roman": "kaisī",
-        "gloss": "however I may be; feminine form"
+        "gloss": "of what kind"
       },
       {
         "roman": "bhī",
-        "gloss": "even; with interrogative forms, no matter which"
+        "gloss": "ever"
       },
       {
         "roman": "hū̃",
@@ -1136,11 +1136,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kahī̃",
-        "gloss": "wherever"
+        "gloss": "anywhere"
       },
       {
         "roman": "bhī",
-        "gloss": "even; with interrogative forms, no matter which"
+        "gloss": "ever"
       },
       {
         "roman": "hū̃",
@@ -1148,7 +1148,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃",
-        "gloss": "Mother; address to the goddess"
+        "gloss": "Mother; the Goddess"
       }
     ],
     "sourceWords": [
@@ -1200,19 +1200,19 @@ window.SONG_LINES = {
   "l014": {
     "source": "तुमको ही पुकारूँ मैं",
     "roman": "tumko hī pukārū̃ maĩ",
-    "english": "{2,3:may I call out to} {0:you} {1:alone}.",
+    "english": "{2,3:may I call }{1:only }{0:to you.}",
     "words": [
       {
         "roman": "tumko",
-        "gloss": "to you; you as the one addressed"
+        "gloss": "to you"
       },
       {
         "roman": "hī",
-        "gloss": "only; emphatic restriction"
+        "gloss": "only"
       },
       {
         "roman": "pukārū̃",
-        "gloss": "may I call out to"
+        "gloss": "may I call"
       },
       {
         "roman": "maĩ",
@@ -1250,15 +1250,15 @@ window.SONG_LINES = {
   "l015": {
     "source": "तेरा एहसास मेरे जीवन का आधार हो",
     "roman": "terā ehsās mere jīvan kā ādhār ho",
-    "english": "{6:May} the {1:sense} {0:of your presence} be the {5:foundation} {4:of} {2:my} {3:life}.",
+    "english": "{6:May }{1:the sense }{0:of you }{6:be }{5:what }{2:my }{3:life }{4,5:rests on,}",
     "words": [
       {
         "roman": "terā",
-        "gloss": "your; of you"
+        "gloss": "your"
       },
       {
         "roman": "ehsās",
-        "gloss": "felt awareness; sense"
+        "gloss": "felt presence"
       },
       {
         "roman": "mere",
@@ -1274,11 +1274,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādhār",
-        "gloss": "foundation; support"
+        "gloss": "support"
       },
       {
         "roman": "ho",
-        "gloss": "may be; optative"
+        "gloss": "may be"
       }
     ],
     "sourceWords": [
@@ -1330,7 +1330,7 @@ window.SONG_LINES = {
   "l016": {
     "source": "और दिल में बसा इक तेरा प्यार हो",
     "roman": "aur dil mẽ basā ik terā pyār ho",
-    "english": "{0:And} {7:may} {4:only} {5:your} {6:love} {3:dwell} {1,2:in my heart}.",
+    "english": "{0:and }{7:may }{4,5:your }{6:love }{4:alone }{3:live }{1,2:in my heart.}",
     "words": [
       {
         "roman": "aur",
@@ -1346,15 +1346,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "basā",
-        "gloss": "dwelling; settled"
+        "gloss": "settled"
       },
       {
         "roman": "ik",
-        "gloss": "one alone; sole"
+        "gloss": "one alone"
       },
       {
         "roman": "terā",
-        "gloss": "your; of you"
+        "gloss": "your"
       },
       {
         "roman": "pyār",
@@ -1362,7 +1362,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho",
-        "gloss": "may be; optative"
+        "gloss": "may be"
       }
     ],
     "sourceWords": [
@@ -1420,15 +1420,15 @@ window.SONG_LINES = {
   "l018": {
     "source": "माँ तेरे प्यार की बिरहा में",
     "roman": "mā̃ tere pyār kī birhā mẽ",
-    "english": "{0:Mother}, {5:in} the {4:longing of separation} {1,2,3:from your love},",
+    "english": "{0:Mother, }{5:in }{4:the ache of being parted }{1,2,3:from your love,}",
     "words": [
       {
         "roman": "mā̃",
-        "gloss": "Mother; address to the goddess"
+        "gloss": "Mother; the Goddess"
       },
       {
         "roman": "tere",
-        "gloss": "your; of you"
+        "gloss": "your"
       },
       {
         "roman": "pyār",
@@ -1436,11 +1436,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of; genitive link"
+        "gloss": "of"
       },
       {
         "roman": "birhā",
-        "gloss": "ache of separation; longing for the absent beloved"
+        "gloss": "the ache of parting"
       },
       {
         "roman": "mẽ",
@@ -1490,19 +1490,19 @@ window.SONG_LINES = {
   "l019": {
     "source": "तड़पती ही रहूँ",
     "roman": "taṛaptī hī rahū̃",
-    "english": "{2:May I keep on} {0,1:aching}.",
+    "english": "{2:let me go on }{0,1:burning with longing;}",
     "words": [
       {
         "roman": "taṛaptī",
-        "gloss": "aching; yearning painfully, feminine"
+        "gloss": "writhing with longing"
       },
       {
         "roman": "hī",
-        "gloss": "indeed; emphasizes sustained aching"
+        "gloss": "only"
       },
       {
         "roman": "rahū̃",
-        "gloss": "may I remain; may I keep on"
+        "gloss": "may I remain"
       }
     ],
     "sourceWords": [
@@ -1530,15 +1530,15 @@ window.SONG_LINES = {
   "l020": {
     "source": "तेरी यादों में रातों को",
     "roman": "terī yādõ mẽ rātõ ko",
-    "english": "{2:In} {1:memories} {0:of you}, {3,4:at night},",
+    "english": "{2:in }{1:memories }{0:of you, }{3:night }{4:after night,}",
     "words": [
       {
         "roman": "terī",
-        "gloss": "your; of you"
+        "gloss": "your"
       },
       {
         "roman": "yādõ",
-        "gloss": "memories; recollections"
+        "gloss": "memories"
       },
       {
         "roman": "mẽ",
@@ -1550,7 +1550,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "at; temporal marker"
+        "gloss": "at"
       }
     ],
     "sourceWords": [
@@ -1590,19 +1590,19 @@ window.SONG_LINES = {
   "l021": {
     "source": "तड़पती ही रहूँ मैं",
     "roman": "taṛaptī hī rahū̃ maĩ",
-    "english": "{2,3:may I keep on} {0,1:aching}.",
+    "english": "{2,3:let me go on }{0,1:burning with longing.}",
     "words": [
       {
         "roman": "taṛaptī",
-        "gloss": "aching; yearning painfully, feminine"
+        "gloss": "writhing with longing"
       },
       {
         "roman": "hī",
-        "gloss": "indeed; emphasizes sustained aching"
+        "gloss": "only"
       },
       {
         "roman": "rahū̃",
-        "gloss": "may I remain; may I keep on"
+        "gloss": "may I remain"
       },
       {
         "roman": "maĩ",
@@ -1640,7 +1640,7 @@ window.SONG_LINES = {
   "l022": {
     "source": "हर आहट से तेरे आने की उम्मीद लगती है",
     "roman": "har āhaṭ se tere āne kī ummīd lagtī hai",
-    "english": "{0:Every} {1:footfall} {2,7,8:stirs} {6:hope} {5:of} {3:your} {4:coming}.",
+    "english": "{0:Every }{1:footfall }{2,7,8:wakes }{6:the hope }{5:of }{3:your }{4:coming.}",
     "words": [
       {
         "roman": "har",
@@ -1648,15 +1648,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "āhaṭ",
-        "gloss": "sound of movement; approaching footfall"
+        "gloss": "sound of a step"
       },
       {
         "roman": "se",
-        "gloss": "from; because of"
+        "gloss": "from"
       },
       {
         "roman": "tere",
-        "gloss": "your; of you"
+        "gloss": "your"
       },
       {
         "roman": "āne",
@@ -1664,15 +1664,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of; genitive link"
+        "gloss": "of"
       },
       {
         "roman": "ummīd",
-        "gloss": "hope; expectation"
+        "gloss": "hope"
       },
       {
         "roman": "lagtī",
-        "gloss": "arises; is felt"
+        "gloss": "arises"
       },
       {
         "roman": "hai",
@@ -1740,15 +1740,15 @@ window.SONG_LINES = {
   "l023": {
     "source": "हो काली रातों में इक रोशनी सी जगती है",
     "roman": "ho kālī rātõ mẽ ik rośnī sī jagtī hai",
-    "english": "{0:O}, {3:in} the {1:dark} {2:nights}, {4,5,6:something like a light} {7,8:awakens}.",
+    "english": "{0:Oh, }{3:in }{1:the black }{2:nights }{4,5,6:something like a light }{7,8:wakes.}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "O; sung exclamation"
+        "gloss": "oh"
       },
       {
         "roman": "kālī",
-        "gloss": "dark; black"
+        "gloss": "black"
       },
       {
         "roman": "rātõ",
@@ -1760,7 +1760,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ik",
-        "gloss": "one; a"
+        "gloss": "a"
       },
       {
         "roman": "rośnī",
@@ -1768,11 +1768,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "sī",
-        "gloss": "something like; resembling"
+        "gloss": "like"
       },
       {
         "roman": "jagtī",
-        "gloss": "awakens; comes alive"
+        "gloss": "wakes"
       },
       {
         "roman": "hai",
@@ -1840,11 +1840,11 @@ window.SONG_LINES = {
   "l024": {
     "source": "हो पल पल तेरा नाम जपूँ हो दिल में और कोई ना बसे",
     "roman": "ho pal pal terā nām japū̃ ho dil mẽ aur koī nā base",
-    "english": "{0:O}, {5:may I repeat} {3:your} {4:name} {1:moment} by {2:moment}; {6:O}, {9,10,11:no one else} {12:may dwell} {8:in} the {7:heart}.",
+    "english": "{0:Oh, }{5:may I repeat }{3:your }{4:name }{1:moment }{2:by moment, }{6:oh, }{9,10,11:and no one else }{12:live }{8:in }{7:my heart.}",
     "words": [
       {
         "roman": "ho",
-        "gloss": "O; sung exclamation"
+        "gloss": "oh"
       },
       {
         "roman": "pal",
@@ -1856,19 +1856,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "terā",
-        "gloss": "your; of you"
+        "gloss": "your"
       },
       {
         "roman": "nām",
-        "gloss": "the name"
+        "gloss": "name"
       },
       {
         "roman": "japū̃",
-        "gloss": "may I repeat in prayer"
+        "gloss": "may I repeat"
       },
       {
         "roman": "ho",
-        "gloss": "O; sung exclamation introducing the renewed plea"
+        "gloss": "oh"
       },
       {
         "roman": "dil",
@@ -1880,7 +1880,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aur",
-        "gloss": "other; else"
+        "gloss": "else"
       },
       {
         "roman": "koī",
@@ -1892,7 +1892,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "base",
-        "gloss": "may dwell; may abide"
+        "gloss": "may live"
       }
     ],
     "sourceWords": [
@@ -2985,10 +2985,10 @@ window.SONG_SEQUENCE = [
 window.SONG_TIMINGS = [
   {
     "start": 0.6,
-    "end": 43.0
+    "end": 43
   },
   {
-    "start": 43.0,
+    "start": 43,
     "end": 51.3
   },
   {
@@ -3041,10 +3041,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 105.3,
-    "end": 128.0
+    "end": 128
   },
   {
-    "start": 128.0,
+    "start": 128,
     "end": 139.4
   },
   {
@@ -3053,10 +3053,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 145.5,
-    "end": 152.0
+    "end": 152
   },
   {
-    "start": 152.0,
+    "start": 152,
     "end": 158.2
   },
   {

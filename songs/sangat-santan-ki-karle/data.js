@@ -43,7 +43,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "melodic vocal syllable / non-lexical invocation",
+        "gloss": "melodic vocal syllable",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -66,13 +66,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Saṅgat",
-        "gloss": "company / association",
+        "gloss": "company",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "santan",
-        "gloss": "of saints / of holy persons",
+        "gloss": "of saints",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -84,13 +84,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kar",
-        "gloss": "do / make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take / engage in",
+        "gloss": "do so",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -133,11 +133,11 @@ window.SONG_LINES = {
     "source": "जनम का सार्थक कछु कर ले",
     "sourceLanguage": "hi",
     "roman": "Janam kā sārthak kachu kar le",
-    "english": "{4,5:do }{3:something }to make {0,1:this birth }{2:meaningful.}",
+    "english": "{4,5:make }{3:something }{2:worthwhile }{1:of }{0:this birth.}",
     "words": [
       {
         "roman": "Janam",
-        "gloss": "birth / human life",
+        "gloss": "birth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -149,25 +149,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sārthak",
-        "gloss": "fulfillment / meaningful purpose / fruitful state",
+        "gloss": "worthwhile; meaningful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kachu",
-        "gloss": "some / a little",
+        "gloss": "some",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "do / make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take / accomplish",
+        "gloss": "do so",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -216,11 +216,11 @@ window.SONG_LINES = {
     "source": "उत्तम नर देह पाया",
     "sourceLanguage": "hi",
     "roman": "Uttam nar deh pāyā",
-    "english": "{3:You have received }{0:a noble }{1:human }{2:body;}",
+    "english": "{3:You were given }{0:this precious }{1:human }{2:body;}",
     "words": [
       {
         "roman": "Uttam",
-        "gloss": "highest / supreme / noble",
+        "gloss": "the highest; the best",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -232,13 +232,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "deh",
-        "gloss": "body / form",
+        "gloss": "body",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāyā",
-        "gloss": "obtained / received",
+        "gloss": "obtained",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -279,37 +279,37 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Prāṇī",
-        "gloss": "O mortal; living being (the human listener addressed here)",
+        "gloss": "mortal; living being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "iskā",
-        "gloss": "of this / its",
+        "gloss": "of this",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hit",
-        "gloss": "benefit / spiritual welfare / good",
+        "gloss": "benefit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kachu",
-        "gloss": "some / a little",
+        "gloss": "some",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "do / make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take / secure",
+        "gloss": "do so",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -358,11 +358,11 @@ window.SONG_LINES = {
     "source": "सद्गुरु चरण लाग बावा",
     "sourceLanguage": "hi",
     "roman": "Sadguru caraṇ lāg bāvā",
-    "english": "{2:Cling to }{1:the feet }{0:of the true Guru, }{3:O seeker,}",
+    "english": "{2:Hold on to }{0:the true Guru’s }{1:feet, }{3:Bābā,}",
     "words": [
       {
         "roman": "Sadguru",
-        "gloss": "true Guru / noble spiritual master",
+        "gloss": "the true Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -374,13 +374,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāg",
-        "gloss": "cling to / attach / fall at",
+        "gloss": "cling to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāvā",
-        "gloss": "O seeker / O mendicant / O brother",
+        "gloss": "Bābā; a kindly address to the listener",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -417,7 +417,7 @@ window.SONG_LINES = {
     "source": "जनम मरण दूर कर ले",
     "sourceLanguage": "hi",
     "roman": "Janam maraṇ dūr kar le",
-    "english": "{3,4:cast }{0:birth }{1:and death }{2:far away.}",
+    "english": "{3,4:and put }{0:birth }{1:and death }{2:far behind you.}",
     "words": [
       {
         "roman": "Janam",
@@ -433,19 +433,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "dūr",
-        "gloss": "far / away / removed",
+        "gloss": "far",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "do / make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take / accomplish",
+        "gloss": "do so",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -488,11 +488,11 @@ window.SONG_LINES = {
     "source": "कहाँ से आया कहाँ जावेगा",
     "sourceLanguage": "hi",
     "roman": "Kahā̃ se āyā kahā̃ jāvegā",
-    "english": "{0:Where }{1,2:did you come from, }{3:and where }{4:will you go?}",
+    "english": "{0,1:Where }{2:did you come from, }{3:where }{4:will you go?}",
     "words": [
       {
         "roman": "Kahā̃",
-        "gloss": "where / whence",
+        "gloss": "where",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -504,19 +504,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "āyā",
-        "gloss": "came / arrived",
+        "gloss": "came",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahā̃",
-        "gloss": "where / whither",
+        "gloss": "where",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāvegā",
-        "gloss": "will go / will depart",
+        "gloss": "will go",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -559,7 +559,7 @@ window.SONG_LINES = {
     "source": "ये कछु मालूम करना",
     "sourceLanguage": "hi",
     "roman": "Ye kachu mālūm karnā",
-    "english": "{2,3:Come to understand }{1:at least a little }{0:of this;}",
+    "english": "{2,3:Find out }{1:a little }{0:of this.}",
     "words": [
       {
         "roman": "Ye",
@@ -569,19 +569,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kachu",
-        "gloss": "some / somewhat",
+        "gloss": "some",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mālūm",
-        "gloss": "known / understood / ascertained",
+        "gloss": "known",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karnā",
-        "gloss": "to do / to make (infinitival imperative)",
+        "gloss": "to do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -618,7 +618,7 @@ window.SONG_LINES = {
     "source": "दो दिन की जिंदगानी बंदे हुशियार होकर चलना",
     "sourceLanguage": "hi",
     "roman": "Do din kī jindagānī bande huśiyār hokar calnā",
-    "english": "{3:Life }{0,2:is but two }{1:days, }{4:O mortal—}{7:walk }{5,6:watchfully.}",
+    "english": "{3:Life }{0,1,2:is two days long, }{4:O mortal; }{7:walk }{5,6:with your eyes open.}",
     "words": [
       {
         "roman": "Do",
@@ -640,31 +640,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "jindagānī",
-        "gloss": "life / lifespan",
+        "gloss": "life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bande",
-        "gloss": "O mortal / O servant of God",
+        "gloss": "O mortal; servant of God",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "huśiyār",
-        "gloss": "alert / vigilant / awake",
+        "gloss": "alert",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hokar",
-        "gloss": "having become / being",
+        "gloss": "having become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "calnā",
-        "gloss": "to walk / to proceed / to live (infinitival imperative)",
+        "gloss": "to walk",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -735,7 +735,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kisī",
-        "gloss": "anyone's / someone's",
+        "gloss": "anyone's",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -753,7 +753,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "laṛke",
-        "gloss": "children / sons",
+        "gloss": "children",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -806,7 +806,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kisī",
-        "gloss": "anyone's / someone's",
+        "gloss": "anyone's",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -818,7 +818,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāle",
-        "gloss": "brothers-in-law / in-law relations",
+        "gloss": "brothers-in-law",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -855,17 +855,17 @@ window.SONG_LINES = {
     "source": "जब लग पल्लो में पैसा भाई",
     "sourceLanguage": "hi",
     "roman": "Jab lag pallo mẽ paisā bhāī",
-    "english": "{0,1:As long as }{4:there is money }{2,3:in your garment’s fold, }{5:brother,}",
+    "english": "{0,1:As long as }{4:there is money }{2,3:in the fold of your cloth, }{5:brother,}",
     "words": [
       {
         "roman": "Jab",
-        "gloss": "when / as long as",
+        "gloss": "when",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lag",
-        "gloss": "until / as long as",
+        "gloss": "until",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -883,7 +883,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paisā",
-        "gloss": "money / coin / wealth",
+        "gloss": "money",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -938,29 +938,29 @@ window.SONG_LINES = {
     "source": "तब लग मीठा बोले",
     "sourceLanguage": "hi",
     "roman": "Tab lag mīṭhā bole",
-    "english": "{0,1:so long }{3:will they speak }{2:sweetly.}",
+    "english": "{0,1:so long }{3:will they talk }{2:sweetly.}",
     "words": [
       {
         "roman": "Tab",
-        "gloss": "then / so long",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lag",
-        "gloss": "until / so long",
+        "gloss": "until",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mīṭhā",
-        "gloss": "sweet / sweetly",
+        "gloss": "sweet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bole",
-        "gloss": "speaks / talks",
+        "gloss": "speaks",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -997,23 +997,23 @@ window.SONG_LINES = {
     "source": "कहत कबीरा सुनो भाई साधो",
     "sourceLanguage": "hi",
     "roman": "Kahat Kabīrā suno bhāī sādho",
-    "english": "{1:Kabīr }{0:says: }{2:listen, }{4:O seekers, }{3:my brothers:}",
+    "english": "{1:Kabīr }{0:says: }{2:listen, }{3:brother }{4:seekers,}",
     "words": [
       {
         "roman": "Kahat",
-        "gloss": "says / is saying",
+        "gloss": "says",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kabīrā",
-        "gloss": "poet-saint",
+        "gloss": "the poet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suno",
-        "gloss": "listen / hear",
+        "gloss": "listen",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1025,7 +1025,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sādho",
-        "gloss": "O seekers / O virtuous ones / O ascetics",
+        "gloss": "O seekers",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1068,11 +1068,11 @@ window.SONG_LINES = {
     "source": "सुनो भाई साधो",
     "sourceLanguage": "hi",
     "roman": "Suno bhāī sādho",
-    "english": "{0:listen, }{2:O seekers, }{1:my brothers:}",
+    "english": "{0:listen, }{1:brother }{2:seekers,}",
     "words": [
       {
         "roman": "Suno",
-        "gloss": "listen / hear",
+        "gloss": "listen",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1084,7 +1084,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sādho",
-        "gloss": "O seekers / O virtuous ones / O ascetics",
+        "gloss": "O seekers",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1115,11 +1115,11 @@ window.SONG_LINES = {
     "source": "बार-बार नहीं आना",
     "sourceLanguage": "hi",
     "roman": "Bār-bār nahī̃ ānā",
-    "english": "{1:you will not }{0:keep }{2:coming back;}",
+    "english": "{1:you will not }{2:come }{0:again and again;}",
     "words": [
       {
         "roman": "Bār-bār",
-        "gloss": "again and again / repeatedly",
+        "gloss": "again and again",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1131,7 +1131,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānā",
-        "gloss": "to come / coming (will not happen)",
+        "gloss": "to come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1162,17 +1162,17 @@ window.SONG_LINES = {
     "source": "आ... बार-बार नहीं आना",
     "sourceLanguage": "hi",
     "roman": "Ā... bār-bār nahī̃ ānā",
-    "english": "{0:Ā... }{2:you will not }{1:keep }{3:coming back;}",
+    "english": "{0:Ā… }{2:you will not }{3:come }{1:again and again;}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "melodic vocal syllable / ālāp",
+        "gloss": "melodic vocal syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bār-bār",
-        "gloss": "again and again / repeatedly",
+        "gloss": "again and again",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1184,7 +1184,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānā",
-        "gloss": "to come / coming",
+        "gloss": "to come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1225,31 +1225,31 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Apnā",
-        "gloss": "one's own / your own",
+        "gloss": "one's own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hit",
-        "gloss": "spiritual welfare / benefit / good",
+        "gloss": "spiritual welfare",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kachu",
-        "gloss": "some / a little",
+        "gloss": "some",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "do / make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take / secure",
+        "gloss": "do so",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1304,23 +1304,23 @@ window.SONG_LINES = {
     "source": "आखिर अकेला जाना",
     "sourceLanguage": "hi",
     "roman": "Ākhir akelā jānā",
-    "english": "{0:in the end, }{2:one must go }{1:alone.}",
+    "english": "{0:in the end }{2:you must go }{1:alone.}",
     "words": [
       {
         "roman": "Ākhir",
-        "gloss": "in the end / ultimately / at last",
+        "gloss": "in the end",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "akelā",
-        "gloss": "alone / solitary",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jānā",
-        "gloss": "to go / to depart (one must go)",
+        "gloss": "to go",
         "concept_key": "",
         "preserve_in_english": false
       }

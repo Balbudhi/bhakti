@@ -125,7 +125,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gagana mai thālu ravi candu dīpaka bane tārikā maṇḍala janaka motī ॥",
-    "english": "{0,1:The sky itself }{2:is the tray; }{3:the sun }{4:and moon }{6:have become }{5:lamps; }{7:the stars }{8:in their array }{9:are like }{10:pearls.}",
+    "english": "{0,1:The sky itself }{2:is the tray, }{3:the sun }{4:and moon }{6:are }{5:the lamps, }{7:the stars }{8:in their circles }{9:are like }{10:pearls.}",
     "words": [
       {
         "roman": "gagana",
@@ -257,7 +257,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dhūpu malaānalo pavaṇu cavaro kare sagala banarāi phūlanta jotī ॥",
-    "english": "{1:The breeze from Malaya }{0:is incense, }{2:the wind }{4:waves }{3:the fly-whisk, }{5:and all }{6:vegetation }{7:bears flowers }{8:for the divine Light.}",
+    "english": "{1:The breeze from the sandal hills }{0:is incense, }{2:the wind }{4:waves }{3:the fly-whisk, }{5:and all }{6:the forests }{7:are in flower }{8:for the Light.}",
     "words": [
       {
         "roman": "dhūpu",
@@ -303,7 +303,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "phūlanta",
-        "gloss": "bears flowers",
+        "gloss": "flowering",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -389,17 +389,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gura sākhī joti paragaṭu hoi ॥ jo tisu bhāvai su āratī hoi ॥",
-    "english": "{0:Through the spiritual teacher’s }{1:instruction, }{2:the divine light }{4:becomes }{3:manifest; }{5:whatever }{7:pleases }{6:Him, }{8:that }{10:is }{9:worship.}",
+    "english": "{0:By the Guru’s }{1:teaching }{2:the divine light }{3,4:shines clear; }{5:whatever }{7:pleases }{6:Him, }{8:that }{10:is }{9:the worship of lamps.}",
     "words": [
       {
         "roman": "gura",
-        "gloss": "spiritual teacher's",
+        "gloss": "the Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sākhī",
-        "gloss": "instruction",
+        "gloss": "teaching",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -411,7 +411,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paragaṭu",
-        "gloss": "manifest",
+        "gloss": "revealed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -447,7 +447,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āratī",
-        "gloss": "worship ceremony",
+        "gloss": "worship with lamps",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -527,7 +527,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hari caraṇa kamala makaranda lobhita mano anadino mohi āhī piāsā ॥",
-    "english": "{5:My mind }{4:longs for }{3:the nectar of }{0:Hari’s }{2:lotus }{1:feet; }{6:every day, }{7:I }{8,9:thirst for it.}",
+    "english": "{5:My heart }{4:is greedy for }{3:the nectar }{0:of Hari’s }{2:lotus }{1:feet; }{6:night and day }{7:I }{8,9:thirst for it.}",
     "words": [
       {
         "roman": "hari",
@@ -555,19 +555,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "lobhita",
-        "gloss": "longing for",
+        "gloss": "greedy; longing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mano",
-        "gloss": "my mind",
+        "gloss": "mind; heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anadino",
-        "gloss": "every day; continually",
+        "gloss": "every day; night and day",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -623,11 +623,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "anadino mohi āhī piāsā ॥",
-    "english": "{0:Every day, }{1:I }{2,3:thirst for it.}",
+    "english": "{0:Night and day }{1:I }{2,3:thirst for it.}",
     "words": [
       {
         "roman": "anadino",
-        "gloss": "every day; continually",
+        "gloss": "every day; night and day",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -695,7 +695,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kripā jalu dehi nānaka sāriṅga kau",
-    "english": "{2:Give }{1:the water }{0:of grace }{5:to }{3:Nānak, }{4:the pied cuckoo,}",
+    "english": "{2:Give }{1:the water }{0:of Your grace }{5:to }{3:Nānak, }{4:the rainbird,}",
     "words": [
       {
         "roman": "kripā",
@@ -723,7 +723,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāriṅga",
-        "gloss": "pied cuckoo",
+        "gloss": "rainbird; the pied cuckoo that drinks only rain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -779,7 +779,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hoi jā te terai nāmi vāsā ॥",
-    "english": "{1,2:so that }{0,5:I may dwell }{4:in }{3:Your }{4:Name.}",
+    "english": "{1,2:so that }{0,5:I may live }{4:within }{3:Your }{4:Name.}",
     "words": [
       {
         "roman": "hoi",
@@ -813,7 +813,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāsā",
-        "gloss": "dwelling",
+        "gloss": "dwelling; living",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -845,7 +845,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "terai nāmi vāsā",
-    "english": "{2:dwelling }{1:in }{0:Your }{1:Name}",
+    "english": "{2:living }{1:within }{0:Your }{1:Name.}",
     "words": [
       {
         "roman": "terai",
@@ -861,7 +861,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāsā",
-        "gloss": "dwelling",
+        "gloss": "dwelling; living",
         "concept_key": "",
         "preserve_in_english": false
       }

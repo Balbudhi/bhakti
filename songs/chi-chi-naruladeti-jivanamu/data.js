@@ -73,19 +73,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chī chī naruladēṭi jīvanamu",
-    "english": "{0:Fie!} {1:Fie!} {2:What sort of human} {3:life is this}?",
+    "english": "{0:Shame!}{1: Shame!}{2: What sort of human}{3: life is this?}",
     "words": [
       {
         "roman": "chī",
-        "gloss": "fie; expression of disgust"
+        "gloss": "shame; a cry of disgust"
       },
       {
         "roman": "chī",
-        "gloss": "fie; repeated disgust"
+        "gloss": "shame; a cry of disgust"
       },
       {
         "roman": "naruladēṭi",
-        "gloss": "what sort is humans’; naruladi plus ēṭi"
+        "gloss": "what sort is this, of human beings"
       },
       {
         "roman": "jīvanamu",
@@ -131,11 +131,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kācuka śrīhari nīvē kāruṇiṃtu gāka",
-    "english": "{1:Śrī Hari}, {4:may} {2:you alone} {0:protect me} {3:and show compassion}.",
+    "english": "{1:Śrī Hari,}{4: may}{2: you alone}{0: keep me safe}{3: and have mercy.}",
     "words": [
       {
         "roman": "kācuka",
-        "gloss": "protecting; taking care"
+        "gloss": "protecting"
       },
       {
         "roman": "śrīhari",
@@ -143,7 +143,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nīvē",
-        "gloss": "you alone; emphatic you"
+        "gloss": "you alone"
       },
       {
         "roman": "kāruṇiṃtu",
@@ -151,7 +151,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gāka",
-        "gloss": "may it be; optative wish"
+        "gloss": "may it be so"
       }
     ],
     "nameTable": false,
@@ -181,7 +181,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aḍavilō mṛgajātiyainā kāvacchugāka",
-    "english": "{2:One may become} {1:even a wild animal} {0:in the forest};",
+    "english": "{2:One might as well be}{1: a wild beast}{0: in the forest;}",
     "words": [
       {
         "roman": "aḍavilō",
@@ -189,11 +189,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "mṛgajātiyainā",
-        "gloss": "even of the animal kind; mṛga-jāti plus ainā"
+        "gloss": "even a wild animal"
       },
       {
         "roman": "kāvacchugāka",
-        "gloss": "one may become; concessive permission"
+        "gloss": "one may as well become"
       }
     ],
     "nameTable": false,
@@ -229,15 +229,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vaḍi nitarula koluvaṃga vaccunā",
-    "english": "{3:but should one} {0:eagerly} {2:serve} {1:other people}?",
+    "english": "{3:but how can one}{0: rush}{2: to serve}{1: other people?}",
     "words": [
       {
         "roman": "vaḍi",
-        "gloss": "with eagerness; urgently"
+        "gloss": "in haste"
       },
       {
         "roman": "nitarula",
-        "gloss": "others; connecting n plus itarula"
+        "gloss": "other people"
       },
       {
         "roman": "koluvaṃga",
@@ -245,7 +245,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaccunā",
-        "gloss": "can one; should one, rhetorical question"
+        "gloss": "is it right for one"
       }
     ],
     "nameTable": false,
@@ -281,23 +281,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "uḍivōni pakṣiyai uṃḍanainā vaccugāka",
-    "english": "{3:One may} {2:even remain} {0:forever} {1:a bird};",
+    "english": "{3:One might as well}{2: live on}{0: forever}{1: as a bird;}",
     "words": [
       {
         "roman": "uḍivōni",
-        "gloss": "unceasing; enduring, uḍigi-pōni"
+        "gloss": "without end"
       },
       {
         "roman": "pakṣiyai",
-        "gloss": "as a bird; having become a bird"
+        "gloss": "as a bird"
       },
       {
         "roman": "uṃḍanainā",
-        "gloss": "even to remain or live"
+        "gloss": "even to live"
       },
       {
         "roman": "vaccugāka",
-        "gloss": "one may; concessive"
+        "gloss": "one may as well"
       }
     ],
     "nameTable": false,
@@ -327,11 +327,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viḍuvaka yevvarinainā vēḍavaccunā",
-    "english": "{2:but should one beg} {1:of anyone} {0:without letting up}?",
+    "english": "{2:but how can one beg}{0: without end}{1: from anybody at all?}",
     "words": [
       {
         "roman": "viḍuvaka",
-        "gloss": "without letting up; continually"
+        "gloss": "without letting up"
       },
       {
         "roman": "yevvarinainā",
@@ -339,7 +339,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vēḍavaccunā",
-        "gloss": "can one beg; should one beseech"
+        "gloss": "is it right to beg"
       }
     ],
     "nameTable": false,
@@ -387,15 +387,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "emmela puṇyālu cēsi ila yēla vaccugāka",
-    "english": "{2:One may perform} {0:grand} {1:meritorious deeds} {5:and come to} {4:rule} {3:the earth};",
+    "english": "{0:With grand}{1: good deeds}{2: done,}{5: one might well come}{4: to rule}{3: the earth;}",
     "words": [
       {
         "roman": "emmela",
-        "gloss": "with grandeur; grandly, through great standing"
+        "gloss": "grandly"
       },
       {
         "roman": "puṇyālu",
-        "gloss": "meritorious deeds; religious merits"
+        "gloss": "good deeds that earn merit"
       },
       {
         "roman": "cēsi",
@@ -411,7 +411,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaccugāka",
-        "gloss": "one may; concessive possibility"
+        "gloss": "one may"
       }
     ],
     "nameTable": false,
@@ -441,19 +441,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kammi haridāsuḍu kāvacchunā",
-    "english": "{2:but can one become} {0:a worthy} {1:servant of Hari}?",
+    "english": "{2:but can one so become}{0: a true}{1: servant of Hari?}",
     "words": [
       {
         "roman": "kammi",
-        "gloss": "worthy; excellent, qualifying the servant"
+        "gloss": "true, worthy"
       },
       {
         "roman": "haridāsuḍu",
-        "gloss": "servant of Hari, remover of evil and suffering; devotee of Viṣṇu"
+        "gloss": "servant of Hari; devotee of Viṣṇu"
       },
       {
         "roman": "kāvacchunā",
-        "gloss": "can one become; rhetorical question"
+        "gloss": "can one become"
       }
     ],
     "nameTable": false,
@@ -489,11 +489,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nemmadi śrīvēṃkaṭēśa nīcittamē kāka",
-    "english": "{0:With all my heart}, {1:Śrī Veṅkaṭeśa}—{3:unless} {2:you will it},",
+    "english": "{1:Śrī Veṅkaṭeśa}{0: in my heart,}{3: unless}{2: you will it,}",
     "words": [
       {
         "roman": "nemmadi",
-        "gloss": "wholeheartedly; in the heart"
+        "gloss": "in the quiet of the heart"
       },
       {
         "roman": "śrīvēṃkaṭēśa",
@@ -501,11 +501,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "nīcittamē",
-        "gloss": "your will alone; nī plus cittamē"
+        "gloss": "your will alone"
       },
       {
         "roman": "kāka",
-        "gloss": "except for; without"
+        "gloss": "without"
       }
     ],
     "nameTable": false,
@@ -535,19 +535,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dommula karmamulīvī tōyavaccunā",
-    "english": "{2:can} {1:these} {0:heaped-up} {1:deeds and their consequences} {2:be pushed away}?",
+    "english": "{2:can}{1: these karmas,}{0: heap upon heap,}{2: be pushed away?}",
     "words": [
       {
         "roman": "dommula",
-        "gloss": "crowding together; piled-up masses"
+        "gloss": "crowding in heaps"
       },
       {
         "roman": "karmamulīvī",
-        "gloss": "these deeds and their consequences; karmamulu plus ivī"
+        "gloss": "these karmas; past deeds and what follows from them"
       },
       {
         "roman": "tōyavaccunā",
-        "gloss": "can they be pushed away; can one dislodge them"
+        "gloss": "can they be pushed away"
       }
     ],
     "nameTable": false,
@@ -571,15 +571,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chī chī",
-    "english": "{0:Fie!} {1:Fie!}",
+    "english": "{0:Shame!}{1: Shame!}",
     "words": [
       {
         "roman": "chī",
-        "gloss": "fie; expression of disgust"
+        "gloss": "shame; a cry of disgust"
       },
       {
         "roman": "chī",
-        "gloss": "fie; repeated disgust"
+        "gloss": "shame; a cry of disgust"
       }
     ],
     "nameTable": false,
@@ -834,10 +834,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 287.4,
-    "end": 294.0
+    "end": 294
   },
   {
-    "start": 294.0,
+    "start": 294,
     "end": 303.9
   },
   {

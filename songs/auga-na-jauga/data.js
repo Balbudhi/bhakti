@@ -173,7 +173,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Yeh Bhagat Kabīr ṣāḥib ke ślok haiṅ.",
-    "english": "{0:These }{6:are}{4,5: the verses of }{1,2,3:Bhagat Kabīr Sahib.}",
+    "english": "{0:These }{6:are }{4,5:the verses of }{1,2,3:Bhagat Kabīr Sahib.}",
     "words": [
       {
         "roman": "Yeh",
@@ -189,19 +189,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "Kabīr",
-        "gloss": "poet-saint",
+        "gloss": "the poet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṣāḥib",
-        "gloss": "master; venerable sir (honorific title)",
+        "gloss": "master; venerable sir",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (genitive masculine plural postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -213,7 +213,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "haiṅ.",
-        "gloss": "are (present plural copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -262,7 +262,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Na fanā merī na baqā merī",
-    "english": "{0,1:Neither is annihilation}{2: mine,}{3,4: nor is enduring life}{5: mine,}",
+    "english": "{1:Passing away }{0:is not }{2:mine, }{4:living on }{3:is not }{5:mine;}",
     "words": [
       {
         "roman": "Na",
@@ -272,7 +272,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "fanā",
-        "gloss": "annihilation; mortal extinction",
+        "gloss": "passing away; the dissolving of the self",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -290,7 +290,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baqā",
-        "gloss": "enduring life; continuance, opposed to fanā (passing away); in Sufi usage, abiding in God",
+        "gloss": "living on; abiding in God",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -339,35 +339,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mujhe ai Śakīl na ḍhūṅḍhī'e",
-    "english": "{3,4:Do not search for}{0: me,}{1: O }{2:Shakeel,}",
+    "english": "{3,4:do not search for }{0:me, }{1:O }{2:Shakeel.}",
     "words": [
       {
         "roman": "Mujhe",
-        "gloss": "me; for me (dative/accusative first-person singular)",
+        "gloss": "me; for me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ai",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Śakīl",
-        "gloss": "Shakeel (pen name of the poet)",
+        "gloss": "handsome; the poet’s pen name; Shakeel",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "do not (prohibitive particle)",
+        "gloss": "do not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍhūṅḍhī'e",
-        "gloss": "search for; look for (formal imperative)",
+        "gloss": "search for; look for",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -452,59 +452,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiṅ kisī kā ḥusn-e-ḵẖayāl hūṅ merā kučẖ wujūd-o-ʻadam nahīṅ",
-    "english": "{0:I }{4:am }{1,2:someone's }{3:beautiful thought; }{5:I }{8:have no }{7:existence or non-existence }{6:at all.}",
+    "english": "{0:I }{4:am }{3:a beautiful thought }{1,2:in someone’s mind; }{5:I }{8:have no }{7:being or non-being }{6:at all.}",
     "words": [
       {
         "roman": "Maiṅ",
-        "gloss": "I (first-person singular nominative pronoun)",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kisī",
-        "gloss": "someone's (oblique indefinite pronoun)",
+        "gloss": "someone; anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḥusn-e-ḵẖayāl",
-        "gloss": "beauty of thought; conceived ideal (Persian ezafe compound)",
+        "gloss": "beauty of thought; a lovely idea",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hūṅ",
-        "gloss": "am (first-person singular present copula)",
+        "gloss": "am",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "merā",
-        "gloss": "my; of me (masculine genitive possessive)",
+        "gloss": "my; of me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kučẖ",
-        "gloss": "any; at all (indefinite quantifier)",
+        "gloss": "any; at all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "wujūd-o-ʻadam",
-        "gloss": "existence and non-existence (Persian conjunction compound)",
+        "gloss": "being and non-being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nahīṅ",
-        "gloss": "is not (negative copula)",
+        "gloss": "is not",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -565,7 +565,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Wohī zindagī wohī marḥale wohī kārvāṅ wohī rāste",
-    "english": "{0,1:The same life,}{2,3: the same waystations,}{4,5: the same caravan,}{6,7: the same paths,}",
+    "english": "{0,1:The same life, }{2,3:the same halting places, }{4,5:the same caravan, }{6,7:the same roads,}",
     "words": [
       {
         "roman": "Wohī",
@@ -587,7 +587,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "marḥale",
-        "gloss": "stages; waystations; phases",
+        "gloss": "halting places; stages of a journey",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -690,7 +690,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Magar apne apne maqām par kabhī tū nahīṅ kabhī ham nahīṅ",
-    "english": "{0:yet}{4: at}{1,2: each one's own}{3: station,}{5: at times}{6: you}{7: are not there,}{8: at times}{9: we}{10: are not there.}",
+    "english": "{0:yet, }{4:at }{1,2:our separate }{3:stations, }{5:sometimes }{6:you }{7:are not there, }{8:sometimes }{9:I }{10:am not there.}",
     "words": [
       {
         "roman": "Magar",
@@ -706,7 +706,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "apne",
-        "gloss": "one's own (reduplication expressing distributivity)",
+        "gloss": "one's own",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -718,7 +718,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "par",
-        "gloss": "at; upon (locative postposition)",
+        "gloss": "at; upon",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -730,13 +730,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tū",
-        "gloss": "you (second-person singular intimate pronoun)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nahīṅ",
-        "gloss": "are not present (negative copula)",
+        "gloss": "are not present",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -748,13 +748,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ham",
-        "gloss": "we; I (first-person pronoun)",
+        "gloss": "I; we",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nahīṅ",
-        "gloss": "are not present (negative copula)",
+        "gloss": "are not present",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -821,47 +821,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Fanā kaisī baqā kaisī jab us ke āšnā ṭhahre",
-    "english": "{1:What}{0: annihilation,}{3: what}{2: enduring life,}{4: when}{8: we have become}{5,6: His}{7: intimates?}",
+    "english": "{1:What is }{0:passing away, }{3:what is }{2:living on, }{4:once }{8:we have become }{5,6:his }{7:intimates?}",
     "words": [
       {
         "roman": "Fanā",
-        "gloss": "annihilation; mortal passing",
+        "gloss": "passing away; the dissolving of the self",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaisī",
-        "gloss": "what kind of; how could there be (feminine rhetorical interrogative)",
+        "gloss": "what kind of; how could there be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baqā",
-        "gloss": "enduring life; continuance, opposed to fanā (passing away); in Sufi usage, abiding in God",
+        "gloss": "living on; abiding in God",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaisī",
-        "gloss": "what kind of; how could there be (feminine rhetorical interrogative)",
+        "gloss": "what kind of; how could there be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jab",
-        "gloss": "when; since (temporal conjunction)",
+        "gloss": "when; once",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "us",
-        "gloss": "that One; Him (oblique third-person pronoun)",
+        "gloss": "that One; Him",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (genitive masculine oblique postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -873,7 +873,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṭhahre",
-        "gloss": "stood; turned out to be; became settled (masculine plural perfective)",
+        "gloss": "turned out to be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -958,7 +958,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kabhī us ghar meṅ ā baiṭhe kabhī is ghar meṅ ā baiṭhe",
-    "english": "{0:At times}{4,5: we came and settled}{3: in}{1: that }{2:house,}{6: at times}{10,11: we came and settled}{9: in}{7: this }{8:house.}",
+    "english": "{0:Sometimes }{4,5:we came and sat }{3:in }{1:that }{2:house, }{6:sometimes }{10,11:we came and sat }{9:in }{7:this }{8:house.}",
     "words": [
       {
         "roman": "Kabhī",
@@ -968,7 +968,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "us",
-        "gloss": "that (distal oblique demonstrative)",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -980,19 +980,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "meṅ",
-        "gloss": "in; inside (locative postposition)",
+        "gloss": "in; inside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "having come (verb root / conjunctive participle)",
+        "gloss": "having come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baiṭhe",
-        "gloss": "sat down; settled (masculine plural perfective auxiliary)",
+        "gloss": "sat; settled",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1004,7 +1004,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "is",
-        "gloss": "this (proximal oblique demonstrative)",
+        "gloss": "this",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1016,19 +1016,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "meṅ",
-        "gloss": "in; inside (locative postposition)",
+        "gloss": "in; inside",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "having come (verb root / conjunctive participle)",
+        "gloss": "having come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baiṭhe",
-        "gloss": "sat down; settled (masculine plural perfective auxiliary)",
+        "gloss": "sat; settled",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1131,53 +1131,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Guft Quddūs-e faqīr-e dar fanā o dar baqā, ḫud ba-ḫud āzād būdī ḫud giriftār āmadī",
-    "english": "{1:Quddus}{2: the dervish}{0: spoke}{3: concerning}{4: annihilation}{5: and}{6: concerning}{7: enduring life:}{8,9: \"Of your own accord}{11: you were}{10: free,}{12: of your own accord}{13,14: you came into captivity.\"}",
+    "english": "{1:Quddūs }{2:the dervish }{0:spoke }{3:of }{4:passing away }{5:and }{6:of }{7:living on: }{8,9:“Of your own accord }{11:you were }{10:free; }{12:of your own accord }{13,14:you came into captivity.”}",
     "words": [
       {
         "roman": "Guft",
-        "gloss": "said; spoke (third-person singular preterite)",
+        "gloss": "said; spoke",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Quddūs-e",
-        "gloss": "Quddus (Shaikh Abdul Quddus Gangohi, with ezafe linker)",
+        "gloss": "most holy; the Sufi Shaikh ʻAbd al-Quddūs Gangohī; Quddūs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "faqīr-e",
-        "gloss": "dervish; mendicant (with descriptive ezafe linker)",
+        "gloss": "dervish; holy beggar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dar",
-        "gloss": "in; within (preposition)",
+        "gloss": "in; within",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "fanā",
-        "gloss": "annihilation; mortal extinction",
+        "gloss": "passing away; the dissolving of the self",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "o",
-        "gloss": "and (Persian coordinating conjunction)",
+        "gloss": "and",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dar",
-        "gloss": "in; within (preposition)",
+        "gloss": "in; within",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baqā,",
-        "gloss": "enduring life; continuance, opposed to fanā (passing away); in Sufi usage, abiding in God",
+        "gloss": "living on; abiding in God",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1201,7 +1201,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "būdī",
-        "gloss": "you were (second-person singular past copula)",
+        "gloss": "you were",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1219,7 +1219,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āmadī",
-        "gloss": "you became; you arrived (second-person singular past)",
+        "gloss": "you became; you arrived",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1298,11 +1298,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āūṅgā na jāūṅgā maiṅ marūṅgā na jī'ūṅgā",
-    "english": "{0,1,3:I will neither come}{2: nor go;}{4,5: I will neither die}{6: nor live.}",
+    "english": "{0,1,3:I will neither come }{2:nor go; }{4,5:I will neither die }{6:nor live.}",
     "words": [
       {
         "roman": "Āūṅgā",
-        "gloss": "I will come (first-person singular masculine future)",
+        "gloss": "I will come",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1314,19 +1314,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāūṅgā",
-        "gloss": "I will go (first-person singular masculine future)",
+        "gloss": "I will go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maiṅ",
-        "gloss": "I (first-person singular nominative pronoun)",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "marūṅgā",
-        "gloss": "I will die (first-person singular masculine future)",
+        "gloss": "I will die",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1338,7 +1338,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jī'ūṅgā",
-        "gloss": "I will live (first-person singular masculine future)",
+        "gloss": "I will live",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1447,77 +1447,77 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maut ā ke faqīroṅ se tujhe kyā lenā, marne se pahle ye log marā karte haiṅ",
-    "english": "{0:O Death,}{6: what}{5,7: business do you have}{1,2: coming}{4: to }{3:dervishes?}{11: These }{12:people}{13,14,15: die}{9,10: before}{8: they die.}",
+    "english": "{0:Death, }{6:what }{5,7:do you want, }{1,2:coming }{4:to }{3:dervishes? }{11:These }{12:people }{13,14,15:die }{9,10:before }{8:they die.}",
     "words": [
       {
         "roman": "Maut",
-        "gloss": "Death (personified noun)",
+        "gloss": "Death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "having come (verb root / conjunctive participle)",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having (conjunctive participle formative)",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "faqīroṅ",
-        "gloss": "dervishes; mendicants; mystics (oblique plural)",
+        "gloss": "dervishes; mendicants; mystics",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "from; with (postposition)",
+        "gloss": "from; with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tujhe",
-        "gloss": "to you (second-person singular dative pronoun)",
+        "gloss": "to you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kyā",
-        "gloss": "what (interrogative pronoun)",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lenā,",
-        "gloss": "to take; business; concern (infinitive used as verbal noun)",
+        "gloss": "to take; what business is it of yours",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "marne",
-        "gloss": "dying (oblique infinitive of marnā)",
+        "gloss": "dying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "than; before (ablative postposition)",
+        "gloss": "than; before",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pahle",
-        "gloss": "before; prior to (temporal postpositional adverb)",
+        "gloss": "before; prior to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ye",
-        "gloss": "these (proximal demonstrative plural)",
+        "gloss": "these",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1529,19 +1529,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "marā",
-        "gloss": "died (perfective participle in habitual construction)",
+        "gloss": "died",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karte",
-        "gloss": "do; make a practice of (habitual auxiliary participle)",
+        "gloss": "make a practice of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṅ",
-        "gloss": "are (present plural auxiliary)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1602,17 +1602,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gurāṅ ke śabad pyālā harī ras pī'ūṅgā",
-    "english": "{3:From the cup}{0,1: of the Guru's}{2: Word,}{6: I will drink}{4: Hari’s}{5: nectar.}",
+    "english": "{3:From the cup }{0,1:of the Guru’s }{2:Word }{6:I will drink }{4:Hari’s }{5:nectar.}",
     "words": [
       {
         "roman": "Gurāṅ",
-        "gloss": "of the Guru; the Master's (honorific oblique plural)",
+        "gloss": "of the Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (genitive masculine postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1642,7 +1642,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pī'ūṅgā",
-        "gloss": "I will drink (first-person singular masculine future)",
+        "gloss": "I will drink",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1697,47 +1697,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ko'ī pūje maṛīyāṅ te ko'ī pūje gorāṅ",
-    "english": "{0:One person}{1: worships}{2: cremation shrines,}{3: and}{4: another}{5: worships}{6: graves.}",
+    "english": "{0:One }{1:worships }{2:shrines of the burned, }{3:and }{4:another }{5:worships }{6:graves.}",
     "words": [
       {
         "roman": "Ko'ī",
-        "gloss": "someone; one person (indefinite pronoun)",
+        "gloss": "someone; one person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūje",
-        "gloss": "worships (third-person singular present)",
+        "gloss": "worships",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maṛīyāṅ",
-        "gloss": "cremation monuments; memorial shrines (plural oblique)",
+        "gloss": "shrines raised where the dead were burned",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "te",
-        "gloss": "and; whereas (Punjabi conjunction)",
+        "gloss": "and; whereas",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko'ī",
-        "gloss": "someone; another person (indefinite pronoun)",
+        "gloss": "someone; another person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūje",
-        "gloss": "worships (third-person singular present)",
+        "gloss": "worships",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gorāṅ",
-        "gloss": "graves; tombs (plural oblique)",
+        "gloss": "graves; tombs",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1792,47 +1792,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vekho re bāwā luṭ la'e haiṅ čorāṅ",
-    "english": "{0:Look,}{1: O }{2:seeker,}{6: the thieves}{3,4,5: have plundered them!}",
+    "english": "{0:Look, }{1:O }{2:Bābā: }{6:the thieves }{3,4,5:have robbed them!}",
     "words": [
       {
         "roman": "Vekho",
-        "gloss": "look; behold (imperative plural)",
+        "gloss": "look; behold",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāwā",
-        "gloss": "holy seeker; ascetic; elder",
+        "gloss": "father; a respectful address to a holy man",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "luṭ",
-        "gloss": "plundered; robbed (verb root of luṭnā)",
+        "gloss": "plundered; robbed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "la'e",
-        "gloss": "taken; finished (perfective auxiliary participle of lenā)",
+        "gloss": "taken; finished",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṅ",
-        "gloss": "are (present plural auxiliary)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "čorāṅ",
-        "gloss": "by the thieves (agentive/ergative plural oblique)",
+        "gloss": "by the thieves",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1887,17 +1887,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ko'ī phere mālā te ko'ī phere tasbīḥ",
-    "english": "{0:One person}{1: turns}{2: Hindu prayer beads,}{3: and}{4: another}{5: turns}{6: Muslim prayer beads,}",
+    "english": "{0:One }{1:turns }{2:a Hindu’s beads, }{3:and }{4:another }{5:turns }{6:a Muslim’s beads.}",
     "words": [
       {
         "roman": "Ko'ī",
-        "gloss": "someone; one person (indefinite pronoun)",
+        "gloss": "someone; one person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phere",
-        "gloss": "turns; counts beads of (third-person singular present)",
+        "gloss": "turns; counts beads of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1909,19 +1909,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "te",
-        "gloss": "and; whereas (Punjabi conjunction)",
+        "gloss": "and; whereas",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko'ī",
-        "gloss": "someone; another person (indefinite pronoun)",
+        "gloss": "someone; another person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phere",
-        "gloss": "turns; counts beads of (third-person singular present)",
+        "gloss": "turns; counts beads of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1976,23 +1976,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vekho re bāwā donoṅ haiṅ kasbī",
-    "english": "{0:Look,}{1: O }{2:seeker,}{3: both}{4: are}{5: mere tradesmen!}",
+    "english": "{0:Look, }{1:O }{2:Bābā: }{3:both }{4:are }{5:plying a trade!}",
     "words": [
       {
         "roman": "Vekho",
-        "gloss": "look; behold (imperative plural)",
+        "gloss": "look; behold",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāwā",
-        "gloss": "holy seeker; ascetic; elder",
+        "gloss": "father; a respectful address to a holy man",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2004,7 +2004,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "haiṅ",
-        "gloss": "are (present plural copula)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2065,47 +2065,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ko'ī jāve Makke te ko'ī jāve Kāśī",
-    "english": "{0:One person}{1: goes}{2: to Mecca,}{3: and}{4: another}{5: goes}{6: to Kāśī.}",
+    "english": "{0:One }{1:goes }{2:to Mecca, }{3:and }{4:another }{5:goes }{6:to Kāśī.}",
     "words": [
       {
         "roman": "Ko'ī",
-        "gloss": "someone; one person (indefinite pronoun)",
+        "gloss": "someone; one person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāve",
-        "gloss": "goes; travels (third-person singular present/subjunctive)",
+        "gloss": "goes; travels",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Makke",
-        "gloss": "to Mecca (oblique destination)",
+        "gloss": "to Mecca",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "te",
-        "gloss": "and; whereas (Punjabi conjunction)",
+        "gloss": "and; whereas",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko'ī",
-        "gloss": "someone; another person (indefinite pronoun)",
+        "gloss": "someone; another person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāve",
-        "gloss": "goes; travels (third-person singular present/subjunctive)",
+        "gloss": "goes; travels",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kāśī",
-        "gloss": "to Kāśī; to Varanasi (sacred Hindu pilgrimage city)",
+        "gloss": "to Kāśī; Śiva’s holy city, Vārāṇasī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2154,35 +2154,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vekho re bāwā dohāṅ gal phāṅsī",
-    "english": "{0:Look,}{1: O }{2:seeker,}{3: both}{5: have a noose}{4: around their necks!}",
+    "english": "{0:Look, }{1:O }{2:Bābā: }{3:both }{5:have a noose }{4:around their necks!}",
     "words": [
       {
         "roman": "Vekho",
-        "gloss": "look; behold (imperative plural)",
+        "gloss": "look; behold",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāwā",
-        "gloss": "holy seeker; ascetic; elder",
+        "gloss": "father; a respectful address to a holy man",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dohāṅ",
-        "gloss": "of both; on both (Punjabi oblique plural)",
+        "gloss": "of both; on both",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gal",
-        "gloss": "neck; throat (Punjabi)",
+        "gloss": "neck",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2231,35 +2231,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kahat Kabīr suno morī lo'ī",
-    "english": "{0:Says}{1: Kabīr:}{2: listen,}{3: my}{4: Loi,}",
+    "english": "{0:Says }{1:Kabīr: }{2:listen, }{3:my }{4:Loī,}",
     "words": [
       {
         "roman": "Kahat",
-        "gloss": "says; speaks (present participle used as finite verb)",
+        "gloss": "says; speaks",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kabīr",
-        "gloss": "poet-saint",
+        "gloss": "the poet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suno",
-        "gloss": "listen; hear (imperative plural/respectful)",
+        "gloss": "listen; hear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "morī",
-        "gloss": "my (feminine possessive pronoun)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lo'ī",
-        "gloss": "Kabīr's companion / disciple",
+        "gloss": "Kabīr’s wife and disciple; Loī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2314,11 +2314,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ham na kisī ke hamrā na ko'ī",
-    "english": "{0,3:We belong to}{1,2: no one,}{5: nor does}{6: anyone}{4: belong to us.}",
+    "english": "{0,3:I belong to }{1,2:no one, }{5:and no }{6:one }{4:belongs to me.}",
     "words": [
       {
         "roman": "Ham",
-        "gloss": "we; also used by an individual speaker for I",
+        "gloss": "I; we",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2330,19 +2330,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kisī",
-        "gloss": "anyone's (oblique indefinite pronoun)",
+        "gloss": "someone; anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of; belonging to (genitive postposition)",
+        "gloss": "of; belonging to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hamrā",
-        "gloss": "our; ours; of us (Braj/Eastern Hindi possessive)",
+        "gloss": "mine; ours",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2354,7 +2354,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko'ī",
-        "gloss": "anyone (indefinite pronoun)",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2415,47 +2415,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ham jo mareṅge to royo na ko'ī",
-    "english": "{1:When}{0: we}{2: die,}{3: let}{5: no}{6: one}{4: weep!}",
+    "english": "{1:When }{0:I }{2:die, }{3:then }{5:let no }{6:one }{4:weep!}",
     "words": [
       {
         "roman": "Ham",
-        "gloss": "we; I (first-person plural)",
+        "gloss": "I; we",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "if; when (conditional conjunction)",
+        "gloss": "if; when",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mareṅge",
-        "gloss": "die (first-person plural future)",
+        "gloss": "will die",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "then (correlative particle)",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "royo",
-        "gloss": "weep; mourn (imperative / subjunctive plural)",
+        "gloss": "weep; mourn",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "do not; let not (prohibitive particle)",
+        "gloss": "do not; let not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko'ī",
-        "gloss": "anyone (indefinite pronoun subject)",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2570,11 +2570,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Woh aur hoṅge jinheṅ maut ā'egī Bedam, nigāh-e-yār se pā'ī hai zindagī maiṅ ne",
-    "english": "{0,2:It is }{1:others }{3:to whom }{4:death }{5:will come, }{6:Bedam; }{8:through }{7:the Beloved’s gaze, }{12,13:I }{10:have }{9:received }{11:life.}",
+    "english": "{0,2:They must be }{1:others }{3:to whom }{4:death }{5:will come, }{6:Bedam; }{7,8:from the Beloved’s glance }{12,13:I }{10:have }{9:found }{11:life.}",
     "words": [
       {
         "roman": "Woh",
-        "gloss": "those; they (distal demonstrative plural)",
+        "gloss": "those; they",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2586,55 +2586,55 @@ window.SONG_LINES = {
       },
       {
         "roman": "hoṅge",
-        "gloss": "must be; will be (third-person plural future copula)",
+        "gloss": "must be; will be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jinheṅ",
-        "gloss": "whom; to whom (dative relative pronoun)",
+        "gloss": "whom; to whom",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maut",
-        "gloss": "death (feminine subject)",
+        "gloss": "death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā'egī",
-        "gloss": "will come (third-person singular feminine future)",
+        "gloss": "will come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bedam,",
-        "gloss": "pen name of Sufi poet Bedam Shah Warsi",
+        "gloss": "breathless; the Sufi poet Bedam Shāh Vārsī; Bedam",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nigāh-e-yār",
-        "gloss": "glance of the Beloved; gaze of the Friend (Persian ezafe compound)",
+        "gloss": "the Beloved’s glance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "from; through (instrumental/ablative postposition)",
+        "gloss": "from; through",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pā'ī",
-        "gloss": "obtained; received (feminine singular perfective participle)",
+        "gloss": "obtained; received",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "have (present auxiliary)",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2652,7 +2652,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "by (ergative postposition)",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2767,7 +2767,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jīwnā kyā agyān hai marnā kyā hai gyān in donoṅ se čẖūṭnā jo muktī is ko jān",
-    "english": "{0,1:Living}{3: is }{2:ignorance,}{4,5: dying}{6: is }{7:knowledge;}{16: know}{12: that}{11: release}{10: from}{8,9: both of these}{13,14,15: is liberation.}",
+    "english": "{1:What is }{0:living? }{2,3:Ignorance. }{5:What is }{4:dying? }{6,7:Knowledge. }{11:To be free }{10:of }{8,9:them both: }{16:know }{12,14,15:that to be }{13:liberation.}",
     "words": [
       {
         "roman": "Jīwnā",
@@ -2777,7 +2777,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kyā",
-        "gloss": "what; indeed (explicative/interrogative particle)",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2789,7 +2789,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "is (present singular copula)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2801,13 +2801,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kyā",
-        "gloss": "what; indeed (explicative/interrogative particle)",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is (present singular copula)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2819,31 +2819,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "in",
-        "gloss": "these (oblique demonstrative plural)",
+        "gloss": "these",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "donoṅ",
-        "gloss": "both (oblique plural)",
+        "gloss": "both",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "from (ablative postposition)",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "čẖūṭnā",
-        "gloss": "becoming released; freedom (verbal noun / infinitive)",
+        "gloss": "becoming released; freedom",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "which; that which (relative pronoun)",
+        "gloss": "which; that which",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2855,19 +2855,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "is",
-        "gloss": "this (proximal oblique pronoun)",
+        "gloss": "this",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "as; to (accusative postposition)",
+        "gloss": "as; to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jān",
-        "gloss": "know; recognize (imperative singular)",
+        "gloss": "know; recognize",
         "concept_key": "",
         "preserve_in_english": false
       }

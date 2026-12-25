@@ -71,7 +71,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ab to mujhko batā mere sāī̃",
-    "english": "{0,1:Now }{3:tell }{2:me, }{4:my }{5:Sai,}",
+    "english": "{0,1:Now }{3:tell }{2:me, }{4:my }{5:Sāī,}",
     "words": [
       {
         "roman": "ab",
@@ -81,7 +81,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "at least; indeed",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -93,7 +93,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "batā",
-        "gloss": "tell; explain",
+        "gloss": "tell",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -148,7 +148,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tumhāre caraṇ kaise choṛ dūṅgā",
-    "english": "{2:how }{3,4:will I let go of }{0:your }{1:feet?}",
+    "english": "{2:how }{3,4:am I to let go of }{0:your }{1:feet?}",
     "words": [
       {
         "roman": "tumhāre",
@@ -158,7 +158,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "caraṇ",
-        "gloss": "feet; venerable feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -170,13 +170,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "choṛ",
-        "gloss": "leave; abandon (stem)",
+        "gloss": "leave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūṅgā",
-        "gloss": "will give / will let go (auxiliary)",
+        "gloss": "will I",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -225,35 +225,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "abhī to tumse prīt lagī hai",
-    "english": "{0,1:Only just now }{3:has love }{2:for you }{4,5:taken hold,}",
+    "english": "{0,1:Only now }{5:has }{3:love }{2:for you }{4:taken hold;}",
     "words": [
       {
         "roman": "abhī",
-        "gloss": "just now; right now",
+        "gloss": "just now",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed; only",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumse",
-        "gloss": "with you; toward you",
+        "gloss": "for you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prīt",
-        "gloss": "love; devotional affection",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagī",
-        "gloss": "attached; taken hold (feminine perfective)",
+        "gloss": "taken hold",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -308,29 +308,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "patit hū̃ phir bhī tumko cāhā",
-    "english": "{1:I am }{0:fallen, }{2,3:yet still }{5:I have loved }{4:you;}",
+    "english": "{1:I am }{0:fallen, }{2,3:and still }{5:I have loved }{4:you:}",
     "words": [
       {
         "roman": "patit",
-        "gloss": "fallen; sinful; degraded",
+        "gloss": "fallen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hū̃",
-        "gloss": "[I] am",
+        "gloss": "I am",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phir",
-        "gloss": "then; yet",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "even; also",
+        "gloss": "even",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -342,7 +342,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cāhā",
-        "gloss": "loved; desired; longed for",
+        "gloss": "loved",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -385,17 +385,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "patit pāvan hai nām tumhārā",
-    "english": "{0,1:Purifier of the fallen }{2:is }{4:your }{3:name.}",
+    "english": "{1:Purifier }{0:of the fallen }{2:is }{4:your }{3:name.}",
     "words": [
       {
         "roman": "patit",
-        "gloss": "fallen; degraded",
+        "gloss": "fallen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāvan",
-        "gloss": "purifier; sanctifier",
+        "gloss": "purifier",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -407,7 +407,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "title; name",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -462,17 +462,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jin caraṇõ mẽ tīrath base haĩ",
-    "english": "{0,1:Those feet }{2:where }{3:sacred pilgrimage shrines }{4,5:dwell,}",
+    "english": "{0,1:Those feet }{2:where }{3:all holy places }{4,5:live,}",
     "words": [
       {
         "roman": "jin",
-        "gloss": "which; in whose (oblique relative plural)",
+        "gloss": "which",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇõ",
-        "gloss": "feet (oblique plural)",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -484,13 +484,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tīrath",
-        "gloss": "sacred places; pilgrimage shrines",
+        "gloss": "holy places of pilgrimage",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "base",
-        "gloss": "settled; dwelling (masculine plural perfective)",
+        "gloss": "dwelling",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -545,41 +545,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jin pairõ ko muni dhote haĩ",
-    "english": "{0,1,2:those feet }{3:the sages }{4,5:wash,}",
+    "english": "{0,1:those feet }{2,3:that sages }{4,5:wash,}",
     "words": [
       {
         "roman": "jin",
-        "gloss": "which (oblique relative plural)",
+        "gloss": "which",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pairõ",
-        "gloss": "feet (oblique plural)",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[accusative marker]",
+        "gloss": "marks what is acted on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muni",
-        "gloss": "sages; ascetics",
+        "gloss": "sages",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhote",
-        "gloss": "wash (masculine plural imperfective)",
+        "gloss": "wash",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haĩ",
-        "gloss": "do; are",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -634,17 +634,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jin caraṇõ mẽ merā jīvan basā hai",
-    "english": "{0,1:those feet }{2:where }{3:my }{4:life }{5,6:has its home—}",
+    "english": "{0,1:those feet }{2:where }{3:my }{4:life }{5,6:has made its home,}",
     "words": [
       {
         "roman": "jin",
-        "gloss": "which; in whose (oblique relative plural)",
+        "gloss": "which",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇõ",
-        "gloss": "feet (oblique plural)",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -662,13 +662,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīvan",
-        "gloss": "life; existence",
+        "gloss": "life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "basā",
-        "gloss": "settled; established (masculine singular perfective)",
+        "gloss": "settled",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -723,7 +723,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaise un caraṇõ ko choṛ dūṅgā",
-    "english": "{0:how }{4,5:will I let go of }{1:those }{2,3:feet?}",
+    "english": "{0:how }{4,5:am I to let go of }{1:those }{2,3:feet?}",
     "words": [
       {
         "roman": "kaise",
@@ -733,31 +733,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "un",
-        "gloss": "those (oblique plural)",
+        "gloss": "those",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇõ",
-        "gloss": "feet (oblique plural)",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[accusative marker]",
+        "gloss": "marks what is acted on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "choṛ",
-        "gloss": "leave; abandon (stem)",
+        "gloss": "leave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dūṅgā",
-        "gloss": "will give / will let go (auxiliary)",
+        "gloss": "will I",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -806,11 +806,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "marnā ye merā jīvan hai bahānā",
-    "english": "{1:This }{0:dying }{2,3:and living of mine }{4:is }{5:a pretext,}",
+    "english": "{0:This dying, }{1:this }{3:life }{2:of mine }{4:is }{5:only an excuse}",
     "words": [
       {
         "roman": "marnā",
-        "gloss": "dying; to die (verbal noun)",
+        "gloss": "dying",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -828,7 +828,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīvan",
-        "gloss": "living; life",
+        "gloss": "life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -840,7 +840,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bahānā",
-        "gloss": "pretext; excuse; outward show",
+        "gloss": "excuse",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -895,7 +895,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sab kuch choṛ ke tujhko hī pānā",
-    "english": "{2,3:having left }{0,1:everything }behind, {6:to attain }{4:you }{5:alone.}",
+    "english": "{2,3:to leave }{0,1:everything }{6:and come }{5:to none but }{4:you.}",
     "words": [
       {
         "roman": "sab",
@@ -905,19 +905,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuch",
-        "gloss": "something (sab kuch = everything)",
+        "gloss": "whatever there is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "choṛ",
-        "gloss": "abandon; leave",
+        "gloss": "leave",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having (conjunctive marker)",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -929,13 +929,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone; only (emphatic)",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pānā",
-        "gloss": "to attain; obtaining (verbal noun)",
+        "gloss": "to reach, to find",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -990,23 +990,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jab tak śrī sāī̃ śaraṇ nā doge",
-    "english": "{0,1,5:Until }{6:You grant }{4:refuge, }{2:Shri }{3:Sai,}",
+    "english": "{0,1:As long as }{5:you do not }{6:give me }{4:shelter, }{2:Śrī }{3:Sāī,}",
     "words": [
       {
         "roman": "jab",
-        "gloss": "when (relative)",
+        "gloss": "when",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tak",
-        "gloss": "until; up to (jab tak = as long as / until)",
+        "gloss": "as long as",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "revered; holy (honorific prefix)",
+        "gloss": "revered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1018,7 +1018,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇ",
-        "gloss": "refuge; shelter",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1030,7 +1030,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "doge",
-        "gloss": "will give (2nd person polite future)",
+        "gloss": "will give",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1073,7 +1073,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tumhāre caraṇ kabhī nā choṛūṅgā",
-    "english": "{4:I will }{2,3:never }{4:leave }{0:your }{1:feet.}",
+    "english": "{2,3:I will never }{4:let go of }{0:your }{1:feet.}",
     "words": [
       {
         "roman": "tumhāre",
@@ -1083,25 +1083,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "caraṇ",
-        "gloss": "feet; holy feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kabhī",
-        "gloss": "ever; at any time",
+        "gloss": "ever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "not (kabhī nā = never)",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "choṛūṅgā",
-        "gloss": "will leave; will abandon (1st person masculine future)",
+        "gloss": "will leave",
         "concept_key": "",
         "preserve_in_english": false
       }

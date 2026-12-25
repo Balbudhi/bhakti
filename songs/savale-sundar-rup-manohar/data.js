@@ -77,7 +77,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāvaḷe sundar rūp manohar",
-    "english": "{0:The dark}, {1:beautiful}, {3:heart-captivating} {2:form}—",
+    "english": "{0:Dark,}{1: beautiful,}{2: the form}{3: that steals the heart:}",
     "words": [
       {
         "roman": "sāvaḷe",
@@ -129,7 +129,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāho nirantar hṛdayī mājhe",
-    "english": "{0:may it remain} {1:always} {2:in} {3:my} {2:heart}.",
+    "english": "{0:may it stay}{1: forever}{2: in}{3: my}{2: heart.}",
     "words": [
       {
         "roman": "rāho",
@@ -193,7 +193,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āṇik kāhī icchā āmhā nāhī cāḍ",
-    "english": "{3:We} {4:have no} {2:desire} {5:or longing} {0,1:for anything else};",
+    "english": "{3:We}{4: have no}{2: wish}{5: or craving}{1: for anything}{0: else;}",
     "words": [
       {
         "roman": "āṇik",
@@ -217,7 +217,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cāḍ",
-        "gloss": "longing; concern for obtaining something"
+        "gloss": "craving"
       }
     ],
     "nameTable": false,
@@ -253,7 +253,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tujhe nām goḍ pāṇḍuraṅgā",
-    "english": "{0:your} {1:name is} {2:sweet}, {3:O Pāṇḍuraṅga}.",
+    "english": "{0:your}{1: name}{2: is sweet,}{3: Pāṇḍuraṅga.}",
     "words": [
       {
         "roman": "tujhe",
@@ -311,15 +311,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "janmo janmī aise māgitale tujh",
-    "english": "{0,1:Birth after birth}, {3:we have asked} {4:you} {2:for this};",
+    "english": "{0:Birth}{1: after birth}{3: we have asked}{4: you}{2: for this;}",
     "words": [
       {
         "roman": "janmo",
-        "gloss": "birth; first member of the birth-after-birth expression"
+        "gloss": "birth"
       },
       {
         "roman": "janmī",
-        "gloss": "in each birth; second member of the repeated-birth idiom"
+        "gloss": "in birth after birth"
       },
       {
         "roman": "aise",
@@ -355,15 +355,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "janmo janmī",
-    "english": "{0,1:Birth after birth}…",
+    "english": "{0:Birth}{1: after birth…}",
     "words": [
       {
         "roman": "janmo",
-        "gloss": "birth; first member of the repeated-birth expression"
+        "gloss": "birth"
       },
       {
         "roman": "janmī",
-        "gloss": "in each birth; second member of the repeated-birth idiom"
+        "gloss": "in birth after birth"
       }
     ],
     "nameTable": false,
@@ -399,7 +399,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āmhāsī sahaj dyāve ātā",
-    "english": "{3:Now}, {2:give it} {0:to us} {1:readily}.",
+    "english": "{3:now}{1: simply}{2: give it}{0: to us.}",
     "words": [
       {
         "roman": "āmhāsī",
@@ -407,7 +407,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sahaj",
-        "gloss": "readily; without difficulty"
+        "gloss": "simply, freely"
       },
       {
         "roman": "dyāve",
@@ -457,7 +457,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā mhaṇe tuj aise dayāḷ",
-    "english": "{0:Tukā} {1:says}: {4:compassionate ones} {3:like} {2:you}—",
+    "english": "{0:Tukā}{1: says:}{4: for any as kind}{3: as}{2: you}",
     "words": [
       {
         "roman": "tukā",
@@ -477,7 +477,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dayāḷ",
-        "gloss": "compassionate ones"
+        "gloss": "kind, compassionate ones"
       }
     ],
     "nameTable": false,
@@ -501,7 +501,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā mhaṇe",
-    "english": "{0:Tukā} {1:says}…",
+    "english": "{0:Tukā}{1: says…}",
     "words": [
       {
         "roman": "tukā",
@@ -545,7 +545,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dhuṇḍītā sakaḷ nāhī āmhā",
-    "english": "{0:though we search} {1:everywhere}, {3:we find} {2:none}.",
+    "english": "{0:we search}{1: everywhere}{3: and we find}{2: none.}",
     "words": [
       {
         "roman": "dhuṇḍītā",
@@ -553,7 +553,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sakaḷ",
-        "gloss": "everywhere; the whole field of search"
+        "gloss": "everywhere"
       },
       {
         "roman": "nāhī",
@@ -579,7 +579,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāvaḷe",
-    "english": "{0:Dark}…",
+    "english": "{0:Dark…}",
     "words": [
       {
         "roman": "sāvaḷe",
@@ -718,10 +718,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 88.1,
-    "end": 94.0
+    "end": 94
   },
   {
-    "start": 94.0,
+    "start": 94,
     "end": 117.2
   },
   {
@@ -758,10 +758,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 266.3,
-    "end": 275.0
+    "end": 275
   },
   {
-    "start": 275.0,
+    "start": 275,
     "end": 290.8
   },
   {

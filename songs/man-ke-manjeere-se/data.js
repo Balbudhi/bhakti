@@ -84,11 +84,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "man ke mañjīre se sā̃sõ kī tāl pe",
-    "english": "{2,3:With the cymbals }{0,1:of the mind, }{6,7:to the beat }{5:of }{4:breaths,}",
+    "english": "{3:With }{2:the little cymbals }{0,1:of the heart, }{7:to }{6:the beat }{5:of }{4:your breaths,}",
     "words": [
       {
         "roman": "man",
-        "gloss": "mind; inner heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -100,13 +100,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mañjīre",
-        "gloss": "cymbals; finger cymbals",
+        "gloss": "small hand-cymbals",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "with; by means of",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -124,13 +124,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāl",
-        "gloss": "rhythm; beat",
+        "gloss": "beat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pe",
-        "gloss": "on; to",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -191,11 +191,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "man mẽ khayāl leke sāī̃ ko pukār le",
-    "english": "{0,1:In your heart, }{3:hold }{2:the thought of him }and {6,7:call upon }{4,5:Sāī.}",
+    "english": "{3:hold }{2:the thought of him }{1:in }{0:your heart }{6,7:and call }{5:to }{4:Sāī.}",
     "words": [
       {
         "roman": "man",
-        "gloss": "mind; heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -207,37 +207,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "khayāl",
-        "gloss": "thought; contemplation; remembrance",
+        "gloss": "thought",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "leke",
-        "gloss": "taking; holding",
+        "gloss": "holding",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to; (accusative/dative marker)",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pukār",
-        "gloss": "call out; summon",
+        "gloss": "calling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take; (reflexive/benefactive auxiliary)",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -298,11 +298,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śirḍī kā bābā vo, kāśī aur kābā vo",
-    "english": "{3:He is }{2:the Baba }{0,1:of Shirdi, }{7:he is }{4:Kashi }{5:and }{6:the Kaaba,}",
+    "english": "{3:He is }{2:the Bābā }{1:of }{0:Śirḍī, }{7:he is }{4:Kāśī }{5:and }{6:the Kaaba;}",
     "words": [
       {
         "roman": "śirḍī",
-        "gloss": "town associated with Sāī Bābā",
+        "gloss": "village in Mahārāṣṭra; Sāī Bābā’s home",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -314,19 +314,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vo,",
-        "gloss": "he; that one,",
+        "gloss": "he",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāśī",
-        "gloss": "sacred Hindu pilgrimage city of Varanasi",
+        "gloss": "city of light; Śiva’s city, Vārāṇasī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -338,13 +338,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kābā",
-        "gloss": "Kaaba (sacred Islamic sanctuary of Mecca)",
+        "gloss": "the Kaaba, holy house at Mecca",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vo",
-        "gloss": "he; that one",
+        "gloss": "he",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -411,7 +411,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ā̃khõ mẽ pyār se bharke sāī̃ ko nihār le",
-    "english": "{4:Filling }{0,1:your eyes }{3:with }{2:love, }{7,8:gaze upon }{5,6:Sai.}",
+    "english": "{4:fill }{0,1:your eyes }{3:with }{2:love }{7,8:and gaze }{6:on }{5:Sāī.}",
     "words": [
       {
         "roman": "ā̃khõ",
@@ -427,7 +427,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pyār",
-        "gloss": "love; affection; devotion",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -439,31 +439,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "bharke",
-        "gloss": "having filled; filling",
+        "gloss": "filling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to; (accusative marker)",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nihār",
-        "gloss": "gaze upon; behold",
+        "gloss": "gazing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take; (reflexive/benefactive auxiliary)",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -530,7 +530,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "is jag kī prīt bairī kām tere āe nā",
-    "english": "{2,3:The love }{0,1:of this world, }{4:an enemy, }{8:will not }{5,6,7:come to your aid,}",
+    "english": "{0,1,2:This world’s }{3:love }{4:is an enemy, }{7:it will be }{8:no }{5:use }{6:to you;}",
     "words": [
       {
         "roman": "is",
@@ -552,31 +552,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "prīt",
-        "gloss": "love; worldly affection",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bairī",
-        "gloss": "enemy; adversarial",
+        "gloss": "enemy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kām",
-        "gloss": "use; avail; assistance",
+        "gloss": "use",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tere",
-        "gloss": "your; to you",
+        "gloss": "to you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āe",
-        "gloss": "comes; will come",
+        "gloss": "comes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -637,11 +637,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bandhan kā prem dhāgā pār lagāe nā",
-    "english": "{2,3:The thread of love }{0,1:that binds you }{6:will not }{4,5:ferry you across,}",
+    "english": "{0,1:the binding }{3:thread }{2:of love }{6:will not }{4,5:bring you across.}",
     "words": [
       {
         "roman": "bandhan",
-        "gloss": "bondage; worldly attachment",
+        "gloss": "bondage",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -653,7 +653,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prem",
-        "gloss": "love; affection",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -665,13 +665,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pār",
-        "gloss": "across; to the opposite shore",
+        "gloss": "across",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāe",
-        "gloss": "takes across; ferries",
+        "gloss": "brings to shore",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -744,7 +744,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jīvan kī rīt ko tū thoṛā sā sudhār le",
-    "english": "{4,7,8:Improve }{2,3:the way }{0,1:you live }{5,6:a little,}",
+    "english": "{7,8:Mend }{4:your }{2,3:ways }{0,1:of living, }{5,6:just a little;}",
     "words": [
       {
         "roman": "jīvan",
@@ -760,13 +760,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rīt",
-        "gloss": "way; custom; manner of conduct",
+        "gloss": "ways",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "(accusative marker)",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -784,19 +784,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sā",
-        "gloss": "bit; somewhat",
+        "gloss": "just",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sudhār",
-        "gloss": "reform; amend; improve",
+        "gloss": "setting right",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take; (reflexive/benefactive auxiliary)",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -851,23 +851,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jitnī milī haĩ sā̃sẽ utnī guzār le",
-    "english": "{0:However many }{3:breaths }{1,2:you receive, }{4,5,6:spend them all,}",
+    "english": "{0:however many }{3:breaths }{1,2:you were given, }{5,6:spend }{4:every one;}",
     "words": [
       {
         "roman": "jitnī",
-        "gloss": "as many as; however many",
+        "gloss": "as many",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "milī",
-        "gloss": "received; allotted",
+        "gloss": "given",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haĩ",
-        "gloss": "are; have been",
+        "gloss": "have been",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -879,19 +879,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "utnī",
-        "gloss": "that many; so many",
+        "gloss": "that many",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guzār",
-        "gloss": "spend; pass; live out",
+        "gloss": "spending",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take; (reflexive/benefactive auxiliary)",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -946,11 +946,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāī̃ ke caraṇõ mẽ jīvan guzār le",
-    "english": "{2,3:At the feet }{0,1:of Sai, }{5,6:spend }{4:your life.}",
+    "english": "{3:at }{0,1:Sāī’s }{2:feet }{5,6:spend }{4:your life.}",
     "words": [
       {
         "roman": "sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -962,13 +962,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "caraṇõ",
-        "gloss": "feet; sacred feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mẽ",
-        "gloss": "at; in",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -980,13 +980,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "guzār",
-        "gloss": "spend; pass; live out",
+        "gloss": "spending",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take; (reflexive/benefactive auxiliary)",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1047,11 +1047,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāī̃ se prīt karke lok vo sudhār le",
-    "english": "{2,3:By loving }{0,1:Sai, }{6,7:redeem }{5:that }{4:world.}",
+    "english": "{2,3:Love }{0,1:Sāī, }{6,7:and set right }{5:that other }{4:world.}",
     "words": [
       {
         "roman": "sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1063,37 +1063,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "prīt",
-        "gloss": "love; devotional bond",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karke",
-        "gloss": "having made; forming",
+        "gloss": "making",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lok",
-        "gloss": "world; realm (the hereafter / other world)",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vo",
-        "gloss": "that",
+        "gloss": "he",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sudhār",
-        "gloss": "reform; redeem; make good",
+        "gloss": "setting right",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "take; (reflexive/benefactive auxiliary)",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       }

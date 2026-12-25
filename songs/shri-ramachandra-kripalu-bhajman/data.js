@@ -149,7 +149,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāgam",
-        "gloss": "one whose side: accusative",
+        "gloss": "one whose side",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -221,7 +221,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cāpam",
-        "gloss": "one who holds a bow: cāpa, accusative",
+        "gloss": "one who holds a bow: cāpa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -293,7 +293,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nātham",
-        "gloss": "the protector and sovereign: accusative",
+        "gloss": "the protector and sovereign",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -355,53 +355,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śrī Rāmacandra kṛpālu bhaju mana haraṇa bhavabhaya dāruṇam",
-    "english": "{4:O mind, }{3:worship }{2:compassionate }{0:Śrī }{1:Rāmacandra, }{5:the dispeller of }{7:the fearsome }{6:dread of worldly existence.}",
+    "english": "{4:O mind, }{3:worship }{2:compassionate }{0:Śrī }{1:Rāmacandra, }{5:who takes away }{7:the terrible }{6:fear of birth and death.}",
     "words": [
       {
         "roman": "Śrī",
-        "gloss": "radiant; venerable [auspicious honorific prefix]",
+        "gloss": "radiant, revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Rāmacandra",
-        "gloss": "Rāma the moon-like delight",
+        "gloss": "Rāma, lovely as the moon; prince of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpālu",
-        "gloss": "merciful; compassionate",
+        "gloss": "compassionate",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaju",
-        "gloss": "worship!; sing praise to!; adore!",
+        "gloss": "worship, sing to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "O mind! [sensory and deliberative mind]",
+        "gloss": "O mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haraṇa",
-        "gloss": "dispeller; remover; one who carries away",
+        "gloss": "taking away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhavabhaya",
-        "gloss": "the dread of worldly existence [bhava-bhaya]",
+        "gloss": "fear of the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāruṇam",
-        "gloss": "dreadful; severe; fearsome",
+        "gloss": "terrible",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -463,7 +463,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Navakañja locana kañja mukha kara kañja pada kañjāruṇam",
-    "english": "{1:With eyes }{0:like fresh lotuses, }{2:a lotus }{3:face, }{5:lotus }{4:hands, }{6:and feet }{7:reddish like a lotus.}",
+    "english": "{1:His eyes are }{0:fresh lotuses, }{3:his face }{2:a lotus, }{4:his hands }{5:lotuses, }{6:his feet }{7:lotus-red.}",
     "words": [
       {
         "roman": "Navakañja",
@@ -473,7 +473,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "locana",
-        "gloss": "eyes; [having] eyes",
+        "gloss": "eyes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -485,13 +485,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mukha",
-        "gloss": "face; [having a] face",
+        "gloss": "face",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "hands; [having] hands",
+        "gloss": "hands",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -509,7 +509,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kañjāruṇam",
-        "gloss": "reddish like a red lotus [kañja-aruṇam]",
+        "gloss": "red as a lotus",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -715,17 +715,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Paṭapīta mānahu taḍita ruci śuci naumi janaka sutāvaram",
-    "english": "{0:his yellow garments }{1:gleaming as though }{4:with the pure }{3:radiance of }{2:lightning—}{5:I bow to }{6:Janaka’s }{7:daughter’s consort.}",
+    "english": "{0:his yellow robes }{1:like }{4:the pure }{3:flash }{2:of lightning—}{5:I bow to }{7:the chosen husband of }{6:Janaka’s }{7:daughter.}",
     "words": [
       {
         "roman": "Paṭapīta",
-        "gloss": "yellow garments [paṭa-pīta]",
+        "gloss": "yellow robes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mānahu",
-        "gloss": "as if; as though [poetic particle of utprekṣā]",
+        "gloss": "as though",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -737,31 +737,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "ruci",
-        "gloss": "radiance; brilliance; flash",
+        "gloss": "flash, radiance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śuci",
-        "gloss": "pure; bright; spotless",
+        "gloss": "pure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "naumi",
-        "gloss": "I bow to; I revere",
+        "gloss": "I bow to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janaka",
-        "gloss": "of Janaka [king of Mithilā]",
+        "gloss": "king of Mithilā; Sītā’s father; Janaka",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sutāvaram",
-        "gloss": "the chosen husband of the daughter [sutā-varam]",
+        "gloss": "chosen husband of the daughter",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1033,23 +1033,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhaju dīnabandhu dineśa dānava daitya vaṁśa nikandanam",
-    "english": "{0:Worship }{1:the friend of the humble, }{2:the lord of day, }{6:the destroyer of }{5:the lineage of }{3:demons }{4:and titans,}",
+    "english": "{0:Worship }{1:the friend of the poor, }{2:the sun, lord of day, }{6:destroyer of }{5:the race of }{3:demons }{4:and titans,}",
     "words": [
       {
         "roman": "Bhaju",
-        "gloss": "worship!; adore!; sing praise to!",
+        "gloss": "worship, sing to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīnabandhu",
-        "gloss": "friend and protector of the humble [dīna-bandhu]",
+        "gloss": "friend of the poor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dineśa",
-        "gloss": "sun-like lord; lord of day [dina-īśa]",
+        "gloss": "lord of day, the sun",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1067,13 +1067,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaṁśa",
-        "gloss": "lineage; clan; race",
+        "gloss": "race",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nikandanam",
-        "gloss": "destroyer; uprooter; exterminator",
+        "gloss": "destroyer",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1123,7 +1123,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Raghunanda ānandakanda kośala canda daśaratha nandanam",
-    "english": "{0:the delight of Raghu, }{1:the root of supreme bliss, }{3:the moon of }{2:Kosala, }{5:and the gladdening son of }{4:Dasharatha.}",
+    "english": "{0:the delight of Raghu, }{1:the root of supreme bliss, }{3:the moon of }{2:Kosala, }{5:and the gladdening son of }{4:Daśaratha.}",
     "words": [
       {
         "roman": "Raghunanda",
@@ -1219,7 +1219,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Iti vadati tulasīdāsa śaṅkara śeṣa muni mana rañjanam",
-    "english": "{0:Thus }{1:speaks }{2:Tulsidas: }{7:O delighter of }{6:the minds of }{3:Śaṅkara, }{4:Śeṣa, }{5:and the sages,}",
+    "english": "{0:Thus }{1:speaks }{2:Tulsīdās: }{7:O delighter of }{6:the minds of }{3:Śaṅkara, }{4:Śeṣa, }{5:and the sages,}",
     "words": [
       {
         "roman": "Iti",
@@ -1333,11 +1333,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mama hṛdaya kañja nivāsa kuru kāmādi khala dala gañjanam",
-    "english": "{4:make }{3:your abode }{2:in the lotus of }{0:my }{1:heart, }{8:O crusher of }{6:the wicked }{7:army of }{5:lust and allied vices.}",
+    "english": "{4:make }{3:your home }{2:in the lotus of }{0:my }{1:heart, }{8:you who crush }{6:the wicked }{7:army of }{5:lust and its kind.}",
     "words": [
       {
         "roman": "Mama",
-        "gloss": "my; of me",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1355,37 +1355,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "nivāsa",
-        "gloss": "dwelling; abode; residence",
+        "gloss": "home",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuru",
-        "gloss": "make!; take up!",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāmādi",
-        "gloss": "lust and allied passions [kāma-ādi]",
+        "gloss": "lust and the rest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khala",
-        "gloss": "wicked; vile",
+        "gloss": "wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dala",
-        "gloss": "army; horde; troop",
+        "gloss": "army",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gañjanam",
-        "gloss": "crusher; subduer; destroyer",
+        "gloss": "one who crushes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1469,7 +1469,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "he",
-        "gloss": "O! [vocative interjection]",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },

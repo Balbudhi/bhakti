@@ -58,11 +58,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Calāpathara gīta",
-    "english": "{1:Song }{0:of the pathway}",
+    "english": "{1:The song }{0:of the road}",
     "words": [
       {
         "roman": "Calāpathara",
-        "gloss": "of the pathway",
+        "gloss": "of the road we walk",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -129,7 +129,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Janma mṛtyura dui sīmābindu bhitarē jībana ēka calāpatha.",
-    "english": "{4:Between }{2:the two }{3:boundary points }{0:of birth }{1:and death, }{5:life }{6:is a }{7:pathway.}",
+    "english": "{4:Between }{2:the two }{3:boundary points }{0:of birth }{1:and death, }{5:life }{6:is a }{7:road we walk.}",
     "words": [
       {
         "roman": "Janma",
@@ -157,7 +157,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhitarē",
-        "gloss": "inside / between",
+        "gloss": "between",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -169,13 +169,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ēka",
-        "gloss": "a / one",
+        "gloss": "a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "calāpatha.",
-        "gloss": "pathway",
+        "gloss": "road to be walked",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -296,17 +296,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Puṇyātmā, pāpātmā, rājā, raṅka, jōgī, bhōgī, sabhiē̃ nijara sīmita jībanayātrāku samāpta kari mahākāḷara ataḷagarbharē bilīna hōiyānti.",
-    "english": "{0:The virtuous, }{1:the sinful, }{2:the king, }{3:the pauper, }{4:the ascetic, }{5:the pleasure-seeker—}{6:all, }{11:having }{10:completed }{7:their own }{8:finite }{9:journey of life, }{14,15:dissolve }{13:into the bottomless womb }{12:of Mahākāla.}",
+    "english": "{0:The good }{1:and the sinful, }{2:the king }{3:and the pauper, }{4:the yogi }{5:and the pleasure-seeker: }{6:all }{10,11:finish }{7:their own }{8:brief }{9:journey of life }{14:and dissolve }{15:away }{13:in the fathomless womb }{12:of Mahākāla.}",
     "words": [
       {
         "roman": "Puṇyātmā,",
-        "gloss": "virtuous soul / righteous person",
+        "gloss": "virtuous person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāpātmā,",
-        "gloss": "sinful soul / wrongdoer",
+        "gloss": "sinful person",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -318,79 +318,79 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅka,",
-        "gloss": "pauper / beggar",
+        "gloss": "pauper",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jōgī,",
-        "gloss": "renunciant / ascetic practitioner of yoga",
+        "gloss": "ascetic; one given to yoga",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhōgī,",
-        "gloss": "pleasure-seeker / worldly enjoyer",
+        "gloss": "one given to pleasure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabhiē̃",
-        "gloss": "all / everyone",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nijara",
-        "gloss": "their own",
+        "gloss": "one’s own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sīmita",
-        "gloss": "finite / limited",
+        "gloss": "limited; bounded",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jībanayātrāku",
-        "gloss": "journey of life [accusative]",
+        "gloss": "journey of life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samāpta",
-        "gloss": "concluded / completed",
+        "gloss": "finished",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kari",
-        "gloss": "having done / having concluded",
+        "gloss": "having made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahākāḷara",
-        "gloss": "of Great Time / of Eternity",
+        "gloss": "great time, which swallows all things; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ataḷagarbharē",
-        "gloss": "in the bottomless abyss / womb",
+        "gloss": "in the bottomless womb",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bilīna",
-        "gloss": "dissolved / merged",
+        "gloss": "dissolved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hōiyānti.",
-        "gloss": "become / dissolve",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -475,7 +475,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jībanara sēhi bāṭa cālu cālu manarē anēka prakārara bhāba saṅgīta guñjarita huē.",
-    "english": "{3,4:While walking }{1:that }{2:path }{0:of life, }{6:diverse }{7:kinds of }{8:devotional }{9:music }{10,11:resound }{5:in the mind.}",
+    "english": "{3:As we walk }{4:and walk }{1:that }{2:road }{0:of life, }{6:many }{7:kinds }{9:of song }{8:born of feeling }{10,11:hum }{5:in the mind:}",
     "words": [
       {
         "roman": "Jībanara",
@@ -491,7 +491,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāṭa",
-        "gloss": "road / path",
+        "gloss": "road",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -515,7 +515,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "anēka",
-        "gloss": "many / diverse",
+        "gloss": "many",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -527,25 +527,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāba",
-        "gloss": "feeling / devotional mood",
+        "gloss": "feeling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṅgīta",
-        "gloss": "music / song",
+        "gloss": "song",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guñjarita",
-        "gloss": "resounding / humming",
+        "gloss": "humming; echoing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "huē.",
-        "gloss": "becomes / occurs",
+        "gloss": "become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -612,7 +612,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nija pāī̃, saṁsāra pāī̃, samāja pāī̃ ēbaṁ guruṅka pāī̃.",
-    "english": "{1:For }{0:oneself, }{2,3:for saṃsāra, }{5:for }{4:society, }{6:and }{7,8:for the Guru.}",
+    "english": "{1:for }{0:oneself, }{3:for }{2:home and family, }{5:for }{4:society, }{6:and }{8:for }{7:the Guru.}",
     "words": [
       {
         "roman": "Nija",
@@ -628,9 +628,9 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṁsāra",
-        "gloss": "cycle of conditioned birth and death",
-        "concept_key": "samsara",
-        "preserve_in_english": true
+        "gloss": "life in the world; home and family",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "pāī̃,",
@@ -658,7 +658,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guruṅka",
-        "gloss": "of the spiritual teacher",
+        "gloss": "the Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -761,11 +761,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ēpari anēka bāṭa cāli cāli jībātmā śēṣarē pathaśrānta ēbaṁ bītarāgī hōi guru śaraṇa khōjithāē.",
-    "english": "{3,4:Having walked }{1:many }{2:paths }{0:in this way, }{6:at last }{5:the embodied soul, }{10:having become }{7:weary of the path }{8:and }{9:dispassionate, }{13:seeks }{11,12:refuge in the Guru.}",
+    "english": "{3:Having walked }{4:and walked }{1:so many }{2:roads }{0:like this, }{5:the soul }{6:at last, }{7:tired of the road }{8:and }{10:grown }{9:free of craving, }{13:looks for }{12:shelter }{11:with the Guru.}",
     "words": [
       {
         "roman": "Ēpari",
-        "gloss": "in this way / thus",
+        "gloss": "like this",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -777,37 +777,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāṭa",
-        "gloss": "paths / roads",
+        "gloss": "roads",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cāli",
-        "gloss": "having walked",
+        "gloss": "walking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cāli",
-        "gloss": "having walked",
+        "gloss": "walking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jībātmā",
-        "gloss": "embodied soul / individual self",
+        "gloss": "living soul",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śēṣarē",
-        "gloss": "at last / in the end",
+        "gloss": "in the end",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pathaśrānta",
-        "gloss": "weary of the path / journey-exhausted",
+        "gloss": "weary of the road",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -819,7 +819,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bītarāgī",
-        "gloss": "free from worldly craving / dispassionate",
+        "gloss": "free from craving",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -831,19 +831,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "guru",
-        "gloss": "spiritual teacher",
+        "gloss": "the Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaraṇa",
-        "gloss": "refuge / shelter",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khōjithāē.",
-        "gloss": "seeks / searches for",
+        "gloss": "looks for",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -952,7 +952,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ēi calāpathara gīta sēi jībanara durlabha muhūrttaguḍikara svaralipi mātra, jāhā śāśvata ēbaṁ sarbatra guñjarita.",
-    "english": "{0:This }{2:song }{1:of the pathway }{9:is merely }{7:the musical }{8:notation }{6:of }{3:those }{5:rare }{6:moments }{4:of life, }{10:which }{11:are eternal }{12:and }{14:resounding }{13:everywhere.}",
+    "english": "{0:This }{2:song }{1:of the road }{9:is no more than }{7,8:the notes written down }{6:from }{3:those }{5:rare }{6:moments }{4:of life }{10:that }{11:are eternal }{12:and }{14:echo }{13:everywhere.}",
     "words": [
       {
         "roman": "Ēi",
@@ -962,7 +962,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "calāpathara",
-        "gloss": "of the pathway",
+        "gloss": "of the road",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -974,7 +974,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sēi",
-        "gloss": "those / that",
+        "gloss": "those",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -986,7 +986,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durlabha",
-        "gloss": "rare / precious",
+        "gloss": "rare; hard to come by",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1004,13 +1004,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lipi",
-        "gloss": "script; notation",
+        "gloss": "writing; notation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mātra,",
-        "gloss": "merely / only",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1040,7 +1040,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guñjarita.",
-        "gloss": "resounding / reverberating",
+        "gloss": "echoing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1095,7 +1095,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hē guru Gōbinda Gōsāī̃ tumē bhakatara bhābagrāhī",
-    "english": "{0:O }{1:Guru }{2:Govinda }{3:Gosain, }{4:you }{6:appreciate the inner feeling }{5:of the devotee.}",
+    "english": "{0:O }{1:Guru }{2:Govinda, }{3:Master, }{4:you }{6:receive what is in the heart }{5:of your devotee.}",
     "words": [
       {
         "roman": "Hē",
@@ -1105,19 +1105,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "guru",
-        "gloss": "spiritual teacher",
+        "gloss": "spiritual master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Gōbinda",
-        "gloss": "finder of cattle; Cowherd Lord; Kṛṣṇa",
+        "gloss": "finder and keeper of cows; the cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Gōsāī̃",
-        "gloss": "venerable master / divine lord",
+        "gloss": "master; lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1135,7 +1135,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhābagrāhī",
-        "gloss": "appreciator of inner devotional feeling",
+        "gloss": "one who receives the feeling itself",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1172,7 +1172,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Taba kṛpāra chāyā taḷē",
-    "english": "{3:Under }{2:the shade }{0:of your }{1:grace,}",
+    "english": "{3:Under }{2:the shade }{0:of your }{1:grace}",
     "words": [
       {
         "roman": "Taba",
@@ -1182,19 +1182,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛpāra",
-        "gloss": "of grace / of mercy",
+        "gloss": "of grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chāyā",
-        "gloss": "shade / sheltering shadow",
+        "gloss": "shade",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taḷē",
-        "gloss": "beneath / under",
+        "gloss": "beneath",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1225,7 +1225,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhakta āśrita sadākāḷē",
-    "english": "{0:The devotee }{1:is sheltered }{2:for all time.}",
+    "english": "{0:the devotee }{1:is sheltered }{2:for all time.}",
     "words": [
       {
         "roman": "Bhakta",
@@ -1235,13 +1235,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āśrita",
-        "gloss": "sheltered / taking refuge",
+        "gloss": "sheltered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadākāḷē",
-        "gloss": "for all time / eternally",
+        "gloss": "for all time",
         "concept_key": "",
         "preserve_in_english": false
       }

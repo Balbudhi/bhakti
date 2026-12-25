@@ -43,7 +43,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "biḍuvenēnayya",
-        "gloss": "would I let go of you, O lord? rhetorical refusal"
+        "gloss": "would I let go of you, O lord?"
       }
     ],
     "sourceWords": [
@@ -59,7 +59,7 @@ window.SONG_LINES = {
   "l002": {
     "source": "ಹನುಮ ಬಿಡುವೆನೇನಯ್ಯ",
     "roman": "hanuma biḍuvenēnayya",
-    "english": "{0:Hanuma}, {1:would I let go of you, O lord?}",
+    "english": "{0:Hanuma,}{1: would I let go of you, O lord?}",
     "words": [
       {
         "roman": "hanuma",
@@ -67,7 +67,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "biḍuvenēnayya",
-        "gloss": "would I let go of you, O lord? rhetorical refusal"
+        "gloss": "would I let go of you, O lord?"
       }
     ],
     "sourceWords": [
@@ -89,15 +89,15 @@ window.SONG_LINES = {
   "l003": {
     "source": "ಸುಮ್ಮನೆ ಬಿಡುವೆನೇನಯ್ಯ",
     "roman": "summane biḍuvenēnayya",
-    "english": "{1:Would I let go of you} {0:just like that}, {1:O lord?}",
+    "english": "{1:Would I let go of you}{0: just like that,}{1: O lord?}",
     "words": [
       {
         "roman": "summane",
-        "gloss": "simply; just like that"
+        "gloss": "just like that"
       },
       {
         "roman": "biḍuvenēnayya",
-        "gloss": "would I let go of you, O lord? rhetorical refusal"
+        "gloss": "would I let go of you, O lord?"
       }
     ],
     "sourceWords": [
@@ -119,11 +119,11 @@ window.SONG_LINES = {
   "l004": {
     "source": "ಬಿಡುವೆನೇನೋ ಹನುಮ ನಿನ್ನ",
     "roman": "biḍuvenēnō hanuma ninna",
-    "english": "{0:Would I let go of} {2:you}, {1:Hanuma}?",
+    "english": "{0:Would I let go of}{2: you,}{1: Hanuma?}",
     "words": [
       {
         "roman": "biḍuvenēnō",
-        "gloss": "would I let go? rhetorical question"
+        "gloss": "would I let go?"
       },
       {
         "roman": "hanuma",
@@ -131,7 +131,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ninna",
-        "gloss": "you; object of letting go"
+        "gloss": "you"
       }
     ],
     "sourceWords": [
@@ -159,7 +159,7 @@ window.SONG_LINES = {
   "l005": {
     "source": "ಅಡಿಗಳಿಗೆ ಶಿರವ ಕಟ್ಟಿ",
     "roman": "aḍigaḷige śirava kaṭṭi",
-    "english": "{2:Binding} {1:my head} {0:to your feet}…",
+    "english": "{2:Binding}{1: my head}{0: to your feet,}",
     "words": [
       {
         "roman": "aḍigaḷige",
@@ -199,11 +199,11 @@ window.SONG_LINES = {
   "l006": {
     "source": "ಒಡೆಯನಲ್ಲಿ ಜ್ಞಾನಭಕುತಿಯ",
     "roman": "oḍeyanalli jñānabhakutiya",
-    "english": "{1:Knowledge} {2:and devotion} {0:toward the Lord}…",
+    "english": "{1:knowledge}{2: and devotion}{0: toward our Lord…}",
     "words": [
       {
         "roman": "oḍeyanalli",
-        "gloss": "in the Lord; directed toward Hari"
+        "gloss": "toward the Lord"
       },
       {
         "roman": "jñāna",
@@ -211,7 +211,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakutiya",
-        "gloss": "devotion; bhakti, object of granting"
+        "gloss": "devotion"
       }
     ],
     "sourceWords": [
@@ -239,7 +239,7 @@ window.SONG_LINES = {
   "l007": {
     "source": "ಕೊಡುವ ತನಕ ಸುಮ್ಮನೆ ನಿನ್ನ",
     "roman": "koḍuva tanaka summane ninna",
-    "english": "{1:Until} {0:you grant them}—{3:you}, {2:just like that}…",
+    "english": "{1:Until}{0: you grant them—}{3:you,}{2: just like that…}",
     "words": [
       {
         "roman": "koḍuva",
@@ -251,11 +251,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "summane",
-        "gloss": "just like that; without obtaining the request"
+        "gloss": "just like that"
       },
       {
         "roman": "ninna",
-        "gloss": "you; object of the returning refrain"
+        "gloss": "you"
       }
     ],
     "sourceWords": [
@@ -289,15 +289,15 @@ window.SONG_LINES = {
   "l008": {
     "source": "ಹಸ್ತವನ್ನು ಎತ್ತಿದರೇನು",
     "roman": "hastavannu ettidarēnu",
-    "english": "{1:What if you raise} {0:your hand}?",
+    "english": "{1:What if you raise}{0: your hand?}",
     "words": [
       {
         "roman": "hastavannu",
-        "gloss": "your hand; object of raising"
+        "gloss": "your hand"
       },
       {
         "roman": "ettidarēnu",
-        "gloss": "what if you raise it? concessive conditional"
+        "gloss": "what if you raise it?"
       }
     ],
     "sourceWords": [
@@ -319,7 +319,7 @@ window.SONG_LINES = {
   "l009": {
     "source": "ಹಾರ ಕಾಲನು ಇಟ್ಟರೇನು",
     "roman": "hāra kālanu iṭṭarēnu",
-    "english": "{2:What if you set} {1:your foot} {0:for a leap}?",
+    "english": "{2:What if you plant}{1: your foot}{0: to spring?}",
     "words": [
       {
         "roman": "hāra",
@@ -327,11 +327,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kālanu",
-        "gloss": "the foot; object of placing"
+        "gloss": "your foot"
       },
       {
         "roman": "iṭṭarēnu",
-        "gloss": "what if you set it? concessive conditional"
+        "gloss": "what if you set it down?"
       }
     ],
     "sourceWords": [
@@ -359,7 +359,7 @@ window.SONG_LINES = {
   "l010": {
     "source": "ಭೃತ್ಯನು ನಿನ್ನವನು ನಾನು",
     "roman": "bhṛtyanu ninnavanu nānu",
-    "english": "{2:I} am {1:your} {0:servant}.",
+    "english": "{2:I}{1: am your}{0: servant.}",
     "words": [
       {
         "roman": "bhṛtyanu",
@@ -399,11 +399,11 @@ window.SONG_LINES = {
   "l011": {
     "source": "ಹಸ್ತಿವರದನ ತೋರುವ ತನಕ",
     "roman": "hastivaradana tōruva tanaka",
-    "english": "{2:Until} {1:you show me} {0:the elephant’s boon-giver}…",
+    "english": "{2:Until}{1: you show me}{0: the one who blessed the elephant…}",
     "words": [
       {
         "roman": "hastivaradana",
-        "gloss": "boon-giver to the elephant Gajendra; Viṣṇu"
+        "gloss": "granter of the elephant’s prayer; rescuer of Gajendra; Viṣṇu"
       },
       {
         "roman": "tōruva",
@@ -439,19 +439,19 @@ window.SONG_LINES = {
   "l012": {
     "source": "ಹಲ್ಲು ಮುಡಿಯ ಕಚ್ಚಿದರೇನು",
     "roman": "hallu muḍiya kaccidarēnu",
-    "english": "{2:What if you clench} {0,1:your teeth}?",
+    "english": "{2:What if you clench}{0,1: your teeth?}",
     "words": [
       {
         "roman": "hallu",
-        "gloss": "teeth; first member of tooth-edge compound"
+        "gloss": "teeth"
       },
       {
         "roman": "muḍiya",
-        "gloss": "the edges; with hallu, the biting edges of the teeth"
+        "gloss": "the biting edges"
       },
       {
         "roman": "kaccidarēnu",
-        "gloss": "what if you clench? literally bite together"
+        "gloss": "what if you clench them?"
       }
     ],
     "sourceWords": [
@@ -479,11 +479,11 @@ window.SONG_LINES = {
   "l013": {
     "source": "ಅಂಜುವೆನೇ ನಿನಗೆ ನಾನು",
     "roman": "añjuvenē ninage nānu",
-    "english": "{2:Would I} {0:be afraid} {1:of you}?",
+    "english": "{2:Would I}{0: be afraid}{1: of you?}",
     "words": [
       {
         "roman": "añjuvenē",
-        "gloss": "would I be afraid? rhetorical denial"
+        "gloss": "would I be afraid?"
       },
       {
         "roman": "ninage",
@@ -519,19 +519,19 @@ window.SONG_LINES = {
   "l014": {
     "source": "ಫುಲ್ಲನಾಭನಲ್ಲಿ ಎನ್ನ",
     "roman": "phullanābhanalli enna",
-    "english": "{1:In the }{0:lotus-}{1:navelled Lord, }{2:my}",
+    "english": "{0:On the lotus-}{1:navelled Lord,}{2: my}",
     "words": [
       {
         "roman": "phulla",
-        "gloss": "blossoming; here the blossoming lotus"
+        "gloss": "open lotus"
       },
       {
         "roman": "nābhanalli",
-        "gloss": "in the -naveled one, Viṣṇu; nābha, locative"
+        "gloss": "on him with the lotus navel; Viṣṇu"
       },
       {
         "roman": "enna",
-        "gloss": "my; qualifying the following mind"
+        "gloss": "my"
       }
     ],
     "sourceWords": [
@@ -559,11 +559,11 @@ window.SONG_LINES = {
   "l015": {
     "source": "ಮನಸ ನೀ ನಿಲ್ಲಿಸೊ ತನಕ",
     "roman": "manasa nī nilliso tanaka",
-    "english": "{0:mind—}{3:until }{1:you }{2:steady }{0:it,}",
+    "english": "{0:mind:}{3: until}{1: you}{2: hold it steady there…}",
     "words": [
       {
         "roman": "manasa",
-        "gloss": "mind; resumed as it in the English after the topicalized mind"
+        "gloss": "mind"
       },
       {
         "roman": "nī",
@@ -609,11 +609,11 @@ window.SONG_LINES = {
   "l016": {
     "source": "ಡೊಂಕು ಮೋರೆ ಬಾಲವ ತಿದ್ದಿ ಹೂಂಕರಿಸಿದರೆ",
     "roman": "ḍoṅku mōre bālava tiddi hūṃkarisidare",
-    "english": "{4:If you roar} {0,1:with your face contorted} and {2,3:your tail set}…",
+    "english": "{4:If you roar at me,}{0: twisting}{1: your face}{3: and straightening}{2: your tail,}",
     "words": [
       {
         "roman": "ḍoṅku",
-        "gloss": "crooked; contorted"
+        "gloss": "twisted"
       },
       {
         "roman": "mōre",
@@ -621,15 +621,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "bālava",
-        "gloss": "your tail; object of setting"
+        "gloss": "tail"
       },
       {
         "roman": "tiddi",
-        "gloss": "having set or arranged; made ready"
+        "gloss": "having set straight"
       },
       {
         "roman": "hūṃkarisidare",
-        "gloss": "if you roar; utter an intimidating hūṃ"
+        "gloss": "if you roar, crying “hūṃ”"
       }
     ],
     "sourceWords": [
@@ -669,7 +669,7 @@ window.SONG_LINES = {
   "l017": {
     "source": "ಅಂಜುವನಲ್ಲ",
     "roman": "añjuvanalla",
-    "english": "{0:I am not one to be afraid}.",
+    "english": "{0:I am not one to be afraid.}",
     "words": [
       {
         "roman": "añjuvanalla",
@@ -689,7 +689,7 @@ window.SONG_LINES = {
   "l018": {
     "source": "ಕಿಂಕರ ನಿನ್ನವನು ನಾನು",
     "roman": "kiṅkara ninnavanu nānu",
-    "english": "{2:I} am {1:your} {0:servant}.",
+    "english": "{2:I}{1: am your}{0: servant.}",
     "words": [
       {
         "roman": "kiṅkara",
@@ -729,15 +729,15 @@ window.SONG_LINES = {
   "l019": {
     "source": "ಪುರಂದರ ವಿಠಲನ ತೋರುವ ತನಕ",
     "roman": "purandara viṭhalana tōruva tanaka",
-    "english": "{3:Until} {2:you show me} {0:Purandara }{1:Viṭṭhala}…",
+    "english": "{3:Until}{2: you show me}{0: Purandara }{1:Viṭṭhala…}",
     "words": [
       {
         "roman": "purandara",
-        "gloss": "destroyer of strongholds; Purandara Viṭṭhala"
+        "gloss": "breaker of strongholds; Purandara Viṭṭhala, the poet’s own name for the Lord"
       },
       {
         "roman": "viṭhalana",
-        "gloss": "Viṭṭhala, Paṇḍharpur’s form of Viṣṇu; object of showing"
+        "gloss": "Viṭṭhala; Viṣṇu as he stands at Paṇḍharpur"
       },
       {
         "roman": "tōruva",
@@ -1139,10 +1139,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 239.5,
-    "end": 241.0
+    "end": 241
   },
   {
-    "start": 241.0,
+    "start": 241,
     "end": 248.9
   },
   {

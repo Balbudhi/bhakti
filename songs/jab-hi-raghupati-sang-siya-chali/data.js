@@ -164,115 +164,115 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "oṁ",
-        "gloss": "sacred syllable Om",
+        "gloss": "sacred sound that opens the singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rī",
-        "gloss": "non-lexical Dhrupad syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "non-lexical Dhrupad syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ra",
-        "gloss": "non-lexical Dhrupad syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "non-lexical Dhrupad syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "non-lexical Dhrupad syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ra",
-        "gloss": "non-lexical Dhrupad syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "te",
-        "gloss": "non-lexical Dhrupad syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ta",
-        "gloss": "non-lexical Dhrupad syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ra",
-        "gloss": "non-lexical Dhrupad syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "non-lexical Dhrupad syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "non-lexical Dhrupad syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "non-lexical Dhrupad syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nu",
-        "gloss": "non-lexical Dhrupad syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ra",
-        "gloss": "non-lexical Dhrupad syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "non-lexical Dhrupad syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ta",
-        "gloss": "non-lexical Dhrupad syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "non-lexical Dhrupad syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tu",
-        "gloss": "non-lexical Dhrupad syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -315,23 +315,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jabahīṁ raghupati saṅga siya calī",
-    "english": "{0:The very moment }{3:Sita }{4:set forth }{2:with }{1:Rāma, guardian of the Raghus,}",
+    "english": "{0:The moment }{3:Sītā }{4:set out }{2:with }{1:Raghupati,}",
     "words": [
       {
         "roman": "jabahīṁ",
-        "gloss": "at the very moment / as soon as",
+        "gloss": "the moment when",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raghupati",
-        "gloss": "guardian of Raghu’s line; Rāma",
+        "gloss": "lord of the Raghus; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṅga",
-        "gloss": "in the company of / along with",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -343,7 +343,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "calī",
-        "gloss": "departed / set forth",
+        "gloss": "set out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -404,53 +404,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bikala biyoga loga puratiya kahai ati anyāu ali",
-    "english": "{0:distraught }{1:with separation, }{2:the people }{3:and townswomen }{4:say, }{5:“Utter }{6:injustice, }{7:O friend!”}",
+    "english": "{0:frantic }{1:at losing them, }{2:the people }{3:and the women of the city }{4:say, }{5:“How terribly }{6:unjust, }{7:my friend!”}",
     "words": [
       {
         "roman": "bikala",
-        "gloss": "distraught / agitated",
+        "gloss": "frantic, distraught",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "biyoga",
-        "gloss": "by separation / in bereavement",
+        "gloss": "separation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "loga",
-        "gloss": "the people",
+        "gloss": "people",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "puratiya",
-        "gloss": "the townswomen",
+        "gloss": "women of the city",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahai",
-        "gloss": "say / exclaim",
+        "gloss": "say",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ati",
-        "gloss": "extreme / utter",
+        "gloss": "extreme",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "anyāu",
-        "gloss": "injustice / unrighteousness",
+        "gloss": "injustice",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ali",
-        "gloss": "O friend / O companion!",
+        "gloss": "woman friend",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -475,7 +475,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "siya calī",
-    "english": "{0:Sita }{1:set forth.}",
+    "english": "{0:Sītā }{1:set out.}",
     "words": [
       {
         "roman": "siya",
@@ -485,7 +485,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "calī",
-        "gloss": "departed / walked on",
+        "gloss": "set out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -504,11 +504,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jabahīṁ",
-    "english": "{0:The very moment—}",
+    "english": "{0:The moment…}",
     "words": [
       {
         "roman": "jabahīṁ",
-        "gloss": "the very moment / as soon as",
+        "gloss": "the moment when",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -557,11 +557,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koū kahai manigana tajata kāca lagi",
-    "english": "{0:Someone }{1:says, }{3:“Casting away }{2:precious jewels }{5:for the sake of }{4:glass,}",
+    "english": "{0:One }{1:says, }{3:“He throws away }{2:a heap of gems }{5:for }{4:glass;}",
     "words": [
       {
         "roman": "koū",
-        "gloss": "someone / one person",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -573,25 +573,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "manigana",
-        "gloss": "a host of precious gems / jewels",
+        "gloss": "heap of gems",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tajata",
-        "gloss": "is discarding / casting away",
+        "gloss": "is throwing away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāca",
-        "gloss": "glass / worthless glass shards",
+        "gloss": "glass",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagi",
-        "gloss": "for the sake of / in exchange for",
+        "gloss": "for the sake of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -628,11 +628,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karata na bhūpa bhalī",
-    "english": "{2:the king }{1:has not }{0:acted }{3:rightly.”}",
+    "english": "{2:the king }{0:does }{1:no }{3:good thing.”}",
     "words": [
       {
         "roman": "karata",
-        "gloss": "is doing / acts",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -644,13 +644,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhūpa",
-        "gloss": "the king (Dasharatha)",
+        "gloss": "king; Daśaratha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhalī",
-        "gloss": "good / what is proper",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -693,11 +693,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koū kahai kula kubelī kaikeyī",
-    "english": "{0:Another }{1:says, }{4:“Kaikeyi }{3:is a noxious creeper }{2:to the lineage—}",
+    "english": "{0:Another }{1:says, }{4:“Kaikeyī }{3:is a poison vine }{2:on this family,}",
     "words": [
       {
         "roman": "koū",
-        "gloss": "another / someone",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -709,19 +709,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kula",
-        "gloss": "for the dynasty / lineage",
+        "gloss": "family",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kubelī",
-        "gloss": "a noxious creeper / poisonous vine",
+        "gloss": "harmful vine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaikeyī",
-        "gloss": "Rāma's stepmother, queen of Ayodhyā",
+        "gloss": "princess of the Kekayas; the queen who had Rāma exiled; Kaikeyī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -729,7 +729,7 @@ window.SONG_LINES = {
     "grammarNote": "Predicative nominative sentence within quotation: kaikeyī is the subject and kubelī is the predicate noun; kula functions relationally (dative/locative sense)."
   },
   "dukha-bisha-phala-na-phali": {
-    "source": "दुख बिष फल न फली",
+    "source": "दुख बिष फलनि फली",
     "sourceLanguage": "",
     "sourceWords": [
       {
@@ -745,54 +745,42 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "फल",
+        "text": "फलनि",
         "wordIndices": [
           2
         ]
       },
       {
-        "text": "न",
+        "text": "फली",
         "wordIndices": [
           3
         ]
-      },
-      {
-        "text": "फली",
-        "wordIndices": [
-          4
-        ]
       }
     ],
-    "roman": "dukha biṣa phala na phalī",
-    "english": "{3:has she not }{4:borne }{1:the poisonous }{2:fruit }{0:of grief?”}",
+    "roman": "dukha biṣa phalani phalī",
+    "english": "{3:and she has borne }{1:the poison }{2:fruit }{0:of sorrow.”}",
     "words": [
       {
         "roman": "dukha",
-        "gloss": "of grief / sorrow",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "biṣa",
-        "gloss": "poison / venom",
+        "gloss": "poison",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "phala",
-        "gloss": "fruits",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "na",
-        "gloss": "has [she] not? / not",
+        "roman": "phalani",
+        "gloss": "with fruits",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phalī",
-        "gloss": "borne fruit / yielded",
+        "gloss": "has borne fruit",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -829,17 +817,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tulasī kulisahu ki kaṭhoratā",
-    "english": "{0:Tulsidas says, }{3:the hardness }{2:of }{1:even a thunderbolt}",
+    "english": "{0:Tulsī says: }{1:even the thunderbolt }{2:in its }{3:hardness}",
     "words": [
       {
         "roman": "tulasī",
-        "gloss": "Tulsidas says",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kulisahu",
-        "gloss": "even of a thunderbolt / diamond",
+        "gloss": "even of the thunderbolt",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -851,7 +839,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṭhoratā",
-        "gloss": "the hardness / adamantine firmness",
+        "gloss": "hardness",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -888,7 +876,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tehi dina dalaki dalī",
-    "english": "{2:cracked open }{3:and crumbled }{0:on that }{1:day.}",
+    "english": "{0:that }{1:day }{2:shook }{3:and shattered.}",
     "words": [
       {
         "roman": "tehi",
@@ -904,13 +892,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dalaki",
-        "gloss": "having cracked / splitting",
+        "gloss": "shaking, cracking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dalī",
-        "gloss": "was crushed / broke to pieces",
+        "gloss": "broke in pieces",
         "concept_key": "",
         "preserve_in_english": false
       }

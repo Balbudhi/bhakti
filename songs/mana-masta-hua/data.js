@@ -196,17 +196,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ē jī badarā uṭhā prēma kā rē hama para barasā hōya",
-    "english": "{0,1:O dear one, }{2:the raincloud }{5:of }{4:love }{3:has gathered; }{6:O, }{9,10:it has rained }{8:upon }{7:us.}",
+    "english": "{0,1:O friend, }{2:the raincloud }{4,5:of love }{3:has gathered; }{6:oh, }{8:on }{7:us }{9,10:it has poured.}",
     "words": [
       {
         "roman": "Ē",
-        "gloss": "O; hey (vocative particle)",
+        "gloss": "O; hey",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "honored one (respectful vocative marker)",
+        "gloss": "honored one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -236,7 +236,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rē",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -260,7 +260,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hōya",
-        "gloss": "becoming; having occurred (intensive auxiliary)",
+        "gloss": "becoming; having occurred",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -321,11 +321,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Harṣīlī hō gaī ātamā aura harī bharī banarāī",
-    "english": "{3:The soul }{1,2:grew }{0:joyful, }{4:and }{7:the forest }{5,6:lush and green.}",
+    "english": "{3:My soul }{1,2:has grown }{0:glad, }{4:and }{7:the forest }{5,6:lush and green.}",
     "words": [
       {
         "roman": "Harṣīlī",
-        "gloss": "joyful; gladdened",
+        "gloss": "glad; joyful",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -337,7 +337,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaī",
-        "gloss": "went; completely became (completive auxiliary)",
+        "gloss": "went; completely became",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -416,7 +416,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mana masta huā phira kyā bōlē",
-    "english": "{0:The heart }{2:has grown }{1:drunk—}{3:now }{4:what }{5:can it say?}",
+    "english": "{0:The heart }{2:is }{1:drunk now: }{3:then }{4:what }{5:can it say?}",
     "words": [
       {
         "roman": "Mana",
@@ -426,7 +426,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "masta",
-        "gloss": "drunk; intoxicated with the love evoked in the opening verse",
+        "gloss": "drunk with love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -493,7 +493,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kyā bōlē phira kyā bōlē",
-    "english": "{0:What }{1:can it say? }{2:Then }{3:what }{4:can it say?}",
+    "english": "{0:What }{1:can it say, }{2:then }{3:what }{4:can it say?}",
     "words": [
       {
         "roman": "Kyā",
@@ -564,11 +564,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Masta huā phira kyā bōlē",
-    "english": "{0,1:Drunk now—}{2:then }{3:what }{4:can it say?}",
+    "english": "{0,1:Drunk now: }{2:then }{3:what }{4:can it say?}",
     "words": [
       {
         "roman": "Masta",
-        "gloss": "drunk; intoxicated with love",
+        "gloss": "drunk with love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -635,11 +635,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Halakī thī jaba caṛhī tarāzū",
-    "english": "{2:When }{1:it was }{0:light, }{3:it went onto }{4:the scales.}",
+    "english": "{2:When }{1:it was }{0:light, }{3:it climbed }{4:the scales;}",
     "words": [
       {
         "roman": "Halakī",
-        "gloss": "light (in weight); deficient",
+        "gloss": "light; short of weight",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -657,7 +657,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "caṛhī",
-        "gloss": "climbed; mounted (the scale pan)",
+        "gloss": "climbed; went up onto",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -712,17 +712,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hā̃ halakī thī jaba caṛhī tarāzū",
-    "english": "{0:Yes, }{3:when }{2:it was }{1:light, }{4:it went onto }{5:the scales.}",
+    "english": "{0:Yes, }{3:when }{2:it was }{1:light, }{4:it climbed }{5:the scales;}",
     "words": [
       {
         "roman": "Hā̃",
-        "gloss": "yes; indeed (emphatic particle)",
+        "gloss": "yes; indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "halakī",
-        "gloss": "light (in weight); deficient",
+        "gloss": "light; short of weight",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -740,7 +740,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "caṛhī",
-        "gloss": "climbed; mounted (the scale pan)",
+        "gloss": "climbed; went up onto",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -789,7 +789,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pūrī bharī phira kyā tōlē",
-    "english": "{1:Filled }{0:to the brim, }{3:why }{4:weigh it }{2:anymore?}",
+    "english": "{1:filled }{0:to the brim, }{2:then }{3:why }{4:weigh it?}",
     "words": [
       {
         "roman": "Pūrī",
@@ -854,7 +854,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hīrā pāyā bā̃ndha gaṭhariyā",
-    "english": "{0:A diamond }{1:found, }{2:tied up }{3:in a bundle—}",
+    "english": "{1:You found }{0:a diamond }{2:and knotted it }{3:in your cloth;}",
     "words": [
       {
         "roman": "Hīrā",
@@ -919,7 +919,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bāra-bāra vā kō kyō̃ khōlē",
-    "english": "{3:Why }{4:open }{1,2:it }{0:again and again?}",
+    "english": "{3:why }{4:open }{1,2:it }{0:again and again?}",
     "words": [
       {
         "roman": "Bāra-bāra",
@@ -935,7 +935,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kō",
-        "gloss": "to; [accusative marker]",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -982,7 +982,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Haṁsā",
-        "gloss": "swan; the bird in the lake image",
+        "gloss": "swan; the pure soul",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -994,7 +994,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mānasarōvara",
-        "gloss": "Mānasarovara; the great Himalayan lake, contrasted here with small pools",
+        "gloss": "the great Himalayan lake; Mānasarovara",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1037,7 +1037,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tāla talaiyā mē̃ kyō̃ ḍōlē",
-    "english": "{3:Why }{4:wander }{2:in }{0:ponds }{1:and puddles?}",
+    "english": "{3:Why }{4:would it wander }{2:in }{0:ponds }{1:and puddles?}",
     "words": [
       {
         "roman": "Tāla",
@@ -1108,7 +1108,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kahata Kabīra sunō bhāī sādhō",
-    "english": "{1:Kabīr }{0:says, }{2:listen, }{3:O brothers, }{4:O seekers:}",
+    "english": "{1:Kabīr }{0:says: }{2:listen, }{3:brothers, }{4:O seekers,}",
     "words": [
       {
         "roman": "Kahata",
@@ -1179,7 +1179,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāhiba mila gayā tila ōlē",
-    "english": "{0:The Master }{1,2:was found }{4:behind the veil of }{3:a sesame seed.}",
+    "english": "{0:the Master }{1,2:has been found }{4:behind }{3:a sesame seed.}",
     "words": [
       {
         "roman": "Sāhiba",
@@ -1195,7 +1195,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gayā",
-        "gloss": "went; completely (completive auxiliary)",
+        "gloss": "went; completely",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -111,35 +111,35 @@ window.SONG_LINES = {
   "l002": {
     "source": "नमामीशमीशाननिर्वाणरूपं विभुं व्यापकं ब्रह्मवेदस्वरूपम्",
     "roman": "namāmīśamīśānanirvāṇarūpaṃ vibhuṃ vyāpakaṃ brahmavedasvarūpam",
-    "english": "{0:I bow }{2:to the sovereign }{1:Lord, }{4:whose form is }{3:liberation, }{5:all-pervading, }{6:permeating all, }{9:whose very nature is }{7:Brahman }{8:and the Veda.}",
+    "english": "{0:I bow }{1:to the Lord, }{2:the ruler, }{4:whose form is }{3:freedom, }{5:mighty, }{6:filling all things, }{9:whose own nature is }{7:Brahman }{8:and the Veda.}",
     "words": [
       {
         "roman": "namām",
-        "gloss": "I bow; namāmi, joined i + ī"
+        "gloss": "I bow; namāmi"
       },
       {
         "roman": "īśam",
-        "gloss": "Lord; accusative"
+        "gloss": "Lord"
       },
       {
         "roman": "īśāna",
-        "gloss": "sovereign, ruling; guardian of the northeast; Śiva"
+        "gloss": "ruler; Śiva"
       },
       {
         "roman": "nirvāṇa",
-        "gloss": "liberation"
+        "gloss": "liberation, freedom"
       },
       {
         "roman": "rūpaṃ",
-        "gloss": "whose form is; accusative"
+        "gloss": "whose form is"
       },
       {
         "roman": "vibhuṃ",
-        "gloss": "all-pervading"
+        "gloss": "mighty, reaching everywhere"
       },
       {
         "roman": "vyāpakaṃ",
-        "gloss": "permeating all"
+        "gloss": "filling all things"
       },
       {
         "roman": "brahma",
@@ -151,7 +151,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svarūpam",
-        "gloss": "whose very nature is; own form"
+        "gloss": "whose own nature is"
       }
     ],
     "sourceWords": [
@@ -228,43 +228,43 @@ window.SONG_LINES = {
   "l003": {
     "source": "निजं निर्गुणं निर्विकल्पं निरीहं चिदाकाशमाकाशवासं भजेऽहम्",
     "roman": "nijaṃ nirguṇaṃ nirvikalpaṃ nirīhaṃ cidākāśamākāśavāsaṃ bhaje’ham",
-    "english": "{9:I }{8:worship him }{0:in his own nature, }{1:without limiting qualities, }{2:without conceptual distinctions, }{3:without desire or striving, }{5:the space }{4:of consciousness, }{7:clothed }{6:in space.}",
+    "english": "{9:I }{8:worship him }{0:as he is in himself, }{1:without qualities, }{2:without distinctions, }{3:without desire, }{5:the sky }{4:of consciousness, }{7:clothed }{6:in the sky.}",
     "words": [
       {
         "roman": "nijaṃ",
-        "gloss": "in his own nature"
+        "gloss": "himself, his own"
       },
       {
         "roman": "nirguṇaṃ",
-        "gloss": "without limiting qualities"
+        "gloss": "without qualities"
       },
       {
         "roman": "nirvikalpaṃ",
-        "gloss": "without conceptual distinctions"
+        "gloss": "without distinctions"
       },
       {
         "roman": "nirīhaṃ",
-        "gloss": "without desire or striving"
+        "gloss": "without desire"
       },
       {
         "roman": "cid",
-        "gloss": "consciousness; cit before a vowel"
+        "gloss": "consciousness"
       },
       {
         "roman": "ākāśam",
-        "gloss": "the space; accusative"
+        "gloss": "sky, space"
       },
       {
         "roman": "ākāśa",
-        "gloss": "space, sky"
+        "gloss": "sky, space"
       },
       {
         "roman": "vāsaṃ",
-        "gloss": "whose garment is; accusative"
+        "gloss": "whose garment is"
       },
       {
         "roman": "bhaje",
-        "gloss": "worship; first person"
+        "gloss": "worship"
       },
       {
         "roman": "’ham",
@@ -338,11 +338,11 @@ window.SONG_LINES = {
   "l004": {
     "source": "निराकारमोंकारमूलं तुरीयं गिराज्ञानगोतीतमीशं गिरीशम्",
     "roman": "nirākāramoṃkāramūlaṃ turīyaṃ girājñānagotītamīśaṃ girīśam",
-    "english": "{0:Formless, }{2:the root }{1:of Oṃ, }{3:the fourth state of consciousness, }{8:the Lord }{7:beyond }{4:speech, }{5:knowledge }{6:and the senses, }{10:lord }{9:of the mountain—}",
+    "english": "{0:Formless, }{2:root }{1:of Oṃ, }{3:the Fourth, }{8:the Lord }{7:beyond }{4:speech, }{5:knowledge }{6:and the senses, }{10:lord }{9:of the mountain,}",
     "words": [
       {
         "roman": "nirākāram",
-        "gloss": "formless; accusative"
+        "gloss": "formless"
       },
       {
         "roman": "oṃkāra",
@@ -350,11 +350,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūlaṃ",
-        "gloss": "root; accusative"
+        "gloss": "root"
       },
       {
         "roman": "turīyaṃ",
-        "gloss": "the fourth state of consciousness"
+        "gloss": "the fourth state, beyond waking, dream and deep sleep"
       },
       {
         "roman": "girā",
@@ -370,19 +370,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "tītam",
-        "gloss": "beyond; atītam, initial a lost after o"
+        "gloss": "beyond"
       },
       {
         "roman": "īśaṃ",
-        "gloss": "the Lord; accusative"
+        "gloss": "the Lord"
       },
       {
         "roman": "gir",
-        "gloss": "mountain; giri, joined i + ī"
+        "gloss": "mountain"
       },
       {
         "roman": "īśam",
-        "gloss": "lord; as girīśa, Śiva, accusative"
+        "gloss": "lord; with “mountain,” a name of Śiva"
       }
     ],
     "sourceWords": [
@@ -458,23 +458,23 @@ window.SONG_LINES = {
   "l005": {
     "source": "करालं महाकालकालं कृपालं गुणागारसंसारपारं नतोऽहम्",
     "roman": "karālaṃ mahākālakālaṃ kṛpālaṃ guṇāgārasaṃsārapāraṃ nato’ham",
-    "english": "{10:I }{9:bow to him, }{0:fearsome, }{3:the death }{1:of mighty }{2:Death, }{4:compassionate, }{6:treasury }{5:of virtues, }{8:beyond }{7:the cycle of birth and death.}",
+    "english": "{0:terrible, }{3:the death }{1:of great }{2:Death, }{4:compassionate, }{6:a treasury }{5:of virtues, }{8:beyond }{7:the round of birth and death: }{10:I }{9:bow to him.}",
     "words": [
       {
         "roman": "karālaṃ",
-        "gloss": "terrible; fearsome"
+        "gloss": "terrible"
       },
       {
         "roman": "mahā",
-        "gloss": "great, mighty"
+        "gloss": "great"
       },
       {
         "roman": "kāla",
-        "gloss": "Death; Time"
+        "gloss": "Death, Time"
       },
       {
         "roman": "kālaṃ",
-        "gloss": "the death of; accusative"
+        "gloss": "the death of"
       },
       {
         "roman": "kṛpālaṃ",
@@ -482,23 +482,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "guṇ",
-        "gloss": "virtues; guṇa joined a + ā"
+        "gloss": "virtues"
       },
       {
         "roman": "āgāra",
-        "gloss": "treasury, storehouse"
+        "gloss": "treasury"
       },
       {
         "roman": "saṃsāra",
-        "gloss": "the cycle of birth and death"
+        "gloss": "the round of birth and death"
       },
       {
         "roman": "pāraṃ",
-        "gloss": "beyond; on the far shore of, accusative"
+        "gloss": "on the far shore of, beyond"
       },
       {
         "roman": "nato",
-        "gloss": "bowed; nataḥ"
+        "gloss": "bowed"
       },
       {
         "roman": "’ham",
@@ -578,11 +578,11 @@ window.SONG_LINES = {
   "l006": {
     "source": "तुषाराद्रिसंकाशगौरं गभीरं मनोभूतकोटिप्रभाश्रीशरीरम्",
     "roman": "tuṣārādrisaṃkāśagauraṃ gabhīraṃ manobhūtakoṭiprabhāśrīśarīram",
-    "english": "{3:White }{2:like }{1:a mountain }{0:of snow, }{4:profound, }{9:his }{8:beautiful }{9:body }{7:radiant as }{6:ten million }{5:Kāmas.}",
+    "english": "{3:White }{2:as }{1:a mountain }{0:of snow, }{4:profound, }{9:his }{8:beautiful }{9:body }{7:shining like }{6:ten million }{5:Kāmas,}",
     "words": [
       {
         "roman": "tuṣār",
-        "gloss": "snow; tuṣāra joined a + a"
+        "gloss": "snow"
       },
       {
         "roman": "ādri",
@@ -590,11 +590,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃkāśa",
-        "gloss": "like; having the look of"
+        "gloss": "like"
       },
       {
         "roman": "gauraṃ",
-        "gloss": "white, fair; accusative"
+        "gloss": "white"
       },
       {
         "roman": "gabhīraṃ",
@@ -614,11 +614,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrī",
-        "gloss": "beauty; beautiful"
+        "gloss": "beauty"
       },
       {
         "roman": "śarīram",
-        "gloss": "body; whose body is, accusative"
+        "gloss": "whose body"
       }
     ],
     "sourceWords": [
@@ -688,11 +688,11 @@ window.SONG_LINES = {
   "l007": {
     "source": "स्फुरन्मौलिकल्लोलिनीचारुगङ्गा लसद्भालबालेन्दु कण्ठे भुजङ्गा",
     "roman": "sphuranmaulikallolinīcārugaṅgā lasadbhālabālendu kaṇṭhe bhujaṅgā",
-    "english": "{3:Lovely }{4:Gaṅgā }{2:ripples }{1:upon his }{0:radiant }{1:crown; }{7:the young }{8:moon }{5:shines }{6:upon his forehead, }with {10:a serpent }{9:on his throat.}",
+    "english": "{3:lovely }{4:Gaṅgā }{2:rippling }{1:over his }{0:gleaming }{1:head, }{7:the young }{8:moon }{5:shining }{6:on his brow, }{10:a serpent }{9:at his throat,}",
     "words": [
       {
         "roman": "sphuran",
-        "gloss": "radiant, gleaming; sphurat before m"
+        "gloss": "gleaming"
       },
       {
         "roman": "mauli",
@@ -708,23 +708,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṅgā",
-        "gloss": "the river-goddess Gaṅgā, the Ganges"
+        "gloss": "the river goddess; Gaṅgā"
       },
       {
         "roman": "lasad",
-        "gloss": "shining; lasat before bh"
+        "gloss": "shining"
       },
       {
         "roman": "bhāla",
-        "gloss": "forehead"
+        "gloss": "brow, forehead"
       },
       {
         "roman": "bāl",
-        "gloss": "young; bāla joined a + i"
+        "gloss": "young"
       },
       {
         "roman": "endu",
-        "gloss": "moon; indu"
+        "gloss": "moon"
       },
       {
         "roman": "kaṇṭhe",
@@ -808,7 +808,7 @@ window.SONG_LINES = {
   "l008": {
     "source": "चलत्कुण्डलं भ्रूसुनेत्रं विशालं प्रसन्नाननं नीलकण्ठं दयालम्",
     "roman": "calatkuṇḍalaṃ bhrūsunetraṃ viśālaṃ prasannānanaṃ nīlakaṇṭhaṃ dayālam",
-    "english": "{0:With swaying }{1:earrings, }{3:with lovely }{2:brows }{3:and eyes }{4:large and wide, }{5:serene }{6:of face, }{7:blue-}{8:throated, }{9:merciful—}",
+    "english": "{1:earrings }{0:swaying, }{2:his brows }{3:and lovely eyes }{4:wide, }{5:serene }{6:of face, }{7:blue-}{8:throated, }{9:merciful,}",
     "words": [
       {
         "roman": "calat",
@@ -818,7 +818,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuṇḍalaṃ",
-        "gloss": "with earrings; accusative",
+        "gloss": "earrings",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -830,25 +830,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sunetraṃ",
-        "gloss": "with lovely eyes; accusative",
+        "gloss": "lovely eyes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viśālaṃ",
-        "gloss": "large, wide; said of the eyes",
+        "gloss": "wide, large",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prasann",
-        "gloss": "serene, gracious; prasanna joined a + ā",
+        "gloss": "serene",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānanaṃ",
-        "gloss": "with a face; accusative",
+        "gloss": "face",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -860,7 +860,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṭhaṃ",
-        "gloss": "throated, from the poison he holds there; accusative",
+        "gloss": "throat, stained by the poison he holds there",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -938,31 +938,31 @@ window.SONG_LINES = {
   "l009": {
     "source": "मृगाधीशचर्माम्बरं मुण्डमालं प्रियं शङ्करं सर्वनाथं भजामि",
     "roman": "mṛgādhīśacarmāmbaraṃ muṇḍamālaṃ priyaṃ śaṅkaraṃ sarvanāthaṃ bhajāmi",
-    "english": "{10:I worship }{7:Śaṅkara, }{6:the beloved }{9:lord }{8:of all, }{3:clothed in }{2:the skin }{1:of the king }{0:of beasts, }{5:wearing a garland }{4:of skulls.}",
+    "english": "{3:clothed in }{2:the skin }{1:of the king }{0:of beasts, }{5:garlanded }{4:with skulls: }{10:I worship }{7:Śaṅkara, }{6:the beloved, }{9:the lord }{8:of all.}",
     "words": [
       {
         "roman": "mṛg",
-        "gloss": "beasts; mṛga joined a + a"
+        "gloss": "beasts"
       },
       {
         "roman": "ādhīśa",
-        "gloss": "king, lord; adhīśa"
+        "gloss": "king"
       },
       {
         "roman": "carm",
-        "gloss": "skin; carman joined a + a"
+        "gloss": "skin"
       },
       {
         "roman": "āmbaraṃ",
-        "gloss": "clothed in; ambara, garment, accusative"
+        "gloss": "garment, clothed in"
       },
       {
         "roman": "muṇḍa",
-        "gloss": "skulls; heads"
+        "gloss": "skulls"
       },
       {
         "roman": "mālaṃ",
-        "gloss": "wearing a garland; accusative"
+        "gloss": "garland"
       },
       {
         "roman": "priyaṃ",
@@ -978,7 +978,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāthaṃ",
-        "gloss": "lord; accusative"
+        "gloss": "lord"
       },
       {
         "roman": "bhajāmi",
@@ -1058,7 +1058,7 @@ window.SONG_LINES = {
   "l010": {
     "source": "प्रचण्डं प्रकृष्टं प्रगल्भं परेशमखण्डमजं भानुकोटिप्रकाशम्",
     "roman": "pracaṇḍaṃ prakṛṣṭaṃ pragalbhaṃ pareśamakhaṇḍamajaṃ bhānukoṭiprakāśam",
-    "english": "{0:Fierce, }{1:pre-eminent, }{2:bold, }{3:the supreme }{4:Lord, }{5:undivided }{6:and unborn, }{9:shining like }{8:ten million }{7:suns—}",
+    "english": "{0:Fierce, }{1:foremost, }{2:bold, }{3:the highest }{4:Lord, }{5:undivided, }{6:unborn, }{9:shining like }{8:ten million }{7:suns,}",
     "words": [
       {
         "roman": "pracaṇḍaṃ",
@@ -1066,7 +1066,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prakṛṣṭaṃ",
-        "gloss": "pre-eminent"
+        "gloss": "foremost"
       },
       {
         "roman": "pragalbhaṃ",
@@ -1074,11 +1074,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "par",
-        "gloss": "supreme; para joined a + ī"
+        "gloss": "highest"
       },
       {
         "roman": "eśam",
-        "gloss": "Lord; īśam"
+        "gloss": "Lord"
       },
       {
         "roman": "akhaṇḍam",
@@ -1086,7 +1086,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ajaṃ",
-        "gloss": "unborn; accusative"
+        "gloss": "unborn"
       },
       {
         "roman": "bhānu",
@@ -1098,7 +1098,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prakāśam",
-        "gloss": "shining like; having the light of, accusative"
+        "gloss": "light, shining like"
       }
     ],
     "sourceWords": [
@@ -1168,7 +1168,7 @@ window.SONG_LINES = {
   "l011": {
     "source": "त्रयःशूलनिर्मूलनं शूलपाणिं भजेऽहं भवानीपतिं भावगम्यम्",
     "roman": "trayaḥśūlanirmūlanaṃ śūlapāṇiṃ bhaje’haṃ bhavānīpatiṃ bhāvagamyam",
-    "english": "{6:I }{5:worship }{7:Bhavānī’s }{8:husband, }{2:uprooter }{0:of the three kinds }{1:of suffering, }{3:holding a trident }{4:in his hand, }{10:attainable }{9:through devotion.}",
+    "english": "{2:he uproots }{0:the three kinds }{1:of pain, }{3:a trident }{4:in his hand: }{6:I }{5:worship }{7:Bhavānī’s }{8:husband, }{10:whom we reach }{9:through love.}",
     "words": [
       {
         "roman": "trayaḥ",
@@ -1176,11 +1176,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "śūla",
-        "gloss": "suffering; piercing pain"
+        "gloss": "piercing pain"
       },
       {
         "roman": "nirmūlanaṃ",
-        "gloss": "uprooter; accusative"
+        "gloss": "uprooting"
       },
       {
         "roman": "śūla",
@@ -1188,11 +1188,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāṇiṃ",
-        "gloss": "in whose hand is; accusative"
+        "gloss": "in whose hand is"
       },
       {
         "roman": "bhaje",
-        "gloss": "worship; first person"
+        "gloss": "worship"
       },
       {
         "roman": "’haṃ",
@@ -1200,19 +1200,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavānī",
-        "gloss": "consort of Bhava, Śiva; Pārvatī"
+        "gloss": "wife of Bhava, who is Śiva; Pārvatī"
       },
       {
         "roman": "patiṃ",
-        "gloss": "husband; accusative"
+        "gloss": "husband"
       },
       {
         "roman": "bhāva",
-        "gloss": "devotion; loving feeling"
+        "gloss": "love, devotion"
       },
       {
         "roman": "gamyam",
-        "gloss": "attainable; accusative"
+        "gloss": "reached by"
       }
     ],
     "sourceWords": [
@@ -1288,15 +1288,15 @@ window.SONG_LINES = {
   "l012": {
     "source": "कलातीतकल्याणकल्पान्तकारी सदा सज्जनानन्ददाता पुरारी",
     "roman": "kalātītakalyāṇakalpāntakārī sadā sajjanānandadātā purārī",
-    "english": "{1:Beyond }{0:divisions, }{2:auspicious, }{5:bringing }{3:the cosmic age }{4:to its end, }{6:always }{9:giving }{8:joy }{7:to good people, }{11:enemy }{10:of the three cities—}",
+    "english": "{1:Beyond }{0:all parts, }{2:auspicious, }{5:bringing }{3:the age }{4:to its end, }{6:always }{9:giving }{8:joy }{7:to the good, }{11:enemy }{10:of the three cities,}",
     "words": [
       {
         "roman": "kalā",
-        "gloss": "divisions, parts"
+        "gloss": "parts"
       },
       {
         "roman": "tīta",
-        "gloss": "beyond; atīta, joined ā + a"
+        "gloss": "beyond"
       },
       {
         "roman": "kalyāṇa",
@@ -1304,15 +1304,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "kalp",
-        "gloss": "the cosmic age; kalpa joined a + a"
+        "gloss": "age of the world"
       },
       {
         "roman": "ānta",
-        "gloss": "end; anta"
+        "gloss": "end"
       },
       {
         "roman": "kārī",
-        "gloss": "bringing about; maker of"
+        "gloss": "bringing about"
       },
       {
         "roman": "sadā",
@@ -1320,7 +1320,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sajjan",
-        "gloss": "good people; sajjana joined a + ā"
+        "gloss": "good people"
       },
       {
         "roman": "ānanda",
@@ -1332,11 +1332,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "pur",
-        "gloss": "the three cities of the demons; pura joined a + a"
+        "gloss": "the three cities of the demons"
       },
       {
         "roman": "ārī",
-        "gloss": "enemy of the three cities; Śiva"
+        "gloss": "enemy"
       }
     ],
     "sourceWords": [
@@ -1418,11 +1418,11 @@ window.SONG_LINES = {
   "l013": {
     "source": "चिदानन्दसन्दोहमोहापहारी प्रसीद प्रसीद प्रभो मन्मथारी",
     "roman": "cidānandasandohamohāpahārī prasīda prasīda prabho manmathārī",
-    "english": "{2:A plenitude }{0:of consciousness }{1:and bliss, }{4:removing }{3:delusion—}{5:be gracious, }{6:be gracious, }{7:O Lord, }{9:enemy }{8:of Manmatha.}",
+    "english": "{2:full }{0:of consciousness }{1:and bliss, }{4:you who take away }{3:delusion, }{5:be gracious, }{6:be gracious, }{7:O Lord, }{9:enemy }{8:of Manmatha.}",
     "words": [
       {
         "roman": "cid",
-        "gloss": "consciousness; cit before a vowel"
+        "gloss": "consciousness"
       },
       {
         "roman": "ānanda",
@@ -1430,15 +1430,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "sandoha",
-        "gloss": "plenitude, abundance"
+        "gloss": "fullness"
       },
       {
         "roman": "moh",
-        "gloss": "delusion; moha joined a + a"
+        "gloss": "delusion"
       },
       {
         "roman": "āpahārī",
-        "gloss": "removing; apahārin"
+        "gloss": "taking away"
       },
       {
         "roman": "prasīda",
@@ -1458,7 +1458,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ārī",
-        "gloss": "enemy; ari"
+        "gloss": "enemy"
       }
     ],
     "sourceWords": [
@@ -1528,7 +1528,7 @@ window.SONG_LINES = {
   "l014": {
     "source": "न यावदुमानाथपादारविन्दं भजन्तीह लोके परे वा नराणाम्",
     "roman": "na yāvadumānāthapādāravindaṃ bhajantīha loke pare vā narāṇām",
-    "english": "{1:So long as }{6:they do }{0:not }{6:worship }{5:the lotus }{4:feet }{2:of Umā’s }{3:lord, }{11:for human beings }{7:here }{8:in this world }{10:or }{9:in the next,}",
+    "english": "{1:As long as }{6:they do }{0:not }{6:worship }{5:the lotus }{4:feet }{2:of Umā’s }{3:lord, }{11:for people }{7:here }{8:in this world }{10:or }{9:in the next}",
     "words": [
       {
         "roman": "na",
@@ -1536,11 +1536,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "yāvad",
-        "gloss": "so long as; yāvat before a vowel"
+        "gloss": "as long as"
       },
       {
         "roman": "umā",
-        "gloss": "Śiva’s consort; Pārvatī"
+        "gloss": "Śiva’s wife, Pārvatī; Umā"
       },
       {
         "roman": "nātha",
@@ -1548,19 +1548,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pād",
-        "gloss": "feet; pāda joined a + a"
+        "gloss": "feet"
       },
       {
         "roman": "āravindaṃ",
-        "gloss": "lotus; aravinda, accusative"
+        "gloss": "lotus"
       },
       {
         "roman": "bhajant",
-        "gloss": "they worship; bhajanti, joined i + i"
+        "gloss": "they worship"
       },
       {
         "roman": "īha",
-        "gloss": "here; iha"
+        "gloss": "here"
       },
       {
         "roman": "loke",
@@ -1576,7 +1576,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "narāṇām",
-        "gloss": "for human beings"
+        "gloss": "for people"
       }
     ],
     "sourceWords": [
@@ -1658,15 +1658,15 @@ window.SONG_LINES = {
   "l015": {
     "source": "न तावत्सुखं शान्ति सन्तापनाशं प्रसीद प्रभो सर्वभूताधिवासम्",
     "roman": "na tāvatsukhaṃ śānti santāpanāśaṃ prasīda prabho sarvabhūtādhivāsam",
-    "english": "{1:for so long }{0:there is no }{2:happiness, }{3:peace }{5:or end }{4:to torment. }{6:Be gracious, }{7:O Lord, }{10:dwelling within }{8:all }{9:beings.}",
+    "english": "{1:till then }{0:there is no }{2:happiness, }{3:no peace, }{5:no end }{4:to torment. }{6:Be gracious, }{7:O Lord, }{10:you who live in }{8:all }{9:beings.}",
     "words": [
       {
         "roman": "na",
-        "gloss": "not; there is no"
+        "gloss": "not"
       },
       {
         "roman": "tāvat",
-        "gloss": "then; for so long"
+        "gloss": "for so long, till then"
       },
       {
         "roman": "sukhaṃ",
@@ -1682,7 +1682,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāśaṃ",
-        "gloss": "end, destruction"
+        "gloss": "end"
       },
       {
         "roman": "prasīda",
@@ -1698,11 +1698,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhūt",
-        "gloss": "beings; bhūta joined a + a"
+        "gloss": "beings"
       },
       {
         "roman": "ādhivāsam",
-        "gloss": "dwelling within; adhivāsa"
+        "gloss": "living within"
       }
     ],
     "sourceWords": [
@@ -1778,7 +1778,7 @@ window.SONG_LINES = {
   "l016": {
     "source": "न जानामि योगं जपं नैव पूजां नतोऽहं सदा सर्वदा शम्भु तुभ्यम्",
     "roman": "na jānāmi yogaṃ japaṃ naiva pūjāṃ nato’haṃ sadā sarvadā śambhu tubhyam",
-    "english": "{0:I do not }{1:know }{2:spiritual discipline }{3:or sacred recitation, }{4:nor indeed }{5:ritual worship; }{6:I bow }{10:to you, }{7:always, }{8:at all times, }{9:Śambhu.}",
+    "english": "{0:I do not }{1:know }{2:yoga }{3:or the chanting of prayers, }{4:nor even }{5:worship; }{6:I bow }{10:to you }{7:always, }{8:at every moment, }{9:Śambhu.}",
     "words": [
       {
         "roman": "na",
@@ -1790,15 +1790,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "yogaṃ",
-        "gloss": "spiritual discipline"
+        "gloss": "yoga, spiritual discipline"
       },
       {
         "roman": "japaṃ",
-        "gloss": "recitation of sacred words"
+        "gloss": "chanting of sacred words"
       },
       {
         "roman": "naiva",
-        "gloss": "nor indeed"
+        "gloss": "nor even"
       },
       {
         "roman": "pūjāṃ",
@@ -1806,7 +1806,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nato’haṃ",
-        "gloss": "I bow; I am bowed"
+        "gloss": "I bow"
       },
       {
         "roman": "sadā",
@@ -1898,7 +1898,7 @@ window.SONG_LINES = {
   "l017": {
     "source": "जराजन्मदुःखौघतातप्यमानं प्रभो पाहि आपन्नमामीशशम्भो",
     "roman": "jarājanmaduḥkhaughatātapyamānaṃ prabho pāhi āpannamāmīśaśambho",
-    "english": "{5:O Lord, }{6:protect }{8:me }{7:in distress, }{4:burning fiercely under }{3:the flood }{2:of pain }{0:from old age }{1:and birth, }{9:O sovereign }{10:Śambhu.}",
+    "english": "{4:Burning and burning }{3:in the flood }{2:of the pains }{0:of old age }{1:and birth, }{8:I }{7:am in distress: }{5:Master, }{6:protect me, }{9:O Lord, }{10:Śambhu.}",
     "words": [
       {
         "roman": "jarā",
@@ -1910,19 +1910,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "duḥkh",
-        "gloss": "pain; duḥkha joined a + o"
+        "gloss": "pain"
       },
       {
         "roman": "augha",
-        "gloss": "flood; ogha"
+        "gloss": "flood"
       },
       {
         "roman": "tātapyamānaṃ",
-        "gloss": "burning fiercely, again and again; accusative, with “me”"
+        "gloss": "burning again and again"
       },
       {
         "roman": "prabho",
-        "gloss": "O Lord"
+        "gloss": "O Master"
       },
       {
         "roman": "pāhi",
@@ -1938,7 +1938,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśa",
-        "gloss": "O sovereign"
+        "gloss": "O Lord"
       },
       {
         "roman": "śambho",
@@ -2018,15 +2018,15 @@ window.SONG_LINES = {
   "l018": {
     "source": "रुद्राष्टकमिदं प्रोक्तं विप्रेण हरतोषये",
     "roman": "rudrāṣṭakamidaṃ proktaṃ vipreṇa haratoṣaye",
-    "english": "{2:This }{1:eight-verse hymn }{0:to Rudra }{3:was uttered }{4:by a Brahmin }{6:to please }{5:Hara.}",
+    "english": "{2:This }{1:eight-verse hymn }{0:to Rudra }{3:was spoken }{4:by a Brahmin }{6:to please }{5:Hara.}",
     "words": [
       {
         "roman": "rudr",
-        "gloss": "roaring one; Śiva; rudra joined a + a"
+        "gloss": "“the roaring one”; Śiva; Rudra"
       },
       {
         "roman": "āṣṭakam",
-        "gloss": "eight-verse hymn; aṣṭaka"
+        "gloss": "eight-verse hymn"
       },
       {
         "roman": "idaṃ",
@@ -2034,7 +2034,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "proktaṃ",
-        "gloss": "spoken; uttered"
+        "gloss": "spoken"
       },
       {
         "roman": "vipreṇa",
@@ -2046,7 +2046,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "toṣaye",
-        "gloss": "to please; toṣi, dative of purpose"
+        "gloss": "to please"
       }
     ],
     "sourceWords": [
@@ -2098,7 +2098,7 @@ window.SONG_LINES = {
   "l019": {
     "source": "ये पठन्ति नरा भक्त्या तेषां शम्भुः प्रसीदति",
     "roman": "ye paṭhanti narā bhaktyā teṣāṃ śambhuḥ prasīdati",
-    "english": "{6,5:Śambhu is gracious }{4:to }{2:people }{0:who }{1:recite it }{3:with devotion.}",
+    "english": "{2:The people }{0:who }{1:recite it }{3:with love, }{5:Śambhu }{6:is gracious }{4:to them.}",
     "words": [
       {
         "roman": "ye",

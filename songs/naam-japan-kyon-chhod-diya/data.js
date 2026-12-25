@@ -33,17 +33,17 @@ window.SONG_LINES = {
     "source": "नाम जपन क्यों छोड़ दिया",
     "sourceLanguage": "hi",
     "roman": "nām japan kyõ choṛ diyā",
-    "english": "{2:Why }{3,4:did you abandon }{1:chanting }{0:the Name?}",
+    "english": "{2:Why }{3,4:did you give up }{1:repeating }{0:the Name?}",
     "words": [
       {
         "roman": "nām",
-        "gloss": "sacred invocation; devotional recitation",
+        "gloss": "the Name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "japan",
-        "gloss": "chanting / reciting",
+        "gloss": "repeating",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -55,13 +55,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "choṛ",
-        "gloss": "abandon / give up [stem]",
+        "gloss": "giving up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diyā",
-        "gloss": "gave [light verb marking completion]",
+        "gloss": "did, for good",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -104,41 +104,41 @@ window.SONG_LINES = {
     "source": "क्रोध न छोड़ा झूठ न छोड़ा",
     "sourceLanguage": "hi",
     "roman": "krodh na choṛā jhūṭh na choṛā",
-    "english": "{1:You did not }{2:abandon }{0:anger, }{4:you did not }{5:abandon }{3:falsehood,}",
+    "english": "{0:Anger }{1:you did not }{2:give up, }{3:lying }{4:you did not }{5:give up,}",
     "words": [
       {
         "roman": "krodh",
-        "gloss": "anger / wrath",
+        "gloss": "anger",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not / neither",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "choṛā",
-        "gloss": "abandoned / relinquished",
+        "gloss": "gave up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jhūṭh",
-        "gloss": "falsehood / lies",
+        "gloss": "lying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not / nor",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "choṛā",
-        "gloss": "abandoned / relinquished",
+        "gloss": "gave up",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -187,17 +187,17 @@ window.SONG_LINES = {
     "source": "सत्य बचन क्यों छोड़ दिया",
     "sourceLanguage": "hi",
     "roman": "satya bachan kyõ choṛ diyā",
-    "english": "{2:Why }{3,4:did you abandon }{0:truthful }{1:speech?}",
+    "english": "{2:why }{3,4:did you give up }{0:true }{1:words?}",
     "words": [
       {
         "roman": "satya",
-        "gloss": "truth / true",
+        "gloss": "true",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bachan",
-        "gloss": "words / speech",
+        "gloss": "words",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -209,13 +209,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "choṛ",
-        "gloss": "abandon / forsake [stem]",
+        "gloss": "giving up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diyā",
-        "gloss": "gave [light verb]",
+        "gloss": "did, for good",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -258,17 +258,17 @@ window.SONG_LINES = {
     "source": "झूठे जग में दिल ललचा कर",
     "sourceLanguage": "hi",
     "roman": "jhūṭhe jag mẽ dil lalcā kar",
-    "english": "{5:Having let }{3:your heart }{4:be tempted }{2:in }{0:the false }{1:world,}",
+    "english": "{4,5:Letting }{3:your heart }{4,5:be tempted }{2:in }{0:this false }{1:world,}",
     "words": [
       {
         "roman": "jhūṭhe",
-        "gloss": "false / deceptive [masculine oblique]",
+        "gloss": "false",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jag",
-        "gloss": "world [oblique]",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -280,19 +280,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "dil",
-        "gloss": "heart / mind",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lalcā",
-        "gloss": "entice / covet [stem]",
+        "gloss": "tempting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "having done [conjunctive participle marker]",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -341,17 +341,17 @@ window.SONG_LINES = {
     "source": "झूठे जग में झूठे जग में दिल ललचा कर",
     "sourceLanguage": "hi",
     "roman": "jhūṭhe jag mẽ jhūṭhe jag mẽ dil lalcā kar",
-    "english": "{2:In }{0:the false }{1:world, }{5:in }{3:the false }{4:world, }{8:having let }{6:your heart }{7:be tempted,}",
+    "english": "{2:In }{0:this false }{1:world, }{5:in }{3:this false }{4:world, }{7,8:letting }{6:your heart }{7,8:be tempted,}",
     "words": [
       {
         "roman": "jhūṭhe",
-        "gloss": "false / deceptive [masculine oblique]",
+        "gloss": "false",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jag",
-        "gloss": "world [oblique]",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -363,13 +363,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jhūṭhe",
-        "gloss": "false / deceptive [masculine oblique]",
+        "gloss": "false",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jag",
-        "gloss": "world [oblique]",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -381,19 +381,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "dil",
-        "gloss": "heart / mind",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lalcā",
-        "gloss": "entice / covet [stem]",
+        "gloss": "tempting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "having done [conjunctive participle marker]",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -460,17 +460,17 @@ window.SONG_LINES = {
     "source": "असल वतन क्यों छोड़ दिया",
     "sourceLanguage": "hi",
     "roman": "asal vatan kyõ choṛ diyā",
-    "english": "{2:Why }{3,4:did you abandon }{0:your true }{1:homeland?}",
+    "english": "{2:why }{3,4:did you give up }{0:your true }{1:homeland?}",
     "words": [
       {
         "roman": "asal",
-        "gloss": "real / original / true",
+        "gloss": "true, original",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vatan",
-        "gloss": "homeland / abode",
+        "gloss": "homeland",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -482,13 +482,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "choṛ",
-        "gloss": "leave / abandon [stem]",
+        "gloss": "giving up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diyā",
-        "gloss": "gave [light verb]",
+        "gloss": "did, for good",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -531,35 +531,35 @@ window.SONG_LINES = {
     "source": "कौड़ी को तो खूब सम्हाला",
     "sourceLanguage": "hi",
     "roman": "kauṛī ko to khūb sambhālā",
-    "english": "{0,1:A cowrie shell }{4:you guarded }{2,3:so carefully,}",
+    "english": "{0,1:The cowrie shell }{4:you looked after }{2,3:so very well,}",
     "words": [
       {
         "roman": "kauṛī",
-        "gloss": "cowrie shell / worthless penny",
+        "gloss": "cowrie shell, the smallest of coins",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "[accusative marker]",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed / on the one hand [emphatic particle]",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khūb",
-        "gloss": "thoroughly / exceedingly well",
+        "gloss": "ever so well",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sambhālā",
-        "gloss": "guarded / preserved / hoarded",
+        "gloss": "looked after",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -602,17 +602,17 @@ window.SONG_LINES = {
     "source": "सम्हाला सम्हाला",
     "sourceLanguage": "hi",
     "roman": "sambhālā sambhālā",
-    "english": "{0:Guarded, }{1:guarded,}",
+    "english": "{0:looked after, }{1:looked after,}",
     "words": [
       {
         "roman": "sambhālā",
-        "gloss": "guarded / preserved / held onto",
+        "gloss": "looked after",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sambhālā",
-        "gloss": "guarded / preserved / held onto",
+        "gloss": "looked after",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -637,17 +637,17 @@ window.SONG_LINES = {
     "source": "लाल रतन क्यों छोड़ दिया",
     "sourceLanguage": "hi",
     "roman": "lāl ratan kyõ choṛ diyā",
-    "english": "{2:Why }{3,4:did you abandon }{0:the ruby }{1:jewel?}",
+    "english": "{2:why }{3,4:did you give up }{0:the ruby, }{1:the jewel?}",
     "words": [
       {
         "roman": "lāl",
-        "gloss": "ruby / red gem",
+        "gloss": "ruby",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ratan",
-        "gloss": "jewel / precious gem",
+        "gloss": "jewel",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -659,13 +659,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "choṛ",
-        "gloss": "abandon / discard [stem]",
+        "gloss": "giving up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diyā",
-        "gloss": "gave [light verb]",
+        "gloss": "did, for good",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -708,41 +708,41 @@ window.SONG_LINES = {
     "source": "जिन सुमिरन से अति सुख पावे",
     "sourceLanguage": "hi",
     "roman": "jin sumiran se ati sukh pāve",
-    "english": "{2:Through }{0:whose }{1:remembrance }{5:one attains }{3:immense }{4:bliss,}",
+    "english": "{0:The }{1:remembering }{2:through which }{5:one finds }{3:such great }{4:joy,}",
     "words": [
       {
         "roman": "jin",
-        "gloss": "whose / which [relative oblique honorific]",
+        "gloss": "by which",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sumiran",
-        "gloss": "remembrance / contemplation",
+        "gloss": "remembrance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "from / by means of",
+        "gloss": "through",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ati",
-        "gloss": "supreme / immense",
+        "gloss": "immense",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukh",
-        "gloss": "happiness / bliss",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāve",
-        "gloss": "obtains / experiences [habitual/present]",
+        "gloss": "finds",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -791,11 +791,11 @@ window.SONG_LINES = {
     "source": "जिन सुमिरन से जिन सुमिरन से अति सुख पावे",
     "sourceLanguage": "hi",
     "roman": "jin sumiran se jin sumiran se ati sukh pāve",
-    "english": "{2:Through }{0:whose }{1:remembrance, }{5:through }{3:whose }{4:remembrance }{8:one attains }{6:immense }{7:bliss,}",
+    "english": "{0:The }{1:remembering }{2:through which, }{3:the }{4:remembering }{5:through which }{8:one finds }{6:such great }{7:joy,}",
     "words": [
       {
         "roman": "jin",
-        "gloss": "whose / which [relative oblique]",
+        "gloss": "by which",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -807,13 +807,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "from / by means of",
+        "gloss": "through",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jin",
-        "gloss": "whose / which [relative oblique]",
+        "gloss": "by which",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -825,25 +825,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "from / by means of",
+        "gloss": "through",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ati",
-        "gloss": "supreme / immense",
+        "gloss": "immense",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukh",
-        "gloss": "happiness / bliss",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāve",
-        "gloss": "obtains / experiences",
+        "gloss": "finds",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -910,17 +910,17 @@ window.SONG_LINES = {
     "source": "तिन सुमिरन क्यों छोड़ दिया",
     "sourceLanguage": "hi",
     "roman": "tin sumiran kyõ choṛ diyā",
-    "english": "{2:Why }{3,4:did you abandon }{1:remembrance }{0:of Him?}",
+    "english": "{2:why }{3,4:did you give up }{0:that }{1:remembering?}",
     "words": [
       {
         "roman": "tin",
-        "gloss": "that / His / their [correlative oblique]",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sumiran",
-        "gloss": "remembrance / contemplation",
+        "gloss": "remembrance",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -932,13 +932,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "choṛ",
-        "gloss": "abandon / forsake [stem]",
+        "gloss": "giving up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diyā",
-        "gloss": "gave [light verb]",
+        "gloss": "did, for good",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -981,29 +981,29 @@ window.SONG_LINES = {
     "source": "खालस इक भगवान भरोसे",
     "sourceLanguage": "hi",
     "roman": "khālas ik bhagvān bharose",
-    "english": "{0:Khalas, }{3:relying }{1:only }{2:on God,}",
+    "english": "{0:Khalas, }{3:trusting in }{1:the one }{2:Blessed Lord,}",
     "words": [
       {
         "roman": "khālas",
-        "gloss": "Khalas, the poet, addressing himself by name",
+        "gloss": "the poet, naming himself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ik",
-        "gloss": "one / the One alone",
+        "gloss": "one alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagvān",
-        "gloss": "possessing fortune and glory; Blessed Lord",
+        "gloss": "the Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bharose",
-        "gloss": "on trust / in reliance upon [oblique]",
+        "gloss": "trusting in",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1040,35 +1040,35 @@ window.SONG_LINES = {
     "source": "खालस इक भगवान भगवान भरोसे",
     "sourceLanguage": "hi",
     "roman": "khālas ik bhagvān bhagvān bharose",
-    "english": "{0:Khalas, }{4:relying }{1:only }{2:on God, }{4:on }{3:God,}",
+    "english": "{0:Khalas, }{4:trusting in }{1:the one }{2:Blessed Lord, }{3:the Blessed Lord,}",
     "words": [
       {
         "roman": "khālas",
-        "gloss": "Khalas, the poet, addressing himself by name",
+        "gloss": "the poet, naming himself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ik",
-        "gloss": "one / the One alone",
+        "gloss": "one alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagvān",
-        "gloss": "possessing fortune and glory; Blessed Lord",
+        "gloss": "the Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagvān",
-        "gloss": "possessing fortune and glory; Blessed Lord",
+        "gloss": "the Blessed Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bharose",
-        "gloss": "on trust / in reliance upon [oblique]",
+        "gloss": "trusting in",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1111,7 +1111,7 @@ window.SONG_LINES = {
     "source": "तन मन धन क्यों ना छोड़ दिया",
     "sourceLanguage": "hi",
     "roman": "tan man dhan kyõ nā choṛ diyā",
-    "english": "{3:Why }{4:did you not }{5,6:surrender }{0:your body, }{1:mind, }{2:and wealth?}",
+    "english": "{3:why }{4:did you not }{5,6:give up }{0:body, }{1:mind }{2:and wealth?}",
     "words": [
       {
         "roman": "tan",
@@ -1121,13 +1121,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "man",
-        "gloss": "mind / heart",
+        "gloss": "mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhan",
-        "gloss": "wealth / material possessions",
+        "gloss": "wealth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1145,13 +1145,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "choṛ",
-        "gloss": "surrender / let go / leave behind [stem]",
+        "gloss": "giving up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diyā",
-        "gloss": "gave [light verb]",
+        "gloss": "did, for good",
         "concept_key": "",
         "preserve_in_english": false
       }

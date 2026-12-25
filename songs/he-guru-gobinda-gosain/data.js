@@ -45,11 +45,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā...",
-    "english": "{0:Ah...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "ah (vocal exclamation / prelude sound)",
+        "gloss": "a sung syllable",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -86,7 +86,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "He guru gobinda gosāī̃",
-    "english": "{0:O }{1:Guru }{2:Govinda }{3:Gosāī̃,}",
+    "english": "{0:O }{1:Guru }{2:Govinda, }{3:holy Master,}",
     "words": [
       {
         "roman": "He",
@@ -96,19 +96,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "guru",
-        "gloss": "spiritual master",
+        "gloss": "spiritual teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gobinda",
-        "gloss": "finder and keeper of cattle; Cowherd Lord; Kṛṣṇa",
+        "gloss": "finder and keeper of the cows; Kṛṣṇa; Govinda",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gosāī̃",
-        "gloss": "holy Master / supreme Lord",
+        "gloss": "holy master",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -139,11 +139,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tume bhaktara bhābagrāhī",
-    "english": "{0:You }{2:receive }{1:your devotee’s }{2:heartfelt love,}",
+    "english": "{0:you }{2:take to heart }{1:all your devotee feels,}",
     "words": [
       {
         "roman": "Tume",
-        "gloss": "You",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -155,7 +155,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhābagrāhī",
-        "gloss": "one who discerns / receives the inner feeling of devotion",
+        "gloss": "one who receives the heart’s feeling",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -210,7 +210,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "He guru gobinda gosāī̃ tume bhaktara bhābagrāhī",
-    "english": "{0:O }{1:Guru }{2:Govinda }{3:Gosāī̃, }{4:You }{6:receive }{5:your devotee’s }{6:heartfelt love.}",
+    "english": "{0:O }{1:Guru }{2:Govinda, }{3:holy Master, }{4:you }{6:take to heart }{5:all your devotee feels.}",
     "words": [
       {
         "roman": "He",
@@ -220,25 +220,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "guru",
-        "gloss": "spiritual master",
+        "gloss": "spiritual teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gobinda",
-        "gloss": "finder and keeper of cattle; Cowherd Lord; Kṛṣṇa",
+        "gloss": "finder and keeper of the cows; Kṛṣṇa; Govinda",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gosāī̃",
-        "gloss": "holy Master / supreme Lord",
+        "gloss": "holy master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tume",
-        "gloss": "You",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -250,7 +250,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhābagrāhī",
-        "gloss": "one who discerns / receives the inner feeling of devotion",
+        "gloss": "one who receives the heart’s feeling",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -287,29 +287,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Taba kṛpāra chāẏā taḷe",
-    "english": "{3:Beneath }{2:the shade }{0:of Your }{1:grace,}",
+    "english": "{3:Under }{2:the shade }{0:of your }{1:grace}",
     "words": [
       {
         "roman": "Taba",
-        "gloss": "Your",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpāra",
-        "gloss": "of grace / compassion",
+        "gloss": "of grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chāẏā",
-        "gloss": "shade / sheltering shadow",
+        "gloss": "shade",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taḷe",
-        "gloss": "beneath / under",
+        "gloss": "under",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -340,23 +340,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhakta āśrita sadākāḷe",
-    "english": "{0:The devotee }{1:is sheltered }{2:for all time.}",
+    "english": "{0:your devotee }{1:is sheltered }{2:for all time.}",
     "words": [
       {
         "roman": "Bhakta",
-        "gloss": "the devotee",
+        "gloss": "devotee",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āśrita",
-        "gloss": "sheltered / taking refuge",
+        "gloss": "sheltered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadākāḷe",
-        "gloss": "for all time / always",
+        "gloss": "for all time",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -387,23 +387,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhakta āśrita sadākāḷe",
-    "english": "{0:The devotee }{1:is sheltered }{2:for all time.}",
+    "english": "{0:your devotee }{1:is sheltered }{2:for all time.}",
     "words": [
       {
         "roman": "Bhakta",
-        "gloss": "the devotee",
+        "gloss": "devotee",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āśrita",
-        "gloss": "sheltered / taking refuge",
+        "gloss": "sheltered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadākāḷe",
-        "gloss": "for all time / always",
+        "gloss": "for all time",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -781,10 +781,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 93.725,
-    "end": 98.0
+    "end": 98
   },
   {
-    "start": 98.0,
+    "start": 98,
     "end": 101.875
   },
   {
@@ -913,10 +913,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 274.625,
-    "end": 283.0
+    "end": 283
   },
   {
-    "start": 283.0,
+    "start": 283,
     "end": 287.315
   },
   {

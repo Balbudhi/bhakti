@@ -69,15 +69,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "soyarā sukhācā",
-    "english": "{0:A kinsman} {1:of happiness},",
+    "english": "{0:Our kinsman}{1: in joy,}",
     "words": [
       {
         "roman": "soyarā",
-        "gloss": "kinsman; intimate relation"
+        "gloss": "kinsman"
       },
       {
         "roman": "sukhācā",
-        "gloss": "of happiness; bringing happiness in this relation"
+        "gloss": "of joy"
       }
     ],
     "nameTable": false,
@@ -101,7 +101,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "visāvā bhaktāñcā",
-    "english": "{0:a resting place} {1:for devotees}—",
+    "english": "{0:the resting place}{1: of his devotees,}",
     "words": [
       {
         "roman": "visāvā",
@@ -139,7 +139,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭhobā nijācā māyabāp",
-    "english": "{0:Viṭhobā}, {1:our own} {2:mother and father}.",
+    "english": "{0:Viṭhobā,}{1: our very own}{2: mother and father,}",
     "words": [
       {
         "roman": "viṭhobā",
@@ -175,15 +175,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kṛpāḷū dīnāñcā",
-    "english": "{0:Merciful} {1:to the lowly},",
+    "english": "{0:kind}{1: to the poor,}",
     "words": [
       {
         "roman": "kṛpāḷū",
-        "gloss": "merciful; gracious"
+        "gloss": "merciful"
       },
       {
         "roman": "dīnāñcā",
-        "gloss": "to the lowly or helpless"
+        "gloss": "to the poor and lowly"
       }
     ],
     "nameTable": false,
@@ -207,11 +207,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paḍībhar nāmācā",
-    "english": "{0:the support} {1:of the name};",
+    "english": "{0:the strength behind}{1: his Name:}",
     "words": [
       {
         "roman": "paḍībhar",
-        "gloss": "support; sustaining ground in this context"
+        "gloss": "support, strength"
       },
       {
         "roman": "nāmācā",
@@ -251,11 +251,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "toḍar brīdācā sāc tayā",
-    "english": "{3:His} {0:anklet} {1:of pledged honor} is {2:true}.",
+    "english": "{0:the anklet}{3: he wears}{1: in token of his pledge}{2: is true.}",
     "words": [
       {
         "roman": "toḍar",
-        "gloss": "anklet, here an emblem of pledged honor"
+        "gloss": "an anklet worn as the sign of a vow"
       },
       {
         "roman": "brīdācā",
@@ -297,7 +297,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāyā mane vācā",
-    "english": "{0:With body}, {1:mind}, and {2:speech},",
+    "english": "{0:In body,}{1: in mind,}{2: in speech,}",
     "words": [
       {
         "roman": "kāyā",
@@ -339,7 +339,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṅg karā tyācā",
-    "english": "{1:keep} {0:company} {2:with him};",
+    "english": "{1:keep}{2: his}{0: company,}",
     "words": [
       {
         "roman": "saṅg",
@@ -347,7 +347,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karā",
-        "gloss": "keep; cultivate, imperative"
+        "gloss": "keep; cultivate"
       },
       {
         "roman": "tyācā",
@@ -375,7 +375,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "anant janmāñcā",
-    "english": "{1:Of} {0:countless} {1:births},",
+    "english": "{0:and countless}{1: births’}",
     "words": [
       {
         "roman": "anant",
@@ -407,7 +407,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "harel śīṇ",
-    "english": "{1:the weariness} {0:will vanish}.",
+    "english": "{1:weariness}{0: will be gone.}",
     "words": [
       {
         "roman": "harel",
@@ -445,7 +445,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmā mhaṇe āmhā",
-    "english": "{0:Nāmā} {1:says}: {2:for us},",
+    "english": "{0:Nāmā}{1: says:}{2: for us,}",
     "words": [
       {
         "roman": "nāmā",
@@ -481,7 +481,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dīnāñce māher",
-    "english": "{0:the lowly}, he is {1:a mother’s home};",
+    "english": "{0:the poor,}{1: he is our mother’s house;}",
     "words": [
       {
         "roman": "dīnāñce",
@@ -489,7 +489,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māher",
-        "gloss": "a mother’s home; maternal refuge"
+        "gloss": "a mother’s house, where a married daughter is cherished"
       }
     ],
     "nameTable": false,
@@ -525,7 +525,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "harī nirantar na visambe",
-    "english": "{0:Hari} {1,2:never} {3:abandons us}.",
+    "english": "{0:Hari}{2: never}{1: for a moment}{3: lets us out of his care.}",
     "words": [
       {
         "roman": "harī",
@@ -533,7 +533,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nirantar",
-        "gloss": "ever; at any time in the negative"
+        "gloss": "at any time"
       },
       {
         "roman": "na",
@@ -541,7 +541,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "visambe",
-        "gloss": "abandons; leaves behind"
+        "gloss": "loses sight of, leaves untended"
       }
     ],
     "nameTable": false,
@@ -791,10 +791,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 124.7,
-    "end": 132.0
+    "end": 132
   },
   {
-    "start": 132.0,
+    "start": 132,
     "end": 135.9
   },
   {
@@ -811,18 +811,18 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 158.9,
-    "end": 170.0
+    "end": 170
   },
   {
-    "start": 170.0,
+    "start": 170,
     "end": 185.1
   },
   {
     "start": 185.1,
-    "end": 204.0
+    "end": 204
   },
   {
-    "start": 204.0,
+    "start": 204,
     "end": 223.7
   },
   {
@@ -835,10 +835,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 234.9,
-    "end": 239.0
+    "end": 239
   },
   {
-    "start": 239.0,
+    "start": 239,
     "end": 250.3
   },
   {

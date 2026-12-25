@@ -98,7 +98,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vēṅkaṭācala nilayaṁ vaikuṇṭhapura vāsaṁ",
-    "english": "{1:Dweller on }{0:Mount Veṅkaṭa}, {3:resident of }{2:the city of Vaikuṇṭha},",
+    "english": "{1:Living on }{0:Mount Veṅkaṭa, }{3:at home in }{2:the city of Vaikuṇṭha,}",
     "words": [
       {
         "roman": "vēṅkaṭācala",
@@ -146,7 +146,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paṅkaja nētraṁ",
-    "english": "{0,1:Lotus-eyed one},",
+    "english": "{0,1:lotus-eyed,}",
     "words": [
       {
         "roman": "paṅkaja",
@@ -194,7 +194,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paṅkaja nētraṁ parama pavitraṁ",
-    "english": "{0,1:Lotus-eyed one}, {2:supremely }{3:pure},",
+    "english": "{0,1:lotus-eyed, }{2:utterly }{3:pure,}",
     "words": [
       {
         "roman": "paṅkaja",
@@ -254,11 +254,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaṅkha cakradhara cinmaya rūpaṁ",
-    "english": "{1:Bearer of the }{0:conch}{1: and discus}, {3:embodiment of }{2:pure consciousness},",
+    "english": "{1:holding }{0:the conch }{1:and the discus, }{3:his form }{2:pure consciousness,}",
     "words": [
       {
         "roman": "śaṅkha",
-        "gloss": "conch shell",
+        "gloss": "conch",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -270,13 +270,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "cinmaya",
-        "gloss": "composed of pure consciousness",
+        "gloss": "made of pure consciousness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūpaṁ",
-        "gloss": "having the form of; embodiment",
+        "gloss": "whose form is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -302,7 +302,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ambujōdbhava vinutaṁ",
-    "english": "{1:Praised by }{0:the lotus-born one},",
+    "english": "{1:praised by }{0:lotus-born Brahmā,}",
     "words": [
       {
         "roman": "ambujōdbhava",
@@ -350,7 +350,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ambujōdbhava vinutaṁ agaṇita guṇanāmaṁ",
-    "english": "{1:Praised by }{0:the lotus-born one}{3: and possessing }{2:innumerable }{3:virtues and names},",
+    "english": "{1:praised by }{0:lotus-born Brahmā, }{3:his virtues and names }{2:past counting,}",
     "words": [
       {
         "roman": "ambujōdbhava",
@@ -404,7 +404,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tumburu nārada gānavilōlaṁ",
-    "english": "{2:Delighting in the singing of }{0:Tumburu}{2: and }{1:Nārada},",
+    "english": "{2:swept up in the songs of }{0:Tumburu }{2:and }{1:Nārada,}",
     "words": [
       {
         "roman": "tumburu",
@@ -458,7 +458,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "makara kuṇḍaladhara madana gōpālaṁ",
-    "english": "{1:Wearer of }{0:sea-monster-shaped}{1: earrings}, {2:enchanting }{3:Gopāla},",
+    "english": "{1:wearing earrings }{0:shaped like the makara, }{2:enchanting }{3:Gopāla,}",
     "words": [
       {
         "roman": "makara",
@@ -518,7 +518,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktapōṣaka śrī purandara viṭhalaṁ",
-    "english": "{0:Nourisher of devotees}, {1:glorious }{2:Purandara }{3:Viṭhala}.",
+    "english": "{0:who cares for his devotees, }{1:glorious }{2:Purandara }{3:Viṭhala.}",
     "words": [
       {
         "roman": "bhaktapōṣaka",
@@ -566,7 +566,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vēṅkaṭācala nilayaṁ",
-    "english": "{1:Dweller on }{0:Mount Veṅkaṭa},",
+    "english": "{1:living on }{0:Mount Veṅkaṭa,}",
     "words": [
       {
         "roman": "vēṅkaṭācala",
@@ -602,7 +602,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vaikuṇṭhapura vāsaṁ",
-    "english": "{1:Resident of }{0:the city of Vaikuṇṭha},",
+    "english": "{1:at home in }{0:the city of Vaikuṇṭha,}",
     "words": [
       {
         "roman": "vaikuṇṭhapura",

@@ -274,7 +274,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhare",
-        "gloss": "O bearer; vocative",
+        "gloss": "O bearer",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -406,7 +406,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhare",
-        "gloss": "O bearer; you who have; vocative",
+        "gloss": "O bearer; you who have",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -450,7 +450,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya pāvakabhūṣitavaktravare",
-    "english": "{0:Hail, }{4:you whose splendid }{3:face }{2:is adorned }{1:with fire.}",
+    "english": "{0:Hail, }{4:you whose splendid }{3:face }{2:is jewelled }{1:with fire.}",
     "words": [
       {
         "roman": "jaya",
@@ -478,7 +478,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vare",
-        "gloss": "O splendid, excellent one; vocative",
+        "gloss": "O splendid one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -550,7 +550,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pare",
-        "gloss": "O supreme one; vocative",
+        "gloss": "O supreme one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -622,7 +622,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "O you who make; vocative",
+        "gloss": "O you who make",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -682,7 +682,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vimardini",
-        "gloss": "O crusher; vocative",
+        "gloss": "O crusher",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -694,7 +694,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "O you with … in hand; vocative",
+        "gloss": "O you with … in hand",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -766,7 +766,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hare",
-        "gloss": "O remover; vocative",
+        "gloss": "O remover",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -838,7 +838,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nute",
-        "gloss": "O praised one; vocative",
+        "gloss": "O praised one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -910,7 +910,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namate",
-        "gloss": "O you to whom they bow; vocative",
+        "gloss": "O you to whom they bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -982,7 +982,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nute",
-        "gloss": "O you praised by them; vocative",
+        "gloss": "O you praised by them",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1090,7 +1090,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vināśakare",
-        "gloss": "O destroyer; vināśa + kara, vocative",
+        "gloss": "O destroyer; vināśa + kara",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1162,7 +1162,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "O you who bring about; vocative",
+        "gloss": "O you who bring about",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1234,7 +1234,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhare",
-        "gloss": "O bearer; vocative",
+        "gloss": "O bearer",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1342,7 +1342,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vināśini",
-        "gloss": "O destroyer; vocative",
+        "gloss": "O destroyer",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1354,7 +1354,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "O giver, you who bring about; vocative",
+        "gloss": "O giver, you who bring about",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1414,7 +1414,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāyini",
-        "gloss": "O giver; vocative",
+        "gloss": "O giver",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1426,7 +1426,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "O giver, you who bring about; vocative",
+        "gloss": "O giver, you who bring about",
         "concept_key": "",
         "preserve_in_english": false
       }

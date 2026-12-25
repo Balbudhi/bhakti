@@ -111,7 +111,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "merā āpakī kṛpā se sab kām ho rahā hai",
-    "english": "{3:Through }{1:your }{2:grace, }{4:all }{0:my }{5:work }{6,7,8:gets done,}",
+    "english": "{3:By }{1:your }{2:grace }{4:all }{0:my }{5:work }{6,7,8:is getting done;}",
     "words": [
       {
         "roman": "merā",
@@ -121,43 +121,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "āpakī",
-        "gloss": "your (honorific)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace / kindness",
+        "gloss": "grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "by / through / with",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sab",
-        "gloss": "all / every",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kām",
-        "gloss": "work / task",
+        "gloss": "work",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become / happen / be done",
+        "gloss": "happening",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahā",
-        "gloss": "continuing (aspect marker)",
+        "gloss": "going on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -236,17 +236,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karate to tum ho bābā merā nām ho rahā hai",
-    "english": "{2:You }{1:indeed }{0,3:are doing it, }{4:Baba, }{5:yet my }{6:name }{7,8,9:is becoming renowned.}",
+    "english": "{1,2:it is you }{0,3:who do it, }{4:Bābā, }{5:and I }{7,8,9:who get }{6:the name.}",
     "words": [
       {
         "roman": "karate",
-        "gloss": "doing / doer",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed / in fact",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -264,7 +264,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -276,19 +276,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "name; reputation",
+        "gloss": "name, good name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become / happen",
+        "gloss": "happening",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahā",
-        "gloss": "continuing (aspect marker)",
+        "gloss": "going on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -361,11 +361,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "patavār ke binā hī merī nāv cal rahī hai",
-    "english": "{1,2,3:Even without }{0:an oar, }{4:my }{5:boat }{6,7,8:is sailing along;}",
+    "english": "{2,3:Without even }{0,1:an oar }{4:my }{5:boat }{6,7,8:is moving on;}",
     "words": [
       {
         "roman": "patavār",
-        "gloss": "oar / rudder",
+        "gloss": "oar",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -383,7 +383,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "even / truly (emphatic)",
+        "gloss": "even",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -401,13 +401,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "cal",
-        "gloss": "move / sail / proceed",
+        "gloss": "moving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahī",
-        "gloss": "continuing (feminine aspect marker)",
+        "gloss": "going on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -474,11 +474,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hairān hai zamānā manzil bhī mil rahī hai",
-    "english": "{2:The world }{1:is }{0:astonished: }{4:even }{3:the destination }{5,6,7:comes within reach.}",
+    "english": "{2:the world }{1:is }{0:amazed: }{4:even }{3:the journey’s end }{5,6,7:is in reach.}",
     "words": [
       {
         "roman": "hairān",
-        "gloss": "astonished / perplexed",
+        "gloss": "amazed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -490,31 +490,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "zamānā",
-        "gloss": "world / times / people",
+        "gloss": "the world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "manzil",
-        "gloss": "destination / goal",
+        "gloss": "journey’s end",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhī",
-        "gloss": "also / even",
+        "gloss": "even",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mil",
-        "gloss": "be reached / be found / be attained",
+        "gloss": "being reached",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahī",
-        "gloss": "continuing (feminine aspect marker)",
+        "gloss": "going on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -599,11 +599,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karatā nahīṁ maiṁ kuch bhī merā sab kām ho rahā hai",
-    "english": "{2:I }{0:do }{1,3:nothing }{4:at all, }{6:yet all }{5:my }{7:work }{8,9,10:gets done.}",
+    "english": "{2:I }{0,1:do not do }{3:a thing}{4:, not one, }{6:and all }{5:my }{7:work }{8,9,10:is getting done.}",
     "words": [
       {
         "roman": "karatā",
-        "gloss": "do / doing",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -627,7 +627,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhī",
-        "gloss": "even / at all",
+        "gloss": "at all",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -645,19 +645,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kām",
-        "gloss": "work / task",
+        "gloss": "work",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become / happen",
+        "gloss": "happening",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahā",
-        "gloss": "continuing (aspect marker)",
+        "gloss": "going on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -724,11 +724,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koī nahīṁ thā merā phiratā thā mārā mārā",
-    "english": "{2:There was }{0,1:no one }{3:of my own; }{4,5:I was wandering, }{6,7:buffeted and destitute,}",
+    "english": "{0,1,2:There was no one }{3:of my own, }{4,5:I wandered about }{6,7:knocked from door to door;}",
     "words": [
       {
         "roman": "koī",
-        "gloss": "anyone / someone",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -746,13 +746,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "merā",
-        "gloss": "my / mine (one of my own)",
+        "gloss": "mine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phiratā",
-        "gloss": "wandering / roaming",
+        "gloss": "wandering",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -764,13 +764,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mārā",
-        "gloss": "buffeted / driven / destitute",
+        "gloss": "knocked about",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mārā",
-        "gloss": "buffeted / driven / destitute",
+        "gloss": "knocked about",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -819,11 +819,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "be-āsare ko bābā tumane diyā sahārā",
-    "english": "{0,1:to the shelterless one, }{2:Baba, }{3:you }{4:gave }{5:support.}",
+    "english": "{0,1:to one with nothing to lean on, }{2:Bābā, }{3:you }{4:gave }{5:your support.}",
     "words": [
       {
         "roman": "be-āsare",
-        "gloss": "shelterless / helpless one",
+        "gloss": "one with no support",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -835,13 +835,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tumane",
-        "gloss": "you (ergative)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -853,7 +853,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sahārā",
-        "gloss": "support / shelter / refuge",
+        "gloss": "support",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -920,7 +920,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "terā karam ye mujh par sare-ām ho rahā hai",
-    "english": "{2:This }{1:grace }{0:of yours }{3,4:toward me }{6,7,8:unfolds }{5:for all to see.}",
+    "english": "{2:This }{1:kindness }{0:of yours }{3,4:to me }{6,7,8:is there }{5:for all the world to see.}",
     "words": [
       {
         "roman": "terā",
@@ -930,7 +930,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karam",
-        "gloss": "grace / kindness / benevolence",
+        "gloss": "kindness",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -948,25 +948,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "par",
-        "gloss": "upon / on",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sare-ām",
-        "gloss": "openly / in plain sight / publicly",
+        "gloss": "in full public view",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become / happen",
+        "gloss": "happening",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahā",
-        "gloss": "continuing (aspect marker)",
+        "gloss": "going on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1039,7 +1039,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "merā āpakī dayā se sab kām ho rahā hai",
-    "english": "{3:Through }{1:your }{2:mercy, }{4:all }{0:my }{5:work }{6,7,8:gets done,}",
+    "english": "{3:By }{1:your }{2:mercy }{4:all }{0:my }{5:work }{6,7,8:is getting done;}",
     "words": [
       {
         "roman": "merā",
@@ -1049,43 +1049,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "āpakī",
-        "gloss": "your (honorific)",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayā",
-        "gloss": "mercy / compassion / kindness",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "by / through / with",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sab",
-        "gloss": "all / every",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kām",
-        "gloss": "work / task",
+        "gloss": "work",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become / happen",
+        "gloss": "happening",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahā",
-        "gloss": "continuing (aspect marker)",
+        "gloss": "going on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1164,7 +1164,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum sāth ho jo mere kis cīz kī kamī hai",
-    "english": "{3:Since }{0:you }{2:are }{1:with }{4:me, }{5,6,7:what }{8,9:could I lack?}",
+    "english": "{3:When }{0:you }{2:are }{1:here with }{4:me, }{5,6,7:what thing }{8,9:do I lack?}",
     "words": [
       {
         "roman": "tum",
@@ -1174,7 +1174,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāth",
-        "gloss": "with / alongside",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1186,19 +1186,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jo",
-        "gloss": "since / when / as",
+        "gloss": "when",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mere",
-        "gloss": "me / my (with sāth)",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kis",
-        "gloss": "which / what",
+        "gloss": "which",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1216,7 +1216,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kamī",
-        "gloss": "lack / shortage / deficiency",
+        "gloss": "lack",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1289,7 +1289,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kisī aur cīz kī ab parvāh hī nahīṁ hai",
-    "english": "{4:Now }{8:I have }{5,7:no concern }{6:at all }{0,2,3:for anything }{1:else.}",
+    "english": "{0:For any }{1:other }{2,3:thing }{4:now }{7,8:I do not }{5:care }{6:at all.}",
     "words": [
       {
         "roman": "kisī",
@@ -1299,7 +1299,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aur",
-        "gloss": "other / else",
+        "gloss": "other",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1323,13 +1323,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "parvāh",
-        "gloss": "care / concern / worry",
+        "gloss": "care",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "at all / even (emphatic)",
+        "gloss": "at all",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1408,7 +1408,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tere sāth se gulām ab gulfām ho rahā hai",
-    "english": "{2:Through }{0:your }{1:company, }{3:the servant }{4:is now }{6,7,8:becoming }{5:rose-like.}",
+    "english": "{2:By }{0:your }{1:company }{3:this slave }{4:is now }{6,7,8:turning into }{5:a rose.}",
     "words": [
       {
         "roman": "tere",
@@ -1418,19 +1418,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāth",
-        "gloss": "companionship / company / presence",
+        "gloss": "company",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "from / by / through",
+        "gloss": "by",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gulām",
-        "gloss": "servant / slave",
+        "gloss": "slave",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1442,19 +1442,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "gulfām",
-        "gloss": "rose-like / blossoming / radiant",
+        "gloss": "rose-coloured",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "become",
+        "gloss": "happening",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahā",
-        "gloss": "continuing (aspect marker)",
+        "gloss": "going on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1503,23 +1503,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadguru sāīṁnāth mahārāj kī jay",
-    "english": "{3,4:Victory to }{0:Sadguru }{1:Sainath }{2:Maharaj!}",
+    "english": "{4:Victory }{3:to }{0:the true guru, }{1:Sāīnāth }{2:Mahārāj!}",
     "words": [
       {
         "roman": "sadguru",
-        "gloss": "true spiritual master",
+        "gloss": "the true guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁnāth",
-        "gloss": "master and protector; Śirḍī Sāī Bābā",
+        "gloss": "Sāī the Lord; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahārāj",
-        "gloss": "sovereign master / great king",
+        "gloss": "great king",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1531,7 +1531,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory / glory",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }

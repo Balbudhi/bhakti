@@ -90,7 +90,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o bhagavān, o bhagavān, araj suno mere sāī̃ bhagavān",
-    "english": "{0:O }{1:Lord, }{2:O }{3:Lord, }{5:hear }{4:the plea, }{6:my }{8:Lord }{7:Sai}",
+    "english": "{0:O }{1:Lord, }{2:O }{3:Lord, }{5:hear }{4:my plea, }{6:my }{8:Lord }{7:Sāī!}",
     "words": [
       {
         "roman": "o",
@@ -118,13 +118,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "araj",
-        "gloss": "petition / plea",
+        "gloss": "plea",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suno",
-        "gloss": "hear / listen to",
+        "gloss": "hear",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -136,7 +136,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; the one addressed; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -221,7 +221,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum to sabase pāvan ho sāī̃, tum karuṇā ke sāvan ho",
-    "english": "{0:You }{1:indeed }{4:are }{2,3:the purest of all, }{5:O Sai, }{6:you }{10:are }{9:the monsoon }{8:of }{7:compassion}",
+    "english": "{0,1:You }{4:are }{2:the most }{3:holy, }{5:O Sāī; }{6:you }{10:are }{7:compassion’s }{8,9:monsoon.}",
     "words": [
       {
         "roman": "tum",
@@ -231,19 +231,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed / truly",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabase",
-        "gloss": "most / above all",
+        "gloss": "most of all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāvan",
-        "gloss": "pure / holy",
+        "gloss": "pure, holy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -255,7 +255,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī̃,",
-        "gloss": "O revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; the one praised; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -267,7 +267,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karuṇā",
-        "gloss": "compassion / mercy",
+        "gloss": "compassion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -279,7 +279,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāvan",
-        "gloss": "rainy season / monsoon month of Sawan",
+        "gloss": "the month of monsoon rain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -334,7 +334,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum dayā ke ākāś ho sāī̃,",
-    "english": "{0:You }{4:are }{3:the sky }{2:of }{1:mercy, }{5:O Sai, }",
+    "english": "{0:You }{4:are }{3:a whole sky }{2:of }{1:mercy, }{5:O Sāī;}",
     "words": [
       {
         "roman": "tum",
@@ -344,7 +344,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dayā",
-        "gloss": "grace / mercy",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -356,7 +356,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ākāś",
-        "gloss": "sky / boundless expanse",
+        "gloss": "sky",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -368,7 +368,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī̃,",
-        "gloss": "O revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; the one praised; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -405,7 +405,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum bhagavān sākār ho",
-    "english": "{0:You }{3:are }{1:the Lord }{2:manifest in form}",
+    "english": "{0:you }{3:are }{1:the Lord }{2:made visible.}",
     "words": [
       {
         "roman": "tum",
@@ -421,7 +421,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sākār",
-        "gloss": "manifest in form / embodied",
+        "gloss": "having a form",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -506,11 +506,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tīrath sāre tum mẽ haĩ sāī̃, tum mantrõ ke prakāś ho",
-    "english": "{1:All }{0:pilgrimage places }{4:are }{3:in }{2:you, }{5:O Sāī, }{6:you }{10:are }{9:the light }{8:of }{7:sacred utterances}",
+    "english": "{1:Every }{0:place of pilgrimage }{4:is }{3:in }{2:you, }{5:O Sāī; }{6:you }{10:are }{9:the light }{8:of }{7:the mantras.}",
     "words": [
       {
         "roman": "tīrath",
-        "gloss": "pilgrimage sites / sacred crossings",
+        "gloss": "places of pilgrimage",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -534,13 +534,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "haĩ",
-        "gloss": "are / reside",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāī̃,",
-        "gloss": "O revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; the one praised; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -552,7 +552,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mantrõ",
-        "gloss": "sacred utterances; mantras",
+        "gloss": "mantras, sacred words",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -564,7 +564,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prakāś",
-        "gloss": "light / illumination",
+        "gloss": "light",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -625,7 +625,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sab dharmõ ke sār ho tum sāī̃,",
-    "english": "{5:You }{4:are }{3:the essence }{2:of }{0:all }{1:religions, }{6:O Sai, }",
+    "english": "{5:You }{4:are }{3:the heart }{2:of }{0:every }{1:religion, }{6:O Sāī;}",
     "words": [
       {
         "roman": "sab",
@@ -635,7 +635,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharmõ",
-        "gloss": "religions; religious traditions",
+        "gloss": "religions",
         "concept_key": "dharma",
         "preserve_in_english": false
       },
@@ -647,7 +647,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sār",
-        "gloss": "essence / core",
+        "gloss": "essence",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -665,7 +665,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī̃,",
-        "gloss": "O revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; the one praised; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -702,11 +702,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viśva ke ādhār ho",
-    "english": "{3:You are }{2:the foundation }{0,1:of the universe}",
+    "english": "{3:you are }{2:what }{0,1:the universe }{2:rests on.}",
     "words": [
       {
         "roman": "viśva",
-        "gloss": "universe / world",
+        "gloss": "universe",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -718,7 +718,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādhār",
-        "gloss": "foundation / sustainer / support",
+        "gloss": "support",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -803,7 +803,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum pūjā phir arpaṇ ho sāī̃, jag māyā ke ant ho",
-    "english": "{0:You }{4:are }{1:worship, }{2:then }{3:the offering, }{5:O Sāī, }{10:you are }{9:the end }{6,8:of worldly }{7:appearances}",
+    "english": "{0:You }{4:are }{1:the worship }{2:and then }{3:the offering, }{5:O Sāī; }{10:you are }{8,9:the end of }{6:the world’s }{7:illusion.}",
     "words": [
       {
         "roman": "tum",
@@ -813,19 +813,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūjā",
-        "gloss": "worship / ritual veneration",
+        "gloss": "worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phir",
-        "gloss": "and then / furthermore",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "arpaṇ",
-        "gloss": "offering / dedication",
+        "gloss": "offering",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -837,19 +837,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī̃,",
-        "gloss": "O revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; the one praised; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jag",
-        "gloss": "world / universe",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māyā",
-        "gloss": "worldly appearance; the world as it appears, whose ending is attributed to Sai here",
+        "gloss": "illusion",
         "concept_key": "maya",
         "preserve_in_english": false
       },
@@ -861,7 +861,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ant",
-        "gloss": "end / dissolution / cessation",
+        "gloss": "end",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -922,17 +922,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāre jagat kī śakti ho tum sāī̃,",
-    "english": "{5:You }{4:are }{3:the power }{0,2:of the entire }{1:world, }{6:O Sai, }",
+    "english": "{5:You }{4:are }{3:the power }{2:of }{0:all }{1:the world, }{6:O Sāī;}",
     "words": [
       {
         "roman": "sāre",
-        "gloss": "entire / all",
+        "gloss": "whole",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagat",
-        "gloss": "world / cosmos",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -944,7 +944,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śakti",
-        "gloss": "power / energy / creative force",
+        "gloss": "power",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -962,7 +962,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī̃,",
-        "gloss": "O revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; the one praised; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1011,11 +1011,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sab ke hṛday kī bhakti ho",
-    "english": "{5:You are }{4:the devotion }{3:of }{0,1:every }{2:heart}",
+    "english": "{5:you are }{4:the devotion }{3:in }{0,1:every }{2:heart.}",
     "words": [
       {
         "roman": "sab",
-        "gloss": "all / everyone",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1039,7 +1039,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion / loving adoration",
+        "gloss": "loving devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1088,17 +1088,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "araj suno mere sāī̃ bhagavān",
-    "english": "{1:Hear }{0:the plea, }{2:my }{4:Lord }{3:Sai}",
+    "english": "{1:Hear }{0:my plea, }{2:my }{4:Lord }{3:Sāī!}",
     "words": [
       {
         "roman": "araj",
-        "gloss": "petition / plea",
+        "gloss": "plea",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suno",
-        "gloss": "hear / listen to",
+        "gloss": "hear",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1110,7 +1110,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāī̃",
-        "gloss": "holy master",
+        "gloss": "holy master; the one addressed; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },

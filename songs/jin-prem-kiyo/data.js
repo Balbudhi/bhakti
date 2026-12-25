@@ -85,7 +85,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sācu kahōṁ sun lēhu sabhai",
-    "english": "{1:I proclaim }{0:the truth; }{2,3:listen, }{4:all of you!}",
+    "english": "{1:I tell you }{0:the truth, }{2,3:listen, }{4:every one of you:}",
     "words": [
       {
         "roman": "sācu",
@@ -95,25 +95,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kahōṁ",
-        "gloss": "I proclaim; I speak",
+        "gloss": "I say",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sun",
-        "gloss": "hearing; listen",
+        "gloss": "hear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lēhu",
-        "gloss": "take; receive",
+        "gloss": "take",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabhai",
-        "gloss": "all; everyone",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -157,7 +157,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sācu kahōṁ sun lēhu sabhai",
-    "english": "{1:I proclaim }{0:the truth; }{2,3:listen, }{4:all of you!}",
+    "english": "{1:I tell you }{0:the truth, }{2,3:listen, }{4:every one of you:}",
     "words": [
       {
         "roman": "sācu",
@@ -167,25 +167,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kahōṁ",
-        "gloss": "I proclaim; I speak",
+        "gloss": "I say",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sun",
-        "gloss": "hearing; listen",
+        "gloss": "hear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lēhu",
-        "gloss": "take; receive",
+        "gloss": "take",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabhai",
-        "gloss": "all; everyone",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -241,11 +241,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jin prēm kīō tin hī prabh pāiō ॥",
-    "english": "{0:Those who }{1,2:loved—}{3:they }{4:alone }{6:attained }{5:the Lord.}",
+    "english": "{0:those who }{1,2:have loved, }{3:they }{4:alone }{6:have found }{5:the Lord.}",
     "words": [
       {
         "roman": "jin",
-        "gloss": "whoever; those who",
+        "gloss": "those who",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -257,31 +257,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "kīō",
-        "gloss": "did; made (with prēm: loved)",
+        "gloss": "did",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tin",
-        "gloss": "they; those very ones",
+        "gloss": "they",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "alone; only; indeed",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabh",
-        "gloss": "Lord; master",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāiō",
-        "gloss": "attained; realized",
+        "gloss": "found",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -307,7 +307,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sācu kahōṁ",
-    "english": "{1:I proclaim }{0:the truth.}",
+    "english": "{1:I tell you }{0:the truth.}",
     "words": [
       {
         "roman": "sācu",
@@ -317,7 +317,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kahōṁ",
-        "gloss": "I proclaim; I speak",
+        "gloss": "I say",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -403,7 +403,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kahā bhayō jō dōū lōcan mūnd kai baiṭh rahiō bak dhiān lagāiō ॥",
-    "english": "{0,1:What was gained }{2:if, }{5,6:closing }{3:both }{4:eyes, }{7,8:one sat }{10,11:in meditation }{9:like a heron?}",
+    "english": "{0,1:What good did it do, }{2:if, }{5,6:shutting }{3:both }{4:his eyes, }{7,8:a man sat on, }{10,11:meditating }{9:like a heron?}",
     "words": [
       {
         "roman": "kahā",
@@ -413,13 +413,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhayō",
-        "gloss": "happened; was gained",
+        "gloss": "came of it",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jō",
-        "gloss": "if; even though",
+        "gloss": "if",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -437,13 +437,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūnd",
-        "gloss": "closing; shutting",
+        "gloss": "shutting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kai",
-        "gloss": "having (done); after",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -455,25 +455,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahiō",
-        "gloss": "remained; stayed",
+        "gloss": "stayed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bak",
-        "gloss": "heron; the motionless bird used here as an image of outward meditation",
+        "gloss": "heron, standing still with an eye out for fish",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhiān",
-        "gloss": "meditation; concentrated gaze",
+        "gloss": "meditation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāiō",
-        "gloss": "focused; applied; assumed",
+        "gloss": "fixed, applied",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -517,7 +517,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "baiṭh rahiō bak dhiān lagāiō ॥",
-    "english": "{0,1:One sat }{3,4:in meditation }{2:like a heron.}",
+    "english": "{0,1:He sat on, }{3,4:meditating }{2:like a heron.}",
     "words": [
       {
         "roman": "baiṭh",
@@ -527,25 +527,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahiō",
-        "gloss": "remained; stayed",
+        "gloss": "stayed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bak",
-        "gloss": "heron; the motionless bird used here as an image of outward meditation",
+        "gloss": "heron, standing still with an eye out for fish",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhiān",
-        "gloss": "meditation; concentrated gaze",
+        "gloss": "meditation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāiō",
-        "gloss": "focused; applied; assumed",
+        "gloss": "fixed, applied",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -613,7 +613,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nhāt phiriō līē sāt samundrani lōk gayō parlōk gavāiō ॥",
-    "english": "{1:One wandered }{0:bathing }{2:across }{3:the seven }{4:oceans; }{5:this world }{6:was lost, }{7:and the next world }{8:squandered.}",
+    "english": "{1:He went about }{0:bathing }{2:in }{3:all seven }{4:seas; }{5:this world }{6:was gone, }{7:and the next }{8:he threw away.}",
     "words": [
       {
         "roman": "nhāt",
@@ -623,13 +623,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "phiriō",
-        "gloss": "wandered; went about",
+        "gloss": "went about",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "līē",
-        "gloss": "reaching; taking to",
+        "gloss": "for, as far as",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -641,31 +641,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "samundrani",
-        "gloss": "oceans; seas",
+        "gloss": "seas",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lōk",
-        "gloss": "this world; mortal realm",
+        "gloss": "this world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gayō",
-        "gloss": "went; was lost",
+        "gloss": "went, was lost",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parlōk",
-        "gloss": "the next world; the realm beyond",
+        "gloss": "the next world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gavāiō",
-        "gloss": "squandered; lost",
+        "gloss": "lost, wasted",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -703,29 +703,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lōk gayō parlōk gavāiō ॥",
-    "english": "{0:This world }{1:was lost, }{2:and the next world }{3:squandered.}",
+    "english": "{0:This world }{1:was gone, }{2:and the next }{3:he threw away.}",
     "words": [
       {
         "roman": "lōk",
-        "gloss": "this world; mortal realm",
+        "gloss": "this world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gayō",
-        "gloss": "went; was lost",
+        "gloss": "went, was lost",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parlōk",
-        "gloss": "the next world; the realm beyond",
+        "gloss": "the next world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gavāiō",
-        "gloss": "squandered; lost",
+        "gloss": "lost, wasted",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -811,29 +811,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bāsu kīō bikhiān sō baiṭh kai aisē hī aisē su bais bitāiō ॥",
-    "english": "{0,1:One made a home }{4,5:and sat }{2,3:amid sensual indulgences, }{6,7,8:and just like this }{11:spent }{9,10:one’s life.}",
+    "english": "{0,1:He made his home }{3:among }{2:pleasures }{4,5:and settled there, }{6:and just }{7:like }{8:that }{9,10:his life }{11:went by.}",
     "words": [
       {
         "roman": "bāsu",
-        "gloss": "dwelling; residence; abode",
+        "gloss": "dwelling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kīō",
-        "gloss": "made; performed",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bikhiān",
-        "gloss": "sensual indulgences; objects of worldly desire",
+        "gloss": "pleasures of the senses",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sō",
-        "gloss": "with; in the company of",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -845,43 +845,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "kai",
-        "gloss": "having (done); after",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aisē",
-        "gloss": "in this manner; like this",
+        "gloss": "like this",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only; just",
+        "gloss": "just",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aisē",
-        "gloss": "in this manner; like this",
+        "gloss": "like this",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "su",
-        "gloss": "indeed; that",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bais",
-        "gloss": "age; lifespan; youth",
+        "gloss": "life, one’s years",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bitāiō",
-        "gloss": "spent; passed (one’s life)",
+        "gloss": "spent",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -931,41 +931,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aisē hī aisē su bais bitāiō ॥",
-    "english": "{0,1:Just like this, }{2:just like this, }{5:one spent }{3,4:one’s life.}",
+    "english": "{0,1:Just like that, }{2:like that, }{3,4:his life }{5:went by.}",
     "words": [
       {
         "roman": "aisē",
-        "gloss": "in this manner; like this",
+        "gloss": "like this",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only; just",
+        "gloss": "just",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aisē",
-        "gloss": "in this manner; like this",
+        "gloss": "like this",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "su",
-        "gloss": "indeed; that",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bais",
-        "gloss": "age; lifespan; youth",
+        "gloss": "life, one’s years",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bitāiō",
-        "gloss": "spent; passed (one’s life)",
+        "gloss": "spent",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1009,7 +1009,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sācu kahōṁ sun lēhu sabhai",
-    "english": "{1:I proclaim }{0:the truth; }{2,3:listen, }{4:all of you!}",
+    "english": "{1:I tell you }{0:the truth, }{2,3:listen, }{4:every one of you:}",
     "words": [
       {
         "roman": "sācu",
@@ -1019,25 +1019,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kahōṁ",
-        "gloss": "I proclaim; I speak",
+        "gloss": "I say",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sun",
-        "gloss": "hearing; listen",
+        "gloss": "hear",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lēhu",
-        "gloss": "take; receive",
+        "gloss": "take",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabhai",
-        "gloss": "all; everyone",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       }

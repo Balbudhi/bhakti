@@ -86,7 +86,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tōṭuṭaiya ceviyaṉ viṭaiyēṟi ōr tūveṇ maticūṭi",
-    "english": "{0,1:He whose ear bears an earring, }{2:mounted on the bull, }{5:wearing }{3:a }{4:pure white }{5:crescent moon,}",
+    "english": "{0:A woman’s earring}{1: in his ear,}{2: riding the bull,}{5: wearing}{3: a single}{4: pure white}{5: crescent moon,}",
     "words": [
       {
         "roman": "tōṭuṭaiya",
@@ -206,7 +206,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāṭuṭaiya cuṭalaip poṭipūci eṉ uḷḷam kavarkaḷvaṉ",
-    "english": "{2:smearing himself with ash }{0:from the wild }{1:cremation ground, }{5:the thief who steals }{3:my }{4:heart,}",
+    "english": "{2:smeared with ash}{0: from the wild}{1: cremation ground,}{5: the thief who steals}{3: my}{4: heart,}",
     "words": [
       {
         "roman": "kāṭuṭaiya",
@@ -234,7 +234,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "uḷḷam",
-        "gloss": "heart and inner mind",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -284,7 +284,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ēṭuṭaiya malarāṉ muṉaināṭ paṇintētta aruḷceyta",
-    "english": "{4:who granted grace }{1:to the one of the }{0:petaled }{1:lotus, }{3:when he bowed in praise }{2:long ago,}",
+    "english": "{4:who gave his grace}{1: to the one seated on the}{0: petaled}{1: lotus}{3: when he bowed in praise}{2: long ago,}",
     "words": [
       {
         "roman": "ēṭuṭaiya",
@@ -294,7 +294,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "malarāṉ",
-        "gloss": "he of the lotus flower (Brahmā)",
+        "gloss": "he of the lotus flower; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -306,7 +306,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paṇintētta",
-        "gloss": "when he bowed and praised; the lotus-associated one is the worshipper",
+        "gloss": "when he bowed and sang praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -348,7 +348,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "piramāpuram",
-        "gloss": "Cīrkāḻi",
+        "gloss": "city of Brahmā; Cīrkāḻi, the poet’s birthplace",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -392,7 +392,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pīṭuṭaiya piramā puramēviya pemmāṉ ivaṉaṉṟē",
-    "english": "{3:the supreme Lord }{2:who abides in }{0:majestic }{1,2:Piramāpuram }{4:is indeed this very one!}",
+    "english": "{3:the great Lord}{2: who lives in}{0: majestic}{1,2: Piramāpuram—}{4:is he not this very one!}",
     "words": [
       {
         "roman": "pīṭuṭaiya",
@@ -414,13 +414,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pemmāṉ",
-        "gloss": "the supreme lord (Śiva)",
+        "gloss": "the great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ivaṉaṉṟē",
-        "gloss": "is indeed this very one",
+        "gloss": "is he not this very one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -452,7 +452,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tōṭuṭaiya ceviyaṉ viṭaiyēṟi",
-    "english": "{0,1:He whose ear bears an earring, }{2:mounted on the bull}",
+    "english": "{0:A woman’s earring}{1: in his ear,}{2: riding the bull…}",
     "words": [
       {
         "roman": "tōṭuṭaiya",

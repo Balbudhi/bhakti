@@ -111,7 +111,7 @@ window.SONG_LINES = {
   "l02": {
     "source": "પીડ પરાઈ જાણે રે",
     "roman": "Pīḍ parāī jāṇe re",
-    "english": "{2:knows }{1:another’s }{0:pain}{3:.}",
+    "english": "{2:knows }{1:another’s }{0:pain}{3:,}",
     "words": [
       {
         "roman": "Pīḍ",
@@ -127,7 +127,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "sung emphatic or addressing particle"
+        "gloss": "oh"
       }
     ],
     "sourceWords": [
@@ -161,27 +161,27 @@ window.SONG_LINES = {
   "l03": {
     "source": "પર દુઃખે ઉપકાર કરે તોયે",
     "roman": "Par duḥkhe upakār kare toye",
-    "english": "{2,3:helps }{0:others }{1:in their suffering, }{4:yet}",
+    "english": "{2,3:who helps }{0:others }{1:in their sorrow, }{4:and still}",
     "words": [
       {
         "roman": "Par",
-        "gloss": "others; another person"
+        "gloss": "others"
       },
       {
         "roman": "duḥkhe",
-        "gloss": "in suffering; at suffering"
+        "gloss": "in sorrow"
       },
       {
         "roman": "upakār",
-        "gloss": "help; beneficial action"
+        "gloss": "help; a kindness"
       },
       {
         "roman": "kare",
-        "gloss": "does; performs"
+        "gloss": "does"
       },
       {
         "roman": "toye",
-        "gloss": "even then; yet"
+        "gloss": "even so; still"
       }
     ],
     "sourceWords": [
@@ -221,15 +221,15 @@ window.SONG_LINES = {
   "l04": {
     "source": "મન અભિમાન ન આણે રે",
     "roman": "Man abhimān na āṇe re",
-    "english": "{2:never }{3:lets }{1:pride }enter {0:the heart}{4:.}",
+    "english": "{2:lets no }{1:pride }{3:come into }{0:the heart}{4:.}",
     "words": [
       {
         "roman": "Man",
-        "gloss": "mind"
+        "gloss": "mind; heart"
       },
       {
         "roman": "abhimān",
-        "gloss": "pride; self-importance"
+        "gloss": "pride"
       },
       {
         "roman": "na",
@@ -237,11 +237,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "āṇe",
-        "gloss": "brings; allows to enter"
+        "gloss": "brings in"
       },
       {
         "roman": "re",
-        "gloss": "sung emphatic or addressing particle"
+        "gloss": "oh"
       }
     ],
     "sourceWords": [
@@ -519,10 +519,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 66.2,
-    "end": 84.0
+    "end": 84
   },
   {
-    "start": 84.0,
+    "start": 84,
     "end": 129.9
   },
   {

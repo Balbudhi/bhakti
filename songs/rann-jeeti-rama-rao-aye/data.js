@@ -208,173 +208,173 @@ window.SONG_LINES = {
       }
     ],
     "roman": "om ta rī nā ra na nā ra na rī te ta ra na nū ra na nā ā ra na de ta ra na nā ra na",
-    "english": "{0:Om }{1:ta }{2:rī }{3:nā }{4:ra }{5:na }{6:nā }{7:ra }{8:na }{9:rī }{10:te }{11:ta }{12:ra }{13:na }{14:nū }{15:ra }{16:na }{17:nā }{18:ā }{19:ra }{20:na }{21:de }{22:ta }{23:ra }{24:na }{25:nā }{26:ra }{27:na}",
+    "english": "{0:Oṃ }{1:ta }{2:rī }{3:nā }{4:ra }{5:na }{6:nā }{7:ra }{8:na }{9:rī }{10:te }{11:ta }{12:ra }{13:na }{14:nū }{15:ra }{16:na }{17:nā }{18:ā }{19:ra }{20:na }{21:de }{22:ta }{23:ra }{24:na }{25:nā }{26:ra }{27:na}",
     "words": [
       {
         "roman": "om",
-        "gloss": "sacred syllable; dhrupad invocatory syllable",
+        "gloss": "sacred sound that opens the singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ta",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rī",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ra",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ra",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rī",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "te",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ta",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ra",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nū",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ra",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ra",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ta",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ra",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ra",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "melodic vocable syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -411,29 +411,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rana jīti rāmarāu āe",
-    "english": "{1:Having won }{0:the battle, }{2:King Rāma }{3:has arrived.}",
+    "english": "{0:The battle }{1:won, }{2:King Rāma }{3:has come,}",
     "words": [
       {
         "roman": "rana",
-        "gloss": "battle; battlefield",
+        "gloss": "battle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jīti",
-        "gloss": "having won; having conquered",
+        "gloss": "having won",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāmarāu",
-        "gloss": "delightful king; Rāma",
+        "gloss": "King Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āe",
-        "gloss": "has come; arrived",
+        "gloss": "has come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -476,29 +476,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sānuja sadala sasiya kusala āju",
-    "english": "{0:With his brother, }{1:with his army, }{2:with Sita, }{3:safe and well }{4:today;}",
+    "english": "{0:with his brother, }{1:with his army, }{2:with Sītā, }{3:safe and well }{4:today:}",
     "words": [
       {
         "roman": "sānuja",
-        "gloss": "with his younger brother (Lakshmana)",
+        "gloss": "with his younger brother Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadala",
-        "gloss": "with his army; accompanied by his host",
+        "gloss": "with his army",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sasiya",
-        "gloss": "with the furrow-born one; Rāma’s wife, Sītā",
+        "gloss": "with Sītā, his wife",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kusala",
-        "gloss": "safe and well; unharmed; auspiciously",
+        "gloss": "safe and well",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -535,23 +535,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "avadha ananda badhāe",
-    "english": "{0:in Avadha, }{1:joy }{2:and celebratory greetings multiply.}",
+    "english": "{0:Avadh }{1:is all joy }{2:and glad songs.}",
     "words": [
       {
         "roman": "avadha",
-        "gloss": "in Avadh (Ayodhya)",
+        "gloss": "Rāma’s kingdom, Ayodhyā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ananda",
-        "gloss": "joy; delight; bliss",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "badhāe",
-        "gloss": "felicitations; celebratory greetings; multiplied",
+        "gloss": "songs and music of celebration",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -576,17 +576,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāmarāu āe",
-    "english": "{0:King Rama }{1:has arrived.}",
+    "english": "{0:King Rāma }{1:has come.}",
     "words": [
       {
         "roman": "rāmarāu",
-        "gloss": "delightful king; Rāma",
+        "gloss": "King Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āe",
-        "gloss": "has come; arrived",
+        "gloss": "has come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -647,53 +647,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aripura jārī ujārī mārī ripu bibudha subāsa basāe",
-    "english": "{1:Having burned }{0:the enemy city, }{2:having laid it waste, }{3:having slain }{4:the foe, }{7:he settled }{5:the gods }{6:in their rightful abode;}",
+    "english": "{1:He burned }{0:the enemy’s city, }{2:laid it waste, }{3:killed }{4:the enemy }{7:and settled }{5:the gods }{6:in good homes.}",
     "words": [
       {
         "roman": "aripura",
-        "gloss": "the enemy's city (Lanka)",
+        "gloss": "the enemy’s city, Laṅkā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jārī",
-        "gloss": "having burned",
+        "gloss": "burning",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ujārī",
-        "gloss": "having devastated; having laid waste",
+        "gloss": "laying waste",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mārī",
-        "gloss": "having slain; having struck down",
+        "gloss": "killing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ripu",
-        "gloss": "the enemy (Ravana / the demons)",
+        "gloss": "the enemy, Rāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bibudha",
-        "gloss": "the gods; the celestial beings",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "subāsa",
-        "gloss": "in an auspicious dwelling; in their rightful abode",
+        "gloss": "good homes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "basāe",
-        "gloss": "settled; established; caused to dwell",
+        "gloss": "settled",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -760,7 +760,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dharani dhenu mahideva sādhu saba ke saba soca nasāe",
-    "english": "{8:He dispelled }{4:all }{7:the anxieties }{0:of the earth, }{1:the cows, }{2:the Brahmins, }{3:and the ascetics, }{5,6:without exception.}",
+    "english": "{0:The earth, }{1:the cows, }{2:the Brahmins, }{3:the holy men—}{4,5:from them all }{8:he drove }{6:every }{7:grief.}",
     "words": [
       {
         "roman": "dharani",
@@ -776,13 +776,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahideva",
-        "gloss": "gods of the earth; Brahmins",
+        "gloss": "gods on earth; Brahmins",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sādhu",
-        "gloss": "holy ascetics; virtuous sages",
+        "gloss": "holy men",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -800,19 +800,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "saba",
-        "gloss": "all",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "soca",
-        "gloss": "anxieties; grief; sorrows",
+        "gloss": "grief, worry",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nasāe",
-        "gloss": "dispelled; destroyed; eradicated",
+        "gloss": "destroyed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -820,7 +820,7 @@ window.SONG_LINES = {
     "grammarNote": "Compound list of genitive dependents (dharani, dhenu, mahideva, sādhu) connected by postposition 'ke'. Reduplicated 'saba ke saba' expresses comprehensive totality."
   },
   "dai-lanka": {
-    "source": "दइ लंक थिरथापे बिभीषन",
+    "source": "दइ लंक थिर थापे बिभीषन",
     "sourceLanguage": "",
     "sourceWords": [
       {
@@ -836,42 +836,54 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "थिरथापे",
+        "text": "थिर",
         "wordIndices": [
           2
         ]
       },
       {
-        "text": "बिभीषन",
+        "text": "थापे",
         "wordIndices": [
           3
         ]
+      },
+      {
+        "text": "बिभीषन",
+        "wordIndices": [
+          4
+        ]
       }
     ],
-    "roman": "dai laṅka thirathāpe bibhīṣana",
-    "english": "{0:Having granted }{1:Lanka, }{2:he firmly installed }{3:Vibhishana,}",
+    "roman": "dai laṅka thira thāpe bibhīṣana",
+    "english": "{0:He gave }{1:Laṅkā }{4:to Vibhīṣaṇa }{3:and set him }{2:firm on its throne,}",
     "words": [
       {
         "roman": "dai",
-        "gloss": "having given; granting",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "laṅka",
-        "gloss": "island kingdom of Rāvaṇa",
+        "gloss": "Rāvaṇa’s island city; Laṅkā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "thirathāpe",
-        "gloss": "firmly installed; steadfastly established",
+        "roman": "thira",
+        "gloss": "firm",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "thāpe",
+        "gloss": "established",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bibhīṣana",
-        "gloss": "fearsome; Rāvaṇa’s brother and Rāma’s ally; Vibhīṣaṇa",
+        "gloss": "fearsome one; Rāvaṇa’s brother, Rāma’s ally; Vibhīṣaṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -902,23 +914,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bacana piyūṣa piāe",
-    "english": "{2:and nourished him with }{1:the nectar }{0:of his words.}",
+    "english": "{2:and gave him to drink }{1:the nectar }{0:of his words.}",
     "words": [
       {
         "roman": "bacana",
-        "gloss": "words; speech",
+        "gloss": "words",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "piyūṣa",
-        "gloss": "nectar; ambrosia",
+        "gloss": "nectar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "piāe",
-        "gloss": "caused to drink; nourished with",
+        "gloss": "made to drink",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -926,7 +938,7 @@ window.SONG_LINES = {
     "grammarNote": "Metaphorical compound (rūpaka) 'bacana piyūṣa'; 'piāe' is causative past of 'pīnā' (to drink)."
   },
   "sudha-sinchi": {
-    "source": "सुधा सींचि कपि कृपानगर नर",
+    "source": "सुधा सींचि कपि कृपा नगर नर",
     "sourceLanguage": "",
     "sourceWords": [
       {
@@ -948,48 +960,60 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "कृपानगर",
+        "text": "कृपा",
         "wordIndices": [
           3
         ]
       },
       {
-        "text": "नर",
+        "text": "नगर",
         "wordIndices": [
           4
         ]
+      },
+      {
+        "text": "नर",
+        "wordIndices": [
+          5
+        ]
       }
     ],
-    "roman": "sudhā sīñci kapi kṛpānagara nara",
-    "english": "{1:Sprinkling }{0:nectar, }he revived {2:the monkeys; }{3:with grace }he looked upon {3:the city’s }{4:men}",
+    "roman": "sudhā sīñci kapi kṛpā nagara nara",
+    "english": "{0:With nectar }{1:he showered }{2:the monkeys; }{3:with mercy }{4:on the city’s }{5:men}",
     "words": [
       {
         "roman": "sudhā",
-        "gloss": "nectar; life-giving ambrosia",
+        "gloss": "nectar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sīñci",
-        "gloss": "having sprinkled; showering",
+        "gloss": "sprinkling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapi",
-        "gloss": "monkeys; monkey warriors",
+        "gloss": "monkeys",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "kṛpānagara",
-        "gloss": "kṛpā: grace; nagara: of the city; joins the following men and women",
+        "roman": "kṛpā",
+        "gloss": "mercy",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "nagara",
+        "gloss": "city",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nara",
-        "gloss": "men; human beings",
+        "gloss": "men",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1020,7 +1044,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāri nihāri jiāe",
-    "english": "{0:and women, }{1,2:and his gaze brought them to life.}",
+    "english": "{0:and women }{1:he looked, }{2:and gave them life.}",
     "words": [
       {
         "roman": "nāri",
@@ -1030,13 +1054,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nihāri",
-        "gloss": "having gazed upon; looking upon with grace",
+        "gloss": "looking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jiāe",
-        "gloss": "brought to life; revived; refreshed",
+        "gloss": "brought to life",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1079,35 +1103,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāma rāja kula kāja sumaṅgala",
-    "english": "{0:In Rama's }{1:reign, }{2:household }{3:tasks }{4:are supremely auspicious;}",
+    "english": "{0:In Rāma’s }{1:reign }{2:the family’s }{3:every task }{4:was blessed;}",
     "words": [
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; king of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāja",
-        "gloss": "reign; rule; kingdom",
+        "gloss": "reign",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kula",
-        "gloss": "household; family; lineage",
+        "gloss": "family",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāja",
-        "gloss": "affairs; deeds; tasks",
+        "gloss": "task, rite",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sumaṅgala",
-        "gloss": "supremely auspicious; exceedingly blessed",
+        "gloss": "most blessed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1115,17 +1139,17 @@ window.SONG_LINES = {
     "grammarNote": "Locative sense implied in the compound/phrase 'rāma rāja' ('under Rama's reign'). Predicate adjective 'sumaṅgala' modifies 'kula kāja'."
   },
   "savane-saba": {
-    "source": "सवने सब सुख पावे",
+    "source": "सबनि सबै सुख पाए",
     "sourceLanguage": "",
     "sourceWords": [
       {
-        "text": "सवने",
+        "text": "सबनि",
         "wordIndices": [
           0
         ]
       },
       {
-        "text": "सब",
+        "text": "सबै",
         "wordIndices": [
           1
         ]
@@ -1137,36 +1161,36 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "पावे",
+        "text": "पाए",
         "wordIndices": [
           3
         ]
       }
     ],
-    "roman": "savane saba sukha pāve",
-    "english": "{0:everyone }{3:attains }{1:every }{2:happiness.}",
+    "roman": "sabani sabai sukha pāe",
+    "english": "{0:everyone }{3:found }{1:every }{2:happiness.}",
     "words": [
       {
-        "roman": "savane",
-        "gloss": "all people; everyone",
+        "roman": "sabani",
+        "gloss": "everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "saba",
-        "gloss": "all; every",
+        "roman": "sabai",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukha",
-        "gloss": "happiness; bliss; well-being",
+        "gloss": "happiness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "pāve",
-        "gloss": "attains; experiences; receives",
+        "roman": "pāe",
+        "gloss": "found",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1203,29 +1227,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dehiṁ asīsa bhūmisura pramudita",
-    "english": "{3:Overjoyed, }{2:the Brahmins }{0:bestow }{1:blessings,}",
+    "english": "{2:The Brahmins, }{3:overjoyed, }{0:give }{1:their blessing}",
     "words": [
       {
         "roman": "dehiṁ",
-        "gloss": "they give; they bestow",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "asīsa",
-        "gloss": "blessings; benedictions",
+        "gloss": "blessing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūmisura",
-        "gloss": "gods of the earth; Brahmins",
+        "gloss": "gods on earth; Brahmins",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pramudita",
-        "gloss": "overjoyed; deeply delighted",
+        "gloss": "overjoyed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1256,23 +1280,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prajā pramoda baḍhāe",
-    "english": "{2:magnifying }{1:the great joy }{0:of the subjects.}",
+    "english": "{2:and swell }{0:the people’s }{1:delight.}",
     "words": [
       {
         "roman": "prajā",
-        "gloss": "the subjects; citizens; people",
+        "gloss": "the people",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pramoda",
-        "gloss": "great joy; delight; jubilation",
+        "gloss": "delight",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baḍhāe",
-        "gloss": "increases; magnified; fostered",
+        "gloss": "increased",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1339,17 +1363,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāmadhenu mahi biṭapa kāmataru kou bidhi bāma na lāe",
-    "english": "{1:The earth }{0:is a wish-fulfilling cow, }{2:the trees }{3:are wish-trees; }{5:fate }{6,8:brings adversity }{4,7:to no one.}",
+    "english": "{1:The earth }{0:was a cow of plenty, }{2:the trees }{3:were wishing-trees; }{4:to no one }{5:did fate }{6,7,8:turn cruel.}",
     "words": [
       {
         "roman": "kāmadhenu",
-        "gloss": "the wish-fulfilling cow, Kāmadhenu",
+        "gloss": "the cow that grants every wish",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahi",
-        "gloss": "earth; the land",
+        "gloss": "earth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1361,25 +1385,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāmataru",
-        "gloss": "wish-fulfilling tree; wish-tree",
+        "gloss": "the tree that grants every wish",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kou",
-        "gloss": "anyone; no one (with na)",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bidhi",
-        "gloss": "fate; Providence",
+        "gloss": "fate",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāma",
-        "gloss": "adverse; hostile; contrary",
+        "gloss": "contrary",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1391,7 +1415,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāe",
-        "gloss": "brings upon; lays upon; inflicts",
+        "gloss": "brought",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1399,7 +1423,7 @@ window.SONG_LINES = {
     "grammarNote": "The audited bāmana is correctly segmented as bāma na. In the final clause, bidhi is the subject, bāma is the adverse condition, na negates lāe, and kou is its affected indefinite ('no one')."
   },
   "te-taba-aba": {
-    "source": "ते तब अब तुलसितेहुँ जिन्हहित",
+    "source": "ते तब अब तुलसी तेहु जिन्ह हित",
     "sourceLanguage": "",
     "sourceWords": [
       {
@@ -1421,48 +1445,72 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "तुलसितेहुँ",
+        "text": "तुलसी",
         "wordIndices": [
           3
         ]
       },
       {
-        "text": "जिन्हहित",
+        "text": "तेहु",
         "wordIndices": [
           4
         ]
+      },
+      {
+        "text": "जिन्ह",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "हित",
+        "wordIndices": [
+          6
+        ]
       }
     ],
-    "roman": "te taba aba tulasitehuṁ jinhahita",
-    "english": "{0:Those people }{1:then—and }{2:now, }{3:says Tulsi, those too }{4:who}",
+    "roman": "te taba aba tulasī tehu jinha hita",
+    "english": "{0:Such were they }{1:then; }{2:so now, }{3:says Tulsī, }{4:are those too }{5:who }{6:with love}",
     "words": [
       {
         "roman": "te",
-        "gloss": "they; those",
+        "gloss": "they",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taba",
-        "gloss": "then; at that time",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aba",
-        "gloss": "now; at present",
+        "gloss": "now",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "tulasitehuṁ",
-        "gloss": "Tulsi [says]; those too (tulasī + tehuṃ)",
+        "roman": "tulasī",
+        "gloss": "holy basil; short name of the poet; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "jinhahita",
-        "gloss": "those who; with affection (jinha + hita)",
+        "roman": "tehu",
+        "gloss": "those too",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "jinha",
+        "gloss": "who",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hita",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1470,11 +1518,11 @@ window.SONG_LINES = {
     "grammarNote": "The previous line’s blessings applied to those people then; Tulsi adds that they apply now too to those who sing Rāma’s virtues with affection. Tulasī is the poet’s signature, while tehuṃ means those too."
   },
   "sahita-rama-guna": {
-    "source": "सहिता राम गुन गाए",
+    "source": "सहित राम गुन गाए",
     "sourceLanguage": "",
     "sourceWords": [
       {
-        "text": "सहिता",
+        "text": "सहित",
         "wordIndices": [
           0
         ]
@@ -1498,30 +1546,30 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "sahitā rāma guna gāe",
-    "english": "{0:with} love {3:sing }{1:Rāma’s }{2:virtues} enjoy the same blessings.",
+    "roman": "sahita rāma guna gāe",
+    "english": "{0,3:have sung }{1:Rāma’s }{2:virtues.}",
     "words": [
       {
-        "roman": "sahitā",
-        "gloss": "with; together with, joining the preceding hita, affection",
+        "roman": "sahita",
+        "gloss": "with, filled with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; king of Ayodhyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guna",
-        "gloss": "virtuous quality; noble attribute",
-        "concept_key": "guna",
+        "gloss": "virtues",
+        "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gāe",
-        "gloss": "sang; have sung; sing",
+        "gloss": "have sung",
         "concept_key": "",
         "preserve_in_english": false
       }

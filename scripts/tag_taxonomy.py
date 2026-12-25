@@ -7,6 +7,7 @@ import hashlib
 import json
 import re
 from collections.abc import Iterable, Mapping
+from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
@@ -184,25 +185,9 @@ def _unique_registry_object(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
     return result
 
 
-def apply_reviewed_subject_tags(
-    meta: dict[str, Any], slug: str, lines: Mapping[str, dict[str, Any]],
-    sequence: list[dict[str, Any]], *, root: Path = ROOT,
-) -> None:
-    """Apply researched tag changes while their exact performed text remains.
-
-    The registry owns contextual classification; this operation does not infer
-    identities from author metadata or keywords. Evidence lineId is an optional
-    locator, not identity: regeneration may renumber lines. Every evidence source
-    must match a complete line referenced by sequence, without normalization.
-    Validate all applicable evidence before changing meta. Removals require an
-    explicit remove witness; surviving tags keep their order before additions.
-    A stale witness requires fresh review, even when a removal is already applied.
-    Whole-song exclusions may also pin all unique performed source strings;
-    reordered/repeated occurrences do not change that lexical coverage.
-    A reviewedSubtitle (including an intentional blank) supersedes album labels
-    only after the same evidence has passed, including during page generation.
-    """
-    path = Path(root) / "data" / "song_tag_overrides.json"
+@lru_cache(maxsize=4)
+def _reviewed_tag_registry(path: Path, *_stamp: int) -> dict[str, Any]:
+    """Read and validate the whole registry once per version of the file. Callers never modify it."""
     try:
         registry = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=_unique_registry_object)
     except (OSError, ValueError) as exc:
@@ -246,6 +231,33 @@ def apply_reviewed_subject_tags(
             raise ValueError(f"{song}: invalid performed source coverage digest")
         if "reviewedSubtitle" in record and not isinstance(record["reviewedSubtitle"], str):
             raise ValueError(f"{song}: invalid reviewed subtitle")
+    return registry
+
+
+def apply_reviewed_subject_tags(
+    meta: dict[str, Any], slug: str, lines: Mapping[str, dict[str, Any]],
+    sequence: list[dict[str, Any]], *, root: Path = ROOT,
+) -> None:
+    """Apply researched tag changes while their exact performed text remains.
+
+    The registry owns contextual classification; this operation does not infer
+    identities from author metadata or keywords. Evidence lineId is an optional
+    locator, not identity: regeneration may renumber lines. Every evidence source
+    must match a complete line referenced by sequence, without normalization.
+    Validate all applicable evidence before changing meta. Removals require an
+    explicit remove witness; surviving tags keep their order before additions.
+    A stale witness requires fresh review, even when a removal is already applied.
+    Whole-song exclusions may also pin all unique performed source strings;
+    reordered/repeated occurrences do not change that lexical coverage.
+    A reviewedSubtitle (including an intentional blank) supersedes album labels
+    only after the same evidence has passed, including during page generation.
+    """
+    path = Path(root) / "data" / "song_tag_overrides.json"
+    try:
+        stamp = path.stat()
+    except OSError as exc:
+        raise ValueError(f"invalid reviewed-tag registry {path}: {exc}") from exc
+    registry = _reviewed_tag_registry(path, stamp.st_mtime_ns, stamp.st_size, stamp.st_ino)
     record = registry["songs"].get(slug)
     if record is None:
         if "subjectTags" in meta:

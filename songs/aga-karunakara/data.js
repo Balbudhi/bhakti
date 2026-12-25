@@ -64,11 +64,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "agā karuṇākarā",
-    "english": "{0:O} {1:source of compassion}!",
+    "english": "{0:O }{1:source of compassion,}",
     "words": [
       {
         "roman": "agā",
-        "gloss": "O; intimate address"
+        "gloss": "O, said to someone close"
       },
       {
         "roman": "karuṇākarā",
@@ -96,7 +96,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karitaseṃ dhāvā",
-    "english": "{0:I make} {1:an urgent plea}.",
+    "english": "{0,1:I cry out for help.}",
     "words": [
       {
         "roman": "karitaseṃ",
@@ -156,7 +156,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yā maj soḍavā",
-    "english": "{0:Come}, {2:rescue} {1:me}.",
+    "english": "{0:come, }{1:set me }{2:free.}",
     "words": [
       {
         "roman": "yā",
@@ -168,7 +168,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "soḍavā",
-        "gloss": "rescue; set free"
+        "gloss": "set free"
       }
     ],
     "nameTable": false,
@@ -192,7 +192,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lavakarī karuṇākarā",
-    "english": "{0:Quickly}, {1:O source of compassion}!",
+    "english": "{0:Come quickly, }{1:O source of compassion!}",
     "words": [
       {
         "roman": "lavakarī",
@@ -218,11 +218,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aikoniyāṃ",
-    "english": "{0:On hearing}…",
+    "english": "{0:Hearing}",
     "words": [
       {
         "roman": "aikoniyāṃ",
-        "gloss": "having heard"
+        "gloss": "on hearing"
       }
     ],
     "nameTable": false,
@@ -252,7 +252,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mājhī karuṇecī vacane",
-    "english": "{0:my} {1:piteous} {2:words},",
+    "english": "{0:my }{1:pleading }{2:words,}",
     "words": [
       {
         "roman": "mājhī",
@@ -260,7 +260,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karuṇecī",
-        "gloss": "piteous; expressing a plea for compassion"
+        "gloss": "pleading for compassion"
       },
       {
         "roman": "vacane",
@@ -288,7 +288,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vhāve nārāyaṇe",
-    "english": "{1:Nārāyaṇa} {0:should grow}…",
+    "english": "{1:Nārāyaṇa }{0:should be}",
     "words": [
       {
         "roman": "vhāve",
@@ -296,7 +296,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārāyaṇe",
-        "gloss": "O refuge of living beings; resting upon the primordial waters; Nārāyaṇa"
+        "gloss": "refuge of living beings; Viṣṇu, whom the poet calls; Nārāyaṇa"
       }
     ],
     "nameTable": false,
@@ -326,15 +326,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "utāvīḷ agā karuṇākarā",
-    "english": "{0:eager to act}, {1:O} {2:source of compassion}!",
+    "english": "{0:in a hurry to come, }{1:O }{2:source of compassion!}",
     "words": [
       {
         "roman": "utāvīḷ",
-        "gloss": "eager; impatient to act"
+        "gloss": "impatient, in a hurry"
       },
       {
         "roman": "agā",
-        "gloss": "O; intimate address"
+        "gloss": "O, said to someone close"
       },
       {
         "roman": "karuṇākarā",
@@ -362,7 +362,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māge puḍhe",
-    "english": "{0:Behind} {1:and ahead},",
+    "english": "{0:Behind me }{1:and before me}",
     "words": [
       {
         "roman": "māge",
@@ -406,15 +406,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "avaghā dise ritā ṭhāv",
-    "english": "{0:all} {3:the space} {1:seems} {2:empty}.",
+    "english": "{0:every }{3:place }{1:looks }{2:empty.}",
     "words": [
       {
         "roman": "avaghā",
-        "gloss": "all; everywhere"
+        "gloss": "every, the whole"
       },
       {
         "roman": "dise",
-        "gloss": "appears"
+        "gloss": "looks"
       },
       {
         "roman": "ritā",
@@ -446,7 +446,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ṭhevūnī pāyī",
-    "english": "{0:I lay} {1:at your feet}…",
+    "english": "{0:I lay }{1:at your feet}",
     "words": [
       {
         "roman": "ṭhevūnī",
@@ -496,23 +496,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhāv vāṭ pāhe agā karuṇākarā",
-    "english": "{0:my devotion}, {1,2:and watch for your coming}, {3:O} {4:source of compassion}!",
+    "english": "{0:my trust }{2:and watch }{1:the road for you, }{3:O }{4:source of compassion!}",
     "words": [
       {
         "roman": "bhāv",
-        "gloss": "devoted feeling; faith"
+        "gloss": "trust, devotion"
       },
       {
         "roman": "vāṭ",
-        "gloss": "the path; way"
+        "gloss": "the road someone will come by"
       },
       {
         "roman": "pāhe",
-        "gloss": "I watch; with path, I wait expectantly"
+        "gloss": "I watch"
       },
       {
         "roman": "agā",
-        "gloss": "O; intimate address"
+        "gloss": "O, said to someone close"
       },
       {
         "roman": "karuṇākarā",
@@ -558,11 +558,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā mhaṇe ātā karī kṛpādān",
-    "english": "{0:Tukā} {1:says}, {2:now} {3:bestow} {4:the gift of grace}.",
+    "english": "{0:Tukā }{1:says: }{2:now }{3:give }{4:the gift of your grace.}",
     "words": [
       {
         "roman": "tukā",
-        "gloss": "the poet Tukārām, using his signature name"
+        "gloss": "the poet’s signature; Tukārām"
       },
       {
         "roman": "mhaṇe",
@@ -574,7 +574,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karī",
-        "gloss": "make; bestow"
+        "gloss": "make, give"
       },
       {
         "roman": "kṛpādān",
@@ -608,7 +608,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā mhaṇe ātā",
-    "english": "{0:Tukā} {1:says}, {2:now}…",
+    "english": "{0:Tukā }{1:says: }{2:now}",
     "words": [
       {
         "roman": "tukā",
@@ -644,7 +644,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāūle samān",
-    "english": "{0:Your feet}, {1:set evenly together}—",
+    "english": "{0:those feet, }{1:standing side by side,}",
     "words": [
       {
         "roman": "pāūle",
@@ -652,7 +652,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "samān",
-        "gloss": "level; even with one another"
+        "gloss": "level, set evenly together"
       }
     ],
     "nameTable": false,
@@ -688,7 +688,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dāvī ḍoḷāṃ agā karuṇākarā",
-    "english": "{0:show them} {1:to my eyes}, {2:O} {3:source of compassion}!",
+    "english": "{0:show them }{1:to my eyes, }{2:O }{3:source of compassion!}",
     "words": [
       {
         "roman": "dāvī",
@@ -700,7 +700,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "agā",
-        "gloss": "O; intimate address"
+        "gloss": "O, said to someone close"
       },
       {
         "roman": "karuṇākarā",
@@ -923,10 +923,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 116.5,
-    "end": 123.0
+    "end": 123
   },
   {
-    "start": 123.0,
+    "start": 123,
     "end": 125.9
   },
   {

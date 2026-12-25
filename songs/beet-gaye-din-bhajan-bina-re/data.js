@@ -39,19 +39,19 @@ window.SONG_LINES = {
     "source": "बीत गये दिन भजन बिना रे",
     "sourceLanguage": "hi",
     "roman": "Bīt gaye din bhajan binā re",
-    "english": "{5:O friend, }{2:the days }{1:have }{0:passed }{4:without }{3:worship.}",
+    "english": "{2:The days }{1:have }{0:gone by }{4:without }{3:worship, }{5:friend;}",
     "words": [
       {
         "roman": "Bīt",
-        "gloss": "passed / elapsed"
+        "gloss": "passed"
       },
       {
         "roman": "gaye",
-        "gloss": "went / have [auxiliary completive]"
+        "gloss": "went"
       },
       {
         "roman": "din",
-        "gloss": "days / lifespan"
+        "gloss": "days"
       },
       {
         "roman": "bhajan",
@@ -63,7 +63,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O / vocative particle"
+        "gloss": "O; friend"
       }
     ],
     "grammarNote": "Compound verb bīt gaye (bītnā + jānā) in perfective aspect, agreeing with masculine plural subject din. Binā is a postposition governing the preceding noun bhajan.",
@@ -110,23 +110,23 @@ window.SONG_LINES = {
     "source": "बाल अवस्था खेल गँवाई",
     "sourceLanguage": "hi",
     "roman": "Bāl avasthā khel gavāī",
-    "english": "{0,1:Childhood }{3:was squandered }{2:in play;}",
+    "english": "{0,1:childhood }{3:was lost }{2:in play,}",
     "words": [
       {
         "roman": "Bāl",
-        "gloss": "child / childhood"
+        "gloss": "child"
       },
       {
         "roman": "avasthā",
-        "gloss": "state / stage of life"
+        "gloss": "state"
       },
       {
         "roman": "khel",
-        "gloss": "play / games"
+        "gloss": "play"
       },
       {
         "roman": "gavāī",
-        "gloss": "lost / squandered"
+        "gloss": "lost"
       }
     ],
     "grammarNote": "Transitive perfective verb gavāī (feminine singular) agreeing with the feminine object avasthā. Khel has an elided locative postposition (khel [meñ]).",
@@ -161,7 +161,7 @@ window.SONG_LINES = {
     "source": "जब जोबन तब मान घनी रे",
     "sourceLanguage": "hi",
     "roman": "Jab joban tab mān ghanī re",
-    "english": "{0:When }{1:youth came, }{2:then }{3:pride }{4:ran high}{5:, O friend;}",
+    "english": "{0:and when }{1:youth came, }{2:then }{3:pride }{4:ran high, }{5:friend.}",
     "words": [
       {
         "roman": "Jab",
@@ -169,7 +169,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "joban",
-        "gloss": "youth / prime of youth"
+        "gloss": "youth"
       },
       {
         "roman": "tab",
@@ -177,15 +177,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "mān",
-        "gloss": "pride / vanity / arrogance"
+        "gloss": "pride"
       },
       {
         "roman": "ghanī",
-        "gloss": "much / intense / great"
+        "gloss": "much"
       },
       {
         "roman": "re",
-        "gloss": "O / vocative particle"
+        "gloss": "O; friend"
       }
     ],
     "grammarNote": "Correlative jab... tab construction with elided copula/predication. Ghanī is an adjective/qualifier modifying mān.",
@@ -232,23 +232,23 @@ window.SONG_LINES = {
     "source": "लाहे कारन मूल गँवायो",
     "sourceLanguage": "hi",
     "roman": "Lāhe kāran mūl gavāyo",
-    "english": "{1:For the sake of }{0:profit, }{2:the capital }{3:was squandered;}",
+    "english": "{1:For the sake of }{0:profit }{2:the capital }{3:was lost,}",
     "words": [
       {
         "roman": "Lāhe",
-        "gloss": "profit's / of profit"
+        "gloss": "profit"
       },
       {
         "roman": "kāran",
-        "gloss": "for the sake of / cause / reason"
+        "gloss": "for the sake of"
       },
       {
         "roman": "mūl",
-        "gloss": "capital; the original sum invested (the poem’s image for life’s fundamental wealth)"
+        "gloss": "capital; the sum one starts with"
       },
       {
         "roman": "gavāyo",
-        "gloss": "lost / squandered"
+        "gloss": "lost"
       }
     ],
     "grammarNote": "Lāhe is the oblique form of lāhā (Braj/Old Hindi for profit). Gavāyo is masculine singular perfective agreeing with mūl.",
@@ -283,11 +283,11 @@ window.SONG_LINES = {
     "source": "अजहुँ न गई मन की तृष्णा रे",
     "sourceLanguage": "hi",
     "roman": "Ajahuṅ na gaī man kī tṛṣṇā re",
-    "english": "{0:Even now, }{3,4,5:the mind's thirst }{1:has not }{2:departed}{6:, O friend;}",
+    "english": "{0:and even now }{3,4:the mind’s }{5:thirst }{1,2:has not gone, }{6:friend.}",
     "words": [
       {
         "roman": "Ajahuṅ",
-        "gloss": "even now / still / even yet"
+        "gloss": "even now"
       },
       {
         "roman": "na",
@@ -295,11 +295,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaī",
-        "gloss": "went / departed / subsided"
+        "gloss": "gone"
       },
       {
         "roman": "man",
-        "gloss": "mind's / of the mind"
+        "gloss": "mind's"
       },
       {
         "roman": "kī",
@@ -307,11 +307,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tṛṣṇā",
-        "gloss": "thirst / insatiable craving / desire"
+        "gloss": "thirst; craving"
       },
       {
         "roman": "re",
-        "gloss": "O / vocative particle"
+        "gloss": "O; friend"
       }
     ],
     "grammarNote": "Ajahuṅ has the emphatic marker -huṅ affixed to aj (today/now). Gaī is feminine singular perfective agreeing with tṛṣṇā.",
@@ -364,27 +364,27 @@ window.SONG_LINES = {
     "source": "कहत कबीर सुनो भाई साधो",
     "sourceLanguage": "hi",
     "roman": "Kahat Kabīr suno bhāī sādho",
-    "english": "{1:Kabīr }{0:says: }{2:listen, }{3:O fellow }{4:seekers—}",
+    "english": "{1:Kabīr }{0:says: }{2:listen, }{3:brother }{4:seekers,}",
     "words": [
       {
         "roman": "Kahat",
-        "gloss": "says / is saying"
+        "gloss": "says"
       },
       {
         "roman": "Kabīr",
-        "gloss": "poet-saint"
+        "gloss": "the poet"
       },
       {
         "roman": "suno",
-        "gloss": "listen / hear"
+        "gloss": "listen"
       },
       {
         "roman": "bhāī",
-        "gloss": "brother / O brothers"
+        "gloss": "brother"
       },
       {
         "roman": "sādho",
-        "gloss": "seekers / sadhus / virtuous practitioners"
+        "gloss": "seekers"
       }
     ],
     "grammarNote": "Kahat is a present participle functioning as finite present indicative. Suno is a 2nd person plural imperative. Sādho is a vocative plural.",
@@ -425,31 +425,31 @@ window.SONG_LINES = {
     "source": "पार उतर गये सन्त जना रे",
     "sourceLanguage": "hi",
     "roman": "Pār utar gaye sant janā re",
-    "english": "{3:The saintly }{4:ones }{1,2:have crossed }{0:to the farther shore}{5:, O friend.}",
+    "english": "{3,4:the saints }{1,2:have crossed over }{0:to the far shore, }{5:friend.}",
     "words": [
       {
         "roman": "Pār",
-        "gloss": "across / other shore"
+        "gloss": "across"
       },
       {
         "roman": "utar",
-        "gloss": "descend / cross / disembark"
+        "gloss": "cross over"
       },
       {
         "roman": "gaye",
-        "gloss": "went / have [auxiliary completive]"
+        "gloss": "went"
       },
       {
         "roman": "sant",
-        "gloss": "saint / saintly / virtuous"
+        "gloss": "saint"
       },
       {
         "roman": "janā",
-        "gloss": "people / folk / persons"
+        "gloss": "people"
       },
       {
         "roman": "re",
-        "gloss": "O / vocative particle"
+        "gloss": "O; friend"
       }
     ],
     "grammarNote": "Compound verb pār utar jānā (utar gaye, masculine plural perfective) agreeing with plural subject sant janā.",
@@ -496,7 +496,7 @@ window.SONG_LINES = {
     "source": "भजन बिना रे",
     "sourceLanguage": "hi",
     "roman": "Bhajan binā re",
-    "english": "{1:Without }{0:worship}{2:, O friend...}",
+    "english": "{1:Without }{0:worship, }{2:friend…}",
     "words": [
       {
         "roman": "Bhajan",
@@ -508,7 +508,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O / vocative particle"
+        "gloss": "O; friend"
       }
     ],
     "grammarNote": "Elliptical postpositional phrase echoing the coda of the refrain.",

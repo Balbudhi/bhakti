@@ -142,7 +142,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jī jī raṃ jī jī raṃ jī jī raṃ jī jī raṃ jī jī jī",
-    "english": "{0,1,2:(A loving }{3,4,5:call in }{6,7,8:praise of }{9,10,11:the king, }{12,13,14:the lord)}",
+    "english": "{0,1,2:Jī jī raṃ, }{3,4,5:jī jī raṃ, }{6,7,8:jī jī raṃ, }{9,10,11:jī jī raṃ, }{12,13,14:jī jī jī!}",
     "words": [
       {
         "roman": "jī",
@@ -158,7 +158,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṃ",
-        "gloss": "vocative refrain syllable",
+        "gloss": "a calling syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -176,7 +176,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṃ",
-        "gloss": "vocative refrain syllable",
+        "gloss": "a calling syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -194,7 +194,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṃ",
-        "gloss": "vocative refrain syllable",
+        "gloss": "a calling syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -212,7 +212,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṃ",
-        "gloss": "vocative refrain syllable",
+        "gloss": "a calling syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -340,7 +340,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hā jī jī raṃ jī jī raṃ jī jī raṃ jī jī raṃ jī jī jī",
-    "english": "{0,1,2:(A loving }{3,4,5:call }{6,7,8:in praise }{9,10:of }{11,12:the king, }{13,14,15:the lord)}",
+    "english": "{0:Hā! }{1,2,3:Jī jī raṃ, }{4,5,6:jī jī raṃ, }{7,8,9:jī jī raṃ, }{10,11,12:jī jī raṃ, }{13,14,15:jī jī jī!}",
     "words": [
       {
         "roman": "hā",
@@ -362,7 +362,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṃ",
-        "gloss": "vocative refrain syllable",
+        "gloss": "a calling syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -380,7 +380,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṃ",
-        "gloss": "vocative refrain syllable",
+        "gloss": "a calling syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -398,7 +398,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṃ",
-        "gloss": "vocative refrain syllable",
+        "gloss": "a calling syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -416,7 +416,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṃ",
-        "gloss": "vocative refrain syllable",
+        "gloss": "a calling syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -544,7 +544,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jī jī jī raṃ jī jī raṃ jī jī raṃ jī jī raṃ jī jī jī",
-    "english": "{0,1,2:(A loving }{3,4,5:call }{6,7,8:in praise }{9,10:of }{11,12:the king, }{13,14,15:the lord)}",
+    "english": "{0,1,2,3:Jī jī jī raṃ, }{4,5,6:jī jī raṃ, }{7,8,9:jī jī raṃ, }{10,11,12:jī jī raṃ, }{13,14,15:jī jī jī!}",
     "words": [
       {
         "roman": "jī",
@@ -566,7 +566,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṃ",
-        "gloss": "vocative refrain syllable",
+        "gloss": "a calling syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -584,7 +584,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṃ",
-        "gloss": "vocative refrain syllable",
+        "gloss": "a calling syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -602,7 +602,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṃ",
-        "gloss": "vocative refrain syllable",
+        "gloss": "a calling syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -620,7 +620,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṃ",
-        "gloss": "vocative refrain syllable",
+        "gloss": "a calling syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -736,7 +736,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hā jī jī raṃ jī jī raṃ jī jī raṃ jī jī raṃ jī",
-    "english": "{0,1,2:(A loving }{3,4,5:call }{6,7,8:in praise of }{9,10,11:the king, }{12,13:the lord)}",
+    "english": "{0:Hā! }{1,2,3:Jī jī raṃ, }{4,5,6:jī jī raṃ, }{7,8,9:jī jī raṃ, }{10,11,12:jī jī raṃ, }{13:jī!}",
     "words": [
       {
         "roman": "hā",
@@ -758,7 +758,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṃ",
-        "gloss": "vocative refrain syllable",
+        "gloss": "a calling syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -776,7 +776,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṃ",
-        "gloss": "vocative refrain syllable",
+        "gloss": "a calling syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -794,7 +794,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṃ",
-        "gloss": "vocative refrain syllable",
+        "gloss": "a calling syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -812,7 +812,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṃ",
-        "gloss": "vocative refrain syllable",
+        "gloss": "a calling syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -850,7 +850,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "devā mahādevā mahādevā",
-    "english": "{0:O Lord }{1,2:Mahadev}",
+    "english": "{0:O Lord, }{1:Mahādeva, }{2:Mahādeva!}",
     "words": [
       {
         "roman": "devā",
@@ -860,13 +860,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahādevā",
-        "gloss": "Great God; Śiva",
+        "gloss": "great god; the Gondhaḷīs’ Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahādevā",
-        "gloss": "Great God; Śiva",
+        "gloss": "great god; the Gondhaḷīs’ Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -910,7 +910,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rājā raṃ mājhyā devā raṃ",
-    "english": "{0,1:My King, }{2,3,4:My Lord}",
+    "english": "{0,1:My King! }{2,3,4:My Lord!}",
     "words": [
       {
         "roman": "rājā",
@@ -920,7 +920,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṃ",
-        "gloss": "vocative call",
+        "gloss": "a calling syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -938,7 +938,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṃ",
-        "gloss": "vocative call",
+        "gloss": "a calling syllable",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -976,7 +976,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hāy nandī tujhī savārī",
-    "english": "{1:Nandi, the Bull, }{0:is }{2:your }{3:ride}",
+    "english": "{1:Nandī }{0:is }{2:your }{3:mount.}",
     "words": [
       {
         "roman": "hāy",
@@ -986,7 +986,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nandī",
-        "gloss": "bull who carries Śiva",
+        "gloss": "joy; Śiva’s bull and mount; Nandī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1036,11 +1036,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṇāñcī palaṭaṇ nācat ḍolat",
-    "english": "{1:The group }{0:of Ganas }{2:have come all dancing }{3:and swaying,}",
+    "english": "{0:Your Gaṇas, }{1:a whole troop, }{2:dancing, }{3:swaying,}",
     "words": [
       {
         "roman": "gaṇāñcī",
-        "gloss": "of the Gaṇas, Śiva’s attendants",
+        "gloss": "of the Gaṇas, Śiva’s wild attendants",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1090,7 +1090,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ālīyā tumacyā dārī",
-    "english": "{0:They have come }{1:to your }{2:doorstep}",
+    "english": "{0:have come }{1:to your }{2:door.}",
     "words": [
       {
         "roman": "ālīyā",
@@ -1132,7 +1132,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nabhātūn phuṭalaṃ",
-    "english": "{0:As if the skies }{1:are torn}",
+    "english": "{0:Out of the sky }{1:it broke,}",
     "words": [
       {
         "roman": "nabhātūn",
@@ -1142,7 +1142,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "phuṭalaṃ",
-        "gloss": "burst open",
+        "gloss": "burst out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1168,11 +1168,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bandhan miṭalaṃ",
-    "english": "{0:Bondages }{1:get broken,}",
+    "english": "{0:the bonds }{1:fell away,}",
     "words": [
       {
         "roman": "bandhan",
-        "gloss": "bond, fetter",
+        "gloss": "bonds, fetters",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1210,7 +1210,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tharatharatīl gaṃ kapārī",
-    "english": "{2:The valleys }{0,1:that tremble}",
+    "english": "{1:and oh, }{2:the mountain clefts }{0:will shake!}",
     "words": [
       {
         "roman": "tharatharatīl",
@@ -1220,13 +1220,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṃ",
-        "gloss": "familiar call to a woman",
+        "gloss": "oh, a familiar call",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kapārī",
-        "gloss": "clefts in the hills, ravines",
+        "gloss": "clefts in the hills",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1294,7 +1294,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aṅgāt mājhyā bhinalā gaṃ ek",
-    "english": "{1,0:All of my body }{2:is invaded }{3,4:as if by}",
+    "english": "{0:Into }{1:my }{0:body }{3:it has soaked, }{2:right through, }{4:a}",
     "words": [
       {
         "roman": "aṅgāt",
@@ -1348,7 +1348,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tuphān jhiṅgalyāvānī",
-    "english": "{0:A storm }{1:and it has made me intoxicated}",
+    "english": "{0:storm }{1:like drunkenness.}",
     "words": [
       {
         "roman": "tuphān",
@@ -1358,7 +1358,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jhiṅgalyāvānī",
-        "gloss": "as if intoxicated",
+        "gloss": "as if drunk",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1400,7 +1400,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "udaṃ",
-        "gloss": "hail, victory",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1412,13 +1412,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "devī",
-        "gloss": "O Goddess; Śakti",
+        "gloss": "shining one; the Mother the Gondhaḷīs call; Devī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "udaṃ",
-        "gloss": "hail, victory",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1468,11 +1468,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "udaṃ gaṃ devī udaṃ udaṃ udaṃ",
-    "english": "{0:Hail, }{1,2:O Goddess, }{3:hail, }{4:hail, }{5:hail!}",
+    "english": "{0:Hail, }{1,2:O Goddess, }{3:hail! }{4:Hail! }{5:Hail!}",
     "words": [
       {
         "roman": "udaṃ",
-        "gloss": "hail, victory",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1484,25 +1484,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "devī",
-        "gloss": "O Goddess; Śakti",
+        "gloss": "shining one; the Mother the Gondhaḷīs call; Devī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "udaṃ",
-        "gloss": "hail, victory",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "udaṃ",
-        "gloss": "hail, victory",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "udaṃ",
-        "gloss": "hail, victory",
+        "gloss": "hail",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1534,7 +1534,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āmhī gondhaḷī gondhaḷī",
-    "english": "{0:We are }{1,2:the Gondhalis}",
+    "english": "{0:We are }{1:Gondhaḷīs, }{2:Gondhaḷīs,}",
     "words": [
       {
         "roman": "āmhī",
@@ -1588,7 +1588,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āmhī gondhaḷī gondhaḷī gondhaḷī",
-    "english": "{0:We are }{1,2,3:Gondhalis,}",
+    "english": "{0:we are }{1:Gondhaḷīs, }{2:Gondhaḷīs, }{3:Gondhaḷīs,}",
     "words": [
       {
         "roman": "āmhī",
@@ -1636,11 +1636,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śambhūrāyāce gondhaḷī",
-    "english": "{0:Lord Shambho's }{1:Gondhalis}",
+    "english": "{0:King Śambhu’s }{1:Gondhaḷīs!}",
     "words": [
       {
         "roman": "śambhūrāyāce",
-        "gloss": "of King Śambhu, Source of Joy; Śiva",
+        "gloss": "of King Śambhu; source of well-being; the Gondhaḷīs’ Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1696,7 +1696,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hā jī jī raṃ jī jī",
-    "english": "{0,1,2:(A loving call in praise }{3,4,5:of the king, the lord)}",
+    "english": "{0:Hā! }{1,2,3:Jī jī raṃ, }{4,5:jī jī!}",
     "words": [
       {
         "roman": "hā",
@@ -1718,7 +1718,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṃ",
-        "gloss": "vocative refrain syllable",
+        "gloss": "a calling syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2260,17 +2260,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śambhūcyā dvārī",
-    "english": "{0,1:We have come to Lord Shambho’s doorstep}",
+    "english": "{1:At the door }{0:of Śambhu}",
     "words": [
       {
         "roman": "śambhūcyā",
-        "gloss": "of the Source of Joy; the Lord at whose door the Gondhalis stand; Śiva",
+        "gloss": "source of well-being; the Lord at whose door they stand; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dvārī",
-        "gloss": "at the doorstep",
+        "gloss": "at the door",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2296,7 +2296,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āloyā śivārī",
-    "english": "{0:We have come }{1:to his front yard}",
+    "english": "{0:we have come, }{1:into his grounds,}",
     "words": [
       {
         "roman": "āloyā",
@@ -2306,7 +2306,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivārī",
-        "gloss": "into his grounds, here his front yard",
+        "gloss": "into the land around his home",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2332,17 +2332,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śambhūcī vārī",
-    "english": "{0:Shambho’s }{1:procession…}",
+    "english": "{0:Śambhu’s }{1:pilgrim procession…}",
     "words": [
       {
         "roman": "śambhūcī",
-        "gloss": "of the Source of Joy; the Lord of the procession; Śiva",
+        "gloss": "source of well-being; Lord of the procession; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vārī",
-        "gloss": "devotional procession",
+        "gloss": "pilgrims’ procession",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2926,10 +2926,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 31.74,
-    "end": 37.0
+    "end": 37
   },
   {
-    "start": 37.0,
+    "start": 37,
     "end": 42.12
   },
   {
@@ -3074,10 +3074,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 297.28,
-    "end": 303.0
+    "end": 303
   },
   {
-    "start": 303.0,
+    "start": 303,
     "end": 307.66
   },
   {
@@ -3130,10 +3130,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 469.22,
-    "end": 472.0
+    "end": 472
   },
   {
-    "start": 472.0,
+    "start": 472,
     "end": 474.26
   },
   {
@@ -3266,10 +3266,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 613.1,
-    "end": 618.0
+    "end": 618
   },
   {
-    "start": 618.0,
+    "start": 618,
     "end": 624.22
   },
   {

@@ -131,7 +131,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaba hama jahāṁ mēṁ paidā huē jaga haṁsē hama rōē",
-    "english": "{0:When }{1:we }{5:were }{4:born }{2,3:in the world, }{6:the world }{7:laughed, }{8:we }{9:wept.}",
+    "english": "{0:When }{1:we }{5:were }{4:born }{2,3:into this world, }{6:the world }{7:laughed }{8:and we }{9:wept;}",
     "words": [
       {
         "roman": "jaba",
@@ -141,7 +141,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hama",
-        "gloss": "we [I]",
+        "gloss": "we",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -165,7 +165,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "huē",
-        "gloss": "became / were",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -177,19 +177,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "haṁsē",
-        "gloss": "laughed / rejoiced",
+        "gloss": "laughed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hama",
-        "gloss": "we [I]",
+        "gloss": "we",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rōē",
-        "gloss": "wept / cried",
+        "gloss": "wept",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -256,47 +256,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aisī karanī kara calō kē hama haṁsē jaga rōē",
-    "english": "{2:Live }{0:with such }{1:deeds }{4:that, }{3:when we depart, }{5:we }{6:laugh }{7:and the world }{8:weeps.}",
+    "english": "{2:do }{0:such }{1:deeds }{3:before you go }{4:that }{5:we }{6:laugh }{7:and the world }{8:weeps.}",
     "words": [
       {
         "roman": "aisī",
-        "gloss": "such / of this kind",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karanī",
-        "gloss": "conduct / deeds",
+        "gloss": "deeds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "performing / doing",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "calō",
-        "gloss": "go / depart",
+        "gloss": "go, depart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "so that / that",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hama",
-        "gloss": "we [I]",
+        "gloss": "we",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haṁsē",
-        "gloss": "rejoice / smile",
+        "gloss": "may laugh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -308,7 +308,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rōē",
-        "gloss": "weeps / cries",
+        "gloss": "may weep",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -369,23 +369,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaisē karama karōgē tuma vaisā hī phala pāēṁ",
-    "english": "{0:Whatever }{1:deeds }{3:you }{2:do, }{7:you will receive }{5:precisely }{4:such }{6:fruit.}",
+    "english": "{0:As }{1:the deeds }{3:you }{2:do, }{5:just }{4:such }{7:will be }{6:the fruit you gather.}",
     "words": [
       {
         "roman": "jaisē",
-        "gloss": "as / what sort of",
+        "gloss": "as",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karama",
-        "gloss": "actions / deeds",
+        "gloss": "deeds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karōgē",
-        "gloss": "you will do",
+        "gloss": "will do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -397,25 +397,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaisā",
-        "gloss": "such / exactly that kind of",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "indeed / precisely [emphatic]",
+        "gloss": "just",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phala",
-        "gloss": "fruit / outcome",
+        "gloss": "fruit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāēṁ",
-        "gloss": "one obtains / will receive",
+        "gloss": "gain",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -488,11 +488,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vyartha hai vō jīvana jō sāīṁ kē guṇa nā gāē",
-    "english": "{0:Futile }{1:is }{2:that }{3:life }{4:which }{8,9:does not sing }{7:the praises }{5,6:of Sai.}",
+    "english": "{0:Wasted }{1:is }{2:the }{3:life }{4:that }{8,9:does not sing }{7:the praises }{5,6:of Sāī.}",
     "words": [
       {
         "roman": "vyartha",
-        "gloss": "vain / useless / futile",
+        "gloss": "wasted",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -516,13 +516,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jō",
-        "gloss": "which / who",
+        "gloss": "which",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -534,7 +534,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guṇa",
-        "gloss": "virtues / praises / attributes",
+        "gloss": "virtues, sung in praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -625,7 +625,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mērā jīvana tērē havālē sāīṁ isē paga paga tū hī saṁbhālē",
-    "english": "{0:My }{1:life }{2:is in your }{3:care, }{4:O Sai; }{6,7:at every step }{8:may you }{9:alone }{10:sustain }{5:it.}",
+    "english": "{0:My }{1:life }{2:is in your }{3:hands, }{4:Sāī; }{6,7:at every step }{8:you }{9:alone }{10:steady }{5:it.}",
     "words": [
       {
         "roman": "mērā",
@@ -647,19 +647,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "havālē",
-        "gloss": "in the care / custody",
+        "gloss": "in the keeping",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "isē",
-        "gloss": "this [it]",
+        "gloss": "it",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -683,13 +683,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone / only [emphatic]",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṁbhālē",
-        "gloss": "may sustain / hold up / protect",
+        "gloss": "steady",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -768,7 +768,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mērā jīvana tērē havālē bābā isē paga paga tū hī saṁbhālē",
-    "english": "{0:My }{1:life }{2:is in your }{3:care, }{4:Baba; }{6,7:at every step }{8:may you }{9:alone }{10:sustain }{5:it.}",
+    "english": "{0:My }{1:life }{2:is in your }{3:hands, }{4:Bābā; }{6,7:at every step }{8:you }{9:alone }{10:steady }{5:it.}",
     "words": [
       {
         "roman": "mērā",
@@ -790,19 +790,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "havālē",
-        "gloss": "in the care / custody",
+        "gloss": "in the keeping",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "isē",
-        "gloss": "this [it]",
+        "gloss": "it",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -826,13 +826,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone / only [emphatic]",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṁbhālē",
-        "gloss": "may sustain / hold up / protect",
+        "gloss": "steady",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -899,11 +899,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavasāgara mēṁ jīvana naiyā ḍōla rahī hai ō rakhavaiyā",
-    "english": "{0,1:In the ocean of worldly existence, }{3:the boat }{2:of life }{4,5,6:is rocking, }{7:O }{8:Protector!}",
+    "english": "{0,1:On the ocean of this world }{3:the boat }{2:of my life }{4,5,6:is rocking, }{7:O }{8:Protector!}",
     "words": [
       {
         "roman": "bhavasāgara",
-        "gloss": "ocean of worldly existence",
+        "gloss": "ocean of this world, of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -927,31 +927,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍōla",
-        "gloss": "swaying / rocking",
+        "gloss": "rocking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahī",
-        "gloss": "is [continuous feminine]",
+        "gloss": "going on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is [present auxiliary]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ō",
-        "gloss": "oh [vocative]",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rakhavaiyā",
-        "gloss": "protector / keeper / boat-guard",
+        "gloss": "protector",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1072,41 +1072,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ḍōla rahī hai ō rakhavaiyā isē aba tū ākē bacā lē sāīṁ isē paga paga tū hī saṁbhālē",
-    "english": "{0,1,2:It is rocking, }{3:O }{4:Protector; }{6:now }{7,8:come }{9,10:and save }{5:it! }{11:O Sai, }{13,14:at every step }{15:may you }{16:alone }{17:sustain }{12:it.}",
+    "english": "{0,1,2:It is rocking, }{3:O }{4:Protector; }{6:now }{7,8:come }{9,10:and save }{5:it! }{11:Sāī, }{13,14:at every step }{15:you }{16:alone }{17:steady }{12:it.}",
     "words": [
       {
         "roman": "ḍōla",
-        "gloss": "swaying / rocking",
+        "gloss": "rocking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahī",
-        "gloss": "is [continuous feminine]",
+        "gloss": "going on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is [present auxiliary]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ō",
-        "gloss": "oh [vocative]",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rakhavaiyā",
-        "gloss": "protector / keeper",
+        "gloss": "protector",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "isē",
-        "gloss": "this [it / the boat]",
+        "gloss": "it",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1124,31 +1124,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "ākē",
-        "gloss": "having come / coming",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bacā",
-        "gloss": "save / rescue",
+        "gloss": "saving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lē",
-        "gloss": "take [imperative auxiliary]",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "isē",
-        "gloss": "this [it]",
+        "gloss": "it",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1172,13 +1172,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone / only [emphatic]",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṁbhālē",
-        "gloss": "may sustain / hold up / protect",
+        "gloss": "steady",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1263,17 +1263,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mōha māyā kē bandhana khōlō hē sāīṁ apanī śaraṇa mēṁ lē lō",
-    "english": "{4:Untie }{3:the bonds }{2:of }{0:delusion }{1:and worldly enchantment; }{5:O }{6:Sāī, }{10,11:take me }{7,9:into your own }{8:refuge.}",
+    "english": "{4:Untie }{3:the bonds }{2:of }{0:delusion }{1:and illusion; }{5:O }{6:Sāī, }{10,11:take me }{7,8,9:into your shelter.}",
     "words": [
       {
         "roman": "mōha",
-        "gloss": "delusion / attachment",
+        "gloss": "delusion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māyā",
-        "gloss": "worldly enchantment; the captivating power of appearances",
+        "gloss": "illusion, the spell of the world",
         "concept_key": "maya",
         "preserve_in_english": false
       },
@@ -1285,25 +1285,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bandhana",
-        "gloss": "bonds / shackles / fetters",
+        "gloss": "bonds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khōlō",
-        "gloss": "untie / release / open",
+        "gloss": "untie",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hē",
-        "gloss": "oh [vocative]",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1315,25 +1315,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇa",
-        "gloss": "refuge / sanctuary / shelter",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mēṁ",
-        "gloss": "in / into",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lē",
-        "gloss": "take",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lō",
-        "gloss": "take [imperative auxiliary]",
+        "gloss": "do take",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1466,17 +1466,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hē sāīṁ apanī śaraṇa mēṁ lē lō isa pāpī kō tū apanā lē sāīṁ isē paga paga tū hī saṁbhālē",
-    "english": "{0:O }{1:Sai, }{5,6:take me }{2,4:into your own }{3:refuge; }{10,11,12:claim }{7:this }{8,9:sinner }{11:as your own! }{13:O Sai, }{15,16:at every step }{17:may you }{18:alone }{19:sustain }{14:me.}",
+    "english": "{0:O }{1:Sāī, }{5,6:take me }{2,3,4:into your shelter; }{7:this }{8,9:sinner, }{10,11,12:make him your own! }{13:Sāī, }{15,16:at every step }{17:you }{18:alone }{19:steady }{14:him.}",
     "words": [
       {
         "roman": "hē",
-        "gloss": "oh [vocative]",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1488,25 +1488,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇa",
-        "gloss": "refuge / sanctuary / shelter",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mēṁ",
-        "gloss": "in / into",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lē",
-        "gloss": "take",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lō",
-        "gloss": "take [imperative auxiliary]",
+        "gloss": "do take",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1518,13 +1518,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāpī",
-        "gloss": "sinner / fallen one",
+        "gloss": "sinner",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kō",
-        "gloss": "[accusative marker] / to",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1536,25 +1536,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "apanā",
-        "gloss": "make one's own / claim / adopt",
+        "gloss": "making your own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lē",
-        "gloss": "take [imperative auxiliary]",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "isē",
-        "gloss": "this one (the speaker, 'this sinner')",
+        "gloss": "him",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1578,13 +1578,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone / only [emphatic]",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṁbhālē",
-        "gloss": "may sustain / hold up / protect",
+        "gloss": "steady",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1657,7 +1657,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yaha jīvana hai tumasē pāyā saba tērē kōī nā parāyā",
-    "english": "{2,4:I received }{0:this }{1:life }{3:from you; }{5:all }{6:are yours, }{7,8:no one }{9:is a stranger.}",
+    "english": "{0:This }{1:life }{2,4:I was given }{3:by you; }{5:all }{6:are yours, }{7,8:no one }{9:is a stranger.}",
     "words": [
       {
         "roman": "yaha",
@@ -1673,7 +1673,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hai",
-        "gloss": "is [present auxiliary]",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1685,13 +1685,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāyā",
-        "gloss": "received / obtained",
+        "gloss": "received",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saba",
-        "gloss": "all / everyone",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1703,19 +1703,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kōī",
-        "gloss": "anyone / someone",
+        "gloss": "any",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "not / no one",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parāyā",
-        "gloss": "stranger / other / alien",
+        "gloss": "stranger",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1824,11 +1824,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saba tērē kōī nā parāyā tuma svīkārō śirḍī vālē sāīṁ isē paga paga tū hī saṁbhālē",
-    "english": "{0:All }{1:are yours, }{2,3:no one }{4:is a stranger; }{5,6:accept it, }{9:O Sai }{7,8:of Shirdi! }{11,12:At every step }{13:may you }{14:alone }{15:sustain }{10:it.}",
+    "english": "{0:All }{1:are yours, }{2,3:no one }{4:is a stranger; }{5,6:accept this life, }{9:Sāī }{7,8:of Śirḍī! }{11,12:At every step }{13:you }{14:alone }{15:steady }{10:it.}",
     "words": [
       {
         "roman": "saba",
-        "gloss": "all / everyone",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1840,19 +1840,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kōī",
-        "gloss": "anyone / someone",
+        "gloss": "any",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "not / no one",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parāyā",
-        "gloss": "stranger / other / alien",
+        "gloss": "stranger",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1864,31 +1864,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "svīkārō",
-        "gloss": "accept / receive",
+        "gloss": "accept",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śirḍī",
-        "gloss": "town associated with Sāī Bābā",
+        "gloss": "village in Mahārāṣṭra; Sāī Bābā’s home",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vālē",
-        "gloss": "dweller of / one belonging to",
+        "gloss": "of, belonging to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; the saint of Śirḍī; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "isē",
-        "gloss": "this [it]",
+        "gloss": "it",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1912,13 +1912,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone / only [emphatic]",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṁbhālē",
-        "gloss": "may sustain / hold up / protect",
+        "gloss": "steady",
         "concept_key": "",
         "preserve_in_english": false
       }

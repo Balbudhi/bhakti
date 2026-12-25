@@ -32,19 +32,19 @@ window.SONG_LINES = {
   "sain_tum_antaryami": {
     "source": "साईं तुम अंतर्यामी",
     "roman": "Sāīṁ tum antaryāmī",
-    "english": "{0:Sai, }{1:You are }{2:the Knower within.}",
+    "english": "{0:Sāī, }{1:You are }{2:the one who knows the heart.}",
     "words": [
       {
         "roman": "Sāīṁ",
-        "gloss": "revered spiritual master; Sāī Bābā"
+        "gloss": "holy master; Sāī Bābā"
       },
       {
         "roman": "tum",
-        "gloss": "you [are]"
+        "gloss": "you"
       },
       {
         "roman": "antaryāmī",
-        "gloss": "knower within; indweller"
+        "gloss": "knower of the heart; the ruler within"
       }
     ],
     "sourceWords": [
@@ -71,7 +71,7 @@ window.SONG_LINES = {
   "baba_tum_antaryami": {
     "source": "बाबा तुम अंतर्यामी",
     "roman": "Bābā tum antaryāmī",
-    "english": "{0:Baba, }{1:You are }{2:the Knower within.}",
+    "english": "{0:Bābā, }{1:You are }{2:the one who knows the heart.}",
     "words": [
       {
         "roman": "Bābā",
@@ -79,11 +79,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tum",
-        "gloss": "you [are]"
+        "gloss": "you"
       },
       {
         "roman": "antaryāmī",
-        "gloss": "knower within; indweller"
+        "gloss": "knower of the heart; the ruler within"
       }
     ],
     "sourceWords": [
@@ -110,7 +110,7 @@ window.SONG_LINES = {
   "daya_karo_he_swami": {
     "source": "दया करो, दया करो हे स्वामी",
     "roman": "Dayā karo, dayā karo he svāmī",
-    "english": "{0,1:Have mercy, }{2,3:have mercy, }{4:O }{5:Lord.}",
+    "english": "{0,1:Have mercy, }{2,3:have mercy, }{4:O }{5:Master.}",
     "words": [
       {
         "roman": "dayā",
@@ -179,7 +179,7 @@ window.SONG_LINES = {
   "ang_ang_mein_rang_sanwara": {
     "source": "अंग अंग में रंग साँवरा",
     "roman": "Aṅg aṅg meṁ raṅg sāṁvarā",
-    "english": "{2:In }{0,1:every limb}, the {4:dark }{3:hue…}",
+    "english": "{2:In }{0,1:every limb }{4:the dark }{3:hue}",
     "words": [
       {
         "roman": "aṅg",
@@ -238,7 +238,7 @@ window.SONG_LINES = {
   "gahra_hota_jaaye": {
     "source": "गहरा होता जाए",
     "roman": "Gahrā hotā jāe",
-    "english": "…{1:grows }{0:deeper and deeper.}",
+    "english": "{1:grows }{0:deeper and deeper;}",
     "words": [
       {
         "roman": "gahrā",
@@ -273,7 +273,7 @@ window.SONG_LINES = {
   "mand_mand_muskan_manohar": {
     "source": "मंद मंद मुसकान मनोहर",
     "roman": "Mand mand musakān manohar",
-    "english": "The {0,1:gentle, }{3:heart-captivating }{2:smile…}",
+    "english": "{0,1:the gentle, gentle }{2:smile }{3:that steals the heart}",
     "words": [
       {
         "roman": "mand",
@@ -322,7 +322,7 @@ window.SONG_LINES = {
   "sab_dukh_har_le_jaaye": {
     "source": "सब दुख हर ले जाए",
     "roman": "Sab dukh har le jāe",
-    "english": "…{2:takes away }{0:all }{1:sorrow.}",
+    "english": "{2:carries off }{0:all }{1:sorrow.}",
     "words": [
       {
         "roman": "sab",
@@ -373,11 +373,11 @@ window.SONG_LINES = {
   "main_moorakh_agyaani": {
     "source": "मैं मूरख अज्ञानी",
     "roman": "Maiṁ mūrakh ajñānī",
-    "english": "{0:I am }{1:foolish }and {2:ignorant.}",
+    "english": "{0:I am }{1:foolish, }{2:I know nothing.}",
     "words": [
       {
         "roman": "maiṁ",
-        "gloss": "I [am]"
+        "gloss": "I"
       },
       {
         "roman": "mūrakh",
@@ -412,7 +412,7 @@ window.SONG_LINES = {
   "tere_naam_ki_chadhun_main_paudhi": {
     "source": "तेरे नाम की चढ़ूँ मैं पौड़ी",
     "roman": "Tere nām kī caṛhūṁ maiṁ pauṛī",
-    "english": "{4:I }{3:climb }{5:the steps }{2:of }{0:Your }{1:Name.}",
+    "english": "{4:I }{3:climb }{5:the stairway }{2:of }{0:Your }{1:Name,}",
     "words": [
       {
         "roman": "tere",
@@ -420,7 +420,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "sacred invocation; devotional recitation"
+        "gloss": "the holy name"
       },
       {
         "roman": "kī",
@@ -481,7 +481,7 @@ window.SONG_LINES = {
   "har_pal_main_ghabraun": {
     "source": "हर पल मैं घबराऊँ",
     "roman": "Har pal maiṁ ghabrāūṁ",
-    "english": "At {0:every }{1:moment, }{2:I }{3:am afraid.}",
+    "english": "{0:and every }{1:moment }{2:I }{3:am afraid.}",
     "words": [
       {
         "roman": "har",
@@ -530,7 +530,7 @@ window.SONG_LINES = {
   "thaam_ke_rakhiyo_baanh_meri_prabhu": {
     "source": "थाम के रखियो बाँह मेरी प्रभु",
     "roman": "Thām ke rakhiyo bāṁh merī prabhu",
-    "english": "{0,1:Hold fast }{3:my }{2:arm, }O {4:Lord.}",
+    "english": "{0,1:Keep tight hold }{3:of my }{2:arm, }{4:Lord,}",
     "words": [
       {
         "roman": "thām ke",
@@ -595,7 +595,7 @@ window.SONG_LINES = {
   "kahin_main_gir_na_jaaun": {
     "source": "कहीं मैं गिर ना जाऊँ",
     "roman": "Kahīṁ maiṁ gir nā jāūṁ",
-    "english": "{0:Lest }{1:I }{2,3,4:fall.}",
+    "english": "{0:or }{1:I }{2,3,4:may fall}",
     "words": [
       {
         "roman": "kahīṁ",
@@ -654,7 +654,7 @@ window.SONG_LINES = {
   "log_karenge_badnami": {
     "source": "लोग करेंगे बदनामी",
     "roman": "Log kareṁge badanāmī",
-    "english": "{0:People }{1,2:will speak ill.}",
+    "english": "{0:and people }{1,2:will talk.}",
     "words": [
       {
         "roman": "log",
@@ -666,7 +666,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "badanāmī",
-        "gloss": "disrepute, defamation"
+        "gloss": "a bad name; slander"
       }
     ],
     "sourceWords": [
@@ -693,7 +693,7 @@ window.SONG_LINES = {
   "main_gunheen_rijhaun_kaise": {
     "source": "मैं गुणहीन रिझाऊँ कैसे",
     "roman": "Maiṁ guṇahīn rijhāūṁ kaise",
-    "english": "{3:How can }{0:I, }{1:without virtue, }{2:please}",
+    "english": "{3:How can }{0:I, }{1:with no virtue in me, }{2:win}",
     "words": [
       {
         "roman": "maiṁ",
@@ -705,7 +705,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rijhāūṁ",
-        "gloss": "please, delight"
+        "gloss": "please; win over"
       },
       {
         "roman": "kaise",
@@ -742,7 +742,7 @@ window.SONG_LINES = {
   "tumko_he_natnagar": {
     "source": "तुमको हे नटनागर",
     "roman": "Tumako he naṭanāgar",
-    "english": "{0:You, }{1:O }{2:divine dancer?}",
+    "english": "{0:You over, }{1:O }{2:matchless dancer?}",
     "words": [
       {
         "roman": "tumako",
@@ -781,7 +781,7 @@ window.SONG_LINES = {
   "ek_yahi_vishwas_hriday_mein": {
     "source": "एक यही विश्वास हृदय में",
     "roman": "Ek yahī viśvās hṛdaya meṁ",
-    "english": "{1:This }{0:one }{2:faith }is {4:in }my {3:heart:}",
+    "english": "{0,1:This one }{2:faith is }{4:in }{3:my heart:}",
     "words": [
       {
         "roman": "ek",
@@ -840,7 +840,7 @@ window.SONG_LINES = {
   "tum_ho_daya_ke_sagar": {
     "source": "तुम हो दया के सागर",
     "roman": "Tum ho dayā ke sāgar",
-    "english": "{0:You }{1:are }{4:the ocean }{3:of }{2:mercy,}",
+    "english": "{0:You }{1:are }{4:an ocean }{3:of }{2:mercy,}",
     "words": [
       {
         "roman": "tum",
@@ -899,7 +899,7 @@ window.SONG_LINES = {
   "teen_lok_ke_swami": {
     "source": "तीन लोक के स्वामी",
     "roman": "Tīn lok ke svāmī",
-    "english": "{3:Lord }{2:of }the {0:three }{1:worlds.}",
+    "english": "{3:Master }{2:of }{0:the three }{1:worlds.}",
     "words": [
       {
         "roman": "tīn",

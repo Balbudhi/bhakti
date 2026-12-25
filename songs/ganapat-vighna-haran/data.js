@@ -102,29 +102,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śuklāmbaradharaṁ viṣṇuṁ śaśivarṇaṁ caturbhujam",
-    "english": "{2:Wearing }{0:white }{1:garments, }{3:the all-pervading Lord, }{4:moon-}{5:colored, }{6:four-}{7:armed,}",
+    "english": "{2:Robed }{0:in white }{1:garments, }{3:all-pervading, }{5:coloured }{4:like the moon, }{6:four-}{7:armed,}",
     "words": [
       {
         "roman": "śukl",
-        "gloss": "white; śukla, joined a + a",
+        "gloss": "white",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āmbara",
-        "gloss": "garments; ambara",
+        "gloss": "garment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharaṁ",
-        "gloss": "wearing: accusative",
+        "gloss": "wearing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viṣṇuṁ",
-        "gloss": "all-pervading one; Viṣṇu",
+        "gloss": "all-pervading one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -136,7 +136,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "varṇaṁ",
-        "gloss": "having the color or radiance of: accusative",
+        "gloss": "having the colour",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -148,7 +148,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhujam",
-        "gloss": "armed, having arms: accusative",
+        "gloss": "having arms",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -197,23 +197,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prasannavadanaṁ dhyāyet sarvavighnopaśāntaye",
-    "english": "{1:with a }{0:serene }{1:face—}{2:one should meditate upon him }{5:to still }{3:all }{4:obstacles.}",
+    "english": "{0:serene }{1:of face: }{2:on him let us meditate, }{5:to still }{3:every }{4:obstacle.}",
     "words": [
       {
         "roman": "prasanna",
-        "gloss": "serene, cheerful",
+        "gloss": "serene",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vadanaṁ",
-        "gloss": "one with a countenance, face: accusative",
+        "gloss": "having a face",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyāyet",
-        "gloss": "one should meditate upon",
+        "gloss": "one should meditate on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -225,13 +225,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vighn",
-        "gloss": "obstacles; vighna, joined a + u",
+        "gloss": "obstacles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "opaśāntaye",
-        "gloss": "for the pacification; upaśāntaye, dative",
+        "gloss": "for the stilling",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -292,23 +292,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "abhīpsitārthasiddhyarthaṁ pūjito yaḥ surāsuraiḥ",
-    "english": "{5:He who }{4:is worshipped }{6:by gods }{7:and demons }{3:for }{2:the fulfillment }{0:of desired }{1:goals,}",
+    "english": "{5:He whom }{6:gods }{7:and demons }{4:worship }{3:to }{2:win }{0:the longed-for }{1:goal,}",
     "words": [
       {
         "roman": "abhīpsit",
-        "gloss": "desired; abhīpsita, joined a + a",
+        "gloss": "longed-for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ārtha",
-        "gloss": "goals; artha",
+        "gloss": "aims",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siddhy",
-        "gloss": "fulfillment; siddhi, i changed to y before a vowel",
+        "gloss": "attainment",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -320,25 +320,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūjito",
-        "gloss": "worshipped; adored",
+        "gloss": "worshipped",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yaḥ",
-        "gloss": "who; the one who",
+        "gloss": "who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sur",
-        "gloss": "by gods; sura, joined a + a",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āsuraiḥ",
-        "gloss": "by anti-gods, demons; asuraiḥ, instrumental plural",
+        "gloss": "by demons",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -393,7 +393,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvavighnaharastasmai gaṇādhipataye namaḥ",
-    "english": "{2:the remover }{0:of all }{1:obstacles—}{3:unto that }{5:Lord }{4:of celestial hosts, }{6:salutations.}",
+    "english": "{2:who takes away }{0:every }{1:obstacle: }{3:to him, }{5:Lord }{4:of the gaṇas, }{6:homage.}",
     "words": [
       {
         "roman": "sarva",
@@ -409,31 +409,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "haras",
-        "gloss": "remover; haraḥ",
+        "gloss": "he who takes away",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tasmai",
-        "gloss": "unto that one: dative",
+        "gloss": "to him",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṇ",
-        "gloss": "celestial hosts; gaṇa, joined a + a",
+        "gloss": "gaṇas, Śiva’s troop of attendants",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādhipataye",
-        "gloss": "unto the Lord; adhipataye, dative",
+        "gloss": "to the lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; homage",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -458,17 +458,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṇādhipataye namaḥ",
-    "english": "{0:Unto the Lord of the celestial attendants, }{1:salutations.}",
+    "english": "{0:To the Lord of the gaṇas, }{1:homage.}",
     "words": [
       {
         "roman": "gaṇādhipataye",
-        "gloss": "unto the Lord of the celestial attendants",
+        "gloss": "to the lord of the gaṇas; to Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; homage",
+        "gloss": "homage",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -505,29 +505,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṇapata vighna harana gajānana",
-    "english": "{0:O Lord of the celestial attendants, }{1,2:remover of obstacles, }{3:O elephant-faced Lord,}",
+    "english": "{0:Lord of the gaṇas, }{2:remover }{1:of obstacles, }{3:elephant-faced one,}",
     "words": [
       {
         "roman": "gaṇapata",
-        "gloss": "O Lord of the celestial attendants",
+        "gloss": "lord of the gaṇas; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vighna",
-        "gloss": "obstacles; hindrances",
+        "gloss": "obstacles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "harana",
-        "gloss": "remover; dispeller",
+        "gloss": "remover",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gajānana",
-        "gloss": "O elephant-faced Lord",
+        "gloss": "elephant-faced one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -558,23 +558,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "birājata candramā bhāla",
-    "english": "{1:The moon }{0:shines resplendently }{2:upon Your forehead.}",
+    "english": "{1:the moon }{0:sits in splendour }{2:on your brow.}",
     "words": [
       {
         "roman": "birājata",
-        "gloss": "shines; sits resplendently",
+        "gloss": "sits in splendour",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "candramā",
-        "gloss": "the moon; crescent moon",
+        "gloss": "moon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāla",
-        "gloss": "upon the forehead",
+        "gloss": "forehead",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -599,11 +599,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ekadanta caturbhujī",
-    "english": "{0:Single-tusked one, }{1:four-armed one,}",
+    "english": "{0:One-tusked, }{1:four-armed,}",
     "words": [
       {
         "roman": "ekadanta",
-        "gloss": "single-tusked one",
+        "gloss": "one-tusked; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -640,11 +640,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ānandakārana aura dayāla",
-    "english": "{0:cause of joy }{1:and }{2:compassionate one.}",
+    "english": "{0:source of joy, }{1:and }{2:kind.}",
     "words": [
       {
         "roman": "ānandakārana",
-        "gloss": "cause of bliss; source of joy",
+        "gloss": "source of joy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -656,7 +656,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dayāla",
-        "gloss": "compassionate one; merciful",
+        "gloss": "kind one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -705,7 +705,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aṣṭa siddha nava vidhā mūṣaka vāhana",
-    "english": "{0:Eight }{1:perfections, }{2:nine }{3:forms of wisdom, }{5:whose vehicle is }{4:the mouse,}",
+    "english": "{0:Eight }{1:powers, }{2:nine }{3:ways of knowing, }{4:the mouse }{5:for your mount,}",
     "words": [
       {
         "roman": "aṣṭa",
@@ -715,7 +715,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siddha",
-        "gloss": "perfections; spiritual attainments",
+        "gloss": "powers, attainments",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -727,7 +727,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vidhā",
-        "gloss": "types; branches of wisdom",
+        "gloss": "kinds, branches of knowledge",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -739,7 +739,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāhana",
-        "gloss": "vehicle; mount",
+        "gloss": "mount",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -764,17 +764,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vidyāvanta buddhiviśāla",
-    "english": "{0:Possessed of learning, }{1:of vast intellect,}",
+    "english": "{0:learned one, }{1:vast in understanding:}",
     "words": [
       {
         "roman": "vidyāvanta",
-        "gloss": "learned; possessed of knowledge",
+        "gloss": "learned",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "buddhiviśāla",
-        "gloss": "of vast intellect; endowed with immense discernment",
+        "gloss": "vast in understanding",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -823,41 +823,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cañcala śaśi prabhu stuti karata haiṁ",
-    "english": "{0:The restless }{1:moon }{4,5:sings }{2:the Lord’s }{3:praises,}",
+    "english": "{0:the restless }{1:moon }{4,5:sings }{2:the Lord’s }{3:praise,}",
     "words": [
       {
         "roman": "cañcala",
-        "gloss": "fickle; restless; wandering",
+        "gloss": "restless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaśi",
-        "gloss": "the moon",
+        "gloss": "moon",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "of the Lord",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "stuti",
-        "gloss": "praise; hymn of adoration",
+        "gloss": "praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karata",
-        "gloss": "does; performs",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ",
-        "gloss": "are; does (auxiliary)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -888,23 +888,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śubhadāyaka jñāna kṛpāla",
-    "english": "{0:Bestower of auspiciousness, }{2:gracious }{1:with knowledge.}",
+    "english": "{0:giver of good, }{2:gracious }{1:in wisdom.}",
     "words": [
       {
         "roman": "śubhadāyaka",
-        "gloss": "bestower of auspiciousness",
+        "gloss": "giver of good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jñāna",
-        "gloss": "of spiritual wisdom; knowledge",
+        "gloss": "wisdom",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpāla",
-        "gloss": "compassionate one; gracious dispenser",
+        "gloss": "gracious one",
         "concept_key": "",
         "preserve_in_english": false
       }

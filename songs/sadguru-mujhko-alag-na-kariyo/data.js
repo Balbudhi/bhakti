@@ -66,11 +66,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadguru mujhko alag na kariyo",
-    "english": "{0:Sadguru, }{3:do not }{2,4:part }{1:from me,}",
+    "english": "{0:Sadguru, }{3:do not }{2,4:put }{1:me }{2:from you;}",
     "words": [
       {
         "roman": "sadguru",
-        "gloss": "true spiritual master",
+        "gloss": "true teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -82,7 +82,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "alag",
-        "gloss": "separate",
+        "gloss": "apart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -94,7 +94,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kariyo",
-        "gloss": "do make",
+        "gloss": "please make",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -143,7 +143,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cākar hū̃ terā janam janam kā",
-    "english": "{1:I have been }{2:your }{0:servant }{5:through }{3:birth }{4:after birth,}",
+    "english": "{3:birth }{4,5:after birth }{1:I have been }{2:your }{0:servant;}",
     "words": [
       {
         "roman": "cākar",
@@ -220,7 +220,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mujhse hāth na chuṛaiyo sadguru",
-    "english": "{2:do not }{3:pull }{1:your hand }{0:away from me, }{4:Sadguru,}",
+    "english": "{2:do not }{3:pull }{1:your hand }{0:from mine, }{4:Sadguru,}",
     "words": [
       {
         "roman": "mujhse",
@@ -242,13 +242,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "chuṛaiyo",
-        "gloss": "pull away / cause to let go",
+        "gloss": "please pull free",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadguru",
-        "gloss": "true spiritual master",
+        "gloss": "true teacher",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -285,7 +285,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mujhko alag na kariyo",
-    "english": "{2:do not }{1,3:part }{0:from me.}",
+    "english": "{2:do not }{1,3:put }{0:me }{1:from you.}",
     "words": [
       {
         "roman": "mujhko",
@@ -295,7 +295,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "alag",
-        "gloss": "separate",
+        "gloss": "apart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -307,7 +307,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kariyo",
-        "gloss": "do make",
+        "gloss": "please make",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -356,7 +356,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māt pitā sab tum mere jānyo",
-    "english": "{5:I have known }{3:you }{4:as my }{0:mother, }{1:father, }{2:and all,}",
+    "english": "{3:You }{5:I have known }{4:as my }{0:mother, }{1:my father, }{2:my all;}",
     "words": [
       {
         "roman": "māt",
@@ -372,7 +372,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sab",
-        "gloss": "all / everything",
+        "gloss": "all, everything",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -390,7 +390,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jānyo",
-        "gloss": "known / regarded",
+        "gloss": "known",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -437,7 +437,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "phir",
-        "gloss": "then / why then",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -449,19 +449,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "anāth",
-        "gloss": "orphan / masterless",
+        "gloss": "orphan, one with no protector",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiye",
-        "gloss": "made / rendered",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "have [you]",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -510,7 +510,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pal pal tumko ḍhū̃ḍhe jo bandā",
-    "english": "{5:The servant }{4:who }{3:searches for }{2:you }{0:moment }{1:after moment,}",
+    "english": "{5:Your servant, }{4:who }{3:looks for }{2:you }{0:moment }{1:after moment:}",
     "words": [
       {
         "roman": "pal",
@@ -532,7 +532,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍhū̃ḍhe",
-        "gloss": "seeks / searches for",
+        "gloss": "looks for",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -544,7 +544,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bandā",
-        "gloss": "servant / humble devotee",
+        "gloss": "servant",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -587,11 +587,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "usse kyõ pardā kiye ho",
-    "english": "{1:why }{4:do you }{2,3:veil yourself }{0:from him?}",
+    "english": "{1:why }{4:do you }{2,3:hide yourself }{0:from him?}",
     "words": [
       {
         "roman": "usse",
-        "gloss": "from him / from that one",
+        "gloss": "from him",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -603,19 +603,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pardā",
-        "gloss": "veil / curtain / concealment",
+        "gloss": "veil",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kiye",
-        "gloss": "made / done",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "have [you]",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -664,11 +664,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cātak hū̃ tere kṛpā sāvan kā",
-    "english": "{1:I am }{0:the cātaka bird }{4,5:awaiting the monsoon }{2:of your }{3:grace,}",
+    "english": "{1:I am }{0:a rainbird }{5:for }{2:your }{3:mercy’s }{4:monsoon;}",
     "words": [
       {
         "roman": "cātak",
-        "gloss": "pied cuckoo / rainbird",
+        "gloss": "rainbird, who drinks only falling rain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -686,13 +686,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛpā",
-        "gloss": "grace / mercy",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāvan",
-        "gloss": "rainy season / monsoon",
+        "gloss": "the month of monsoon rain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -735,7 +735,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mujhko pyāsā na rakhiyo",
-    "english": "{2:do not }{3:keep }{0:me }{1:thirsty,}",
+    "english": "{2:do not }{3:leave }{0:me }{1:thirsty.}",
     "words": [
       {
         "roman": "mujhko",
@@ -757,7 +757,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rakhiyo",
-        "gloss": "keep / leave",
+        "gloss": "please keep",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -800,7 +800,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hṛday mẽ mere padhāro priyatam",
-    "english": "{3:graciously enter }{2:my }{0,1:heart, }{4:O Beloved,}",
+    "english": "{3:Come }{1:into }{2:my }{0:heart, }{4:Beloved,}",
     "words": [
       {
         "roman": "hṛday",
@@ -810,7 +810,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mẽ",
-        "gloss": "in",
+        "gloss": "into",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -822,13 +822,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "padhāro",
-        "gloss": "arrive graciously / enter",
+        "gloss": "come and grace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "priyatam",
-        "gloss": "most beloved / dearest",
+        "gloss": "dearest",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -865,11 +865,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prem kā amṛt jharaiyo",
-    "english": "{3:and shower }{2:the nectar }{1:of }{0:love.}",
+    "english": "{3:and let }{0,1:love’s }{2:nectar }{3:rain down.}",
     "words": [
       {
         "roman": "prem",
-        "gloss": "love / divine love",
+        "gloss": "love",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -881,13 +881,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "amṛt",
-        "gloss": "nectar of immortality / ambrosia",
+        "gloss": "nectar of immortality",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jharaiyo",
-        "gloss": "shower / cause to stream",
+        "gloss": "please shower",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -924,11 +924,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cāhe mujhko jaisā rākho",
-    "english": "{0,2:In whatever way }{3:you keep }{1:me,}",
+    "english": "{2:However }{0:you choose }{3:to keep }{1:me,}",
     "words": [
       {
         "roman": "cāhe",
-        "gloss": "whether / even if",
+        "gloss": "as you like",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -940,13 +940,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaisā",
-        "gloss": "as / in whatever manner",
+        "gloss": "in what way",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rākho",
-        "gloss": "[you] keep",
+        "gloss": "keep",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -983,11 +983,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caraṇ tihāre na choṛū̃",
-    "english": "{2,3:I shall not leave }{1:your }{0:feet;}",
+    "english": "{2,3:I will not leave }{1:your }{0:feet.}",
     "words": [
       {
         "roman": "caraṇ",
-        "gloss": "feet / lotus feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1005,7 +1005,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "choṛū̃",
-        "gloss": "shall I leave / abandon",
+        "gloss": "may I leave",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1042,11 +1042,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caraṇ tihāre mandir morā",
-    "english": "{1:your }{0:feet }{3:are my }{2:temple,}",
+    "english": "{1:Your }{0:feet }{3:are my }{2:temple;}",
     "words": [
       {
         "roman": "caraṇ",
-        "gloss": "feet / lotus feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1058,13 +1058,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mandir",
-        "gloss": "temple / shrine / dwelling",
+        "gloss": "temple",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "morā",
-        "gloss": "my / mine",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1107,11 +1107,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dūje kā caraṇ na pakaṛū̃",
-    "english": "{3,4:I shall not grasp }{2:the feet }{1:of }{0:another.}",
+    "english": "{3,4:I will not take hold of }{2:the feet }{1:of }{0:any other.}",
     "words": [
       {
         "roman": "dūje",
-        "gloss": "of another / of a second",
+        "gloss": "another",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1123,7 +1123,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "caraṇ",
-        "gloss": "feet / foot",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1135,7 +1135,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pakaṛū̃",
-        "gloss": "shall I grasp / hold",
+        "gloss": "may I take hold of",
         "concept_key": "",
         "preserve_in_english": false
       }

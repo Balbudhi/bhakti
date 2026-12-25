@@ -588,7 +588,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Oṃ jaya Jagadīśa Hare",
-    "english": "{0:Om, }{1:victory to }{2:the Lord of the universe, }{3:O Hari!}",
+    "english": "{0:Oṃ, }{1:victory to }{2:the Lord of the universe, }{3:O Hari!}",
     "words": [
       {
         "roman": "Oṃ",
@@ -810,7 +810,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Oṃ",
-    "english": "{0:Om…}",
+    "english": "{0:Oṃ…}",
     "words": [
       {
         "roman": "Oṃ",

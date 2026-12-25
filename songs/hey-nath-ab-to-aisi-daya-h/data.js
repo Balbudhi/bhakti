@@ -77,7 +77,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he nātha aba to aisī dayā ho",
-    "english": "{0:O }{1:Lord}, {3:at least }{2:now }{6:let there be }{4:such }{5:grace},",
+    "english": "{0:O }{1:Lord, }{2,3:now at last }{6:have }{4:such }{5:mercy}",
     "words": [
       {
         "roman": "he",
@@ -87,7 +87,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nātha",
-        "gloss": "Lord; protector; Master",
+        "gloss": "Lord, protector",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -99,25 +99,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "at least; indeed",
+        "gloss": "at last",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aisī",
-        "gloss": "such; of such a kind",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayā",
-        "gloss": "grace; compassion; mercy",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "may there be; let there be",
+        "gloss": "may there be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -160,7 +160,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jīvana nirarthaka jāne na pāye",
-    "english": "that {0:life }{4:may }{3:not }{2:go }{1:in vain},",
+    "english": "{0:that life }{3,4:may not }{2:slip away }{1:for nothing.}",
     "words": [
       {
         "roman": "jīvana",
@@ -170,13 +170,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nirarthaka",
-        "gloss": "useless; meaningless; in vain",
+        "gloss": "for nothing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāne",
-        "gloss": "to go; going",
+        "gloss": "to go",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -188,7 +188,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāye",
-        "gloss": "may manage; may be allowed to",
+        "gloss": "may manage to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -237,7 +237,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ye mana na jāne kyā-kyā karāye",
-    "english": "{2,3:Who knows }{4:all that }{0:this }{1:mind }{5:drives one to do?}",
+    "english": "{0:This }{1:mind, }{2,3:who knows }{4:what all }{5:it makes us do;}",
     "words": [
       {
         "roman": "ye",
@@ -265,13 +265,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kyā-kyā",
-        "gloss": "what all; what myriad things",
+        "gloss": "what all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karāye",
-        "gloss": "causes to do; makes [one] perform",
+        "gloss": "causes one to do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -320,17 +320,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kucha bana na pāye apane banāye",
-    "english": "{0,2:nothing }{1,3:can be accomplished }by {4:one's own }{5:contrivance}.",
+    "english": "{0,2:nothing }{3:can }{1:be made right }{4:by our own }{5:making.}",
     "words": [
       {
         "roman": "kucha",
-        "gloss": "anything; something",
+        "gloss": "anything",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bana",
-        "gloss": "be accomplished; succeed; be formed",
+        "gloss": "be made, come right",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -342,19 +342,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāye",
-        "gloss": "is able; manages",
+        "gloss": "may manage to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apane",
-        "gloss": "one's own",
+        "gloss": "one’s own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banāye",
-        "gloss": "making; contrivance; efforts",
+        "gloss": "by making",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -391,7 +391,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he nātha aba to",
-    "english": "{0:O }{1:Lord}, {3:at least }{2:now}...",
+    "english": "{0:O }{1:Lord, }{2,3:now at last…}",
     "words": [
       {
         "roman": "he",
@@ -401,7 +401,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nātha",
-        "gloss": "Lord; protector; Master",
+        "gloss": "Lord, protector",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -413,7 +413,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "at least; indeed",
+        "gloss": "at last",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -462,11 +462,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṁsāra meṁ hī āśā karata hai",
-    "english": "{4,5:It places }{3:hope }{2:only }{1:in }{0:the world},",
+    "english": "{1:In }{0:the world }{2:alone }{4,5:it puts }{3:its hope,}",
     "words": [
       {
         "roman": "saṁsāra",
-        "gloss": "the world; worldly existence",
+        "gloss": "the world",
         "concept_key": "samsara",
         "preserve_in_english": false
       },
@@ -478,25 +478,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "only; alone",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āśā",
-        "gloss": "hope; expectation",
+        "gloss": "hope",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karata",
-        "gloss": "makes; places",
+        "gloss": "makes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is; does",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -557,7 +557,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dina rāta apane hī matalaba kī kahakara",
-    "english": "{6:speaking }{0:day }and {1:night }{3:only }{5:of }{2:one's own }{4:self-interest},",
+    "english": "{0:day }{1:and night }{6:it talks }{5:of }{2:its own }{4:gain }{3:only;}",
     "words": [
       {
         "roman": "dina",
@@ -573,31 +573,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "apane",
-        "gloss": "one's own",
+        "gloss": "one’s own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "only; solely",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "matalaba",
-        "gloss": "self-interest; purpose",
+        "gloss": "self-interest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of; pertaining to",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahakara",
-        "gloss": "having spoken; continually speaking",
+        "gloss": "talking",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -652,41 +652,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sukha ke lie lākhoṁ duḥkha sahakara",
-    "english": "{5:bearing }{3:hundreds of thousands }of {4:sorrows }{1,2:for the sake of }{0:pleasure},",
+    "english": "{1,2:for }{0:happiness }{5:it suffers }{3:a hundred thousand }{4:sorrows,}",
     "words": [
       {
         "roman": "sukha",
-        "gloss": "pleasure; happiness; comfort",
+        "gloss": "pleasure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "of (part of postposition 'ke lie')",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lie",
-        "gloss": "for; for the sake of",
+        "gloss": "the sake of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lākhoṁ",
-        "gloss": "hundreds of thousands; countless",
+        "gloss": "hundreds of thousands",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duḥkha",
-        "gloss": "sorrows; pains; miseries",
+        "gloss": "sorrows",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahakara",
-        "gloss": "having endured; bearing",
+        "gloss": "bearing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -741,7 +741,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ye dina abhī taka yūṁ hī bitāye",
-    "english": "{0:these }{1:days }{3:until }{2:now }{6:were spent }{5:aimlessly }{4:in this way}.",
+    "english": "{0:and these }{1:days }{6:have been spent }{5:just }{4:like that }{2:right up }{3:to now.}",
     "words": [
       {
         "roman": "ye",
@@ -757,31 +757,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "abhī",
-        "gloss": "now; up to this moment",
+        "gloss": "now",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taka",
-        "gloss": "until; up to",
+        "gloss": "until",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yūṁ",
-        "gloss": "thus; in this manner",
+        "gloss": "thus",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "just; aimlessly; in vain",
+        "gloss": "just",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bitāye",
-        "gloss": "passed; spent; squandered",
+        "gloss": "spent",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -836,35 +836,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aisī jagā do phira so na jāūṁ",
-    "english": "{1:Awaken }{2:me }{0:in such a way }that {5,6:I may not }{4:fall asleep }{3:again},",
+    "english": "{0:So }{1,2:awaken me }{6:that I }{5:never }{4:sleep }{3:again;}",
     "words": [
       {
         "roman": "aisī",
-        "gloss": "such; in such a way",
+        "gloss": "such",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagā",
-        "gloss": "awaken; wake up",
+        "gloss": "awaken",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "do",
-        "gloss": "give; grant; do for [me]",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phira",
-        "gloss": "again; thereafter",
+        "gloss": "again",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "so",
-        "gloss": "sleep; fall asleep",
+        "gloss": "sleep",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -876,7 +876,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāūṁ",
-        "gloss": "may I go; may I end up",
+        "gloss": "may I go",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -919,35 +919,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "apane ko niṣkāma premī banāūṁ",
-    "english": "{4:may I become }{0,1:one who }{3:loves }{2:without desire},",
+    "english": "{4:let me make }{0,1:myself }{3:a lover }{2:who wants nothing;}",
     "words": [
       {
         "roman": "apane",
-        "gloss": "oneself; one's own self",
+        "gloss": "myself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to; (accusative marker)",
+        "gloss": "marks what is made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niṣkāma",
-        "gloss": "desireless; unselfish; free of personal motive",
+        "gloss": "wanting nothing for oneself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "premī",
-        "gloss": "lover; devotee",
+        "gloss": "lover",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "banāūṁ",
-        "gloss": "may I make; may I transform",
+        "gloss": "may I make",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -990,7 +990,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiṁ āpako cāhūṁ aura pāūṁ",
-    "english": "may {0:I }{2:yearn for }{1:You }{3:and }{4:attain You},",
+    "english": "{0:let me }{2:long for }{1:you }{3:and }{4:find you,}",
     "words": [
       {
         "roman": "maiṁ",
@@ -1000,13 +1000,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āpako",
-        "gloss": "You (honorific accusative)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cāhūṁ",
-        "gloss": "may I yearn for; may I love",
+        "gloss": "may I long for",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1018,7 +1018,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāūṁ",
-        "gloss": "may I attain; may I realize",
+        "gloss": "may I find",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1073,11 +1073,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṁsāra kā bhaya raha kucha na jāye",
-    "english": "so that {5:no }{2:fear }{1:of }{0:worldly existence }{3,6:may remain }{4:at all}.",
+    "english": "{5:till no }{2:fear }{1:of }{0:this round of births }{3,6:is left }{4:at all.}",
     "words": [
       {
         "roman": "saṁsāra",
-        "gloss": "cycle of conditioned birth and death",
+        "gloss": "the round of birth and death",
         "concept_key": "samsara",
         "preserve_in_english": false
       },
@@ -1089,7 +1089,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaya",
-        "gloss": "fear; dread",
+        "gloss": "fear",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1101,7 +1101,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kucha",
-        "gloss": "any; at all",
+        "gloss": "any",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1113,7 +1113,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāye",
-        "gloss": "go; remain behind",
+        "gloss": "may go",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1297,10 +1297,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 31.65,
-    "end": 38.0
+    "end": 38
   },
   {
-    "start": 38.0,
+    "start": 38,
     "end": 44.4
   },
   {

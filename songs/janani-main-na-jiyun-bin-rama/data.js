@@ -205,7 +205,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiṁ na jīyūm̐ bina rāma rāma",
-    "english": "{0:I }{1:will not }{2:live }{3:without }{4:Rama, }{5:Rama}",
+    "english": "{0:I }{1:will not }{2:live }{3:without }{4:Rāma, }{5:Rāma}",
     "words": [
       {
         "roman": "maiṁ",
@@ -221,7 +221,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīyūm̐",
-        "gloss": "will live / can survive",
+        "gloss": "will live",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -233,13 +233,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Bharata’s elder brother; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Bharata’s elder brother; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -294,7 +294,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he jananī maiṁ na jīyūm̐ bina rāma",
-    "english": "{0:O }{1:Mother, }{2:I }{3:will not }{4:live }{5:without }{6:Rama}",
+    "english": "{0:O }{1:Mother, }{2:I }{3:will not }{4:live }{5:without }{6:Rāma}",
     "words": [
       {
         "roman": "he",
@@ -322,7 +322,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīyūm̐",
-        "gloss": "will live / can survive",
+        "gloss": "will live",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -334,7 +334,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Bharata’s elder brother; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -377,7 +377,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiṁ na jīyūm̐ bina rāma",
-    "english": "{0:I }{1:will not }{2:live }{3:without }{4:Rama}",
+    "english": "{0:I }{1:will not }{2:live }{3:without }{4:Rāma}",
     "words": [
       {
         "roman": "maiṁ",
@@ -393,7 +393,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīyūm̐",
-        "gloss": "will live / can survive",
+        "gloss": "will live",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -405,7 +405,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Bharata’s elder brother; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -513,7 +513,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiṁ na jīyūm̐ bina rāma bina rāma bina rāma jananī",
-    "english": "{0:I }{1:will not }{2:live }{3:without }{4:Rama, }{5:without }{6:Rama, }{7:without }{8:Rama, }{9:O Mother}",
+    "english": "{0:I }{1:will not }{2:live }{3:without }{4:Rāma, }{5:without }{6:Rāma, }{7:without }{8:Rāma, }{9:O Mother}",
     "words": [
       {
         "roman": "maiṁ",
@@ -529,7 +529,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīyūm̐",
-        "gloss": "will live / can survive",
+        "gloss": "will live",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -541,7 +541,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Bharata’s elder brother; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -553,7 +553,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Bharata’s elder brother; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -565,7 +565,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Bharata’s elder brother; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -626,17 +626,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāma lakhana siyā bana hī gavana kīnhom̐",
-    "english": "{0:Rāma, }{1:Lakṣmaṇa, }{2:and Sītā }{4:have indeed }{5,6:departed }{3:for the forest}",
+    "english": "{0:Rāma, }{1:Lakṣmaṇa }{2:and Sītā }{5,6:have gone away }{3,4:to the forest;}",
     "words": [
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Bharata’s elder brother; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lakhana",
-        "gloss": "endowed with auspicious marks; Rāma’s younger brother; Lakṣmaṇa",
+        "gloss": "marked with good signs; Rāma’s younger brother; Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -648,25 +648,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bana",
-        "gloss": "to the forest",
+        "gloss": "forest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "indeed / specifically",
+        "gloss": "to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gavana",
-        "gloss": "departure / journey",
+        "gloss": "going, departure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kīnhom̐",
-        "gloss": "made / undertook",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -697,7 +697,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pitā gaye suradhāma",
-    "english": "{0:Father }{1:went }{2:to the abode of the gods}",
+    "english": "{0:Father }{1:has gone }{2:to the home of the gods}",
     "words": [
       {
         "roman": "pitā",
@@ -707,13 +707,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaye",
-        "gloss": "went / departed",
+        "gloss": "has gone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suradhāma",
-        "gloss": "to the realm of the gods / heaven",
+        "gloss": "home of the gods, heaven",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -762,7 +762,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jananī maiṁ na jīyūm̐ bina rāma",
-    "english": "{0:O Mother, }{1:I }{2:will not }{3:live }{4:without }{5:Rama}",
+    "english": "{0:O Mother, }{1:I }{2:will not }{3:live }{4:without }{5:Rāma}",
     "words": [
       {
         "roman": "jananī",
@@ -784,7 +784,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīyūm̐",
-        "gloss": "will live / can survive",
+        "gloss": "will live",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -796,7 +796,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Bharata’s elder brother; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -845,11 +845,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he maiṁ na jīyūm̐ bina rāma",
-    "english": "{0:O, }{1:I }{2:will not }{3:live }{4:without }{5:Rama}",
+    "english": "{0:Oh, }{1:I }{2:will not }{3:live }{4:without }{5:Rāma}",
     "words": [
       {
         "roman": "he",
-        "gloss": "O",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -867,7 +867,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīyūm̐",
-        "gloss": "will live / can survive",
+        "gloss": "will live",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -879,7 +879,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Bharata’s elder brother; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -993,11 +993,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hota bhora hamahū bana jaibai",
-    "english": "{1:When dawn }{0:breaks, }{2:I too }{4:shall go }{3:to the forest}",
+    "english": "{0:At the break of }{1:day }{2:I too }{4:will go }{3:to the forest;}",
     "words": [
       {
         "roman": "hota",
-        "gloss": "at the breaking / occurring of",
+        "gloss": "on becoming, at the break of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1009,7 +1009,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hamahū",
-        "gloss": "I too / we too",
+        "gloss": "I too",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1021,7 +1021,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaibai",
-        "gloss": "shall go",
+        "gloss": "will go",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1058,29 +1058,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "avadha āve kehi kāma",
-    "english": "{2:Of what }{3:use }{1:is }{0:Ayodhya?}",
+    "english": "{2:what }{3:good }{1:is }{0:Ayodhyā?}",
     "words": [
       {
         "roman": "avadha",
-        "gloss": "Ayodhya",
+        "gloss": "Rāma’s royal city; Ayodhyā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āve",
-        "gloss": "comes / serves",
+        "gloss": "comes to, serves",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kehi",
-        "gloss": "what / which",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāma",
-        "gloss": "purpose / use",
+        "gloss": "use, purpose",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1117,29 +1117,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kapaṭī kuṭila kubuddhi abhāgina",
-    "english": "{0:Deceitful, }{1:crooked, }{2:perverse-minded, }{3:wretched woman}",
+    "english": "{0:False, }{1:crooked, }{2:evil-minded, }{3:wretched woman,}",
     "words": [
       {
         "roman": "kapaṭī",
-        "gloss": "deceitful woman",
+        "gloss": "deceitful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuṭila",
-        "gloss": "crooked / treacherous woman",
+        "gloss": "crooked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kubuddhi",
-        "gloss": "perverse-minded woman",
+        "gloss": "evil-minded",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "abhāgina",
-        "gloss": "wretched / unfortunate woman",
+        "gloss": "ill-fated woman",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1176,7 +1176,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kauna haryo tero jñāna",
-    "english": "{0:Who }{1:stole away }{2:your }{3:wisdom?}",
+    "english": "{0:who }{1:stole away }{2:your }{3:good sense?}",
     "words": [
       {
         "roman": "kauna",
@@ -1186,7 +1186,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "haryo",
-        "gloss": "stole away / corrupted",
+        "gloss": "stole away",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1198,7 +1198,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jñāna",
-        "gloss": "wisdom / good sense",
+        "gloss": "good sense, understanding",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1276,7 +1276,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiṁ na jīyūm̐",
-    "english": "{0:I }{1:will not }{2:live, }",
+    "english": "{0:I }{1:will not }{2:live}",
     "words": [
       {
         "roman": "maiṁ",
@@ -1292,7 +1292,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīyūm̐",
-        "gloss": "will live / can survive",
+        "gloss": "will live",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1347,7 +1347,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bina rāma bina rāma bina rāma jananī",
-    "english": "{0:Without }{1:Rama, }{2:without }{3:Rama, }{4:without }{5:Rama, }{6:O Mother}",
+    "english": "{0:Without }{1:Rāma, }{2:without }{3:Rāma, }{4:without }{5:Rāma, }{6:O Mother}",
     "words": [
       {
         "roman": "bina",
@@ -1357,7 +1357,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Bharata’s elder brother; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1369,7 +1369,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Bharata’s elder brother; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1381,7 +1381,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "gloss": "delightful one; Bharata’s elder brother; Rāma, Viṣṇu’s avatāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1442,7 +1442,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sura nara muni saba doṣa deta haiṁ",
-    "english": "{0:Gods, }{1:mortals, }{2:and sages, }{3:all }{5,6:lay }{4:blame}",
+    "english": "{0:Gods, }{1:mortals }{2:and sages }{3:all }{5,6:lay }{4:the blame on you:}",
     "words": [
       {
         "roman": "sura",
@@ -1452,7 +1452,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nara",
-        "gloss": "mortals / humans",
+        "gloss": "human beings",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1470,19 +1470,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "doṣa",
-        "gloss": "blame / fault",
+        "gloss": "blame",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "deta",
-        "gloss": "give / lay",
+        "gloss": "giving, laying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haiṁ",
-        "gloss": "are / do",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1519,7 +1519,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāhī kiyo bhala kāma",
-    "english": "{1:You did }{0:no }{2:good }{3:deed}",
+    "english": "{0,1:you have done }{2:no good }{3:thing}",
     "words": [
       {
         "roman": "nāhī",
@@ -1529,19 +1529,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kiyo",
-        "gloss": "did / performed",
+        "gloss": "did",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhala",
-        "gloss": "good / noble",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāma",
-        "gloss": "deed / act",
+        "gloss": "deed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1584,23 +1584,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tulasīdāsa prabhu āsa caraṇa ke",
-    "english": "{0:Tulsīdās }{2:places his hope }{3,4:at the feet }{1:of the Lord}",
+    "english": "{0:Tulsīdās: }{1:Lord, }{4:in }{3:your feet }{2:is my hope}",
     "words": [
       {
         "roman": "tulasīdāsa",
-        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
+        "gloss": "servant of the holy basil; poet of this song; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhu",
-        "gloss": "Lord's / O Lord",
+        "gloss": "Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āsa",
-        "gloss": "hope / reliance",
+        "gloss": "hope",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1661,7 +1661,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he tulasīdāsa prabhu prabhu prabhu prabhu",
-    "english": "{0:O }{1,2:Lord of Tulsidas, }{3:Lord, }{4:Lord, }{5:Lord}",
+    "english": "{0:O }{2:Lord }{1:of Tulsīdās, }{3:Lord, }{4:Lord, }{5:Lord}",
     "words": [
       {
         "roman": "he",
@@ -1671,7 +1671,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tulasīdāsa",
-        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
+        "gloss": "servant of the holy basil; poet of this song; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1726,23 +1726,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaye vidhātā bāma",
-    "english": "{1:Fate }{0:has turned }{2:against us}",
+    "english": "{1:Fate }{0:has turned }{2:against me}",
     "words": [
       {
         "roman": "bhaye",
-        "gloss": "became / turned",
+        "gloss": "has turned",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vidhātā",
-        "gloss": "Providence / Creator / Fate",
+        "gloss": "the Creator who allots each life; Fate",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāma",
-        "gloss": "adverse / contrary / hostile",
+        "gloss": "contrary, hostile",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1779,29 +1779,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he bhaye vidhātā bāma",
-    "english": "{0:Oh, }{2:fate }{1:has turned }{3:against us}",
+    "english": "{0:Oh, }{2:Fate }{1:has turned }{3:against me}",
     "words": [
       {
         "roman": "he",
-        "gloss": "O",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaye",
-        "gloss": "became / turned",
+        "gloss": "has turned",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vidhātā",
-        "gloss": "Providence / Creator / Fate",
+        "gloss": "the Creator who allots each life; Fate",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāma",
-        "gloss": "adverse / contrary / hostile",
+        "gloss": "contrary, hostile",
         "concept_key": "",
         "preserve_in_english": false
       }

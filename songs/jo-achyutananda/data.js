@@ -84,7 +84,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jō acyutānanda jō jō mukundā",
-    "english": "{0:Hush, }{1:O imperishable bliss, }{2:hush, }{3:hush, }{4:O Mukunda!}",
+    "english": "{0:Hush,}{1: imperishable Bliss,}{2: hush,}{3: hush,}{4: Mukunda!}",
     "words": [
       {
         "roman": "jō",
@@ -94,7 +94,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "acyutānanda",
-        "gloss": "imperishable bliss; Kṛṣṇa addressed as bliss itself",
+        "gloss": "imperishable bliss; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -150,17 +150,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāve paramānanda rāma gōvindā",
-    "english": "{0:Come, }{1:O supreme bliss, }{2:O Rāma, }{3:O Govinda!}",
+    "english": "{0:Come,}{1: supreme Bliss,}{2: Rāma,}{3: Govinda!}",
     "words": [
       {
         "roman": "rāve",
-        "gloss": "come (affectionate vocative imperative)",
+        "gloss": "come, dear one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paramānanda",
-        "gloss": "O embodiment of supreme bliss",
+        "gloss": "supreme bliss; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -252,35 +252,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aṅgajuni ganna māyanna yiṭu rārā",
-    "english": "{1:Father }{0:of the body-born one, }{2:our darling, }{4:come }{3:this way!}",
+    "english": "{1:Father}{0: of the god of love,}{2: our own darling,}{4: come}{3: this way!}",
     "words": [
       {
         "roman": "aṅgajuni",
-        "gloss": "of the body-born one; God of Love; Kāma",
+        "gloss": "of the one born from the body; God of Love; Kāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ganna",
-        "gloss": "who brought forth; who fathered",
+        "gloss": "who fathered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māyanna",
-        "gloss": "our darling child (literally: our elder brother / lord)",
+        "gloss": "our little lord; our darling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yiṭu",
-        "gloss": "this way; over here",
+        "gloss": "this way",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rārā",
-        "gloss": "come (affectionate imperative)",
+        "gloss": "come, dear one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -318,17 +318,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "baṅgāru ginnelō pālu pōsērā",
-    "english": "{1:In }{0:a golden }{1:cup, }{3:I will pour }{2:milk, }{3:dear one!}",
+    "english": "{1:Into a}{0: golden}{1: cup}{3: they are pouring your}{2: milk.}",
     "words": [
       {
         "roman": "baṅgāru",
-        "gloss": "golden; made of gold",
+        "gloss": "golden",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ginnelō",
-        "gloss": "in the cup; inside the bowl",
+        "gloss": "in the cup",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -340,7 +340,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pōsērā",
-        "gloss": "[I] will pour / have poured, dear one",
+        "gloss": "they are pouring, dear one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -378,29 +378,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "doṅga nīvani satulu poṅgucunnārā",
-    "english": "{1:Calling you }{0:a thief, }{2:the women }{3:overflow with delight!}",
+    "english": "{0:“Thief,”}{1: they call you,}{2: the women,}{3: brimming over with delight!}",
     "words": [
       {
         "roman": "doṅga",
-        "gloss": "thief; butter-thief",
+        "gloss": "thief; stealer of butter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nīvani",
-        "gloss": "that you are (nīvu + ani)",
+        "gloss": "calling you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "satulu",
-        "gloss": "the women; the cowherd maidens",
+        "gloss": "the women; the cowherd wives",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "poṅgucunnārā",
-        "gloss": "are swelling with delight; are exulting",
+        "gloss": "are brimming over, dear one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -432,7 +432,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "muṅgiṭa nāḍara mōhanākāra",
-    "english": "{1:Dance }{0:in the front courtyard, }{2:O one of enchanting form!}",
+    "english": "{1:Dance}{0: in the front yard,}{2: enchanting one!}",
     "words": [
       {
         "roman": "muṅgiṭa",
@@ -442,7 +442,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāḍara",
-        "gloss": "play / dance, dear one (sandhi n + āḍara)",
+        "gloss": "dance, dear one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -486,7 +486,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gōvardhanambella goḍugugā baṭṭi",
-    "english": "{3:Holding up }{1:all }{0:of Govardhana }{2:as an umbrella,}",
+    "english": "{1:All}{0: of Govardhana}{3: you held aloft}{2: as an umbrella;}",
     "words": [
       {
         "roman": "gōvardhanam",
@@ -496,19 +496,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bella",
-        "gloss": "all, the entirety; ella, with linking b",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "goḍugugā",
-        "gloss": "as an umbrella; like a parasol",
+        "gloss": "as an umbrella",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baṭṭi",
-        "gloss": "having held up; holding",
+        "gloss": "holding up",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -546,29 +546,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāvarammuna nunna kaṁsu baḍagoṭṭi",
-    "english": "{3:striking down }{2:Kaṃsa, }{1:who was }{0:steeped in arrogant pride,}",
+    "english": "{3:you struck down}{2: Kaṃsa}{1: where he stood}{0: in his drunken pride;}",
     "words": [
       {
         "roman": "kāvarammuna",
-        "gloss": "in haughty pride; in arrogant intoxication",
+        "gloss": "in drunken pride",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nunna",
-        "gloss": "who was; existing",
+        "gloss": "who was",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṁsu",
-        "gloss": "Kaṃsa (the tyrannical king of Mathurā)",
+        "gloss": "tyrant king of Mathurā; Kaṃsa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baḍagoṭṭi",
-        "gloss": "having struck down; having overthrown",
+        "gloss": "striking down",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -606,7 +606,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nīvu madhurāpuramu nēla jēpaṭṭi",
-    "english": "{0:you }{3:took charge of }{1:Mathurā }{2:to rule it,}",
+    "english": "{0:you}{3: took}{1: Mathurā}{3: into your hand}{2: to rule,}",
     "words": [
       {
         "roman": "nīvu",
@@ -622,13 +622,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nēla",
-        "gloss": "to govern; to rule over and protect",
+        "gloss": "to rule",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jēpaṭṭi",
-        "gloss": "having taken into hand; having undertaken charge of",
+        "gloss": "having taken in hand",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -666,17 +666,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ṭhīvitō nēlina dēvakī paṭṭi",
-    "english": "{1:ruled }{0:with majestic dignity, }{3:O son }{2:of Devakī!}",
+    "english": "{1:and ruled it}{0: in splendour,}{3: son}{2: of Devakī!}",
     "words": [
       {
         "roman": "ṭhīvitō",
-        "gloss": "with majestic dignity; with regal poise",
+        "gloss": "in splendour",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nēlina",
-        "gloss": "who ruled; who protected",
+        "gloss": "who ruled",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -688,7 +688,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paṭṭi",
-        "gloss": "son; child",
+        "gloss": "son",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -726,29 +726,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aṅgugā dāḷḷapākannayya cāla",
-    "english": "{3:Very }{0:beautifully, }{1:Tāḷḷapāka }{2:Annamayya}",
+    "english": "{3:So very}{0: beautifully,}{1: Tāḷḷapāka}{2: Annamayya}",
     "words": [
       {
         "roman": "aṅgugā",
-        "gloss": "beautifully; agreeably",
+        "gloss": "beautifully",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāḷḷapāk",
-        "gloss": "Tāḷḷapāka, the poet-saint's family and village name; t softened to d",
+        "gloss": "the poet’s village and family name; Tāḷḷapāka",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "annayya",
-        "gloss": "Annamayya, the poet-saint",
+        "gloss": "Annamayya, the poet himself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cāla",
-        "gloss": "very; greatly, intensifying the description of the composition",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -792,23 +792,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śṛṅgāra racanagā jeppe nī jōla",
-    "english": "{2:sang }{3:your }{4:lullaby }{1:as a }{0:lovely }{1:composition;}",
+    "english": "{2:has sung}{3: your}{4: lullaby,}{0: a lovely}{1: piece of verse.}",
     "words": [
       {
         "roman": "śṛṅgāra",
-        "gloss": "beautiful; lovely, describing the poetic composition",
+        "gloss": "lovely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "racanagā",
-        "gloss": "as a poetic composition; as a lyrical work",
+        "gloss": "as a piece of verse",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jeppe",
-        "gloss": "said; recited; here, sang",
+        "gloss": "sang",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -858,29 +858,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṅgatiga sakala sampadala nīvēḷa",
-    "english": "{0:fittingly, }{2:with }{1:all }{2:riches }{3:at this hour,}",
+    "english": "{0:As is fitting,}{2: with}{1: every kind of}{2: wealth,}{3: at this hour,}",
     "words": [
       {
         "roman": "saṅgatiga",
-        "gloss": "harmoniously; suitably; fittingly",
+        "gloss": "fittingly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakala",
-        "gloss": "all; every",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sampadala",
-        "gloss": "riches; wealth (oblique plural)",
+        "gloss": "riches",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nīvēḷa",
-        "gloss": "at this auspicious hour; right now (n-sandhi + ī vēḷa)",
+        "gloss": "at this hour",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -912,23 +912,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maṅgaḷamu tirupaṭla madanagōpālā",
-    "english": "{0:Auspiciousness to you, }{1:Tirupaṭla }{2:Madanagopāla!}",
+    "english": "{0:all blessings be yours,}{1: Tirupaṭla}{2: Madanagopāla!}",
     "words": [
       {
         "roman": "maṅgaḷamu",
-        "gloss": "auspiciousness; a blessing of well-being",
+        "gloss": "blessing and good fortune",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tirupaṭla",
-        "gloss": "the place-name in this invocation of Madanagopāla",
+        "gloss": "the place whose Lord is Madanagopāla",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madanagōpālā",
-        "gloss": "O enchanting Cowherd; Kṛṣṇa",
+        "gloss": "enchanting cowherd; Kṛṣṇa; Madanagopāla",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -72,35 +72,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lēkē calō ō lēkē calō,",
-    "english": "{0,1:Carry onward}{2:, O }{3,4:carry onward, }",
+    "english": "{0,1:Carry it on, }{2:oh, }{3,4:carry it on,}",
     "words": [
       {
         "roman": "lēkē",
-        "gloss": "taking / bearing",
+        "gloss": "taking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "calō",
-        "gloss": "walk / go / proceed",
+        "gloss": "walk on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ō",
-        "gloss": "O / oh",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lēkē",
-        "gloss": "taking / bearing",
+        "gloss": "taking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "calō,",
-        "gloss": "walk / proceed,",
+        "gloss": "walk on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -155,47 +155,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lēkē calō pālakī śiraḍī kē nātha kī,",
-    "english": "{0,1:Carry forward }{2:the palanquin }{6:of }{5:the Lord }{4:of }{3:Shirdi, }",
+    "english": "{0,1:carry on }{2:the palanquin }{4,6:of }{3:Śirḍī’s }{5:Lord;}",
     "words": [
       {
         "roman": "lēkē",
-        "gloss": "taking / bearing",
+        "gloss": "taking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "calō",
-        "gloss": "walk / proceed",
+        "gloss": "walk on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pālakī",
-        "gloss": "palanquin / litter",
+        "gloss": "palanquin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiraḍī",
-        "gloss": "of Shirdi",
+        "gloss": "Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "of (oblique masculine)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nātha",
-        "gloss": "Lord / Master",
+        "gloss": "lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī,",
-        "gloss": "of (feminine),",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -250,7 +250,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāndhā lagā kē bōlō jaya sāīṁnātha kī,",
-    "english": "{0,1,2:Lend your shoulder }{3:and proclaim }{4,5,6:victory to Sainath, }",
+    "english": "{1,2:put }{0:your shoulder }{1:to it }{3:and shout }{4,6:victory to }{5:Lord Sāī.}",
     "words": [
       {
         "roman": "kāndhā",
@@ -260,25 +260,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagā",
-        "gloss": "applying / putting",
+        "gloss": "putting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "having",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bōlō",
-        "gloss": "say / proclaim / chant",
+        "gloss": "say",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -290,7 +290,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī,",
-        "gloss": "of (feminine),",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -345,7 +345,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāndhā lagā kē bōlō jaya sāīṁnātha kī,",
-    "english": "{0,1,2:Lend your shoulder }{3:and proclaim }{4,5,6:victory to Sainath, }",
+    "english": "{1,2:put }{0:your shoulder }{1:to it }{3:and shout }{4,6:victory to }{5:Lord Sāī.}",
     "words": [
       {
         "roman": "kāndhā",
@@ -355,25 +355,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagā",
-        "gloss": "applying / putting",
+        "gloss": "putting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "having",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bōlō",
-        "gloss": "say / proclaim / chant",
+        "gloss": "say",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -385,7 +385,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī,",
-        "gloss": "of (feminine),",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -440,7 +440,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āsānī sē kaṭa jāēgā kāṇṭōṁ bharā rāstā",
-    "english": "{4:The thorn-}{5:filled }{6:path }{2,3:will be crossed }{1:with }{0:ease}",
+    "english": "{4,5:The thorn-filled }{6:road }{2,3:will pass }{0,1:with ease.}",
     "words": [
       {
         "roman": "āsānī",
@@ -456,31 +456,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṭa",
-        "gloss": "be traversed / pass",
+        "gloss": "be crossed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāēgā",
-        "gloss": "will go / will be completely",
+        "gloss": "will go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāṇṭōṁ",
-        "gloss": "thorns (oblique plural)",
+        "gloss": "thorns",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bharā",
-        "gloss": "filled / laden",
+        "gloss": "full of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāstā",
-        "gloss": "path / road / journey",
+        "gloss": "road",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -559,11 +559,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hara ēka pala japa karatā cala tū sāīṁ kē nāma kā",
-    "english": "{0:At every }{1:single }{2:moment, }{5,6:keep }{3,4:chanting }{9,10:the name }{7,8:of Sai}",
+    "english": "{0,1:Every single }{2:moment }{6:you }{5:walk, }{4:keep }{3:repeating }{7,8:Sāī’s }{9,10:name;}",
     "words": [
       {
         "roman": "hara",
-        "gloss": "every / each",
+        "gloss": "every",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -575,31 +575,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "pala",
-        "gloss": "moment / instant",
+        "gloss": "moment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "japa",
-        "gloss": "repetition / chanting / remembrance",
+        "gloss": "repeating",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karatā",
-        "gloss": "doing / making",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cala",
-        "gloss": "go / keep on",
+        "gloss": "walk on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tū",
-        "gloss": "you (singular, intimate)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -611,7 +611,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kē",
-        "gloss": "of (oblique masculine)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -623,7 +623,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kā",
-        "gloss": "of (direct masculine)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -684,11 +684,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sātha hai tērē bābā basa āgē calatā jā,",
-    "english": "{3:Baba }{1:is }{0:with }{2:you, }{4:just }{7:keep }{6:walking }{5:forward, }",
+    "english": "{3:Bābā }{1:is }{0:with }{2:you, }{4:just }{7:keep }{6:walking }{5:on.}",
     "words": [
       {
         "roman": "sātha",
-        "gloss": "with / beside / in company",
+        "gloss": "together",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -700,37 +700,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "tērē",
-        "gloss": "with you / your",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "father",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "basa",
-        "gloss": "only / just / simply",
+        "gloss": "just",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āgē",
-        "gloss": "ahead / forward",
+        "gloss": "ahead",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "calatā",
-        "gloss": "walking / proceeding",
+        "gloss": "walking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jā,",
-        "gloss": "go / keep on,",
+        "gloss": "go on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -761,7 +761,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁnātha, sāīṁnātha, sāīṁnātha",
-    "english": "{0:Sainath, }{1:Sainath, }{2:Sainath}",
+    "english": "{0:Lord Sāī, }{1:Lord Sāī, }{2:Lord Sāī!}",
     "words": [
       {
         "roman": "sāīṁnātha,",
@@ -856,11 +856,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāthī hai vō duḥkha darda kā saba kucha hai vō dēkhatā",
-    "english": "{2:He }{1:is }{0:the companion }{3,5:in sorrow }{4:and pain, }{9:he }{8,10:sees }{6,7:everything}",
+    "english": "{2:He }{1:is }{0:the friend }{3,5:in sorrow }{4:and pain; }{9:he }{8,10:sees }{6,7:everything.}",
     "words": [
       {
         "roman": "sāthī",
-        "gloss": "companion / comrade / friend",
+        "gloss": "companion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -872,25 +872,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "vō",
-        "gloss": "he (Sai Baba)",
+        "gloss": "he",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duḥkha",
-        "gloss": "sorrow / grief",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darda",
-        "gloss": "pain / suffering",
+        "gloss": "pain",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -902,13 +902,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kucha",
-        "gloss": "something / everything (when with saba)",
+        "gloss": "everything, with “all”",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is (habitual auxiliary)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -920,7 +920,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dēkhatā",
-        "gloss": "seeing / watching / looking after",
+        "gloss": "sees",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -987,11 +987,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rakhatā hai vō sabakī khabara āsana pē baiṭhā huā",
-    "english": "{0,1,2:He keeps }{3,4:watch over everyone, }{7,8:seated }{6:upon }{5:his seat}",
+    "english": "{2:He }{0,1:knows how }{3:everyone }{4:is faring, }{7,8:sitting there }{6:on }{5:his seat.}",
     "words": [
       {
         "roman": "rakhatā",
-        "gloss": "keeping / maintaining",
+        "gloss": "keeps",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1003,43 +1003,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "vō",
-        "gloss": "he (Sai Baba)",
+        "gloss": "he",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabakī",
-        "gloss": "of everyone / everyone's (feminine)",
+        "gloss": "everyone’s",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khabara",
-        "gloss": "news / information / care",
+        "gloss": "news",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āsana",
-        "gloss": "seat / spiritual seat",
+        "gloss": "seat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pē",
-        "gloss": "on / upon",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "baiṭhā",
-        "gloss": "seated",
+        "gloss": "sitting",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "huā",
-        "gloss": "been / being (participial state marker)",
+        "gloss": "having been",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1100,11 +1100,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sātha hai tērē bābā phira kāhē kā daranā,",
-    "english": "{3:Baba }{1:is }{0:with }{2:you, }{5:why }{4:then }{6,7:fear at all, }",
+    "english": "{3:Bābā }{1:is }{0:with }{2:you; }{4:then }{5,6:why }{7:be afraid?}",
     "words": [
       {
         "roman": "sātha",
-        "gloss": "with / beside",
+        "gloss": "together",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1116,37 +1116,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "tērē",
-        "gloss": "with you / your",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "father",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "phira",
-        "gloss": "then / in that case / why then",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāhē",
-        "gloss": "what (oblique)",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "daranā,",
-        "gloss": "fearing / fear,",
+        "gloss": "being afraid",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1207,11 +1207,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bandē tērā mazahaba hai kyā sāīṁ nahīṁ dēkhatā",
-    "english": "{0:O mortal, }{5:Sai }{6,7:does not look at }{4:what }{1:your }{2:religion }{3:is}",
+    "english": "{0:Friend, }{5:Sāī }{6,7:does not look at }{4:what }{1:your }{2:religion }{3:is;}",
     "words": [
       {
         "roman": "bandē",
-        "gloss": "O mortal / O human / O servant of God",
+        "gloss": "servant of God, any human being",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1223,7 +1223,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mazahaba",
-        "gloss": "religion / faith / creed",
+        "gloss": "religion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1253,7 +1253,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dēkhatā",
-        "gloss": "looks at / considers / distinguishes",
+        "gloss": "looks at",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1320,29 +1320,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "usakē liē saba ēka haiṁ karatā hai sabakā bhalā",
-    "english": "{1:For }{0:him }{2:all }{4:are }{3:one; }{5,6:he works }{7:for everyone’s }{8:good}",
+    "english": "{0,1:to him }{2:all }{4:are }{3:one, }{5,6:and he does }{8:good }{7:to all.}",
     "words": [
       {
         "roman": "usakē",
-        "gloss": "him / that one",
+        "gloss": "him",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "liē",
-        "gloss": "for / to (postposition)",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saba",
-        "gloss": "all / everyone",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ēka",
-        "gloss": "one / equal / the same",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1354,25 +1354,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "karatā",
-        "gloss": "doing / performing",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is (habitual auxiliary)",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabakā",
-        "gloss": "of everyone / for everyone",
+        "gloss": "everyone’s",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhalā",
-        "gloss": "good / welfare / benefit",
+        "gloss": "good",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1427,11 +1427,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sātha hai tērē bābā jō māṅgōgē dēgā,",
-    "english": "{3:Baba }{1:is }{0:with }{2:you, }{4:whatever }{5:you ask }{6:he will give, }",
+    "english": "{3:Bābā }{1:is }{0:with }{2:you; }{4:whatever }{5:you ask for, }{6:he will give.}",
     "words": [
       {
         "roman": "sātha",
-        "gloss": "with / beside",
+        "gloss": "together",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1443,31 +1443,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "tērē",
-        "gloss": "with you / your",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bābā",
-        "gloss": "father; revered master",
+        "gloss": "father",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jō",
-        "gloss": "whatever / what",
+        "gloss": "whatever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māṅgōgē",
-        "gloss": "you will ask / pray for",
+        "gloss": "you will ask for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dēgā,",
-        "gloss": "he will give,",
+        "gloss": "will give",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1510,11 +1510,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadguru sāīṁnātha mahārāja kī jaya!",
-    "english": "{4:Victory }{3:to }{0:the True Guru }{1:Sainath }{2:Maharaj!}",
+    "english": "{3,4:Victory to }{0:the True Guru, }{1:Lord Sāī, }{2:the Great King!}",
     "words": [
       {
         "roman": "sadguru",
-        "gloss": "true Guru / holy master",
+        "gloss": "true teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1526,19 +1526,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahārāja",
-        "gloss": "great king / sovereign master",
+        "gloss": "great king",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya!",
-        "gloss": "victory! / hail!",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }

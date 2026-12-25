@@ -63,7 +63,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mhāḷasāpatī re mhāḷasāpatī",
-    "english": "{0:Mhāḷasāpatī}, {1:O} {2:Mhāḷasāpatī}!",
+    "english": "{0:Mhāḷasāpatī,}{1: O}{2: Mhāḷasāpatī!}",
     "words": [
       {
         "roman": "mhāḷasāpatī",
@@ -111,7 +111,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tujaviṇa majalā nāhīc gatī",
-    "english": "{0:Without you}, {2:there is no} {3:refuge} {1:for me} {2:at all}.",
+    "english": "{0:Without you}{1: I have}{2: no}{3: refuge}{2: at all.}",
     "words": [
       {
         "roman": "tujaviṇa",
@@ -123,11 +123,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāhīc",
-        "gloss": "there is none at all; emphatic negation"
+        "gloss": "there is none at all"
       },
       {
         "roman": "gatī",
-        "gloss": "refuge; a way of deliverance in this devotional appeal"
+        "gloss": "refuge"
       }
     ],
     "nameTable": false,
@@ -300,7 +300,7 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 10.0,
+    "start": 10,
     "end": 13.6
   },
   {
@@ -373,10 +373,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 78.7,
-    "end": 82.0
+    "end": 82
   },
   {
-    "start": 82.0,
+    "start": 82,
     "end": 85.2
   },
   {
@@ -397,10 +397,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 97.8,
-    "end": 101.0
+    "end": 101
   },
   {
-    "start": 101.0,
+    "start": 101,
     "end": 104.1
   },
   {

@@ -61,7 +61,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mero avaguṇ bisrā karo",
-    "english": "{2,3:Overlook }{0:my }{1:faults.}",
+    "english": "{2,3:Forget }{0:my }{1:faults.}",
     "words": [
       {
         "roman": "Mero",
@@ -71,19 +71,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "avaguṇ",
-        "gloss": "faults; shortcomings",
+        "gloss": "faults",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bisrā",
-        "gloss": "forgotten; put out of mind",
+        "gloss": "put out of mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karo",
-        "gloss": "make; do",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -126,7 +126,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O mero avaguṇ bisrā karo",
-    "english": "{0:O, }{3,4:overlook }{1:my }{2:faults.}",
+    "english": "{0:O, }{3,4:forget }{1:my }{2:faults.}",
     "words": [
       {
         "roman": "O",
@@ -142,19 +142,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "avaguṇ",
-        "gloss": "faults; shortcomings",
+        "gloss": "faults",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bisrā",
-        "gloss": "forgotten; put out of mind",
+        "gloss": "put out of mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karo",
-        "gloss": "make; do",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -203,7 +203,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maĩ tumhārā hū̃ tum mere Sāī̃",
-    "english": "{0:I }{2:am }{1:yours, }{3:you }are {4:my }{5:Sai.}",
+    "english": "{0:I }{2:am }{1:yours, }{3:you are }{4:my }{5:Sāī.}",
     "words": [
       {
         "roman": "Maĩ",
@@ -237,7 +237,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāī̃",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -280,7 +280,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tū pāvan nāth sadguru merā",
-    "english": "{0:You }are the {1:pure }{2:Lord, }{4:my }{3:true spiritual guide.}",
+    "english": "{0:You are }{2:the Lord }{1:who makes pure, }{4:my }{3:true Guru;}",
     "words": [
       {
         "roman": "Tū",
@@ -290,19 +290,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāvan",
-        "gloss": "pure; purifying",
+        "gloss": "purifying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāth",
-        "gloss": "Lord; protector",
+        "gloss": "Lord, protector",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadguru",
-        "gloss": "true spiritual guide",
+        "gloss": "true Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -351,7 +351,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maĩ māyā mẽ ghirā bechārā",
-    "english": "{0:I }am {3:surrounded }{2:by }{1:worldly enchantment, }{4:helpless.}",
+    "english": "{0:I am }{3:trapped }{2:in }{1:the world’s enchantment, }{4:poor helpless thing.}",
     "words": [
       {
         "roman": "Maĩ",
@@ -361,25 +361,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "māyā",
-        "gloss": "worldly enchantment; the trapping power of appearance and delusion",
+        "gloss": "the world’s enchantment, illusion",
         "concept_key": "maya",
         "preserve_in_english": false
       },
       {
         "roman": "mẽ",
-        "gloss": "in; by",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghirā",
-        "gloss": "surrounded; trapped",
+        "gloss": "surrounded, trapped",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bechārā",
-        "gloss": "helpless; without recourse",
+        "gloss": "poor helpless one",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -434,7 +434,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jī rahā hū̃ maĩ tere sumiran mẽ",
-    "english": "{3:I }{2:am }{0,1:living }{6:in }{4:your }{5:remembrance.}",
+    "english": "{3:I }{1,2:am }{0:living }{6:on }{5:the memory }{4:of you.}",
     "words": [
       {
         "roman": "Jī",
@@ -444,7 +444,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahā",
-        "gloss": "staying; continuing",
+        "gloss": "going on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -468,7 +468,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sumiran",
-        "gloss": "remembrance; mindful contemplation",
+        "gloss": "remembrance",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -515,25 +515,25 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Mujhko",
-        "gloss": "me; to me",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parāyā",
-        "gloss": "a stranger; alien; an outsider",
+        "gloss": "stranger",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "not; do not",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karo",
-        "gloss": "make; treat as",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -576,7 +576,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kaun hai apnā kaun parāyā",
-    "english": "{0:Who }{1:is }{2:one's own, }{3:who }{4:is a stranger?}",
+    "english": "{0:Who }{1:is }{2:one’s own, }{3:who }{4:a stranger?}",
     "words": [
       {
         "roman": "Kaun",
@@ -592,7 +592,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "apnā",
-        "gloss": "one's own; kin",
+        "gloss": "one’s own",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -604,7 +604,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "parāyā",
-        "gloss": "a stranger; alien; other",
+        "gloss": "stranger",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -653,23 +653,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jag hai tujhse tū jag sārā",
-    "english": "{0:The world }{1:is }{2:from you, }{3:you }are the {5:entire }{4:world.}",
+    "english": "{0:The world }{1:is }{2:from you, }{3:you are }{5:the whole }{4:world.}",
     "words": [
       {
         "roman": "Jag",
-        "gloss": "world; cosmos",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is; originates",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tujhse",
-        "gloss": "from you; through you",
+        "gloss": "from you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -681,13 +681,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jag",
-        "gloss": "world; creation",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārā",
-        "gloss": "all; entire; whole",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -724,17 +724,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śītal chhā̃v tumhārī Sāī̃",
-    "english": "{2:Your }{0:cool }{1:shade, }{3:Sai,}",
+    "english": "{2:Your }{0:cool }{1:shade, }{3:Sāī,}",
     "words": [
       {
         "roman": "Śītal",
-        "gloss": "cool; soothing",
+        "gloss": "cool",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chhā̃v",
-        "gloss": "shade; protective shelter",
+        "gloss": "shade",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -746,7 +746,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Sāī̃",
-        "gloss": "revered spiritual master; Sāī Bābā",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -777,23 +777,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sabko dān karo",
-    "english": "{1,2:bestow }{0:upon all.}",
+    "english": "{1,2:give it }{0:to everyone.}",
     "words": [
       {
         "roman": "Sabko",
-        "gloss": "to everyone; to all",
+        "gloss": "to everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dān",
-        "gloss": "bestowal; gift; alms",
+        "gloss": "gift",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karo",
-        "gloss": "give; grant; bestow",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -842,7 +842,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Janam maraṇ do taṭ ke bhītar",
-    "english": "{4,5:Between }{2:the two }{3:banks }{0:of birth }{1:and death,}",
+    "english": "{5:Between }{2:the two }{3:banks }{4:of }{0:birth }{1:and death,}",
     "words": [
       {
         "roman": "Janam",
@@ -864,7 +864,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "taṭ",
-        "gloss": "banks; shores",
+        "gloss": "banks",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -876,7 +876,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhītar",
-        "gloss": "between; inside; within",
+        "gloss": "between",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -925,7 +925,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jīvan ke is lambe safar mẽ",
-    "english": "{5:in }{2:this }{3:long }{4:journey }{1:of }{0:life,}",
+    "english": "{5:on }{2:this }{3:long }{4:journey }{1:of }{0:life,}",
     "words": [
       {
         "roman": "Jīvan",
@@ -953,13 +953,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "safar",
-        "gloss": "journey; voyage",
+        "gloss": "journey",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mẽ",
-        "gloss": "in; throughout",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1008,35 +1008,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhūl to mujhse ho jātī hai",
-    "english": "{1:Indeed, }{2:I }{3,4,5:do make }{0:mistakes,}",
+    "english": "{2:I }{3,4,5:do make }{0:mistakes, }{1:yes;}",
     "words": [
       {
         "roman": "Bhūl",
-        "gloss": "mistake; error; failing",
+        "gloss": "mistake",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed; truly; at least",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mujhse",
-        "gloss": "by me; from me",
+        "gloss": "by me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "becoming; happening",
+        "gloss": "happening",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jātī",
-        "gloss": "goes; occurs",
+        "gloss": "goes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1079,7 +1079,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tum hī uddhār karo",
-    "english": "{0:you }{1:alone }{3:grant }{2:deliverance.}",
+    "english": "{0:you }{1:alone }{2,3:can rescue me.}",
     "words": [
       {
         "roman": "Tum",
@@ -1089,19 +1089,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone; only",
+        "gloss": "alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uddhār",
-        "gloss": "deliverance; redemption; liberation",
+        "gloss": "rescue, lifting out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karo",
-        "gloss": "grant; effect; do",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       }

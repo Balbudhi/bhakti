@@ -85,35 +85,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Oṁ namaḥ śivāya namaḥ śivāya",
-    "english": "{0:Oṁ, }{1:salutations }{2:to Shiva, }{3:salutations }{4:to Shiva.}",
+    "english": "{0:Oṃ, }{1:homage }{2:to Śiva, }{3:homage }{4:to Śiva.}",
     "words": [
       {
         "roman": "Oṁ",
-        "gloss": "sacred syllable; primordial affirmation",
+        "gloss": "the primal sacred syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutation; reverence; bow",
+        "gloss": "homage, a bow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śivāya",
-        "gloss": "to the auspicious one; Śiva",
+        "gloss": "to the gracious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutation; reverence; bow",
+        "gloss": "homage, a bow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śivāya",
-        "gloss": "to the auspicious one; Śiva",
+        "gloss": "to the gracious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -150,29 +150,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gaurīśvarā mahādevā namo namaḥ",
-    "english": "{0:O Lord of Gauri, }{1:O Great God, }{2:salutations, }{3:salutations!}",
+    "english": "{0:Lord of Gaurī, }{1:Great God, }{2:homage, }{3:homage!}",
     "words": [
       {
         "roman": "Gaurīśvarā",
-        "gloss": "O consort of Gaurī; Śiva",
+        "gloss": "lord of the fair Goddess Gaurī; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahādevā",
-        "gloss": "O Great God; Śiva",
+        "gloss": "Great God; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namo",
-        "gloss": "salutation; obeisance",
+        "gloss": "homage, a bow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutation; bow",
+        "gloss": "homage, a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -215,11 +215,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Madanāntakāya muktipradāya śrīśaṅkarāya namo namaḥ",
-    "english": "{0:To the destroyer of Madana, }{1:to the giver of liberation, }{2:to auspicious Shankara, }{3:salutations }{4:again and again.}",
+    "english": "{0:To the slayer of Madana, }{1:to the giver of freedom, }{2:to holy Śaṅkara, }{3:homage, }{4:homage.}",
     "words": [
       {
         "roman": "Madanāntakāya",
-        "gloss": "to the destroyer of Madana (Kama)",
+        "gloss": "to the slayer of Madana, the love god",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -231,19 +231,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīśaṅkarāya",
-        "gloss": "to the revered giver of well-being; Śiva",
+        "gloss": "to the holy giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namo",
-        "gloss": "salutation; obeisance",
+        "gloss": "homage, a bow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutation; bow",
+        "gloss": "homage, a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -268,17 +268,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Namo namaḥ",
-    "english": "{0:Salutations, }{1:salutations.}",
+    "english": "{0:Homage, }{1:homage.}",
     "words": [
       {
         "roman": "Namo",
-        "gloss": "salutation; bow",
+        "gloss": "homage, a bow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutation; bow",
+        "gloss": "homage, a bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -309,23 +309,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāciye girijāpati kāsī",
-    "english": "{0:Beseech }{1:Girijā’s husband }{2:in Kashi,}",
+    "english": "{0:Go begging to }{1:Girijā’s husband }{2:in Kāśī,}",
     "words": [
       {
         "roman": "Jāciye",
-        "gloss": "one should petition; beseech",
+        "gloss": "one should beg from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "girijāpati",
-        "gloss": "Girijā’s protector-consort; Śiva",
+        "gloss": "husband of the mountain-born Girijā; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāsī",
-        "gloss": "in Kashi (Varanasi)",
+        "gloss": "city of light; Śiva’s own city; Vārāṇasī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -362,29 +362,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāsu bhavana animādika dāsī",
-    "english": "{0:in whose }{1:abode }{2:the powers beginning with Anima }{3:are handmaidens.}",
+    "english": "{0:in whose }{1:house }{2:aṇimā and all the great powers }{3:are maids.}",
     "words": [
       {
         "roman": "Jāsu",
-        "gloss": "in whose; whose",
+        "gloss": "whose",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhavana",
-        "gloss": "house; abode; palace",
+        "gloss": "house, palace",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "animādika",
-        "gloss": "powers beginning with aṇimā, the ability to become minute",
+        "gloss": "the yogic powers beginning with aṇimā, the power to become minute",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāsī",
-        "gloss": "maidservants; handmaidens",
+        "gloss": "maidservants",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -427,35 +427,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sukha sampati mati sugati suhāī",
-    "english": "{0:Happiness, }{1:prosperity, }{2:intellect, }{4:and a beautiful, }{3:blessed destiny—}",
+    "english": "{0:Happiness, }{1:wealth, }{2:wisdom }{3:and a good end, }{4:lovely to have,}",
     "words": [
       {
         "roman": "Sukha",
-        "gloss": "happiness; comfort",
+        "gloss": "happiness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sampati",
-        "gloss": "prosperity; wealth",
+        "gloss": "wealth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mati",
-        "gloss": "intellect; mind",
+        "gloss": "understanding, wisdom",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sugati",
-        "gloss": "favorable destiny",
+        "gloss": "a good state after death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "suhāī",
-        "gloss": "delightful; charming; beautiful",
+        "gloss": "lovely, pleasing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -492,29 +492,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sakala sulabha saṅkara sevakāī",
-    "english": "{0:all are }{1:easily obtained }{3:through the service }{2:of Shankara.}",
+    "english": "{0:all }{1:come easily }{3:in the service }{2:of Śaṅkara.}",
     "words": [
       {
         "roman": "Sakala",
-        "gloss": "all; completely",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sulabha",
-        "gloss": "easily obtainable; easily accessible",
+        "gloss": "easily won",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṅkara",
-        "gloss": "of the giver of well-being; Śiva",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sevakāī",
-        "gloss": "through service; in servitude",
+        "gloss": "service",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -557,35 +557,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gaye sarana ārati ke līnhe",
-    "english": "{0:Those who have gone }{1:for refuge, }{4:gripped }{3:by }{2:affliction,}",
+    "english": "{4:Gripped }{3:by }{2:pain, }{0:people went }{1:to him for shelter;}",
     "words": [
       {
         "roman": "Gaye",
-        "gloss": "those who went; having gone",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarana",
-        "gloss": "to the shelter; refuge",
+        "gloss": "shelter, refuge",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ārati",
-        "gloss": "distress; affliction; sorrow",
+        "gloss": "pain, distress",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "by; of",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "līnhe",
-        "gloss": "seized; overtaken; gripped",
+        "gloss": "seized, gripped",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -628,35 +628,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nirakhi nihāla nimiṣa mahum̐ kīnhe",
-    "english": "{0:he looked upon them }{4:and brought them }{1:fulfillment }{3:in }{2:the blink of an eye.}",
+    "english": "{0:one look, }{3:and in }{2:the blink of an eye }{4:he made }{1:them glad.}",
     "words": [
       {
         "roman": "Nirakhi",
-        "gloss": "having beheld; gazing upon",
+        "gloss": "having looked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nihāla",
-        "gloss": "blessed; fulfilled; overjoyed",
+        "gloss": "happy, every wish met",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nimiṣa",
-        "gloss": "the blink of an eye; an instant",
+        "gloss": "blink of an eye",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahum̐",
-        "gloss": "within; in",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kīnhe",
-        "gloss": "He made; rendered",
+        "gloss": "made",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -693,23 +693,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tulasīdāsa jācaka jasa gāvai",
-    "english": "{0:Tulsidas, }{1:the petitioner, }{3:sings His }{2:praises,}",
+    "english": "{0:Tulsīdās }{1:the beggar }{3:sings }{2:his fame,}",
     "words": [
       {
         "roman": "Tulasīdāsa",
-        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
+        "gloss": "servant of the holy basil; poet of this song; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jācaka",
-        "gloss": "the petitioner; beggar",
+        "gloss": "beggar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jasa",
-        "gloss": "glory; praise; fame",
+        "gloss": "fame",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -758,23 +758,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vimala bhagati raghupati ke pāvai",
-    "english": "{4:that he may obtain }{0:pure }{1:devotion }{3:to }{2:Raghupati.}",
+    "english": "{4:to win }{0:pure }{1:love }{3:for }{2:Raghupati.}",
     "words": [
       {
         "roman": "Vimala",
-        "gloss": "pure; stainless; immaculate",
+        "gloss": "pure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagati",
-        "gloss": "devotion",
+        "gloss": "devotion, love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raghupati",
-        "gloss": "of Rāma, guardian of Raghu’s line",
+        "gloss": "lord of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -786,7 +786,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāvai",
-        "gloss": "may he obtain; obtains",
+        "gloss": "may he get",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -829,23 +829,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vimala bhagati raghupati kī pāvai",
-    "english": "{4:that he may obtain }{0:pure }{1:devotion }{3:to }{2:Raghupati.}",
+    "english": "{4:to win }{0:pure }{1:love }{3:for }{2:Raghupati.}",
     "words": [
       {
         "roman": "Vimala",
-        "gloss": "pure; stainless; immaculate",
+        "gloss": "pure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagati",
-        "gloss": "devotion",
+        "gloss": "devotion, love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raghupati",
-        "gloss": "of Rāma, guardian of Raghu’s line",
+        "gloss": "lord of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -857,7 +857,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāvai",
-        "gloss": "may he obtain; obtains",
+        "gloss": "may he get",
         "concept_key": "",
         "preserve_in_english": false
       }

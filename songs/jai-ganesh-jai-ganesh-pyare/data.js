@@ -79,47 +79,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Gaṇēśa jaya Gaṇēśa jaya Gaṇēśa pyārē",
-    "english": "{0,1:Victory to Ganesha, }{2,3:victory to Ganesha, }{4,6:victory to beloved }{5:Ganesha!}",
+    "english": "{0:Hail }{1:Gaṇeśa, }{2:hail }{3:Gaṇeśa, }{4:hail }{6:beloved }{5:Gaṇeśa!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory / praise",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Gaṇēśa",
-        "gloss": "lord of the gaṇas (attendant hosts); elephant-headed remover of obstacles",
+        "gloss": "Lord of Śiva’s hosts; remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / praise",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Gaṇēśa",
-        "gloss": "lord of the gaṇas (attendant hosts); elephant-headed remover of obstacles",
+        "gloss": "Lord of Śiva’s hosts; remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / praise",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Gaṇēśa",
-        "gloss": "lord of the gaṇas (attendant hosts); elephant-headed remover of obstacles",
+        "gloss": "Lord of Śiva’s hosts; remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pyārē",
-        "gloss": "O beloved one",
+        "gloss": "beloved",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -168,29 +168,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ēkadanta ati viśāla śōbhita sindūra bhāla",
-    "english": "{0:One-tusked, }{1:so }{2:vast in form, }{5:his forehead }{3:adorned with }{4:vermilion,}",
+    "english": "{0:One-tusked, }{1:so }{2:immense, }{4:vermilion }{3:shining }{5:on his brow,}",
     "words": [
       {
         "roman": "Ēkadanta",
-        "gloss": "one-tusked one",
+        "gloss": "one-tusked one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ati",
-        "gloss": "exceedingly / very",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viśāla",
-        "gloss": "grand / immense",
+        "gloss": "immense",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śōbhita",
-        "gloss": "adorned / splendid",
+        "gloss": "shining, made lovely",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -202,7 +202,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāla",
-        "gloss": "forehead / brow",
+        "gloss": "forehead",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -239,29 +239,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ēkadanta ati viśāla... ā...",
-    "english": "{0:One-tusked, }{1:so }{2:vast in form... }{3:ah...}",
+    "english": "{0:one-tusked, }{1:so }{2:immense… }{3:ā…}",
     "words": [
       {
         "roman": "Ēkadanta",
-        "gloss": "one-tusked one",
+        "gloss": "one-tusked one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ati",
-        "gloss": "exceedingly / very",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viśāla...",
-        "gloss": "grand / immense...",
+        "gloss": "immense",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā...",
-        "gloss": "ah (melodic improvisation syllable)",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -334,7 +334,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mōtiyana kī kaṇṭha māla mōtiyana kī kaṇṭha māla nainā ratanārē",
-    "english": "{3:A necklace }{1:of }{0:pearls }{2:around the neck, }{7:a necklace }{5:of }{4:pearls }{6:around the neck, }{8:his eyes }{9:radiant and red.}",
+    "english": "{0,1:A pearl }{3:necklace }{2:at his throat, }{4,5:a pearl }{7:necklace }{6:at his throat, }{8:and his eyes }{9:touched with red,}",
     "words": [
       {
         "roman": "Mōtiyana",
@@ -350,13 +350,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṭha",
-        "gloss": "neck / throat",
+        "gloss": "neck",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māla",
-        "gloss": "garland / necklace",
+        "gloss": "garland",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -374,13 +374,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṭha",
-        "gloss": "neck / throat",
+        "gloss": "neck",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māla",
-        "gloss": "garland / necklace",
+        "gloss": "garland",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -392,7 +392,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ratanārē",
-        "gloss": "reddish-hued / jewel-bright",
+        "gloss": "reddish",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -453,7 +453,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kēśara kō tilaka bhāla kuṇḍala dōu lāla lāla",
-    "english": "{0,1,2:A mark of saffron }{3:on the forehead, }{5:both }{4:ear-pendants }{7:vivid }{6:red,}",
+    "english": "{0,1:a saffron }{2:mark }{3:on his brow, }{5:both }{4:earrings }{6:red, }{7:so red,}",
     "words": [
       {
         "roman": "Kēśara",
@@ -475,19 +475,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāla",
-        "gloss": "forehead / brow",
+        "gloss": "forehead",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuṇḍala",
-        "gloss": "earrings / ear-pendants",
+        "gloss": "earrings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dōu",
-        "gloss": "both / the two",
+        "gloss": "both",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -499,7 +499,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāla",
-        "gloss": "red (reduplicated: vivid red)",
+        "gloss": "red",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -578,59 +578,59 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ratna jaṛita kaṅkaṇa kara ratna jaṛita kaṅkaṇa kara sōhata haiṁ nyārē",
-    "english": "{0,1:Gem-studded }{2:bangles }{3:on his hands, }{4,5:gem-studded }{6:bangles }{7:on his hands }{8,9:look }{10:uniquely }{8:splendid.}",
+    "english": "{0,1:jeweled }{2:bangles }{3:on his hands, }{4,5:jeweled }{6:bangles }{7:on his hands, }{8,9:lovely }{10:as nothing else is.}",
     "words": [
       {
         "roman": "Ratna",
-        "gloss": "jewel / gem",
+        "gloss": "jewel",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaṛita",
-        "gloss": "studded / encrusted",
+        "gloss": "studded",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṅkaṇa",
-        "gloss": "bangles / bracelets",
+        "gloss": "bangles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "hand / wrist",
+        "gloss": "hands",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ratna",
-        "gloss": "jewel / gem",
+        "gloss": "jewel",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaṛita",
-        "gloss": "studded / encrusted",
+        "gloss": "studded",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaṅkaṇa",
-        "gloss": "bangles / bracelets",
+        "gloss": "bangles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "hand / wrist",
+        "gloss": "hands",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sōhata",
-        "gloss": "appearing splendid / looking beautiful",
+        "gloss": "appearing splendid",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -642,7 +642,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nyārē",
-        "gloss": "uniquely / extraordinarily",
+        "gloss": "unlike any other",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -703,35 +703,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumakō jō dharata dhyāna vākō tuma dēta māna",
-    "english": "{5:You }{6,7:honor }{4:those }{1:who }{2,3:meditate }{0:upon you,}",
+    "english": "{1:Whoever }{2:holds }{0:you }{3:in mind, }{4:to them }{5:you }{6:give }{7:honor;}",
     "words": [
       {
         "roman": "Tumakō",
-        "gloss": "upon you",
+        "gloss": "on you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jō",
-        "gloss": "whoever / he who",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharata",
-        "gloss": "holds / fixes",
+        "gloss": "holds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyāna",
-        "gloss": "meditation / contemplation",
+        "gloss": "attention, meditation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vākō",
-        "gloss": "unto him / unto that one",
+        "gloss": "to him",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -743,13 +743,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dēta",
-        "gloss": "give / bestow",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māna",
-        "gloss": "honor / esteem",
+        "gloss": "honor",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -822,53 +822,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Duṣṭana kō karata nāśa duṣṭana kō karata nāśa bhaktana rakhavārē",
-    "english": "{2,3:Destroying }{0,1:the wicked, }{6,7:destroying }{4,5:the wicked, }{9:protector }{8:of devotees.}",
+    "english": "{2:you bring }{0,1:the wicked }{3:to ruin, }{6:you bring }{4,5:the wicked }{7:to ruin, }{9:and guard }{8:your devotees.}",
     "words": [
       {
         "roman": "Duṣṭana",
-        "gloss": "of the wicked / the wicked ones",
+        "gloss": "the wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kō",
-        "gloss": "objective postposition",
+        "gloss": "marks whom he destroys",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karata",
-        "gloss": "making / causing",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāśa",
-        "gloss": "destruction / ruin",
+        "gloss": "ruin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "duṣṭana",
-        "gloss": "of the wicked / the wicked ones",
+        "gloss": "the wicked",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kō",
-        "gloss": "objective postposition",
+        "gloss": "marks whom he destroys",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karata",
-        "gloss": "making / causing",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāśa",
-        "gloss": "destruction / ruin",
+        "gloss": "ruin",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -880,7 +880,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rakhavārē",
-        "gloss": "protector / guardian",
+        "gloss": "protector",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -941,17 +941,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sura nara saba lēta nāma pāvata vaikuṇṭha dhāma",
-    "english": "{0:Gods }{1:and mortals }{2:all }{3,4:chant your name }{5:and attain }{6,7:the abode of Vaikuntha,}",
+    "english": "{0:Gods }{1:and men, }{2:all }{3:who take }{4:your name }{5:reach }{6:Vaikuṇṭha, }{7:your home,}",
     "words": [
       {
         "roman": "Sura",
-        "gloss": "gods / celestial beings",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nara",
-        "gloss": "mortals / humans",
+        "gloss": "men",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -963,7 +963,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lēta",
-        "gloss": "take / utter / chant",
+        "gloss": "take",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -975,19 +975,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāvata",
-        "gloss": "attain / reach",
+        "gloss": "reach",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vaikuṇṭha",
-        "gloss": "the heavenly realm",
+        "gloss": "Viṣṇu’s heaven",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhāma",
-        "gloss": "abode / dwelling",
+        "gloss": "home",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1036,17 +1036,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sura nara saba lēta nāma... ā...",
-    "english": "{0:Gods }{1:and mortals }{2:all }{3,4:chant your name... }{5:ah...}",
+    "english": "{0:gods }{1:and men, }{2:all }{3:who take }{4:your name… }{5:ā…}",
     "words": [
       {
         "roman": "Sura",
-        "gloss": "gods / celestial beings",
+        "gloss": "gods",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nara",
-        "gloss": "mortals / humans",
+        "gloss": "men",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1058,19 +1058,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "lēta",
-        "gloss": "take / utter / chant",
+        "gloss": "take",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāma...",
-        "gloss": "name...",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā...",
-        "gloss": "ah (melodic improvisation syllable)",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1137,53 +1137,53 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tulasīdāsa karata māna Tulasīdāsa karata māna caraṇa mēṁ tihārē",
-    "english": "{0:Tulsidas }{1,2:pays homage, }{3:Tulsidas }{4,5:pays homage }{7:at }{8:your }{6:feet.}",
+    "english": "{0:Tulasīdāsa }{1:gives }{2:you honor, }{3:Tulasīdāsa }{4:gives }{5:you honor, }{7:here at }{8:your }{6:feet.}",
     "words": [
       {
         "roman": "Tulasīdāsa",
-        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
+        "gloss": "servant of the holy basil; poet’s signature; Tulasīdāsa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karata",
-        "gloss": "makes / offers",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māna",
-        "gloss": "reverence / honoring",
+        "gloss": "honor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Tulasīdāsa",
-        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
+        "gloss": "servant of the holy basil; poet’s signature; Tulasīdāsa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karata",
-        "gloss": "makes / offers",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māna",
-        "gloss": "reverence / honoring",
+        "gloss": "honor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇa",
-        "gloss": "feet / holy feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mēṁ",
-        "gloss": "at / in",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1232,35 +1232,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Gaṇēśa jaya Gaṇēśa... ā...",
-    "english": "{0,1:Victory to Ganesha, }{2,3:victory to Ganesha... }{4:ah...}",
+    "english": "{0:Hail }{1:Gaṇeśa, }{2:hail }{3:Gaṇeśa… }{4:ā…}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory / praise",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Gaṇēśa",
-        "gloss": "lord of the gaṇas (attendant hosts); elephant-headed remover of obstacles",
+        "gloss": "Lord of Śiva’s hosts; remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / praise",
+        "gloss": "hail, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Gaṇēśa...",
-        "gloss": "lord of the gaṇas (attendant hosts); elephant-headed remover of obstacles",
+        "gloss": "Lord of Śiva’s hosts; remover of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā...",
-        "gloss": "ah (melodic improvisation syllable)",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }

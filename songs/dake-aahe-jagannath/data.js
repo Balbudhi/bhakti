@@ -52,17 +52,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā... ā...",
-    "english": "{0:Ah... }{1:ah...}",
+    "english": "{0:Ā… }{1:ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "ah (melodic vocal syllable)",
+        "gloss": "a sung syllable",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā...",
-        "gloss": "ah (melodic vocal syllable)",
+        "gloss": "a sung syllable",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -111,41 +111,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dāke āhe Jagannātha bāre kṛpā kara",
-    "english": "{0:This soul calls out, }{1:O }{2:Jagannath, }{5:bestow }{4:grace }{3:at least once,}",
+    "english": "{0:I call to you, }{1:O }{2:Jagannātha; }{3:just once }{4,5:have mercy;}",
     "words": [
       {
         "roman": "Dāke",
-        "gloss": "[this soul] calls out; cries",
+        "gloss": "I call",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āhe",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Jagannātha",
-        "gloss": "Lord of the Universe; Jagannātha",
+        "gloss": "lord of the universe; the deity of Purī; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāre",
-        "gloss": "once; at least once",
+        "gloss": "once",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpā",
-        "gloss": "mercy; grace",
+        "gloss": "mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "bestow; do",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -194,41 +194,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Apūrṇa jībane mora bhakti pūrṇa kara",
-    "english": "{1:In }{2:my }{0:incomplete }{1:life, }{5:bring }{3:devotion }{4:to fullness.}",
+    "english": "{1:in this }{0:unfinished }{1:life }{2:of mine }{5:make }{3:devotion }{4:whole.}",
     "words": [
       {
         "roman": "Apūrṇa",
-        "gloss": "incomplete; unfulfilled",
+        "gloss": "unfinished, incomplete",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jībane",
-        "gloss": "in [this] life",
+        "gloss": "in life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mora",
-        "gloss": "my; of mine",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion; loving surrender",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūrṇa",
-        "gloss": "full; complete",
+        "gloss": "full, complete",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "make; fulfill",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -259,23 +259,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dāke āhe Jagannātha",
-    "english": "{0:This soul calls out, }{1:O }{2:Jagannath.}",
+    "english": "{0:I call to you, }{1:O }{2:Jagannātha.}",
     "words": [
       {
         "roman": "Dāke",
-        "gloss": "[this soul] calls out; cries",
+        "gloss": "I call",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āhe",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Jagannātha",
-        "gloss": "Lord of the Universe; Jagannātha",
+        "gloss": "lord of the universe; the deity of Purī; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -324,41 +324,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mũ je chāra aṇuṭie biśwa prāṅgaṇara",
-    "english": "{0:I am }{1:but }{2:a lowly }{3:particle }{5:in the courtyard }{4:of the universe,}",
+    "english": "{0:I am }{1:only }{2:a lowly }{3:speck }{5:in the courtyard }{4:of the universe;}",
     "words": [
       {
         "roman": "Mũ",
-        "gloss": "I [am]",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "je",
-        "gloss": "indeed; truly (emphatic particle)",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chāra",
-        "gloss": "insignificant; wretched; lowly",
+        "gloss": "lowly, worthless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aṇuṭie",
-        "gloss": "a single tiny particle; a minuscule atom",
+        "gloss": "one tiny particle",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "biśwa",
-        "gloss": "universe; cosmos",
+        "gloss": "universe",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prāṅgaṇara",
-        "gloss": "of the vast courtyard",
+        "gloss": "of the courtyard",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -401,17 +401,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kemiti kaḷibi tuma śūnya swarūpara",
-    "english": "{0:how }{1:shall I fathom }{2:your }{4:true form—}{3:the Void?}",
+    "english": "{0:how }{1:shall I grasp }{2:your }{4:true form, }{3:the Void?}",
     "words": [
       {
         "roman": "Kemiti",
-        "gloss": "how; by what means",
+        "gloss": "how",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaḷibi",
-        "gloss": "shall I fathom; can I comprehend",
+        "gloss": "shall I comprehend",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -423,13 +423,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śūnya",
-        "gloss": "the Void; śūnya, the form-transcending divine reality addressed here",
+        "gloss": "the Void, the divine beyond all form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "swarūpara",
-        "gloss": "of your true form; your very nature",
+        "gloss": "of the true form",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -472,7 +472,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mahābāhu he ananta he tritāpahara",
-    "english": "{1:O }{0:Mighty-armed One, }{3:O }{2:Infinite One, }{4:Dispeller of the threefold afflictions,}",
+    "english": "{1,0:O mighty-armed one, }{3:O }{2:infinite one, }{4:you who take away the three kinds of pain,}",
     "words": [
       {
         "roman": "Mahābāhu",
@@ -482,25 +482,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "he",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ananta",
-        "gloss": "Boundless One; Infinite One",
+        "gloss": "infinite one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "he",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tritāpahara",
-        "gloss": "dispeller of the threefold afflictions",
+        "gloss": "remover of the three kinds of pain",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -555,11 +555,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jñāna karma bhakti dei mate je uddhāra",
-    "english": "{3:by giving }{0:knowledge, }{1:action, }{2:and devotion, }{5:truly }{6:deliver }{4:me.}",
+    "english": "{3:give }{4:me }{0:knowledge, }{1:right action }{2:and devotion, }{5:and }{6:set me free.}",
     "words": [
       {
         "roman": "Jñāna",
-        "gloss": "knowledge; spiritual insight",
+        "gloss": "knowledge",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -571,31 +571,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion; loving surrender",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dei",
-        "gloss": "having given; by giving",
+        "gloss": "giving",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mate",
-        "gloss": "me; to me",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "je",
-        "gloss": "indeed; truly (emphatic particle)",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uddhāra",
-        "gloss": "deliver; liberate / deliverance",
+        "gloss": "rescue",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -644,11 +644,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Biśwa tuma aṁśa mātra tume pūrṇabrahma",
-    "english": "{0:The universe }{3:is only }{2:a part }{1:of you; }{4:you are }{5:supreme reality in all its fullness,}",
+    "english": "{0:The universe }{3:is only }{2:a part }{1:of you; }{4:you are }{5:the whole of Brahman;}",
     "words": [
       {
         "roman": "Biśwa",
-        "gloss": "the universe; the cosmos",
+        "gloss": "the universe",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -660,25 +660,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "aṁśa",
-        "gloss": "part; fraction; portion",
+        "gloss": "part",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mātra",
-        "gloss": "only; merely",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tume",
-        "gloss": "you [are]",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūrṇabrahma",
-        "gloss": "the fullness of supreme reality",
+        "gloss": "the full, absolute reality; Brahman",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -727,41 +727,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "He śūnya puruṣa tume śūnyātīta brahma",
-    "english": "{0:O }{2:Person }{1:of the Void, }{3:you are }{5:the supreme reality }{4:transcending the void,}",
+    "english": "{0:O }{2:Person }{1:of the Void, }{3:you are }{5:Brahman }{4:beyond the void;}",
     "words": [
       {
         "roman": "He",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śūnya",
-        "gloss": "formless; void-dwelling",
+        "gloss": "the void",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "puruṣa",
-        "gloss": "Supreme Being; Cosmic Person",
+        "gloss": "person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tume",
-        "gloss": "you [are]",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śūnyātīta",
-        "gloss": "transcending the void; beyond emptiness",
+        "gloss": "beyond the void",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "brahma",
-        "gloss": "supreme reality",
+        "gloss": "the absolute reality; Brahman",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -816,47 +816,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mũ pāpī patita nāhĩ śakti je mohara",
-    "english": "{0:I am }{1:sinful }{2:and fallen; }{5:there is indeed }{3:no }{4:strength }{6:in me}",
+    "english": "{0:I am }{1:a sinner, }{2:fallen; }{5:truly }{3:there is no }{4:strength }{6:in me}",
     "words": [
       {
         "roman": "Mũ",
-        "gloss": "I [am]",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāpī",
-        "gloss": "sinful; a sinner",
+        "gloss": "sinner",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "patita",
-        "gloss": "fallen; degraded",
+        "gloss": "fallen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāhĩ",
-        "gloss": "there is no; is not",
+        "gloss": "is not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śakti",
-        "gloss": "power; strength; capacity",
+        "gloss": "strength",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "je",
-        "gloss": "indeed; truly (emphatic particle)",
+        "gloss": "truly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mohara",
-        "gloss": "my; of mine",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -905,23 +905,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāri hebā pāĩ ei māyāra saṁsāra",
-    "english": "{0,1,2:to cross over }{3:this }{5:worldly existence }{4:bound up with appearances.}",
+    "english": "{0,1,2:to cross }{3:this }{5:world }{4:of illusion.}",
     "words": [
       {
         "roman": "Pāri",
-        "gloss": "crossing across; reaching the far shore",
+        "gloss": "across",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hebā",
-        "gloss": "to be; to become",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāĩ",
-        "gloss": "in order to; for",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -933,13 +933,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "māyāra",
-        "gloss": "of worldly appearance; qualifying worldly existence",
+        "gloss": "of illusion",
         "concept_key": "maya",
         "preserve_in_english": false
       },
       {
         "roman": "saṁsāra",
-        "gloss": "worldly existence",
+        "gloss": "worldly life",
         "concept_key": "samsara",
         "preserve_in_english": false
       }
@@ -1000,17 +1000,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kibā rūpa tumara je mūḍha mũ na jāṇe",
-    "english": "{0:What }{2:your }{1:form is, }{3:indeed, }{5:I, }{4:foolish as I am, }{6:do not }{7:know;}",
+    "english": "{0:What }{2:your }{1:form is, }{3:truly, }{5:I, }{4:foolish as I am, }{6:do not }{7:know;}",
     "words": [
       {
         "roman": "Kibā",
-        "gloss": "what; what manner of",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūpa",
-        "gloss": "form; visual appearance",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1022,13 +1022,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "je",
-        "gloss": "that; indeed (connective particle)",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mūḍha",
-        "gloss": "foolish; ignorant",
+        "gloss": "foolish",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1046,7 +1046,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāṇe",
-        "gloss": "know; comprehend",
+        "gloss": "know",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1095,29 +1095,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tume je karuṇā etiki mũ jāṇe",
-    "english": "{1:that }{0:you are }{2:compassion, }{3:this much }{4:I }{5:know.}",
+    "english": "{1:that }{0:you are }{2:compassion, }{3:this much }{4:I }{5:know,}",
     "words": [
       {
         "roman": "Tume",
-        "gloss": "you [are]",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "je",
-        "gloss": "that; indeed (connective particle)",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karuṇā",
-        "gloss": "compassion; mercy itself",
+        "gloss": "compassion itself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "etiki",
-        "gloss": "this much; only this",
+        "gloss": "this much",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1178,41 +1178,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tume je karuṇā etiki hĩ jāṇe",
-    "english": "{1:that }{0:you are }{2:compassion, }{3:this }{4:alone }{5:I know.}",
+    "english": "{1:that }{0:you are }{2:compassion, }{4:only }{3:this much }{5:I know.}",
     "words": [
       {
         "roman": "Tume",
-        "gloss": "you [are]",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "je",
-        "gloss": "that; indeed (connective particle)",
+        "gloss": "that",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karuṇā",
-        "gloss": "compassion; mercy itself",
+        "gloss": "compassion itself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "etiki",
-        "gloss": "this much; only this",
+        "gloss": "this much",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hĩ",
-        "gloss": "alone; indeed; only (restrictive emphatic particle)",
+        "gloss": "only",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāṇe",
-        "gloss": "[I] know",
+        "gloss": "I know",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1255,35 +1255,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Anāthara nātha āhe jagatara nātha",
-    "english": "{1:Lord }{0:of the shelterless, }{2:O }{4:Lord }{3:of the universe,}",
+    "english": "{1:Lord }{0:of those with no lord, }{2:O }{4:Lord }{3:of the world,}",
     "words": [
       {
         "roman": "Anāthara",
-        "gloss": "of the helpless; of the shelterless",
+        "gloss": "of those with no lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nātha",
-        "gloss": "Lord; protector; master",
+        "gloss": "lord, protector",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āhe",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagatara",
-        "gloss": "of the universe; of the whole world",
+        "gloss": "of the world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nātha",
-        "gloss": "Lord; master; sovereign",
+        "gloss": "lord",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1326,29 +1326,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhakti dia dhyāyibāku swarūpa tumara",
-    "english": "{1:grant }{0:devotion }{2:to meditate upon }{4:your }{3:essential form.}",
+    "english": "{1:give me }{0:the devotion }{2:to meditate on }{4:your }{3:true form.}",
     "words": [
       {
         "roman": "Bhakti",
-        "gloss": "devotion; loving surrender",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dia",
-        "gloss": "give; grant; bestow",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhyāyibāku",
-        "gloss": "to meditate upon; for contemplating",
+        "gloss": "to meditate on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "swarūpa",
-        "gloss": "true nature; essential form",
+        "gloss": "true form",
         "concept_key": "",
         "preserve_in_english": false
       },

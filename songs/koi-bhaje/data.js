@@ -83,17 +83,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Koī bhaje kṛṣṇā, koī bhaje rāmā",
-    "english": "{0:One }{1:worships }{2:Krishna, }{3:one }{4:worships }{5:Rama}",
+    "english": "{0:Some }{1:worship }{2:Kṛṣṇa, }{3:some }{4:worship }{5:Rāma;}",
     "words": [
       {
         "roman": "Koī",
-        "gloss": "someone / some",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaje",
-        "gloss": "worships / chants the name of",
+        "gloss": "worships",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -105,13 +105,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "koī",
-        "gloss": "someone / some",
+        "gloss": "someone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaje",
-        "gloss": "worships / chants the name of",
+        "gloss": "worships",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -166,7 +166,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiṁ to bhajūm̐ subaho śām re",
-    "english": "{1:As for me, }{0:I }{2:worship }{3:morning and }{4:evening, }{5:O!}",
+    "english": "{1:as for me, }{0:I }{2:worship }{3:morning }{4:and evening, }{5:oh:}",
     "words": [
       {
         "roman": "Maiṁ",
@@ -176,13 +176,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed / as for me",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhajūm̐",
-        "gloss": "worship / chant",
+        "gloss": "worship",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -200,7 +200,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "O (vocative particle)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -237,7 +237,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hare kṛṣṇā hare rāmā,",
-    "english": "{0:Hare }{1:Krishna }{2:Hare }{3:Rama, }",
+    "english": "{0:Hare }{1:Kṛṣṇa, }{2:Hare }{3:Rāma.}",
     "words": [
       {
         "roman": "Hare",
@@ -326,7 +326,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rām kṛṣṇa haiṁ iṣṭa devatā, param pūjya haiṁ hamār",
-    "english": "{0:Rama }{1:and Krishna }{2:are }{3:the chosen }{4:deities, }{5:supremely }{6:venerable }{7:are they }{8:to us}",
+    "english": "{0:Rāma }{1:and Kṛṣṇa }{2:are }{8:our }{3:chosen }{4:deities, }{7:they are }{5:most }{6:worthy of worship;}",
     "words": [
       {
         "roman": "Rām",
@@ -348,25 +348,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "iṣṭa",
-        "gloss": "chosen / cherished",
+        "gloss": "chosen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "devatā,",
-        "gloss": "deity / deities,",
+        "gloss": "deity",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "param",
-        "gloss": "supremely / highest",
+        "gloss": "supremely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūjya",
-        "gloss": "venerable / worshipful",
+        "gloss": "venerable",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -378,7 +378,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hamār",
-        "gloss": "our / mine",
+        "gloss": "our",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -439,7 +439,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rām kṛṣṇa jo jape nirantar, ho jāe uddhār",
-    "english": "{2:Whoever }{3:chants }{0:Rāma }{1:and Kṛṣṇa }{4:unceasingly }{5,6,7:finds deliverance}",
+    "english": "{2:whoever }{3:chants }{0:Rāma }{1:and Kṛṣṇa }{4:without ceasing }{5,6,7:is set free.}",
     "words": [
       {
         "roman": "Rām",
@@ -455,37 +455,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "jo",
-        "gloss": "whoever / who",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jape",
-        "gloss": "chants / meditates upon",
+        "gloss": "chants",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirantar,",
-        "gloss": "unceasingly / continuously,",
+        "gloss": "unceasingly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "becomes / takes place",
+        "gloss": "becomes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāe",
-        "gloss": "goes / occurs (auxiliary)",
+        "gloss": "becomes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uddhār",
-        "gloss": "deliverance / liberation",
+        "gloss": "deliverance; being lifted free",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -528,7 +528,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vo haiṁ viṣṇu ke avatār,",
-    "english": "{0:They }{1:are }{4:incarnations }{3:of }{2:Vishnu, }",
+    "english": "{0:They }{1:are }{2,3:Viṣṇu’s }{4:avatars:}",
     "words": [
       {
         "roman": "Vo",
@@ -556,7 +556,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "avatār,",
-        "gloss": "incarnations / descents,",
+        "gloss": "descents; avatars",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -617,7 +617,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rām dhanurdhar kṛṣṇa bhī giridhar, bhaktoṁ ke rakhavāle",
-    "english": "{0:Rama }{1:the bow-wielder, }{2:Krishna }{3:too }{4:the mountain-lifter, }{7:protectors }{5,6:of the devotees}",
+    "english": "{0:Rāma }{1:the bearer of the bow, }{2:Kṛṣṇa }{3:too, }{4:the lifter of the mountain, }{7:protectors }{5,6:of their devotees.}",
     "words": [
       {
         "roman": "Rām",
@@ -639,13 +639,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhī",
-        "gloss": "also / as well",
+        "gloss": "also",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giridhar,",
-        "gloss": "the lifter of the mountain,",
+        "gloss": "mountain-lifter; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -663,7 +663,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rakhavāle",
-        "gloss": "protectors / guardians",
+        "gloss": "protectors",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -724,7 +724,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Māt pitā bandhu sabake vo, jag ke pālanahār",
-    "english": "{4:They are }{0:mother, }{1:father, }{2:and kin }{3:to everyone, }{7:sustainers }{5,6:of the world}",
+    "english": "{4:They are }{0:mother, }{1:father }{2:and brother }{3:to us all, }{7:and care }{5,6:for the world.}",
     "words": [
       {
         "roman": "Māt",
@@ -740,19 +740,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bandhu",
-        "gloss": "kinsman / friend",
+        "gloss": "brother; kinsman",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabake",
-        "gloss": "of all / of everyone",
+        "gloss": "of all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vo,",
-        "gloss": "they,",
+        "gloss": "they",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -770,7 +770,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pālanahār",
-        "gloss": "sustainers / nurturers",
+        "gloss": "one who cares for and sustains",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -831,7 +831,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kām krodh mad matsar tyāgo, jhūṭhā sab saṁsār",
-    "english": "{4:Renounce }{0:lust, }{1:anger, }{2:pride, }{3:and envy; }{6:the whole }{7:world }{5:is false.}",
+    "english": "{4:Give up }{0:lust }{1:and anger, }{2:pride }{3:and envy: }{6:all }{7:this world }{5:is false.}",
     "words": [
       {
         "roman": "Kām",
@@ -841,37 +841,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "krodh",
-        "gloss": "anger / wrath",
+        "gloss": "anger",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mad",
-        "gloss": "arrogance / pride",
+        "gloss": "arrogance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "matsar",
-        "gloss": "envy / malice",
+        "gloss": "envy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tyāgo,",
-        "gloss": "renounce / abandon,",
+        "gloss": "renounce",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jhūṭhā",
-        "gloss": "false / transient",
+        "gloss": "false",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sab",
-        "gloss": "all / entire",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -950,7 +950,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rām kṛṣṇa ke śaraṇ meṁ āvo, kar lo beṛā pār",
-    "english": "{5:Come }{4:into }{3:the refuge }{0,2:of Rama }{1:and Krishna, }{6,7:ferry }{8:your boat }{9:across}",
+    "english": "{5:Come }{4:into }{3:the shelter }{2:of }{0:Rāma }{1:and Kṛṣṇa, }{6,7:and bring }{8:your boat }{9:to the far shore.}",
     "words": [
       {
         "roman": "Rām",
@@ -972,43 +972,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇ",
-        "gloss": "refuge / shelter",
+        "gloss": "refuge",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in / into",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvo,",
-        "gloss": "come,",
+        "gloss": "come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kar",
-        "gloss": "do / make",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lo",
-        "gloss": "take / achieve (reflexive auxiliary)",
+        "gloss": "do so",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "beṛā",
-        "gloss": "boat / raft",
+        "gloss": "boat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pār",
-        "gloss": "across / ashore",
+        "gloss": "across",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1075,11 +1075,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhajo rām aur kṛṣṇa kanhaiyā, smaraṇ karo din rāt",
-    "english": "{0:Worship }{1:Rama }{2:and }{3:Krishna }{4:Kanhaiya, }{6:practice }{5:remembrance }{7:day }{8:and night}",
+    "english": "{0:Worship }{1:Rāma }{2:and }{3:Kṛṣṇa }{4:Kanhaiyā, }{5,6:remember them }{7:day }{8:and night;}",
     "words": [
       {
         "roman": "Bhajo",
-        "gloss": "worship / chant the name of",
+        "gloss": "worship",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1103,19 +1103,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kanhaiyā,",
-        "gloss": "dark-hued one; Dear Beloved; Kṛṣṇa",
+        "gloss": "dear young Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "smaraṇ",
-        "gloss": "remembrance / recollection",
+        "gloss": "remembrance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karo",
-        "gloss": "do / practice",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1194,17 +1194,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dhyān dharo tum anant kā aur, jīvan ho sākār",
-    "english": "{1:Fix }{2:your }{0:meditation }{4:upon }{3:the Infinite, }{5:and }{6:life }{7:will become }{8:fulfilled}",
+    "english": "{1:fix }{2:your }{0:thoughts }{4:on }{3:the Infinite, }{5:and }{6:your life }{7:will }{8:bear its fruit.}",
     "words": [
       {
         "roman": "Dhyān",
-        "gloss": "meditative focus / attention",
+        "gloss": "meditative focus",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharo",
-        "gloss": "hold / fix",
+        "gloss": "hold",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1216,7 +1216,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "anant",
-        "gloss": "the Infinite One",
+        "gloss": "the Infinite; also the poet’s name, Anant",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1228,7 +1228,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aur,",
-        "gloss": "and,",
+        "gloss": "and",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1240,13 +1240,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ho",
-        "gloss": "becomes / will be",
+        "gloss": "becomes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sākār",
-        "gloss": "fruitful / embodied with purpose",
+        "gloss": "takes form; fulfilled",
         "concept_key": "",
         "preserve_in_english": false
       }

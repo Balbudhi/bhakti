@@ -70,17 +70,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śiva kā nāma japo saṁsārī",
-    "english": "{3:Chant }{2:the name }{0,1:of Shiva, }{4:O worldly dweller!}",
+    "english": "{3:Repeat }{2:the name }{1:of }{0:Śiva, }{4:you who live in this world!}",
     "words": [
       {
         "roman": "śiva",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kā",
-        "gloss": "of [masculine genitive postposition]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -92,13 +92,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "japo",
-        "gloss": "chant / repeat [imperative]",
+        "gloss": "repeat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṁsārī",
-        "gloss": "O worldly person / mortal dweller",
+        "gloss": "one caught in this world",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -135,29 +135,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "patita pāvanī pāpa nāśinī",
-    "english": "{1:Purifier }{0:of the fallen, }{3:destroyer }{2:of sins,}",
+    "english": "{1:She who makes pure }{0:the fallen, }{3:who puts an end }{2:to sin,}",
     "words": [
       {
         "roman": "patita",
-        "gloss": "fallen / degraded",
+        "gloss": "fallen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāvanī",
-        "gloss": "purifier [feminine]",
+        "gloss": "she who makes pure",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāpa",
-        "gloss": "sin / wrongdoing",
+        "gloss": "sin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāśinī",
-        "gloss": "destroyer [feminine]",
+        "gloss": "she who destroys",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -218,17 +218,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jisnē gaṅgā sira pē dhārī, sira pē dhārī",
-    "english": "{0:Who }{4:bore }{1:Ganga }{2,3:upon his head, }{7:bore her }{5,6:upon his head,}",
+    "english": "{1:Gaṅgā, }{0:he it was }{4:who bore her }{3:on }{2:his head, }{6:on }{5:his head }{7:bore her.}",
     "words": [
       {
         "roman": "jisnē",
-        "gloss": "who [ergative relative pronoun]",
+        "gloss": "he who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṅgā",
-        "gloss": "the sacred Ganges river, personified as a goddess",
+        "gloss": "river of heaven caught in Śiva’s hair; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -240,13 +240,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pē",
-        "gloss": "on / upon",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhārī,",
-        "gloss": "held / bore [feminine past tense],",
+        "gloss": "bore, held",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -258,13 +258,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pē",
-        "gloss": "on / upon",
+        "gloss": "on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhārī",
-        "gloss": "held / bore [feminine past tense]",
+        "gloss": "bore, held",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -307,7 +307,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāgara manthana kē pratiphala sē",
-    "english": "{3,4:As a result }{1,2:of churning }{0:the ocean,}",
+    "english": "{4:From }{1:the churning }{2:of }{0:the ocean, }{3:as its fruit,}",
     "words": [
       {
         "roman": "sāgara",
@@ -323,19 +323,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kē",
-        "gloss": "of [masculine oblique genitive postposition]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pratiphala",
-        "gloss": "consequence / outcome / result",
+        "gloss": "result",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sē",
-        "gloss": "from / as a consequence of",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -378,35 +378,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghōra halāhala nikalā jala sē",
-    "english": "{0:Dreadful }{1:halāhala }{2:emerged }{3,4:from the water.}",
+    "english": "{0:dreadful }{1:Halāhala }{2:came up }{4:out of }{3:the water.}",
     "words": [
       {
         "roman": "ghōra",
-        "gloss": "dreadful / terrible / fierce",
+        "gloss": "dreadful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "halāhala",
-        "gloss": "deadly cosmic poison / halāhala",
+        "gloss": "the deadly poison that rose from the ocean",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nikalā",
-        "gloss": "emerged / came forth",
+        "gloss": "emerged",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jala",
-        "gloss": "water / waters",
+        "gloss": "water",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sē",
-        "gloss": "from [ablative postposition]",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -449,7 +449,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaṅkha uṭhākara pī gaē śaṅkara",
-    "english": "{1:Lifting }{0:a conch shell, }{4:Shankara }{2,3:drank it up,}",
+    "english": "{1:Lifting }{0:a conch, }{4:Śaṅkara }{2,3:drank it down,}",
     "words": [
       {
         "roman": "śaṅkha",
@@ -459,25 +459,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "uṭhākara",
-        "gloss": "having lifted / having picked up",
+        "gloss": "having lifted",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pī",
-        "gloss": "drank [root form of pīnā]",
+        "gloss": "drank",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaē",
-        "gloss": "went / completed [auxiliary marking completion]",
+        "gloss": "went",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaṅkara",
-        "gloss": "maker of well-being; Śaṅkara, Śiva",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -514,23 +514,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nīlakaṇṭha bana gaē tripurārī",
-    "english": "{3:Tripurari }{1,2:became }{0:the Blue-throated One.}",
+    "english": "{3:and the Foe of the Three Cities }{1,2:became }{0:the Blue-Throated.}",
     "words": [
       {
         "roman": "nīlakaṇṭha",
-        "gloss": "blue-throated one; Śiva",
+        "gloss": "blue-throated one; drinker of the poison; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bana",
-        "gloss": "became [root form of bananā]",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaē",
-        "gloss": "went / became [auxiliary marking state change]",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -573,17 +573,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāmadēva nē bāṇa calāē",
-    "english": "{0,1:Kamadeva }{3:shot }{2:arrows,}",
+    "english": "{0,1:Kāmadeva }{3:let fly }{2:his arrows}",
     "words": [
       {
         "roman": "kāmadēva",
-        "gloss": "the god of desire",
+        "gloss": "the god of desire; Kāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nē",
-        "gloss": "by [ergative postposition]",
+        "gloss": "marks who acts",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -595,7 +595,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "calāē",
-        "gloss": "shot / released",
+        "gloss": "shot",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -638,35 +638,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaṅkara kē mana kāma samāē",
-    "english": "{3:Desire }{4:entered }{2:the mind }{0,1:of Shankara,}",
+    "english": "{3:and desire }{4:slipped }{1:into }{0:Śaṅkara’s }{2:mind;}",
     "words": [
       {
         "roman": "śaṅkara",
-        "gloss": "maker of well-being; Śaṅkara, Śiva",
+        "gloss": "giver of well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "of [masculine oblique genitive postposition]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind / heart",
+        "gloss": "mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāma",
-        "gloss": "desire; sensual longing",
+        "gloss": "desire",
         "concept_key": "kama",
         "preserve_in_english": false
       },
       {
         "roman": "samāē",
-        "gloss": "entered / permeated / took hold",
+        "gloss": "entered and settled",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -715,7 +715,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nētra tīsarā khōla kē śiva nē",
-    "english": "{2,3:Opening }{1:his third }{0:eye, }{4,5:Shiva}",
+    "english": "{2,3:opening }{1:his third }{0:eye, }{4,5:Śiva}",
     "words": [
       {
         "roman": "nētra",
@@ -731,25 +731,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "khōla",
-        "gloss": "open [verb root]",
+        "gloss": "open",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kē",
-        "gloss": "having [conjunctive participle marker]",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiva",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nē",
-        "gloss": "by [ergative postposition]",
+        "gloss": "marks who acts",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -792,35 +792,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vahīṁ madana kī rākha ujhārī",
-    "english": "{4:scattered }{3:the ashes }{1,2:of Madana }{0:right there.}",
+    "english": "{0:there and then }{4:scattered }{1,2:Madana’s }{3:ashes.}",
     "words": [
       {
         "roman": "vahīṁ",
-        "gloss": "right there / on the very spot",
+        "gloss": "right there",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "madana",
-        "gloss": "love; God of desire; Madana, Kāma",
+        "gloss": "the maddener; god of desire; Kāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of [feminine genitive postposition]",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rākha",
-        "gloss": "ash / ashes",
+        "gloss": "ash",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ujhārī",
-        "gloss": "scattered / reduced to ashes / swept away",
+        "gloss": "strewed, scattered",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -863,7 +863,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaba gaṅgā kō lāē bhagīratha",
-    "english": "{0:When }{4:Bhagiratha }{3:brought down }{1,2:Ganga,}",
+    "english": "{0:When }{4:Bhagīratha }{3:brought }{1,2:Gaṅgā down,}",
     "words": [
       {
         "roman": "jaba",
@@ -873,25 +873,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṅgā",
-        "gloss": "the sacred Ganges river, personified as a goddess",
+        "gloss": "river of heaven caught in Śiva’s hair; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kō",
-        "gloss": "[accusative / differential object postposition]",
+        "gloss": "marks whom he brought",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lāē",
-        "gloss": "brought down / brought",
+        "gloss": "brought down",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagīratha",
-        "gloss": "the sage-king",
+        "gloss": "the king whose austerity brought Gaṅgā to earth",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -934,7 +934,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kauna dikhāē usē bhūmi patha",
-    "english": "{0:who }{1:could show }{2:her }{3:the earthly }{4:path?}",
+    "english": "{0:who }{1:could show }{2:her }{3:the earth’s }{4:road?}",
     "words": [
       {
         "roman": "kauna",
@@ -944,25 +944,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "dikhāē",
-        "gloss": "could show / would show [subjunctive/habitual]",
+        "gloss": "could show",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "usē",
-        "gloss": "to her / to it [dative pronoun]",
+        "gloss": "to her",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūmi",
-        "gloss": "earth / earthly",
+        "gloss": "earth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "patha",
-        "gloss": "course",
+        "gloss": "road",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1011,7 +1011,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaba kōī dhāraṇa kara nā pāyā",
-    "english": "{0:When }{1,4:no one }{5:was able }{2,3:to bear her,}",
+    "english": "{0:When }{1,4:no one }{5:was able }{2,3:to hold her,}",
     "words": [
       {
         "roman": "jaba",
@@ -1021,19 +1021,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kōī",
-        "gloss": "anyone / someone",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhāraṇa",
-        "gloss": "bearing / sustaining / holding",
+        "gloss": "bearing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kara",
-        "gloss": "do [root]",
+        "gloss": "do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1045,7 +1045,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāyā",
-        "gloss": "could / was able to [modal auxiliary]",
+        "gloss": "could",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1088,35 +1088,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaṭājūṭa mēṁ śiva nē dhārī",
-    "english": "{2,3:Shiva }{4:held her }{1:in }{0:his matted hair.}",
+    "english": "{2,3:Śiva }{4:held her }{1:in }{0:his matted hair.}",
     "words": [
       {
         "roman": "jaṭājūṭa",
-        "gloss": "matted dreadlocks / crown of ascetic hair",
+        "gloss": "piled matted hair",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mēṁ",
-        "gloss": "in / within [locative postposition]",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śiva",
-        "gloss": "auspicious one; Śiva",
+        "gloss": "the auspicious one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nē",
-        "gloss": "by [ergative postposition]",
+        "gloss": "marks who acts",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhārī",
-        "gloss": "held / contained / sustained [feminine past tense]",
+        "gloss": "bore, held",
         "concept_key": "",
         "preserve_in_english": false
       }

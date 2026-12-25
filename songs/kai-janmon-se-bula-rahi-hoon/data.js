@@ -106,23 +106,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaikārā śeroṁvālī jī kā, bol sacce darabār kī jay",
-    "english": "{0:Shout of triumph }{3:to the }{2:revered }{1:lion-riding Goddess! }{4:Proclaim: }{8:Victory }{5,7:to the true }{6:court!}",
+    "english": "{0:A cry of victory }{3:for }{2:the revered }{1:rider of the lion! }{4:Call out: }{8:victory }{5,7:to the true }{6:court!}",
     "words": [
       {
         "roman": "Jaikārā",
-        "gloss": "proclamation of victory; shout of triumph",
+        "gloss": "cry of victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śeroṁvālī",
-        "gloss": "of the lion-riding Goddess",
+        "gloss": "she of the lion; the Mother; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jī",
-        "gloss": "revered; honorable (respect marker)",
+        "gloss": "respectful, loving ending",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -134,19 +134,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bol",
-        "gloss": "speak; proclaim (imperative)",
+        "gloss": "say, call out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sacce",
-        "gloss": "true; holy",
+        "gloss": "true",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darabār",
-        "gloss": "divine court; sanctuary",
+        "gloss": "court",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -158,7 +158,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -982,7 +982,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Merī nazar ko nazar nā āo",
-    "english": "{3,4,5:If You do not appear }{2:to }{0:my }{1:sight,}",
+    "english": "{3,4,5:If You do not appear }{2:to }{0:my }{1:eyes,}",
     "words": [
       {
         "roman": "Merī",
@@ -992,7 +992,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nazar",
-        "gloss": "sight; gaze; eyes",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1004,7 +1004,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nazar",
-        "gloss": "visible (in idiom 'nazar ānā')",
+        "gloss": "visible",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1016,7 +1016,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āo",
-        "gloss": "come; appear (2nd person subjunctive / imperative)",
+        "gloss": "come",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1059,7 +1059,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Merī nazar kā kasūr hogā",
-    "english": "{4:it must be }{3:the fault }{2:of }{0:my }{1:sight.}",
+    "english": "{4:it must be }{2,3:the fault of }{0:my }{1:eyes.}",
     "words": [
       {
         "roman": "Merī",
@@ -1069,7 +1069,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nazar",
-        "gloss": "sight; vision; mortal eyes",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1081,13 +1081,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kasūr",
-        "gloss": "fault; flaw; shortcoming",
+        "gloss": "fault",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hogā",
-        "gloss": "must be; will be",
+        "gloss": "must be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1136,11 +1136,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho merī nazar kā kasūr hogā",
-    "english": "{0:Oh, }{5:it must be }{4:the fault }{3:of }{1:my }{2:sight.}",
+    "english": "{0:Oh, }{5:it must be }{3,4:the fault of }{1:my }{2:eyes.}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "oh (melodic vocable)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1152,7 +1152,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nazar",
-        "gloss": "sight; vision; mortal eyes",
+        "gloss": "sight",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1164,13 +1164,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kasūr",
-        "gloss": "fault; flaw; shortcoming",
+        "gloss": "fault",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hogā",
-        "gloss": "must be; will be",
+        "gloss": "must be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1651,17 +1651,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tālī sabhī hāth ūpar karake lagāie, ḍhīlī tālī nahīṁ. Tālī kī āvāz māṁ ke darabār tak pahuñce. Ek bār sabhī bhaktajan apne-apne hāth ūpar uṭhākar sabhī māṁ ke caraṇoṁ meṁ apnī-apnī hāzirī dījie. Yeh māṁ ke darabār kī hāzirī hai. Hāth ūpar karne se māṁ ke darabār kī hāzirī hotī hai, to hāth sabhī ūpar. Māṁ bhagvatī āp bhaktoṁ kī hāzirī svīkār kareṁ, āpkī jholiyāṁ bhareṁ, āpkī murādeṁ pūrī kareṁ, āpkā jīvan k͟huśiyoṁ se bhar de. Bolie sacce...",
-    "english": "{1:Everyone }{0,5:clap }{2:with hands }{4:raised }{3:up, }{8:no }{6:half-hearted }{7:clapping. }{11:May the sound }{10:of }{9:clapping }{16:reach }{12,13:the Mother's }{14,15:court. }{17,18:Once, }{19:all }{20:devotees, }{24:raising }{21:your respective }{22:hands }{23:up, }{25:all }{32:mark }{30:your respective }{31:attendance }{26,27,29:at the Mother's }{28:feet. }{33:This }{39:is }{38:attendance }{34,35,37:at the Mother's }{36:court. }{43:By }{42:raising }{40,41:hands, }{48:attendance }{44,45,47:at the Mother's }{46:court }{50:is }{49:marked, }{51:so }{52:hands }{54:up, }{53:everyone. }{55:May Mother }{56:Bhagwati }{61,62:accept }{60:the attendance }{59:of }{57:you }{58:devotees, }{65:fill }{63:your }{64:laps, }{68,69:fulfill }{66:your }{67:wishes, }{74,75:and fill }{70:your }{71:life }{73:with }{72:joys. }{76:Proclaim: }{77:True...}",
+    "english": "{1:Everyone, }{2:hands }{4:held }{3:high, }{0,5:clap! }{8:No }{6:half-hearted }{7:clapping. }{16:Let }{10,11:the sound of }{9:the clapping }{16:reach }{15:as far as }{12,13:the Mother’s }{14:court. }{17,18:One time, }{19:all }{20:you devotees, }{24:raise }{21:your }{22:hands }{23:high, }{25:and all of you }{32:give }{30:your }{31:attendance }{29:at }{26,27:the Mother’s }{28:feet. }{33:This }{39:is }{37,38:attendance at }{34,35:the Mother’s }{36:court. }{43:By }{42:raising }{40,41:your hands }{48:your attendance }{47:at }{44,45:the Mother’s }{46:court }{49,50:is marked, }{51:so }{52:hands }{54:up, }{53:everyone. }{61,62:May }{55:Mother }{56:Bhagavatī }{61,62:accept }{57,59:your }{60:attendance, }{58:devotees, }{65:fill }{63:your }{64:outstretched laps, }{68,69:grant }{66:your }{67:wishes, }{74,75:and fill }{70:your }{71:life }{73:with }{72:joy. }{76:Call out: }{77:to the true…}",
     "words": [
       {
         "roman": "Tālī",
-        "gloss": "clapping; applause",
+        "gloss": "a clap",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sabhī",
-        "gloss": "all; everyone",
+        "gloss": "everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1673,25 +1673,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ūpar",
-        "gloss": "up; above",
+        "gloss": "up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karake",
-        "gloss": "having raised; putting (conjunctive participle)",
+        "gloss": "having made",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lagāie,",
-        "gloss": "strike; give (polite imperative)",
+        "gloss": "please give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ḍhīlī",
-        "gloss": "slack; limp; half-hearted",
+        "gloss": "slack, half-hearted",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1703,7 +1703,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nahīṁ.",
-        "gloss": "not; no",
+        "gloss": "no",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1721,7 +1721,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āvāz",
-        "gloss": "sound; resonance",
+        "gloss": "sound",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1739,19 +1739,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "darabār",
-        "gloss": "court; sanctuary",
+        "gloss": "court",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tak",
-        "gloss": "up to; as far as",
+        "gloss": "as far as",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pahuñce.",
-        "gloss": "should reach; may reach (subjunctive)",
+        "gloss": "may it reach",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1763,7 +1763,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bār",
-        "gloss": "time; once",
+        "gloss": "time",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1775,13 +1775,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaktajan",
-        "gloss": "devotees; devotee assembly",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apne-apne",
-        "gloss": "their respective; each one's own",
+        "gloss": "each your own",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1793,13 +1793,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ūpar",
-        "gloss": "up; above",
+        "gloss": "up",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṭhākar",
-        "gloss": "lifting up; raising (conjunctive participle)",
+        "gloss": "raising",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1823,97 +1823,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "caraṇoṁ",
-        "gloss": "feet; lotus feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "at; in",
+        "gloss": "at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apnī-apnī",
-        "gloss": "one's respective; each one's own",
+        "gloss": "each your own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāzirī",
-        "gloss": "attendance; presence; devotional roll-call",
+        "gloss": "attendance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dījie.",
-        "gloss": "give; register (polite imperative)",
+        "gloss": "please give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Yeh",
         "gloss": "this",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "māṁ",
-        "gloss": "Mother",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ke",
-        "gloss": "of",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "darabār",
-        "gloss": "court; sanctuary",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "kī",
-        "gloss": "of",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "hāzirī",
-        "gloss": "attendance; presence",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "hai.",
-        "gloss": "is",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "Hāth",
-        "gloss": "hands",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "ūpar",
-        "gloss": "up",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "karne",
-        "gloss": "raising; lifting (inflected infinitive)",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "se",
-        "gloss": "by; through",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1943,13 +1883,73 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāzirī",
-        "gloss": "attendance; presence",
+        "gloss": "attendance",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hai.",
+        "gloss": "is",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "Hāth",
+        "gloss": "hands",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ūpar",
+        "gloss": "up",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "karne",
+        "gloss": "raising",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "se",
+        "gloss": "by",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "māṁ",
+        "gloss": "Mother",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ke",
+        "gloss": "of",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "darabār",
+        "gloss": "court",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kī",
+        "gloss": "of",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hāzirī",
+        "gloss": "attendance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hotī",
-        "gloss": "occurs; is marked (fem. habitual participle)",
+        "gloss": "happens",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1961,7 +1961,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "so; therefore",
+        "gloss": "so",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1973,7 +1973,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sabhī",
-        "gloss": "all [of you]",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1991,13 +1991,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagvatī",
-        "gloss": "blessed one; Divine Mother",
+        "gloss": "blessed one; the Mother; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āp",
-        "gloss": "you (honorific)",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2015,19 +2015,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāzirī",
-        "gloss": "attendance; presence",
+        "gloss": "attendance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svīkār",
-        "gloss": "acceptance; accepted",
+        "gloss": "acceptance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kareṁ,",
-        "gloss": "may [She] accept (optative/subjunctive 3sg honorific)",
+        "gloss": "may she do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2039,13 +2039,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jholiyāṁ",
-        "gloss": "outstretched laps; alms-cloths",
+        "gloss": "laps of cloth held out for a gift",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhareṁ,",
-        "gloss": "may [She] fill (optative/subjunctive)",
+        "gloss": "may she fill",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2057,19 +2057,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "murādeṁ",
-        "gloss": "cherished wishes; heartfelt prayers",
+        "gloss": "wishes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pūrī",
-        "gloss": "fulfilled; complete",
+        "gloss": "fulfilled",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kareṁ,",
-        "gloss": "may [She] fulfill / make (optative/subjunctive)",
+        "gloss": "may she make",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2087,7 +2087,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "k͟huśiyoṁ",
-        "gloss": "joys; happiness",
+        "gloss": "joys",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2099,25 +2099,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhar",
-        "gloss": "fill (verb stem)",
+        "gloss": "fill",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "de.",
-        "gloss": "may [She] grant (compound auxiliary in optative)",
+        "gloss": "may she give",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bolie",
-        "gloss": "say; chant (polite imperative)",
+        "gloss": "please say",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sacce...",
-        "gloss": "true... (cueing the congregational response)",
+        "gloss": "true; the crowd answers with the rest",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2160,17 +2160,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumhīṁ to merī māt-pitā ho",
-    "english": "{0:You alone }{1:indeed }{4:are }{2:my }{3:mother and father,}",
+    "english": "{0,1:You alone }{4:are }{2:my }{3:mother and father,}",
     "words": [
       {
         "roman": "Tumhīṁ",
-        "gloss": "You alone (emphatic)",
+        "gloss": "You alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed (emphatic particle)",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2182,7 +2182,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māt-pitā",
-        "gloss": "mother and father; parents",
+        "gloss": "mother and father",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2231,17 +2231,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumhīṁ to merī bandhu-sakhā ho",
-    "english": "{0:You alone }{1:indeed }{4:are }{2:my }{3:kinsman and friend,}",
+    "english": "{0,1:You alone }{4:are }{2:my }{3:kin and my friend.}",
     "words": [
       {
         "roman": "Tumhīṁ",
-        "gloss": "You alone (emphatic)",
+        "gloss": "You alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed (emphatic particle)",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2253,7 +2253,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bandhu-sakhā",
-        "gloss": "kinsman and companion; relative and friend",
+        "gloss": "kinsman and friend",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2332,7 +2332,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Yeh itne riśte tum saṅg joṛe, riśtā nibhānā zarūr hogā",
-    "english": "{5:I have tied }{0:these }{1:many }{2:bonds }{4:with }{3:You; }{6:the bond }{9:must }{8:surely }{7:be honored.}",
+    "english": "{0:All these }{1:many }{2:bonds }{5:I have tied }{4:with }{3:You: }{6:the bond }{8:surely }{9:has to be }{7:honoured.}",
     "words": [
       {
         "roman": "Yeh",
@@ -2348,49 +2348,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "riśte",
-        "gloss": "bonds; relationships",
+        "gloss": "bonds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tum",
-        "gloss": "you",
+        "gloss": "You",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṅg",
-        "gloss": "with; joined to",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "joṛe,",
-        "gloss": "bound; forged; tied (perfective)",
+        "gloss": "joined, tied",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "riśtā",
-        "gloss": "bond; relationship",
+        "gloss": "bond",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nibhānā",
-        "gloss": "to fulfill; to honor; to uphold",
+        "gloss": "to keep faith with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "zarūr",
-        "gloss": "certainly; surely",
+        "gloss": "surely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hogā",
-        "gloss": "must be [done]; will be required",
+        "gloss": "must be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2457,7 +2457,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Itne riśte tum saṅg joṛe, riśtā nibhānā zarūr hogā",
-    "english": "{0:So many }{1:bonds }{4:I have tied }{3:with }{2:You; }{5:the bond }{8:must }{7:surely }{6:be honored.}",
+    "english": "{0:So many }{1:bonds }{4:I have tied }{3:with }{2:You: }{5:the bond }{7:surely }{8:has to be }{6:honoured.}",
     "words": [
       {
         "roman": "Itne",
@@ -2467,49 +2467,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "riśte",
-        "gloss": "bonds; relationships",
+        "gloss": "bonds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tum",
-        "gloss": "you",
+        "gloss": "You",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṅg",
-        "gloss": "with; joined to",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "joṛe,",
-        "gloss": "bound; forged; tied (perfective)",
+        "gloss": "joined, tied",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "riśtā",
-        "gloss": "bond; relationship",
+        "gloss": "bond",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nibhānā",
-        "gloss": "to fulfill; to honor; to uphold",
+        "gloss": "to keep faith with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "zarūr",
-        "gloss": "certainly; surely",
+        "gloss": "surely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hogā",
-        "gloss": "must be [done]; will be required",
+        "gloss": "must be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2552,11 +2552,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumhīṁ ho merī māṁ śeroṁvālī",
-    "english": "{0:You alone }{1:are }{2:my }{4:lion-riding }{3:Mother,}",
+    "english": "{0:You alone }{1:are }{2:my }{3:Mother }{4:who rides the lion,}",
     "words": [
       {
         "roman": "Tumhīṁ",
-        "gloss": "You alone (emphatic)",
+        "gloss": "You alone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2580,7 +2580,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śeroṁvālī",
-        "gloss": "lion-rider; Goddess",
+        "gloss": "she of the lion; the Mother; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2623,17 +2623,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumhīṁ to merī māṁ śeroṁvālī",
-    "english": "{0:You alone }{1:indeed }are {2:my }{4:lion-riding }{3:Mother,}",
+    "english": "{0,1:You alone are }{2:my }{3:Mother }{4:who rides the lion,}",
     "words": [
       {
         "roman": "Tumhīṁ",
-        "gloss": "You alone (emphatic)",
+        "gloss": "You alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed (emphatic particle)",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2651,7 +2651,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śeroṁvālī",
-        "gloss": "lion-rider; Goddess",
+        "gloss": "she of the lion; the Mother; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2700,17 +2700,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumhīṁ to ho māṁ mehroṁ vālī",
-    "english": "{0:You alone }{1:indeed }{2:are }{3:the Mother }{4,5:full of grace,}",
+    "english": "{0,1:You alone }{2:are }{3:the Mother }{4,5:of all mercies.}",
     "words": [
       {
         "roman": "Tumhīṁ",
-        "gloss": "You alone (emphatic)",
+        "gloss": "You alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed (emphatic particle)",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2728,13 +2728,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mehroṁ",
-        "gloss": "graces; mercies; compassions",
+        "gloss": "mercies",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vālī",
-        "gloss": "she who possesses; bestower of",
+        "gloss": "she who has",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2819,17 +2819,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śaraṇ meṁ terī ā hī gaī hūṁ, caraṇoṁ kā nātā zarūr hogā",
-    "english": "{4:I have indeed }{3,5,6:come }{1:into }{2:Your }{0:refuge; }{10,11:there must surely }{8,9:be a bond }{7:with Your feet.}",
+    "english": "{3,4,5,6:I have come at last }{1:into }{2:Your }{0:shelter; }{10,11:there must surely be }{8,9:a bond with }{7:Your feet.}",
     "words": [
       {
         "roman": "Śaraṇ",
-        "gloss": "refuge; sanctuary; protection",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in; into",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2841,19 +2841,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ā",
-        "gloss": "come (verb stem)",
+        "gloss": "come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "indeed; truly (emphatic clitic)",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaī",
-        "gloss": "gone (completive auxiliary)",
+        "gloss": "went, did for good",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2865,7 +2865,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "caraṇoṁ",
-        "gloss": "feet; lotus feet",
+        "gloss": "feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2877,19 +2877,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "nātā",
-        "gloss": "bond; kinship; connection",
+        "gloss": "bond",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "zarūr",
-        "gloss": "certainly; surely",
+        "gloss": "surely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hogā",
-        "gloss": "must be; will be",
+        "gloss": "must be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2974,17 +2974,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śaraṇ meṁ terī ā hī gaī hūṁ, godī kā nātā zarūr hogā",
-    "english": "{4:I have indeed }{3,5,6:come }{1:into }{2:Your }{0:refuge; }{10,11:there must surely }{8,9:be a bond }{7:with Your lap.}",
+    "english": "{3,4,5,6:I have come at last }{1:into }{2:Your }{0:shelter; }{10,11:there must surely be }{8,9:a bond with }{7:Your lap.}",
     "words": [
       {
         "roman": "Śaraṇ",
-        "gloss": "refuge; sanctuary; protection",
+        "gloss": "shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "meṁ",
-        "gloss": "in; into",
+        "gloss": "in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2996,19 +2996,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ā",
-        "gloss": "come (verb stem)",
+        "gloss": "come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hī",
-        "gloss": "indeed; truly (emphatic clitic)",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaī",
-        "gloss": "gone (completive auxiliary)",
+        "gloss": "went, did for good",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3020,7 +3020,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "godī",
-        "gloss": "lap; maternal embrace",
+        "gloss": "lap",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3032,19 +3032,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "nātā",
-        "gloss": "bond; kinship; connection",
+        "gloss": "bond",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "zarūr",
-        "gloss": "certainly; surely",
+        "gloss": "surely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hogā",
-        "gloss": "must be; will be",
+        "gloss": "must be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3093,17 +3093,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumhīṁ to merī yeh ātmā ho",
-    "english": "{0:You alone }{1:indeed }{5:are }{3:this }{4:soul }{2:of mine,}",
+    "english": "{0,1:You alone }{5:are }{3:this }{4:soul }{2:of mine,}",
     "words": [
       {
         "roman": "Tumhīṁ",
-        "gloss": "You alone (emphatic)",
+        "gloss": "You alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed (emphatic particle)",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3121,7 +3121,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmā",
-        "gloss": "soul; inner self",
+        "gloss": "soul",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3170,17 +3170,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumhīṁ to merī paramātmā ho",
-    "english": "{0:You alone }{1:indeed }{4:are }{2:my }{3:Supreme Self,}",
+    "english": "{0,1:You alone }{4:are }{2:my }{3:Supreme Soul.}",
     "words": [
       {
         "roman": "Tumhīṁ",
-        "gloss": "You alone (emphatic)",
+        "gloss": "You alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed (emphatic particle)",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3192,7 +3192,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paramātmā",
-        "gloss": "Supreme Soul; Supreme Self",
+        "gloss": "Supreme Soul, the Self of all",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3277,17 +3277,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho tere binā maiṁ rah nahīṁ pāūṁ, daraś dikhānā zarūr hogā",
-    "english": "{0:Oh, }{2:without }{1:You }{3:I }{5,6:cannot }{4:survive; }{9,10:You must surely }{8:grant }{7:Your divine vision.}",
+    "english": "{0:Oh, }{2:without }{1:You }{3:I }{5,6:cannot }{4:live; }{9,10:surely You must }{7,8:let me see You.}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "oh (melodic vocable)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tere",
-        "gloss": "you; your",
+        "gloss": "You",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3305,7 +3305,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rah",
-        "gloss": "live; survive; remain (verb stem)",
+        "gloss": "live, stay",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3317,31 +3317,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāūṁ,",
-        "gloss": "can; am able to (1sg subjunctive)",
+        "gloss": "am able",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "daraś",
-        "gloss": "divine vision; sight; darshan",
+        "gloss": "sight of the beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dikhānā",
-        "gloss": "to reveal; to show; to grant vision of",
+        "gloss": "to show",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "zarūr",
-        "gloss": "certainly; surely",
+        "gloss": "surely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hogā",
-        "gloss": "must be [done]; will be necessary",
+        "gloss": "must be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3414,11 +3414,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tere binā maiṁ rah nahīṁ pāūṁ, daraś dikhānā zarūr hogā",
-    "english": "{1:Without }{0:You }{2:I }{4,5:cannot }{3:survive; }{8,9:You must surely }{7:grant }{6:Your divine vision.}",
+    "english": "{1:Without }{0:You }{2:I }{4,5:cannot }{3:live; }{8,9:surely You must }{6,7:let me see You.}",
     "words": [
       {
         "roman": "Tere",
-        "gloss": "you; your",
+        "gloss": "You",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3436,7 +3436,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rah",
-        "gloss": "live; survive; remain (verb stem)",
+        "gloss": "live, stay",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3448,31 +3448,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāūṁ,",
-        "gloss": "can; am able to (1sg subjunctive)",
+        "gloss": "am able",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "daraś",
-        "gloss": "divine vision; sight; darshan",
+        "gloss": "sight of the beloved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dikhānā",
-        "gloss": "to reveal; to show; to grant vision of",
+        "gloss": "to show",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "zarūr",
-        "gloss": "certainly; surely",
+        "gloss": "surely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hogā",
-        "gloss": "must be [done]; will be necessary",
+        "gloss": "must be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3515,17 +3515,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumhīṁ to merī bigṛī saṁvāre",
-    "english": "{0:You alone }{1:indeed }{4:put }{2:my }{3:troubled affairs }{4:right,}",
+    "english": "{0,1:You alone }{4:set right }{2,3:what goes wrong for me,}",
     "words": [
       {
         "roman": "Tumhīṁ",
-        "gloss": "You alone (emphatic)",
+        "gloss": "You alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed (emphatic particle)",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3537,13 +3537,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bigṛī",
-        "gloss": "ruined state; spoiled situation; adversity",
+        "gloss": "what has gone wrong",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṁvāre",
-        "gloss": "mends; sets right; restores",
+        "gloss": "set right",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3592,17 +3592,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumhīṁ to māṁ mere kāj saṁvāre",
-    "english": "{0:You alone }{1:indeed, }{2:Mother, }{5:accomplish }{3:my }{4:tasks,}",
+    "english": "{0,1:You alone, }{2:Mother, }{5:bring }{3:my }{4:work }{5:to good.}",
     "words": [
       {
         "roman": "Tumhīṁ",
-        "gloss": "You alone (emphatic)",
+        "gloss": "You alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed (emphatic particle)",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3620,13 +3620,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāj",
-        "gloss": "tasks; affairs; undertakings",
+        "gloss": "work, affairs",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṁvāre",
-        "gloss": "arranges; fulfills; brings to fruition",
+        "gloss": "set right",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3723,11 +3723,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho jab se lagan māṁ lagī hai terī, bhakti meṁ kuch to zarūr hogā",
-    "english": "{0:Oh, }{1,2:ever since }{3:longing }{7:for You }{5,6:has taken hold, }{4:Mother, }{12,13:there must surely }{10,11:be something }{9:in }{8:devotion.}",
+    "english": "{0:Oh, }{1,2:ever since }{3:this longing }{7:for You }{5,6:took hold, }{4:Mother, }{12,13:there must surely be }{10,11:something }{9:in }{8:devotion.}",
     "words": [
       {
         "roman": "Ho",
-        "gloss": "oh (melodic vocable)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3745,7 +3745,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagan",
-        "gloss": "devotion; fervent longing; deep attachment",
+        "gloss": "longing, love that has caught",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3757,25 +3757,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagī",
-        "gloss": "taken hold; attached; struck (fem. perfective)",
+        "gloss": "took hold",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "has; is",
+        "gloss": "has",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī,",
-        "gloss": "your; for you",
+        "gloss": "yours, for You",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion; loving worship",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3787,25 +3787,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuch",
-        "gloss": "something [profound]; something real",
+        "gloss": "something",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed (emphatic particle)",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "zarūr",
-        "gloss": "certainly; surely",
+        "gloss": "surely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hogā",
-        "gloss": "must be; will be",
+        "gloss": "must be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3896,7 +3896,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jab se lagan māṁ lagī hai terī, bhakti meṁ kuch to zarūr hogā",
-    "english": "{0,1:Ever since }{2:longing }{6:for You }{4,5:has taken hold, }{3:Mother, }{11,12:there must surely }{9,10:be something }{8:in }{7:devotion.}",
+    "english": "{0,1:Ever since }{2:this longing }{6:for You }{4,5:took hold, }{3:Mother, }{11,12:there must surely be }{9,10:something }{8:in }{7:devotion.}",
     "words": [
       {
         "roman": "Jab",
@@ -3912,7 +3912,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagan",
-        "gloss": "devotion; fervent longing; deep attachment",
+        "gloss": "longing, love that has caught",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3924,25 +3924,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagī",
-        "gloss": "taken hold; attached; struck (fem. perfective)",
+        "gloss": "took hold",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "has; is",
+        "gloss": "has",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terī,",
-        "gloss": "your; for you",
+        "gloss": "yours, for You",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhakti",
-        "gloss": "devotion; loving worship",
+        "gloss": "devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3954,25 +3954,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuch",
-        "gloss": "something [profound]; something real",
+        "gloss": "something",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed (emphatic particle)",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "zarūr",
-        "gloss": "certainly; surely",
+        "gloss": "surely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hogā",
-        "gloss": "must be; will be",
+        "gloss": "must be",
         "concept_key": "",
         "preserve_in_english": false
       }

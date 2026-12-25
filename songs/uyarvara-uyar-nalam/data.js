@@ -54,7 +54,7 @@ window.SONG_LINES = {
   "l001": {
     "source": "உயர்வு அற உயர் நலம் உடையவன் எவன்? அவன்",
     "roman": "uyarvu aṟa uyar nalam uṭaiyavaṉ evaṉ avaṉ",
-    "english": "{5:Who} {4:possesses} {2:the highest} {3:excellence}, {0,1:with none above it}? {6:He}—",
+    "english": "{5:Who}{4: has}{3: goodness}{2: so high}{0: that nothing higher}{1: is left?}{6: He.}",
     "words": [
       {
         "roman": "uyarvu",
@@ -134,7 +134,7 @@ window.SONG_LINES = {
   "l002": {
     "source": "மயர்வு அற மதி நலம் அருளினன் எவன்? அவன்",
     "roman": "mayarvu aṟa mati nalam aruḷiṉaṉ evaṉ avaṉ",
-    "english": "{5:Who} {4:granted} {3:sound} {2:understanding}, {0,1:ending confusion}? {6:He}—",
+    "english": "{5:Who}{4: gave, in his grace,}{3: the blessing of}{2: understanding,}{0: till confusion}{1: was gone?}{6: He.}",
     "words": [
       {
         "roman": "mayarvu",
@@ -214,7 +214,7 @@ window.SONG_LINES = {
   "l003": {
     "source": "அயர்வு அறும் அமரர்கள் அதிபதி எவன்? அவன்",
     "roman": "ayarvu aṟum amararkaḷ atipati evaṉ avaṉ",
-    "english": "{4:Who} is {3:lord} of {2:the immortals} {0,1:free of forgetfulness}? {5:He}—",
+    "english": "{4:Who}{3: is lord}{2: of the immortals}{0,1: who never forget?}{5: He.}",
     "words": [
       {
         "roman": "ayarvu",
@@ -284,7 +284,7 @@ window.SONG_LINES = {
   "l004": {
     "source": "துயர் அறு சுடர் அடி தொழுது எழு என் மனனே",
     "roman": "tuyar aṟu cuṭar aṭi toḻutu eḻu eṉ maṉaṉē",
-    "english": "{6:My} {7:mind}, {4:worship} his {2:radiant} {3:feet} {0,1:that end suffering}, and {5:rise}!",
+    "english": "{4:Worship}{2: his radiant}{3: feet}{1: that end}{0: all sorrow,}{5: and rise,}{6: my}{7: mind!}",
     "words": [
       {
         "roman": "tuyar",
@@ -308,7 +308,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eḻu",
-        "gloss": "rise; imperative"
+        "gloss": "rise"
       },
       {
         "roman": "eṉ",
@@ -374,7 +374,7 @@ window.SONG_LINES = {
   "l005": {
     "source": "மனன் அகம் மலம் அற மலர்மிசை எழுதரும்",
     "roman": "maṉaṉ akam malam aṟa malarmicai eḻutarum",
-    "english": "{2,3:With impurity gone} {1:from within} {0:the mind}, {4:blossoming upward} and {5:arising}—",
+    "english": "{1:Within}{0: the mind,}{2: when its stains}{3: are gone,}{4: opening upward like a flower}{5: and rising,}",
     "words": [
       {
         "roman": "maṉaṉ",
@@ -444,7 +444,7 @@ window.SONG_LINES = {
   "l006": {
     "source": "மனன் உணர்வு அளவு இலன் பொறி உணர்வு அவை இலன்",
     "roman": "maṉaṉ uṇarvu aḷavu ilaṉ poṟi uṇarvu avai ilaṉ",
-    "english": "{3:He is beyond} {2:the measure} of {0:the mind’s} {1:awareness}; {7:he is not} {6:those things} {5:perceived by} {4:the senses}.",
+    "english": "{0:the mind’s}{1: awareness}{3: cannot}{2: measure him;}{7: nor is he}{6: any of the things}{4: the senses}{5: perceive.}",
     "words": [
       {
         "roman": "maṉaṉ",
@@ -534,7 +534,7 @@ window.SONG_LINES = {
   "l007": {
     "source": "இனன் உணர் முழு நலம் எதிர் நிகழ் கழிவினும்",
     "roman": "iṉaṉ uṇar muḻu nalam etir nikaḻ kaḻiviṉum",
-    "english": "{0:Such is he}: {2:complete} {1:awareness} and {3:bliss}; in {4:future}, {5:present} {6:and past}—",
+    "english": "{0:Such is he:}{2: the whole of}{1: awareness}{3: and of bliss;}{4: in time to come,}{5: in time now,}{6: in time gone by,}",
     "words": [
       {
         "roman": "iṉaṉ",
@@ -614,7 +614,7 @@ window.SONG_LINES = {
   "l008": {
     "source": "இனன் இலன் எனன் உயிர் மிகுநரை இலனே",
     "roman": "iṉaṉ ilaṉ eṉaṉ uyir mikunarai ilaṉē",
-    "english": "{1:He has no} {0:equal}; he is {2:my} {3:life}, {5:with none} {4:above him}.",
+    "english": "{0:an equal}{1: he does not have;}{2: he is my}{3: life,}{5: and there is none}{4: above him.}",
     "words": [
       {
         "roman": "iṉaṉ",
@@ -684,7 +684,7 @@ window.SONG_LINES = {
   "l009": {
     "source": "இலன் அது உடையன் இது என நினைவு அரியவன்",
     "roman": "ilaṉ atu uṭaiyaṉ itu eṉa niṉaivu ariyavaṉ",
-    "english": "{6:He cannot be confined} {5:in thought} {4:to}, “{0:He lacks} {1:that}; {2:he possesses} {3:this}.”",
+    "english": "{0:“He lacks}{1: that;}{2: he has}{3: this”:}{4: in such}{5: thinking}{6: he cannot be caught.}",
     "words": [
       {
         "roman": "ilaṉ",
@@ -764,7 +764,7 @@ window.SONG_LINES = {
   "l010": {
     "source": "நிலனிடை விசும்பிடை உருவினன் அருவினன்",
     "roman": "nilaṉiṭai vicumpiṭai uruviṉaṉ aruviṉaṉ",
-    "english": "{0:In earth} and {1:in sky}, {2:he has the formed} and {3:the formless}.",
+    "english": "{0:On earth}{1: and in the sky,}{2: the formed are his,}{3: the formless are his.}",
     "words": [
       {
         "roman": "nilaṉiṭai",
@@ -814,7 +814,7 @@ window.SONG_LINES = {
   "l011": {
     "source": "புலனொடு புலன் அலன் ஒழிவு இலன் பரந்த அந்",
     "roman": "pulaṉoṭu pulaṉ alaṉ oḻivu ilaṉ paranta an",
-    "english": "{0:Amid what is known}, {2:he is not} {1:of its nature}; {5:pervading} {3,4:without exception}, with {6:that}—",
+    "english": "{0:Among things that are known}{2: he is not}{1: one of them;}{5: he spreads through all}{3: and leaves out}{4: nothing;}{6: such}",
     "words": [
       {
         "roman": "pulaṉoṭu",
@@ -894,7 +894,7 @@ window.SONG_LINES = {
   "l012": {
     "source": "நலன் உடை ஒருவனை நணுகினம் நாமே",
     "roman": "nalaṉ uṭai oruvaṉai naṇukiṉam nāmē",
-    "english": "{0:excellence}—{4:we ourselves} {3:have approached} {2:the unique one} {1:who possesses it}.",
+    "english": "{0:excellence}{1: is his,}{2: the only One,}{4: and it is we}{3: who have come near him.}",
     "words": [
       {
         "roman": "nalaṉ",
@@ -906,7 +906,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "oruvaṉai",
-        "gloss": "the unique one; object of approach"
+        "gloss": "the unique one"
       },
       {
         "roman": "naṇukiṉam",
@@ -914,7 +914,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāmē",
-        "gloss": "we ourselves, emphatic"
+        "gloss": "we ourselves"
       }
     ],
     "sourceWords": [
@@ -954,7 +954,7 @@ window.SONG_LINES = {
   "l013": {
     "source": "நாம் அவன் இவன் உவன் அவள் இவள் உவள் எவள்",
     "roman": "nām avaṉ ivaṉ uvaṉ avaḷ ivaḷ uvaḷ evaḷ",
-    "english": "{0:We}, {1:he there}, {2:he here}, {3:he yonder}; {4:she there}, {5:she here}, {6:she yonder}, {7:which woman}—",
+    "english": "{0:We;}{1: he there,}{2: he here,}{3: he in between;}{4: she there,}{5: she here,}{6: she in between,}{7: whichever she;}",
     "words": [
       {
         "roman": "nām",
@@ -1044,7 +1044,7 @@ window.SONG_LINES = {
   "l014": {
     "source": "தாம் அவர் இவர் உவர் அது இது உது எது",
     "roman": "tām avar ivar uvar atu itu utu etu",
-    "english": "{0:They themselves}, {1:those people}, {2:these people}, {3:those yonder}; {4:that}, {5:this}, {6:that yonder}, {7:which thing}—",
+    "english": "{0:they themselves;}{1: those people,}{2: these people,}{3: those in between;}{4: that thing,}{5: this thing,}{6: the thing between,}{7: whichever thing;}",
     "words": [
       {
         "roman": "tām",
@@ -1134,7 +1134,7 @@ window.SONG_LINES = {
   "l015": {
     "source": "வீம் அவை இவை உவை அவை நலம் தீங்கு அவை",
     "roman": "vīm avai ivai uvai avai nalam tīṅku avai",
-    "english": "{1:Those}, {2:these}, {3:those yonder} {0:that perish}; {4:those things}, {5:good} and {6:harm}, {7:all those}—",
+    "english": "{0:things that perish,}{1: those there,}{2: these here,}{3: those in between;}{4: all those things,}{5: the good}{6: and the bad,}{7: all those;}",
     "words": [
       {
         "roman": "vīm",
@@ -1224,7 +1224,7 @@ window.SONG_LINES = {
   "l016": {
     "source": "ஆம் அவை ஆயவை ஆய்நின்ற அவரே",
     "roman": "ām avai āyavai āyniṉṟa avarē",
-    "english": "{1:those} {0:that are} and {2:those that have become}: {4:he himself} {3:stands as them}.",
+    "english": "{0:what is to be,}{1: all that,}{2: and what has been:}{3: standing as every one of them}{4: is he himself.}",
     "words": [
       {
         "roman": "ām",
@@ -1284,7 +1284,7 @@ window.SONG_LINES = {
   "l017": {
     "source": "அவரவர் தமதமது அறிவு அறி வகைவகை",
     "roman": "avaravar tamatamatu aṟivu aṟi vakaivakai",
-    "english": "{0:Each person}, in {4:different ways}, {3:according to} {1:their own} {2:understanding}—",
+    "english": "{0:Each person,}{4: in a different way,}{3: as far as}{1: each one’s own}{2: understanding goes,}",
     "words": [
       {
         "roman": "avaravar",
@@ -1344,7 +1344,7 @@ window.SONG_LINES = {
   "l018": {
     "source": "அவரவர் இறையவர் என அடி அடைவர்கள்",
     "roman": "avaravar iṟaiyavar eṉa aṭi aṭaivarkaḷ",
-    "english": "{4:seeks the} {3:feet} of {0:one or another}, {2:taking them as} {1:their lord}.",
+    "english": "{4:comes to}{3: the feet}{0: of this one or that one,}{2: calling him}{1: lord;}",
     "words": [
       {
         "roman": "avaravar",
@@ -1404,7 +1404,7 @@ window.SONG_LINES = {
   "l019": {
     "source": "அவரவர் இறையவர் குறைவு இலர் இறையவர்",
     "roman": "avaravar iṟaiyavar kuṟaivu ilar iṟaiyavar",
-    "english": "{0:Those respective} {1:lords} {3:are not} {2:deficient}; {4:the Lord}—",
+    "english": "{0:and none of those}{1: lords}{3: is found}{2: wanting,}{4: for the Lord himself}",
     "words": [
       {
         "roman": "avaravar",
@@ -1464,23 +1464,23 @@ window.SONG_LINES = {
   "l020": {
     "source": "அவரவர் விதிவழி அடைய நின்றனரே",
     "roman": "avaravar vitivaḻi aṭaiya niṉṟaṉarē",
-    "english": "{3:stands present} for {0:each} {2:to attain their result} {1:according to their destiny}.",
+    "english": "{3:stands there}{0: for each,}{2: so that each arrives}{1: by the path laid down for them.}",
     "words": [
       {
         "roman": "avaravar",
-        "gloss": "each worshipper"
+        "gloss": "each one"
       },
       {
         "roman": "vitivaḻi",
-        "gloss": "according to the way of their allotted deeds; their destiny"
+        "gloss": "by the path of what is allotted them"
       },
       {
         "roman": "aṭaiya",
-        "gloss": "to attain; reach their result"
+        "gloss": "so as to reach"
       },
       {
         "roman": "niṉṟaṉarē",
-        "gloss": "he stands present; honorific singular emphatic"
+        "gloss": "he stands"
       }
     ],
     "sourceWords": [
@@ -1514,7 +1514,7 @@ window.SONG_LINES = {
   "l021": {
     "source": "நின்றனர் இருந்தனர் கிடந்தனர் திரிந்தனர்",
     "roman": "niṉṟaṉar iruntaṉar kiṭantaṉar tirintaṉar",
-    "english": "{0:He stood}; {1:he sat}; {2:he lay}; {3:he moved about}.",
+    "english": "{0:He stood,}{1: he sat,}{2: he lay down,}{3: he walked about;}",
     "words": [
       {
         "roman": "niṉṟaṉar",
@@ -1564,7 +1564,7 @@ window.SONG_LINES = {
   "l022": {
     "source": "நின்றிலர் இருந்திலர் கிடந்திலர் திரிந்திலர்",
     "roman": "niṉṟilar iruntilar kiṭantilar tirintilar",
-    "english": "{0:He did not stand}; {1:he did not sit}; {2:he did not lie}; {3:he did not move about}.",
+    "english": "{0:he did not stand,}{1: he did not sit,}{2: he did not lie down,}{3: he did not walk about;}",
     "words": [
       {
         "roman": "niṉṟilar",
@@ -1614,7 +1614,7 @@ window.SONG_LINES = {
   "l023": {
     "source": "என்றும் ஓர் இயல்வினர் என நினைவு அரியவர்",
     "roman": "eṉṟum ōr iyalviṉar eṉa niṉaivu ariyavar",
-    "english": "{5:He cannot be confined} {4:in thought} {3:to} {0:always} {2:having} {1:one} mode—",
+    "english": "{4:thought}{5: cannot hold him}{3: as having}{0: always}{1: one}{2: nature,}",
     "words": [
       {
         "roman": "eṉṟum",
@@ -1684,7 +1684,7 @@ window.SONG_LINES = {
   "l024": {
     "source": "என்றும் ஓர் இயல்வொடு நின்ற எம் திடரே",
     "roman": "eṉṟum ōr iyalvoṭu niṉṟa em tiṭarē",
-    "english": "{4:our} {5:steadfast one}, {3:remaining} {0:always} {1,2:of one nature}.",
+    "english": "{0:and always}{2: in his}{1: one}{2: nature}{3: he stands,}{4: our}{5: steadfast one.}",
     "words": [
       {
         "roman": "eṉṟum",
@@ -1708,7 +1708,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tiṭarē",
-        "gloss": "firm one; steadfast support, emphatic"
+        "gloss": "firm one; steadfast support"
       }
     ],
     "sourceWords": [
@@ -1754,7 +1754,7 @@ window.SONG_LINES = {
   "l025": {
     "source": "திட விசும்பு எரி வளி நீர் நிலம் இவைமிசைப்",
     "roman": "tiṭa vicumpu eri vaḷi nīr nilam ivaimicaip",
-    "english": "{6:Within these}—{0:firm} {1:space}, {2:fire}, {3:air}, {4:water}, {5:earth}—",
+    "english": "{0:Firm}{1: sky,}{2: fire,}{3: wind,}{4: water,}{5: earth:}{6: among these,}",
     "words": [
       {
         "roman": "tiṭa",
@@ -1834,7 +1834,7 @@ window.SONG_LINES = {
   "l026": {
     "source": "படர் பொருள் முழுவதும் ஆய் அவைஅவைதொறும்",
     "roman": "paṭar poruḷ muḻuvatum āy avaiavaitoṟum",
-    "english": "{3:being} {2:all} {1:the things} {0:spread there}, {4:in each and every one}—",
+    "english": "{3:he becomes}{2: every one}{1: of the things}{0: spread there,}{4: and in each and every one,}",
     "words": [
       {
         "roman": "paṭar",
@@ -1894,7 +1894,7 @@ window.SONG_LINES = {
   "l027": {
     "source": "உடல்மிசை உயிர் எனக் கரந்து எங்கும் பரந்துளன்",
     "roman": "uṭalmicai uyir eṉak karantu eṅkum parantuḷaṉ",
-    "english": "{2:like} {1:life} {0:within a body}, {3:hidden}, {5:he pervades} {4:everywhere}.",
+    "english": "{2:like}{1: the life}{0: in a body,}{3: hidden,}{4: everywhere,}{5: he pervades,}",
     "words": [
       {
         "roman": "uṭalmicai",
@@ -1964,11 +1964,11 @@ window.SONG_LINES = {
   "l028": {
     "source": "சுடர் மிகு சுருதியுள் இவை உண்ட சுரனே",
     "roman": "cuṭar miku curutiyuḷ ivai uṇṭa curaṉē",
-    "english": "{5:The divine one} {4:who swallowed} {3:these worlds}, revealed in {0,1:the brightly illuminating} {2:Veda}!",
+    "english": "{2:he who is in the Veda}{1: brimming}{0: with light,}{5: the divine one}{4: who swallowed}{3: all these.}",
     "words": [
       {
         "roman": "cuṭar",
-        "gloss": "radiance; illuminating light"
+        "gloss": "light"
       },
       {
         "roman": "miku",
@@ -1976,19 +1976,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "curutiyuḷ",
-        "gloss": "in revealed scripture; the Veda"
+        "gloss": "in the revealed Veda"
       },
       {
         "roman": "ivai",
-        "gloss": "these; all the worlds just described"
+        "gloss": "these, all the worlds"
       },
       {
         "roman": "uṇṭa",
-        "gloss": "who ate; swallowed"
+        "gloss": "who swallowed"
       },
       {
         "roman": "curaṉē",
-        "gloss": "the divine one; emphatic"
+        "gloss": "the divine one"
       }
     ],
     "sourceWords": [
@@ -2034,7 +2034,7 @@ window.SONG_LINES = {
   "l029": {
     "source": "சுரர் அறிவு அரு நிலை விண் முதல் முழுவதும்",
     "roman": "curar aṟivu aru nilai viṇ mutal muḻuvatum",
-    "english": "{3:In a state} {1,2:hard to know} for {0:the gods}, {6:all things} {5:beginning with} {4:space}—",
+    "english": "{0:The gods}{2: can hardly}{1: know}{3: his state;}{4: of sky}{5: and all}{6: that comes after it}",
     "words": [
       {
         "roman": "curar",
@@ -2114,7 +2114,7 @@ window.SONG_LINES = {
   "l030": {
     "source": "வரன் முதலாய் அவை முழுது உண்ட பரபரன்",
     "roman": "varaṉ mutalāy avai muḻutu uṇṭa paraparaṉ",
-    "english": "{0,1:their highest first cause}, {5:the highest of the high}, {4:who swallowed} {2:them} {3:all}—",
+    "english": "{0:the highest,}{1: the first cause,}{4: he swallowed}{2: them}{3: entire,}{5: he who is higher than the high;}",
     "words": [
       {
         "roman": "varaṉ",
@@ -2184,7 +2184,7 @@ window.SONG_LINES = {
   "l031": {
     "source": "புரம் ஒரு மூன்று எரித்து அமரர்க்கும் அறிவியந்து",
     "roman": "puram oru mūṉṟu erittu amararkkum aṟiviyantu",
-    "english": "{3:burning} {1:those} {2:three} {0:cities}, and {5:imparting knowledge} {4:to the immortals too}—",
+    "english": "{3:burning}{1: those}{2: three}{0: cities,}{4: giving even the immortals}{5: their knowledge,}",
     "words": [
       {
         "roman": "puram",
@@ -2254,7 +2254,7 @@ window.SONG_LINES = {
   "l032": {
     "source": "அரன் அயன் என உலகு அழித்து அமைத்து உளனே",
     "roman": "araṉ ayaṉ eṉa ulaku aḻittu amaittu uḷaṉē",
-    "english": "{6:he is present}, {2:as} {0:Aran} and {1:Ayan}, {4:destroying} and {5:forming} {3:the world}.",
+    "english": "{4:he destroys}{5: and shapes}{3: the world,}{6: and is there}{2: as}{0: Aran}{1: and Ayan.}",
     "words": [
       {
         "roman": "araṉ",
@@ -2282,7 +2282,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "uḷaṉē",
-        "gloss": "he is present; emphatic"
+        "gloss": "he is present"
       }
     ],
     "sourceWords": [
@@ -2334,7 +2334,7 @@ window.SONG_LINES = {
   "l033": {
     "source": "உளன் எனில் உளன் அவன் உருவம் இவ் உருவுகள்",
     "roman": "uḷaṉ eṉil uḷaṉ avaṉ uruvam iv uruvukaḷ",
-    "english": "{1:If one says}, “{0:He exists},” {2:he exists}: {5:these} {6:forms} are {3:his} {4:form}.",
+    "english": "{1:Say}{0: he is,}{2: and he is;}{5: these}{6: forms}{3: are his}{4: form.}",
     "words": [
       {
         "roman": "uḷaṉ",
@@ -2414,7 +2414,7 @@ window.SONG_LINES = {
   "l034": {
     "source": "உளன் அலன் எனில் அவன் அருவம் இவ் அருவுகள்",
     "roman": "uḷaṉ alaṉ eṉil avaṉ aruvam iv aruvukaḷ",
-    "english": "{2:If one says}, “{0,1:He does not exist},” {5:these} {6:formless things} are {3:his} {4:formlessness}.",
+    "english": "{2:Say}{0: he is}{1: not,}{5: and these}{6: formless things}{3: are his}{4: formlessness.}",
     "words": [
       {
         "roman": "uḷaṉ",
@@ -2494,7 +2494,7 @@ window.SONG_LINES = {
   "l035": {
     "source": "உளன் என இலன் என இவை குணம் உடைமையில்",
     "roman": "uḷaṉ eṉa ilaṉ eṉa ivai kuṇam uṭaimaiyil",
-    "english": "{6:Because he possesses} {4:these} {5:qualities}, {1:called} “{0:he is}” and {3:called} “{2:he is not},”—",
+    "english": "{1:Since it is said}{0: he is,}{3: and it is said}{2: he is not,}{4: and both these}{5: natures}{6: are his,}",
     "words": [
       {
         "roman": "uḷaṉ",
@@ -2574,7 +2574,7 @@ window.SONG_LINES = {
   "l036": {
     "source": "உளன் இரு தகைமையொடு ஒழிவு இலன் பரந்தே",
     "roman": "uḷaṉ iru takaimaiyoṭu oḻivu ilaṉ parantē",
-    "english": "{0:he exists}, {1,2:with both modes}, {5:pervading} {3,4:without exception}.",
+    "english": "{0:he is,}{1: in both}{2: ways,}{5: spread through everything,}{3: leaving out}{4: nothing.}",
     "words": [
       {
         "roman": "uḷaṉ",
@@ -2598,7 +2598,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "parantē",
-        "gloss": "pervading; emphatic"
+        "gloss": "pervading"
       }
     ],
     "sourceWords": [
@@ -2644,7 +2644,7 @@ window.SONG_LINES = {
   "l037": {
     "source": "பரந்த தண் பரவையுள் நீர்தொறும் பரந்துளன்",
     "roman": "paranta taṇ paravaiyuḷ nīrtoṟum parantuḷaṉ",
-    "english": "{4:He pervades} {3:every portion of water} {2:in the ocean}, {0:wide} and {1:cool}—",
+    "english": "{2:In the ocean}{0: spread wide}{1: and cool,}{3: in every drop of water,}{4: he is spread,}",
     "words": [
       {
         "roman": "paranta",
@@ -2704,7 +2704,7 @@ window.SONG_LINES = {
   "l038": {
     "source": "பரந்த அண்டம் இது என நிலம் விசும்பு ஒழிவு அறக்",
     "roman": "paranta aṇṭam itu eṉa nilam vicumpu oḻivu aṟak",
-    "english": "{3:as in} {2:this} {0:vast} {1:cosmic egg}; {4:earth} and {5:sky}, {6,7:without exception}—",
+    "english": "{3:as in}{2: this}{0: vast}{1: universe;}{4: through earth}{5: and sky,}{6: leaving out}{7: nothing,}",
     "words": [
       {
         "roman": "paranta",
@@ -2794,7 +2794,7 @@ window.SONG_LINES = {
   "l039": {
     "source": "கரந்த சில் இடந்தொறும் இடம் திகழ் பொருள்தொறும்",
     "roman": "karanta cil iṭantoṟum iṭam tikaḻ poruḷtoṟum",
-    "english": "{2:in every} {0:hidden}, {1:minute} place, {5:in each thing} {4:shining} {3:there}—",
+    "english": "{2:in every}{1: tiny,}{0: hidden}{2: place,}{5: in each thing}{4: that shines}{3: in that place,}",
     "words": [
       {
         "roman": "karanta",
@@ -2864,7 +2864,7 @@ window.SONG_LINES = {
   "l040": {
     "source": "கரந்து எங்கும் பரந்துளன் இவை உண்ட கரனே",
     "roman": "karantu eṅkum parantuḷaṉ ivai uṇṭa karaṉē",
-    "english": "{0:hidden}, {2:he pervades} {1:everywhere}: {5:the strong one} {4:who swallowed} {3:these worlds}.",
+    "english": "{0:hidden,}{1: everywhere,}{2: he is spread,}{5: the strong one}{4: who swallowed}{3: all these.}",
     "words": [
       {
         "roman": "karantu",
@@ -2934,7 +2934,7 @@ window.SONG_LINES = {
   "l041": {
     "source": "கர விசும்பு எரி வளி நீர் நிலம் இவைமிசை",
     "roman": "kara vicumpu eri vaḷi nīr nilam ivaimicai",
-    "english": "{0:Hidden} {1:space}, {2:fire}, {3:air}, {4:water}, {5:earth}; {6:in these}—",
+    "english": "{0:Hidden}{1: space,}{2: fire,}{3: air,}{4: water,}{5: earth:}{6: in these}",
     "words": [
       {
         "roman": "kara",
@@ -3014,7 +3014,7 @@ window.SONG_LINES = {
   "l042": {
     "source": "வரன் நவில் திறல் வலி அளி பொறை ஆய்நின்ற",
     "roman": "varaṉ navil tiṟal vali aḷi poṟai āyniṉṟa",
-    "english": "{6:being} {0:excellent} {1:sound}, {2:heat}, {3:force}, {4:coolness}, and {5:endurance}—",
+    "english": "{6:he stands as}{0: fine}{1: sound,}{2: heat,}{3: force,}{4: coolness,}{5: endurance;}",
     "words": [
       {
         "roman": "varaṉ",
@@ -3094,7 +3094,7 @@ window.SONG_LINES = {
   "l043": {
     "source": "பரன் அடிமேல் குருகூர்ச் சடகோபன் சொல்",
     "roman": "paraṉ aṭimēl kurukūrc caṭakōpaṉ col",
-    "english": "{3:Caṭakōpaṉ’s} {4:words}, {2:of Kurukūr}, {1:upon the feet} of {0:the supreme one}—",
+    "english": "{1:at the feet}{0: of that supreme one}{3: Caṭakōpaṉ}{2: of Kurukūr}{4: laid these words;}",
     "words": [
       {
         "roman": "paraṉ",
@@ -3154,7 +3154,7 @@ window.SONG_LINES = {
   "l044": {
     "source": "நிரல் நிறை ஆயிரத்து இவை பத்தும் வீடே",
     "roman": "niral niṟai āyirattu ivai pattum vīṭē",
-    "english": "{2:Among the thousand}, {0:ordered} and {1:full}, {3:these} {4:ten} are {5:liberation itself}.",
+    "english": "{2:among his thousand,}{0: ordered}{1: and full,}{3: these}{4: ten}{5: are liberation itself.}",
     "words": [
       {
         "roman": "niral",
@@ -3224,11 +3224,11 @@ window.SONG_LINES = {
   "l045": {
     "source": "உயர்வே பரன் படியை உள்ளதெல்லாம் தான் கண்டு",
     "roman": "uyarvē paraṉ paṭiyai uḷḷatellām tāṉ kaṇṭu",
-    "english": "{4:He himself}, {5:having seen} {3:the full reality} of {1:the supreme one’s} {0:exalted} {2:nature}—",
+    "english": "{0:The high}{2: nature}{1: of the Supreme,}{3: all there is of it,}{4: he himself}{5: saw,}",
     "words": [
       {
         "roman": "uyarvē",
-        "gloss": "supremacy; exaltedness, emphatic"
+        "gloss": "height, exaltedness"
       },
       {
         "roman": "paraṉ",
@@ -3236,15 +3236,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "paṭiyai",
-        "gloss": "nature; manner, as object"
+        "gloss": "nature"
       },
       {
         "roman": "uḷḷatellām",
-        "gloss": "all that there is; its full reality"
+        "gloss": "all that there is"
       },
       {
         "roman": "tāṉ",
-        "gloss": "he himself; here Māṟaṉ"
+        "gloss": "he himself, the poet Māṟaṉ"
       },
       {
         "roman": "kaṇṭu",
@@ -3294,7 +3294,7 @@ window.SONG_LINES = {
   "l046": {
     "source": "உயர் வேத நேர் கொண்டு உரைத்து மயர்வேதும்",
     "roman": "uyar vēta nēr koṇṭu uraittu mayarvētum",
-    "english": "{4:speaking} {2,3:in accordance with} {0:the exalted} {1:Veda}, so that {5:any confusion}—",
+    "english": "{4:and spoke it}{2: true}{3: to}{0: the high}{1: Veda,}{5: so that no confusion}",
     "words": [
       {
         "roman": "uyar",
@@ -3364,7 +3364,7 @@ window.SONG_LINES = {
   "l047": {
     "source": "வாராமல் மானிடரை வாழ்விக்கும் மாறன் சொல்",
     "roman": "vārāmal māṉiṭarai vāḻvikkum māṟaṉ col",
-    "english": "{0:does not arise}: {4:the words} of {3:Māṟaṉ}, {2:who gives life} {1:to people}—",
+    "english": "{0:should ever come:}{3: Māṟaṉ,}{2: who gives life}{1: to humankind;}{4: and his words,}",
     "words": [
       {
         "roman": "vārāmal",
@@ -3424,7 +3424,7 @@ window.SONG_LINES = {
   "l048": {
     "source": "வேராகவே விளையும் வீடு",
     "roman": "vērākavē viḷaiyum vīṭu",
-    "english": "{0:with those words as its very root}, {2:liberation} {1:grows}.",
+    "english": "{0:as the very root,}{1: grow}{2: into liberation.}",
     "words": [
       {
         "roman": "vērākavē",
@@ -3464,7 +3464,7 @@ window.SONG_LINES = {
   "l049": {
     "source": "ஆழ்வார் திருவடிகளே சரணம்",
     "roman": "āḻvār tiruvaṭikaḷē caraṇam",
-    "english": "{0:Āḻvār’s} {1:sacred feet alone} are {2:refuge}.",
+    "english": "{1:The holy feet}{0: of the Āḻvār}{1: alone}{2: are our refuge.}",
     "words": [
       {
         "roman": "āḻvār",
@@ -3472,7 +3472,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tiruvaṭikaḷē",
-        "gloss": "the sacred feet alone; emphatic"
+        "gloss": "the sacred feet alone"
       },
       {
         "roman": "caraṇam",

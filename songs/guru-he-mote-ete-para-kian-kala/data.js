@@ -83,35 +83,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Guru he mote ete para kiā̃ kala",
-    "english": "{0,1:O Guru, }{5:why }{6:did you make }{2:me }{3:such a }{4:stranger?}",
+    "english": "{0,1:O Guru, }{5:why }{6:have you made }{2:me }{3:so much a }{4:stranger?}",
     "words": [
       {
         "roman": "Guru",
-        "gloss": "spiritual guide; master",
+        "gloss": "spiritual teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "he",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mote",
-        "gloss": "me; to me",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ete",
-        "gloss": "this much; so much",
+        "gloss": "so much",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "para",
-        "gloss": "stranger; alien; other",
+        "gloss": "stranger, not one’s own",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -123,7 +123,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kala",
-        "gloss": "made; did",
+        "gloss": "you made",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -160,29 +160,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kete prakāre bujhāi kahili",
-    "english": "{0:In so many }{1:ways }{2:I explained }{3:and pleaded,}",
+    "english": "{0:In so many }{1:ways }{2:I explained, }{3:I told you;}",
     "words": [
       {
         "roman": "Kete",
-        "gloss": "in so many; how many",
+        "gloss": "so many",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prakāre",
-        "gloss": "ways; manners",
+        "gloss": "in ways",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bujhāi",
-        "gloss": "explaining; making understood",
+        "gloss": "explaining",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahili",
-        "gloss": "I spoke; I told",
+        "gloss": "I told",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -219,17 +219,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Minati mora na śuṇila",
-    "english": "you did {2:not }{3:hear }{1:my }{0:entreaty.}",
+    "english": "{2:you would not }{3:hear }{1:my }{0:pleading.}",
     "words": [
       {
         "roman": "Minati",
-        "gloss": "humble entreaty; supplication",
+        "gloss": "pleading",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mora",
-        "gloss": "my; of mine",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -241,7 +241,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śuṇila",
-        "gloss": "heard; listened to",
+        "gloss": "you heard",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -284,23 +284,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mote ete para kiā̃ kala",
-    "english": "{3:Why }{4:did you make }{0:me }{1:such a }{2:stranger?}",
+    "english": "{3:Why }{4:have you made }{0:me }{1:so much a }{2:stranger?}",
     "words": [
       {
         "roman": "Mote",
-        "gloss": "me; to me",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ete",
-        "gloss": "this much; so much",
+        "gloss": "so much",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "para",
-        "gloss": "stranger; alien; other",
+        "gloss": "stranger, not one’s own",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -312,7 +312,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kala",
-        "gloss": "made; did",
+        "gloss": "you made",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -385,11 +385,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāṇe mũ je pāpī lakṣa janamara kaḷuṣita mana patita tathāpi",
-    "english": "{1:I }{0:know }{2:that }{3:I am a sinner }{4:of a hundred thousand }{5:births, }{6:defiled in }{7:mind, }{8:fallen; }{9:nevertheless,}",
+    "english": "{1:I }{0:know }{2:that }{3:I am a sinner }{4:of a hundred thousand }{5:births, }{7:my mind }{6:stained, }{8:fallen; }{9:and yet}",
     "words": [
       {
         "roman": "Jāṇe",
-        "gloss": "know; am aware",
+        "gloss": "know",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -407,43 +407,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāpī",
-        "gloss": "sinner; sinful one",
+        "gloss": "sinner",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lakṣa",
-        "gloss": "hundred thousand; countless",
+        "gloss": "a hundred thousand",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janamara",
-        "gloss": "of births; of lifetimes",
+        "gloss": "of births",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaḷuṣita",
-        "gloss": "impure",
+        "gloss": "stained",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mana",
-        "gloss": "mind; inner heart",
+        "gloss": "mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "patita",
-        "gloss": "fallen; degraded",
+        "gloss": "fallen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tathāpi",
-        "gloss": "even so; nevertheless",
+        "gloss": "even so",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -480,7 +480,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tame kṣamāsindhu karuṇā abatāra",
-    "english": "{0:you are }{1:an ocean of forgiveness, }{3:an incarnation of }{2:compassion,}",
+    "english": "{0:you are }{1:an ocean of forgiveness, }{2:compassion }{3:come down to earth;}",
     "words": [
       {
         "roman": "Tame",
@@ -496,13 +496,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "karuṇā",
-        "gloss": "compassion; mercy",
+        "gloss": "compassion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "abatāra",
-        "gloss": "embodiment; incarnation",
+        "gloss": "divine descent",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -545,17 +545,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mote kṣamā kiā̃ na kala",
-    "english": "{2:why }did you {3:not }{1,4:forgive }{0:me?}",
+    "english": "{2:why }{3:did you not }{1,4:forgive }{0:me?}",
     "words": [
       {
         "roman": "Mote",
-        "gloss": "me; to me",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṣamā",
-        "gloss": "forgiveness; pardon",
+        "gloss": "forgiveness",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -573,7 +573,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kala",
-        "gloss": "made; did",
+        "gloss": "you did",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -658,7 +658,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tuma caraṇara dhūḷi bi nuhẽ mũ goṭie bi nāhĩ puṇya karma mora",
-    "english": "{5:I }{4:am not }{3:even }{2:the dust }{0:of your }{1:feet; }{8:not }{7:even }{6:a single }{9:virtuous }{10:deed }{11:is mine,}",
+    "english": "{5:I }{4:am not }{3:even }{2:the dust }{0:of your }{1:feet; }{8:not }{7:even }{6:one }{9:good }{10:deed }{11:is mine;}",
     "words": [
       {
         "roman": "Tuma",
@@ -668,7 +668,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "caraṇara",
-        "gloss": "of the feet; of the revered feet",
+        "gloss": "of the feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -680,7 +680,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bi",
-        "gloss": "even; also",
+        "gloss": "even",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -698,7 +698,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "goṭie",
-        "gloss": "a single; one",
+        "gloss": "one",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -710,25 +710,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāhĩ",
-        "gloss": "is not; does not exist",
+        "gloss": "is not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "puṇya",
-        "gloss": "meritorious; virtuous",
+        "gloss": "good, bringing merit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karma",
-        "gloss": "deed; action",
+        "gloss": "deed",
         "concept_key": "karma",
         "preserve_in_english": false
       },
       {
         "roman": "mora",
-        "gloss": "my; of mine",
+        "gloss": "mine",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -765,23 +765,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tathāpi patitapābana he Sāī",
-    "english": "{0:Even so, }{1:O purifier of the fallen, }{2:O }{3:Sai,}",
+    "english": "{0:even so, }{2:O }{3:Sāī, }{1:you who make the fallen pure,}",
     "words": [
       {
         "roman": "Tathāpi",
-        "gloss": "even so; nevertheless",
+        "gloss": "even so",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "patitapābana",
-        "gloss": "purifier of the fallen; redeemer of the degraded",
+        "gloss": "purifier of the fallen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "he",
-        "gloss": "O (vocative particle)",
+        "gloss": "O",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -824,29 +824,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mote terā kāhũ dharila",
-    "english": "{2:why }{3:did you hold }{1:a veil }{0:between us?}",
+    "english": "{2:why }{3:did you draw }{1:a curtain }{0:between us?}",
     "words": [
       {
         "roman": "Mote",
-        "gloss": "me; towards me",
+        "gloss": "toward me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "terā",
-        "gloss": "sidelong glance; screen; aloofness",
+        "gloss": "curtain, screen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāhũ",
-        "gloss": "why; from where; how",
+        "gloss": "why",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharila",
-        "gloss": "held; maintained",
+        "gloss": "you held up",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -919,17 +919,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Koṭi koṭi tuma bhagata gosāī̃ sādhu muni santa guṇabanta dhanī",
-    "english": "{4:O Lord, }{2:your }{3:devotees }{0,1:are tens of millions—}{5:ascetics, }{6:sages, }{7:saints, }{8:the virtuous, }{9:and the wealthy,}",
+    "english": "{4:Lord, }{2:your }{3:devotees }{0,1:are millions upon millions: }{5:ascetics, }{6:sages, }{7:saints, }{8:the virtuous, }{9:the wealthy;}",
     "words": [
       {
         "roman": "Koṭi",
-        "gloss": "crore; ten million",
+        "gloss": "ten million",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koṭi",
-        "gloss": "crore; ten million (reduplicated: tens of millions; crores upon crores)",
+        "gloss": "ten million",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -947,19 +947,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "gosāī̃",
-        "gloss": "O Lord; O master",
+        "gloss": "Lord, master",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sādhu",
-        "gloss": "holy ascetics; righteous persons",
+        "gloss": "ascetics, holy men",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muni",
-        "gloss": "sages; silent renunciants",
+        "gloss": "silent sages",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -971,13 +971,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "guṇabanta",
-        "gloss": "virtuous; endowed with good qualities",
+        "gloss": "virtuous",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhanī",
-        "gloss": "wealthy; affluent ones",
+        "gloss": "wealthy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1020,35 +1020,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mo bhaḷi pāpīku uddhāribā pāī̃",
-    "english": "{3,4:to deliver }{2:a sinner }{1:like }{0:me,}",
+    "english": "{4:but to }{3:rescue }{2:a sinner }{1:like }{0:me,}",
     "words": [
       {
         "roman": "Mo",
-        "gloss": "me; my",
+        "gloss": "me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaḷi",
-        "gloss": "like; such as",
+        "gloss": "like",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāpīku",
-        "gloss": "to the sinner; for the sinner",
+        "gloss": "a sinner",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uddhāribā",
-        "gloss": "delivering; redeeming; rescuing",
+        "gloss": "rescuing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāī̃",
-        "gloss": "for; in order to",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1091,11 +1091,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āu kie achi kuha ta",
-    "english": "{3:tell me }{4:then, }{1:who }{0:else }{2:is there?}",
+    "english": "{3:tell me, }{4:now, }{1:who }{0:else }{2:is there?}",
     "words": [
       {
         "roman": "Āu",
-        "gloss": "other; else; besides",
+        "gloss": "else",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1107,19 +1107,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "achi",
-        "gloss": "is there; exists",
+        "gloss": "is there",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuha",
-        "gloss": "tell; say",
+        "gloss": "tell",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ta",
-        "gloss": "then; indeed (emphatic particle)",
+        "gloss": "then, now",
         "concept_key": "",
         "preserve_in_english": false
       }

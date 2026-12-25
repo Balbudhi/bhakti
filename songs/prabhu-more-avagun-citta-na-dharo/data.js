@@ -247,11 +247,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Samadarasī hai nāma tihāro",
-    "english": "{3:Your }{2:name }{1:is }{0:One Who Sees Equally.}",
+    "english": "{3:Your }{2:name }{1:is }{0:He Who Sees All Alike;}",
     "words": [
       {
         "roman": "Samadarasī",
-        "gloss": "equally-seeing; impartial; one who looks with equal vision",
+        "gloss": "one who sees all alike",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -263,7 +263,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāma",
-        "gloss": "name; renown",
+        "gloss": "name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -306,11 +306,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Cāho to pāra karo",
-    "english": "{0:If You wish, }{1:then }{3:ferry me }{2:across.}",
+    "english": "{0:if You will, }{1:then }{3:take me }{2:across.}",
     "words": [
       {
         "roman": "Cāho",
-        "gloss": "if [you] wish; [you] desire",
+        "gloss": "wish",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -322,13 +322,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāra",
-        "gloss": "across; the far shore",
+        "gloss": "across",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karo",
-        "gloss": "make; ferry / take across (imperative)",
+        "gloss": "take, bring",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -430,7 +430,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Eka jīva ika brahma kahāvata",
-    "english": "{0:One }{4:is called }{1:the individual living being, }{2:the other }{3:the supreme reality.}",
+    "english": "{0:One }{4:is called }{1:the soul, }{2:the other }{3:Brahman:}",
     "words": [
       {
         "roman": "Eka",
@@ -440,25 +440,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīva",
-        "gloss": "individual living being; embodied self",
+        "gloss": "living soul",
         "concept_key": "jiva",
         "preserve_in_english": false
       },
       {
         "roman": "ika",
-        "gloss": "the other; one",
+        "gloss": "one, the other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "brahma",
-        "gloss": "supreme absolute reality; Brahman",
+        "gloss": "the supreme reality; Brahman",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahāvata",
-        "gloss": "is called; is known as",
+        "gloss": "is called",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -489,23 +489,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sūra śyāma jhagaṛo",
-    "english": "{2:This is the quarrel }{0:between Sūr }{1:and Shyām:}",
+    "english": "{2:that is the quarrel }{0:between Sūr }{1:and Śyāma.}",
     "words": [
       {
         "roman": "Sūra",
-        "gloss": "Surdas (the poet-devotee)",
+        "gloss": "the poet Sūrdās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śyāma",
-        "gloss": "dark-hued Lord; Kṛṣṇa",
+        "gloss": "dark one; the Lord Sūr quarrels with; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jhagaṛo",
-        "gloss": "quarrel; dispute; devotional debate",
+        "gloss": "quarrel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -554,23 +554,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aba kī bāra mohe pāra utāro",
-    "english": "{0,1,2:This time, }{5:ferry }{3:me }{4:across.}",
+    "english": "{0,1,2:This time, }{5:take }{3:me }{4:across;}",
     "words": [
       {
         "roman": "Aba",
-        "gloss": "now; this",
+        "gloss": "now",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine genitive postposition)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāra",
-        "gloss": "time; turn; occasion",
+        "gloss": "time, turn",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -582,13 +582,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāra",
-        "gloss": "across; to the far shore",
+        "gloss": "across",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "utāro",
-        "gloss": "land; disembark; ferry across / deliver (imperative)",
+        "gloss": "bring to the shore",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -625,11 +625,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Praṇa nahīṁ jāta ṭaro",
-    "english": "{0:A vow }{1,2:cannot }{3:be broken.}",
+    "english": "{0:a vow }{1,2:cannot }{3:be put aside.}",
     "words": [
       {
         "roman": "Praṇa",
-        "gloss": "vow; pledge; solemn promise",
+        "gloss": "vow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -641,13 +641,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāta",
-        "gloss": "goes; can be (passive/habitual auxiliary)",
+        "gloss": "goes, can be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭaro",
-        "gloss": "averted; turned aside; broken",
+        "gloss": "put aside",
         "concept_key": "",
         "preserve_in_english": false
       }

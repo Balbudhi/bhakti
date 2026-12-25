@@ -217,7 +217,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aba ke patajhaṛa nā mile",
-    "english": "{0,1:in this}{2: autumn}{3,4: we will not meet,}",
+    "english": "{0,1:this time, }{2:when the leaves come down,}{3,4: we will not meet again;}",
     "words": [
       {
         "roman": "Aba",
@@ -227,13 +227,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "of this / in this",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "patajhaṛa",
-        "gloss": "autumn",
+        "gloss": "the season of falling leaves",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -245,7 +245,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mile",
-        "gloss": "[we shall] meet",
+        "gloss": "meet",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -276,7 +276,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dūra paṛeṅge jāya",
-    "english": "{2:we will go}{1: and fall}{0: far away.”}",
+    "english": "{2:we will go }{1:and fall }{0:far away.”}",
     "words": [
       {
         "roman": "Dūra",
@@ -286,13 +286,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "paṛeṅge",
-        "gloss": "will fall / land",
+        "gloss": "will fall",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāya",
-        "gloss": "having gone",
+        "gloss": "going",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -453,17 +453,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Yahī jagata kī rīta hai",
-    "english": "{0,4:This is the very}{3: way}{1,2: of the world:}",
+    "english": "{0:this very thing }{4:is }{3:the way }{1,2:of the world:}",
     "words": [
       {
         "roman": "Yahī",
-        "gloss": "this very / this alone",
+        "gloss": "this very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jagata",
-        "gloss": "of the world",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -475,7 +475,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rīta",
-        "gloss": "way / custom / order",
+        "gloss": "way, custom",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -583,7 +583,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sām̐sa sām̐sa mem̐ nāma le",
-    "english": "{2:With }{0,1:every breath,}{4: utter}{3: the Name,}",
+    "english": "{2:With }{0,1:breath after breath }{4:say }{3:the Name,}",
     "words": [
       {
         "roman": "Sām̐sa",
@@ -599,19 +599,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mem̐",
-        "gloss": "in / with",
+        "gloss": "with",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nāma",
-        "gloss": "the divine Name",
+        "gloss": "the holy Name",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "le",
-        "gloss": "utter; nāma lenā means to speak or repeat the divine Name",
+        "gloss": "take, say",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -648,11 +648,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bace sām̐sa nā koī",
-    "english": "{2,3:let no }{1:breath}{0: go by without it;}",
+    "english": "{2,3:let no }{1:breath }{0:slip by without it;}",
     "words": [
       {
         "roman": "Bace",
-        "gloss": "be left over; here, pass without uttering the Name",
+        "gloss": "be left out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -713,11 +713,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kyā jāne phir sā̃s kā",
-    "english": "{0:who }{1:knows}{3,4: whether the breath}{2: will again}",
+    "english": "{0:who }{1:knows }{2:if once more }{3,4:the breath}",
     "words": [
       {
         "roman": "kyā",
-        "gloss": "what / who",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -729,7 +729,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "phir",
-        "gloss": "again / next",
+        "gloss": "again",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -778,11 +778,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āvan hoe nā hoe",
-    "english": "{1:come}{0: back}{2,3: or not?}",
+    "english": "{1:will }{0:return, }{2,3:or not?}",
     "words": [
       {
         "roman": "āvan",
-        "gloss": "coming / return",
+        "gloss": "coming",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -843,23 +843,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "burā jo dekhan maĩ calā",
-    "english": "{1:When}{3: I}{4: set out}{0,2: to look for evil,}",
+    "english": "{1:When }{3:I }{4:set out }{2:to look for }{0:the bad,}",
     "words": [
       {
         "roman": "burā",
-        "gloss": "evil / bad person",
+        "gloss": "bad person",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jo",
-        "gloss": "when / as",
+        "gloss": "when",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekhan",
-        "gloss": "to see / look for",
+        "gloss": "to look for",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -871,7 +871,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "calā",
-        "gloss": "set out / walked",
+        "gloss": "set out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -908,11 +908,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "burā nā miliyā koī",
-    "english": "{2:I found }{1,3:no }{0:evil person;}",
+    "english": "{1,3:not one }{0:bad person }{2:did I find;}",
     "words": [
       {
         "roman": "burā",
-        "gloss": "evil person / bad one",
+        "gloss": "bad person",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -924,13 +924,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "miliyā",
-        "gloss": "was found / met",
+        "gloss": "was found",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "any / anyone",
+        "gloss": "any",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -967,23 +967,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jo man khojā āpanā",
-    "english": "{0:when}{2: I searched}{3: my own}{1: mind,}",
+    "english": "{0:when }{2:I searched }{3:my own }{1:heart,}",
     "words": [
       {
         "roman": "jo",
-        "gloss": "when / as",
+        "gloss": "when",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "man",
-        "gloss": "mind / heart",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "khojā",
-        "gloss": "searched / examined",
+        "gloss": "searched",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1026,29 +1026,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mujhse burā nā koī",
-    "english": "{2,3:no one was}{1: worse}{0: than me.}",
+    "english": "{2,3:there was no one }{1:worse }{0:than me.}",
     "words": [
       {
         "roman": "mujhse",
-        "gloss": "than me / than myself",
+        "gloss": "than me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "burā",
-        "gloss": "worse / more flawed",
+        "gloss": "bad, worse",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "not / no one",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "any / anyone",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1085,23 +1085,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃gan maraṇ samān hai",
-    "english": "{0:Begging}{3: is}{2: like}{1: dying;}",
+    "english": "{0:Begging }{3:is }{2:the same as }{1:dying;}",
     "words": [
       {
         "roman": "mā̃gan",
-        "gloss": "begging / asking",
+        "gloss": "begging",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maraṇ",
-        "gloss": "death / dying",
+        "gloss": "dying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samān",
-        "gloss": "equal to / like",
+        "gloss": "the same as",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1144,11 +1144,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mat koī mā̃ge bhīkh",
-    "english": "{0,1:let no one}{2: beg for}{3: alms.}",
+    "english": "{0,1:let no one }{2:beg for }{3:alms.}",
     "words": [
       {
         "roman": "mat",
-        "gloss": "do not / let not",
+        "gloss": "do not",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1160,13 +1160,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mā̃ge",
-        "gloss": "ask for / beg",
+        "gloss": "beg for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhīkh",
-        "gloss": "alms / charity",
+        "gloss": "alms",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1262,7 +1262,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ye satagur kī sīkh",
-    "english": "{0:this is}{3: the teaching}{1,2: of the true spiritual teacher.}",
+    "english": "{0:this is }{1,2:the True Guru’s }{3:teaching.}",
     "words": [
       {
         "roman": "ye",
@@ -1272,7 +1272,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "satagur",
-        "gloss": "the true spiritual teacher",
+        "gloss": "true teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1284,7 +1284,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sīkh",
-        "gloss": "teaching / instruction",
+        "gloss": "teaching",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1327,11 +1327,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sukh meṁ kare na koye",
-    "english": "{1:In}{0: happiness,}{3,4: no one}{2: remembers God;}",
+    "english": "{1:In }{0:joy }{3,4:no one }{2:remembers God;}",
     "words": [
       {
         "roman": "Sukh",
-        "gloss": "happiness / pleasure",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1343,7 +1343,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "does; here, performs the act of remembering God, carried over from sumiran in the paired line",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1398,11 +1398,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dukh meṁ sumiran sab kare",
-    "english": "{1:in}{0: sorrow,}{3: everyone}{2,4: remembers God.}",
+    "english": "{1:in }{0:sorrow }{3:everyone }{2,4:remembers God.}",
     "words": [
       {
         "roman": "Dukh",
-        "gloss": "sorrow / distress",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1414,19 +1414,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sumiran",
-        "gloss": "remembrance of God; devotional recollection",
+        "gloss": "remembering God",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sab",
-        "gloss": "everyone / all",
+        "gloss": "everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kare",
-        "gloss": "does / performs",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1469,17 +1469,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jo sukh meṁ sumiran kare",
-    "english": "{0:If one}{3,4: remembers God}{2: in}{1: happiness,}",
+    "english": "{0:If one }{3,4:remembered God }{2:in }{1:joy,}",
     "words": [
       {
         "roman": "Jo",
-        "gloss": "whoever / if one",
+        "gloss": "whoever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukh",
-        "gloss": "happiness / comfort",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1491,13 +1491,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sumiran",
-        "gloss": "remembrance of God; devotional recollection",
+        "gloss": "remembering God",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kare",
-        "gloss": "does / performs",
+        "gloss": "does",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1534,29 +1534,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dukh kāhe ko hoye",
-    "english": "{1,2:why}{0: would sorrow}{3: arise?}",
+    "english": "{1,2:why }{3:would }{0:sorrow }{3:come?}",
     "words": [
       {
         "roman": "Dukh",
-        "gloss": "sorrow / distress",
+        "gloss": "sorrow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāhe",
-        "gloss": "why / for what",
+        "gloss": "why",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ko",
-        "gloss": "to / for",
+        "gloss": "for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hoye",
-        "gloss": "would happen / be",
+        "gloss": "would be",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1593,7 +1593,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāgā kiskā dhan hare",
-    "english": "{1:Whose}{2: wealth}{0: does the crow}{3: steal?}",
+    "english": "{1:Whose }{2:wealth }{0:does the crow }{3:carry off?}",
     "words": [
       {
         "roman": "Kāgā",
@@ -1615,7 +1615,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hare",
-        "gloss": "steals / takes away",
+        "gloss": "carries off",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1646,7 +1646,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Koyal kisko deye",
-    "english": "{1:To whom}{0: does the cuckoo}{2: give wealth?}",
+    "english": "{1:To whom }{0:does the cuckoo }{2:give any?}",
     "words": [
       {
         "roman": "Koyal",
@@ -1662,7 +1662,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "deye",
-        "gloss": "gives; wealth is carried over from the preceding question",
+        "gloss": "gives",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1705,11 +1705,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bas mīṭhā śabd sunāy ke",
-    "english": "{0:Simply}{3,4: by voicing}{1: sweet}{2: speech,}",
+    "english": "{0:Just }{3,4:by sounding }{1:sweet }{2:words,}",
     "words": [
       {
         "roman": "Bas",
-        "gloss": "merely / simply",
+        "gloss": "just",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1721,19 +1721,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "śabd",
-        "gloss": "speech / sound / word",
+        "gloss": "word, sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sunāy",
-        "gloss": "causing to hear / voicing",
+        "gloss": "letting be heard",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having [done]",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1770,7 +1770,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mīṭhā śabd sunāy ke",
-    "english": "{2,3:by voicing}{0: sweet}{1: speech,}",
+    "english": "{2,3:by sounding }{0:sweet }{1:words,}",
     "words": [
       {
         "roman": "Mīṭhā",
@@ -1780,19 +1780,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "śabd",
-        "gloss": "speech / sound / word",
+        "gloss": "word, sound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sunāy",
-        "gloss": "causing to hear / voicing",
+        "gloss": "letting be heard",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having [done]",
+        "gloss": "having done",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1829,17 +1829,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jag apnā kar leye",
-    "english": "{2,3:it makes}{0: the world}{1: its own.}",
+    "english": "{2,3:she makes }{0:the world }{1:her own.}",
     "words": [
       {
         "roman": "Jag",
-        "gloss": "the world",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apnā",
-        "gloss": "one's own",
+        "gloss": "one’s own",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1851,7 +1851,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "leye",
-        "gloss": "takes / makes for oneself",
+        "gloss": "takes",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -45,11 +45,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā...",
-    "english": "{0:Aa...}",
+    "english": "{0:Ā…}",
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "introductory melodic vocalization",
+        "gloss": "sung vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -69,11 +69,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mahādeva",
-    "english": "{0:Great God}",
+    "english": "{0:Mahādeva,}",
     "words": [
       {
         "roman": "Mahādeva",
-        "gloss": "Great God; Śiva",
+        "gloss": "great God; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -105,11 +105,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Viṣambhara jaṭājūṭa trinayana",
-    "english": "{0:Sustainer of all, }{1:crowned with matted hair, }{2:three-eyed One}",
+    "english": "{0:Sustainer of all, }{1:crowned with matted hair, }{2:three-eyed one,}",
     "words": [
       {
         "roman": "Viṣambhara",
-        "gloss": "all-nourishing sustainer of the world",
+        "gloss": "sustainer of all; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -121,7 +121,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "trinayana",
-        "gloss": "three-eyed one",
+        "gloss": "three-eyed one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -141,11 +141,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Viṣambhara",
-    "english": "{0:Sustainer of all}",
+    "english": "{0:Sustainer of all.}",
     "words": [
       {
         "roman": "Viṣambhara",
-        "gloss": "all-nourishing sustainer of the world",
+        "gloss": "sustainer of all; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -189,11 +189,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Vāghāmbara ambara bhasma caṛhāve bholānātha",
-    "english": "{4:The innocent Lord }{3:wears }{0:tiger-skin }{1:clothing }{3:and applies }{2:sacred ash}",
+    "english": "{4:Bholānātha }{3:puts on }{0:a tiger skin }{1:for his robe, }{2:and sacred ash;}",
     "words": [
       {
         "roman": "Vāghāmbara",
-        "gloss": "tiger-skin",
+        "gloss": "tiger skin",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -211,13 +211,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "caṛhāve",
-        "gloss": "applies; offers; wears",
+        "gloss": "puts on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bholānātha",
-        "gloss": "innocent Protector; Śiva",
+        "gloss": "the guileless Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -255,29 +255,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Siṅghī māla tilaka birāje",
-    "english": "{0:The yogic horn, }{1:rosary, }{2:and forehead mark }{3:shine resplendently}",
+    "english": "{0:the horn, }{1:the garland, }{2:the mark on his brow }{3:sit in splendor.}",
     "words": [
       {
         "roman": "Siṅghī",
-        "gloss": "horn-pipe (yogic horn instrument)",
+        "gloss": "horn that yogīs blow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "māla",
-        "gloss": "rosary; garland",
+        "gloss": "garland, string of beads",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tilaka",
-        "gloss": "sacred forehead mark",
+        "gloss": "mark on the brow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "birāje",
-        "gloss": "shines; is resplendently present",
+        "gloss": "sit in splendor",
         "concept_key": "",
         "preserve_in_english": false
       }

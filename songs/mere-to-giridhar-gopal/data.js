@@ -72,29 +72,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mere to giridhara gopāla",
-    "english": "{2:Giridhara }{3:Gopāla }{1:alone is }{0:mine,}",
+    "english": "{0:For me }{1:there is only }{2:Giridhara }{3:Gopāla,}",
     "words": [
       {
         "roman": "mere",
-        "gloss": "mine; for me",
+        "gloss": "mine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "indeed; truly; as for",
+        "gloss": "only, as for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giridhara",
-        "gloss": "lifter of the mountain; Kṛṣṇa",
+        "gloss": "lifter of the mountain; Kṛṣṇa; Giridhara",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gopāla",
-        "gloss": "protector of cows; Divine Cowherd; Kṛṣṇa",
+        "gloss": "protector of cows; Kṛṣṇa; Gopāla",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -125,23 +125,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dūsaro na koī",
-    "english": "there is {1:no }{0,2:other.}",
+    "english": "{1:and no }{2:one }{0:else.}",
     "words": [
       {
         "roman": "dūsaro",
-        "gloss": "second; other; another",
+        "gloss": "second, other",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not; no",
+        "gloss": "no",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "anyone; any",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -184,11 +184,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jāke sira mora mukuṭa hai",
-    "english": "{0:On whose }{1:head }{4:is }{2:a peacock-feather }{3:crown,}",
+    "english": "{0:He on whose }{1:head }{4:is }{2:the peacock-feather }{3:crown,}",
     "words": [
       {
         "roman": "jāke",
-        "gloss": "on whose; whose",
+        "gloss": "on whose",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -200,19 +200,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mora",
-        "gloss": "peacock; peacock feather",
+        "gloss": "peacock feather",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mukuṭa",
-        "gloss": "crown; diadem",
+        "gloss": "crown",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is; rests",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -243,23 +243,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mero pati soī",
-    "english": "{2:that very one }is {0:my }{1:husband.}",
+    "english": "{2:he alone is }{0:my }{1:husband.}",
     "words": [
       {
         "roman": "mero",
-        "gloss": "my; mine",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pati",
-        "gloss": "husband; protector and sustaining partner",
+        "gloss": "husband",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "soī",
-        "gloss": "that very one; he",
+        "gloss": "he and no other",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -296,7 +296,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tāta māta bhrāta bandhu",
-    "english": "{0:Father, }{1:mother, }{2:brother, }{3:kinsman—}",
+    "english": "{0:Father, }{1:mother, }{2:brother, }{3:kinsman:}",
     "words": [
       {
         "roman": "tāta",
@@ -318,7 +318,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bandhu",
-        "gloss": "kinsman; relative; friend",
+        "gloss": "kinsman",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -349,23 +349,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "apano na koī",
-    "english": "{1:no }{2:one }is {0:my own.}",
+    "english": "{1:not }{2:one }{0:is my own.}",
     "words": [
       {
         "roman": "apano",
-        "gloss": "one's own; my own",
+        "gloss": "one’s own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "not; no",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "anyone; any",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -408,23 +408,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chhā̃ḍi daī kula kī kāni",
-    "english": "{0,1:I have cast aside }{4:regard }{3:for }{2:family honor;}",
+    "english": "{0,1:I have thrown off }{4:all care }{3:for }{2:family honor;}",
     "words": [
       {
         "roman": "chhā̃ḍi",
-        "gloss": "having abandoned; having cast off",
+        "gloss": "having let go",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "daī",
-        "gloss": "gave; [vector verb marking completion of abandonment]",
+        "gloss": "gave, done with it",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kula",
-        "gloss": "lineage; family; clan",
+        "gloss": "family",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -436,7 +436,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāni",
-        "gloss": "social modesty; propriety; family honor; societal regard",
+        "gloss": "regard for honor",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -467,7 +467,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kahā kari koī",
-    "english": "{0:what }{1:can }{2:anyone }{1:do?}",
+    "english": "{0:what }{1:can }{2:anyone }{1:do to me?}",
     "words": [
       {
         "roman": "kahā",
@@ -477,13 +477,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kari",
-        "gloss": "can do; will do",
+        "gloss": "will do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koī",
-        "gloss": "anyone; any",
+        "gloss": "anyone",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -514,7 +514,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mū̃ge motī utāre",
-    "english": "{2:I took off }{0:corals }and {1:pearls,}",
+    "english": "{2:I took off }{0:my corals }{1:and pearls}",
     "words": [
       {
         "roman": "mū̃ge",
@@ -530,7 +530,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "utāre",
-        "gloss": "took off; removed; cast aside",
+        "gloss": "took off",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -555,17 +555,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "banamālā poī",
-    "english": "{1:and strung }{0:a forest garland.}",
+    "english": "{1:and strung }{0:a garland of forest flowers.}",
     "words": [
       {
         "roman": "banamālā",
-        "gloss": "forest garland; garland of wild flowers",
+        "gloss": "garland of forest flowers",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "poī",
-        "gloss": "strung; threaded",
+        "gloss": "strung",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -608,7 +608,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ãsuana jala sī̃chi sī̃chi ke",
-    "english": "{2:Watering }{3,4:again and again }{0,1:with my tears,}",
+    "english": "{2:Watering, }{3,4:watering it }{0:with my tears’ }{1:own water,}",
     "words": [
       {
         "roman": "ãsuana",
@@ -624,19 +624,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sī̃chi",
-        "gloss": "having watered; watering",
+        "gloss": "watering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sī̃chi",
-        "gloss": "watering (reduplicated for continuous/repeated action)",
+        "gloss": "watering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ke",
-        "gloss": "having done / with (absolutive particle)",
+        "gloss": "having",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -661,17 +661,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prema-beli boī",
-    "english": "{1:I planted }{0:the creeper of love.}",
+    "english": "{1:I planted }{0:the vine of love.}",
     "words": [
       {
         "roman": "prema-beli",
-        "gloss": "creeper of love; love-vine",
+        "gloss": "vine of love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "boī",
-        "gloss": "planted; sowed",
+        "gloss": "planted",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -708,29 +708,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhakta dekhi rājī huī",
-    "english": "{1:Seeing }{0:the devotees, }{3:I became }{2:joyful;}",
+    "english": "{1:Seeing }{0:the devotees, }{3:I grew }{2:glad;}",
     "words": [
       {
         "roman": "bhakta",
-        "gloss": "devotees; devotee",
+        "gloss": "devotees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekhi",
-        "gloss": "having seen; seeing",
+        "gloss": "seeing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rājī",
-        "gloss": "pleased; joyful; contented",
+        "gloss": "glad",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "huī",
-        "gloss": "became; was",
+        "gloss": "became",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -765,19 +765,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "jagata",
-        "gloss": "world; worldly people",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dekhi",
-        "gloss": "having seen; seeing",
+        "gloss": "seeing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "roī",
-        "gloss": "wept; cried",
+        "gloss": "wept",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -814,29 +814,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mīrā dāsī lāla giridhara",
-    "english": "{0:Mira is }{1:the handmaiden }{2:of beloved }{3:Giridhar;}",
+    "english": "{0:Mīrā is }{1:your servant, }{2:dear }{3:Giridhara:}",
     "words": [
       {
         "roman": "mīrā",
-        "gloss": "poet-saint herself",
+        "gloss": "the poet, signing her song",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāsī",
-        "gloss": "handmaiden; female servant / devotee",
+        "gloss": "servant woman",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lāla",
-        "gloss": "beloved boy; Kṛṣṇa",
+        "gloss": "darling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "giridhara",
-        "gloss": "lifter of the mountain; Kṛṣṇa",
+        "gloss": "lifter of the mountain; Kṛṣṇa; Giridhara",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -867,11 +867,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tāro aba mohī",
-    "english": "{0:ferry }{2:me }{0:across }{1:now!}",
+    "english": "{0:carry }{2:me }{0:across }{1:now!}",
     "words": [
       {
         "roman": "tāro",
-        "gloss": "deliver; ferry across; liberate",
+        "gloss": "carry across",
         "concept_key": "",
         "preserve_in_english": false
       },

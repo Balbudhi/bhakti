@@ -101,17 +101,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cāla siriṛīku jibā re sabhieṁ se parā sāiṅka ghara",
-    "english": "{0:Come, }{4:everyone, }{2:let us go }{1:to Shirdi; }{3:oh, }{5:that }{6:is indeed }{7:Sai's }{8:home.}",
+    "english": "{0:Come, }{2:let’s go }{1:to Śirḍī, }{3,4:everyone! }{5:That }{6:is, after all, }{7:Sāī’s }{8:home,}",
     "words": [
       {
         "roman": "cāla",
-        "gloss": "come / let us go",
+        "gloss": "come",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siriṛīku",
-        "gloss": "to Shirdi",
+        "gloss": "to village in Maharashtra; home of Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -141,13 +141,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "parā",
-        "gloss": "indeed / after all",
+        "gloss": "after all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāiṅka",
-        "gloss": "of the revered Master; Sāī",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -202,23 +202,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prasanna badane birājita yahiṁ sāinātha abatāra",
-    "english": "{3:Where }{4:Lord Sai, }{5:the incarnation, }{2:sits resplendent }{0:with a serene }{1:countenance.}",
+    "english": "{3:where }{4:Lord Sāī }{5:the avatar }{2:sits in splendor, }{1:his face }{0:full of grace.}",
     "words": [
       {
         "roman": "prasanna",
-        "gloss": "gracious / serene",
+        "gloss": "gracious; glad",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "badane",
-        "gloss": "with [gracious] countenance",
+        "gloss": "with a face",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "birājita",
-        "gloss": "resplendently seated / manifest",
+        "gloss": "seated in splendor",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -230,13 +230,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāinātha",
-        "gloss": "Lord and Master; Sāī",
+        "gloss": "holy lord; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "abatāra",
-        "gloss": "incarnation",
+        "gloss": "one who has descended among us",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -291,11 +291,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "siriṛi gāom̐re prati gurubāre bhakataṅka jame bhiṛa",
-    "english": "{0:In Shirdi }{1:village }{2:every }{3:Thursday, }{6:a crowd }{4:of devotees }{5:gathers.}",
+    "english": "{0:In Śirḍī }{1:village, }{2:every }{3:Thursday, }{4:the devotees }{5:gather }{6:in crowds.}",
     "words": [
       {
         "roman": "siriṛi",
-        "gloss": "Shirdi",
+        "gloss": "village in Maharashtra; home of Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -313,7 +313,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gurubāre",
-        "gloss": "on Thursday",
+        "gloss": "on Thursday, the Guru’s day",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -325,7 +325,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jame",
-        "gloss": "gathers / forms",
+        "gloss": "gathers",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -380,11 +380,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "uṭhiba pāliṅki sāināthaṅkara helāṇi lokaṅka meḷa",
-    "english": "{1:The palanquin }{2:of Lord Sai }{0:will be raised; }{5:the gathering }{4:of people }{3:has already formed.}",
+    "english": "{2:Lord Sāī’s }{1:palanquin }{0:will soon be lifted; }{4:the people }{3:have already }{5:gathered.}",
     "words": [
       {
         "roman": "uṭhiba",
-        "gloss": "will be lifted / will set out",
+        "gloss": "will be lifted",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -396,7 +396,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāināthaṅkara",
-        "gloss": "of the Lord and Master; Sāī",
+        "gloss": "holy lord; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -414,7 +414,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "meḷa",
-        "gloss": "gathering / assembly",
+        "gloss": "gathering",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -469,7 +469,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāliṅki bhitare birājita sāi citrapaṭa rūpa nei",
-    "english": "{1:Inside }{0:the palanquin }{3:sits Sai }{2:resplendent, }{6:taking }{5:the form }{4:of a portrait.}",
+    "english": "{1:Inside }{0:the palanquin }{3:Sāī }{2:sits in splendor, }{6:come }{5:in the form }{4:of a painted portrait.}",
     "words": [
       {
         "roman": "pāliṅki",
@@ -485,19 +485,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "birājita",
-        "gloss": "resplendently seated / manifest",
+        "gloss": "seated in splendor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāi",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "citrapaṭa",
-        "gloss": "portrait / painted image",
+        "gloss": "painted portrait",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -509,7 +509,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nei",
-        "gloss": "taking / assuming",
+        "gloss": "having taken",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -570,7 +570,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktamāne parā bāhaka bādaka bhakte yāānti nāci gāi",
-    "english": "{0:The devotees }{1:indeed are }{2:the bearers }{3:and musicians; }{4:the devotees }{5:proceed }{6:dancing }{7:and singing.}",
+    "english": "{2:The bearers }{3:and musicians }{0:are devotees, }{1:after all; }{4:devotees }{5:go along }{6:dancing }{7:and singing.}",
     "words": [
       {
         "roman": "bhaktamāne",
@@ -580,13 +580,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "parā",
-        "gloss": "indeed / after all",
+        "gloss": "after all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāhaka",
-        "gloss": "carriers / bearers",
+        "gloss": "bearers",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -604,7 +604,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yāānti",
-        "gloss": "they go / proceed",
+        "gloss": "go along",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -677,17 +677,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bāje re mahurī khoḷa karatāḷa raṇaśiṅgā bherī bājā",
-    "english": "{1:Oh, }{2:the reed pipe, }{3:drum, }{4:cymbals, }{5:battle horn, }{6:kettledrum }{7:and other instruments }{0:ring out!}",
+    "english": "{0:They ring out, }{1:oh, }{2:reed pipe, }{3:drum }{4:and cymbals, }{5:war horn, }{6:kettledrum, }{7:the whole band!}",
     "words": [
       {
         "roman": "bāje",
-        "gloss": "resounds / plays",
+        "gloss": "sound out",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "O",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -699,19 +699,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "khoḷa",
-        "gloss": "double-headed drum",
+        "gloss": "two-headed clay drum",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karatāḷa",
-        "gloss": "cymbals",
+        "gloss": "hand cymbals",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raṇaśiṅgā",
-        "gloss": "battle horn",
+        "gloss": "war horn",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -723,7 +723,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bājā",
-        "gloss": "musical instruments",
+        "gloss": "instruments; band",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -772,23 +772,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "siriṛi gaḷire bije karuchanti siriṛira mahārājā",
-    "english": "{1:In the lanes }{0:of Shirdi, }{5:the Great King }{4:of Shirdi }{3:makes }{2:his royal progress.}",
+    "english": "{1:Through the lanes }{0:of Śirḍī }{2,3:rides in procession }{5:the great king }{4:of Śirḍī.}",
     "words": [
       {
         "roman": "siriṛi",
-        "gloss": "Shirdi",
+        "gloss": "village in Maharashtra; home of Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaḷire",
-        "gloss": "in the lanes",
+        "gloss": "through the lanes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bije",
-        "gloss": "ceremonial procession / royal progress",
+        "gloss": "setting out of a king or deity in procession",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -800,13 +800,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "siriṛira",
-        "gloss": "of Shirdi",
+        "gloss": "of Śirḍī, home of Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahārājā",
-        "gloss": "great king",
+        "gloss": "great king; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -867,17 +867,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paṛuchhi cāmara biñce ke atara rośaṇī maśāla nei",
-    "english": "{1:The fly-whisk }{0:is waved, }{3:someone }{2:sprinkles }{4:perfumed essence, }{7:bearing }{6:torches }{5:for illumination.}",
+    "english": "{1:Fly-whisks }{0:wave, }{3:someone }{2:sprinkles }{4:attar, }{6:torches }{7:are carried }{5:for light,}",
     "words": [
       {
         "roman": "paṛuchhi",
-        "gloss": "is waved / falls",
+        "gloss": "is being waved",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cāmara",
-        "gloss": "fly-whisk",
+        "gloss": "yak-tail whisk waved over kings and deities",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -895,13 +895,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "atara",
-        "gloss": "perfumed essence",
+        "gloss": "attar; flower perfume",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rośaṇī",
-        "gloss": "illumination",
+        "gloss": "light",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -913,7 +913,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nei",
-        "gloss": "carrying / taking",
+        "gloss": "carrying",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -974,7 +974,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāi cālichanti bhagati āmāne jaya jaya sāi kahi",
-    "english": "{3:We }{1:keep on }{0:singing }{2:devotional songs, }{7:calling out }{4:victory, }{5:victory }{6:to Sai!}",
+    "english": "{3:and we }{1:walk on }{0:singing }{2:our devotion, }{7:crying }{4:“Victory, }{5:victory }{6:to Sāī!”}",
     "words": [
       {
         "roman": "gāi",
@@ -984,13 +984,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "cālichanti",
-        "gloss": "continue to go on",
+        "gloss": "keep walking on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagati",
-        "gloss": "devotional chants",
+        "gloss": "devotion; songs of devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1002,25 +1002,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory / hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory / hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāi",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kahi",
-        "gloss": "calling out / saying",
+        "gloss": "saying; crying out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1069,23 +1069,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yoga samādhire sāi yogīrāja śoichanti mandirare",
-    "english": "{0:In yogic }{1:meditative absorption, }{2:Sāī, }{3:the king of yogis, }{4:rests }{5:in the temple.}",
+    "english": "{0:In yoga’s }{1:deep absorption }{2:Sāī, }{3:king of yogis, }{4:lies resting }{5:in the temple.}",
     "words": [
       {
         "roman": "yoga",
-        "gloss": "yogic; pertaining to spiritual discipline",
+        "gloss": "of yoga",
         "concept_key": "yoga",
         "preserve_in_english": false
       },
       {
         "roman": "samādhire",
-        "gloss": "in meditative absorption",
+        "gloss": "in deep absorption",
         "concept_key": "samadhi",
         "preserve_in_english": false
       },
       {
         "roman": "sāi",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1097,7 +1097,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śoichanti",
-        "gloss": "rests / sleeps",
+        "gloss": "lies sleeping",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1158,35 +1158,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pratimā rūpare birājita sāi samādhi mandira ghare",
-    "english": "{1:In the form }{0:of a sculpted image, }{3:Sāī }{2:sits resplendent }{6:in the chamber }{4:of the tomb }{5:temple.}",
+    "english": "{1:In the form }{0:of a carved image }{3:Sāī }{2:sits in splendor }{6:in the chamber }{4:of his tomb }{5:temple.}",
     "words": [
       {
         "roman": "pratimā",
-        "gloss": "sculpted image / idol",
+        "gloss": "carved image",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūpare",
-        "gloss": "in the form of",
+        "gloss": "in the form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "birājita",
-        "gloss": "resplendently seated / manifest",
+        "gloss": "seated in splendor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāi",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samādhi",
-        "gloss": "tomb; here Sāī Bābā’s burial shrine",
+        "gloss": "tomb; Sāī Bābā’s burial shrine",
         "concept_key": "samadhi",
         "preserve_in_english": false
       },
@@ -1259,17 +1259,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghare ghare āji lāgiachi parā sadā ānandara līḷā",
-    "english": "{0:In every }{1:home }{2:today, }{4:indeed, }{7:the divine play }{5:of perpetual }{6:bliss }{3:is underway.}",
+    "english": "{4:Why, }{0:in home }{1:after home }{2:today }{7:the play }{5:of unending }{6:joy }{3:goes on.}",
     "words": [
       {
         "roman": "ghare",
-        "gloss": "in every home",
+        "gloss": "in home",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghare",
-        "gloss": "in every home",
+        "gloss": "in home",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1281,25 +1281,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāgiachi",
-        "gloss": "is underway / takes place",
+        "gloss": "is going on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parā",
-        "gloss": "indeed / surely",
+        "gloss": "indeed; you know",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadā",
-        "gloss": "ever",
+        "gloss": "unending",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānandara",
-        "gloss": "of bliss",
+        "gloss": "of joy",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1360,7 +1360,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhagata pilāe guru agaṇāre ānande karanti kheḷā",
-    "english": "{0:The devotee }{1:children }{5,6:play }{4:joyfully }{3:in the courtyard }{2:of the Guru.}",
+    "english": "{0:The devotees, }{1:children all, }{5,6:play }{4:for joy }{3:in the courtyard }{2:of the Guru.}",
     "words": [
       {
         "roman": "bhagata",
@@ -1388,19 +1388,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānande",
-        "gloss": "joyfully / in bliss",
+        "gloss": "joyfully",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karanti",
-        "gloss": "make / perform",
+        "gloss": "do; make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kheḷā",
-        "gloss": "play / games",
+        "gloss": "play; games",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1497,17 +1497,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ananta koṭī brahmāṇḍa nāyaka rājādhirāja yogīrāja saccidānanda samartha sadguru śrī sāinātha mahārāja kī jaya",
-    "english": "{13:Victory }{12:to }{3:the sovereign }{0:of infinite }{1:millions }{2:of universes, }{4:King of kings, }{5:King of yogis, }{6:existence-consciousness-bliss, }{7:all-capable }{8:True Master, }{9:Holy }{10:Lord Sai, }{11:the Great King!}",
+    "english": "{13:Victory }{12:to }{3:the ruler }{0:of endless }{1:millions }{2:of universes, }{4:King of kings, }{5:King of yogis, }{6:Being, Consciousness and Bliss, }{7:all-powerful }{8:True Guru, }{9:holy }{10:Lord Sāī, }{11:the great king!}",
     "words": [
       {
         "roman": "ananta",
-        "gloss": "infinite",
+        "gloss": "endless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koṭī",
-        "gloss": "ten million / countless",
+        "gloss": "ten million",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1519,7 +1519,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāyaka",
-        "gloss": "master / sovereign",
+        "gloss": "ruler; leader",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1537,31 +1537,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "saccidānanda",
-        "gloss": "existence-consciousness-bliss",
+        "gloss": "being, consciousness and bliss",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samartha",
-        "gloss": "all-capable",
+        "gloss": "able to do all things",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadguru",
-        "gloss": "true spiritual master",
+        "gloss": "true Guru",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "holy / venerable",
+        "gloss": "holy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāinātha",
-        "gloss": "Lord and Master; Sāī",
+        "gloss": "holy lord; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1579,7 +1579,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory / hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1622,17 +1622,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī sāinātha mahārāja kī jaya",
-    "english": "{4:Victory }{3:to }{0:Holy }{1:Lord Sai, }{2:the Great King!}",
+    "english": "{4:Victory }{3:to }{0:holy }{1:Lord Sāī, }{2:the great king!}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "holy / venerable",
+        "gloss": "holy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāinātha",
-        "gloss": "Lord and Master; Sāī",
+        "gloss": "holy lord; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1650,7 +1650,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory / hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       }

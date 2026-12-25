@@ -31,7 +31,7 @@ window.SONG_META = {
 window.SONG_LINES = {
   "jab_dil_udaas_ho_to": {
     "roman": "Jab dil udās ho to",
-    "english": "{0:When}{1: the heart}{2,3: is despondent…}",
+    "english": "{0:When }{1:your heart }{2,3:is sad…}",
     "words": [
       {
         "roman": "Jab",
@@ -43,11 +43,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "udās",
-        "gloss": "sad, despondent"
+        "gloss": "sad"
       },
       {
         "roman": "ho to",
-        "gloss": "if it becomes"
+        "gloss": "is, then"
       }
     ],
     "source": "जब दिल उदास हो तो",
@@ -87,11 +87,11 @@ window.SONG_LINES = {
   },
   "sai_ka_naam_lena": {
     "roman": "Sāīṅ kā nām lenā",
-    "english": "{3:…take}{0,1: Sai’s}{2: name.}",
+    "english": "{3:…say }{0,1:Sāī’s }{2:name.}",
     "words": [
       {
         "roman": "Sāīṅ",
-        "gloss": "revered Master; Sāī"
+        "gloss": "holy master; the one whose name is a comfort; Sāī Bābā"
       },
       {
         "roman": "kā",
@@ -99,11 +99,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "name; here, Sāī’s name"
+        "gloss": "name"
       },
       {
         "roman": "lenā",
-        "gloss": "to take, repeat"
+        "gloss": "to take on the lips"
       }
     ],
     "source": "साईं का नाम लेना",
@@ -137,7 +137,7 @@ window.SONG_LINES = {
   },
   "jeevan_soona_lage_to": {
     "roman": "Jīvan sūnā lage to",
-    "english": "{3:When}{0: life}{2: feels}{1: empty…}",
+    "english": "{3:When }{0:life }{2:feels }{1:empty…}",
     "words": [
       {
         "roman": "Jīvan",
@@ -145,15 +145,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "sūnā",
-        "gloss": "empty, desolate"
+        "gloss": "empty"
       },
       {
         "roman": "lage",
-        "gloss": "feels, appears"
+        "gloss": "feels"
       },
       {
         "roman": "to",
-        "gloss": "then, if"
+        "gloss": "then"
       }
     ],
     "source": "जीवन सूना लगे तो",
@@ -187,7 +187,7 @@ window.SONG_LINES = {
   },
   "jab_aafat_ghere_tujhko": {
     "roman": "Jab āfat ghere tujhko",
-    "english": "{0:When}{1: calamity}{2: surrounds}{3: you…}",
+    "english": "{0:When }{1:trouble }{2:closes in }{3:on you…}",
     "words": [
       {
         "roman": "Jab",
@@ -195,7 +195,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āfat",
-        "gloss": "calamity, trouble"
+        "gloss": "trouble, disaster"
       },
       {
         "roman": "ghere",
@@ -237,7 +237,7 @@ window.SONG_LINES = {
   },
   "sab_chhod_de_tera_saath": {
     "roman": "Sab chhoṛ de terā sāth",
-    "english": "When {0:everyone }{1:leaves }{2:your }{3:side…}",
+    "english": "{0:When everyone }{1:leaves }{2:your }{3:side…}",
     "words": [
       {
         "roman": "Sab",
@@ -253,7 +253,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāth",
-        "gloss": "company, companionship"
+        "gloss": "company"
       }
     ],
     "source": "सब छोड़ दे तेरा साथ",
@@ -293,7 +293,7 @@ window.SONG_LINES = {
   },
   "jab_kahin_na_mile_sahaara": {
     "roman": "Jab kahīṅ na mile sahārā",
-    "english": "{0:When}{2: no}{3: support}{2: is found}{1: anywhere…}",
+    "english": "{0:When }{1:nowhere }{2:is there }{3:any help…}",
     "words": [
       {
         "roman": "Jab",
@@ -309,7 +309,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sahārā",
-        "gloss": "support, refuge"
+        "gloss": "support"
       }
     ],
     "source": "जब कहीं न मिले सहारा",
@@ -349,7 +349,7 @@ window.SONG_LINES = {
   },
   "jeevan_ka_har_din_to": {
     "roman": "Jīvan kā har din to",
-    "english": "{0,1:Life’s }{2,3:days, }{4:indeed…}",
+    "english": "{2:Each }{3:day }{1:of }{0:life, }{4:after all…}",
     "words": [
       {
         "roman": "Jīvan",
@@ -369,7 +369,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed"
+        "gloss": "after all"
       }
     ],
     "source": "जीवन का हर दिन तो",
@@ -409,11 +409,11 @@ window.SONG_LINES = {
   },
   "roshan_nahin_hota": {
     "roman": "Roshan nahīṅ hotā",
-    "english": "…{2:are }{1:not }all {0:bright.}",
+    "english": "{1:…cannot }{2:be }{0:bright.}",
     "words": [
       {
         "roman": "Roshan",
-        "gloss": "bright, illumined"
+        "gloss": "bright"
       },
       {
         "roman": "nahīṅ",
@@ -421,7 +421,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hotā",
-        "gloss": "becomes, is"
+        "gloss": "is"
       }
     ],
     "source": "रोशन नहीं होता",
@@ -449,7 +449,7 @@ window.SONG_LINES = {
   },
   "jab_shaam_nazar_aaye_to": {
     "roman": "Jab śām nazar āe to",
-    "english": "{0,3:When}{1: evening}{2: comes into view…}",
+    "english": "{0,3:When }{1:evening }{2:comes into sight…}",
     "words": [
       {
         "roman": "Jab",
@@ -465,7 +465,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "then, if"
+        "gloss": "then"
       }
     ],
     "source": "जब शाम नज़र आए तो",
@@ -505,7 +505,7 @@ window.SONG_LINES = {
   },
   "is_ghat_ka_kya_bharosa": {
     "roman": "Is ghaṭ kā kyā bharosā",
-    "english": "{3:What certainty is there}{2: of}{0: this}{1: body…?}",
+    "english": "{3:What trust can you put }{2:in }{0:this }{1:clay jar of a body…?}",
     "words": [
       {
         "roman": "Is",
@@ -513,7 +513,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghaṭ",
-        "gloss": "body, vessel"
+        "gloss": "clay jar; here the body"
       },
       {
         "roman": "kā",
@@ -521,7 +521,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kyā bharosā",
-        "gloss": "what certainty, what reliance"
+        "gloss": "what trust"
       }
     ],
     "source": "इस घट का क्या भरोसा",
@@ -561,23 +561,23 @@ window.SONG_LINES = {
   },
   "ye_kabhi_bhi_chhoot_jaaye": {
     "roman": "Ye kabhī bhī chhūṭ jāe",
-    "english": "{0:It}{3,4: may fall away}{1,2: at any time.}",
+    "english": "{0:It }{3,4:may slip away }{1,2:at any time.}",
     "words": [
       {
         "roman": "Ye",
-        "gloss": "it, this"
+        "gloss": "it"
       },
       {
         "roman": "kabhī",
-        "gloss": "ever, at any time"
+        "gloss": "any time"
       },
       {
         "roman": "bhī",
-        "gloss": "also, even"
+        "gloss": "even"
       },
       {
         "roman": "chhūṭ",
-        "gloss": "be released, fall away"
+        "gloss": "slip away"
       },
       {
         "roman": "jāe",
@@ -621,7 +621,7 @@ window.SONG_LINES = {
   },
   "jab_aakhiri_saans_chale_to": {
     "roman": "Jab ākhirī sāṅs chale to",
-    "english": "{0,4:When}{1: your last}{2,3: breath leaves you…}",
+    "english": "{0,4:When }{1:your last }{2:breath }{3:is leaving…}",
     "words": [
       {
         "roman": "Jab",
@@ -629,7 +629,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ākhirī",
-        "gloss": "last, final"
+        "gloss": "last"
       },
       {
         "roman": "sāṅs",
@@ -637,11 +637,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "chale",
-        "gloss": "moves, proceeds"
+        "gloss": "moves off"
       },
       {
         "roman": "to",
-        "gloss": "then, if"
+        "gloss": "then"
       }
     ],
     "source": "जब आख़िरी सांस चले तो",

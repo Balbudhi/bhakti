@@ -74,11 +74,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sundara te dhyāna ubhe viṭevārī",
-    "english": "{0:Beautiful} is {1:that} {2:divine form}, {3:standing} {4:upon the brick,}",
+    "english": "{0:How beautiful, }{1:that }{2:vision }{3:standing }{4:on the brick,}",
     "words": [
       {
         "roman": "Sundara",
-        "gloss": "beautiful; auspiciously lovely",
+        "gloss": "beautiful",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -90,19 +90,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhyāna",
-        "gloss": "object of meditation; divine form",
+        "gloss": "the form one dwells on in meditation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ubhe",
-        "gloss": "standing; upright",
+        "gloss": "standing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viṭevārī",
-        "gloss": "upon the brick",
+        "gloss": "on the brick; where Viṭṭhal waits for his devotee Puṇḍalīka",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -133,7 +133,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kara kaṭāvarī ṭhevuniyā",
-    "english": "{0:hands} {2:placed} {1:upon the waist,}",
+    "english": "{0:hands }{2:resting }{1:on his waist!}",
     "words": [
       {
         "roman": "Kara",
@@ -143,13 +143,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṭāvarī",
-        "gloss": "upon the hips / waist",
+        "gloss": "on the waist",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭhevuniyā",
-        "gloss": "having placed / resting",
+        "gloss": "having placed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -180,11 +180,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sundara te dhyāna",
-    "english": "{0:Beautiful} is {1:that} {2:divine form,}",
+    "english": "{0:how beautiful, }{1:that }{2:vision!}",
     "words": [
       {
         "roman": "Sundara",
-        "gloss": "beautiful; auspiciously lovely",
+        "gloss": "beautiful",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -196,7 +196,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhyāna",
-        "gloss": "object of meditation; divine form",
+        "gloss": "the form one dwells on in meditation",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -233,29 +233,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tuḷasīhāra gaḷā kāse pītāmbara",
-    "english": "{0:A garland of tulsi} {1:at the neck,} {3:yellow silk} {2:at the waist,}",
+    "english": "{0:A garland of tulsī }{1:at his neck, }{3:yellow silk }{2:at his waist:}",
     "words": [
       {
         "roman": "Tuḷasīhāra",
-        "gloss": "garland of holy basil (tulsi)",
+        "gloss": "garland of holy basil",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaḷā",
-        "gloss": "at / around the neck",
+        "gloss": "at the neck",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāse",
-        "gloss": "at / tucked in the waist-cloth / waist",
+        "gloss": "at the waist",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pītāmbara",
-        "gloss": "yellow silk garment",
+        "gloss": "yellow silk",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -280,17 +280,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āvaḍe nirantara",
-    "english": "{1:Forever} {0:dear to me,}",
+    "english": "{0:I love it }{1:always,}",
     "words": [
       {
         "roman": "Āvaḍe",
-        "gloss": "is beloved; is dear; pleases",
+        "gloss": "is dear; I love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirantara",
-        "gloss": "ceaselessly; continuously; forever",
+        "gloss": "always; without a break",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -327,29 +327,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āvaḍe nirantara teci rūpa",
-    "english": "{2:That very} {3:form} is {1:forever} {0:dear to me,}",
+    "english": "{1:always }{0:I love }{2:that very }{3:form.}",
     "words": [
       {
         "roman": "Āvaḍe",
-        "gloss": "is beloved; is dear; pleases",
+        "gloss": "is dear; I love",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirantara",
-        "gloss": "ceaselessly; continuously; forever",
+        "gloss": "always; without a break",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "teci",
-        "gloss": "that very; that alone",
+        "gloss": "that very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūpa",
-        "gloss": "form; divine appearance",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -380,23 +380,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Makarakuṇḍale taḷapatī śravaṇī",
-    "english": "{0:Makara-shaped earrings} {1:gleam} {2:upon the ears,}",
+    "english": "{0:Makara earrings }{1:flash }{2:at his ears,}",
     "words": [
       {
         "roman": "Makarakuṇḍale",
-        "gloss": "makara-shaped / crocodile-shaped ear-ornaments",
+        "gloss": "earrings shaped like the makara, the sea-creature",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taḷapatī",
-        "gloss": "gleam; flash; shine brightly",
+        "gloss": "flash; blaze",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śravaṇī",
-        "gloss": "in / on the ears",
+        "gloss": "at the ears",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -419,7 +419,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Ā...",
-        "gloss": "ah (vocal melodic elaboration / musical exclamation)",
+        "gloss": "ah, sung as melody",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -450,23 +450,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kaṇṭhī kaustubhamaṇī virājita",
-    "english": "{0:At the throat,} {1:the Kaustubha gem} is {2:resplendent,}",
+    "english": "{1:and the Kaustubha jewel }{2:shines }{0:at his throat.}",
     "words": [
       {
         "roman": "Kaṇṭhī",
-        "gloss": "at / on the throat / neck",
+        "gloss": "at the throat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaustubhamaṇī",
-        "gloss": "Viṣṇu’s jewel, worn here at the throat",
+        "gloss": "Viṣṇu’s jewel, risen from the churned ocean",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "virājita",
-        "gloss": "resplendent; radiant; gracefully adorning",
+        "gloss": "shining in splendor",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -515,11 +515,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tukā mhaṇe mājhe heci sarva sukha",
-    "english": "{0:Tukā} {1:says,} {3:this alone} is {4:all} {2:my} {5:joy:}",
+    "english": "{0:Tukā }{1:says: }{3:this }{4:is all }{2:my }{5:joy.}",
     "words": [
       {
         "roman": "Tukā",
-        "gloss": "Tukārām, using his poetic signature Tukā",
+        "gloss": "Tukārām, the poet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -537,19 +537,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "heci",
-        "gloss": "this very [thing]; this alone",
+        "gloss": "just this",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarva",
-        "gloss": "all; entire; whole",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sukha",
-        "gloss": "joy; happiness; bliss",
+        "gloss": "joy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -574,17 +574,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāhīna śrīmukha",
-    "english": "{0:I shall behold} {1:the sacred face,}",
+    "english": "{0:I will gaze on }{1:his blessed face,}",
     "words": [
       {
         "roman": "Pāhīna",
-        "gloss": "I shall behold; I will gaze upon",
+        "gloss": "I will look at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrīmukha",
-        "gloss": "the sacred/radiant face (of the Lord)",
+        "gloss": "blessed face; radiant face",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -615,23 +615,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pāhīna śrīmukha āvaḍīne",
-    "english": "{0:I shall behold} {1:the sacred face} {2:with deep love.}",
+    "english": "{0:I will gaze on }{1:his blessed face }{2:with love.}",
     "words": [
       {
         "roman": "Pāhīna",
-        "gloss": "I shall behold; I will gaze upon",
+        "gloss": "I will look at",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrīmukha",
-        "gloss": "the sacred/radiant face (of the Lord)",
+        "gloss": "blessed face; radiant face",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvaḍīne",
-        "gloss": "with deep love; with fond delight; lovingly",
+        "gloss": "with love",
         "concept_key": "",
         "preserve_in_english": false
       }

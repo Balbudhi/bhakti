@@ -73,7 +73,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kṣīrābdhi śayanā",
-    "english": "{1:O you who recline} {0:on the ocean of milk},",
+    "english": "{1:You who recline}{0: on the ocean of milk,}",
     "words": [
       {
         "roman": "kṣīrābdhi",
@@ -81,7 +81,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śayanā",
-        "gloss": "one reclining; vocative address"
+        "gloss": "you who recline"
       }
     ],
     "nameTable": false,
@@ -117,7 +117,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kamalamu sūryuniki eduru cūcinaṭṭu",
-    "english": "{3:as} {0:the lotus} {2,3:waits expectantly} {1:for the sun},",
+    "english": "{3:just as}{0: the lotus}{2: keeps its gaze}{1: on the sun,}",
     "words": [
       {
         "roman": "kamalamu",
@@ -125,15 +125,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "sūryuniki",
-        "gloss": "toward the sun; for the sun"
+        "gloss": "toward the sun"
       },
       {
         "roman": "eduru",
-        "gloss": "in expectation; facing"
+        "gloss": "facing, looking toward"
       },
       {
         "roman": "cūcinaṭṭu",
-        "gloss": "as it watched or awaited"
+        "gloss": "just as it gazes"
       }
     ],
     "nameTable": false,
@@ -187,7 +187,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nā hṛdaya padmamu ravimaṃḍala vartivaina nīkeduru cūcucunnadi",
-    "english": "{0:my} {1:heart’s} {2:lotus} {6:waits} {5:for you}, {4:who dwell} {3:in the sun’s orb}.",
+    "english": "{0:my}{1: heart’s}{2: lotus}{6: gazes}{5: at you}{4: who live}{3: in the sun’s orb.}",
     "words": [
       {
         "roman": "nā",
@@ -207,15 +207,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "vartivaina",
-        "gloss": "you who dwell; who are situated"
+        "gloss": "you who dwell"
       },
       {
         "roman": "nīkeduru",
-        "gloss": "toward you; in expectation of you"
+        "gloss": "facing you"
       },
       {
         "roman": "cūcucunnadi",
-        "gloss": "is watching; is waiting"
+        "gloss": "is gazing"
       }
     ],
     "nameTable": false,
@@ -251,7 +251,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kumudaṃbulu caṃdrōdayaṃbapēkṣiṃcinaṭṭu",
-    "english": "{3:As} {0:the water lilies} {2:await} {1:moonrise},",
+    "english": "{3:Just as}{0: night lilies}{2: wait for}{1: the moon to rise,}",
     "words": [
       {
         "roman": "kumudaṃbulu",
@@ -259,15 +259,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "caṃdrōdayaṃb",
-        "gloss": "moonrise (candrōdayambu)"
+        "gloss": "moonrise"
       },
       {
         "roman": "apēkṣiṃci",
-        "gloss": "awaited (apēkṣiñci)"
+        "gloss": "waiting for"
       },
       {
         "roman": "naṭṭu",
-        "gloss": "as, just as (-inaṭṭu)"
+        "gloss": "just as"
       }
     ],
     "nameTable": false,
@@ -327,7 +327,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nā kannuṃgaluvalu bhavadīya mukhacaṃdra darśanaṃbapēkṣiṃcucunnavi",
-    "english": "{0:my} {1:eyes, like }{2:lilies,} {7:await} {6:the sight} {3:of your} {4:face, }{5:their moon}.",
+    "english": "{0:my}{1: eyes,}{2: two lilies,}{7: wait for}{6: the sight}{3: of your}{4: face,}{5: their moon.}",
     "words": [
       {
         "roman": "nā",
@@ -335,11 +335,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kannuṃ",
-        "gloss": "eyes, my eyes figured as flowers (kannu)"
+        "gloss": "eyes"
       },
       {
         "roman": "galuvalu",
-        "gloss": "water lilies (kaluvalu)"
+        "gloss": "water lilies"
       },
       {
         "roman": "bhavadīya",
@@ -351,15 +351,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "caṃdra",
-        "gloss": "moon; the moonlike face"
+        "gloss": "moon"
       },
       {
         "roman": "darśanaṃb",
-        "gloss": "the sight (darśanambu)"
+        "gloss": "the sight"
       },
       {
         "roman": "apēkṣiṃcucunnavi",
-        "gloss": "are awaiting (apēkṣiñcucunnavi)"
+        "gloss": "are waiting for"
       }
     ],
     "nameTable": false,
@@ -401,7 +401,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mayūraṃbulu mēghāgamanaṃbunaku celaṃginaṭṭu",
-    "english": "{4:As} {0:peacocks} {3:rejoice} {2:at the coming} {1:of clouds},",
+    "english": "{4:Just as}{0: peacocks}{3: thrill}{2: at the coming}{1: of the clouds,}",
     "words": [
       {
         "roman": "mayūraṃbulu",
@@ -409,19 +409,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "mēgh",
-        "gloss": "of clouds (mēgha)"
+        "gloss": "of clouds"
       },
       {
         "roman": "āgamanaṃbunaku",
-        "gloss": "at the coming (āgamanambu, dative)"
+        "gloss": "at the coming"
       },
       {
         "roman": "celaṃgi",
-        "gloss": "rejoiced, became animated with delight"
+        "gloss": "thrilled with delight"
       },
       {
         "roman": "naṭṭu",
-        "gloss": "as, just as (-inaṭṭu)"
+        "gloss": "just as"
       }
     ],
     "nameTable": false,
@@ -487,7 +487,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nā manōmayūraṃbu nī mēghavarṇaṃbaina tirumēnu dalaṃci ānaṃdiṃcucunnayadi",
-    "english": "{0:my }{1:mind, }{2:a peacock, }{8:rejoices }{7:as it contemplates }{3:your }{4:cloud-}{5:colored }{6:sacred body.}",
+    "english": "{0:my}{1: mind,}{2: a peacock,}{8: rejoices}{7: to think of}{3: your}{6: sacred body,}{5: dark}{4: as a cloud.}",
     "words": [
       {
         "roman": "nā",
@@ -495,11 +495,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "manō",
-        "gloss": "mind (manas)"
+        "gloss": "mind"
       },
       {
         "roman": "mayūraṃbu",
-        "gloss": "peacock; the mind figured as one"
+        "gloss": "peacock"
       },
       {
         "roman": "nī",
@@ -511,19 +511,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "varṇaṃbaina",
-        "gloss": "colored, having the color of"
+        "gloss": "whose colour is"
       },
       {
         "roman": "tirumēnu",
-        "gloss": "sacred body; revered divine form"
+        "gloss": "sacred body"
       },
       {
         "roman": "dalaṃci",
-        "gloss": "thinking upon; contemplating"
+        "gloss": "thinking of"
       },
       {
         "roman": "ānaṃdiṃcucunnayadi",
-        "gloss": "is rejoicing"
+        "gloss": "rejoices"
       }
     ],
     "nameTable": false,
@@ -571,19 +571,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mutyapu cippalu svāti cinukulaku nōḷḷu teracinaṭlu",
-    "english": "{5:As} {0:pearl-}{1: oyster shells} {5:open} {4:their mouths} {3:for the drops} {2:of Svāti},",
+    "english": "{5:Just as}{0: pearl}{1: oysters}{5: open}{4: their mouths}{3: to the raindrops}{2: of Svāti,}",
     "words": [
       {
         "roman": "mutyapu",
-        "gloss": "of pearls; pearl-producing"
+        "gloss": "of pearls"
       },
       {
         "roman": "cippalu",
-        "gloss": "shells; oyster shells"
+        "gloss": "oyster shells"
       },
       {
         "roman": "svāti",
-        "gloss": "the lunar mansion associated with these drops"
+        "gloss": "the star Svāti, under which a raindrop falling into an oyster becomes a pearl"
       },
       {
         "roman": "cinukulaku",
@@ -655,7 +655,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nā vadana śukti nī śrīpāda jalaṃbulaku vikasiṃcucunnadi",
-    "english": "{0:my} {1:mouth}, {2:an oyster shell}, {7:opens} {6:for the waters} {3:of your} {4:sacred} {5:feet}.",
+    "english": "{0:my}{1: mouth,}{2: an oyster,}{7: opens}{6: to the water}{3: of your}{4: holy}{5: feet.}",
     "words": [
       {
         "roman": "nā",
@@ -663,7 +663,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vadana",
-        "gloss": "face; mouth in this receptive image"
+        "gloss": "mouth"
       },
       {
         "roman": "śukti",
@@ -683,11 +683,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jalaṃbulaku",
-        "gloss": "for the waters; toward the water"
+        "gloss": "for the water"
       },
       {
         "roman": "vikasiṃcucunnadi",
-        "gloss": "is opening; blossoming"
+        "gloss": "is opening"
       }
     ],
     "nameTable": false,
@@ -735,7 +735,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarpaṃbulu gānaṃbulu gōri cokki paḍagaletti āḍinaṭlu",
-    "english": "{5:As} {0:serpents}, {2:longing for} {1:music}, {3:enraptured}, {4:raise their hoods} {5:and dance},",
+    "english": "{5:Just as}{0: serpents,}{2: longing for}{1: music,}{3: entranced,}{4: lift their hoods}{5: and dance,}",
     "words": [
       {
         "roman": "sarpaṃbulu",
@@ -743,15 +743,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "gānaṃbulu",
-        "gloss": "songs; music"
+        "gloss": "music"
       },
       {
         "roman": "gōri",
-        "gloss": "desiring; longing for"
+        "gloss": "longing for"
       },
       {
         "roman": "cokki",
-        "gloss": "enraptured; captivated"
+        "gloss": "entranced"
       },
       {
         "roman": "paḍagaletti",
@@ -801,7 +801,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nā vīnulu nī kathalanu ālakiṃcucunnavi",
-    "english": "{0:my} {1:ears} {4:listen intently} {3:to} {2:your} {3:stories}.",
+    "english": "{0:my}{1: ears}{4: listen, all attention,}{3: to the stories}{2: of you.}",
     "words": [
       {
         "roman": "nā",
@@ -817,7 +817,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kathalanu",
-        "gloss": "stories; accounts, object of listening"
+        "gloss": "stories"
       },
       {
         "roman": "ālakiṃcucunnavi",
@@ -851,7 +851,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nīvu parātpara mūrtivi",
-    "english": "{0:You} {2:are the form} {1:beyond the highest};",
+    "english": "{0:You}{2: are a being}{1: higher than the highest;}",
     "words": [
       {
         "roman": "nīvu",
@@ -859,11 +859,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "parātpara",
-        "gloss": "higher than the highest; beyond the supreme"
+        "gloss": "higher than the highest"
       },
       {
         "roman": "mūrtivi",
-        "gloss": "are the embodied form; the manifest being"
+        "gloss": "are the living form"
       }
     ],
     "nameTable": false,
@@ -911,7 +911,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nēnu prakṛti saṃbaṃdhaṃbulaina aṃgaṃbulu dhariṃcina vāḍanu",
-    "english": "{0:I} {5:am one who} {4:has} {3:limbs} {2:bound to} {1:material nature}.",
+    "english": "{0:I}{5: am one who}{4: wears}{3: limbs}{2: that belong to}{1: matter.}",
     "words": [
       {
         "roman": "nēnu",
@@ -923,15 +923,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃbaṃdhaṃbulaina",
-        "gloss": "connected with; belonging to"
+        "gloss": "belonging to"
       },
       {
         "roman": "aṃgaṃbulu",
-        "gloss": "limbs; bodily members"
+        "gloss": "limbs"
       },
       {
         "roman": "dhariṃcina",
-        "gloss": "having borne; wearing"
+        "gloss": "wearing"
       },
       {
         "roman": "vāḍanu",
@@ -983,31 +983,31 @@ window.SONG_LINES = {
       }
     ],
     "roman": "iṃtiya gāni ninu neruṃga neṃtaṭi vāḍa",
-    "english": "{0:This much only}; {1:but} {4,5:who am I} {3:to know} {2:you}?",
+    "english": "{0:That is all.}{1: But then,}{4: what kind of}{5: man am I}{3: to know}{2: you?}",
     "words": [
       {
         "roman": "iṃtiya",
-        "gloss": "only this; this much, and no more"
+        "gloss": "only this much"
       },
       {
         "roman": "gāni",
-        "gloss": "but; apart from this"
+        "gloss": "but"
       },
       {
         "roman": "ninu",
-        "gloss": "you, object of knowing"
+        "gloss": "you"
       },
       {
         "roman": "neruṃga",
-        "gloss": "to know; to understand"
+        "gloss": "to know"
       },
       {
         "roman": "neṃtaṭi",
-        "gloss": "what sort of; how great am I"
+        "gloss": "what sort of"
       },
       {
         "roman": "vāḍa",
-        "gloss": "a person; one"
+        "gloss": "a man"
       }
     ],
     "nameTable": false,
@@ -1043,7 +1043,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nā āśa vinnaviṃciti sumī",
-    "english": "{2:I have made known} {0:my} {1:longing}, {3:indeed},",
+    "english": "{0:My}{1: longing}{2: I have laid before you,}{3: you see,}",
     "words": [
       {
         "roman": "nā",
@@ -1051,15 +1051,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "āśa",
-        "gloss": "wish; longing"
+        "gloss": "longing"
       },
       {
         "roman": "vinnaviṃciti",
-        "gloss": "I have submitted; I have made known respectfully"
+        "gloss": "I have laid before you"
       },
       {
         "roman": "sumī",
-        "gloss": "indeed; a familiar emphatic appeal"
+        "gloss": "you see"
       }
     ],
     "nameTable": false,
@@ -1083,7 +1083,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī vēṃkaṭēśvarā",
-    "english": "{0:Śrī} {1:Veṅkaṭeśvara}.",
+    "english": "{0:Śrī}{1: Veṅkaṭeśvara.}",
     "words": [
       {
         "roman": "śrī",
@@ -1145,7 +1145,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "akhilabhuvanajanmasthemabhaṃgādilīle",
-    "english": "{6:In the One whose play is} {0:all} {1:the worlds’} {2:birth,} {3:continuance,} {4:dissolution,} {5:and the rest},",
+    "english": "{6:In him whose play is}{2: the birth,}{3: the lasting,}{4: the dissolving}{5: and all the rest}{0: of all}{1: the worlds,}",
     "words": [
       {
         "roman": "akhila",
@@ -1165,7 +1165,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaṃg",
-        "gloss": "dissolution (bhaṅga)"
+        "gloss": "dissolution"
       },
       {
         "roman": "ādi",
@@ -1173,7 +1173,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "līle",
-        "gloss": "in the One whose play is (locative)"
+        "gloss": "in him whose play is"
       }
     ],
     "nameTable": false,
@@ -1228,7 +1228,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vinatavividhabhūtavrātarakṣaikadīkṣe",
-    "english": "{6:whose} {5:sole} {6:consecrated vow is} {4:to protect} {3:the hosts} {1:of varied} {2:beings} {0:who bow before him},",
+    "english": "{6:whose}{5: one}{6: solemn vow is}{4: to protect}{3: the hosts}{2: of beings}{1: of every kind}{0: who bow to him,}",
     "words": [
       {
         "roman": "vinata",
@@ -1248,15 +1248,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "rakṣ",
-        "gloss": "protecting (rakṣā)"
+        "gloss": "protecting"
       },
       {
         "roman": "aika",
-        "gloss": "sole, one (eka; ā + e = ai)"
+        "gloss": "one, only"
       },
       {
         "roman": "dīkṣe",
-        "gloss": "whose consecrated vow is (dīkṣā, locative singular)"
+        "gloss": "whose solemn vow is"
       }
     ],
     "nameTable": false,
@@ -1280,15 +1280,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrutiśirasi vidīpte",
-    "english": "{1:shining brightly} {0:at the summit of revelation},",
+    "english": "{1:blazing bright}{0: on the summit of the Veda,}",
     "words": [
       {
         "roman": "śrutiśirasi",
-        "gloss": "at the head or summit of revelation; in the Upaniṣads"
+        "gloss": "on the head of the Veda; in the Upaniṣads"
       },
       {
         "roman": "vidīpte",
-        "gloss": "shining brightly; blazing forth, locative singular"
+        "gloss": "blazing bright"
       }
     ],
     "nameTable": false,
@@ -1312,15 +1312,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "brahmaṇi śrīnivāse",
-    "english": "{0:in Brahman}, {1:Śrīnivāsa},",
+    "english": "{0:in Brahman,}{1: in Śrīnivāsa,}",
     "words": [
       {
         "roman": "brahmaṇi",
-        "gloss": "in Brahman, the infinitely great reality: neuter locative"
+        "gloss": "in Brahman, the infinitely great reality"
       },
       {
         "roman": "śrīnivāse",
-        "gloss": "in the abode of Śrī, Lakṣmī; Viṣṇu: masculine locative"
+        "gloss": "in him in whom Śrī dwells; Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -1350,19 +1350,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavatu mama parasmin",
-    "english": "{0:may there be} {1:for me}, {2:in the Supreme},",
+    "english": "{2:in the Supreme,}{0: may there be}{1: for me}",
     "words": [
       {
         "roman": "bhavatu",
-        "gloss": "may there be; let it be, third-person singular imperative"
+        "gloss": "may there be"
       },
       {
         "roman": "mama",
-        "gloss": "of me; my, here for me in the possessive construction"
+        "gloss": "mine"
       },
       {
         "roman": "parasmin",
-        "gloss": "in the supreme One; locative singular"
+        "gloss": "in the Supreme"
       }
     ],
     "nameTable": false,
@@ -1386,15 +1386,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śemuṣī bhaktirūpā",
-    "english": "{0:understanding} {1:whose form is devotion}.",
+    "english": "{0:an understanding}{1: whose very form is devotion.}",
     "words": [
       {
         "roman": "śemuṣī",
-        "gloss": "understanding; intelligence, feminine nominative singular"
+        "gloss": "understanding"
       },
       {
         "roman": "bhaktirūpā",
-        "gloss": "having devotion as its form; feminine nominative singular"
+        "gloss": "having devotion as its very form"
       }
     ],
     "nameTable": false,

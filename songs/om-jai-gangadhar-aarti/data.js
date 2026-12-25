@@ -80,7 +80,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ jaya gaṅgādhara hara jaya girijādhīśā",
-    "english": "{0:Om, }{1:victory to }{2:the Bearer of the Gaṅgā, }{3:O Hara, }{4:victory to }{5:the Lord of Girijā!}",
+    "english": "{0:Oṃ,}{1: victory to you,}{2: Bearer of the Gaṅgā,}{3: Hara,}{4: victory to you,}{5: Lord of Girijā!}",
     "words": [
       {
         "roman": "oṃ",
@@ -145,7 +145,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī jaya girijādhīśā",
-    "english": "{0:O Lord, }{1:victory to }{2:the Lord of Girijā!}",
+    "english": "{0:O Lord,}{1: victory to you,}{2: Lord of Girijā!}",
     "words": [
       {
         "roman": "svāmī",
@@ -198,7 +198,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tvaṃ māṃ pālaya nityaṃ",
-    "english": "{0,2:Protect }{1:me }{3:always,}",
+    "english": "{0,2:Watch over}{1: me}{3: always,}",
     "words": [
       {
         "roman": "tvaṃ",
@@ -245,7 +245,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kṛpayā jagadīśā",
-    "english": "{0:through grace, }{1:O Lord of the Universe!}",
+    "english": "{0:in your mercy,}{1: Lord of the world!}",
     "words": [
       {
         "roman": "kṛpayā",
@@ -298,7 +298,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ hara hara hara mahādeva",
-    "english": "{0:Om, }{1:Hara, }{2:Hara, }{3:Hara, }{4:O Mahādeva!}",
+    "english": "{0:Oṃ,}{1: Hara,}{2: Hara,}{3: Hara,}{4: Mahādeva!}",
     "words": [
       {
         "roman": "oṃ",
@@ -375,7 +375,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kailāśe giriśikhare kalpadrumavipine",
-    "english": "{0:On Mount Kailāsa, }{2:on} {1:the mountain} {2:summit, }{5:in the forest} {3:of wish-fulfilling} {4:trees,}",
+    "english": "{0:On Kailāsa,}{2: on the}{1: mountain’s}{2: peak,}{5: in a forest}{3: of wish-granting}{4: trees,}",
     "words": [
       {
         "roman": "kailāśe",
@@ -391,7 +391,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śikhare",
-        "gloss": "on the summit; locative",
+        "gloss": "on the summit",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -409,7 +409,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vipine",
-        "gloss": "in the forest; locative",
+        "gloss": "in the forest",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -446,7 +446,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī kalpadrumavipine",
-    "english": "{0:O Lord, }{3:in the forest} {1:of wish-fulfilling} {2:trees,}",
+    "english": "{0:O Lord,}{3: in a forest}{1: of wish-granting}{2: trees,}",
     "words": [
       {
         "roman": "svāmī",
@@ -468,7 +468,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vipine",
-        "gloss": "in the forest; locative",
+        "gloss": "in the forest",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -499,7 +499,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "guñjati madhukarapuñje",
-    "english": "{2:where the swarm} {1:of honeybees }{0:hums,}",
+    "english": "{2:where a swarm}{1: of bees}{0: hums}",
     "words": [
       {
         "roman": "guñjati",
@@ -515,7 +515,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "puñje",
-        "gloss": "in the swarm; locative",
+        "gloss": "in the swarm",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -540,7 +540,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kuñjavane gahane",
-    "english": "{1:in the deep, dense }{0:bower-grove.}",
+    "english": "{0:in a bower}{1: deep and dense,}",
     "words": [
       {
         "roman": "kuñjavane",
@@ -593,7 +593,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kokila kūjati khelati haṃsāvana lalitā",
-    "english": "{0:The cuckoo }{1:coos, }{4:and the graceful }{3:flock of swans }{2:frolics,}",
+    "english": "{0:The cuckoo}{1: calls,}{4: and the graceful}{3: swans}{2: are at play,}",
     "words": [
       {
         "roman": "kokila",
@@ -652,7 +652,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī haṃsāvana lalitā",
-    "english": "{0:O Lord, }{2:the graceful }{1:flock of swans,}",
+    "english": "{0:O Lord,}{2: the graceful}{1: swans,}",
     "words": [
       {
         "roman": "svāmī",
@@ -693,7 +693,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "racayati kalākalāpaṃ",
-    "english": "{0:she unfolds }{1:an array of artistic grace,}",
+    "english": "{0:unfolding}{1: their whole array of arts}",
     "words": [
       {
         "roman": "racayati",
@@ -703,7 +703,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kalākalāpaṃ",
-        "gloss": "the array of artistic movements; peacock's fan of feathers",
+        "gloss": "a whole array of graceful arts",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -728,7 +728,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nṛtyati mudasahitā",
-    "english": "{0:and dances }{1:filled with joy.}",
+    "english": "{0:and dancing,}{1: full of joy.}",
     "words": [
       {
         "roman": "nṛtyati",
@@ -793,11 +793,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tasmim̐llalitasudeśe śālāmaṇiracitā",
-    "english": "{0:In that} {1:lovely,} {2:charming} {3:place }{4:is a pavilion} {6:fashioned} {5:of jewels,}",
+    "english": "{0:In that}{2: most}{1: lovely}{3: place}{4: is a pavilion}{6: made}{5: of jewels,}",
     "words": [
       {
         "roman": "tasmim̐l",
-        "gloss": "in that; tasmin, joined n + l",
+        "gloss": "in that",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -815,7 +815,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "deśe",
-        "gloss": "in the place; locative",
+        "gloss": "in the place",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -833,7 +833,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "racitā",
-        "gloss": "fashioned; feminine nominative",
+        "gloss": "fashioned",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -870,7 +870,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī śālāmaṇiracitā",
-    "english": "{0:O Lord, }{1:a pavilion} {3:fashioned} {2:of jewels,}",
+    "english": "{0:O Lord,}{1: a pavilion}{3: made}{2: of jewels,}",
     "words": [
       {
         "roman": "svāmī",
@@ -892,7 +892,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "racitā",
-        "gloss": "fashioned; feminine nominative",
+        "gloss": "fashioned",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -917,7 +917,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tanmadhye haranikaṭe",
-    "english": "{0:in the midst of which, }{1:beside Hara,}",
+    "english": "{0:and within it,}{1: beside Hara,}",
     "words": [
       {
         "roman": "tanmadhye",
@@ -952,7 +952,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaurī mudasahitā",
-    "english": "{0:sits Gaurī, }{1:filled with joy.}",
+    "english": "{0:sits Gaurī,}{1: full of joy.}",
     "words": [
       {
         "roman": "gaurī",
@@ -1011,7 +1011,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "krīḍāṃ racayati bhūṣāṃ rañjitanijamīśam",
-    "english": "{1:She performs }{0:divine play }{2:and arranges her ornaments, }{4:her own} {5:Lord} {3:delighted,}",
+    "english": "{0:At play,}{1: she puts on}{2: her ornaments,}{3: enchanting}{4: her own}{5: Lord,}",
     "words": [
       {
         "roman": "krīḍāṃ",
@@ -1045,7 +1045,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśam",
-        "gloss": "Lord; Śiva; accusative",
+        "gloss": "Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1082,7 +1082,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī rañjitanijamīśam",
-    "english": "{0:O Lord, }{2:her own} {3:Lord} {1:delighted,}",
+    "english": "{0:O Lord,}{1: enchanting}{2: her own}{3: Lord,}",
     "words": [
       {
         "roman": "svāmī",
@@ -1104,7 +1104,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśam",
-        "gloss": "Lord; Śiva; accusative",
+        "gloss": "Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1141,11 +1141,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "indrādikasurasevita",
-    "english": "{3:O you served by} {2:the gods} {1:headed by} {0:Indra,}",
+    "english": "{3:and to him whom}{2: the gods,}{0: Indra}{1: at their head,}{3: attend,}",
     "words": [
       {
         "roman": "indr",
-        "gloss": "the god Indra; joined a + ā",
+        "gloss": "the god Indra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1163,7 +1163,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sevita",
-        "gloss": "O one served by",
+        "gloss": "him who is served by",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1188,7 +1188,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmayate śīrṣam",
-    "english": "{0:she bows }{1:her head.}",
+    "english": "{0:she bows}{1: her head.}",
     "words": [
       {
         "roman": "nāmayate",
@@ -1241,7 +1241,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vibudhavadhū bahu nṛtyati hṛdaye mudasahitā",
-    "english": "{0:A bride of the gods }{2:dances }{1:and dances, }{4:filled with joy }{3:in her heart,}",
+    "english": "{0:A bride of the gods}{2: dances}{1: and dances,}{3: her heart}{4: full of joy,}",
     "words": [
       {
         "roman": "vibudhavadhū",
@@ -1300,7 +1300,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī hṛdaye mudasahitā",
-    "english": "{0:O Lord, }{2:filled with joy }{1:in her heart,}",
+    "english": "{0:O Lord,}{1: her heart}{2: full of joy,}",
     "words": [
       {
         "roman": "svāmī",
@@ -1341,7 +1341,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kinnaragānaṃ kurute",
-    "english": "{1:she sings }{0:the song of the Kinnaras,}",
+    "english": "{1:and sings}{0: the Kinnaras’ song}",
     "words": [
       {
         "roman": "kinnaragānaṃ",
@@ -1382,7 +1382,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saptasvarasahitā",
-    "english": "{2:accompanied by} {0:the seven} {1:notes.}",
+    "english": "{2:with all}{0: seven}{1: notes.}",
     "words": [
       {
         "roman": "sapta",
@@ -1447,7 +1447,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dhinakata thai thai dhinakata mṛdaṅgaṃ vādayate",
-    "english": "{0:Dhinakata }{1:thai }{2:thai }{3:dhinakata—}{5:one plays }{4:the mṛdaṅga drum,}",
+    "english": "{0:Dhinakata,}{1: thai,}{2: thai,}{3: dhinakata:}{5: she plays}{4: the mṛdaṅga,}",
     "words": [
       {
         "roman": "dhinakata",
@@ -1512,7 +1512,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī mṛdaṅgaṃ vādayate",
-    "english": "{0:O Lord, }{2:one plays }{1:the mṛdaṅga drum,}",
+    "english": "{0:O Lord,}{2: she plays}{1: the mṛdaṅga,}",
     "words": [
       {
         "roman": "svāmī",
@@ -1565,7 +1565,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kvaṇa kvaṇa lalitā veṇuṃ",
-    "english": "{0:Kvaṇa, }{1:kvaṇa—}{2:the graceful maiden }{3:plays the flute,}",
+    "english": "{0:kvaṇa,}{1: kvaṇa:}{2: the graceful girl}{3: takes the flute}",
     "words": [
       {
         "roman": "kvaṇa",
@@ -1612,7 +1612,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "madhuraṃ nādayate",
-    "english": "{1:making it ring out }{0:sweetly.}",
+    "english": "{0:and sweetly}{1: makes it sing.}",
     "words": [
       {
         "roman": "madhuraṃ",
@@ -1671,7 +1671,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ruṇa ruṇa caraṇe racayati nūpuramujjvalitā",
-    "english": "{0:Ruṇa, }{1:ruṇa—}{2:upon her feet }{5:the radiant maiden }{3:makes }{4:her ankle-bells} {3:chime,}",
+    "english": "{0:Ruṇa,}{1: ruṇa:}{2: on her feet}{5: the radiant girl}{3: sets}{4: her anklets}{3: ringing,}",
     "words": [
       {
         "roman": "ruṇa",
@@ -1699,13 +1699,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nūpuram",
-        "gloss": "ankle-bells; accusative",
+        "gloss": "ankle-bells",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ujjvalitā",
-        "gloss": "the radiant dancer; feminine nominative",
+        "gloss": "the radiant dancer",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1736,7 +1736,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī nūpuramujjvalitā",
-    "english": "{0:O Lord, }{2:the radiant maiden} {1:with chiming ankle-bells,}",
+    "english": "{0:O Lord,}{2: the radiant girl,}{1: her anklets,}",
     "words": [
       {
         "roman": "svāmī",
@@ -1746,13 +1746,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nūpuram",
-        "gloss": "[sounding] ankle-bells; accusative",
+        "gloss": "ankle-bells",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ujjvalitā",
-        "gloss": "the radiant dancer; feminine nominative",
+        "gloss": "the radiant dancer",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1777,7 +1777,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cakrāvarte bhramayati",
-    "english": "{0:in circles }{1:she whirls,}",
+    "english": "{0:round and round}{1: she whirls}",
     "words": [
       {
         "roman": "cakrāvarte",
@@ -1818,7 +1818,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kurute tāṃ dhiktām",
-    "english": "{0:she sounds }{1:tāṃ }{2:dhiktām.}",
+    "english": "{0:to the beat of}{1: tāṃ,}{2: dhiktām.}",
     "words": [
       {
         "roman": "kurute",
@@ -1883,7 +1883,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sundarajaṭākalāpaṃ pāvakayutabhālam",
-    "english": "{2:Him with} {0:a beautiful} {2:crown} {1:of matted locks, }{5:whose forehead} {4:bears} {3:fire,}",
+    "english": "{0:Beautiful}{2: His crown}{1: of matted locks,}{4: and on His}{5: brow}{3: a fire,}",
     "words": [
       {
         "roman": "sundara",
@@ -1899,7 +1899,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kalāpaṃ",
-        "gloss": "mass: [him who has] it, accusative",
+        "gloss": "mass: [him who has] it",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1917,7 +1917,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhālam",
-        "gloss": "forehead: [him who has] it, accusative",
+        "gloss": "forehead: [him who has] it",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1954,7 +1954,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī pāvakayutabhālam",
-    "english": "{0:O Lord, }{3:whose forehead} {2:bears} {1:fire,}",
+    "english": "{0:O Lord,}{2: on His}{3: brow}{1: a fire,}",
     "words": [
       {
         "roman": "svāmī",
@@ -1976,7 +1976,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhālam",
-        "gloss": "forehead: [him who has] it, accusative",
+        "gloss": "forehead: [him who has] it",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2007,7 +2007,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ḍamarutriśūlapinākaṃ",
-    "english": "{2:bearing} {0:the ḍamaru drum,} {1:trident,} {2:and Pināka bow,}",
+    "english": "{0:the ḍamaru}{1: and trident}{2: and the Pināka bow}",
     "words": [
       {
         "roman": "ḍamaru",
@@ -2023,7 +2023,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pinākaṃ",
-        "gloss": "the Pināka bow: [him holding] these, accusative",
+        "gloss": "the Pināka bow: [him holding] these",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2060,7 +2060,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karadhṛtanṛkapālam",
-    "english": "{1:and holding} {2:a human} {3:skull} {0:in His hand.}",
+    "english": "{1:held}{0: in His hand,}{2: and a human}{3: skull.}",
     "words": [
       {
         "roman": "kara",
@@ -2082,7 +2082,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kapālam",
-        "gloss": "skull: [him who has] it, accusative",
+        "gloss": "skull: [him who has] it",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2125,11 +2125,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "muṇḍai racayati mālāṃ pannagamupavītam",
-    "english": "{0:With severed heads }{1:He fashions }{2:a garland, }{3:wearing a serpent} {4:as the sacred thread,}",
+    "english": "{0:With severed heads}{1: He makes}{2: a garland,}{3: a serpent}{4: is His sacred thread,}",
     "words": [
       {
         "roman": "muṇḍai",
-        "gloss": "with severed heads; with skulls",
+        "gloss": "with severed heads",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2147,13 +2147,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pannagam",
-        "gloss": "a serpent; accusative",
+        "gloss": "a serpent",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "upavītam",
-        "gloss": "the sacred thread; accusative",
+        "gloss": "the sacred thread",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2184,7 +2184,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī pannagamupavītam",
-    "english": "{0:O Lord, }{1:wearing a serpent} {2:as the sacred thread,}",
+    "english": "{0:O Lord,}{1: a serpent}{2: is His sacred thread,}",
     "words": [
       {
         "roman": "svāmī",
@@ -2194,13 +2194,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pannagam",
-        "gloss": "a serpent; accusative",
+        "gloss": "a serpent",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "upavītam",
-        "gloss": "the sacred thread; accusative",
+        "gloss": "the sacred thread",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2225,11 +2225,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāmavibhāge girijā",
-    "english": "{0:upon His left side }{1:is Girijā,}",
+    "english": "{0:and at His left side}{1: is Girijā,}",
     "words": [
       {
         "roman": "vāmavibhāge",
-        "gloss": "on the left side / portion",
+        "gloss": "on the left side",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2266,23 +2266,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rūpamatilalitam",
-    "english": "{0:of} {1:exceedingly} {2:charming} {0:form.}",
+    "english": "{1:most}{2: lovely}{0: of form.}",
     "words": [
       {
         "roman": "rūpam",
-        "gloss": "form; appearance",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ati",
-        "gloss": "exceedingly",
+        "gloss": "most, very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lalitam",
-        "gloss": "charming; lovely",
+        "gloss": "lovely",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2331,7 +2331,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sundarasakalaśarīre kṛtabhasmābharaṇam",
-    "english": "{2:Upon His} {1:entire} {0:beautiful} {2:body }{3:He has made} {4:holy ash} {5:His ornament,}",
+    "english": "{1:Over all}{0: His beautiful}{2: body}{4: holy ash}{3: is made}{5: His ornament,}",
     "words": [
       {
         "roman": "sundara",
@@ -2347,7 +2347,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śarīre",
-        "gloss": "upon his body; locative",
+        "gloss": "upon his body",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2359,13 +2359,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhasm",
-        "gloss": "sacred ash; bhasma, joined a + ā",
+        "gloss": "sacred ash",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ābharaṇam",
-        "gloss": "adornment: [him who has] it, accusative",
+        "gloss": "adornment: [him who has] it",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2402,7 +2402,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī kṛtabhasmābharaṇam",
-    "english": "{0:O Lord, }{1:who has made} {2:holy ash} {3:His ornament,}",
+    "english": "{0:O Lord,}{2: holy ash}{1: is made}{3: His ornament;}",
     "words": [
       {
         "roman": "svāmī",
@@ -2418,13 +2418,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhasm",
-        "gloss": "sacred ash; bhasma, joined a + ā",
+        "gloss": "sacred ash",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ābharaṇam",
-        "gloss": "adornment: [him who has] it, accusative",
+        "gloss": "adornment: [him who has] it",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2461,7 +2461,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "iti vṛṣabhadhvajarūpaṃ",
-    "english": "{0:such is }{3:the form} {1:of the Bull-}{2:bannered Lord,}",
+    "english": "{0:such is}{3: the form}{1: of the Bull-}{2:bannered Lord,}",
     "words": [
       {
         "roman": "iti",
@@ -2483,7 +2483,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rūpaṃ",
-        "gloss": "form; accusative",
+        "gloss": "form",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2514,7 +2514,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tāpatrayaharaṇam",
-    "english": "{2:the remover} {1:of the threefold} {0:suffering.}",
+    "english": "{2:who takes away}{1: the threefold}{0: pain.}",
     "words": [
       {
         "roman": "tāpa",
@@ -2567,7 +2567,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaṅkhaninādaṃ kṛtvā jhallari nādayate",
-    "english": "{1:After blowing }{0:the conch, }{3:one rings }{2:the cymbals,}",
+    "english": "{0:The conch}{1: is blown,}{2: the cymbals}{3: are rung,}",
     "words": [
       {
         "roman": "śaṅkhaninādaṃ",
@@ -2620,7 +2620,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī jhallari nādayate",
-    "english": "{0:O Lord, }{2:one rings }{1:the cymbals,}",
+    "english": "{0:O Lord,}{1: the cymbals}{2: are rung,}",
     "words": [
       {
         "roman": "svāmī",
@@ -2661,7 +2661,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nīrājayate brahmā",
-    "english": "{1:while Brahmā }{0:performs the waving of lamps,}",
+    "english": "{1:Brahmā}{0: waves the lamps}",
     "words": [
       {
         "roman": "nīrājayate",
@@ -2696,11 +2696,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vedarcāṃ paṭhate",
-    "english": "{1:and recites }{0:the Vedic verses.}",
+    "english": "{1:and recites}{0: the verses of the Veda.}",
     "words": [
       {
         "roman": "vedarcāṃ",
-        "gloss": "the Vedic verses / hymns",
+        "gloss": "the verses of the Veda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2761,11 +2761,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "atimṛducaraṇasarojaṃ hṛtkamale dhṛtvā",
-    "english": "{6:Holding firmly }{0:His exceedingly} {1:tender} {3:lotus} {2:feet }{5:within the lotus} {4:of the heart,}",
+    "english": "{6:Holding}{1: those tender,}{0: tender}{3: lotus}{2: feet}{5: in the lotus}{4: of the heart,}",
     "words": [
       {
         "roman": "ati",
-        "gloss": "exceedingly",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2783,7 +2783,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarojaṃ",
-        "gloss": "lotus; accusative",
+        "gloss": "lotus",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2795,13 +2795,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kamale",
-        "gloss": "in the lotus; locative",
+        "gloss": "in the lotus",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhṛtvā",
-        "gloss": "having held; placing firmly",
+        "gloss": "having held",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2832,7 +2832,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī hṛtkamale dhṛtvā",
-    "english": "{0:O Lord, }{2:holding them firmly }{1:within the lotus of the heart,}",
+    "english": "{0:O Lord,}{2: holding them}{1: in the lotus of the heart,}",
     "words": [
       {
         "roman": "svāmī",
@@ -2873,17 +2873,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "avalokayati maheśam",
-    "english": "{0:one beholds }{1:Maheśa,}",
+    "english": "{0:one looks upon}{1: Maheśa,}",
     "words": [
       {
         "roman": "avalokayati",
-        "gloss": "gazes upon; beholds; visualizes",
+        "gloss": "gazes upon, sees",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maheśam",
-        "gloss": "Great Lord; Śiva; accusative",
+        "gloss": "the Great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2908,17 +2908,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "īśaṃ matinatvā",
-    "english": "{1:having bowed with devoted mind }{0:before the Sovereign Lord.}",
+    "english": "{1:the mind bowed low}{0: before the Lord.}",
     "words": [
       {
         "roman": "īśaṃ",
-        "gloss": "the Sovereign Lord",
+        "gloss": "the Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "matinatvā",
-        "gloss": "having bowed with devoted intellect; bowing with mind",
+        "gloss": "with the mind bowed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2961,7 +2961,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṅgītameva pratidinaṃ paṭhanaṃ yaḥ kurute",
-    "english": "{3:Whoever }{2,4:recites }{0:this very hymn }{1:daily,}",
+    "english": "{3:Whoever}{2,4: recites}{0: this very hymn}{1: day after day,}",
     "words": [
       {
         "roman": "saṅgītameva",
@@ -3026,7 +3026,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī paṭhanaṃ yaḥ kurute",
-    "english": "{0:O Lord, }{2:whoever }{1,3:recites it,}",
+    "english": "{0:O Lord,}{2: whoever}{1,3: recites it,}",
     "words": [
       {
         "roman": "svāmī",
@@ -3073,17 +3073,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śivasāyujyaṃ gacchati",
-    "english": "{1:attains }{0:intimate union with Śiva,}",
+    "english": "{1:goes}{0: into oneness with Śiva,}",
     "words": [
       {
         "roman": "śivasāyujyaṃ",
-        "gloss": "liberation in intimate union with Śiva, the auspicious one",
+        "gloss": "oneness with Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gacchati",
-        "gloss": "attains; enters into",
+        "gloss": "goes to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3114,7 +3114,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktyā yaḥ śṛṇute",
-    "english": "{1:as does whoever }{2:listens }{0:with devotion.}",
+    "english": "{1:as does whoever}{2: listens}{0: with devotion.}",
     "words": [
       {
         "roman": "bhaktyā",
@@ -3197,7 +3197,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karpūragauraṃ karuṇāvatāraṃ saṃsārasāraṃ bhujagendrahāram",
-    "english": "{1:Him who is pure white} {0:as camphor, }{3:the embodiment} {2:of compassion, }{5:the essence} {4:of worldly existence, }{8:garlanded} {7:with the king} {6:of serpents,}",
+    "english": "{1:White}{0: as camphor,}{2: mercy}{3: come down to earth,}{5: the essence}{4: of all this world,}{7: the king}{6: of serpents}{8: His garland,}",
     "words": [
       {
         "roman": "karpūra",
@@ -3207,49 +3207,49 @@ window.SONG_LINES = {
       },
       {
         "roman": "gauraṃ",
-        "gloss": "pure white; accusative",
+        "gloss": "white",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karuṇ",
-        "gloss": "compassion; karuṇā, joined ā + a",
+        "gloss": "compassion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvatāraṃ",
-        "gloss": "embodiment; avatāra, accusative",
+        "gloss": "descent, incarnation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṃsāra",
-        "gloss": "worldly existence",
+        "gloss": "this world of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāraṃ",
-        "gloss": "essential core; accusative",
+        "gloss": "essence",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhujag",
-        "gloss": "serpents; bhujaga, joined a + i",
+        "gloss": "serpents",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "endra",
-        "gloss": "king; indra",
+        "gloss": "king",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāram",
-        "gloss": "garland: [him who has] it, accusative",
+        "gloss": "garlanded with",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3310,7 +3310,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadāvasantaṃ hṛdayāravinde bhavaṃ bhavānīsahitaṃ namāmi",
-    "english": "{0:ever} {1:dwelling }{3:in the lotus} {2:of the heart—}{4:to Lord Bhava, }{6:together with} {5:Bhavānī, }{7:I bow.}",
+    "english": "{0:forever}{1: living}{3: in the lotus}{2: of the heart:}{4: to Bhava,}{6: with}{5: Bhavānī,}{7: I bow.}",
     "words": [
       {
         "roman": "sadā",
@@ -3320,19 +3320,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "vasantaṃ",
-        "gloss": "dwelling; accusative",
+        "gloss": "dwelling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hṛday",
-        "gloss": "heart; hṛdaya, joined a + a",
+        "gloss": "heart",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āravinde",
-        "gloss": "in the lotus; aravinda, locative",
+        "gloss": "in the lotus; aravinda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3350,7 +3350,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sahitaṃ",
-        "gloss": "together with; accusative",
+        "gloss": "together with",
         "concept_key": "",
         "preserve_in_english": false
       },

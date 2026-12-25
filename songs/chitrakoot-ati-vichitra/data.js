@@ -264,227 +264,227 @@ window.SONG_LINES = {
       }
     ],
     "roman": "om ta rā nā rī rā nā nā rā nā rī nā rā ā nā nā re ta rā nā rā rī om ra nā uṁ ra na nā ā ra na rā nā ta nā tū",
-    "english": "{0:Om }{1:ta }{2:rā }{3:nā }{4:rī }{5:rā }{6:nā }{7:nā }{8:rā }{9:nā }{10:rī }{11:nā }{12:rā }{13:ā }{14:nā }{15:nā }{16:re }{17:ta }{18:rā }{19:nā }{20:rā }{21:rī }{22:Om }{23:ra }{24:nā }{25:uṁ }{26:ra }{27:na }{28:nā }{29:ā }{30:ra }{31:na }{32:rā }{33:nā }{34:ta }{35:nā }{36:tū}",
+    "english": "{0:Oṃ }{1:ta }{2:rā }{3:nā }{4:rī }{5:rā }{6:nā }{7:nā }{8:rā }{9:nā }{10:rī }{11:nā }{12:rā }{13:ā }{14:nā }{15:nā }{16:re }{17:ta }{18:rā }{19:nā }{20:rā }{21:rī }{22:Oṃ }{23:ra }{24:nā }{25:uṁ }{26:ra }{27:na }{28:nā }{29:ā }{30:ra }{31:na }{32:rā }{33:nā }{34:ta }{35:nā }{36:tū}",
     "words": [
       {
         "roman": "om",
-        "gloss": "sacred syllable; primordial sound",
+        "gloss": "sacred sound that opens the singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ta",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rī",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rī",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "re",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ta",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rī",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "om",
-        "gloss": "sacred syllable; primordial sound",
+        "gloss": "sacred sound that opens the singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ra",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "uṁ",
-        "gloss": "vocable; nasalized syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ra",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ra",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ta",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nā",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tū",
-        "gloss": "vocable; musical syllable",
+        "gloss": "wordless dhrupad singing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -515,23 +515,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "citrakūṭa ati vicitra",
-    "english": "{0:Chitrakoot }is {1:exceedingly }{2:wondrous; }",
+    "english": "{0:Citrakūṭa, }{1:how }{2:wonderful!}",
     "words": [
       {
         "roman": "citrakūṭa",
-        "gloss": "wonderful peak; Rāma’s forest refuge; Citrakūṭa",
+        "gloss": "bright-peaked hill; Rāma’s home in exile; Citrakūṭa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ati",
-        "gloss": "exceedingly; very",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vicitra",
-        "gloss": "wondrous; marvelous; extraordinary",
+        "gloss": "wonderful, many-coloured",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -568,29 +568,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sundara bana mahi pavitra",
-    "english": "{0:Beautiful }{1:is the forest, }{3:holy }{2:is the earth; }",
+    "english": "{0:Lovely }{1:the forest, }{3:holy }{2:the ground,}",
     "words": [
       {
         "roman": "sundara",
-        "gloss": "beautiful; lovely",
+        "gloss": "lovely",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bana",
-        "gloss": "forest; woodlands",
+        "gloss": "forest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahi",
-        "gloss": "earth; ground; land",
+        "gloss": "ground",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pavitra",
-        "gloss": "holy; sacred; pure",
+        "gloss": "holy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -663,65 +663,65 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāvani paya sarita sakala pāvani paya sarita sakala mala nikandinī",
-    "english": "{0:The purifying }{1:Payaswini }{2:River, }{3:all—}{4:the purifying }{5:Payaswini }{6:River, }{9:destroyer }{7:of all }{8:defilements.}",
+    "english": "{1:Payasvinī, }{0:the purifying }{2:river, }{3:of every… }{5:Payasvinī, }{4:the purifying }{6:river, }{9:who washes away }{7:every }{8:stain.}",
     "words": [
       {
         "roman": "pāvani",
-        "gloss": "purifying; sanctifying",
+        "gloss": "purifying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paya",
-        "gloss": "waters; Payasvinī or Mandākinī River with sarita",
+        "gloss": "the river Payasvinī, also called Mandākinī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarita",
-        "gloss": "river; stream",
+        "gloss": "river",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakala",
-        "gloss": "all; every",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāvani",
-        "gloss": "purifying; sanctifying",
+        "gloss": "purifying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paya",
-        "gloss": "waters; Payasvinī or Mandākinī River with sarita",
+        "gloss": "the river Payasvinī, also called Mandākinī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarita",
-        "gloss": "river; stream",
+        "gloss": "river",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakala",
-        "gloss": "all; every",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mala",
-        "gloss": "impurities; sins; defilements",
+        "gloss": "stain, impurity",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nikandinī",
-        "gloss": "destroyer; eradicator; uprooter (fem.)",
+        "gloss": "she who destroys",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -758,29 +758,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "citrakūṭa ati vicitra citrakūṭa",
-    "english": "{0:Chitrakoot }is {1:exceedingly }{2:wondrous, }{3:Chitrakoot.}",
+    "english": "{0:Citrakūṭa, }{1:how }{2:wonderful, }{3:Citrakūṭa!}",
     "words": [
       {
         "roman": "citrakūṭa",
-        "gloss": "wonderful peak; Rāma’s forest refuge; Citrakūṭa",
+        "gloss": "bright-peaked hill; Rāma’s home in exile; Citrakūṭa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ati",
-        "gloss": "exceedingly; very",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vicitra",
-        "gloss": "wondrous; marvelous",
+        "gloss": "wonderful, many-coloured",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "citrakūṭa",
-        "gloss": "wonderful peak; Rāma’s forest refuge; Citrakūṭa",
+        "gloss": "bright-peaked hill; Rāma’s home in exile; Citrakūṭa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -853,23 +853,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sānuja jaham̐ basata rāma sānuja jaham̐ basata rāma loka locanābhirāma",
-    "english": "{1:Where }{3:Rama }{2:dwells }{0:with his younger brother, }{5:where }{7:Rama }{6:dwells }{4:with his younger brother, }{9:delighting the eyes }{8:of the world.}",
+    "english": "{1:Here }{3:Rāma }{2:lives }{0:with his brother, }{5:here }{7:Rāma }{6:lives }{4:with his brother, }{9:delight of the eyes }{8:of the world;}",
     "words": [
       {
         "roman": "sānuja",
-        "gloss": "with his younger brother; Lakṣmaṇa",
+        "gloss": "with his younger brother Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaham̐",
-        "gloss": "where; in which place",
+        "gloss": "where",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "basata",
-        "gloss": "dwells; resides",
+        "gloss": "lives",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -881,19 +881,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sānuja",
-        "gloss": "with his younger brother; Lakṣmaṇa",
+        "gloss": "with his younger brother Lakṣmaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaham̐",
-        "gloss": "where; in which place",
+        "gloss": "where",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "basata",
-        "gloss": "dwells; resides",
+        "gloss": "lives",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -905,13 +905,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "loka",
-        "gloss": "of the world / of the people",
+        "gloss": "world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "locanābhirāma",
-        "gloss": "delighting the eyes (locana + abhirāma)",
+        "gloss": "delighting the eyes",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -954,35 +954,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāmāṅga bhāmāvara vāmāṅga bhāmāvara viśvavandinī",
-    "english": "{0:On his left side }is {1:the foremost of women, }{2:on his left side }is {3:the foremost of women, }{4:revered by the entire universe.}",
+    "english": "{0:at his left side }{1:the best of women, }{2:at his left side }{3:the best of women, }{4:to whom the universe bows.}",
     "words": [
       {
         "roman": "vāmāṅga",
-        "gloss": "on [his] left side (vāmā + aṅga)",
+        "gloss": "on the left side",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāmāvara",
-        "gloss": "foremost among women; Sītā",
+        "gloss": "best of women; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāmāṅga",
-        "gloss": "on [his] left side",
+        "gloss": "on the left side",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāmāvara",
-        "gloss": "foremost among women; Sītā",
+        "gloss": "best of women; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viśvavandinī",
-        "gloss": "revered by the entire universe (viśva + vandinī)",
+        "gloss": "she to whom the universe bows",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1013,23 +1013,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "citavata munigana cakora",
-    "english": "{1:The assemblies of sages }{0:gaze }{2:like cakora birds, }",
+    "english": "{1:The sages }{0:gaze }{2:like cakora birds,}",
     "words": [
       {
         "roman": "citavata",
-        "gloss": "gaze upon; watch intently",
+        "gloss": "gaze",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "munigana",
-        "gloss": "assemblies of sages (muni + gana)",
+        "gloss": "companies of sages",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cakora",
-        "gloss": "moon-loving partridge of Sanskrit poetic imagery",
+        "gloss": "partridge said to live on moonlight",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1066,29 +1066,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "baiṭhe nija ṭhaura ṭhaura",
-    "english": "{0:Seated }{1:in their }{2:respective }{3:places, }",
+    "english": "{0:sitting }{1:each in his own }{2:place, }{3:his own place,}",
     "words": [
       {
         "roman": "baiṭhe",
-        "gloss": "seated; sitting",
+        "gloss": "seated",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nija",
-        "gloss": "their own",
+        "gloss": "own",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭhaura",
-        "gloss": "place; hermitage; spot",
+        "gloss": "place",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭhaura",
-        "gloss": "place; hermitage (reduplicated: in their respective places)",
+        "gloss": "place",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1096,11 +1096,11 @@ window.SONG_LINES = {
     "grammarNote": "'baiṭhe' is a masculine plural stative participle. Reduplication of 'ṭhaura' conveys distributive sense ('in each and every place')."
   },
   "antar-2-sub-2": {
-    "source": "अच्छा अकलंक शरद चन्द चन्दिनी",
+    "source": "अक्षय अकलंक शरद चन्द चन्दिनी",
     "sourceLanguage": "",
     "sourceWords": [
       {
-        "text": "अच्छा",
+        "text": "अक्षय",
         "wordIndices": [
           0
         ]
@@ -1130,24 +1130,24 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "acchā akalaṅka śarada canda candinī",
-    "english": "{0:at a pure, }{1:stainless }{2:autumn }{3:moon }and its {4:moonlight.}",
+    "roman": "akṣaya akalaṅka śarada canda candinī",
+    "english": "{0:at an unfading, }{1:spotless }{2:autumn }{3:moon }{4:and its moonlight,}",
     "words": [
       {
-        "roman": "acchā",
-        "gloss": "pure; clear; fine",
+        "roman": "akṣaya",
+        "gloss": "unfading",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "akalaṅka",
-        "gloss": "spotless; unblemished; stainless",
+        "gloss": "spotless",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śarada",
-        "gloss": "autumn; autumnal",
+        "gloss": "autumn",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1159,7 +1159,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "candinī",
-        "gloss": "moonlight; radiance of the moon",
+        "gloss": "moonlight",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1196,29 +1196,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "udita sadā bana akāsa",
-    "english": "{1:They are eternally }{0:risen }{2:in the forest }{3:sky; }",
+    "english": "{0:risen }{1:for ever }{3:in the sky }{2:of the forest.}",
     "words": [
       {
         "roman": "udita",
-        "gloss": "risen; ascended; shining",
+        "gloss": "risen",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadā",
-        "gloss": "always; perpetually; ever",
+        "gloss": "for ever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bana",
-        "gloss": "forest; woodlands",
+        "gloss": "forest",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "akāsa",
-        "gloss": "sky; firmament",
+        "gloss": "sky",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1249,23 +1249,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mudita badata tulasīdāsa",
-    "english": "{0:Joyfully }{1:speaks }{2:Tulsidas:}",
+    "english": "{0:Full of joy, }{2:Tulsīdās }{1:says:}",
     "words": [
       {
         "roman": "mudita",
-        "gloss": "delighted; joyful; glad",
+        "gloss": "joyful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "badata",
-        "gloss": "speaks; proclaims",
+        "gloss": "says",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulasīdāsa",
-        "gloss": "servant of Tulasī, the holy basil; poet Tulasīdāsa",
+        "gloss": "servant of the holy basil; poet of this song; Tulsīdās",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1338,65 +1338,65 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya jaya raghunandana jaya jaya jaya raghunandana jaya janaka nandinī",
-    "english": "{0:Victory, }{1:victory }{2:to Raghunandana! }{3:Victory, }{4:victory, }{5:victory }{6:to Raghunandana, }{7:victory }{8:to Janaka's }{9:daughter!}",
+    "english": "{0:Victory, }{1:victory }{2:to Raghunandana! }{3:Victory, }{4:victory, }{5:victory }{6:to Raghunandana, }{7:victory }{8:to Janaka’s }{9:daughter!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory; triumph; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; triumph; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raghunandana",
-        "gloss": "delight of Raghu’s dynasty; Rāma",
+        "gloss": "joy of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; triumph; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; triumph; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; triumph; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raghunandana",
-        "gloss": "delight of Raghu’s dynasty; Rāma",
+        "gloss": "joy of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; triumph; hail",
+        "gloss": "victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janaka",
-        "gloss": "father; King of Mithilā and Sītā’s father; Janaka",
+        "gloss": "king of Mithilā; Sītā’s father; Janaka",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nandinī",
-        "gloss": "daughter; delight (Sita)",
+        "gloss": "daughter, joy",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1445,41 +1445,41 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāvani paya sarita sakala mala nikandinī",
-    "english": "{0:The purifying }{1:Payaswini }{2:River, }{5:destroyer }{3:of all }{4:defilements.}",
+    "english": "{1:Payasvinī, }{0:the purifying }{2:river, }{5:who washes away }{3:every }{4:stain.}",
     "words": [
       {
         "roman": "pāvani",
-        "gloss": "purifying; sanctifying",
+        "gloss": "purifying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paya",
-        "gloss": "waters; Payasvinī or Mandākinī River with sarita",
+        "gloss": "the river Payasvinī, also called Mandākinī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarita",
-        "gloss": "river; stream",
+        "gloss": "river",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakala",
-        "gloss": "all; every",
+        "gloss": "all",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mala",
-        "gloss": "impurities; sins; defilements",
+        "gloss": "stain, impurity",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nikandinī",
-        "gloss": "destroyer; eradicator; uprooter (fem.)",
+        "gloss": "she who destroys",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1516,29 +1516,29 @@ window.SONG_LINES = {
       }
     ],
     "roman": "citrakūṭa ati vicitra citrakūṭa",
-    "english": "{0:Chitrakoot }is {1:exceedingly }{2:wondrous, }{3:Chitrakoot.}",
+    "english": "{0:Citrakūṭa, }{1:how }{2:wonderful, }{3:Citrakūṭa!}",
     "words": [
       {
         "roman": "citrakūṭa",
-        "gloss": "wonderful peak; Rāma’s forest refuge; Citrakūṭa",
+        "gloss": "bright-peaked hill; Rāma’s home in exile; Citrakūṭa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ati",
-        "gloss": "exceedingly; very",
+        "gloss": "very",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vicitra",
-        "gloss": "wondrous; marvelous",
+        "gloss": "wonderful, many-coloured",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "citrakūṭa",
-        "gloss": "wonderful peak; Rāma’s forest refuge; Citrakūṭa",
+        "gloss": "bright-peaked hill; Rāma’s home in exile; Citrakūṭa",
         "concept_key": "",
         "preserve_in_english": false
       }

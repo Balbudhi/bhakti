@@ -47,7 +47,7 @@ window.SONG_LINES = {
   "l01": {
     "source": "साँसा हाले हाँसा चाले ऐसी डोरी हाथ।",
     "roman": "sāṃsā hāle hāṃsā cāle aisī ḍorī hāth",
-    "english": "{0:The breath} {1:stirs}, {2:the swan} {3:moves}—{4:such is} {5:the cord} {6:held in the hand}.",
+    "english": "{0:The breath }{1:stirs, }{2:the swan }{3:moves: }{4:such is }{5:the cord }{6:in the hand.}",
     "words": [
       {
         "roman": "sāṃsā",
@@ -55,15 +55,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāle",
-        "gloss": "moves or stirs"
+        "gloss": "stirs"
       },
       {
         "roman": "hāṃsā",
-        "gloss": "swan; here linked to the breath. In Nāth poetry, the swan can also evoke the living self and its breathing"
+        "gloss": "swan; the soul that rides the breath"
       },
       {
         "roman": "cāle",
-        "gloss": "moves or travels"
+        "gloss": "moves"
       },
       {
         "roman": "aisī",
@@ -71,7 +71,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍorī",
-        "gloss": "cord or string; breath and swan are pictured together as a cord held in the hand"
+        "gloss": "cord, string"
       },
       {
         "roman": "hāth",
@@ -127,15 +127,15 @@ window.SONG_LINES = {
   "l02": {
     "source": "कूप गहनता गंध बढ़ंता सो तो जाणे नाथ",
     "roman": "kūp gahantā gandh baṛhaṃtā so to jāṇe nāth",
-    "english": "{0,1:The well’s depths}, {2,3:the growing fragrance}—{4:these} {7:the master} {5:truly} {6:knows}.",
+    "english": "{0:The well }{1:deepens, }{2:the fragrance }{3:grows: }{4,5:this }{7:the Nāth }{6:knows.}",
     "words": [
       {
         "roman": "kūp",
-        "gloss": "well; the later search for nectar makes this an image of the inward practice"
+        "gloss": "well; here within the body"
       },
       {
         "roman": "gahantā",
-        "gloss": "depth"
+        "gloss": "deepening"
       },
       {
         "roman": "gandh",
@@ -143,7 +143,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṛhaṃtā",
-        "gloss": "growing or increasing"
+        "gloss": "growing"
       },
       {
         "roman": "so",
@@ -151,7 +151,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed, emphasis"
+        "gloss": "indeed"
       },
       {
         "roman": "jāṇe",
@@ -159,7 +159,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāth",
-        "gloss": "master"
+        "gloss": "master; a Nāth yogī"
       }
     ],
     "sourceWords": [
@@ -217,15 +217,15 @@ window.SONG_LINES = {
   "l03": {
     "source": "पौन पानी बिन आग के आग लगावै",
     "roman": "paun pānī bin āg ke āg lagāvai",
-    "english": "{6:Whoever kindles} {5:fire} {0,1:in wind and water}, {2,3,4:without fire},",
+    "english": "{6:Who lights }{5:a fire }{0:in wind }{1:and water, }{2,4:and lights it without }{3:fire,}",
     "words": [
       {
         "roman": "paun",
-        "gloss": "wind; paired with water as the setting for the paradoxical kindling of fire"
+        "gloss": "wind"
       },
       {
         "roman": "pānī",
-        "gloss": "water; here the setting in which fire is kindled"
+        "gloss": "water"
       },
       {
         "roman": "bin",
@@ -237,7 +237,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "postposition completing without fire"
+        "gloss": "of"
       },
       {
         "roman": "āg",
@@ -245,7 +245,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagāvai",
-        "gloss": "kindles"
+        "gloss": "lights"
       }
     ],
     "sourceWords": [
@@ -297,11 +297,11 @@ window.SONG_LINES = {
   "l04": {
     "source": "नाथ कहावै।",
     "roman": "nāth kahāvai",
-    "english": "{1:is called} {0:a master}.",
+    "english": "{1:is called }{0:a Nāth.}",
     "words": [
       {
         "roman": "nāth",
-        "gloss": "master"
+        "gloss": "master; a Nāth yogī"
       },
       {
         "roman": "kahāvai",
@@ -327,23 +327,23 @@ window.SONG_LINES = {
   "l05": {
     "source": "अलख लखावै, जोग जगावै।",
     "roman": "alakh lakhāvai jog jagāvai",
-    "english": "{1:Whoever reveals} {0:the unseen} and {3:awakens} {2:the practice of yoga}—",
+    "english": "{1:Who makes }{0:the unseen }{1:seen, }{3:who wakes }{2:the yoga,}",
     "words": [
       {
         "roman": "alakh",
-        "gloss": "the unseen divine; what cannot ordinarily be perceived"
+        "gloss": "the unseen"
       },
       {
         "roman": "lakhāvai",
-        "gloss": "makes perceptible; reveals"
+        "gloss": "makes seen"
       },
       {
         "roman": "jog",
-        "gloss": "yogic practice or discipline"
+        "gloss": "yoga"
       },
       {
         "roman": "jagāvai",
-        "gloss": "awakens"
+        "gloss": "wakes"
       }
     ],
     "sourceWords": [
@@ -377,7 +377,7 @@ window.SONG_LINES = {
   "l06": {
     "source": "तो सो नाथ कहावै।",
     "roman": "to so nāth kahāvai",
-    "english": "{1:that one} {3:is} {0:then} {3:called} {2:a master}.",
+    "english": "{0,1:he }{3:is called }{2:a Nāth.}",
     "words": [
       {
         "roman": "to",
@@ -385,11 +385,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "so",
-        "gloss": "that one"
+        "gloss": "he"
       },
       {
         "roman": "nāth",
-        "gloss": "master"
+        "gloss": "master; a Nāth yogī"
       },
       {
         "roman": "kahāvai",
@@ -427,15 +427,15 @@ window.SONG_LINES = {
   "l07": {
     "source": "कूप बिशांती कहाँ दिसंती डोमिन आगे आवै",
     "roman": "kūp biśāṃtī kahāṃ disaṃtī ḍomin āge āvai",
-    "english": "{1:Entering} {0:the well}, {2:where} {3:does she appear}? {4:The Ḍom woman} {6:comes} {5:forth}.",
+    "english": "{1:Gone down into }{0:the well, }{2:where }{3:is she seen? }{4:The Ḍom woman }{5,6:steps forward.}",
     "words": [
       {
         "roman": "kūp",
-        "gloss": "well"
+        "gloss": "well; here within the body"
       },
       {
         "roman": "biśāṃtī",
-        "gloss": "entering; the precise syntax of this compressed phrase is uncertain"
+        "gloss": "entering, coming to rest"
       },
       {
         "roman": "kahāṃ",
@@ -443,11 +443,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "disaṃtī",
-        "gloss": "is seen or appears, feminine"
+        "gloss": "is seen"
       },
       {
         "roman": "ḍomin",
-        "gloss": "a woman of the Ḍom community; here probably a figure for kuṇḍalinī, the coiled inner power of yogic practice, later pictured as an awakening she-serpent"
+        "gloss": "woman of the Ḍom caste; here the sleeping inner power"
       },
       {
         "roman": "āge",
@@ -507,11 +507,11 @@ window.SONG_LINES = {
   "l08": {
     "source": "कूपै शोधे ताही प्रबोधे तो अमृत रस प्यावै।",
     "roman": "kūpai śodhe tāhī prabodhe to amṛt ras pyāvai",
-    "english": "One {1:searches} {0:the well} and {3:awakens} {2:her}, {4:then} {7:offers} {5,6:the nectar of immortality} {7:to drink}.",
+    "english": "{1:He searches }{0:the well, }{3:he wakes }{2:her, }{4:and then }{7:he pours out }{6:the juice }{5:of immortality.}",
     "words": [
       {
         "roman": "kūpai",
-        "gloss": "in the well; with searches, searches the well"
+        "gloss": "in the well"
       },
       {
         "roman": "śodhe",
@@ -519,11 +519,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāhī",
-        "gloss": "her; the woman just mentioned"
+        "gloss": "her"
       },
       {
         "roman": "prabodhe",
-        "gloss": "awakens"
+        "gloss": "wakes"
       },
       {
         "roman": "to",
@@ -531,11 +531,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "amṛt",
-        "gloss": "immortality-giving nectar"
+        "gloss": "nectar of immortality"
       },
       {
         "roman": "ras",
-        "gloss": "essence; nectar’s savor"
+        "gloss": "juice"
       },
       {
         "roman": "pyāvai",
@@ -597,11 +597,11 @@ window.SONG_LINES = {
   "l09": {
     "source": "कूपै शोधे ताही प्रबोधे तो अमृत रस पावै।",
     "roman": "kūpai śodhe tāhī prabodhe to amṛt ras pāvai",
-    "english": "One {1:searches} {0:the well} and {3:awakens} {2:her}, {4:then} {7:receives} {5,6:the nectar of immortality}.",
+    "english": "{1:He searches }{0:the well, }{3:he wakes }{2:her, }{4:and then }{7:he finds }{6:the juice }{5:of immortality.}",
     "words": [
       {
         "roman": "kūpai",
-        "gloss": "in the well; with searches, searches the well"
+        "gloss": "in the well"
       },
       {
         "roman": "śodhe",
@@ -609,11 +609,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāhī",
-        "gloss": "her; the woman just mentioned"
+        "gloss": "her"
       },
       {
         "roman": "prabodhe",
-        "gloss": "awakens"
+        "gloss": "wakes"
       },
       {
         "roman": "to",
@@ -621,15 +621,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "amṛt",
-        "gloss": "immortality-giving nectar"
+        "gloss": "nectar of immortality"
       },
       {
         "roman": "ras",
-        "gloss": "essence; nectar’s savor"
+        "gloss": "juice"
       },
       {
         "roman": "pāvai",
-        "gloss": "receives or obtains; unlike pyāvai in the preceding line, gives to drink"
+        "gloss": "finds"
       }
     ],
     "sourceWords": [
@@ -687,7 +687,7 @@ window.SONG_LINES = {
   "l10": {
     "source": "गहन कोठरी बज्र किवाड़ा तामें लागा ताला",
     "roman": "gahan koṭhrī bajr kivāṛā tāmeṃ lāgā tālā",
-    "english": "{0:A deep} {1:chamber}, {2:a diamond-hard} {3:door}, {6:a lock} {5:fastened} {4:upon it}.",
+    "english": "{0:A deep }{1:chamber, }{2:a thunderbolt }{3:door, }{4:and on it }{6:a lock }{5:made fast.}",
     "words": [
       {
         "roman": "gahan",
@@ -695,11 +695,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "koṭhrī",
-        "gloss": "chamber; the locked inner chamber entered through the breath practice described below"
+        "gloss": "chamber"
       },
       {
         "roman": "bajr",
-        "gloss": "hard as diamond; adamantine"
+        "gloss": "hard as thunderbolt"
       },
       {
         "roman": "kivāṛā",
@@ -707,11 +707,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāmeṃ",
-        "gloss": "in or on that"
+        "gloss": "on that"
       },
       {
         "roman": "lāgā",
-        "gloss": "is fastened"
+        "gloss": "fastened"
       },
       {
         "roman": "tālā",
@@ -767,7 +767,7 @@ window.SONG_LINES = {
   "l11": {
     "source": "ताला खोलि के भीतर बैठे सो तो है गुरु आला",
     "roman": "tālā kholi ke bhītar baiṭhe so to hai guru ālā",
-    "english": "{0,1,2:Whoever opens the lock} and {4:sits} {3:within}—{5:that one} {7:is} {6:truly} {9:an exalted} {8:teacher}.",
+    "english": "{1,2:Who opens }{0:the lock }{4:and sits }{3:inside, }{5,6:he }{7:is }{9:the highest }{8:guru.}",
     "words": [
       {
         "roman": "tālā",
@@ -779,7 +779,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "having, with kholi"
+        "gloss": "having done"
       },
       {
         "roman": "bhītar",
@@ -791,11 +791,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "so",
-        "gloss": "that one"
+        "gloss": "he"
       },
       {
         "roman": "to",
-        "gloss": "indeed, emphasis"
+        "gloss": "indeed"
       },
       {
         "roman": "hai",
@@ -803,11 +803,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "guru",
-        "gloss": "teacher; here a guide to the inward practice"
+        "gloss": "teacher"
       },
       {
         "roman": "ālā",
-        "gloss": "exalted; eminent"
+        "gloss": "high, great"
       }
     ],
     "sourceWords": [
@@ -877,7 +877,7 @@ window.SONG_LINES = {
   "l12": {
     "source": "भीतर बड़ा उजाला भासे, एक मणिधर आगे",
     "roman": "bhītar baṛā ujālā bhāse ek maṇidhar āge",
-    "english": "{0:Within}, {1:a great} {2:light} {3:shines}; {6:ahead} lies {4:a single} {5:jewel-bearing serpent}.",
+    "english": "{0:Inside }{3:there shines }{1:a great }{2:light; }{6:ahead, }{4:one }{5:serpent with a jewel.}",
     "words": [
       {
         "roman": "bhītar",
@@ -889,23 +889,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "ujālā",
-        "gloss": "light or brightness"
+        "gloss": "light"
       },
       {
         "roman": "bhāse",
-        "gloss": "shines; appears"
+        "gloss": "shines"
       },
       {
         "roman": "ek",
-        "gloss": "one; a single"
+        "gloss": "one"
       },
       {
         "roman": "maṇidhar",
-        "gloss": "jewel-bearing serpent; the luminous serpent within, followed by the awakening she-serpent"
+        "gloss": "serpent with a jewel in its hood"
       },
       {
         "roman": "āge",
-        "gloss": "in front"
+        "gloss": "ahead"
       }
     ],
     "sourceWords": [
@@ -957,7 +957,7 @@ window.SONG_LINES = {
   "l13": {
     "source": "देखि उजाला भीतर पैठे जब तो सर्पिणि जागे",
     "roman": "dekhi ujālā bhītar paiṭhe jab to sarpiṇi jāge",
-    "english": "{0:Seeing} {1:the light}, one {3:enters} {2:within}. {4,5:When} {6:the she-serpent} {7:awakens},",
+    "english": "{0:Seeing }{1:the light, }{3:he goes on }{2:in. }{4,5:When }{6:the serpent-woman }{7:wakes,}",
     "words": [
       {
         "roman": "dekhi",
@@ -981,11 +981,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "emphasis accompanying when"
+        "gloss": "then"
       },
       {
         "roman": "sarpiṇi",
-        "gloss": "female serpent; her awakening evokes kuṇḍalinī, the coiled inner power of yogic practice"
+        "gloss": "she-serpent, the coiled inner power"
       },
       {
         "roman": "jāge",
@@ -1047,7 +1047,7 @@ window.SONG_LINES = {
   "l14": {
     "source": "कही न जावै कही न आवै पुनि अमृत रस पावै",
     "roman": "kahī na jāvai kahī na āvai puni amṛt ras pāvai",
-    "english": "one {1,2:neither goes} {4,5:nor comes} {0,3:anywhere}. {6:Then} one {9:receives} {7,8:the nectar of immortality}.",
+    "english": "{1,2:he goes }{0:nowhere, }{4,5:he comes from }{3:nowhere; }{6:then }{9:he finds }{8:the juice }{7:of immortality.}",
     "words": [
       {
         "roman": "kahī",
@@ -1075,19 +1075,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "puni",
-        "gloss": "then; again"
+        "gloss": "then"
       },
       {
         "roman": "amṛt",
-        "gloss": "immortality-giving nectar"
+        "gloss": "nectar of immortality"
       },
       {
         "roman": "ras",
-        "gloss": "essence; nectar’s savor"
+        "gloss": "juice"
       },
       {
         "roman": "pāvai",
-        "gloss": "obtains"
+        "gloss": "finds"
       }
     ],
     "sourceWords": [
@@ -1157,7 +1157,7 @@ window.SONG_LINES = {
   "l15": {
     "source": "ना सो खट्टा, ना सो मीठा, जो चाखै सो जाणै",
     "roman": "nā so khaṭṭā nā so mīṭhā jo cākhai so jāṇai",
-    "english": "{1:It} is {0:not} {2:sour}; {4:it} is {3:not} {5:sweet}. {6,8:Whoever} {7:tastes it} {9:knows}.",
+    "english": "{1:It is }{0:not }{2:sour, }{4:it is }{3:not }{5:sweet; }{6:who }{7:tastes it }{8,9:knows.}",
     "words": [
       {
         "roman": "nā",
@@ -1189,11 +1189,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "cākhai",
-        "gloss": "tastes; direct experience of the nectar, whose taste is neither sour nor sweet"
+        "gloss": "tastes"
       },
       {
         "roman": "so",
-        "gloss": "that person"
+        "gloss": "he"
       },
       {
         "roman": "jāṇai",
@@ -1267,7 +1267,7 @@ window.SONG_LINES = {
   "l16": {
     "source": "ना कही जावे ना कही आवै सो अंतर ही पावै",
     "roman": "nā kahī jāve nā kahī āvai so antar hī pāvai",
-    "english": "One {0,2:neither goes} {3,5:nor comes} {1,4:anywhere}; {6:one} {9:finds it} {8:only} {7:within}.",
+    "english": "{0,2:He goes }{1:nowhere, }{3,5:he comes from }{4:nowhere; }{8:only }{7:within }{6,9:he finds it.}",
     "words": [
       {
         "roman": "nā",
@@ -1295,7 +1295,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "so",
-        "gloss": "that person"
+        "gloss": "he"
       },
       {
         "roman": "antar",
@@ -1307,7 +1307,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāvai",
-        "gloss": "finds or obtains"
+        "gloss": "finds"
       }
     ],
     "sourceWords": [
@@ -1377,7 +1377,7 @@ window.SONG_LINES = {
   "l17": {
     "source": "बाहर दृष्टि न जावै अवधू अंतर ही सब पावै",
     "roman": "bāhar dṛṣṭi na jāvai avadhū antar hī sab pāvai",
-    "english": "{1:The gaze} {2,3:does not turn} {0:outward}. {4:O renunciant}, one {8:finds} {7:everything} {6:only} {5:within}.",
+    "english": "{0:Outward }{1:his gaze }{2,3:does not go; }{5:within, }{4:avadhū, }{6:only within, }{8:he finds }{7:it all.}",
     "words": [
       {
         "roman": "bāhar",
@@ -1397,7 +1397,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "avadhū",
-        "gloss": "O renunciant"
+        "gloss": "yogī who has shaken off the world"
       },
       {
         "roman": "antar",
@@ -1405,7 +1405,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "alone; only"
+        "gloss": "only"
       },
       {
         "roman": "sab",
@@ -1477,7 +1477,7 @@ window.SONG_LINES = {
   "l18": {
     "source": "गुरु ज्ञानी गुरु ध्यानी पावै अंतर ज्योत बतावै",
     "roman": "guru jñānī guru dhyānī pāvai antar jyot batāvai",
-    "english": "{0,1:The teacher who knows}, {2,3:the teacher who meditates}, {4:attains it} and {7:reveals} {5,6:the inner light}.",
+    "english": "{1:The knowing }{0:guru, }{3:the meditating }{2:guru, }{4:finds, }{7:and shows, }{5:the inner }{6:light.}",
     "words": [
       {
         "roman": "guru",
@@ -1485,7 +1485,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jñānī",
-        "gloss": "one who knows; possessing spiritual knowledge"
+        "gloss": "one who knows"
       },
       {
         "roman": "guru",
@@ -1497,11 +1497,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāvai",
-        "gloss": "finds or attains"
+        "gloss": "finds"
       },
       {
         "roman": "antar",
-        "gloss": "within; inner"
+        "gloss": "inner"
       },
       {
         "roman": "jyot",
@@ -1509,7 +1509,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "batāvai",
-        "gloss": "shows or reveals"
+        "gloss": "shows"
       }
     ],
     "sourceWords": [
@@ -1567,7 +1567,7 @@ window.SONG_LINES = {
   "l19": {
     "source": "ज्योति जगावै अंतर पावै कहाँ न आवै जावै",
     "roman": "jyoti jagāvai antar pāvai kahāṃ na āvai jāvai",
-    "english": "One {1:kindles} {0:the light} and {3:finds it} {2:within}, {5,6,7:neither coming nor going} {4:anywhere}.",
+    "english": "{1:He wakes }{0:the light, }{3:he finds it }{2:within; }{4,5:nowhere }{6:does he come, }{7:nowhere go.}",
     "words": [
       {
         "roman": "jyoti",
@@ -1575,7 +1575,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagāvai",
-        "gloss": "awakens or kindles"
+        "gloss": "wakes"
       },
       {
         "roman": "antar",
@@ -1587,11 +1587,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kahāṃ",
-        "gloss": "anywhere, read as a negative indefinite in this context"
+        "gloss": "anywhere"
       },
       {
         "roman": "na",
-        "gloss": "negation governing both coming and going"
+        "gloss": "not"
       },
       {
         "roman": "āvai",
@@ -1657,7 +1657,7 @@ window.SONG_LINES = {
   "l20": {
     "source": "श्वास का ताला, श्वास की चाबी, जो जागै सो खोलै",
     "roman": "śvās kā tālā śvās kī cābī jo jāgai so kholai",
-    "english": "{0,1:Breath is} {2:the lock}; {3,4:breath is} {5:the key}. {6,8:Whoever} {7:awakens} {9:opens it}.",
+    "english": "{1:Of }{0:breath }{2:is the lock, }{4:of }{3:breath }{5:the key; }{6:who }{7:wakes, }{8:he }{9:opens it.}",
     "words": [
       {
         "roman": "śvās",
@@ -1669,7 +1669,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tālā",
-        "gloss": "lock; restraint in the song’s inward breath practice"
+        "gloss": "lock"
       },
       {
         "roman": "śvās",
@@ -1681,7 +1681,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cābī",
-        "gloss": "key; the means of opening through breath"
+        "gloss": "key"
       },
       {
         "roman": "jo",
@@ -1689,11 +1689,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāgai",
-        "gloss": "awakens"
+        "gloss": "wakes"
       },
       {
         "roman": "so",
-        "gloss": "that person"
+        "gloss": "he"
       },
       {
         "roman": "kholai",
@@ -1767,7 +1767,7 @@ window.SONG_LINES = {
   "l21": {
     "source": "भीतर बैठि के सब कुछ देखै ना बोलै ना डोलै",
     "roman": "bhītar baiṭhi ke sab kuch dekhai nā bolai nā ḍolai",
-    "english": "{1,2:Sitting} {0:within}, one {5:sees} {3,4:everything}, {6,7:neither speaking} {8,9:nor stirring}.",
+    "english": "{1,2:Seated }{0:within, }{5:he sees }{3,4:it all; }{6:he does not }{7:speak, }{8:he does not }{9:stir.}",
     "words": [
       {
         "roman": "bhītar",
@@ -1775,11 +1775,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "baiṭhi",
-        "gloss": "sit"
+        "gloss": "sitting"
       },
       {
         "roman": "ke",
-        "gloss": "having, with baiṭh"
+        "gloss": "having done"
       },
       {
         "roman": "sab",
@@ -1787,7 +1787,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuch",
-        "gloss": "things; with sab, everything"
+        "gloss": "things"
       },
       {
         "roman": "dekhai",
@@ -1807,7 +1807,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍolai",
-        "gloss": "moves or sways"
+        "gloss": "stirs"
       }
     ],
     "sourceWords": [
@@ -1877,11 +1877,11 @@ window.SONG_LINES = {
   "l22": {
     "source": "शशा ऊपर बैठि सिंह गाजो",
     "roman": "śaśā ūpar baiṭhi siṃh gājo",
-    "english": "{2:Sitting} {1:upon} {0:the hare}, {3:the lion} {4:roared}.",
+    "english": "{2:Seated }{1:on }{0:the hare, }{3:the lion }{4:roared;}",
     "words": [
       {
         "roman": "śaśā",
-        "gloss": "hare; the small animal beneath the roaring lion in this deliberately strange image"
+        "gloss": "hare"
       },
       {
         "roman": "ūpar",
@@ -1889,7 +1889,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baiṭhi",
-        "gloss": "sitting"
+        "gloss": "seated"
       },
       {
         "roman": "siṃh",
@@ -1937,7 +1937,7 @@ window.SONG_LINES = {
   "l23": {
     "source": "देखि के नाथ का नाद बाजो",
     "roman": "dekhi ke nāth kā nād bājo",
-    "english": "{2:The master} {0,1:saw this}, and {3:his} {4:sound} {5:rang out}.",
+    "english": "{0,1:seeing it, }{2,3:the Nāth’s }{4:sound }{5:rang out;}",
     "words": [
       {
         "roman": "dekhi",
@@ -1945,11 +1945,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "having, with dekhi"
+        "gloss": "having done"
       },
       {
         "roman": "nāth",
-        "gloss": "master"
+        "gloss": "master; a Nāth yogī"
       },
       {
         "roman": "kā",
@@ -1957,7 +1957,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nād",
-        "gloss": "resonant sound; the master’s sound fills every direction in the next line"
+        "gloss": "sounding, resonance"
       },
       {
         "roman": "bājo",
@@ -2007,11 +2007,11 @@ window.SONG_LINES = {
   "l24": {
     "source": "नाद का शब्द चहुँ ओर राजो",
     "roman": "nād kā śabd cahuṃ or rājo",
-    "english": "{0,1,2:Its resonance} {5:reigned} {3,4:in every direction}.",
+    "english": "{0,1:of that sounding }{2:the word }{5:reigned }{3:on all four }{4:sides;}",
     "words": [
       {
         "roman": "nād",
-        "gloss": "sound or resonance"
+        "gloss": "sounding, resonance"
       },
       {
         "roman": "kā",
@@ -2019,19 +2019,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "śabd",
-        "gloss": "sound or resonance; the ringing of the master’s nād"
+        "gloss": "word, sound"
       },
       {
         "roman": "cahuṃ",
-        "gloss": "all four; every"
+        "gloss": "four"
       },
       {
         "roman": "or",
-        "gloss": "direction"
+        "gloss": "sides"
       },
       {
         "roman": "rājo",
-        "gloss": "reigned; ruled or prevailed"
+        "gloss": "reigned"
       }
     ],
     "sourceWords": [
@@ -2077,15 +2077,15 @@ window.SONG_LINES = {
   "l25": {
     "source": "देखि के सिंह तुरन्त भाजो",
     "roman": "dekhi ke siṃh turant bhājo",
-    "english": "{0,1:Seeing this}, {2:the lion} {4:fled} {3:at once}.",
+    "english": "{0,1:seeing it, }{2:the lion }{3:at once }{4:fled.}",
     "words": [
       {
         "roman": "dekhi",
-        "gloss": "seeing; the visual verb is retained even as the scene describes resounding sound"
+        "gloss": "seeing"
       },
       {
         "roman": "ke",
-        "gloss": "having, with dekhi"
+        "gloss": "having done"
       },
       {
         "roman": "siṃh",
@@ -2319,10 +2319,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 56.7,
-    "end": 62.0
+    "end": 62
   },
   {
-    "start": 62.0,
+    "start": 62,
     "end": 71.18
   },
   {

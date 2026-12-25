@@ -78,7 +78,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rājas sukumār madanācā putaḷā",
-    "english": "{0:Handsome}, {1:tender}, {3:an image} {2:of Madana}.",
+    "english": "{0:Beautiful,}{1: tender,}{3: the very image}{2: of Madana;}",
     "words": [
       {
         "roman": "rājas",
@@ -118,7 +118,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raviśaśikaḷā lopaliyā",
-    "english": "{0:The radiance of the sun and moon} {1:has faded}.",
+    "english": "{0:the light of sun and moon}{1: fades away.}",
     "words": [
       {
         "roman": "raviśaśikaḷā",
@@ -162,7 +162,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kasturī maḷavaṭ candanācī uṭī",
-    "english": "{1:A forehead mark} {0:of musk}, {3:an anointing paste} {2:of sandalwood}.",
+    "english": "{0:Musk}{1: across his brow,}{2: sandalwood}{3: on his skin,}",
     "words": [
       {
         "roman": "kasturī",
@@ -208,7 +208,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ruḷe māḷ kaṇṭhī",
-    "english": "{1:A garland} {0:sways} {2:at his neck}—",
+    "english": "{1:a garland}{0: swaying}{2: at his neck,}",
     "words": [
       {
         "roman": "ruḷe",
@@ -238,7 +238,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vaijayantī",
-    "english": "{0:Vaijayantī}.",
+    "english": "{0:Vaijayantī.}",
     "words": [
       {
         "roman": "vaijayantī",
@@ -278,7 +278,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "muguṭ kuṇḍale śrīmukh śobhale",
-    "english": "{2:His lovely face} {3:shines} {0:with a crown} {1:and earrings}.",
+    "english": "{0:In crown}{1: and earrings}{2: his lovely face}{3: shines,}",
     "words": [
       {
         "roman": "muguṭ",
@@ -318,7 +318,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sukhāce otale",
-    "english": "{1:Cast} {0:from joy}—",
+    "english": "{1:poured}{0: out of joy,}",
     "words": [
       {
         "roman": "sukhāce",
@@ -344,7 +344,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sakaḷhī",
-    "english": "{0:all of it}.",
+    "english": "{0:the whole of him.}",
     "words": [
       {
         "roman": "sakaḷhī",
@@ -384,7 +384,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāse sonasaḷā pāṅghare pāṭoḷā",
-    "english": "{0:At his waist}, {1:a cloth striped with gold}; {2:he wraps himself in} {3:patterned silk}.",
+    "english": "{0:At his waist}{1: a cloth striped with gold,}{2: wrapped about him}{3: patterned silk,}",
     "words": [
       {
         "roman": "kāse",
@@ -424,7 +424,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāse sonasaḷā",
-    "english": "{0:At his waist}, {1:a cloth striped with gold}…",
+    "english": "{0:at his waist}{1: a cloth striped with gold…}",
     "words": [
       {
         "roman": "kāse",
@@ -456,7 +456,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghananīḷ sāvaḷā",
-    "english": "{0:Cloud-blue} {1:and dark is he}.",
+    "english": "{0:blue as a cloud,}{1: dark is he…}",
     "words": [
       {
         "roman": "ghananīḷ",
@@ -494,7 +494,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghananīḷ sāvaḷā bāīyāno",
-    "english": "{0:Cloud-blue} {1:and dark is he}, {2:O women}.",
+    "english": "{0:blue as a cloud,}{1: dark is he,}{2: O women!}",
     "words": [
       {
         "roman": "ghananīḷ",
@@ -506,7 +506,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāīyāno",
-        "gloss": "O women; plural address to the women listening"
+        "gloss": "O women"
       }
     ],
     "nameTable": false,
@@ -548,7 +548,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sakaḷhī tumhī vhā ge ekīsavā",
-    "english": "{0:All} {1:of you}, {3:O women}, {2:move} {4:aside}.",
+    "english": "{0:All}{1: of you,}{3: women,}{2: move}{4: aside!}",
     "words": [
       {
         "roman": "sakaḷhī",
@@ -556,7 +556,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tumhī",
-        "gloss": "you, plural"
+        "gloss": "you"
       },
       {
         "roman": "vhā",
@@ -564,7 +564,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ge",
-        "gloss": "O; familiar feminine address"
+        "gloss": "O, said to women"
       },
       {
         "roman": "ekīsavā",
@@ -604,7 +604,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā mhaṇe jīvā jīvā",
-    "english": "{0:Tukā} {1:says}, {2:my heart}, {3:my heart}—",
+    "english": "{0:Tukā}{1: says:}{2: my heart,}{3: my heart…}",
     "words": [
       {
         "roman": "tukā",
@@ -616,11 +616,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīvā",
-        "gloss": "for my heart; dative experiencer"
+        "gloss": "for my heart"
       },
       {
         "roman": "jīvā",
-        "gloss": "for my heart; repeated dative experiencer"
+        "gloss": "for my heart"
       }
     ],
     "nameTable": false,
@@ -638,11 +638,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jīvā",
-    "english": "{0:My heart}…",
+    "english": "{0:my heart…}",
     "words": [
       {
         "roman": "jīvā",
-        "gloss": "for my heart; dative experiencer of the following lack of patience"
+        "gloss": "for my heart"
       }
     ],
     "nameTable": false,
@@ -672,7 +672,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā mhaṇe jīvā",
-    "english": "{0:Tukā} {1:says}, {2:my heart}—",
+    "english": "{0:Tukā}{1: says:}{2: my heart…}",
     "words": [
       {
         "roman": "tukā",
@@ -684,7 +684,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīvā",
-        "gloss": "for my heart; dative experiencer"
+        "gloss": "for my heart"
       }
     ],
     "nameTable": false,
@@ -726,7 +726,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tukā mhaṇe jīvā dhīr nāhī",
-    "english": "{0:Tukā} {1:says}, {2:my heart} {4:has no} {3:patience}.",
+    "english": "{0:Tukā}{1: says:}{2: my heart}{4: has no}{3: patience.}",
     "words": [
       {
         "roman": "tukā",
@@ -770,7 +770,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rājas sukumār",
-    "english": "{0:Handsome}, {1:tender}…",
+    "english": "{0:Beautiful,}{1: tender…}",
     "words": [
       {
         "roman": "rājas",
@@ -932,10 +932,10 @@ window.SONG_SEQUENCE = [
 window.SONG_TIMINGS = [
   {
     "start": 9.3,
-    "end": 30.0
+    "end": 30
   },
   {
-    "start": 30.0,
+    "start": 30,
     "end": 35.8
   },
   {
@@ -1020,10 +1020,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 351.9,
-    "end": 355.0
+    "end": 355
   },
   {
-    "start": 355.0,
+    "start": 355,
     "end": 360.4
   },
   {

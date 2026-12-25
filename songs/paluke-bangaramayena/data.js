@@ -59,7 +59,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "palukē baṅgāramāyenā",
-    "english": "{0:Have your very words }{1:become gold?}",
+    "english": "{0:Have your very words}{1: turned to gold?}",
     "words": [
       {
         "roman": "palukē",
@@ -69,7 +69,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṅgāramāyenā",
-        "gloss": "has it become gold?",
+        "gloss": "has it turned to gold?",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -101,7 +101,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kōdaṇḍapāṇi palukē baṅgāramāyenā",
-    "english": "{0:O wielder of the bow Kodaṇḍa, }{1:have your very words }{2:become gold?}",
+    "english": "{0:Bearer of the bow Kodaṇḍa,}{1: have your very words}{2: turned to gold?}",
     "words": [
       {
         "roman": "kōdaṇḍapāṇi",
@@ -117,7 +117,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṅgāramāyenā",
-        "gloss": "has it become gold?",
+        "gloss": "has it turned to gold?",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -161,7 +161,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "palukē baṅgāramāyenā kōdaṇḍapāṇi palukē baṅgāramāyenā",
-    "english": "{0:Have your very words }{1:become gold? }{2:O wielder of the bow Kodaṇḍa, }{3:have your very words }{4:become gold?}",
+    "english": "{0:Have your very words}{1: turned to gold?}{2: Bearer of the bow Kodaṇḍa,}{3: have your very words}{4: turned to gold?}",
     "words": [
       {
         "roman": "palukē",
@@ -171,7 +171,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṅgāramāyenā",
-        "gloss": "has it become gold?",
+        "gloss": "has it turned to gold?",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -189,7 +189,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṅgāramāyenā",
-        "gloss": "has it become gold?",
+        "gloss": "has it turned to gold?",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -227,7 +227,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "palukē baṅgāramāye pilicinā palukavēmi",
-    "english": "{0:Your very words }{1:have become gold; }{2:even when I call you, }{3:why do you not speak?}",
+    "english": "{0:Your very words}{1: have turned to gold;}{2: I call you,}{3: and why do you not speak?}",
     "words": [
       {
         "roman": "palukē",
@@ -237,13 +237,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṅgāramāye",
-        "gloss": "has become gold",
+        "gloss": "has turned to gold",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pilicinā",
-        "gloss": "even when I call you (concessive participle; speaker and addressee from context)",
+        "gloss": "though I call",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -311,7 +311,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kalalō nī nāmasmaraṇa maruva cakkani taṇḍri palukē baṅgāramāyenā",
-    "english": "{0:Even in dreams, }{3:I never forget }{2:to call }{1:your }{2:name, }{4:lovely }{5:Father; }{6:have your very words }{7:become gold?}",
+    "english": "{0:Even in dreams}{3: I never forget}{2: to call}{1: your}{2: name,}{4: lovely}{5: Father;}{6: have your very words}{7: turned to gold?}",
     "words": [
       {
         "roman": "kalalō",
@@ -333,7 +333,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maruva",
-        "gloss": "I do not forget (contracted first-person negative, maruvanu)",
+        "gloss": "I do not forget",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -357,7 +357,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṅgāramāyenā",
-        "gloss": "has it become gold?",
+        "gloss": "has it turned to gold?",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -401,11 +401,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "iravuga isukalōna poralina yuḍuta bhaktiki",
-    "english": "{0:In fitting response }{4:to the devotion }{3:of the squirrel }{2:that rolled }{1:in the sand,}",
+    "english": "{0:As was only right,}{4: for the devotion}{3: of the squirrel}{2: that rolled}{1: in the sand,}",
     "words": [
       {
         "roman": "iravuga",
-        "gloss": "firmly; fittingly",
+        "gloss": "fittingly",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -479,7 +479,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karuṇiñci brōcitivani neranammitini taṇḍri palukē baṅgāramāyenā",
-    "english": "{0:you showed compassion }{1:and protected it—}{2:I fully believed }{1:this, }{3:Father; }{4:have your very words }{5:become gold?}",
+    "english": "{0:you took pity}{1: and kept it safe:}{2: this I wholly believed,}{3: Father;}{4: have your very words}{5: turned to gold?}",
     "words": [
       {
         "roman": "karuṇiñci",
@@ -513,7 +513,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṅgāramāyenā",
-        "gloss": "has it become gold?",
+        "gloss": "has it turned to gold?",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -551,7 +551,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "enta vēḍinagāni suntaina dayarādu",
-    "english": "{0:However much }{1:I plead, }{2:not even a little }{3:mercy comes;}",
+    "english": "{0:However much}{1: I plead,}{2: not the least}{3: mercy comes;}",
     "words": [
       {
         "roman": "enta",
@@ -629,23 +629,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pantamu sēya nēnentaṭi vāḍanu taṇḍri palukē baṅgāramāyenā",
-    "english": "{2,3:Who am I, }{4:Father, }{1:for you to }{0:be so obstinate with me? }{5:Have your very words }{6:become gold?}",
+    "english": "{2,3:what am I,}{4: Father,}{1: that you should be}{0: so stubborn with me?}{5: Have your very words}{6: turned to gold?}",
     "words": [
       {
         "roman": "pantamu",
-        "gloss": "obstinate persistence; contention",
+        "gloss": "stubbornness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sēya",
-        "gloss": "to do; here, to persist in such contention",
+        "gloss": "to do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nēnentaṭi",
-        "gloss": "I—of what stature or kind?",
+        "gloss": "I, of what account?",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -669,7 +669,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṅgāramāyenā",
-        "gloss": "has it become gold?",
+        "gloss": "has it turned to gold?",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -713,7 +713,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaraṇāgata trāṇa birudāṅkituḍavu kāvā",
-    "english": "{4:Do you not }{3:bear} {2:the title }{1:“Protector of }{0:those who seek refuge”}?",
+    "english": "{4:Are you not the one who}{3: bears}{2: the title}{1: “Protector}{0: of all who come for refuge”?}",
     "words": [
       {
         "roman": "śaraṇāgata",
@@ -729,13 +729,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "birud",
-        "gloss": "title; biruda, joined a + a",
+        "gloss": "title",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āṅkituḍavu",
-        "gloss": "you bear; you are marked by: aṅkituḍavu",
+        "gloss": "you are marked with",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -797,7 +797,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karuṇiñcu bhadrācala vara rāmadāsa pōṣa palukē baṅgāramāyenā",
-    "english": "{0:Show compassion, }{2:O supreme one }{1:of Bhadrācala, }{4:nurturer }{3:of Rāmadāsa! }{5:Have your very words }{6:become gold?}",
+    "english": "{0:Take pity,}{2: Supreme One}{1: of Bhadrācala,}{4: who cares for}{3: Rāmadāsa!}{5: Have your very words}{6: turned to gold?}",
     "words": [
       {
         "roman": "karuṇiñcu",
@@ -837,7 +837,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baṅgāramāyenā",
-        "gloss": "has it become gold?",
+        "gloss": "has it turned to gold?",
         "concept_key": "",
         "preserve_in_english": false
       }
