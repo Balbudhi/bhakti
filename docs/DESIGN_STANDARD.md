@@ -230,11 +230,12 @@ The current implementation is in `assets/app.css` under `.app-stage`, `.queue-sh
   including while paused or backgrounded. Adopt the new document on a later normal
   load; an idle page may still update automatically.
 - No destructive action is gesture-only.
-- In a three-column Sanskrit name table, the visible English cell is already
-  the meaning and must not be repeated in a tooltip. Devanāgarī and IAST may
-  disclose one concise analysis line (members/root plus morphology); the
-  English cell remains linked for bidirectional highlighting but opens no
-  redundant hover surface. Ordinary lyric word tooltips remain meaning-only.
+- A verse of names (Viṣṇu Sahasranāma) is one unit: the verse as sung in its own script, then one
+  row per name with the name in IAST and its meaning. The whole verse fits a 402px phone between the
+  controls and the player, so a listener reads it without the page moving. The name being sung is
+  marked by a cream band and full ink. When a verse is taller than the screen (landscape), its top is
+  aligned and the sung name is kept in view. Meanings are at most 34 characters: about one name is
+  sung each second. A tap on any part of a row opens the fuller meaning beside that row.
 
 ## Responsive acceptance
 

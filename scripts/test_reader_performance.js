@@ -70,11 +70,12 @@ for (const slug of ["sampurna-sundarakanda", "vishnu-sahasranama"]) {
         assert.equal(article.id, `ln-${index}-${data.sequence[index].ref}`);
         assert.equal(Number(article.dataset.start), data.timings[index].start);
         assert.equal(article.querySelectorAll(".line-seek").length, 1);
-        if (line.nameTable && line.words.every(word => word.deva)) {
-          const rows = [...article.querySelectorAll(".name-table-row")];
+        if (line.nameTable) {
+          assert.equal(article.querySelector(".line-source").textContent.replaceAll("\u00a0", " "), line.source);
+          const rows = [...article.querySelectorAll(".name-row")];
           assert.equal(rows.length, line.words.length);
-          rows.forEach((row, i) => assert.deepEqual([...row.querySelectorAll(".name-table-cell")].map(cell => cell.textContent),
-            [line.words[i].deva, line.words[i].citationRoman || line.words[i].roman || "", line.words[i].gloss || ""]));
+          rows.forEach((row, i) => assert.deepEqual([...row.children].map(cell => cell.textContent),
+            [line.words[i].citationRoman || line.words[i].roman, line.words[i].gloss]));
         } else {
           if (line.source) assert.equal(article.querySelector(".line-source").textContent, line.source);
           assert.ok(article.querySelector(".line-roman").textContent.startsWith(window.eval("displayRoman")(line.roman, false)));
@@ -82,10 +83,6 @@ for (const slug of ["sampurna-sundarakanda", "vishnu-sahasranama"]) {
             line.english.replace(/\{[\d,\s]+:([^}]*)\}/g, "$1"));
         }
       });
-      if (slug === "vishnu-sahasranama") {
-        assert.equal(reader.querySelectorAll('.name-table-meaning [data-gloss]').length, 0,
-          "Visible name meanings must not open redundant tooltips");
-      }
       assert.ok(reader.querySelectorAll(".word-link").length <= 600, "Initial rich words have a content budget, including name tables");
       const first = articles[0];
       const last = articles.at(-1);
@@ -143,6 +140,24 @@ check("Reopening the identical song keeps DOM, selection and seek-button identit
     app.window.BHAKTI_READER.setSong(app.data);
     assert.strictEqual(app.reader.firstElementChild, first);
     assert.strictEqual(app.window.document.activeElement, button);
+  } finally { app.dom.window.close(); }
+});
+
+check("The name being sung is marked, one at a time, and cleared with its verse", () => {
+  const app = setup("vishnu-sahasranama");
+  try {
+    const { window, audio, data, reader } = app;
+    window.scrollTo = () => {};
+    const verse = data.sequence.findIndex(entry => entry.ref === "stanza-5");
+    const sung = () => [...reader.querySelectorAll(".name-row.is-sung")].map(row => row.querySelector(".name-iast").textContent);
+    const at = time => { app.time(time); audio.dispatchEvent(new window.Event("timeupdate")); return sung(); };
+    app.start(data.timings[verse].start);
+    data.timings[verse].names.forEach((start, index) => {
+      const words = data.lines["stanza-5"].words;
+      assert.deepEqual(at(start), [words[index].citationRoman]);
+      if (index) assert.deepEqual(at(start - .01), [words[index - 1].citationRoman]);
+    });
+    assert.deepEqual(at(data.timings[0].start), [], "A verse without names marks nothing");
   } finally { app.dom.window.close(); }
 });
 

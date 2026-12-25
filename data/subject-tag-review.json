@@ -2835,12 +2835,12 @@
       },
       "Lakṣmī": {
         "decision": "dismiss",
-        "inputHash": "14b6668e5d459393033aa59e096600e3a75f8af0b3d0eb7a4d837c17324b5047",
+        "inputHash": "dc29b376614f8aff16d3fd99bb594dd78c3d9db270f31141663ce3c929641b6c",
         "reason": "Viṣṇu is the thousand-name hymn’s continuous object. Kṛṣṇa receives a distinct refuge meditation and sustained personal names. The other tags index a prefatory sage salute, consorts, Oṃ, cosmic functions or individual avatāra names inside this one Viṣṇu litany; they do not make this a useful separate song for those subjects. Supersedes the previous mention/activated-form standard."
       },
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "5927124c05ca5df75b97f6b9fa1fd0a36181adfb78defb697db3a12088989c7b",
+        "inputHash": "3d44bd101cdeb54a31c5ec9889a2004f42300bdd9c625cf7bcad413b7286b46c",
         "reason": "Viṣṇu is the thousand-name hymn’s continuous object. Kṛṣṇa receives a distinct refuge meditation and sustained personal names. The other tags index a prefatory sage salute, consorts, Oṃ, cosmic functions or individual avatāra names inside this one Viṣṇu litany; they do not make this a useful separate song for those subjects. Supersedes the previous mention/activated-form standard."
       },
       "Śakti": {
@@ -2910,7 +2910,7 @@
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "1580622b42a8c26d4421e8d0e8e040668e161241e591ea410f46ab726f6fa4cd",
+        "inputHash": "4bf03b698157fc64156edbb0e36aa79db3d03a1f3ebeb1bf614fabdf32c27976",
         "reason": "Under the stricter whole-song threshold, this is the Vishnu thousand-name hymn. Krishna’s genuine four-line refuge meditation is one among the prefatory Vishnu-form meditations, followed by the entire Vishnu litany; it does not justify a second devotional filter merely because it is explicitly addressed. This supersedes the preceding, looser decision to retain Krishna based on that meditation alone."
       }
     },
