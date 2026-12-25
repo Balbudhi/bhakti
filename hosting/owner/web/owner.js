@@ -405,7 +405,8 @@ export async function mountOwner(env) {
   function clearVisitors() {
     visitorData = null;
     for (const id of ['daily-chart', 'visitor-points', 'country-list', 'city-list', 'daily-rows']) element(id).replaceChildren();
-    for (const id of ['figure-listens', 'note-listens', 'figure-visitors', 'note-visitors', 'daily-max', 'daily-from', 'daily-readout', 'map-readout']) element(id).textContent = '';
+    element('visitor-detail').open = false;
+    for (const id of ['listens-total', 'listens-since', 'figure-listens', 'note-listens', 'figure-visitors', 'note-visitors', 'daily-max', 'daily-from', 'daily-readout', 'map-readout']) element(id).textContent = '';
     element('visitor-detail').hidden = true;
     element('visitor-detail').removeAttribute('aria-busy');
   }
@@ -508,11 +509,12 @@ export async function mountOwner(env) {
     draw(false);
   }
   function renderVisitors(data) {
-    if (data.since === null) {
-      clearVisitors();
-      element('visitors-status').textContent = 'No visits counted yet. The first one appears after someone opens the library.';
-      return;
-    }
+    // Songs are retained even when no visitor days remain.
+    if (data.since === null) clearVisitors();
+    element('listens-total').textContent = data.listensSince === null ? '–' : data.listensTotal.toLocaleString();
+    element('listens-since').textContent = data.listensSince === null ? 'None counted yet' : `Counted since ${dayLabel(data.listensSince)}`;
+    element('visitors-status').textContent = '';
+    if (data.since === null) return;
     visitorData = data;
     const today = data.daily[data.daily.length - 1];
     const places = visitorPlaces(data);
@@ -528,7 +530,6 @@ export async function mountOwner(env) {
     renderMap(data);
     renderPlaceList('country-list', 'more-countries', places.countries, 'countries');
     renderPlaceList('city-list', 'more-cities', places.cities, 'cities');
-    element('visitors-status').textContent = '';
     element('visitor-detail').hidden = false;
   }
   async function refreshVisitors() {
