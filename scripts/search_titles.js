@@ -120,8 +120,7 @@ function searchHead(reader, slug, repeated) {
   const singer = meta.singer || '', native = nativeTitle(reader, slug);
   return {
     native,
-    title: ordinary + (native ? ` (${native})` : '') + (repeated && singer ? `, ${singer}` : '')
-      + (english ? ' – Lyrics' : ' – Lyrics & Translation'),
+    title: [ordinary, native, repeated && singer, english ? 'Lyrics' : 'Lyrics & Translation'].filter(Boolean).join(' – '),
     description: ordinary + (meta.title !== ordinary ? ` (${meta.title})` : '') + `: ${languages.join(' and ')} lyrics with `
       + (english ? '' : 'English translation, transliteration and ') + 'the meaning of every word.'
       + (meta.writer ? ` ${meta.writerAttribution || 'Poet'}: ${everydayName(meta.writer)}.` : '') + (singer ? ` Sung by ${everydayName(singer)}.` : ''),
