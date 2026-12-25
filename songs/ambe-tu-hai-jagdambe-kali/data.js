@@ -30,11 +30,11 @@ window.SONG_META = {
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ambe-tu-hai-jagdambe-kali-bbb4cc528d13be2e6d9688d34158d4db183b80cde54e40cf6afa9447326be8e8.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/474ebacc138db16c19c9be8239fc325ed37932e388f54e39922fb9746abc7ce8.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ambe-tu-hai-jagdambe-kali-c80722ac71f6fa7eab7b686d8489fe52dcf2787ad2420058803ffd13f1b35bea.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/45b7ad9851cfa3f317feddace5a5de98668677b1284f4956005a0b6b72596b4f.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -2329,6 +2329,6 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 260.01,
-    "end": 292.821
+    "end": 283.301
   }
 ];

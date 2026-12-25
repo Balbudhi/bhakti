@@ -27,11 +27,11 @@ window.SONG_META = {
   "titleScript": "नारायण सूक्तम्",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/dd0c623ef2e5d1b60375a6aaa2b65ac54712173d6a3ab29cd43ffcd9b30f0a9a.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b8674e63dff982697755b9a6a753fa867e55acaea96e5e4a3d053e022918d140.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ee89f4a754e8688103c3d4314e81e0529610e9e656fdc278020666c160ee0fb9.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b707ac6154ff617d63afd99914d4c57aca3c21f984de675d2eb5c5fac466052a.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -2859,6 +2859,6 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 163.16,
-    "end": 183.041
+    "end": 173.661
   }
 ];

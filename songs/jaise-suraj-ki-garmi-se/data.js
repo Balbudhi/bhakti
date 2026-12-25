@@ -19,11 +19,11 @@ window.SONG_META = {
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jaise-suraj-ki-garmi-se.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/2e179528a16d01b2843401a6bf83e7da88296a1ec82fa87370be1f05ef8b0889.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jaise-suraj-ki-garmi-se.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a66f0bcd6105661209b3c3b0963e3dde9a3ab30638e534ae19a75ff75a7a9282.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -2482,6 +2482,6 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 333,
-    "end": 389.421
+    "end": 377.801
   }
 ];

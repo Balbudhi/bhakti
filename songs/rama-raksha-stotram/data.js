@@ -28,11 +28,11 @@ window.SONG_META = {
   "titleScript": "रामरक्षास्तोत्रम्",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/790cc19babb48995f5352fa941d34d5815ae5735703f76d717194e7f5f050f06.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/696d6ce947429a8ea83b0442cff3bb3cada5d076108da1569dfc8a6d82f8178b.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f07170e704c665cad1353217dd9f9569eb71909afa1d1a3860537be3223955e9.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f72fb28d94f87d7713c0f3512bcebbd89cb8dc34960a3d3b30e014e85787a7d3.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -10775,6 +10775,6 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 587.02,
-    "end": 622.101
+    "end": 606.181
   }
 ];

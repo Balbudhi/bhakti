@@ -31,11 +31,11 @@ window.SONG_META = {
   "titleScript": "श्रीवेङ्कटेशस्तोत्रम्",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/999f5efe24163f186ca6ee8044fd77f4b629a6c852c76b1b27a86d348a15565a.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9eef66f654534e9d7e38ea5c7584997b448b0f042648b3e86821b51f562b7a16.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/030ebdc8213c21a498c486f4c3a016d105d111e21f433666309bd746ef4022b0.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/dca6bf6304e6caf029264363cf3b4c78048105d1733324ee30bf21615e10855b.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -4052,6 +4052,6 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 299.52,
-    "end": 329.741
+    "end": 315.941
   }
 ];

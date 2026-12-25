@@ -41,11 +41,11 @@ window.SONG_META = {
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/vaishnavaghari-sarvakal-eba09facec4400479f443c506c0bad3feb3ad2c04f051a87f2914130d6a39a6c.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6cfacbfea5ad0091157a51c36f24de40634d2d58e930000f93b5a1152e72cb01.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/vaishnavaghari-sarvakal-ea16223b7a589bf53109f8f6c65e2f280bc84c9edebaf4509bf4b1fd44d79ad7.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d52dddcced0e84c463a8478010cd25a221430ee114e078675d77f288b75d4dbf.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -1619,6 +1619,6 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 711.6,
-    "end": 745.381
+    "end": 733.981
   }
 ];

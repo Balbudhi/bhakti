@@ -33,11 +33,11 @@ window.SONG_META = {
   "titleScript": "देवीकवचम्",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5345bc76fa3c900b7556f12f3daab12c78e5a6845c5e680116c91c8836fbc1a3.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/180aac5250aebf46629077234d4dc9f62183fa1bf9f69ab5123354173771c122.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/97057bbad28b7eebf10615498fb7728164b82656b0e50727b24b090d87c861e2.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5c0a3e2c439f69ccf7fb55592c2b28f6340766b264ad2b64ed6f705d0e811204.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -11163,6 +11163,6 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 852.64,
-    "end": 884.741
+    "end": 871.081
   }
 ];
