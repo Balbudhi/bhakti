@@ -6215,11 +6215,11 @@ window.BHAKTI_SONGS = [
     "composer": "Jaidev",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/93caf2e75348f5a25ca33a08bd8509ea7967eba2a48d4cfb3c7a2c123da46173.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e2d2f8c3184f8f2f4a8db45106f17fcafa54f945310c8d5a72fed17cb05c113f.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e6589083038c01d9fa53e61b12d6337a37f629d83beda4e0367fd96ebb1e0cc1.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/31ba34e78dfc35546e5bd96db9f61342898f256023665a18b570e25742bf33b5.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -13777,11 +13777,11 @@ window.BHAKTI_SONGS = [
     "composer": "",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0aa0d8a7b6e13876fea5e2da5f2431dd3e19a206bd4759fd957c317f97b95de7.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/49bf8d3e77b205f9f06651672ffd3e4feedd13ddf459b226a5d7f3d5d97bd24a.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9fe4a3c1d141ee0dbc49bc655fdd77bef01b4d1dc71ab6868988920e1735a5e2.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/aba415f0b874a69add7062a38d8a402fcdb5e2b718c384a6a84ad5df91b19d0c.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -23013,11 +23013,11 @@ window.BHAKTI_SONGS = [
     "composer": "Ravindra Jain",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/aa83ed5623daaf2abbded95ad68a0ef683c72aaf8d443d310d05f0ece6234107.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e4b0c43c8d8e8d08e8a36601629f365800287abcf395be4ad16168e5830e9cd5.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a663b093f5cedc06418f6115983004eb19d88b18e70ddffc8de55be07d10aa11.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4e9ef2467f42370748ec997b6179392267aa4fffb48944139abd14102753cc7f.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -23597,11 +23597,11 @@ window.BHAKTI_SONGS = [
     "composer": "Sachet-Parampara",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/daef4054b4c66453dfccf93011f4b0d61c27f0160c67fcb634a7b1ebec8260bd.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0d66257b4745df68373b538543398994e8d160dfb63ab3656f2e30861bd0d348.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d97710f63461e93ccb948eda4129be63f34d71ecdd833c9368fbc1bd2df914e0.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/720ab7ee08c80a0732615992fab3bf7b7721b582d19c39ea5765fd6904a8d9b1.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -25265,11 +25265,11 @@ window.BHAKTI_SONGS = [
     "composer": "Ravindra Jain",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e7ffa6420b469879592912fa57679563ef3b33b2c095e2d7a41fa07b44461aef.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f23172480463a062fa7eebbf768bb7157c68af7bd507be636c620b2315075073.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f7801621f477b20156eb156cad56a9436bd34d1cd78ee4f52542bbb71780d119.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/41004bd04122a9e54a18d17a5c9ee13fafc1d6b10b5aaf8cd4d0174a6bedb97c.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -30869,6 +30869,45 @@ window.BHAKTI_SONGS = [
     "queueNumber": 659
   },
   {
+    "slug": "tripura-sundari-ma-sharada-devi",
+    "queueId": "641fc443",
+    "title": "Tripurasundarī Mā̃",
+    "credit": "Swami Swatmaramananda",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śāradā Devī",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Tripura Sundari Maa",
+      "Tripura Sundari Ma",
+      "Sri Sarada Devi Song",
+      "Amba Daya Sagari Maa",
+      "Jaya Jaga Janani Maa",
+      "Holy Mother",
+      "Tripurasundari Ma",
+      "Sarada Devi",
+      "Sakti"
+    ],
+    "writer": "",
+    "singer": "Swami Swatmaramananda",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/154d1a00d48f67abd80cfee63755207fe3ec3e55cf4eb49780e81b22ba403537.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a656e95207855ef264af7ba3b5e9d80442cb693b53a6e721e31847a5b7396a52.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śāradā Devī",
+    "queueNumber": 900
+  },
+  {
     "slug": "shiva-aparadha-kshamapana-stotram",
     "queueId": "52fa0f89",
     "title": "Śiva Aparādha Kṣamāpaṇa Stotram",
@@ -31106,45 +31145,6 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 428
-  },
-  {
-    "slug": "tripura-sundari-ma-sharada-devi",
-    "queueId": "641fc443",
-    "title": "Tripurasundarī Mā̃",
-    "credit": "",
-    "languageTags": [
-      "Sanskrit"
-    ],
-    "subjectTags": [
-      "Śāradā Devī",
-      "Śakti"
-    ],
-    "searchAliases": [
-      "Tripura Sundari Maa",
-      "Tripura Sundari Ma",
-      "Sri Sarada Devi Song",
-      "Amba Daya Sagari Maa",
-      "Jaya Jaga Janani Maa",
-      "Holy Mother",
-      "Tripurasundari Ma",
-      "Sarada Devi",
-      "Sakti"
-    ],
-    "writer": "",
-    "singer": "",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/154d1a00d48f67abd80cfee63755207fe3ec3e55cf4eb49780e81b22ba403537.webm",
-        "type": "audio/webm; codecs=opus"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a656e95207855ef264af7ba3b5e9d80442cb693b53a6e721e31847a5b7396a52.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Śāradā Devī",
-    "queueNumber": 900
   },
   {
     "slug": "jai-jai-suranayak-jan-sukhadayak",
@@ -34478,4 +34478,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "de8f9e01adfa131cfe050296ee9dbedf9e14ee7744aa2b4eaa5f0197c1ba034d";
+window.BHAKTI_SHUFFLE_REVISION = "f051f0a8f0580b7a42c8144132da984c6d2892ef30bff7470baa13fd98dd08d3";
