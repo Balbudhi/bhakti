@@ -313,7 +313,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pradaṁ",
-        "gloss": "giving",
+        "gloss": "giving: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -396,7 +396,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sevyam",
-        "gloss": "to be served",
+        "gloss": "to be served: gerundive, accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -414,13 +414,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vedyaṁ",
-        "gloss": "knowable",
+        "gloss": "knowable: gerundive, accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vibhum",
-        "gloss": "all-pervading",
+        "gloss": "all-pervading: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -674,13 +674,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavān",
-        "gloss": "you",
+        "gloss": "you: honorific, nominative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "akhilāntarātmā",
-        "gloss": "the inner Self of all",
+        "gloss": "the inner Self of all: nominative",
         "concept_key": "",
         "preserve_in_english": false
       }

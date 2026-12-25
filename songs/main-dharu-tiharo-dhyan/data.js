@@ -103,7 +103,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pīṭhe",
-        "gloss": "on a seat",
+        "gloss": "on a seat; locative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -121,7 +121,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śṛṅge",
-        "gloss": "on the summit",
+        "gloss": "on the summit; locative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -180,13 +180,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "patrair",
-        "gloss": "with petals",
+        "gloss": "with petals; patraiḥ, instrumental plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "arcayantī",
-        "gloss": "worshipping",
+        "gloss": "worshipping: feminine nominative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -298,13 +298,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "varṇ",
-        "gloss": "complexioned",
+        "gloss": "complexioned; varṇā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āyat",
-        "gloss": "wide, elongated",
+        "gloss": "wide, elongated; āyata",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -357,7 +357,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kavibhir",
-        "gloss": "by poets",
+        "gloss": "by poets; kavibhiḥ, instrumental plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1265,7 +1265,7 @@ window.SONG_LINES = {
     "grammarNote": "Vocative nominal compound phrase composed of adjective 'śyām', noun 'varan' (varṇa), and feminine suffix 'vālī'."
   },
   "kalaram-kahe-sun-gandha": {
-    "source": "कालिराम कहै सुन गन्धा",
+    "source": "कालिराम कहै सुन घन्ना",
     "sourceLanguage": "bra",
     "sourceWords": [
       {
@@ -1287,14 +1287,14 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "गन्धा",
+        "text": "घन्ना",
         "wordIndices": [
           3
         ]
       }
     ],
-    "roman": "Kālīrām kahai sun Gandhā",
-    "english": "{0:Kālīrām }{1:says: }{2:Listen, }{3:O Gandhā,}",
+    "roman": "Kālīrām kahai sun Ghannā",
+    "english": "{0:Kālīrām }{1:says: }{2:Listen, }{3:Ghannā,}",
     "words": [
       {
         "roman": "Kālīrām",
@@ -1315,8 +1315,8 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "Gandhā",
-        "gloss": "the one addressed here; the exact referent is uncertain",
+        "roman": "Ghannā",
+        "gloss": "a man’s name; the listener the poet calls to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1324,7 +1324,7 @@ window.SONG_LINES = {
     "grammarNote": "Traditional poetic signature syntax: subject 'Kālīrām' + Braj 3rd pers. sg. verb 'kahai' introducing direct speech with imperative 'sun' and vocative 'Gandhā'."
   },
   "kalaram-kalkatte-wali": {
-    "source": "कालिराम कहै सुन गन्धा कलकत्ते वाली",
+    "source": "कालिराम कहै सुन घन्ना कलकत्ते वाली",
     "sourceLanguage": "bra",
     "sourceWords": [
       {
@@ -1346,7 +1346,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "गन्धा",
+        "text": "घन्ना",
         "wordIndices": [
           3
         ]
@@ -1364,8 +1364,8 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "Kālīrām kahai sun Gandhā Kalakatte vālī",
-    "english": "{0:Kālīrām }{1:says: }{2:Listen, }{3:O Gandhā, }{5:O Lady }{4:of Calcutta!}",
+    "roman": "Kālīrām kahai sun Ghannā Kalakatte vālī",
+    "english": "{0:Kālīrām }{1:says: }{2:Listen, }{3:Ghannā! }{5:O Lady }{4:of Calcutta!}",
     "words": [
       {
         "roman": "Kālīrām",
@@ -1386,8 +1386,8 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "Gandhā",
-        "gloss": "the one addressed here; the exact referent is uncertain",
+        "roman": "Ghannā",
+        "gloss": "a man’s name; the listener the poet calls to",
         "concept_key": "",
         "preserve_in_english": false
       },

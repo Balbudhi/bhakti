@@ -123,7 +123,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "yā",
-        "gloss": "who",
+        "gloss": "who; feminine relative pronoun referring to the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -135,7 +135,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarvabhūteṣu",
-        "gloss": "in all beings",
+        "gloss": "in all beings: sarva, all + bhūteṣu, in beings",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -171,7 +171,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃsthitā",
-        "gloss": "dwelling, established",
+        "gloss": "dwelling, established; abides, feminine singular agreeing with the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -201,13 +201,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "namastasyai",
-        "gloss": "a bow to her",
+        "gloss": "a bow to her: namaḥ + tasyai",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namastasyai",
-        "gloss": "a bow to her",
+        "gloss": "a bow to her: namaḥ + tasyai",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -243,7 +243,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "namastasyai",
-        "gloss": "a bow to her",
+        "gloss": "a bow to her: namaḥ + tasyai",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -291,7 +291,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃsthitā",
-        "gloss": "dwelling, established",
+        "gloss": "dwelling, established; abides, feminine singular agreeing with the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -327,7 +327,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃsthitā",
-        "gloss": "dwelling, established",
+        "gloss": "dwelling, established; abides, feminine singular agreeing with the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -375,7 +375,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃsthitā",
-        "gloss": "dwelling, established",
+        "gloss": "dwelling, established; abides, feminine singular agreeing with the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -411,7 +411,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃsthitā",
-        "gloss": "dwelling, established",
+        "gloss": "dwelling, established; abides, feminine singular agreeing with the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -441,13 +441,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mātṛrūpeṇa",
-        "gloss": "in the form of mother",
+        "gloss": "in the form of mother: mātṛ + rūpeṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṃsthitā",
-        "gloss": "dwelling, established",
+        "gloss": "dwelling, established; abides, feminine singular agreeing with the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }

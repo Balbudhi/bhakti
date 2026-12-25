@@ -1217,11 +1217,11 @@ window.SONG_LINES = {
     "grammarNote": "`Kānan` is a poetic locative/oblique form of `kān` (ear). `Kuñcita keśā` and `Adbhut veśā` are tatsama bahuvrīhi/descriptive phrases with poetic lengthening of the final vowel `-ā`."
   },
   "verse-3-2": {
-    "source": "ध्याती तुझको ध्याएँ निशदिन ब्रह्मा विष्णु और महेशा",
+    "source": "दाती तुझको ध्याएँ निशदिन ब्रह्मा विष्णु और महेशा",
     "sourceLanguage": "hi",
     "sourceWords": [
       {
-        "text": "ध्याती",
+        "text": "दाती",
         "wordIndices": [
           0
         ]
@@ -1269,12 +1269,12 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "Dhyātī Tujhko Dhyāẽ Niśidin Brahmā Viṣṇu Aur Maheśā",
-    "english": "{0:in meditation }{3:night and day }{2:they contemplate }{1:you, }{4:Brahmā, }{5:Viṣṇu }{6:and }{7:Maheśa.}",
+    "roman": "Dātī Tujhko Dhyāẽ Niśidin Brahmā Viṣṇu Aur Maheśā",
+    "english": "{0:Giver, }{3:night and day }{2:they contemplate }{1:you, }{4:Brahmā, }{5:Viṣṇu }{6:and }{7:Maheśa.}",
     "words": [
       {
-        "roman": "Dhyātī",
-        "gloss": "in meditation",
+        "roman": "Dātī",
+        "gloss": "O giver; the Mother",
         "concept_key": "",
         "preserve_in_english": false
       },

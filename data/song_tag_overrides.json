@@ -1980,7 +1980,7 @@
       "removeTags": [
         "Guru"
       ],
-      "performedSourcesSha256": "c05e6bad392c3d0c6a786bac3c3d30eca4a4baaab889e01941a9ca211cb5bad3"
+      "performedSourcesSha256": "6a7c7bebf5ba8e30db4819d3c03819ca44299596e7c367919c46952938a827f1"
     },
     "guru-charana-re-karo-dhyana": {
       "addTags": [
@@ -15928,7 +15928,7 @@
       "removeTags": [
         "Guru"
       ],
-      "performedSourcesSha256": "7b57a8daf0fe55696e03a6a9912c1797bd413f301796e9cd95581f45f0287d6c"
+      "performedSourcesSha256": "5918d98346bb731e79681634abfd513e182c8a4d7a8d101a1d66a19553d28198"
     },
     "kete-lagaichu-tu-naat-re": {
       "addTags": [],
@@ -21021,7 +21021,7 @@
       "removeTags": [
         "Śiva"
       ],
-      "performedSourcesSha256": "a4ed44f84d1c54d6183da12c43b2b1f0d3df21ac31c6b9fe79bb45195dadf13b"
+      "performedSourcesSha256": "6019cb8f4c92cd1bfd49ba3f2ce2b406c3dd937fbddcced3bddfdfdb14b1b28b"
     },
     "rajabidiyolaginda-kasturi-ranga": {
       "addTags": [],
@@ -24667,7 +24667,7 @@
           "operation": "remove",
           "tag": "Viṣṇu",
           "lineId": "verse-3-2",
-          "source": "ध्याती तुझको ध्याएँ निशदिन ब्रह्मा विष्णु और महेशा",
+          "source": "दाती तुझको ध्याएँ निशदिन ब्रह्मा विष्णु और महेशा",
           "reason": "The subject throughout is Mahākālī’s worship and protective grace. Other Goddess forms appear in a brief identity list; gods meditating and Śiva beneath her feet compose her portrait, not independent devotions."
         },
         {
@@ -24702,7 +24702,7 @@
           "operation": "remove",
           "tag": "Śiva",
           "lineId": "verse-3-2",
-          "source": "ध्याती तुझको ध्याएँ निशदिन ब्रह्मा विष्णु और महेशा",
+          "source": "दाती तुझको ध्याएँ निशदिन ब्रह्मा विष्णु और महेशा",
           "reason": "The subject throughout is Mahākālī’s worship and protective grace. Other Goddess forms appear in a brief identity list; gods meditating and Śiva beneath her feet compose her portrait, not independent devotions."
         },
         {
@@ -24737,7 +24737,7 @@
           "operation": "remove",
           "tag": "Pārvatī",
           "lineId": "verse-3-2",
-          "source": "ध्याती तुझको ध्याएँ निशदिन ब्रह्मा विष्णु और महेशा",
+          "source": "दाती तुझको ध्याएँ निशदिन ब्रह्मा विष्णु और महेशा",
           "reason": "The subject throughout is Mahākālī’s worship and protective grace. Other Goddess forms appear in a brief identity list; gods meditating and Śiva beneath her feet compose her portrait, not independent devotions."
         },
         {
@@ -24772,7 +24772,7 @@
           "operation": "remove",
           "tag": "Durgā",
           "lineId": "verse-3-2",
-          "source": "ध्याती तुझको ध्याएँ निशदिन ब्रह्मा विष्णु और महेशा",
+          "source": "दाती तुझको ध्याएँ निशदिन ब्रह्मा विष्णु और महेशा",
           "reason": "The subject throughout is Mahākālī’s worship and protective grace. Other Goddess forms appear in a brief identity list; gods meditating and Śiva beneath her feet compose her portrait, not independent devotions."
         },
         {
@@ -24807,7 +24807,7 @@
           "operation": "remove",
           "tag": "Brahmā",
           "lineId": "verse-3-2",
-          "source": "ध्याती तुझको ध्याएँ निशदिन ब्रह्मा विष्णु और महेशा",
+          "source": "दाती तुझको ध्याएँ निशदिन ब्रह्मा विष्णु और महेशा",
           "reason": "The subject throughout is Mahākālī’s worship and protective grace. Other Goddess forms appear in a brief identity list; gods meditating and Śiva beneath her feet compose her portrait, not independent devotions."
         },
         {
@@ -24842,7 +24842,7 @@
           "operation": "remove",
           "tag": "Cāmuṇḍā",
           "lineId": "verse-3-2",
-          "source": "ध्याती तुझको ध्याएँ निशदिन ब्रह्मा विष्णु और महेशा",
+          "source": "दाती तुझको ध्याएँ निशदिन ब्रह्मा विष्णु और महेशा",
           "reason": "The subject throughout is Mahākālī’s worship and protective grace. Other Goddess forms appear in a brief identity list; gods meditating and Śiva beneath her feet compose her portrait, not independent devotions."
         },
         {
@@ -24877,7 +24877,7 @@
           "operation": "remove",
           "tag": "Kuṣmāṇḍā",
           "lineId": "verse-3-2",
-          "source": "ध्याती तुझको ध्याएँ निशदिन ब्रह्मा विष्णु और महेशा",
+          "source": "दाती तुझको ध्याएँ निशदिन ब्रह्मा विष्णु और महेशा",
           "reason": "The subject throughout is Mahākālī’s worship and protective grace. Other Goddess forms appear in a brief identity list; gods meditating and Śiva beneath her feet compose her portrait, not independent devotions."
         }
       ],
@@ -24890,7 +24890,7 @@
         "Cāmuṇḍā",
         "Kuṣmāṇḍā"
       ],
-      "performedSourcesSha256": "e0bb9c2c06a8be401e2add41cb568b786d3a88e632b8a219313af1d3ff143d18"
+      "performedSourcesSha256": "d42d46c07c6261587b0489c5688393bc6c1f9db881038c22487362a1beb64c8b"
     },
     "jai-shri-shankar-sut-ganesh": {
       "addTags": [],
@@ -30945,7 +30945,7 @@
       "removeTags": [
         "Gaṇeśa"
       ],
-      "performedSourcesSha256": "3c31331ceee69d490dfe98f9263b630b63b88317d05e3741ae0eb0a47ecb61b3"
+      "performedSourcesSha256": "fc08c3380c4d000d4d4ab1023453ad444ff0d70455fe60111f17fb6b2c5b6b2b"
     },
     "samapti": {
       "addTags": [
@@ -31853,7 +31853,7 @@
         "Gaṅgā",
         "Śakti"
       ],
-      "performedSourcesSha256": "deb6102447b8ead5a997bc9bc15b2457af2165909212ee39402cf60e021f9f21"
+      "performedSourcesSha256": "05e9bd469c5b0de0fe45cfbabfb94e56031dcc378bd1f5767deb15e2a98fcfbd"
     },
     "bhetilagi-jiva": {
       "addTags": [

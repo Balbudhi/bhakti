@@ -391,7 +391,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śikhare",
-        "gloss": "on the summit",
+        "gloss": "on the summit; locative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -409,7 +409,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vipine",
-        "gloss": "in the forest",
+        "gloss": "in the forest; locative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -468,7 +468,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vipine",
-        "gloss": "in the forest",
+        "gloss": "in the forest; locative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -515,7 +515,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "puñje",
-        "gloss": "in the swarm",
+        "gloss": "in the swarm; locative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -797,7 +797,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "tasmim̐l",
-        "gloss": "in that",
+        "gloss": "in that; tasmin, joined n + l",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -815,7 +815,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "deśe",
-        "gloss": "in the place",
+        "gloss": "in the place; locative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -833,7 +833,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "racitā",
-        "gloss": "fashioned",
+        "gloss": "fashioned; feminine nominative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -892,7 +892,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "racitā",
-        "gloss": "fashioned",
+        "gloss": "fashioned; feminine nominative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1145,7 +1145,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "indr",
-        "gloss": "the god Indra",
+        "gloss": "the god Indra; joined a + ā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1699,13 +1699,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nūpuram",
-        "gloss": "ankle-bells",
+        "gloss": "ankle-bells; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ujjvalitā",
-        "gloss": "the radiant dancer",
+        "gloss": "the radiant dancer; feminine nominative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1746,13 +1746,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nūpuram",
-        "gloss": "ankle-bells",
+        "gloss": "ankle-bells; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ujjvalitā",
-        "gloss": "the radiant dancer",
+        "gloss": "the radiant dancer; feminine nominative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2147,13 +2147,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pannagam",
-        "gloss": "a serpent",
+        "gloss": "a serpent; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "upavītam",
-        "gloss": "the sacred thread",
+        "gloss": "the sacred thread; accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2194,13 +2194,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pannagam",
-        "gloss": "a serpent",
+        "gloss": "a serpent; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "upavītam",
-        "gloss": "the sacred thread",
+        "gloss": "the sacred thread; accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2347,7 +2347,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śarīre",
-        "gloss": "upon his body",
+        "gloss": "upon his body; locative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2359,7 +2359,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhasm",
-        "gloss": "sacred ash",
+        "gloss": "sacred ash; bhasma, joined a + ā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2418,7 +2418,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhasm",
-        "gloss": "sacred ash",
+        "gloss": "sacred ash; bhasma, joined a + ā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2483,7 +2483,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rūpaṃ",
-        "gloss": "form",
+        "gloss": "form; accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2783,7 +2783,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarojaṃ",
-        "gloss": "lotus",
+        "gloss": "lotus; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2795,7 +2795,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kamale",
-        "gloss": "in the lotus",
+        "gloss": "in the lotus; locative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3207,19 +3207,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "gauraṃ",
-        "gloss": "white",
+        "gloss": "white; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karuṇ",
-        "gloss": "compassion",
+        "gloss": "compassion; karuṇā, joined ā + a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvatāraṃ",
-        "gloss": "descent, incarnation",
+        "gloss": "descent, incarnation; avatāra, accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3231,25 +3231,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāraṃ",
-        "gloss": "essence",
+        "gloss": "essence; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhujag",
-        "gloss": "serpents",
+        "gloss": "serpents; bhujaga, joined a + i",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "endra",
-        "gloss": "king",
+        "gloss": "king; indra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāram",
-        "gloss": "garlanded with",
+        "gloss": "garlanded with: [him who has] it, accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3320,13 +3320,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vasantaṃ",
-        "gloss": "dwelling",
+        "gloss": "dwelling; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hṛday",
-        "gloss": "heart",
+        "gloss": "heart; hṛdaya, joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3350,7 +3350,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sahitaṃ",
-        "gloss": "together with",
+        "gloss": "together with; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },

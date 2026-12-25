@@ -116,7 +116,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "he",
-        "gloss": "O"
+        "gloss": "O; vocative address"
       },
       {
         "roman": "sva",
@@ -132,7 +132,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pālaka",
-        "gloss": "protector"
+        "gloss": "protector: vocative"
       },
       {
         "roman": "sevaka",
@@ -144,7 +144,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāraka",
-        "gloss": "maker"
+        "gloss": "maker: vocative"
       }
     ],
     "nameTable": false,
@@ -210,7 +210,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "trāhi",
-        "gloss": "protect"
+        "gloss": "protect; save, second-person imperative"
       },
       {
         "roman": "vināyaka",
@@ -583,7 +583,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kalau",
-        "gloss": "in the Kali age"
+        "gloss": "in the Kali age; locative of Kali"
       },
       {
         "roman": "sutāraka",
@@ -639,11 +639,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pālaya",
-        "gloss": "protect"
+        "gloss": "protect; second-person imperative of pāl"
       },
       {
         "roman": "sevakam",
-        "gloss": "the servant"
+        "gloss": "the servant; singular accusative, object of protect"
       },
       {
         "roman": "akhila",
@@ -651,7 +651,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prahāraka",
-        "gloss": "striker"
+        "gloss": "striker: vocative agent noun"
       }
     ],
     "nameTable": false,
@@ -713,7 +713,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "budhaiḥ",
-        "gloss": "by the wise"
+        "gloss": "by the wise; instrumental plural agent"
       }
     ],
     "nameTable": false,
@@ -783,11 +783,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "dev",
-        "gloss": "gods"
+        "gloss": "gods; deva"
       },
       {
         "roman": "ārcitatvāc",
-        "gloss": "because of being worshipped"
+        "gloss": "because of being worshipped: arcitatvāt, ablative of cause"
       },
       {
         "roman": "ca",
@@ -867,11 +867,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "vividhā",
-        "gloss": "various"
+        "gloss": "various; diverse, plural qualifying leaders"
       },
       {
         "roman": "nāyakāḥ",
-        "gloss": "leaders"
+        "gloss": "leaders; plural"
       },
       {
         "roman": "khalu",
@@ -931,7 +931,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāyako",
-        "gloss": "leader"
+        "gloss": "leader; nominative singular before voiced g"
       },
       {
         "roman": "gaṇeśasya",

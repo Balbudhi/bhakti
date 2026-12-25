@@ -50,7 +50,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rudr",
-        "gloss": "roaring one; Śiva"
+        "gloss": "roaring one; Śiva; rudra joined a + a"
       },
       {
         "roman": "āṣṭakam",
@@ -90,7 +90,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśam",
-        "gloss": "Lord"
+        "gloss": "Lord; accusative"
       },
       {
         "roman": "īśāna",
@@ -102,7 +102,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rūpaṃ",
-        "gloss": "whose form is"
+        "gloss": "whose form is; accusative"
       },
       {
         "roman": "vibhuṃ",
@@ -223,7 +223,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ākāśam",
-        "gloss": "sky, space"
+        "gloss": "sky, space; accusative"
       },
       {
         "roman": "ākāśa",
@@ -231,7 +231,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāsaṃ",
-        "gloss": "whose garment is"
+        "gloss": "whose garment is; accusative"
       },
       {
         "roman": "bhaje",
@@ -313,7 +313,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nirākāram",
-        "gloss": "formless"
+        "gloss": "formless; accusative"
       },
       {
         "roman": "oṃkāra",
@@ -321,7 +321,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūlaṃ",
-        "gloss": "root"
+        "gloss": "root; accusative"
       },
       {
         "roman": "turīyaṃ",
@@ -341,15 +341,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "tītam",
-        "gloss": "beyond"
+        "gloss": "beyond; atītam, initial a lost after o"
       },
       {
         "roman": "īśaṃ",
-        "gloss": "the Lord"
+        "gloss": "the Lord; accusative"
       },
       {
         "roman": "gir",
-        "gloss": "mountain"
+        "gloss": "mountain; giri, joined i + ī"
       },
       {
         "roman": "īśam",
@@ -445,7 +445,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kālaṃ",
-        "gloss": "the death of"
+        "gloss": "the death of; accusative"
       },
       {
         "roman": "kṛpālaṃ",
@@ -453,7 +453,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guṇ",
-        "gloss": "virtues"
+        "gloss": "virtues; guṇa joined a + ā"
       },
       {
         "roman": "āgāra",
@@ -465,7 +465,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāraṃ",
-        "gloss": "on the far shore of, beyond"
+        "gloss": "on the far shore of, beyond: accusative"
       },
       {
         "roman": "nato",
@@ -553,7 +553,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "tuṣār",
-        "gloss": "snow"
+        "gloss": "snow; tuṣāra joined a + a"
       },
       {
         "roman": "ādri",
@@ -565,7 +565,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gauraṃ",
-        "gloss": "white"
+        "gloss": "white; accusative"
       },
       {
         "roman": "gabhīraṃ",
@@ -589,7 +589,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śarīram",
-        "gloss": "whose body"
+        "gloss": "whose body: accusative"
       }
     ],
     "sourceWords": [
@@ -663,7 +663,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sphuran",
-        "gloss": "gleaming"
+        "gloss": "gleaming; sphurat before m"
       },
       {
         "roman": "mauli",
@@ -683,7 +683,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lasad",
-        "gloss": "shining"
+        "gloss": "shining; lasat before bh"
       },
       {
         "roman": "bhāla",
@@ -691,11 +691,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāl",
-        "gloss": "young"
+        "gloss": "young; bāla joined a + i"
       },
       {
         "roman": "endu",
-        "gloss": "moon"
+        "gloss": "moon; indu"
       },
       {
         "roman": "kaṇṭhe",
@@ -789,7 +789,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuṇḍalaṃ",
-        "gloss": "earrings",
+        "gloss": "earrings; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -801,7 +801,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sunetraṃ",
-        "gloss": "lovely eyes",
+        "gloss": "lovely eyes; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -813,13 +813,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "prasann",
-        "gloss": "serene",
+        "gloss": "serene; prasanna joined a + ā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānanaṃ",
-        "gloss": "face",
+        "gloss": "face; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -831,7 +831,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṭhaṃ",
-        "gloss": "throat, stained by the poison he holds there",
+        "gloss": "throat, stained by the poison he holds there; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -913,19 +913,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mṛg",
-        "gloss": "beasts"
+        "gloss": "beasts; mṛga joined a + a"
       },
       {
         "roman": "ādhīśa",
-        "gloss": "king"
+        "gloss": "king; adhīśa"
       },
       {
         "roman": "carm",
-        "gloss": "skin"
+        "gloss": "skin; carman joined a + a"
       },
       {
         "roman": "āmbaraṃ",
-        "gloss": "garment, clothed in"
+        "gloss": "garment, clothed in; ambara, garment, accusative"
       },
       {
         "roman": "muṇḍa",
@@ -933,7 +933,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mālaṃ",
-        "gloss": "garland"
+        "gloss": "garland; accusative"
       },
       {
         "roman": "priyaṃ",
@@ -949,7 +949,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāthaṃ",
-        "gloss": "lord"
+        "gloss": "lord; accusative"
       },
       {
         "roman": "bhajāmi",
@@ -1045,11 +1045,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "par",
-        "gloss": "highest"
+        "gloss": "highest; para joined a + ī"
       },
       {
         "roman": "eśam",
-        "gloss": "Lord"
+        "gloss": "Lord; īśam"
       },
       {
         "roman": "akhaṇḍam",
@@ -1057,7 +1057,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ajaṃ",
-        "gloss": "unborn"
+        "gloss": "unborn; accusative"
       },
       {
         "roman": "bhānu",
@@ -1069,7 +1069,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prakāśam",
-        "gloss": "light, shining like"
+        "gloss": "light, shining like: accusative"
       }
     ],
     "sourceWords": [
@@ -1151,7 +1151,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nirmūlanaṃ",
-        "gloss": "uprooting"
+        "gloss": "uprooting; accusative"
       },
       {
         "roman": "śūla",
@@ -1159,7 +1159,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāṇiṃ",
-        "gloss": "in whose hand is"
+        "gloss": "in whose hand is; accusative"
       },
       {
         "roman": "bhaje",
@@ -1175,7 +1175,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "patiṃ",
-        "gloss": "husband"
+        "gloss": "husband; accusative"
       },
       {
         "roman": "bhāva",
@@ -1183,7 +1183,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gamyam",
-        "gloss": "reached by"
+        "gloss": "reached by; accusative"
       }
     ],
     "sourceWords": [
@@ -1267,7 +1267,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tīta",
-        "gloss": "beyond"
+        "gloss": "beyond; atīta, joined ā + a"
       },
       {
         "roman": "kalyāṇa",
@@ -1275,11 +1275,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kalp",
-        "gloss": "age of the world"
+        "gloss": "age of the world; kalpa joined a + a"
       },
       {
         "roman": "ānta",
-        "gloss": "end"
+        "gloss": "end; anta"
       },
       {
         "roman": "kārī",
@@ -1291,7 +1291,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sajjan",
-        "gloss": "good people"
+        "gloss": "good people; sajjana joined a + ā"
       },
       {
         "roman": "ānanda",
@@ -1303,7 +1303,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pur",
-        "gloss": "the three cities of the demons"
+        "gloss": "the three cities of the demons; pura joined a + a"
       },
       {
         "roman": "ārī",
@@ -1405,11 +1405,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "moh",
-        "gloss": "delusion"
+        "gloss": "delusion; moha joined a + a"
       },
       {
         "roman": "āpahārī",
-        "gloss": "taking away"
+        "gloss": "taking away; apahārin"
       },
       {
         "roman": "prasīda",
@@ -1429,7 +1429,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ārī",
-        "gloss": "enemy"
+        "gloss": "enemy; ari"
       }
     ],
     "sourceWords": [
@@ -1507,7 +1507,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yāvad",
-        "gloss": "as long as"
+        "gloss": "as long as; yāvat before a vowel"
       },
       {
         "roman": "umā",
@@ -1519,19 +1519,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pād",
-        "gloss": "feet"
+        "gloss": "feet; pāda joined a + a"
       },
       {
         "roman": "āravindaṃ",
-        "gloss": "lotus"
+        "gloss": "lotus; aravinda, accusative"
       },
       {
         "roman": "bhajant",
-        "gloss": "they worship"
+        "gloss": "they worship; bhajanti, joined i + i"
       },
       {
         "roman": "īha",
-        "gloss": "here"
+        "gloss": "here; iha"
       },
       {
         "roman": "loke",
@@ -1669,11 +1669,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhūt",
-        "gloss": "beings"
+        "gloss": "beings; bhūta joined a + a"
       },
       {
         "roman": "ādhivāsam",
-        "gloss": "living within"
+        "gloss": "living within; adhivāsa"
       }
     ],
     "sourceWords": [
@@ -1881,7 +1881,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "duḥkh",
-        "gloss": "pain"
+        "gloss": "pain; duḥkha joined a + o"
       },
       {
         "roman": "augha",
@@ -1889,7 +1889,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tātapyamānaṃ",
-        "gloss": "burning again and again"
+        "gloss": "burning again and again; accusative, with “me”"
       },
       {
         "roman": "prabho",
@@ -2057,7 +2057,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āṣṭakam",
-        "gloss": "eight-verse hymn"
+        "gloss": "eight-verse hymn; aṣṭaka"
       },
       {
         "roman": "idaṃ",
@@ -2077,7 +2077,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "toṣaye",
-        "gloss": "to please"
+        "gloss": "to please; toṣi, dative of purpose"
       }
     ],
     "sourceWords": [
@@ -2241,7 +2241,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āṣṭakaṃ",
-        "gloss": "eight-verse hymn"
+        "gloss": "eight-verse hymn; aṣṭaka"
       },
       {
         "roman": "sampūrṇam",

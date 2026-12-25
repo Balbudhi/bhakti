@@ -165,7 +165,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Bol",
-        "gloss": "say; call out (imperative)",
+        "gloss": "call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -183,7 +183,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -291,7 +291,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kis",
-        "gloss": "what; which (interrogative)",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -303,7 +303,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -411,7 +411,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "diyā",
-        "gloss": "completed the act of placing (auxiliary after rakh)",
+        "gloss": "have; completes “laid”",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -435,7 +435,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kis",
-        "gloss": "what; which (interrogative)",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -447,7 +447,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -537,19 +537,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Kiyā",
-        "gloss": "done; with karate marks a habitual practice",
+        "gloss": "done, day after day",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karate",
-        "gloss": "doing; making (habitual participle)",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "are; Hindi auxiliary with tum (you)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -591,7 +591,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -687,19 +687,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kiyā",
-        "gloss": "done; with karate marks a habitual practice",
+        "gloss": "done, day after day",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karate",
-        "gloss": "doing; making (habitual participle)",
+        "gloss": "doing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "are; Hindi auxiliary with tum (you)",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -735,7 +735,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -867,7 +867,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -975,7 +975,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -993,7 +993,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1011,7 +1011,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1029,7 +1029,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1149,7 +1149,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "of (genitive relation)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1167,7 +1167,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1515,13 +1515,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "of (genitive relation)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāthõ",
-        "gloss": "hands (plural oblique)",
+        "gloss": "hands",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1551,7 +1551,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kis",
-        "gloss": "what; which (interrogative)",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1563,7 +1563,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1773,7 +1773,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kā",
-        "gloss": "of (masculine singular agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1785,7 +1785,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahe",
-        "gloss": "are continuing; progressive auxiliary with kar",
+        "gloss": "are",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1803,7 +1803,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kis",
-        "gloss": "what; which (interrogative)",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1815,7 +1815,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1875,7 +1875,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kis",
-        "gloss": "what; which (interrogative)",
+        "gloss": "what",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1887,7 +1887,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of (feminine agreement)",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },

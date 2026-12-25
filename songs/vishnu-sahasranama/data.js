@@ -3762,7 +3762,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "anuṣṭup chandaḥ ||",
-    "english": "{0:Anuṣṭubh} is {1:the metre}.",
+    "english": "{0:Anuṣṭubh is }{1:the metre.}",
     "words": [
       {
         "roman": "anuṣṭup",
@@ -3816,7 +3816,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīmahāviṣṇuḥ paramātmā śrīmannārāyaṇo devatā ||",
-    "english": "{0:Blessed great Viṣṇu}, {1:the supreme Self}, {2:glorious Nārāyaṇa}, is {3:the deity}.",
+    "english": "{0:Blessed great Viṣṇu, }{1:the supreme Self, }{2:glorious Nārāyaṇa, is }{3:the deity.}",
     "words": [
       {
         "roman": "śrīmahāviṣṇuḥ",
@@ -3950,7 +3950,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "devakīnandanaḥ sraṣṭeti śaktiḥ ||",
-    "english": "‘{0:The son of Devakī}, {1:the creator},’ {2:thus}, is {3:the power}.",
+    "english": "{0:‘The son of Devakī, }{1:the creator,’ }{2:thus, is }{3:the power.}",
     "words": [
       {
         "roman": "devakīnandanaḥ",
@@ -4196,7 +4196,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śārṅgadhanvā gadādhara ityastram ||",
-    "english": "‘{0:Wielder of the Śārṅga bow}, {1:bearer of the mace},’ {2:thus}, is {3:the weapon}.",
+    "english": "{0:‘Wielder of the Śārṅga bow, }{1:bearer of the mace,’ }{2:thus, is }{3:the weapon.}",
     "words": [
       {
         "roman": "śārṅgadhanvā",
@@ -4263,7 +4263,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rathāṅgapāṇirakṣobhya iti netram ||",
-    "english": "‘{0:He with the chariot-wheel in hand}, {1:the unshakable},’ {2:thus}, is {3:the eye}.",
+    "english": "{0:‘He with the chariot-wheel in hand, }{1:the unshakable,’ }{2:thus, is }{3:the eye.}",
     "words": [
       {
         "roman": "rathāṅgapāṇir",
@@ -4336,7 +4336,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "trisāmā sāmagaḥ sāmeti kavacam ||",
-    "english": "‘{0:He of the three Sāmans}, {1:singer of Sāman}, {2:Sāman},’ {3:thus}, is {4:the armour}.",
+    "english": "{0:‘He of the three Sāmans, }{1:singer of Sāman, }{2:Sāman,’ }{3:thus, is }{4:the armour.}",
     "words": [
       {
         "roman": "trisāmā",
@@ -4490,7 +4490,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ṛtuḥ sudarśanaḥ kāla iti digbandhaḥ ||",
-    "english": "‘{0:Season}, {1:Sudarśana}, {2:time},’ {3:thus}, is {4:the binding of the directions}.",
+    "english": "{0:‘Season, }{1:Sudarśana, }{2:time,’ }{3:thus, is }{4:the binding of the directions.}",
     "words": [
       {
         "roman": "ṛtuḥ",
@@ -4565,7 +4565,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīviśvarūpa iti dhyānam ||",
-    "english": "‘{0:The blessed universal form},’ {1:thus}, is {2:the meditation}.",
+    "english": "{0:‘The blessed universal form,’ }{1:thus, is }{2:the meditation.}",
     "words": [
       {
         "roman": "śrīviśvarūpa",
@@ -5192,7 +5192,7 @@ window.SONG_LINES = {
         "roman": "vāsteyam",
         "citationRoman": "vāsteyam",
         "deva": "वास्तेयम्",
-        "gloss": "what is in the bladder, its water",
+        "gloss": "what is in the bladder, its water; vāsteya",
         "analysis": "Neuter singular vāsteyam, from vasti (bladder); not vāste plus ayam. Compare Chāndogya Upaniṣad 3.19.2, vāsteyam udakam.",
         "concept_key": "",
         "preserve_in_english": false
@@ -5952,7 +5952,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saśaṅkhacakraṃ sakirīṭakuṇḍalaṃ |\nsapītavastraṃ sarasīruhekṣaṇam |\nsahāravakṣaḥsthalaśobhikaustubhaṃ |\nnamāmi viṣṇuṃ śirasā caturbhujam ||",
-    "english": "{5:I bow} {7:with my head} to {6:Viṣṇu}, {8:four-armed}, {0:with conch and discus}, {1:with crown and earrings}, {2:with yellow garment}, {3:lotus-eyed}, {4:with the Kaustubha shining on his garlanded chest}.",
+    "english": "{5:I bow }{7:with my head to }{6:Viṣṇu, }{8:four-armed, }{0:with conch and discus, }{1:with crown and earrings, }{2:with yellow garment, }{3:lotus-eyed, }{4:with the Kaustubha shining on his garlanded chest.}",
     "words": [
       {
         "roman": "saśaṅkhacakraṃ",
@@ -21478,7 +21478,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yajñabhṛd yajñakṛd yajñī yajñabhug yajñasādhanaḥ yajñāntakṛd yajñaguhyam annam annāda",
-    "english": "{0:Sustainer of sacrifice} · {1:Maker of sacrifice} · {2:He for whom sacrifice is offered} · {3:Enjoyer of sacrifice} · {4:The means of sacrifice} · {5:Completer of sacrifice} · {6:The secret of sacrifice} · {7:The food} · and indeed {8:the eater of food}",
+    "english": "{0:Sustainer of sacrifice · }{1:Maker of sacrifice · }{2:He for whom sacrifice is offered · }{3:Enjoyer of sacrifice · }{4:The means of sacrifice · }{5:Completer of sacrifice · }{6:The secret of sacrifice · }{7:The food · and indeed }{8:the eater of food}",
     "words": [
       {
         "roman": "yajñabhṛd",
@@ -21959,7 +21959,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vanamālī gadī śārṅgī śaṅkhī cakrī ca nandakī |\nśrīmān nārāyaṇo viṣṇurvāsudevo'bhirakṣatu ||",
-    "english": "May {7:the splendid} {8:Nārāyaṇa}, {9:Viṣṇu}, {10:Vāsudeva}—{0:wearer of the forest garland}, {1:mace-bearer}, {2:bearer of Śārṅga}, {3:conch-bearer}, {4:discus-bearer}, {5:and} {6:bearer of Nandaka}—{11:protect us}.",
+    "english": "{7:May the splendid }{8:Nārāyaṇa, }{9:Viṣṇu, }{10:Vāsudeva—}{0:wearer of the forest garland, }{1:mace-bearer, }{2:bearer of Śārṅga, }{3:conch-bearer, }{4:discus-bearer, }{5:and }{6:bearer of Nandaka—}{11:protect us.}",
     "words": [
       {
         "roman": "vanamālī",

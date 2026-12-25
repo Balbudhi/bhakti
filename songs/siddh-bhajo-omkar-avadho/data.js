@@ -942,23 +942,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pañca jāne niraṅkārā",
-    "english": "{2:The Formless }{1:knows }{0:the five,}",
+    "english": "{0:The five }{1:come to know }{2:the Formless,}",
     "words": [
       {
         "roman": "pañca",
-        "gloss": "the five; the senses or the elements",
+        "gloss": "the five; the senses, turned inward",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāne",
-        "gloss": "knows",
+        "gloss": "come to know",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niraṅkārā",
-        "gloss": "the formless one",
+        "gloss": "the Formless One",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1001,35 +1001,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pañca jāne niraṅkārā niraṅkārā niraṅkārā",
-    "english": "{2:the Formless }{1:knows }{0:the five, }{3:the Formless, }{4:the Formless.}",
+    "english": "{0:the five }{1:come to know }{2:the Formless, }{3:the Formless, }{4:the Formless.}",
     "words": [
       {
         "roman": "pañca",
-        "gloss": "the five; the senses or the elements",
+        "gloss": "the five; the senses, turned inward",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāne",
-        "gloss": "knows",
+        "gloss": "come to know",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niraṅkārā",
-        "gloss": "the formless one",
+        "gloss": "the Formless One",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niraṅkārā",
-        "gloss": "the formless one",
+        "gloss": "the Formless One",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niraṅkārā",
-        "gloss": "the formless one",
+        "gloss": "the Formless One",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1037,7 +1037,7 @@ window.SONG_LINES = {
     "grammarNote": "Third-person singular jāne agrees with its subject niraṅkārā, placed after the verb; pañca is the fronted object. The source leaves the five unnamed."
   },
   "charan-kaun-charan-dhara": {
-    "source": "चरण कौण चरण धारा चरण धारा",
+    "source": "चरण कोणे चरण धारा चरण धारा",
     "sourceLanguage": "hi",
     "sourceWords": [
       {
@@ -1047,7 +1047,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "कौण",
+        "text": "कोणे",
         "wordIndices": [
           1
         ]
@@ -1077,8 +1077,8 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "caraṇa kauṇa caraṇa dhārā caraṇa dhārā",
-    "english": "{1:Whose }{0:feet, }{2:whose feet }{3:does he hold, }{4:whose feet }{5:does he hold?}",
+    "roman": "caraṇa koṇe caraṇa dhārā caraṇa dhārā",
+    "english": "{1:Who }{3:has taken hold }{0,2:of the feet, }{5:taken hold }{4:of the feet?}",
     "words": [
       {
         "roman": "caraṇa",
@@ -1087,8 +1087,8 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "kauṇa",
-        "gloss": "whose",
+        "roman": "koṇe",
+        "gloss": "by whom; who",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1120,7 +1120,7 @@ window.SONG_LINES = {
     "grammarNote": "Interrogative pronoun kauṇa modifying caraṇa dhārā, with the compound phrase caraṇa dhārā repeated."
   },
   "man-agun-ka-ek-dwara": {
-    "source": "मन औगुन को एक द्वारा",
+    "source": "मन अगुन का एक द्वारा",
     "sourceLanguage": "hi",
     "sourceWords": [
       {
@@ -1130,13 +1130,13 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "औगुन",
+        "text": "अगुन",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "को",
+        "text": "का",
         "wordIndices": [
           2
         ]
@@ -1154,8 +1154,8 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "mana auguna ko eka dvārā",
-    "english": "{0:The mind }{3:is the one }{4:door }{2:to }{1:every fault;}",
+    "roman": "mana aguṇa kā eka dvārā",
+    "english": "{0:The mind }{3:is the one }{4:door }{2:to }{1:what has no qualities;}",
     "words": [
       {
         "roman": "mana",
@@ -1164,14 +1164,14 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "auguna",
-        "gloss": "fault, vice",
+        "roman": "aguṇa",
+        "gloss": "without qualities; the absolute, beyond nature",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "ko",
-        "gloss": "to",
+        "roman": "kā",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1191,7 +1191,7 @@ window.SONG_LINES = {
     "grammarNote": "Genitive phrase aguna kā modifying predicate noun dvārā with subject mana, repeated as a full clause."
   },
   "jo-bhaje-so-omkara": {
-    "source": "जो भजे सो ओंकारा ओं",
+    "source": "जो भजे सो हो पारा ओ",
     "sourceLanguage": "hi",
     "sourceWords": [
       {
@@ -1213,20 +1213,26 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "ओंकारा",
+        "text": "हो",
         "wordIndices": [
           3
         ]
       },
       {
-        "text": "ओं",
+        "text": "पारा",
         "wordIndices": [
           4
         ]
+      },
+      {
+        "text": "ओ",
+        "wordIndices": [
+          5
+        ]
       }
     ],
-    "roman": "jo bhaje so oṅkārā oṁ",
-    "english": "{0:whoever }{1:sings in worship, }{2:he }{3:is Oṃkāra, }{4:Oṃ.}",
+    "roman": "jo bhaje so ho pārā o",
+    "english": "{0:whoever }{1:sings in worship, }{2:he }{3:goes }{4:across, }{5:oh.}",
     "words": [
       {
         "roman": "jo",
@@ -1247,14 +1253,20 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "oṅkārā",
-        "gloss": "the sacred syllable Oṃ",
+        "roman": "ho",
+        "gloss": "goes, becomes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "oṁ",
-        "gloss": "Oṃ",
+        "roman": "pārā",
+        "gloss": "across; to the far shore",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "o",
+        "gloss": "a held singing vowel",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1262,7 +1274,7 @@ window.SONG_LINES = {
     "grammarNote": "Correlative relative construction jo bhaje, so oṅkārā concluding with sacred vocable oṁ."
   },
   "man-agun-ka-ek-dwara-short": {
-    "source": "मन औगुन को एक द्वारा",
+    "source": "मन अगुन का एक द्वारा",
     "sourceLanguage": "hi",
     "sourceWords": [
       {
@@ -1272,13 +1284,13 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "औगुन",
+        "text": "अगुन",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "को",
+        "text": "का",
         "wordIndices": [
           2
         ]
@@ -1296,8 +1308,8 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "mana auguna ko eka dvārā",
-    "english": "{0:The mind }{3:is the one }{4:door }{2:to }{1:every fault;}",
+    "roman": "mana aguṇa kā eka dvārā",
+    "english": "{0:The mind }{3:is the one }{4:door }{2:to }{1:what has no qualities;}",
     "words": [
       {
         "roman": "mana",
@@ -1306,14 +1318,14 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "auguna",
-        "gloss": "fault, vice",
+        "roman": "aguṇa",
+        "gloss": "without qualities; the absolute, beyond nature",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "ko",
-        "gloss": "to",
+        "roman": "kā",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },

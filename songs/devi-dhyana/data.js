@@ -189,7 +189,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gad",
-        "gloss": "mace",
+        "gloss": "mace; gadā, vowel joined to iṣu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -207,19 +207,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "parighāñ",
-        "gloss": "iron club",
+        "gloss": "iron club; parighān before ś",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chūlaṁ",
-        "gloss": "trident",
+        "gloss": "trident; śūlam, accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhuśuṇḍīṁ",
-        "gloss": "bhuśuṇḍī, a sling for hurling stones",
+        "gloss": "bhuśuṇḍī, a sling for hurling stones; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -243,7 +243,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karais",
-        "gloss": "in her hands",
+        "gloss": "in her hands; karaiḥ before t",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -255,31 +255,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "nayanāṁ",
-        "gloss": "eyed",
+        "gloss": "eyed; accusative feminine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarv",
-        "gloss": "every",
+        "gloss": "every; sarva, vowel joined to aṅga",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āṅga",
-        "gloss": "limb",
+        "gloss": "limb; aṅga",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhūṣ",
-        "gloss": "ornament",
+        "gloss": "ornament; bhūṣā, vowel joined to āvṛta",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvṛtām",
-        "gloss": "covered",
+        "gloss": "covered; accusative feminine",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -393,7 +393,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nīlāśma",
-        "gloss": "sapphire; blue stone",
+        "gloss": "sapphire; blue stone; nīla + aśman",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -417,7 +417,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "daśakāṁ",
-        "gloss": "having ten",
+        "gloss": "having ten; accusative feminine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -435,19 +435,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "yām",
-        "gloss": "whom",
+        "gloss": "whom; feminine accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "astaut",
-        "gloss": "praised",
+        "gloss": "praised; imperfect",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svapite",
-        "gloss": "while he slept",
+        "gloss": "while he slept; locative absolute",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -609,13 +609,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "paraśuṁ",
-        "gloss": "axe",
+        "gloss": "axe; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gad",
-        "gloss": "mace",
+        "gloss": "mace; gadā, vowel joined to iṣu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -627,7 +627,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuliśaṁ",
-        "gloss": "thunderbolt",
+        "gloss": "thunderbolt; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -639,13 +639,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhanuṣ",
-        "gloss": "bow",
+        "gloss": "bow; dhanus before k",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuṇḍikāṁ",
-        "gloss": "water pot",
+        "gloss": "water pot; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -657,13 +657,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaktim",
-        "gloss": "spear",
+        "gloss": "spear; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "asiṁ",
-        "gloss": "sword",
+        "gloss": "sword; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -843,13 +843,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "prasann",
-        "gloss": "serene; gracious",
+        "gloss": "serene; gracious; prasanna, vowel joined to ānana",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānanāṁ",
-        "gloss": "faced",
+        "gloss": "faced; accusative feminine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -867,7 +867,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mardinīm",
-        "gloss": "she who crushes",
+        "gloss": "she who crushes; accusative feminine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -891,7 +891,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sthitām",
-        "gloss": "resting upon",
+        "gloss": "resting upon; accusative feminine",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1029,7 +1029,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "halāni",
-        "gloss": "plough",
+        "gloss": "plough; plural closing the list",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1041,7 +1041,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "musale",
-        "gloss": "pestle",
+        "gloss": "pestle; dual accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1065,37 +1065,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "hast",
-        "gloss": "hand",
+        "gloss": "hand; hasta, vowel joined to abja",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ābjair",
-        "gloss": "with lotuses",
+        "gloss": "with lotuses; abjaiḥ, “lotus-hands”, instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dadhatīṁ",
-        "gloss": "holding",
+        "gloss": "holding; accusative feminine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghan",
-        "gloss": "rain clouds",
+        "gloss": "rain clouds; ghana",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānta",
-        "gloss": "end",
+        "gloss": "end; anta",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vilasac",
-        "gloss": "shining",
+        "gloss": "shining; vilasat before ś",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1107,7 +1107,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āṁśu",
-        "gloss": "ray; with cool, the moon",
+        "gloss": "ray; with “cool”, the moon; aṁśu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1119,7 +1119,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhām",
-        "gloss": "with the radiance of",
+        "gloss": "with the radiance of: accusative feminine",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1245,7 +1245,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "samudbhavāṁ",
-        "gloss": "born from",
+        "gloss": "born from; accusative feminine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1257,7 +1257,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagatām",
-        "gloss": "of the worlds",
+        "gloss": "of the worlds; genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1269,7 +1269,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhūtāṁ",
-        "gloss": "being",
+        "gloss": "being; accusative feminine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1281,7 +1281,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūrvām",
-        "gloss": "having as its first part",
+        "gloss": "having as its first part; accusative feminine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1305,7 +1305,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śumbh",
-        "gloss": "the demon Śumbha",
+        "gloss": "the demon Śumbha; vowel joined to ādi",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1317,13 +1317,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "daity",
-        "gloss": "Daityas, sons of Diti; demons",
+        "gloss": "Daityas, sons of Diti; demons; daitya, vowel joined to ardinī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ārdinīm",
-        "gloss": "she who destroys",
+        "gloss": "she who destroys; ardinīm, accusative feminine",
         "concept_key": "",
         "preserve_in_english": false
       }

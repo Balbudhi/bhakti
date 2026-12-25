@@ -1206,7 +1206,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ho",
-        "gloss": "O (melodic vocalization / interjection)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }

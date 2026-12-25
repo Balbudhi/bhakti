@@ -2971,7 +2971,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sakhā",
-        "gloss": "companion / friend",
+        "gloss": "friend",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3079,7 +3079,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mama",
-        "gloss": "my / of me",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4123,10 +4123,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 240.78,
-    "end": 244.0
+    "end": 244
   },
   {
-    "start": 244.0,
+    "start": 244,
     "end": 247.18
   },
   {
@@ -4199,10 +4199,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 314.76,
-    "end": 318.0
+    "end": 318
   },
   {
-    "start": 318.0,
+    "start": 318,
     "end": 321.2
   },
   {

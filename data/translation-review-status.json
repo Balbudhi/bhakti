@@ -125,11 +125,11 @@
       }
     },
     "jai-mahakali-aarti": {
-      "status": "needs_source_review",
-      "readerSha256": "977b30e8e6f31c8f3cdaa972668c25cb3e018bd0fec21bebfaae770239b26c0c",
+      "status": "screened",
+      "readerSha256": "e38c4fe3ffed4f02322844ca996bb8e480e157c1ef5bfce71cc29624be256e98",
       "definitionCount": 11,
       "screenedAt": "2026-12-25",
-      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. One question stays open; it is in docs/OPEN_ITEMS.md.",
+      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "0aed62436e6c609914eb17505b86df083a501e74a7a81c3139b0be6c23b7f700",
@@ -224,7 +224,7 @@
     },
     "om-jai-gangadhar-aarti": {
       "status": "screened",
-      "readerSha256": "288046072bdae1c2f79bed78840198880e38b60c35ef0983868a5dc1d3d11ad7",
+      "readerSha256": "1c9fe10f4ef0dfe358b663be4229df6cde6e1b86750413549689098bc0111944",
       "definitionCount": 59,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -282,11 +282,11 @@
       }
     },
     "kaha-dhundhu-sai": {
-      "status": "needs_source_review",
-      "readerSha256": "0c22f9973fe871aa2689df34bbe57e41ca115afccf1e47b55739632e7d78509a",
+      "status": "screened",
+      "readerSha256": "015a72bc920072d05b2b190c7f541d17e83456fb2f83b7966cb029803d8c593e",
       "definitionCount": 24,
       "screenedAt": "2026-12-25",
-      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. One question stays open; it is in docs/OPEN_ITEMS.md.",
+      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "a4d1209c286325fb7233428a0a78c2d1d3cdde8ef58f477a70248d180a5f1d17",
@@ -348,11 +348,11 @@
       }
     },
     "ganapat-vighna-haran": {
-      "status": "needs_source_review",
-      "readerSha256": "08938198067f9456713d29c63872f065152e374aac2e20c6e30e83e68aa10b3a",
+      "status": "screened",
+      "readerSha256": "95f56c79e9c3f6127462366f9717572a3e81f889ea1ad8673922ec04110add5b",
       "definitionCount": 13,
       "screenedAt": "2026-12-25",
-      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. One question stays open; it is in docs/OPEN_ITEMS.md.",
+      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "1a89c8ba9b26a9d5e73d88d6c912fd02dab4ab9b0f44556c6a5565d8ee0e7ad3",
@@ -372,11 +372,11 @@
       }
     },
     "main-dharu-tiharo-dhyan": {
-      "status": "needs_source_review",
-      "readerSha256": "87f8a6303be6c99d37004437cec1f15fd6b2baf7a8a8648ba716273266dbe007",
+      "status": "screened",
+      "readerSha256": "9eb990032408f32af2fe9d752c986c2fdb1690419a53fc1987bf30544c6998fa",
       "definitionCount": 19,
       "screenedAt": "2026-12-25",
-      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. One question stays open; it is in docs/OPEN_ITEMS.md.",
+      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "7207e07f3478bf04acfa9e23a423d08724c484a3d4eb7754eff6adea5be36f46",
@@ -1228,7 +1228,7 @@
     },
     "hanuman-bhajan-hariharan": {
       "status": "screened",
-      "readerSha256": "a4cfc44911a8205002edba15018ecdbff9f59c78642e7c8781314f6f67c6fd5f",
+      "readerSha256": "41512b90b3000dd89b46b9d56388a17c2d448ccdfa3c058688821163131cf9d0",
       "definitionCount": 231,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -1250,7 +1250,7 @@
     },
     "sampurna-sundarakanda": {
       "status": "screened",
-      "readerSha256": "769369d07c3aed1c546da7da04b8bbc40c80e90ff261c0c78c54565c4c3352d9",
+      "readerSha256": "3fbc1bdf81b7eaf9985664c00e02eea947fe5a98b4d1047397c27e475b5df498",
       "definitionCount": 541,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -1298,7 +1298,7 @@
     },
     "aarti-kunj-bihari-ki": {
       "status": "screened",
-      "readerSha256": "aac55b106442b7e8450ffae6419673b4fde647702714cde4699c3eac80c9201f",
+      "readerSha256": "b3651dc09976911b2fff103f96b72ca51b8050a34447a174518efe7c083839b5",
       "definitionCount": 18,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -1443,11 +1443,11 @@
       }
     },
     "namo-namo-vindhyeshwari": {
-      "status": "needs_source_review",
+      "status": "screened",
       "readerSha256": "5784bc042e7f1bdfadd6f3ac3c358ee1e33f27861e1f280d1b26640375347be3",
       "definitionCount": 41,
       "screenedAt": "2026-12-25",
-      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. One question stays open; it is in docs/OPEN_ITEMS.md.",
+      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "eab0363b58b66eee5aa952dcc81570f8d1c7ccb4017511483c0390c508467321",
@@ -1549,11 +1549,11 @@
       }
     },
     "kya-tan-majhata": {
-      "status": "needs_source_review",
-      "readerSha256": "dc4da120bb50159790c26913dbddd6ebd782276bb2aa7413d2d357a11b9e8d83",
+      "status": "screened",
+      "readerSha256": "750abc2404552da00844c6420f52bbad42a5f594001df65a89c366451e685d60",
       "definitionCount": 12,
       "screenedAt": "2026-12-25",
-      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. One question stays open; it is in docs/OPEN_ITEMS.md.",
+      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "fd19f6552080f8569c36b99fdef676ffd00660f5f7623542a307ac9df22880c1",
@@ -1563,7 +1563,7 @@
     },
     "sunta-hai": {
       "status": "screened",
-      "readerSha256": "45f783d9be6478a110d61d9a96074fa3e6629339b44638650f5ade7ad1f1b29f",
+      "readerSha256": "1c8f5da8a9ba2682807b58162a4d776be277642c422c232a89daa1554363be03",
       "definitionCount": 11,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -1630,7 +1630,7 @@
     },
     "prabhu-more-avagun-citta-na-dharo": {
       "status": "screened",
-      "readerSha256": "b466b6f78da9f373c20c986d532ad7579c1e79ace28cdec1ce455ccbe63ba35e",
+      "readerSha256": "5aebd2bf911872b0a11f56bc217cf40ec1a92a86e8241588cf5722380bbbf78d",
       "definitionCount": 10,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -1643,7 +1643,7 @@
     },
     "jai-ambe-gauri": {
       "status": "screened",
-      "readerSha256": "4142555fab2e03f8100a03ab74cdb3141ce7deaf2241b3bd69bf17fbbb1df646",
+      "readerSha256": "4c1c191ce3557000909072fb56ddd96a4215d5e1dddcdc762ea8dcc3450320f8",
       "definitionCount": 42,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -1755,11 +1755,11 @@
       }
     },
     "namaskar-mera": {
-      "status": "needs_source_review",
-      "readerSha256": "0fded39bb51a1cede3d0403850dd662c65d87a7ac5e6cd17aab176c04218e415",
+      "status": "screened",
+      "readerSha256": "3e7c51cf0c803bc83e1c24873f6d35baaa272cd087a30bb55c500f172e5bac7e",
       "definitionCount": 33,
       "screenedAt": "2026-12-25",
-      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. One question stays open; it is in docs/OPEN_ITEMS.md.",
+      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "22cb80f4e8b9bc2486b9b1f018d038788eeeb8e375e30d4056a46ae99f5e0537",
@@ -1832,7 +1832,7 @@
     },
     "om-pandit-jasraj-mandukya": {
       "status": "screened",
-      "readerSha256": "89756c9ed823bd26a1a724dcada72288b27c6ee2c68f9a4127c570be2debe1b0",
+      "readerSha256": "0ca0fc6377d4f8bf8450f4adbe9b57e4e72517810309cbc6f1e394212922d2cc",
       "definitionCount": 6,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -2019,7 +2019,7 @@
     },
     "sai-tere-charnon-ki": {
       "status": "screened",
-      "readerSha256": "eab4601defde00355effe65fbb802b9578bbede6ff361de1fa15d4003af5e929",
+      "readerSha256": "dcd55b632721cba58422576f886864e250520836cefa68ce06a5d595438e06b2",
       "definitionCount": 29,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -2091,11 +2091,11 @@
       }
     },
     "shej-aarti": {
-      "status": "needs_source_review",
+      "status": "screened",
       "readerSha256": "939d56ca637cdba4c222692f6fbfc9029e539691672c96da99ee0c87b93e4754",
       "definitionCount": 82,
       "screenedAt": "2026-12-25",
-      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. One question stays open; it is in docs/OPEN_ITEMS.md.",
+      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "4cc97a4b418096093d3dcc0e7a0955e7220dfa6e737c7ee1f6ab0d4147439c4c",
@@ -2119,7 +2119,7 @@
     },
     "kakad-aarti": {
       "status": "screened",
-      "readerSha256": "34c3f4dd8a1794fe27758353d6eb0039b4a0002265c4559bbc7ca4a967b1a704",
+      "readerSha256": "6eb7f74e8f4ba629e6b1a26309986438dbad3e5e0aed1d40e63e02aff85bc61b",
       "definitionCount": 249,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -2141,7 +2141,7 @@
     },
     "madhyahna-aarti": {
       "status": "screened",
-      "readerSha256": "68f2f1ad61c0c2584b0e065c8690325ea581935e938c0ec90bb87c6a61d6b76b",
+      "readerSha256": "61f2637c8c05d58216e82bdcb8b9315051c2a5f5e7d2a4b080496a43130f166d",
       "definitionCount": 177,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -2163,7 +2163,7 @@
     },
     "dhoop-aarti": {
       "status": "screened",
-      "readerSha256": "e87dd11e42ac804024fd9a93c94443aff0310c54093ddebe1f91747238044d5b",
+      "readerSha256": "5f84984cbbfbf4eac612f82d439ff557dea63e1767731f0b76fed025744ac4e9",
       "definitionCount": 164,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -2315,7 +2315,7 @@
     },
     "sheesh-gang-ardhang-parvati": {
       "status": "screened",
-      "readerSha256": "7a0608a51559c03169f32ec07ceff753046c58d6c6add9ae615a34405d3e897b",
+      "readerSha256": "0ddea0a599b6f5581417857cfd620f2f86516ed3608a50cb68ef364341359d76",
       "definitionCount": 18,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -2381,7 +2381,7 @@
     },
     "shri-ramachandra-kripalu-bhajman": {
       "status": "screened",
-      "readerSha256": "f91590285884385136fb7014d5b0103076358058c4d95c7137b0c57677eb6a70",
+      "readerSha256": "87d099cffa59c9f85a318cfb2d3a7b705d4f79d7d1f17c448ccb4cef1a280770",
       "definitionCount": 16,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -2527,7 +2527,7 @@
     },
     "vishnu-sahasranama": {
       "status": "screened",
-      "readerSha256": "ce39f7be06282aed65608aaf4429c21fdd63b206fdfbf3b782a8c3302fbad719",
+      "readerSha256": "49ae494da54ddf09a44c605e5f781291130fa86cad679ab0fbfb65cf167b483f",
       "definitionCount": 154,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -2651,7 +2651,7 @@
     },
     "pradnya-vivardhan-stotra": {
       "status": "screened",
-      "readerSha256": "361099bb414df03660bf23d204a56ee76d9acc23453f9dcff965449d004eb236",
+      "readerSha256": "8d410aa5ddd63ae36323d2f784217747bdea8a5b57021310d6b6defbb24c479c",
       "definitionCount": 19,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -2681,7 +2681,7 @@
     },
     "mati-re-mati-re": {
       "status": "screened",
-      "readerSha256": "81833ca21048f6880c8ac41bb39502d6253b020c66ff7874197b8751384a4873",
+      "readerSha256": "d16a11d76c57c513ce87b3d9714c736bcf0c397b47dfd202bfe5cf4ad4e57b62",
       "definitionCount": 25,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -2707,7 +2707,7 @@
     },
     "shejarti": {
       "status": "screened",
-      "readerSha256": "dcb0b5dcd5b10860c327e1b8569d86bd61db19721e0109b63d3256c5068b85db",
+      "readerSha256": "1e47f8c4d1fab913f220f521ddc775d549583f57638ac21f42e4a78e9ea5662d",
       "definitionCount": 108,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -2753,7 +2753,7 @@
     },
     "shree-sai-aarti": {
       "status": "screened",
-      "readerSha256": "8667b99f81f8cc6b1817445aabaa73a4c8da588523947c466b06c1e36899e252",
+      "readerSha256": "3ee44ba690c447e70e880860b3ea87c655afa6c2d006fee10f2cb5adeb890a05",
       "definitionCount": 27,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -3004,11 +3004,11 @@
       }
     },
     "baishi-pahacha": {
-      "status": "needs_source_review",
-      "readerSha256": "1b1dd71961acc1004485d479dcfbcea89eddc6f2c051aa2944f40d5a1c31cb68",
+      "status": "screened",
+      "readerSha256": "bc7900089b594149297e634fa1a9299a26ec07736ad1429b771dbd82c2adc25b",
       "definitionCount": 30,
       "screenedAt": "2026-12-25",
-      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. One question stays open; it is in docs/OPEN_ITEMS.md.",
+      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "c505fa45956617ce59e6452b7a52a11d3b1827a5d7e4d3c18aa3f782a97ded3b",
@@ -3068,11 +3068,11 @@
       }
     },
     "sai-tum-humse-jaldi-milo": {
-      "status": "needs_source_review",
-      "readerSha256": "656eb026ad844f69ca895812adc6fc663c10a3472717f8d5288d509da70f6aeb",
+      "status": "screened",
+      "readerSha256": "baec59121e59bfc8a7a61edf1bcf75a7705d3df60ceb1fb616e3fe099dd79c7c",
       "definitionCount": 21,
       "screenedAt": "2026-12-25",
-      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. One question stays open; it is in docs/OPEN_ITEMS.md.",
+      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "0e195019642978b7075be569810bb632571e61e7096bcbb6746079fa00f1142c",
@@ -3254,11 +3254,11 @@
       }
     },
     "luha-bohi-jae-tumo": {
-      "status": "needs_source_review",
-      "readerSha256": "1d4985f66078df637a8f1b029cd6f41083f0303006db49e89f37f384642cc99f",
+      "status": "screened",
+      "readerSha256": "2ea1824851e60514bbed35d4e5e02175892188ea54589b6449d4b464c528e0cb",
       "definitionCount": 12,
       "screenedAt": "2026-12-25",
-      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. One question stays open; it is in docs/OPEN_ITEMS.md.",
+      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "530cb4e837e7ab37c0f2f9ed13cd32dc4570c4f9b4e3675af52eeb9572f425dc",
@@ -3405,11 +3405,11 @@
       }
     },
     "duniya-se-door": {
-      "status": "needs_source_review",
-      "readerSha256": "15a1c812668760ea464cbe80590d14740f02495d6fc8b7e5e4473ae496639433",
+      "status": "screened",
+      "readerSha256": "3041e0e0bdf84adcd464c3cec78f72a5c219d0c54d8d61efbc6d34b952bb7b24",
       "definitionCount": 16,
       "screenedAt": "2026-12-25",
-      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. One question stays open; it is in docs/OPEN_ITEMS.md.",
+      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "526afd4551280ab9a33a49813537d3be4f8218a622fa29418b38338ecaedf85a",
@@ -3445,7 +3445,7 @@
     },
     "patta-bola-vrksha-se": {
       "status": "screened",
-      "readerSha256": "060066652e81c1a01e4ec48f5aaf8b9f7db7383b755a0ff9b9d0cc428fe72e25",
+      "readerSha256": "9890c9c9fdbbd960ea7ac3e6d66eaf973dd1b003ebdf8b30cbe7e9b0d71642c6",
       "definitionCount": 29,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -3518,11 +3518,11 @@
       }
     },
     "sukh-ka-dukh-ka": {
-      "status": "needs_source_review",
+      "status": "screened",
       "readerSha256": "c8fdb9dd43105db71bf54aeb73747b37ec195e5738e4af72a9f9f13feced8e62",
       "definitionCount": 17,
       "screenedAt": "2026-12-25",
-      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. One question stays open; it is in docs/OPEN_ITEMS.md.",
+      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "d51586c590bd976f3ab742a92f897af481350a4b27b04306a7ddad462dc2bb7b",
@@ -3552,7 +3552,7 @@
     },
     "kyun-nahin-manegi-meri-maa": {
       "status": "screened",
-      "readerSha256": "dba1d3b312e6ee79cb1f1e633892dfedd2e1df69f76a2a495a9e76c299ad2e4d",
+      "readerSha256": "d579ecfd4da78fe4b485c656892a985adfcc9dc09173f255ea6ac8f664c80d7f",
       "definitionCount": 30,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -3631,7 +3631,7 @@
     },
     "chitrakoot-ati-vichitra": {
       "status": "screened",
-      "readerSha256": "bae30473cb3275bde49327cbee2166d75d0cf317c9d710f34f0e99b23a971721",
+      "readerSha256": "964f0ed4636c93c78bce093683e0163f171d4a072c5790c6ac32fb277e0c33d7",
       "definitionCount": 15,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -3759,11 +3759,11 @@
       }
     },
     "siddh-bhajo-omkar-avadho": {
-      "status": "needs_source_review",
-      "readerSha256": "96016571fa3d556169a5968884aa5b30c75d86373a8fd1085bdc6077b5a2fd6b",
+      "status": "screened",
+      "readerSha256": "2927156e3bb97e841371cfbe7b9124d18d7c4fbf246c8d0d89b4dbca8ae772ee",
       "definitionCount": 20,
       "screenedAt": "2026-12-25",
-      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. One question stays open; it is in docs/OPEN_ITEMS.md.",
+      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "509c642b632fbc12e925023247b736cf878dd85f1b113cec4b5397d2975e3b0b",
@@ -3894,7 +3894,7 @@
     },
     "kai-janmon-se-bula-rahi-hoon": {
       "status": "screened",
-      "readerSha256": "d95d68b1c89465bb895695fdafdaa006ff81eb2e6019807a51a320b4b5f701f1",
+      "readerSha256": "12b65029b9eca675c0b0742c55238fd502d9f338bfcb959c2f32e8c3ebecc3ef",
       "definitionCount": 30,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -3906,11 +3906,11 @@
       }
     },
     "shiv-ka-naam-japo-sansari": {
-      "status": "needs_source_review",
-      "readerSha256": "fae0e49c07068884f4cfc9aa6da42da43af6842d49dd7f0a6cc5a6efbce9f009",
+      "status": "screened",
+      "readerSha256": "e307b9add0d699c7d6e58833294874f3e3441b17b693cf8ef6f8621d69006592",
       "definitionCount": 15,
       "screenedAt": "2026-12-25",
-      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. One question stays open; it is in docs/OPEN_ITEMS.md.",
+      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "cc24891bfe8e7559623e3bb77ef395336a547a316a00832263e69529fe9f6468",
@@ -4114,7 +4114,7 @@
     },
     "jai-hanuman-hanuman-ansh": {
       "status": "screened",
-      "readerSha256": "cccd014df3e7f65ba6dd496520c16c134e90ccbea451996f8ce4815dc9a8c234",
+      "readerSha256": "ed2c3e14a7d6d77967560a2e97de06d97830f6f2508b14193e09323f1a989580",
       "definitionCount": 25,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -4152,11 +4152,11 @@
       }
     },
     "saasa-haale": {
-      "status": "needs_source_review",
-      "readerSha256": "760ff3660cbe93b9df3427452f47f5df332991c37d54c498a1dfb09550e46243",
+      "status": "screened",
+      "readerSha256": "43c3d04cdc43faf32ff7ec018f20057eb1cab9417bb1b28d26a806fb4b2f888d",
       "definitionCount": 25,
       "screenedAt": "2026-12-25",
-      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. One question stays open; it is in docs/OPEN_ITEMS.md.",
+      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "e913889be25d5aa202c4ef2997c21448de7445032d23c31d770fbdb697da678c",
@@ -4281,7 +4281,7 @@
     },
     "rudrashtakam-sharma-bandhu": {
       "status": "screened",
-      "readerSha256": "317f4e079b9b564c0964b5644dfc888011df27ed69b5f35f585304ab31479bfb",
+      "readerSha256": "ae2b170277bb881e6243fe743a840ae8efd13da6b75138d954abdaab0db6b4fd",
       "definitionCount": 19,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -4314,7 +4314,7 @@
     },
     "uyarvara-uyar-nalam": {
       "status": "screened",
-      "readerSha256": "ce1417abc60cd2e975bce7b8c3b0fa3a3235eac21d6f5fc685ab1655aeb53c88",
+      "readerSha256": "573c9e1c0e7f53ff4801e2f0079958aa2e180f4bdb5dbbb24b67c3a82b734295",
       "definitionCount": 49,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -4347,7 +4347,7 @@
     },
     "rudrashtakam-rameshbhai-oza": {
       "status": "screened",
-      "readerSha256": "ca6d19196b6897f64720eb02f544335240026cb4264773921c8ed104d6910468",
+      "readerSha256": "c86e361f1ea40a41f2f528b204a431f4af7aa1ed11482af9b8be458e18f66a1b",
       "definitionCount": 21,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -4367,7 +4367,7 @@
     },
     "shyamala-dandakam": {
       "status": "screened",
-      "readerSha256": "5c916e2984bf1f2e8872c6dba51f59b92f70647f36620b2c0031b628e9c98356",
+      "readerSha256": "5e80709e24e7cf85afdacfae41f303ea05854d32d05b43e81c185f72f16439e3",
       "definitionCount": 116,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -4438,7 +4438,7 @@
     },
     "kanakadhara-stotram": {
       "status": "screened",
-      "readerSha256": "2d27aeb8b8d5796d352329fcdd5e7f89b470ad5ea0f745c3e7c1e2093509bcaf",
+      "readerSha256": "2fadf348f3b451e3f343df73cba9fed871ff03eac89c3464f3f340562f944049",
       "definitionCount": 80,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -4494,7 +4494,7 @@
     },
     "harivarasanam": {
       "status": "screened",
-      "readerSha256": "a9455cdd76fc1fb0d60ce444afcab1d131d85cbf3ca216ca5acd8e11f646735b",
+      "readerSha256": "3ef03d3bdf65186ebba7e390ba9ab7b7397a80a754ed4660c756759ae304926c",
       "definitionCount": 27,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -4562,7 +4562,7 @@
     },
     "sumukh-pratham-he-svanam-gayak": {
       "status": "screened",
-      "readerSha256": "bf7e3715abbcbcda1168bdb3f5d94459596e90315b4d704a056bd5d74c54e474",
+      "readerSha256": "761a8842c0f1fedd6e51ff9ebf8582c372e527038ba99e743e5d32bcd4366db4",
       "definitionCount": 16,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -4768,11 +4768,11 @@
       }
     },
     "chi-chi-naruladeti-jivanamu": {
-      "status": "needs_source_review",
-      "readerSha256": "cf54a37f33b1fa282e900d6bd156c291f211bbf2f4f360b4078fd427c1bec4f9",
+      "status": "screened",
+      "readerSha256": "bde640e6aa076479a893978bd9a68df58cf13880b6887bc511b9d9e60a408a36",
       "definitionCount": 11,
       "screenedAt": "2026-12-25",
-      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. One question stays open; it is in docs/OPEN_ITEMS.md.",
+      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "e6d976020b4241bba6156ff4a948e0289911528cc8131ac7f5247632eaec766c",
@@ -4781,11 +4781,11 @@
       }
     },
     "chittaja-guruda-neeku": {
-      "status": "needs_source_review",
+      "status": "screened",
       "readerSha256": "f5e3f1044c31321c76a55a800ab71f0d70c8c474c2fe1013b0265bc2d89cd1b5",
       "definitionCount": 11,
       "screenedAt": "2026-12-25",
-      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. One question stays open; it is in docs/OPEN_ITEMS.md.",
+      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "1c52421d91eb90236fbd3fa90a15d6f84cb01654738d55d1acb4fb47fff56c96",
@@ -5055,7 +5055,7 @@
     },
     "mangala-slokagalu": {
       "status": "screened",
-      "readerSha256": "9adec7f1f5fba54538027762cefeffed03bb79a565d1cbd2b18c7ea90e646668",
+      "readerSha256": "c7563b42511a65e73519905cf231cc6dd96d047b023da3e93cc70101a96c720a",
       "definitionCount": 28,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -5123,7 +5123,7 @@
     },
     "ksirabdhisayana-sribhasya-mangala": {
       "status": "screened",
-      "readerSha256": "03d06f203b42c97bea12a873d2240f83a7d952d0f58e7ecdae95cf9395428f09",
+      "readerSha256": "f01860285fd9b220ce7abea345623b887cb3d66fbcb2e8db74ac0f0fda05dece",
       "definitionCount": 22,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -5614,7 +5614,7 @@
     },
     "bhagavati-stotram": {
       "status": "screened",
-      "readerSha256": "bbe323a239e9f23fe21880d09b2598d2bc19548f41a0fe96787d3c5019f48d19",
+      "readerSha256": "7d206c5dbf8440fea453f854bf1677958ff84cdc4f47f95a96ecfedcb2eca057",
       "definitionCount": 21,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -5635,7 +5635,7 @@
     },
     "devi-dhyana": {
       "status": "screened",
-      "readerSha256": "aea8b8902b61f38112971da90dfa5ecebfc4b9e335515ac009bbb3c281e1e8c9",
+      "readerSha256": "bd0ff031116fb301f94d42328c8b7614ae5f5b5a8caad587ef1c56cc52316c51",
       "definitionCount": 6,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -5656,7 +5656,7 @@
     },
     "devi-kshama-prarthana": {
       "status": "screened",
-      "readerSha256": "09698d9ed7fd54bbe00dd837bcbf6407d016eab762112b9b1d11b48a138db53a",
+      "readerSha256": "78ecfbd2dc8c2ba24422efaddc7549afe2809567a43a14e2b21fe33a75f06c62",
       "definitionCount": 23,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -5670,7 +5670,7 @@
     },
     "devimahatmya-chapter-12": {
       "status": "screened",
-      "readerSha256": "4263b9aa69d1383bb7cad67f97fe31e436c03f8ec5e08a7766133e1ababa68e2",
+      "readerSha256": "cc3a714446ae527d8ac9a11f5a2552a9436cfc1e0b2c58768ebf1e3e98a25456",
       "definitionCount": 44,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -5690,11 +5690,11 @@
       }
     },
     "durga-apaduddharashtakam": {
-      "status": "needs_source_review",
-      "readerSha256": "30309c3b2ea6cb2e0a983d0c0d2a0a705306ced761b2b89419ddf512852b58ca",
+      "status": "screened",
+      "readerSha256": "57e0d831a968eaf79641b0adfd5d5fcb7bb26ffaac0b143c4ed183a3fef7841e",
       "definitionCount": 30,
       "screenedAt": "2026-12-25",
-      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. One question stays open; it is in docs/OPEN_ITEMS.md.",
+      "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
       "previousReview": {
         "status": "finished",
         "readerSha256": "03d786a64e2ac2d631685c9576a71ccd976645f41affd8ab34d6fd0308893916",
@@ -5716,7 +5716,7 @@
     },
     "hamari-hai-jagdambe-maat": {
       "status": "screened",
-      "readerSha256": "56aaf47944f265806e1622b5240c09646325a7f99bcd2775906a4032a8215f56",
+      "readerSha256": "86baf33d8303a321ec64e4d9b48b43a44f59ca7811d7e1ed8e99bd6274a17379",
       "definitionCount": 15,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -5828,7 +5828,7 @@
     },
     "narayani-stuti": {
       "status": "screened",
-      "readerSha256": "da93e7ffa43b8b0f980678a33da455acc1459b0c68a765984b987a7a10ef1c8d",
+      "readerSha256": "4607ed3f42f2e43787034002d8fc0bab2e6319df578620fde5828b161f977880",
       "definitionCount": 60,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -5863,7 +5863,7 @@
     },
     "siddha-kunjika-stotram": {
       "status": "screened",
-      "readerSha256": "1a4756e3307cb0fec2dedfad3594cb17405f2d36a3a7882a85fb8208b8a552db",
+      "readerSha256": "170d2bdfcd7c98055f6f8f009875a6059b0ad4fcc7ee1148597d4d12683287db",
       "definitionCount": 47,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",
@@ -5891,7 +5891,7 @@
     },
     "ya-devi-sarvabhuteshu": {
       "status": "screened",
-      "readerSha256": "f5ca665dc7d034f4219fe5edcbb3bb76b7696cd94e04315f7fa171a4300db3f3",
+      "readerSha256": "82532005d7620471bd4d9462653cfa3433650c1bb6d675bdccf75f0d1dcbeb76",
       "definitionCount": 15,
       "screenedAt": "2026-12-25",
       "reviewScope": "Read whole again on 2026-12-25 and revised where needed: meanings looked up in the dictionaries of the sung language, printed editions compared for Tulsīdās, Kabīr, Tukārām, Nāmdev and Gurbāṇī, and sung words scored against the recording. No question left open.",

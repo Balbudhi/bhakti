@@ -686,7 +686,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mānegī",
-        "gloss": "will relent / yield",
+        "gloss": "will relent",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -817,7 +817,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mānegī",
-        "gloss": "will relent / yield",
+        "gloss": "will relent",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4644,7 +4644,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mānegī",
-        "gloss": "will relent / yield",
+        "gloss": "will relent",
         "concept_key": "",
         "preserve_in_english": false
       },

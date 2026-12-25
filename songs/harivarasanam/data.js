@@ -91,7 +91,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "harivarāsanaṃ",
-        "gloss": "whose seat is the great lion-throne"
+        "gloss": "hari, lion; vara, excellent; āsana, seat: whose seat is the great lion-throne"
       },
       {
         "roman": "svāmi",
@@ -131,11 +131,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "harid",
-        "gloss": "the directions of space"
+        "gloss": "the directions of space; harit"
       },
       {
         "roman": "adhīśvaraṃ",
-        "gloss": "supreme lord"
+        "gloss": "supreme lord: accusative"
       },
       {
         "roman": "ārādhya",
@@ -143,7 +143,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pādukam",
-        "gloss": "whose sandals are"
+        "gloss": "whose sandals are: accusative"
       }
     ],
     "sourceWords": [
@@ -225,11 +225,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "har",
-        "gloss": "remover, destroyer; Śiva"
+        "gloss": "remover, destroyer; Śiva; hara joined a + ā"
       },
       {
         "roman": "ātmajaṃ",
-        "gloss": "son, born of oneself"
+        "gloss": "son, born of oneself: accusative"
       },
       {
         "roman": "svāmi",
@@ -295,7 +295,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kīrtanaṃ",
-        "gloss": "praised in chants"
+        "gloss": "praised in chants: accusative"
       },
       {
         "roman": "svāmi",
@@ -307,7 +307,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mānasam",
-        "gloss": "whose mind is"
+        "gloss": "whose mind is: accusative"
       }
     ],
     "sourceWords": [
@@ -355,7 +355,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lolupaṃ",
-        "gloss": "eager for"
+        "gloss": "eager for: accusative"
       },
       {
         "roman": "svāmi",
@@ -363,7 +363,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nartan",
-        "gloss": "dancing"
+        "gloss": "dancing; nartana, joined a + a"
       },
       {
         "roman": "ālasam",
@@ -455,7 +455,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "satyakaṃ",
-        "gloss": "true"
+        "gloss": "true: accusative"
       },
       {
         "roman": "svāmi",
@@ -467,7 +467,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāyakam",
-        "gloss": "lord, leader"
+        "gloss": "lord, leader: accusative"
       }
     ],
     "sourceWords": [
@@ -515,7 +515,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kalpakaṃ",
-        "gloss": "wish-granting tree"
+        "gloss": "wish-granting tree: accusative"
       },
       {
         "roman": "svāmi",
@@ -523,11 +523,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "suprabh",
-        "gloss": "splendid light"
+        "gloss": "splendid light; suprabhā, joined ā + a"
       },
       {
         "roman": "āñcitam",
-        "gloss": "graced with"
+        "gloss": "graced with; añcitam, accusative"
       }
     ],
     "sourceWords": [
@@ -575,7 +575,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mandiraṃ",
-        "gloss": "abode"
+        "gloss": "abode: accusative"
       },
       {
         "roman": "svāmi",
@@ -587,7 +587,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "priyam",
-        "gloss": "fond of"
+        "gloss": "fond of: accusative"
       }
     ],
     "sourceWords": [
@@ -675,11 +675,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "gad",
-        "gloss": "mace"
+        "gloss": "mace; gadā, joined ā + ā"
       },
       {
         "roman": "āyudhaṃ",
-        "gloss": "whose weapon is"
+        "gloss": "whose weapon is: accusative"
       },
       {
         "roman": "svāmi",
@@ -691,7 +691,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "varṇitam",
-        "gloss": "described"
+        "gloss": "described: accusative"
       }
     ],
     "sourceWords": [
@@ -785,7 +785,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhuvan",
-        "gloss": "worlds"
+        "gloss": "worlds; bhuvana, joined a + a"
       },
       {
         "roman": "ārcitaṃ",
@@ -797,11 +797,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "devat",
-        "gloss": "divinity"
+        "gloss": "divinity; devatā, joined ā + ā"
       },
       {
         "roman": "ātmakam",
-        "gloss": "whose nature is"
+        "gloss": "whose nature is: accusative"
       }
     ],
     "sourceWords": [
@@ -905,7 +905,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūjitaṃ",
-        "gloss": "worshipped"
+        "gloss": "worshipped: accusative"
       },
       {
         "roman": "svāmi",
@@ -917,7 +917,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pradam",
-        "gloss": "giver"
+        "gloss": "giver: accusative"
       }
     ],
     "sourceWords": [
@@ -965,11 +965,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhay",
-        "gloss": "fear"
+        "gloss": "fear; bhaya, joined a + a"
       },
       {
         "roman": "āpahaṃ",
-        "gloss": "remover"
+        "gloss": "remover; apaham, accusative"
       },
       {
         "roman": "svāmi",
@@ -977,11 +977,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāvuk",
-        "gloss": "good fortune"
+        "gloss": "good fortune; bhāvuka, joined a + ā"
       },
       {
         "roman": "āvaham",
-        "gloss": "bringer"
+        "gloss": "bringer: accusative"
       }
     ],
     "sourceWords": [
@@ -1035,7 +1035,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mohanaṃ",
-        "gloss": "enchanter"
+        "gloss": "enchanter: accusative"
       },
       {
         "roman": "svāmi",
@@ -1047,7 +1047,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhūṣaṇam",
-        "gloss": "whose ornament is"
+        "gloss": "whose ornament is: accusative"
       }
     ],
     "sourceWords": [
@@ -1095,7 +1095,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāhanaṃ",
-        "gloss": "whose mount is"
+        "gloss": "whose mount is: accusative"
       },
       {
         "roman": "svāmi",
@@ -1159,7 +1159,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "smitaṃ",
-        "gloss": "whose smile is"
+        "gloss": "whose smile is: accusative"
       },
       {
         "roman": "svāmi",
@@ -1167,11 +1167,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "sundar",
-        "gloss": "beautiful"
+        "gloss": "beautiful; sundara, joined a + ā"
       },
       {
         "roman": "ānanam",
-        "gloss": "faced, whose face is"
+        "gloss": "faced, whose face is: accusative"
       }
     ],
     "sourceWords": [
@@ -1225,7 +1225,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "komalaṃ",
-        "gloss": "tender, soft"
+        "gloss": "tender, soft: accusative"
       },
       {
         "roman": "svāmi",
@@ -1237,7 +1237,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mohanam",
-        "gloss": "enchanting"
+        "gloss": "enchanting: accusative"
       }
     ],
     "sourceWords": [
@@ -1329,7 +1329,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "priyaṃ",
-        "gloss": "fond of"
+        "gloss": "fond of: accusative"
       },
       {
         "roman": "svāmi",
@@ -1341,7 +1341,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pradam",
-        "gloss": "giver"
+        "gloss": "giver: accusative"
       }
     ],
     "sourceWords": [
@@ -1395,7 +1395,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vibhūṣaṇaṃ",
-        "gloss": "ornament"
+        "gloss": "ornament: accusative"
       },
       {
         "roman": "svāmi",
@@ -1407,7 +1407,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīvanam",
-        "gloss": "life"
+        "gloss": "life: accusative"
       }
     ],
     "sourceWords": [
@@ -1455,7 +1455,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "manoharaṃ",
-        "gloss": "delightful, heart-captivating"
+        "gloss": "delightful, heart-captivating: accusative"
       },
       {
         "roman": "svāmi",
@@ -1467,7 +1467,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lālasam",
-        "gloss": "eager for"
+        "gloss": "eager for: accusative"
       }
     ],
     "sourceWords": [

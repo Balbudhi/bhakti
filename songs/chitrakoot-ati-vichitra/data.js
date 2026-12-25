@@ -673,7 +673,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paya",
-        "gloss": "the river Payasvinī, also called Mandākinī",
+        "gloss": "the river at Citrakūṭa; Payasvinī or Mandākinī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -697,7 +697,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paya",
-        "gloss": "the river Payasvinī, also called Mandākinī",
+        "gloss": "the river at Citrakūṭa; Payasvinī or Mandākinī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1455,7 +1455,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paya",
-        "gloss": "the river Payasvinī, also called Mandākinī",
+        "gloss": "the river at Citrakūṭa; Payasvinī or Mandākinī",
         "concept_key": "",
         "preserve_in_english": false
       },

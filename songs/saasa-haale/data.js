@@ -427,7 +427,7 @@ window.SONG_LINES = {
   "l07": {
     "source": "कूप बिशांती कहाँ दिसंती डोमिन आगे आवै",
     "roman": "kūp biśāṃtī kahāṃ disaṃtī ḍomin āge āvai",
-    "english": "{1:Gone down into }{0:the well, }{2:where }{3:is she seen? }{4:The Ḍom woman }{5,6:steps forward.}",
+    "english": "{1:Going down into }{0:the well, }{2:where }{3:is she seen? }{4:The Ḍom woman }{5,6:steps forward.}",
     "words": [
       {
         "roman": "kūp",
@@ -435,7 +435,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "biśāṃtī",
-        "gloss": "entering, coming to rest"
+        "gloss": "entering, going in"
       },
       {
         "roman": "kahāṃ",

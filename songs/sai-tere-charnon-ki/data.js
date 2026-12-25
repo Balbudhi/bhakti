@@ -380,13 +380,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "O...",
-        "gloss": "oh (melodic vocalise / emotive syllable)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "o...",
-        "gloss": "oh (melodic vocalise / emotive syllable)",
+        "gloss": "oh",
         "concept_key": "",
         "preserve_in_english": false
       }

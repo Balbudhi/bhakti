@@ -92,7 +92,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "cintāmaẏī",
-        "gloss": "Full of Thought; epithet of Tārā",
+        "gloss": "Full of Thought; Tārā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -350,7 +350,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "cintāmaẏī",
-        "gloss": "Full of Thought; epithet of Tārā",
+        "gloss": "Full of Thought; Tārā",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -1165,7 +1165,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaṃg",
-        "gloss": "dissolution"
+        "gloss": "dissolution; bhaṅga"
       },
       {
         "roman": "ādi",
@@ -1173,7 +1173,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "līle",
-        "gloss": "in him whose play is"
+        "gloss": "in him whose play is; locative"
       }
     ],
     "nameTable": false,
@@ -1248,15 +1248,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "rakṣ",
-        "gloss": "protecting"
+        "gloss": "protecting; rakṣā"
       },
       {
         "roman": "aika",
-        "gloss": "one, only"
+        "gloss": "one, only; eka; ā + e = ai"
       },
       {
         "roman": "dīkṣe",
-        "gloss": "whose solemn vow is"
+        "gloss": "whose solemn vow is; dīkṣā, locative singular"
       }
     ],
     "nameTable": false,
@@ -1288,7 +1288,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vidīpte",
-        "gloss": "blazing bright"
+        "gloss": "blazing bright: locative singular"
       }
     ],
     "nameTable": false,
@@ -1316,7 +1316,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "brahmaṇi",
-        "gloss": "in Brahman, the infinitely great reality"
+        "gloss": "in Brahman, the infinitely great reality: neuter locative"
       },
       {
         "roman": "śrīnivāse",
@@ -1354,7 +1354,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bhavatu",
-        "gloss": "may there be"
+        "gloss": "may there be; let it be, third-person singular imperative"
       },
       {
         "roman": "mama",
@@ -1362,7 +1362,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "parasmin",
-        "gloss": "in the Supreme"
+        "gloss": "in the Supreme; locative singular"
       }
     ],
     "nameTable": false,
@@ -1390,11 +1390,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śemuṣī",
-        "gloss": "understanding"
+        "gloss": "understanding; intelligence, feminine nominative singular"
       },
       {
         "roman": "bhaktirūpā",
-        "gloss": "having devotion as its very form"
+        "gloss": "having devotion as its very form; feminine nominative singular"
       }
     ],
     "nameTable": false,

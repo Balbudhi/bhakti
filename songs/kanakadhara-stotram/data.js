@@ -113,7 +113,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "va",
-        "gloss": "like (iva)"
+        "gloss": "like; iva; ā + i = e"
       },
       {
         "roman": "mukul",
@@ -243,7 +243,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "'stu",
-        "gloss": "may it be"
+        "gloss": "may it be; astu, imperative"
       },
       {
         "roman": "mama",
@@ -301,11 +301,11 @@ window.SONG_LINES = {
   "l005": {
     "source": "मुग्धा मुहुर्विदधती वदने मुरारेः",
     "roman": "mugdhā muhurvidadhatī vadane murāreḥ",
-    "english": "{0:Shy and lovely, }{1:again and again }{2:they make their way }{3:across the face }{4:of Murāri,}",
+    "english": "{0:Artless and lovely, }{1:again and again }{2:they make their way }{3:across the face }{4:of Murāri,}",
     "words": [
       {
         "roman": "mugdhā",
-        "gloss": "shy, innocent and lovely"
+        "gloss": "artless, innocent and lovely"
       },
       {
         "roman": "muhur",
@@ -429,7 +429,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dṛśor",
-        "gloss": "of her two eyes, their glances (dṛśoḥ)"
+        "gloss": "of her two eyes, their glances; dṛśoḥ, genitive dual"
       },
       {
         "roman": "madhukarī",
@@ -445,7 +445,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "otpale",
-        "gloss": "on a lotus (utpala)"
+        "gloss": "on a lotus (utpala); utpale, locative; ā + u = o"
       },
       {
         "roman": "yā",
@@ -505,7 +505,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sā",
-        "gloss": "that (garland)"
+        "gloss": "that (garland); nominative singular"
       },
       {
         "roman": "me",
@@ -775,7 +775,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āṅganāyāḥ",
-        "gloss": "of the wife (aṅganā)"
+        "gloss": "of the wife; aṅganāyāḥ, genitive"
       }
     ],
     "sourceWords": [
@@ -841,7 +841,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaustubhe",
-        "gloss": "the Kaustubha, Viṣṇu’s jewel"
+        "gloss": "the Kaustubha, Viṣṇu’s jewel; locative, with the chest"
       },
       {
         "roman": "yā",
@@ -1051,7 +1051,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "orasi",
-        "gloss": "on the chest (uras)"
+        "gloss": "on the chest; urasi, locative; a + u = o"
       },
       {
         "roman": "kaiṭabh",
@@ -1165,7 +1165,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mātus",
-        "gloss": "of the mother (mātuḥ)"
+        "gloss": "of the mother; mātuḥ, genitive"
       },
       {
         "roman": "samasta",
@@ -1173,7 +1173,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagatāṃ",
-        "gloss": "of the worlds"
+        "gloss": "of the worlds; genitive plural"
       },
       {
         "roman": "mahanīya",
@@ -1385,7 +1385,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "mayy",
-        "gloss": "upon me (mayi)"
+        "gloss": "upon me; mayi, locative"
       },
       {
         "roman": "āpatet",
@@ -1486,7 +1486,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kanyakāyāḥ",
-        "gloss": "of the daughter"
+        "gloss": "of the daughter; genitive"
       }
     ],
     "sourceWords": [
@@ -1536,7 +1536,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viśv",
-        "gloss": "all"
+        "gloss": "all; viśva"
       },
       {
         "roman": "āmar",
@@ -1620,7 +1620,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hetur",
-        "gloss": "a cause"
+        "gloss": "a cause; hetuḥ"
       },
       {
         "roman": "adhikaṃ",
@@ -1636,7 +1636,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "'pi",
-        "gloss": "even"
+        "gloss": "even; api"
       }
     ],
     "sourceWords": [
@@ -1760,7 +1760,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "odara",
-        "gloss": "heart, inside (udara)"
+        "gloss": "heart, inside; udara; a + u = o"
       },
       {
         "roman": "sahodaram",
@@ -1806,19 +1806,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "iṣṭ",
-        "gloss": "by sacrifice"
+        "gloss": "by sacrifice; iṣṭa"
       },
       {
         "roman": "āviśiṣṭa",
-        "gloss": "not distinguished"
+        "gloss": "not distinguished; aviśiṣṭa"
       },
       {
         "roman": "matayo",
-        "gloss": "those whose understanding is"
+        "gloss": "those whose understanding is; matayaḥ, nominative plural"
       },
       {
         "roman": "'pi",
-        "gloss": "even"
+        "gloss": "even; api"
       },
       {
         "roman": "yayā",
@@ -1826,15 +1826,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "day",
-        "gloss": "compassion"
+        "gloss": "compassion; dayā"
       },
       {
         "roman": "ārdra",
-        "gloss": "moist"
+        "gloss": "moist; the compound continues with “glance” in the following word"
       },
       {
         "roman": "dṛṣṭyā",
-        "gloss": "by the glance"
+        "gloss": "by the glance; instrumental singular, completing compassion-moistened"
       },
       {
         "roman": "triviṣṭapa",
@@ -1949,7 +1949,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "odara",
-        "gloss": "heart, inside (udara)"
+        "gloss": "heart, inside; udara; a + u = o"
       },
       {
         "roman": "dīptir",
@@ -2057,7 +2057,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "dadyād",
-        "gloss": "may it give"
+        "gloss": "may it give; dadyāt, optative"
       },
       {
         "roman": "day",
@@ -2065,7 +2065,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānupavano",
-        "gloss": "with it as the wind behind"
+        "gloss": "with it as the wind behind; anu-pavana"
       },
       {
         "roman": "draviṇ",
@@ -2117,7 +2117,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "asminn",
-        "gloss": "upon this (asmin)"
+        "gloss": "upon this; asmin, locative"
       },
       {
         "roman": "akiñcana",
@@ -2129,7 +2129,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śiśau",
-        "gloss": "on the young one"
+        "gloss": "on the young one (śiśu): locative; with vihaṅga, a fledgling"
       },
       {
         "roman": "viṣaṇṇe",
@@ -2249,7 +2249,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āmbuvāhaḥ",
-        "gloss": "raincloud, “water-bearer”"
+        "gloss": "raincloud, “water-bearer”; ambuvāhaḥ, nominative"
       }
     ],
     "sourceWords": [
@@ -2291,7 +2291,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devate",
-        "gloss": "the goddess"
+        "gloss": "the goddess; devatā; ā + i = e"
       },
       {
         "roman": "ti",
@@ -2379,11 +2379,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "śekhara",
-        "gloss": "who wears it as a crest; Śiva"
+        "gloss": "who wears it as a crest; with “moon”, Śiva"
       },
       {
         "roman": "vallabhe",
-        "gloss": "the beloved"
+        "gloss": "the beloved; vallabhā; ā + i = e"
       },
       {
         "roman": "ti",
@@ -2449,7 +2449,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "keliṣu",
-        "gloss": "in the games, the play"
+        "gloss": "in the games, the play; locative plural"
       },
       {
         "roman": "saṃsthitāyai",
@@ -2501,23 +2501,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "namas",
-        "gloss": "homage"
+        "gloss": "homage; namaḥ"
       },
       {
         "roman": "tribhuvan",
-        "gloss": "of the three worlds"
+        "gloss": "of the three worlds; tribhuvana"
       },
       {
         "roman": "aika",
-        "gloss": "one, only (eka)"
+        "gloss": "one, only; eka; a + e = ai"
       },
       {
         "roman": "guros",
-        "gloss": "of the teacher; Viṣṇu"
+        "gloss": "of the teacher; Viṣṇu; guroḥ, genitive"
       },
       {
         "roman": "taruṇyai",
-        "gloss": "to the young woman"
+        "gloss": "to the young woman; dative"
       }
     ],
     "sourceWords": [
@@ -2592,7 +2592,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prasūtyai",
-        "gloss": "to the source"
+        "gloss": "to the source; dative"
       }
     ],
     "sourceWords": [
@@ -2668,7 +2668,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ārṇavāyai",
-        "gloss": "to the ocean (arṇavāyai)"
+        "gloss": "to the ocean; arṇavāyai, dative"
       }
     ],
     "sourceWords": [
@@ -2738,7 +2738,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "niketanāyai",
-        "gloss": "to her whose home is"
+        "gloss": "to her whose home is; dative"
       }
     ],
     "sourceWords": [
@@ -2804,7 +2804,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vallabhāyai",
-        "gloss": "to the beloved"
+        "gloss": "to the beloved; dative"
       }
     ],
     "sourceWords": [
@@ -2864,7 +2864,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānanāyai",
-        "gloss": "to her whose face (ānana)"
+        "gloss": "to her whose face; ānana, dative"
       }
     ],
     "sourceWords": [
@@ -2920,11 +2920,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "odadhi",
-        "gloss": "ocean (udadhi)"
+        "gloss": "ocean; udadhi; a + u = o"
       },
       {
         "roman": "janmabhūmyai",
-        "gloss": "to her whose birthplace is"
+        "gloss": "to her whose birthplace is; dative"
       }
     ],
     "sourceWords": [
@@ -3040,7 +3040,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vallabhāyai",
-        "gloss": "to the beloved"
+        "gloss": "to the beloved; dative"
       }
     ],
     "sourceWords": [
@@ -3094,7 +3094,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pīṭhikāyai",
-        "gloss": "to her whose seat is"
+        "gloss": "to her whose seat is; dative"
       }
     ],
     "sourceWords": [
@@ -3142,7 +3142,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "'stu",
-        "gloss": "let there be"
+        "gloss": "let there be; astu, imperative"
       },
       {
         "roman": "bhū",
@@ -3154,7 +3154,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāyikāyai",
-        "gloss": "to the queen"
+        "gloss": "to the queen; dative"
       }
     ],
     "sourceWords": [
@@ -3218,7 +3218,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "parāyai",
-        "gloss": "wholly given to"
+        "gloss": "wholly given to; dative"
       }
     ],
     "sourceWords": [
@@ -3284,7 +3284,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vallabhāyai",
-        "gloss": "to the beloved"
+        "gloss": "to the beloved; dative"
       }
     ],
     "sourceWords": [
@@ -3344,7 +3344,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nandanāyai",
-        "gloss": "to the daughter"
+        "gloss": "to the daughter; dative"
       }
     ],
     "sourceWords": [
@@ -3480,7 +3480,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vallabhāyai",
-        "gloss": "to the beloved"
+        "gloss": "to the beloved; dative"
       }
     ],
     "sourceWords": [
@@ -3534,7 +3534,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ekṣaṇāyai",
-        "gloss": "to her whose eyes are like (īkṣaṇa)"
+        "gloss": "to her whose eyes are like; īkṣaṇa, dative; a + ī = e"
       }
     ],
     "sourceWords": [
@@ -3594,7 +3594,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prasūtyai",
-        "gloss": "to the source, the one who gives birth"
+        "gloss": "to the source, the one who gives birth; dative"
       }
     ],
     "sourceWords": [
@@ -3650,11 +3650,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādibhir",
-        "gloss": "by them and the rest"
+        "gloss": "by them and the rest; ādibhiḥ, instrumental plural"
       },
       {
         "roman": "arcitāyai",
-        "gloss": "to her worshipped"
+        "gloss": "to her worshipped; dative"
       }
     ],
     "sourceWords": [
@@ -3714,7 +3714,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vallabhāyai",
-        "gloss": "to the beloved"
+        "gloss": "to the beloved; dative"
       }
     ],
     "sourceWords": [
@@ -3770,7 +3770,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "endriya",
-        "gloss": "senses (indriya)"
+        "gloss": "senses; indriya; a + i = e"
       },
       {
         "roman": "nandanāni",
@@ -3830,11 +3830,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "saroruh",
-        "gloss": "lotus, “lake-grown”"
+        "gloss": "lotus, “lake-grown”; saroruha"
       },
       {
         "roman": "ākṣi",
-        "gloss": "O you whose eyes are like"
+        "gloss": "O you whose eyes are like; akṣi, vocative"
       }
     ],
     "sourceWords": [
@@ -3874,15 +3874,15 @@ window.SONG_LINES = {
   "l061": {
     "source": "त्वद्वन्दनानि दुरिताहरणोद्यतानि",
     "roman": "tvadvandanāni duritāharaṇodyatāni",
-    "english": "{1:these songs of reverence }{0:to you, }{4:so ready }{3:to take away }{2:our sins.}",
+    "english": "{1:these acts of reverence }{0:to you, }{4:so ready }{3:to take away }{2:our sins.}",
     "words": [
       {
         "roman": "tvad",
-        "gloss": "to you"
+        "gloss": "to you; tvat"
       },
       {
         "roman": "vandanāni",
-        "gloss": "songs and bows of reverence"
+        "gloss": "acts of reverence, praises"
       },
       {
         "roman": "durit",
@@ -3894,7 +3894,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "odyatāni",
-        "gloss": "ready for (udyata)"
+        "gloss": "ready for (udyata); udyatāni, nominative plural; a + u = o"
       }
     ],
     "sourceWords": [
@@ -3938,7 +3938,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "māmeva",
-        "gloss": "me alone (mām)"
+        "gloss": "me alone; mām, accusative + eva"
       },
       {
         "roman": "mātaraniśaṃ",
@@ -3950,7 +3950,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mānye",
-        "gloss": "O you worthy of honour"
+        "gloss": "O you worthy of honour; vocative"
       }
     ],
     "sourceWords": [
@@ -3988,7 +3988,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "yat",
-        "gloss": "whose"
+        "gloss": "whose; yat, in compound"
       },
       {
         "roman": "kaṭākṣa",
@@ -4100,7 +4100,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mānasaiḥ",
-        "gloss": "with the mind"
+        "gloss": "with the mind; mānasa, instrumental plural for all three"
       }
     ],
     "sourceWords": [
@@ -4146,11 +4146,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "hṛday",
-        "gloss": "of the heart"
+        "gloss": "of the heart; hṛdaya"
       },
       {
         "roman": "eśvarīṃ",
-        "gloss": "queen"
+        "gloss": "queen; īśvarīm, accusative; a + ī = e"
       },
       {
         "roman": "bhaje",
@@ -4202,7 +4202,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nilaye",
-        "gloss": "you who live in"
+        "gloss": "you who live in; vocative"
       },
       {
         "roman": "saroja",
@@ -4210,7 +4210,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "haste",
-        "gloss": "you in whose hand it is"
+        "gloss": "you in whose hand it is: vocative; the lotus-bearing goddess"
       }
     ],
     "sourceWords": [
@@ -4264,7 +4264,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śobhe",
-        "gloss": "you who are lovely with"
+        "gloss": "you who are lovely with; vocative"
       }
     ],
     "sourceWords": [
@@ -4357,7 +4357,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kari",
-        "gloss": "you who make"
+        "gloss": "you who make; vocative"
       },
       {
         "roman": "prasīda",
@@ -4413,7 +4413,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghastibhiḥ",
-        "gloss": "by the elephants who hold up the quarters (hastin)"
+        "gloss": "by the elephants who hold up the quarters (hastin); hastibhiḥ, instrumental plural; g + h = ggh"
       },
       {
         "roman": "kanaka",
@@ -4565,7 +4565,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aśeṣa",
-        "gloss": "every, without remainder"
+        "gloss": "every, without remainder; the compound continues with “worlds” in the following word"
       },
       {
         "roman": "lok",
@@ -4681,7 +4681,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vallabhe",
-        "gloss": "O beloved"
+        "gloss": "O beloved; vocative"
       },
       {
         "roman": "tvaṃ",
@@ -4737,11 +4737,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "taraṅgitair",
-        "gloss": "with rippling"
+        "gloss": "with rippling; taraṅgitaiḥ, instrumental plural"
       },
       {
         "roman": "apāṅgaiḥ",
-        "gloss": "with sidelong glances"
+        "gloss": "with sidelong glances; instrumental plural"
       }
     ],
     "sourceWords": [
@@ -4787,7 +4787,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "akiñcanānāṃ",
-        "gloss": "among those who have nothing"
+        "gloss": "among those who have nothing; genitive plural"
       }
     ],
     "sourceWords": [
@@ -4877,7 +4877,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "stutibhir",
-        "gloss": "with praises (stutibhiḥ)"
+        "gloss": "with praises; stutibhiḥ, instrumental plural"
       },
       {
         "roman": "amībhir",
@@ -4993,7 +4993,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādhikā",
-        "gloss": "rich in"
+        "gloss": "rich in; adhikāḥ"
       },
       {
         "roman": "gurutara",
@@ -5005,7 +5005,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāgino",
-        "gloss": "sharers in"
+        "gloss": "sharers in; bhāginaḥ, nominative plural"
       }
     ],
     "sourceWords": [

@@ -1219,13 +1219,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "maranā",
-        "gloss": "dying / death",
+        "gloss": "dying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhalā",
-        "gloss": "better / preferable",
+        "gloss": "better",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -1488,7 +1488,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Janam-janam terī mātā roye koī na āye āsā, koī na āye ā...",
-    "english": "{0:Her whole life long }{1:your }{2:mother }{3:weeps, }{4,5:and no }{7:hope }{6:comes, }{8,9:no… }{10:comes }{11:ā…}",
+    "english": "{0:Her whole life long }{1:your }{2:mother }{3:weeps, }{4,5:and no }{7:hope }{6:comes, }{8,9:and no }{11:hope }{10:comes…}",
     "words": [
       {
         "roman": "Janam-janam",

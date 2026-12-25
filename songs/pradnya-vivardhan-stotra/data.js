@@ -371,7 +371,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siddhy",
-        "gloss": "gaining",
+        "gloss": "gaining; siddhi before a vowel",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -756,7 +756,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "tārak",
-        "gloss": "Tāraka, the demon",
+        "gloss": "Tāraka, the demon; joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -780,7 +780,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "krauñc",
-        "gloss": "Krauñca, the mountain he cleft",
+        "gloss": "Krauñca, the mountain he cleft; joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1136,7 +1136,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sarv",
-        "gloss": "all",
+        "gloss": "all; sarva joined a + ā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1160,7 +1160,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāñchit",
-        "gloss": "desired",
+        "gloss": "desired; vāñchita joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1320,25 +1320,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūko",
-        "gloss": "mute",
+        "gloss": "mute: nominative with whoever recites",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vācas",
-        "gloss": "of speech",
+        "gloss": "of speech; genitive of vāc",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "patir",
-        "gloss": "master",
+        "gloss": "master; patiḥ before bh",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhavet",
-        "gloss": "would become",
+        "gloss": "would become; optative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1403,7 +1403,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mayānīti",
-        "gloss": "made of",
+        "gloss": "made of; mayāni with iti, “thus”",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1415,13 +1415,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "names",
+        "gloss": "names; nāma joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānukīrtanam",
-        "gloss": "chanting",
+        "gloss": "chanting; anukīrtana",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1486,7 +1486,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prajñām",
-        "gloss": "wisdom",
+        "gloss": "wisdom; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1498,13 +1498,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "n",
-        "gloss": "not",
+        "gloss": "not; na joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātra",
-        "gloss": "here",
+        "gloss": "here; atra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1599,13 +1599,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rudrayāmale",
-        "gloss": "in the Rudrayāmala, a Tantra",
+        "gloss": "in the Rudrayāmala, a Tantra; locative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prajñāvivardhan",
-        "gloss": "Prajñāvivardhana, “expansion of wisdom”",
+        "gloss": "Prajñāvivardhana, “expansion of wisdom”; joined a + ā",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -84,19 +84,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "gauraṁ",
-        "gloss": "white",
+        "gloss": "white: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karuṇ",
-        "gloss": "compassion",
+        "gloss": "compassion; karuṇā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvatāram",
-        "gloss": "descent in bodily form",
+        "gloss": "descent in bodily form: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -149,25 +149,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāraṁ",
-        "gloss": "essence",
+        "gloss": "essence; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhujag",
-        "gloss": "snakes",
+        "gloss": "snakes; bhujaga joined a + i",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "endra",
-        "gloss": "king",
+        "gloss": "king; indra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hāram",
-        "gloss": "garland, necklace",
+        "gloss": "garland, necklace; accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -214,19 +214,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "vasantaṁ",
-        "gloss": "living",
+        "gloss": "living: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hṛday",
-        "gloss": "heart",
+        "gloss": "heart; hṛdaya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āravinde",
-        "gloss": "in the lotus",
+        "gloss": "in the lotus: locative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -279,7 +279,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sahitaṁ",
-        "gloss": "together with",
+        "gloss": "together with; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },

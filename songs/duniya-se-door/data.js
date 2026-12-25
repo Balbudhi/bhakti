@@ -61,7 +61,7 @@ window.SONG_META = {
 
 window.SONG_LINES = {
   "tum-jaan-yogya": {
-    "source": "तुम जान योग्य बिसराओ मुझे",
+    "source": "तुम जान अयोग्य बिसराओ मुझे",
     "sourceLanguage": "hi",
     "sourceWords": [
       {
@@ -77,7 +77,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "योग्य",
+        "text": "अयोग्य",
         "wordIndices": [
           2
         ]
@@ -95,8 +95,8 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "tum jān yogya bisrāo mujhe",
-    "english": "{0:You }{3:may forget }{4:me, }{1:if you think it }{2:fitting,}",
+    "roman": "tum jān ayogya bisrāo mujhe",
+    "english": "{0:You }{3:may forget }{4:me, }{1:thinking me }{2:unworthy,}",
     "words": [
       {
         "roman": "tum",
@@ -106,13 +106,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jān",
-        "gloss": "considering",
+        "gloss": "judging, taking to be",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "yogya",
-        "gloss": "fitting",
+        "roman": "ayogya",
+        "gloss": "unworthy",
         "concept_key": "",
         "preserve_in_english": false
       },

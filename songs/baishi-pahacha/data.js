@@ -2752,7 +2752,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kramaśaḥ caṛhili muṁ satara sopānare / satara kaḷānibṛttiṅku dhyāyī manare",
-    "english": "{0:Step by step }{2:I }{1:climbed }{4:to the }{3:seventeenth }{4:stair, }{8:contemplating }{9:in my mind }{7:the stilling }{5:of the seventeen }{6:phases.}",
+    "english": "{0:Step by step }{2:I }{1:climbed }{4:to the }{3:seventeenth }{4:stair, }{8:contemplating }{9:in my mind }{5:the seventeen }{6:Kalās, }{7:Nivṛtti and the rest.}",
     "words": [
       {
         "roman": "kramaśaḥ",
@@ -2792,13 +2792,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaḷā",
-        "gloss": "phases; parts, like the moon’s digits",
+        "gloss": "divine powers, “parts” of the supreme Power; Kalās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nibṛttiṅku",
-        "gloss": "the stilling; the drawing back",
+        "gloss": "and the first of them, “withdrawal”; Nivṛtti",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2883,7 +2883,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kramaśaḥ caṛhili muṁ sataraha sopāne / sataraha kaḷānibṛttiṅku dhyāyī mane",
-    "english": "{0:Step by step }{2:I }{1:climbed }{4:to the }{3:seventeenth }{4:stair, }{8:contemplating }{9:in my mind }{7:the stilling }{5:of the seventeen }{6:phases.}",
+    "english": "{0:Step by step }{2:I }{1:climbed }{4:to the }{3:seventeenth }{4:stair, }{8:contemplating }{9:in my mind }{5:the seventeen }{6:Kalās, }{7:Nivṛtti and the rest.}",
     "words": [
       {
         "roman": "kramaśaḥ",
@@ -2923,13 +2923,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaḷā",
-        "gloss": "phases; parts, like the moon’s digits",
+        "gloss": "divine powers, “parts” of the supreme Power; Kalās",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nibṛttiṅku",
-        "gloss": "the stilling; the drawing back",
+        "gloss": "and the first of them, “withdrawal”; Nivṛtti",
         "concept_key": "",
         "preserve_in_english": false
       },

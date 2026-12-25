@@ -399,7 +399,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagac",
-        "gloss": "the world",
+        "gloss": "the world; jagat, t changed to c before c",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -411,7 +411,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svarūpe",
-        "gloss": "O you whose true form is",
+        "gloss": "O you whose true form is: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -483,7 +483,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rūpe",
-        "gloss": "O you whose form is",
+        "gloss": "O you whose form is: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -915,7 +915,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dustare",
-        "gloss": "in what is hard to cross",
+        "gloss": "in what is hard to cross: locative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -927,7 +927,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghore",
-        "gloss": "terrible, fearsome",
+        "gloss": "terrible, fearsome: locative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1155,7 +1155,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ākhaṇḍal",
-        "gloss": "of Ākhaṇḍala, a name of Indra",
+        "gloss": "of Ākhaṇḍala, a name of Indra; joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1167,7 +1167,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śatroḥ",
-        "gloss": "of the enemies",
+        "gloss": "of the enemies: genitive",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1343,7 +1343,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nyanekākhilākrodhanā krodhaniṣṭhā",
-    "english": "{0:manifold, }{1:whole, }{2:free of wrath }{4:and abiding }{3:in wrath.}",
+    "english": "{0:manifold, }{1:whole, }{2:wrathful, }{4:standing firm }{3:in wrath.}",
     "words": [
       {
         "roman": "nyanek",
@@ -1359,7 +1359,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "krodhanā",
-        "gloss": "free of wrath; akrodhanā",
+        "gloss": "wrathful; krodhanā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1371,7 +1371,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "niṣṭhā",
-        "gloss": "abiding in",
+        "gloss": "standing firm in",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1599,7 +1599,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svarūpe",
-        "gloss": "O you whose nature is",
+        "gloss": "O you whose nature is: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1659,7 +1659,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svarūpe",
-        "gloss": "O you whose true form is",
+        "gloss": "O you whose true form is: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1731,7 +1731,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vidyādharāṇāṃ",
-        "gloss": "of the Vidyādharas (knowledge-bearers, a class of celestial beings)",
+        "gloss": "of the Vidyādharas (knowledge-bearers, a class of celestial beings): genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1791,7 +1791,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "varāṇāṃ",
-        "gloss": "of the foremost",
+        "gloss": "of the foremost: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1863,7 +1863,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gatānāṃ",
-        "gloss": "of those who have entered",
+        "gloss": "of those who have entered: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1875,7 +1875,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "trāsitānāṃ",
-        "gloss": "of those frightened",
+        "gloss": "of those frightened: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       }

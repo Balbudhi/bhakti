@@ -2700,7 +2700,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kanaka",
-        "gloss": "gold; also a name of the datura, Śiva’s flower",
+        "gloss": "gold; and the datura, Śiva’s flower",
         "concept_key": "",
         "preserve_in_english": false
       },

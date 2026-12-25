@@ -277,7 +277,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahī",
-        "gloss": "continuing (fem. continuous auxiliary)",
+        "gloss": "have been",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -295,7 +295,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed; surely (emphatic particle)",
+        "gloss": "surely",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -420,7 +420,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahī",
-        "gloss": "continuing (fem. continuous auxiliary)",
+        "gloss": "have been",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -438,7 +438,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed; surely (emphatic particle)",
+        "gloss": "surely",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -575,7 +575,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahī",
-        "gloss": "continuing (fem. continuous auxiliary)",
+        "gloss": "have been",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -593,7 +593,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed; surely (emphatic particle)",
+        "gloss": "surely",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -736,7 +736,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahī",
-        "gloss": "continuing (fem. continuous auxiliary)",
+        "gloss": "have been",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -754,7 +754,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed; surely (emphatic particle)",
+        "gloss": "surely",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -891,7 +891,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahī",
-        "gloss": "continuing (fem. continuous auxiliary)",
+        "gloss": "have been",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -909,7 +909,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed; surely (emphatic particle)",
+        "gloss": "surely",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4037,7 +4037,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed; surely (emphatic particle)",
+        "gloss": "surely",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4108,7 +4108,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed; surely (emphatic particle)",
+        "gloss": "surely",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -238,7 +238,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māruty",
-        "gloss": "son of the Wind; Rāma’s helper; Hanumān",
+        "gloss": "son of the Wind; Rāma’s helper; Hanumān; māruti before a vowel",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -250,7 +250,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rūpāya",
-        "gloss": "to him whose forms are",
+        "gloss": "to him whose forms are; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -309,7 +309,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śāyine",
-        "gloss": "to him who reclines",
+        "gloss": "to him who reclines: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -392,7 +392,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāsine",
-        "gloss": "to the dweller",
+        "gloss": "to the dweller; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -463,7 +463,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ālayāya",
-        "gloss": "to him whose temple is",
+        "gloss": "to him whose temple is; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -534,7 +534,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nilayāya",
-        "gloss": "to him who lives in",
+        "gloss": "to him who lives in; nilaya, abode, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -587,13 +587,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhūt",
-        "gloss": "beings",
+        "gloss": "beings; bhūta",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvāsāya",
-        "gloss": "to the home",
+        "gloss": "to the home: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -664,7 +664,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaviṣyad",
-        "gloss": "future",
+        "gloss": "future; bhaviṣyat before bh",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -676,7 +676,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "varjitāya",
-        "gloss": "to him who is free of",
+        "gloss": "to him who is free of; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -729,13 +729,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāl",
-        "gloss": "time",
+        "gloss": "time; kāla",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātītāya",
-        "gloss": "to him who has gone beyond",
+        "gloss": "to him who has gone beyond; atīta, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -841,7 +841,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kālāya",
-        "gloss": "to the Death of",
+        "gloss": "to the Death of: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -912,7 +912,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "damanāya",
-        "gloss": "to the subduer",
+        "gloss": "to the subduer; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -965,13 +965,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mṛtyuñ",
-        "gloss": "death",
+        "gloss": "death; mṛtyum, accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jayāya",
-        "gloss": "to the conqueror",
+        "gloss": "to the conqueror: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1084,19 +1084,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "marty",
-        "gloss": "mortals",
+        "gloss": "mortals; martya joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ābhaya",
-        "gloss": "freedom from fear",
+        "gloss": "freedom from fear; abhaya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pradāya",
-        "gloss": "to him who gives",
+        "gloss": "to him who gives; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1149,13 +1149,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jīv",
-        "gloss": "living beings",
+        "gloss": "living beings; jīva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādhārāya",
-        "gloss": "to the support",
+        "gloss": "to the support: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1208,13 +1208,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarv",
-        "gloss": "all",
+        "gloss": "all; sarva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādhārāya",
-        "gloss": "to the support",
+        "gloss": "to the support: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1280,19 +1280,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakt",
-        "gloss": "devotees",
+        "gloss": "devotees; bhakta joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvana",
-        "gloss": "protecting",
+        "gloss": "protecting; avana",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samarthāya",
-        "gloss": "to him who is able",
+        "gloss": "to him who is able; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1358,19 +1358,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakt",
-        "gloss": "devotees",
+        "gloss": "devotees; bhakta joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvana",
-        "gloss": "protecting",
+        "gloss": "protecting; avana",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pratijñāya",
-        "gloss": "to him who has vowed",
+        "gloss": "to him who has vowed; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1441,7 +1441,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāya",
-        "gloss": "to the giver",
+        "gloss": "to the giver; da, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1512,7 +1512,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāya",
-        "gloss": "to the giver",
+        "gloss": "to the giver; da, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1583,7 +1583,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pradāya",
-        "gloss": "to the giver",
+        "gloss": "to the giver; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1654,7 +1654,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāya",
-        "gloss": "to the giver",
+        "gloss": "to the giver; da, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1749,7 +1749,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāya",
-        "gloss": "to the giver",
+        "gloss": "to the giver; da, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1820,7 +1820,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vahāya",
-        "gloss": "to him who brings",
+        "gloss": "to him who brings; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1879,7 +1879,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāndhavāya",
-        "gloss": "to the kinsman",
+        "gloss": "to the kinsman; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1938,7 +1938,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bandhave",
-        "gloss": "to the companion",
+        "gloss": "to the companion: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2021,19 +2021,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "svarg",
-        "gloss": "heaven",
+        "gloss": "heaven; svarga joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āpavarga",
-        "gloss": "final release",
+        "gloss": "final release; apavarga",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dāya",
-        "gloss": "to the giver",
+        "gloss": "to the giver; da, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2139,7 +2139,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vardhanāya",
-        "gloss": "to him who makes grow",
+        "gloss": "to him who makes grow; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2198,7 +2198,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yāmine",
-        "gloss": "to the ruler",
+        "gloss": "to the ruler: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2269,7 +2269,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmane",
-        "gloss": "to him whose self is",
+        "gloss": "to him whose self is: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2322,13 +2322,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nity",
-        "gloss": "eternal",
+        "gloss": "eternal; nitya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānandāya",
-        "gloss": "to him whose bliss is",
+        "gloss": "to him whose bliss is: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2399,7 +2399,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāya",
-        "gloss": "to the giver",
+        "gloss": "to the giver; da, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2452,13 +2452,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "param",
-        "gloss": "supreme",
+        "gloss": "supreme; parama",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eśvarāya",
-        "gloss": "to the Lord",
+        "gloss": "to the Lord; īśvara, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2570,13 +2570,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "param",
-        "gloss": "supreme",
+        "gloss": "supreme; parama",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātmane",
-        "gloss": "to the Self",
+        "gloss": "to the Self: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2635,7 +2635,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svarūpiṇe",
-        "gloss": "to him whose own nature is",
+        "gloss": "to him whose own nature is; “whose own form is”, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2694,7 +2694,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pitre",
-        "gloss": "to the father",
+        "gloss": "to the father: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2777,7 +2777,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pitāmahāya",
-        "gloss": "to the grandfather",
+        "gloss": "to the grandfather; dative for all three members",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2843,19 +2843,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakt",
-        "gloss": "devotees",
+        "gloss": "devotees; bhakta joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ābhaya",
-        "gloss": "freedom from fear",
+        "gloss": "freedom from fear; abhaya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pradāya",
-        "gloss": "to him who gives",
+        "gloss": "to him who gives; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2914,7 +2914,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "parādhīnāya",
-        "gloss": "to him who is under the sway of",
+        "gloss": "to him who is under the sway of; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2973,19 +2973,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakt",
-        "gloss": "devotees",
+        "gloss": "devotees; bhakta joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānugraha",
-        "gloss": "grace",
+        "gloss": "grace; anugraha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kātarāya",
-        "gloss": "to him who is restless, impatient",
+        "gloss": "to him who is restless, impatient; kātara, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3044,7 +3044,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇ",
-        "gloss": "refuge",
+        "gloss": "refuge; śaraṇa joined a + ā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3056,7 +3056,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vatsalāya",
-        "gloss": "to him who is tender, like a parent",
+        "gloss": "to him who is tender, like a parent; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3127,7 +3127,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pradāya",
-        "gloss": "to the giver",
+        "gloss": "to the giver; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3198,7 +3198,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāya",
-        "gloss": "to the giver",
+        "gloss": "to the giver; da, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3257,7 +3257,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pradāya",
-        "gloss": "to the giver",
+        "gloss": "to the giver: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3388,7 +3388,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karāya",
-        "gloss": "to him who brings about",
+        "gloss": "to him who brings about: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3459,7 +3459,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhedakāya",
-        "gloss": "to him who breaks open",
+        "gloss": "to him who breaks open: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3518,7 +3518,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhvaṃsine",
-        "gloss": "to the destroyer",
+        "gloss": "to the destroyer; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3589,7 +3589,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sthitāya",
-        "gloss": "to him who rests in",
+        "gloss": "to him who rests in; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3654,25 +3654,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "guṇ",
-        "gloss": "nature’s three qualities",
+        "gloss": "nature’s three qualities; guṇa joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātīta",
-        "gloss": "beyond",
+        "gloss": "beyond; atīta",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guṇ",
-        "gloss": "nature’s three qualities",
+        "gloss": "nature’s three qualities; guṇa joined a + ā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātmane",
-        "gloss": "to him whose self is",
+        "gloss": "to him whose self is; ātman, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3743,7 +3743,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guṇāya",
-        "gloss": "to him whose qualities are",
+        "gloss": "to him whose qualities are; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3802,7 +3802,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "parākramāya",
-        "gloss": "to him whose might is",
+        "gloss": "to him whose might is; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3909,13 +3909,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "durdharṣ",
-        "gloss": "unassailable",
+        "gloss": "unassailable; durdharṣa joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ākṣobhyāya",
-        "gloss": "to the unshakable one",
+        "gloss": "to the unshakable one; akṣobhya, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4040,7 +4040,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lokeṣv",
-        "gloss": "through the worlds",
+        "gloss": "through the worlds; lokeṣu, locative, before a vowel",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4052,7 +4052,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gataye",
-        "gloss": "to him whose movement is",
+        "gloss": "to him whose movement is; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4111,7 +4111,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahitāya",
-        "gloss": "to him who is without",
+        "gloss": "to him who is without; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4182,7 +4182,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūrtaye",
-        "gloss": "to the living form of",
+        "gloss": "to the living form of; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4241,7 +4241,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sundarāya",
-        "gloss": "to the beautiful one",
+        "gloss": "to the beautiful one; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4359,7 +4359,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūrtaye",
-        "gloss": "to him whose body is",
+        "gloss": "to him whose body is; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4412,13 +4412,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "arūp",
-        "gloss": "formless",
+        "gloss": "formless; arūpa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvyaktāya",
-        "gloss": "to the unmanifest one",
+        "gloss": "to the unmanifest one; avyakta, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4571,19 +4571,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarv",
-        "gloss": "all",
+        "gloss": "all; sarva joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āntar",
-        "gloss": "within",
+        "gloss": "within; antar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yāmine",
-        "gloss": "to the ruler",
+        "gloss": "to the ruler; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4642,7 +4642,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mano",
-        "gloss": "mind",
+        "gloss": "mind; manas in compound",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4654,7 +4654,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "atītāya",
-        "gloss": "to him who is beyond",
+        "gloss": "to him who is beyond; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4713,7 +4713,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūrtaye",
-        "gloss": "to the living form of",
+        "gloss": "to the living form of: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4772,7 +4772,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durlabhāya",
-        "gloss": "to him who is hard to reach",
+        "gloss": "to him who is hard to reach; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4831,7 +4831,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sahāyāya",
-        "gloss": "to the helper",
+        "gloss": "to the helper; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4914,7 +4914,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bandhave",
-        "gloss": "to the friend",
+        "gloss": "to the friend; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4985,7 +4985,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhṛte",
-        "gloss": "to him who carries",
+        "gloss": "to him who carries; bhṛt, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5057,13 +5057,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "akarm",
-        "gloss": "without action",
+        "gloss": "without action; akarman joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āneka",
-        "gloss": "many",
+        "gloss": "many; aneka",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5075,7 +5075,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sukarmiṇe",
-        "gloss": "to him whose deeds are noble",
+        "gloss": "to him whose deeds are noble; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5146,7 +5146,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kīrtanāya",
-        "gloss": "to him whose praise is",
+        "gloss": "to him whose praise is; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5293,13 +5293,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "satāṃ",
-        "gloss": "of the good",
+        "gloss": "of the good: genitive plural of sat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gataye",
-        "gloss": "to the refuge",
+        "gloss": "to the refuge: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5358,7 +5358,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "parāyaṇāya",
-        "gloss": "to the highest shelter",
+        "gloss": "to the highest shelter: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5417,7 +5417,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāthāya",
-        "gloss": "to the lord, protector",
+        "gloss": "to the lord, protector: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5470,13 +5470,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāvan",
-        "gloss": "purifying",
+        "gloss": "purifying; pāvana",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānaghāya",
-        "gloss": "to the sinless one",
+        "gloss": "to the sinless one; anagha, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5529,13 +5529,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "amṛt",
-        "gloss": "nectar",
+        "gloss": "nectar; amṛta",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āṃśave",
-        "gloss": "to him whose rays are, like the moon’s",
+        "gloss": "to him whose rays are, like the moon’s; aṃśu, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5594,7 +5594,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhāya",
-        "gloss": "to him whose radiance is",
+        "gloss": "to him whose radiance is; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5665,7 +5665,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tapaścary",
-        "gloss": "austerity",
+        "gloss": "austerity; tapaścaryā joined ā + ā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5677,7 +5677,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "suvratāya",
-        "gloss": "to him of noble vows",
+        "gloss": "to him of noble vows; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5748,7 +5748,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "parāyaṇāya",
-        "gloss": "to him who is wholly given to",
+        "gloss": "to him who is wholly given to; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5801,13 +5801,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "siddh",
-        "gloss": "perfected ones",
+        "gloss": "perfected ones; siddha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eśvarāya",
-        "gloss": "to the Lord",
+        "gloss": "to the Lord; īśvara, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5866,7 +5866,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṅkalpāya",
-        "gloss": "to him whose resolve is",
+        "gloss": "to him whose resolve is; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5919,13 +5919,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "yog",
-        "gloss": "the discipline of union",
+        "gloss": "the discipline of union; yoga",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eśvarāya",
-        "gloss": "to the Lord",
+        "gloss": "to the Lord; īśvara, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6031,7 +6031,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vatsalāya",
-        "gloss": "to him who loves tenderly, like a parent",
+        "gloss": "to him who loves tenderly, like a parent; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6090,7 +6090,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "puruṣāya",
-        "gloss": "to the person",
+        "gloss": "to the person: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6143,13 +6143,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "puruṣ",
-        "gloss": "person",
+        "gloss": "person; puruṣa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ottamāya",
-        "gloss": "to the highest",
+        "gloss": "to the highest: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6220,7 +6220,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bodhakāya",
-        "gloss": "to him who awakens others to",
+        "gloss": "to him who awakens others to: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6291,7 +6291,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kām",
-        "gloss": "desire",
+        "gloss": "desire; kāma joined a + ā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6309,13 +6309,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vairi",
-        "gloss": "enemies within: desire, anger, greed, delusion, pride, envy",
+        "gloss": "enemies within: desire, anger, greed, delusion, pride, envy; vairin",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhvaṃsine",
-        "gloss": "to the destroyer",
+        "gloss": "to the destroyer; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6380,25 +6380,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "abhed",
-        "gloss": "without division",
+        "gloss": "without division; abheda joined a + ā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānand",
-        "gloss": "bliss",
+        "gloss": "bliss; ānanda joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānubhava",
-        "gloss": "direct experience",
+        "gloss": "direct experience; anubhava",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pradāya",
-        "gloss": "to him who gives",
+        "gloss": "to him who gives; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6469,7 +6469,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sammatāya",
-        "gloss": "to him who is honoured",
+        "gloss": "to him who is honoured; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6599,7 +6599,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ramaṇāya",
-        "gloss": "to the beloved, giver of delight",
+        "gloss": "to the beloved, giver of delight: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6658,7 +6658,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "adbhut",
-        "gloss": "wondrous",
+        "gloss": "wondrous; adbhuta joined a + ā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6670,7 +6670,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "caryāya",
-        "gloss": "to him whose ways are",
+        "gloss": "to him whose ways are; dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6729,7 +6729,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prapann",
-        "gloss": "those who have come for refuge",
+        "gloss": "those who have come for refuge; prapanna joined a + ā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6741,7 +6741,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "harāya",
-        "gloss": "to him who takes away",
+        "gloss": "to him who takes away; hara, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6836,7 +6836,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karāya",
-        "gloss": "to him who brings about",
+        "gloss": "to him who brings about; kara, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6895,19 +6895,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarvavit",
-        "gloss": "all-knowing",
+        "gloss": "all-knowing; sarvavid",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarvato",
-        "gloss": "in every direction",
+        "gloss": "in every direction; sarvatas",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mukhāya",
-        "gloss": "to him whose face is",
+        "gloss": "to him whose face is; mukha, face, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6972,25 +6972,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarv",
-        "gloss": "everything",
+        "gloss": "everything; sarva joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āntar",
-        "gloss": "inside",
+        "gloss": "inside; antar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bahiḥ",
-        "gloss": "outside",
+        "gloss": "outside; bahis",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sthitāya",
-        "gloss": "to him who abides",
+        "gloss": "to him who abides; sthita, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7061,7 +7061,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karāya",
-        "gloss": "to him who brings about",
+        "gloss": "to him who brings about; kara, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7120,19 +7120,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarv",
-        "gloss": "all",
+        "gloss": "all; sarva joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ābhīṣṭa",
-        "gloss": "longed for",
+        "gloss": "longed for; abhīṣṭa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pradāya",
-        "gloss": "to him who gives",
+        "gloss": "to him who gives; prada, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7215,7 +7215,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sthāpanāya",
-        "gloss": "to him who establishes",
+        "gloss": "to him who establishes; sthāpana, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
