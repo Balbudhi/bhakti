@@ -1039,7 +1039,7 @@ window.SONG_LINES = {
   "l015": {
     "source": "सादरारब्धसङ्गीतसम्भावनासम्भ्रमालोलनीपस्रगाबद्धचूलीसनाथत्रिके सानुमत्पुत्रिके",
     "roman": "sādarārabdhasaṅgītasambhāvanāsambhramālolanīpasragābaddhacūlīsanāthatrike sānumatputrike",
-    "english": "{11:Whose back }{10:is graced }{9:by a hair-knot }{8:bound }{6:with a kadamba }{7:garland }{5:swaying }{4:with the excitement }{0:of a respectfully }{1:begun }{2:musical }{3:offering}, {13:daughter }{12:of the mountain},",
+    "english": "{11:Whose back }{10:is graced }{9:by a hair-knot }{8:bound }{6:with a kadamba }{7:garland }{5:swaying }{4:in her excitement }{3:at honouring }{2:the music }{0:respectfully }{1:begun, }{13:daughter }{12:of the mountain,}",
     "words": [
       {
         "roman": "sādar",
@@ -1055,7 +1055,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sambhāvanā",
-        "gloss": "honouring; an offering of respect"
+        "gloss": "honouring, showing appreciation"
       },
       {
         "roman": "sambhram",
@@ -2132,74 +2132,104 @@ window.SONG_LINES = {
     "sourceLanguage": "sa"
   },
   "l026": {
-    "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
-    "roman": "divyāhālāmadodvelahelālasaccakṣurāndolanaśrīsamākṣiptakarṇaikanīlotpale śyāmale",
-    "english": "{13:Whose }{12:blue }{13:water-lily }{11:at one }{10:ear }{9:is outshone }{8:by the beauty }{6:of eyes }{7:moving }{5:languidly }{3:with the unrestrained }{4:playfulness }{2:of intoxication }{0:from divine }{1:wine}, {14:Śyāmalā},",
+    "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+    "roman": "divyahālāmadodvelahelālasaccakṣurāndolanaśrīsamākṣiptakarṇaikanīlotpale śyāmale",
+    "english": "{13:Whose }{12:blue }{13:water-lily }{11:at one }{10:ear }{9:is outshone }{8:by the beauty }{6:of eyes }{7:moving }{5:languidly }{3:with the unrestrained }{4:playfulness }{2:of intoxication }{0:from divine }{1:wine, }{14:Śyāmalā,}",
     "words": [
       {
-        "roman": "divyā",
-        "gloss": "divine"
+        "roman": "divya",
+        "gloss": "divine",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "hālā",
-        "gloss": "wine"
+        "gloss": "wine",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "mad",
-        "gloss": "intoxication (mada)"
+        "gloss": "intoxication (mada)",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "odvela",
-        "gloss": "unrestrained, overflowing (udvela)"
+        "gloss": "unrestrained, overflowing (udvela)",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "helā",
-        "gloss": "playfulness"
+        "gloss": "playfulness",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "lasac",
-        "gloss": "playing, moving with languid charm (lasat)"
+        "gloss": "playing, moving with languid charm (lasat)",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "cakṣur",
-        "gloss": "eyes (cakṣus)"
+        "gloss": "eyes (cakṣus)",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "āndolana",
-        "gloss": "swaying, moving"
+        "gloss": "swaying, moving",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "beauty"
+        "gloss": "beauty",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "samākṣipta",
-        "gloss": "outshone, cast aside"
+        "gloss": "outshone, cast aside",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "karṇ",
-        "gloss": "ear (karṇa)"
+        "gloss": "ear (karṇa)",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "aika",
-        "gloss": "one (eka; karṇa + eka)"
+        "gloss": "one (eka; karṇa + eka)",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "nīl",
-        "gloss": "blue (nīla)"
+        "gloss": "blue (nīla)",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "otpale",
-        "gloss": "O you whose water-lily: utpala, vocative"
+        "gloss": "O you whose water-lily: utpala, vocative",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "śyāmale",
-        "gloss": "O dark-hued goddess"
+        "gloss": "O dark-hued goddess",
+        "concept_key": "",
+        "preserve_in_english": false
       }
     ],
     "sourceWords": [
       {
-        "text": "दिव्या",
+        "text": "दिव्य",
         "wordIndices": [
           0
         ]
@@ -2211,16 +2241,9 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "म",
+        "text": "मदो",
         "wordIndices": [
           2
-        ]
-      },
-      {
-        "text": "दो",
-        "wordIndices": [
-          2,
-          3
         ]
       },
       {
@@ -2242,27 +2265,13 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "च्च",
-        "wordIndices": [
-          5,
-          6
-        ]
-      },
-      {
-        "text": "क्षु",
+        "text": "च्चक्षु",
         "wordIndices": [
           6
         ]
       },
       {
-        "text": "रा",
-        "wordIndices": [
-          6,
-          7
-        ]
-      },
-      {
-        "text": "न्दोलन",
+        "text": "रान्दोलन",
         "wordIndices": [
           7
         ]
@@ -2280,35 +2289,21 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "क",
+        "text": "कर्णै",
         "wordIndices": [
           10
         ]
       },
       {
-        "text": "र्णै",
-        "wordIndices": [
-          10,
-          11
-        ]
-      },
-      {
         "text": "क",
         "wordIndices": [
           11
         ]
       },
       {
-        "text": "नी",
+        "text": "नीलो",
         "wordIndices": [
           12
-        ]
-      },
-      {
-        "text": "लो",
-        "wordIndices": [
-          12,
-          13
         ]
       },
       {
@@ -2329,11 +2324,11 @@ window.SONG_LINES = {
   "l027": {
     "source": "पूरिताशेषलोकाभिवाञ्छाफले श्रीफले",
     "roman": "pūritāśeṣalokābhivāñchāphale śrīphale",
-    "english": "{0,4:Fulfiller }{3:of the desires }{1:of every }{2:world}, {6:whose fruit }{5:is prosperity},",
+    "english": "{0:You who fulfil }{4:the fruit }{3:of the desires }{1:of every }{2:world, }{6:whose fruit }{5:is prosperity,}",
     "words": [
       {
         "roman": "pūrit",
-        "gloss": "fulfilled (pūrita)"
+        "gloss": "fulfilled (pūrita); by whom it is fulfilled"
       },
       {
         "roman": "āśeṣa",
@@ -2349,7 +2344,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "phale",
-        "gloss": "O you who give the fruit: vocative"
+        "gloss": "fruit; the whole compound is a vocative describing her"
       },
       {
         "roman": "śrī",
@@ -2621,7 +2616,7 @@ window.SONG_LINES = {
   "l030": {
     "source": "मुग्धमन्दस्मितोदारवक्त्रस्फुरत्पूगताम्बूलकर्पूरखण्डोत्करे",
     "roman": "mugdhamandasmitodāravaktrasphuratpūgatāmbūlakarpūrakhaṇḍotkare",
-    "english": "{4:Whose face, }{3:lovely }{0:with a charming }{1:gentle }{2:smile, }{5:shines }{10:with heaps }{6:of areca, }{7:betel }{9:and pieces }{8:of camphor},",
+    "english": "{4:In whose mouth, }{3:lovely }{0:with a charming }{1:gentle }{2:smile, }{5:glistens }{10:a mass }{6:of areca, }{7:betel }{9:and pieces }{8:of camphor,}",
     "words": [
       {
         "roman": "mugdha",
@@ -2641,11 +2636,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaktra",
-        "gloss": "face"
+        "gloss": "mouth"
       },
       {
         "roman": "sphurat",
-        "gloss": "shining"
+        "gloss": "glistening; describes the mass"
       },
       {
         "roman": "pūga",
@@ -2665,7 +2660,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "otkare",
-        "gloss": "O you with heaps: utkara, vocative"
+        "gloss": "O you in whom a mass: utkara, vocative"
       }
     ],
     "sourceWords": [
@@ -3659,11 +3654,11 @@ window.SONG_LINES = {
   "l039": {
     "source": "योगिभिः पूजिते",
     "roman": "yogibhiḥ pūjite",
-    "english": "{1:Worshipped} {0:by practitioners of disciplined contemplation},",
+    "english": "{1:worshipped }{0:by yogis,}",
     "words": [
       {
         "roman": "yogibhiḥ",
-        "gloss": "by practitioners of disciplined contemplation"
+        "gloss": "by yogis, those practised in yoga: instrumental plural"
       },
       {
         "roman": "pūjite",
@@ -4202,7 +4197,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ākhaṇḍale",
-        "gloss": "O you by whom Indra: ākhaṇḍala, “the breaker”, vocative compound"
+        "gloss": "Indra, “the breaker” (ākhaṇḍala); O you whom he praises: vocative"
       }
     ],
     "sourceWords": [
@@ -5847,7 +5842,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāraṅga",
-        "gloss": "deer"
+        "gloss": "deer; here the deer seen in the moon"
       },
       {
         "roman": "saṃyoga",
@@ -6070,7 +6065,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "daityeśa",
-        "gloss": "lord of Daityas"
+        "gloss": "lord of Daityas; guardian of the southwest; Nirṛti"
       },
       {
         "roman": "yakṣeśa",
@@ -6333,11 +6328,11 @@ window.SONG_LINES = {
   "l065": {
     "source": "सुपद्मे उमे",
     "roman": "supadme ume",
-    "english": "{0:Lovely lotus}, {1:Umā},",
+    "english": "{0:You of the lovely lotus, }{1:Umā,}",
     "words": [
       {
         "roman": "supadme",
-        "gloss": "O lovely lotus; Goddess"
+        "gloss": "O you whose lotus is lovely; Goddess"
       },
       {
         "roman": "ume",
@@ -6583,7 +6578,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaṭu",
-        "gloss": "youth; youthful Śiva"
+        "gloss": "boy; Śiva’s youthful form; Vaṭuka Bhairava"
       },
       {
         "roman": "kṣetrapālaiḥ",
@@ -6711,15 +6706,15 @@ window.SONG_LINES = {
   "l071": {
     "source": "मञ्जुलामेनकाद्यङ्गनामानिते",
     "roman": "mañjulāmenakādyaṅganāmānite",
-    "english": "{4:Honoured }{0:by lovely }{3:women }{2:such as }{1:Menakā},",
+    "english": "{4:Honoured }{3:by women }{2:such as }{0:Mañjulā }{1:and Menakā,}",
     "words": [
       {
         "roman": "mañjulā",
-        "gloss": "lovely"
+        "gloss": "lovely one; celestial nymph; Mañjulā"
       },
       {
         "roman": "menak",
-        "gloss": "Menakā, the celestial nymph"
+        "gloss": "Menakā, a celestial nymph"
       },
       {
         "roman": "ādy",
@@ -7075,7 +7070,7 @@ window.SONG_LINES = {
   "l077": {
     "source": "पञ्चबाणात्मिके",
     "roman": "pañcabāṇātmike",
-    "english": "{2:Embodiment }{0:of the five }{1:arrows},",
+    "english": "{2:Embodiment }{0:of the five-}{1:arrowed god of love,}",
     "words": [
       {
         "roman": "pañca",
@@ -7083,7 +7078,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāṇ",
-        "gloss": "arrows (bāṇa)"
+        "gloss": "arrows (bāṇa); pañca-bāṇa, “he of five arrows,” is Kāma"
       },
       {
         "roman": "ātmike",
@@ -7267,11 +7262,11 @@ window.SONG_LINES = {
   "l081": {
     "source": "योगिनां मानसे द्योतसे",
     "roman": "yogināṃ mānase dyotase",
-    "english": "{2:You shine} {1:in the minds} {0:of practitioners of contemplation},",
+    "english": "{2:You shine }{1:in the minds }{0:of yogis,}",
     "words": [
       {
         "roman": "yogināṃ",
-        "gloss": "of practitioners of contemplation"
+        "gloss": "of yogis, those practised in yoga: genitive plural"
       },
       {
         "roman": "mānase",
@@ -7962,7 +7957,7 @@ window.SONG_LINES = {
   "l091": {
     "source": "कोमलश्यामलोदारपक्षद्वयं",
     "roman": "komalaśyāmalodārapakṣadvayaṃ",
-    "english": "{4:With a pair }{2:of beautiful }{0:tender }{1:dark }{3:wings},",
+    "english": "{4:With a pair }{2:of beautiful }{0:tender }{1:dark green }{3:wings,}",
     "words": [
       {
         "roman": "komala",
@@ -7970,7 +7965,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śyāmal",
-        "gloss": "dark (śyāmala)"
+        "gloss": "dark green (śyāmala)"
       },
       {
         "roman": "odāra",
@@ -8170,7 +8165,7 @@ window.SONG_LINES = {
   "l094": {
     "source": "पाणिपद्मद्वयेनाक्षमालामपि स्फाटिकीं ज्ञानसारात्मकं पुस्तकं चापरेणाङ्कुशं पाशमाबिभ्रती येन सञ्चिन्त्यसे चेतसा तस्य वक्त्रान्तराद्गद्यपद्यात्मिका भारती निःसरेत्",
     "roman": "pāṇipadmadvayena akṣamālām api sphāṭikīṃ jñānasārātmakaṃ pustakaṃ ca apareṇa aṅkuśaṃ pāśam ābibhratī yena sañcintyase cetasā tasya vaktrāntarāt gadyapadyātmikā bhāratī niḥsaret",
-    "english": "{24:Speech} {23:consisting }{21:of prose }{22:and verse} {25:would flow} {20:from within }{19:the mouth} {18:of one} {15:by whom} {16:you are contemplated} {17:with the mind}, {14:holding} {2:in one pair }{1:of lotus-}{0:hands} {3:a rosary} {5:of crystal} and {4:also} {9:a book} {8:embodying }{7:the essence }{6:of knowledge}, {10:and} {11:in the other pair} {12:a goad} and {13:a noose}.",
+    "english": "{24:Speech }{23:made }{21:of prose }{22:and verse }{25:would flow }{20:from within }{19:the mouth }{18:of one }{15:by whom }{16:you are contemplated }{17:with the mind, }{14:you who bear }{2:in one pair }{1:of lotus-}{0:hands }{3:a rosary }{5:of crystal }{4:and also }{9:a book }{8:embodying }{7:the essence }{6:of knowledge, }{10:and }{11:in the other pair }{12:a goad }{13:and a noose.}",
     "words": [
       {
         "roman": "pāṇi",
@@ -8230,7 +8225,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ābibhratī",
-        "gloss": "holding"
+        "gloss": "bearing: nominative feminine, describes you, the goddess"
       },
       {
         "roman": "yena",
@@ -8620,29 +8615,39 @@ window.SONG_LINES = {
     "sourceLanguage": "sa"
   },
   "l097": {
-    "source": "तस्य वश्या भवन्ति स्त्रियः पुरुषाः",
-    "roman": "tasya vaśyā bhavanti striyaḥ puruṣāḥ",
-    "english": "{3:Women} and {4:men} {2:become} {1:subject} {0:to that person}.",
+    "source": "तस्य वश्या भवन्ति स्त्रियः पूरुषाः",
+    "roman": "tasya vaśyā bhavanti striyaḥ pūruṣāḥ",
+    "english": "{3:Women }{4:and men }{2:become }{1:subject }{0:to that person.}",
     "words": [
       {
         "roman": "tasya",
-        "gloss": "to that person"
+        "gloss": "to that person",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "vaśyā",
-        "gloss": "subject"
+        "gloss": "subject",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "bhavanti",
-        "gloss": "they become"
+        "gloss": "they become",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "striyaḥ",
-        "gloss": "women"
+        "gloss": "women",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
-        "roman": "puruṣāḥ",
-        "gloss": "men"
+        "roman": "pūruṣāḥ",
+        "gloss": "men",
+        "concept_key": "",
+        "preserve_in_english": false
       }
     ],
     "sourceWords": [
@@ -8671,7 +8676,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "पुरुषाः",
+        "text": "पूरुषाः",
         "wordIndices": [
           4
         ]
@@ -10483,10 +10488,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 74.9,
-    "end": 81.0
+    "end": 81
   },
   {
-    "start": 81.0,
+    "start": 81,
     "end": 98.9
   },
   {
@@ -10539,10 +10544,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 198.2,
-    "end": 210.0
+    "end": 210
   },
   {
-    "start": 210.0,
+    "start": 210,
     "end": 217.4
   },
   {
@@ -10551,10 +10556,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 224.2,
-    "end": 230.0
+    "end": 230
   },
   {
-    "start": 230.0,
+    "start": 230,
     "end": 235.4
   },
   {
@@ -10563,10 +10568,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 238.6,
-    "end": 252.0
+    "end": 252
   },
   {
-    "start": 252.0,
+    "start": 252,
     "end": 259.4
   },
   {
@@ -10575,18 +10580,18 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 262.5,
-    "end": 265.0
+    "end": 265
   },
   {
-    "start": 265.0,
+    "start": 265,
     "end": 278.2
   },
   {
     "start": 278.2,
-    "end": 289.0
+    "end": 289
   },
   {
-    "start": 289.0,
+    "start": 289,
     "end": 294.4
   },
   {
@@ -10623,10 +10628,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 365.7,
-    "end": 381.0
+    "end": 381
   },
   {
-    "start": 381.0,
+    "start": 381,
     "end": 384.1
   },
   {
@@ -10663,10 +10668,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 429.6,
-    "end": 440.0
+    "end": 440
   },
   {
-    "start": 440.0,
+    "start": 440,
     "end": 442.4
   },
   {
@@ -10703,10 +10708,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 504.5,
-    "end": 508.0
+    "end": 508
   },
   {
-    "start": 508.0,
+    "start": 508,
     "end": 511.7
   },
   {
@@ -10719,10 +10724,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 518.8,
-    "end": 522.0
+    "end": 522
   },
   {
-    "start": 522.0,
+    "start": 522,
     "end": 524.9
   },
   {
@@ -10747,10 +10752,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 549.2,
-    "end": 552.0
+    "end": 552
   },
   {
-    "start": 552.0,
+    "start": 552,
     "end": 555.7
   },
   {
@@ -10799,10 +10804,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 614.6,
-    "end": 618.0
+    "end": 618
   },
   {
-    "start": 618.0,
+    "start": 618,
     "end": 621.8
   },
   {
@@ -10863,14 +10868,14 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 706.8,
-    "end": 710.0
+    "end": 710
   },
   {
-    "start": 710.0,
-    "end": 713.0
+    "start": 710,
+    "end": 713
   },
   {
-    "start": 713.0,
+    "start": 713,
     "end": 716.2
   },
   {
@@ -10891,10 +10896,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 727.5,
-    "end": 732.0
+    "end": 732
   },
   {
-    "start": 732.0,
+    "start": 732,
     "end": 736.1
   },
   {

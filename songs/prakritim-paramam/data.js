@@ -69,7 +69,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prakṛtiṃ paramām abhayāṃ varadāṃ",
-    "english": "{1:Supreme }{0:creative Nature, }{2:refuge from fear, }{3:giver of boons,}",
+    "english": "{1:Supreme }{0:creative Nature, }{2:in whom there is no fear, }{3:giver of boons,}",
     "words": [
       {
         "roman": "prakṛtiṃ",
@@ -85,7 +85,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "abhayāṃ",
-        "gloss": "shelter from fear",
+        "gloss": "in whom there is no fear; secure and free from danger",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1003,7 +1003,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Śārade",
-        "gloss": "O Śāradā; the Holy Mother; Śāradā Devī",
+        "gloss": "O she of autumn; Sarasvatī, Goddess of learning; here the Holy Mother, Śāradā Devī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1053,7 +1053,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāpebhyo naḥ sadā rakṣa",
-    "english": "{2:always }{3:protect }{1:us }{0:from sin.}",
+    "english": "{2:always }{3:protect }{1:us }{0:from sins.}",
     "words": [
       {
         "roman": "pāpebhyo",
@@ -1657,7 +1657,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śāradāṃ",
-        "gloss": "Holy Mother; Śāradā Devī",
+        "gloss": "she of autumn; Sarasvatī, Goddess of learning; here the Holy Mother, Śāradā Devī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2281,7 +2281,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śāradāṃ",
-        "gloss": "Holy Mother; Śāradā Devī",
+        "gloss": "she of autumn; Sarasvatī, Goddess of learning; here the Holy Mother, Śāradā Devī",
         "concept_key": "",
         "preserve_in_english": false
       },

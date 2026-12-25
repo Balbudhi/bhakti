@@ -4611,7 +4611,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ śrī durgāyai namaḥ",
-    "english": "{0:Oṃ, }{3:homage }{2:to }{1:Śrī }{2:Durgā.}",
+    "english": "{0:Oṃ. }{3:Homage }{2:to }{1:revered }{2:Durgā.}",
     "words": [
       {
         "roman": "oṃ",
@@ -6549,10 +6549,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 257.78,
-    "end": 265.0
+    "end": 265
   },
   {
-    "start": 265.0,
+    "start": 265,
     "end": 268.72
   },
   {
@@ -6625,10 +6625,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 340.92,
-    "end": 343.0
+    "end": 343
   },
   {
-    "start": 343.0,
+    "start": 343,
     "end": 344.54
   },
   {

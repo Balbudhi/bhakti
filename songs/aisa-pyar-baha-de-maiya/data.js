@@ -55,7 +55,7 @@ window.SONG_META = {
 window.SONG_LINES = {
   "invocation_1": {
     "roman": "Yā devī sarvabhūteṣu dayā-rūpeṇa saṃsthitā",
-    "english": "{0,1:To the Goddess who }{5:abides }{2:in all beings }{4:in the form of }{3:compassion,}",
+    "english": "{1:The Goddess }{0:who }{5:abides }{2:in all beings }{4:in the form of }{3:compassion,}",
     "words": [
       {
         "roman": "Yā",
@@ -79,7 +79,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃsthitā",
-        "gloss": "standing, abiding"
+        "gloss": "abiding"
       }
     ],
     "source": "या देवी सर्वभूतेषु दया-रूपेण संस्थिता",
@@ -120,23 +120,23 @@ window.SONG_LINES = {
   },
   "invocation_2": {
     "roman": "Namastasyai namastasyai namastasyai namo namaḥ",
-    "english": "{0:Salutations to Her, }{1:salutations to Her, }{2:salutations to Her, }{3:salutations again and again.}",
+    "english": "{0:homage to her, }{1:homage to her, }{2:homage to her, }{3:homage, homage!}",
     "words": [
       {
         "roman": "Namastasyai",
-        "gloss": "reverence to Her"
+        "gloss": "homage to her"
       },
       {
         "roman": "namastasyai",
-        "gloss": "reverence to Her"
+        "gloss": "homage to her"
       },
       {
         "roman": "namastasyai",
-        "gloss": "reverence to Her"
+        "gloss": "homage to her"
       },
       {
         "roman": "namo namaḥ",
-        "gloss": "salutations again and again"
+        "gloss": "homage, homage"
       }
     ],
     "source": "नमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः",

@@ -114,7 +114,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "girijādhīśā",
-        "gloss": "O consort of mountain-born Pārvatī; Śiva",
+        "gloss": "Lord of Girijā, the mountain-born Pārvatī; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -161,7 +161,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "girijādhīśā",
-        "gloss": "O consort of mountain-born Pārvatī; Śiva",
+        "gloss": "Lord of Girijā, the mountain-born Pārvatī; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -593,7 +593,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kokila kūjati khelati haṃsāvana lalitā",
-    "english": "{0:The cuckoo }{1:coos, }and {4:the graceful }{3:flock of swans }{2:frolics,}",
+    "english": "{0:The cuckoo }{1:coos, }{4:and the graceful }{3:flock of swans }{2:frolics,}",
     "words": [
       {
         "roman": "kokila",
@@ -615,7 +615,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "haṃsāvana",
-        "gloss": "flock of swans [haṃsāvalī/haṃsavana]",
+        "gloss": "flock of swans",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1011,7 +1011,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "krīḍāṃ racayati bhūṣāṃ rañjitanijamīśam",
-    "english": "{1:She performs }{0:divine play }{2:and arranges her ornaments, }{3:delighting} {4:her own} {5:Lord,}",
+    "english": "{1:She performs }{0:divine play }{2:and arranges her ornaments, }{4:her own} {5:Lord} {3:delighted,}",
     "words": [
       {
         "roman": "krīḍāṃ",
@@ -1033,7 +1033,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rañjita",
-        "gloss": "having delighted",
+        "gloss": "delighted, charmed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1082,7 +1082,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī rañjitanijamīśam",
-    "english": "{0:O Lord, }{1:delighting} {2:her own} {3:Lord,}",
+    "english": "{0:O Lord, }{2:her own} {3:Lord} {1:delighted,}",
     "words": [
       {
         "roman": "svāmī",
@@ -1092,7 +1092,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rañjita",
-        "gloss": "having delighted",
+        "gloss": "delighted, charmed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1141,7 +1141,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "indrādikasurasevita",
-    "english": "{3:served by} {2:the gods} {1:headed by} {0:Indra,}",
+    "english": "{3:O you served by} {2:the gods} {1:headed by} {0:Indra,}",
     "words": [
       {
         "roman": "indr",
@@ -1188,7 +1188,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāmayate śīrṣam",
-    "english": "{0:before whom they bow }{1:the head.}",
+    "english": "{0:she bows }{1:her head.}",
     "words": [
       {
         "roman": "nāmayate",
@@ -1241,17 +1241,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vibudhavadhū bahu nṛtyati hṛdaye mudasahitā",
-    "english": "{0:The celestial maidens }{2:dance }{1:abundantly, }{4:filled with joy }{3:in their hearts,}",
+    "english": "{0:A bride of the gods }{2:dances }{1:and dances, }{4:filled with joy }{3:in her heart,}",
     "words": [
       {
         "roman": "vibudhavadhū",
-        "gloss": "celestial maiden; bride of the gods",
+        "gloss": "bride of the gods; celestial maiden",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bahu",
-        "gloss": "greatly; abundantly",
+        "gloss": "much, abundantly",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1300,7 +1300,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī hṛdaye mudasahitā",
-    "english": "{0:O Lord, }{2:filled with joy }{1:in their hearts,}",
+    "english": "{0:O Lord, }{2:filled with joy }{1:in her heart,}",
     "words": [
       {
         "roman": "svāmī",
@@ -1341,11 +1341,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kinnaragānaṃ kurute",
-    "english": "{1:they sing }{0:the songs of the Kinnaras,}",
+    "english": "{1:she sings }{0:the song of the Kinnaras,}",
     "words": [
       {
         "roman": "kinnaragānaṃ",
-        "gloss": "the singing of the Kinnaras [celestial musicians]",
+        "gloss": "the singing of the Kinnaras, celestial musicians",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1382,7 +1382,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saptasvarasahitā",
-    "english": "{2:endowed with} {0:the seven} {1:notes.}",
+    "english": "{2:accompanied by} {0:the seven} {1:notes.}",
     "words": [
       {
         "roman": "sapta",
@@ -1392,13 +1392,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "svara",
-        "gloss": "musical notes [sa, ri, ga, ma, pa, dha, ni]",
+        "gloss": "musical notes: sa, ri, ga, ma, pa, dha, ni",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sahitā",
-        "gloss": "endowed with; feminine nominative",
+        "gloss": "accompanied by: feminine, with the bride",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1818,11 +1818,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kurute tāṃ dhiktām",
-    "english": "{0:dancing to }{1:tāṃ }{2:dhiktām.}",
+    "english": "{0:she sounds }{1:tāṃ }{2:dhiktām.}",
     "words": [
       {
         "roman": "kurute",
-        "gloss": "executes; strikes",
+        "gloss": "makes, sounds out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2524,7 +2524,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "traya",
-        "gloss": "threefold [ādhyātmika, ādhibhautika, ādhidaivika]",
+        "gloss": "threefold: arising from oneself, from other beings and from the gods",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2665,13 +2665,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nīrājayate",
-        "gloss": "performs the waving of lamps [āratī]",
+        "gloss": "performs the waving of lamps, āratī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "brahmā",
-        "gloss": "creator deity of the cosmic triad",
+        "gloss": "Creator; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       }

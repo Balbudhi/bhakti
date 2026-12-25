@@ -147,7 +147,7 @@ window.SONG_LINES = {
     "grammarNote": ""
   },
   "refuge": {
-    "source": "शरण्ये त्रयम्बिके गौरी",
+    "source": "शरण्ये त्र्यम्बके गौरि",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
@@ -157,36 +157,36 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "त्रयम्बिके",
+        "text": "त्र्यम्बके",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "गौरी",
+        "text": "गौरि",
         "wordIndices": [
           2
         ]
       }
     ],
-    "roman": "śaraṇye trayambike gaurī",
-    "english": "{0:O Refuge, }{1:Three-Eyed Mother, }{2:Gaurī,}",
+    "roman": "śaraṇye tryambake gauri",
+    "english": "{0:refuge, }{1:three-eyed }{2:Gaurī,}",
     "words": [
       {
         "roman": "śaraṇye",
-        "gloss": "O Refuge; shelter of those who turn to her; Durgā",
+        "gloss": "O refuge, worthy to be sought for shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "trayambike",
-        "gloss": "O Three-Eyed Mother; Durgā",
+        "roman": "tryambake",
+        "gloss": "O three-eyed one",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "gaurī",
-        "gloss": "Fair One; Pārvatī",
+        "roman": "gauri",
+        "gloss": "O fair one; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -195,34 +195,46 @@ window.SONG_LINES = {
     "grammarNote": ""
   },
   "homage": {
-    "source": "नारायणी नमस्तुते",
+    "source": "नारायणि नमोऽस्तु ते",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
-        "text": "नारायणी",
+        "text": "नारायणि",
         "wordIndices": [
           0
         ]
       },
       {
-        "text": "नमस्तुते",
+        "text": "नमोऽस्तु",
         "wordIndices": [
           1
         ]
+      },
+      {
+        "text": "ते",
+        "wordIndices": [
+          2
+        ]
       }
     ],
-    "roman": "nārāyaṇī namastute",
-    "english": "{0:Nārāyaṇī, }{1:homage to you.}",
+    "roman": "nārāyaṇi namo'stu te",
+    "english": "{0:Nārāyaṇī, }{1:homage }{2:to you.}",
     "words": [
       {
-        "roman": "nārāyaṇī",
-        "gloss": "Divine Power of Nārāyaṇa; Mother of the World; Durgā",
+        "roman": "nārāyaṇi",
+        "gloss": "O power of Nārāyaṇa; Universal Goddess; Nārāyaṇī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "namastute",
-        "gloss": "homage to you",
+        "roman": "namo'stu",
+        "gloss": "may homage be: namaḥ + astu",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "te",
+        "gloss": "to you",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -231,22 +243,34 @@ window.SONG_LINES = {
     "grammarNote": ""
   },
   "bow": {
-    "source": "नमस्तुते",
+    "source": "नमोऽस्तु ते",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
-        "text": "नमस्तुते",
+        "text": "नमोऽस्तु",
         "wordIndices": [
           0
         ]
+      },
+      {
+        "text": "ते",
+        "wordIndices": [
+          1
+        ]
       }
     ],
-    "roman": "namastute",
-    "english": "{0:Homage to you.}",
+    "roman": "namo'stu te",
+    "english": "{0:Homage }{1:to you.}",
     "words": [
       {
-        "roman": "namastute",
-        "gloss": "homage to you",
+        "roman": "namo'stu",
+        "gloss": "may homage be: namaḥ + astu",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "te",
+        "gloss": "to you",
         "concept_key": "",
         "preserve_in_english": false
       }

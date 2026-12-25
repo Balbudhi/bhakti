@@ -3033,7 +3033,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "na mokṣasyākāṅkṣā bhavavibhavavāñchāpi ca na me",
-    "english": "{9:I have }{0:no }{2:longing }{1:for liberation, }{7:and }{8:no }{5:wish }{6:either }{3:for the world }{4:and its wealth;}",
+    "english": "{9:I have }{0:no }{2:longing }{1:for liberation, }{7:and }{8:no }{5:wish }{6:either }{3:for the world’s }{4:splendour;}",
     "words": [
       {
         "roman": "na",
@@ -4975,10 +4975,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 243.28,
-    "end": 252.0
+    "end": 252
   },
   {
-    "start": 252.0,
+    "start": 252,
     "end": 260.68
   },
   {
@@ -5031,10 +5031,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 355.3,
-    "end": 359.0
+    "end": 359
   },
   {
-    "start": 359.0,
+    "start": 359,
     "end": 363.46
   },
   {

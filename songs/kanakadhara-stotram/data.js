@@ -300,11 +300,11 @@ window.SONG_LINES = {
   "l005": {
     "source": "मुग्धा मुहुर्विदधती वदने मुरारेः",
     "roman": "mugdhā muhurvidadhatī vadane murāreḥ",
-    "english": "{0:Lovely }are her glances, {2:returning }{1:again and again }{3:to the face }{4:of Murāri,}",
+    "english": "{0:Artless and lovely, }{2:making, }{1:again and again, }{3:over the face }{4:of Murāri,}",
     "words": [
       {
         "roman": "mugdhā",
-        "gloss": "lovely and innocent"
+        "gloss": "artless and lovely; describes the garland of glances"
       },
       {
         "roman": "muhur",
@@ -312,7 +312,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vidadhatī",
-        "gloss": "making [the movements to and fro described in the next line]"
+        "gloss": "making, performing; its object is the goings and comings of the next line"
       },
       {
         "roman": "vadane",
@@ -360,7 +360,7 @@ window.SONG_LINES = {
   "l006": {
     "source": "प्रेमत्रपाप्रणिहितानि गतागतानि",
     "roman": "prematrapāpraṇihitāni gatāgatāni",
-    "english": "{3,4:journeys }{3:to }{4:and fro }{2:directed }{0:by love }{1:and bashfulness,}",
+    "english": "{3:goings }{4:and comings }{2:sent forth }{0:by love }{1:and bashfulness—}",
     "words": [
       {
         "roman": "prema",
@@ -372,7 +372,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "praṇihitāni",
-        "gloss": "directed by"
+        "gloss": "sent forth, directed (accusative plural)"
       },
       {
         "roman": "gat",
@@ -420,7 +420,7 @@ window.SONG_LINES = {
   "l007": {
     "source": "माला दृशोर्मधुकरीव महोत्पले या",
     "roman": "mālā dṛśormadhukarīva mahotpale yā",
-    "english": "{6:That }{0:garland }{1:of glances }{3:is like }{2:a female bee }{5:upon }{4:a great }{5:lotus.}",
+    "english": "{6:the }{0:garland }{1:of her glances }{3:that is like }{2:a female bee }{5:upon }{4:a great }{5:lotus—}",
     "words": [
       {
         "roman": "mālā",
@@ -428,7 +428,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dṛśor",
-        "gloss": "of glances, of the two eyes (dṛśoḥ)"
+        "gloss": "of her two eyes, their glances (dṛśoḥ, genitive dual)"
       },
       {
         "roman": "madhukarī",
@@ -448,7 +448,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yā",
-        "gloss": "which"
+        "gloss": "which; relative, answered by “that” in the next line"
       }
     ],
     "sourceWords": [
@@ -500,11 +500,11 @@ window.SONG_LINES = {
   "l008": {
     "source": "सा मे श्रियं दिशतु सागरसम्भवायाः",
     "roman": "sā me śriyaṃ diśatu sāgarasambhavāyāḥ",
-    "english": "{3:May }{0:those glances }{5:of the }{4:ocean-}{5:born goddess }{3:grant }{2:prosperity }{1:to me.}",
+    "english": "{3:may }{0:that garland }{5:of the }{4:ocean-}{5:born goddess }{3:grant }{2:prosperity }{1:to me.}",
     "words": [
       {
         "roman": "sā",
-        "gloss": "may that"
+        "gloss": "that; the garland of glances (nominative singular)"
       },
       {
         "roman": "me",
@@ -570,7 +570,7 @@ window.SONG_LINES = {
   "l009": {
     "source": "आमीलिताक्षमधिगम्य मुदा मुकुन्दम्",
     "roman": "āmīlitākṣamadhigamya mudā mukundam",
-    "english": "{2:Resting }{3:joyfully }{4:on Mukunda, }{1:whose eyes }{0:are closed—}",
+    "english": "{2:Having found, }{3:with joy, }{4:Mukunda, }{1:whose eyes }{0:are closed—}",
     "words": [
       {
         "roman": "āmīlit",
@@ -582,7 +582,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "adhigamya",
-        "gloss": "having approached"
+        "gloss": "having found, having reached"
       },
       {
         "roman": "mudā",
@@ -1932,7 +1932,7 @@ window.SONG_LINES = {
   "l030": {
     "source": "दृष्टिः प्रहृष्टकमलोदरदीप्तिरिष्टां पुष्टिं कृषीष्ट मम पुष्करविष्टरायाः",
     "roman": "dṛṣṭiḥ prahṛṣṭakamalodaradīptiriṣṭāṃ puṣṭiṃ kṛṣīṣṭa mama puṣkaraviṣṭarāyāḥ",
-    "english": "{7:May }{0:the glance }{10:of the }{9:lotus-}{10:seated goddess, }{4:bright as }{3:the heart }{1:of an opened }{2:lotus, }{7:grant }{8:me }{6:the prosperity }{5:I long for.}",
+    "english": "{7:May }{0:the glance }{10:of the }{9:lotus-}{10:seated goddess, }{4:bright as }{3:the heart }{1:of an opened }{2:lotus, }{7:bring about }{8:for me }{6:the flourishing }{5:I long for.}",
     "words": [
       {
         "roman": "dṛṣṭiḥ",
@@ -1956,7 +1956,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "iṣṭāṃ",
-        "gloss": "desired, with “flourishing”"
+        "gloss": "longed for; describes the flourishing"
       },
       {
         "roman": "puṣṭiṃ",
@@ -2567,7 +2567,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śrutyai",
-        "gloss": "to Revelation"
+        "gloss": "to Revelation, “what is heard”; the Veda"
       },
       {
         "roman": "namo",
@@ -3873,7 +3873,7 @@ window.SONG_LINES = {
   "l061": {
     "source": "त्वद्वन्दनानि दुरिताहरणोद्यतानि",
     "roman": "tvadvandanāni duritāharaṇodyatāni",
-    "english": "{1:acts of reverence }{0:to you }{4:work }{3:to take away }{2:misfortune.}",
+    "english": "{1:acts of reverence }{0:to you, }{4:intent on }{3:taking away }{2:sin—}",
     "words": [
       {
         "roman": "tvad",
@@ -3885,15 +3885,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "durit",
-        "gloss": "misfortune or wrongdoing (durita)"
+        "gloss": "sin (durita)"
       },
       {
         "roman": "āharaṇ",
-        "gloss": "removing (āharaṇa)"
+        "gloss": "taking away (āharaṇa)"
       },
       {
         "roman": "odyatāni",
-        "gloss": "intent on (udyatāni; a + u = o)"
+        "gloss": "intent on, ready for (udyatāni, nominative plural; a + u = o)"
       }
     ],
     "sourceWords": [
@@ -3933,11 +3933,11 @@ window.SONG_LINES = {
   "l062": {
     "source": "मामेव मातरनिशं कलयन्तु मान्ये",
     "roman": "māmeva mātaraniśaṃ kalayantu mānye",
-    "english": "{1:O mother, }{3:worthy of honour, }{2:may they fill }{0:my life }{1:without ceasing.}",
+    "english": "{1:O mother }{3:worthy of honour, }{2:may they take hold }{0:of me alone, }{1:without ceasing.}",
     "words": [
       {
         "roman": "māmeva",
-        "gloss": "me indeed"
+        "gloss": "me alone (mām, accusative + eva)"
       },
       {
         "roman": "mātaraniśaṃ",
@@ -3949,7 +3949,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mānye",
-        "gloss": "O honored one"
+        "gloss": "O you worthy of honour (vocative)"
       }
     ],
     "sourceWords": [

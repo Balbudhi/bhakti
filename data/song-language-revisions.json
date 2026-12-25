@@ -94,8 +94,8 @@
         [312, "hi"]
       ],
       "reason": "The Marathi dawn hymns are sung here in Hindi, including bhāva se pukārūṃ and aise āo Bābā. Tvameva through Vāsudevāya and the later Sadā through Karacaraṇa prayers are Sanskrit. The Hindi acclamations use kī jaya. The service retains its petitions and offerings to Sāī.",
-      "sourceHash": "2bc1b749eda4e1a9a104da14e5e3837fbc1a6013321e47fbee8881db1ae0927c",
-      "reviewHash": "f60d6280c8bae928ebf86d16be666e857e7cb4f8bcd807100ed93f5c7c70666e"
+      "sourceHash": "ea09c8b60718b75a6df53dca4bdff924acd227c5747ffd2a03d19e6d4616a172",
+      "reviewHash": "8d17ef4ce87df65a7525cd18d4b7b62952d1daa9667e90e289cf94254ca4ec54"
     },
     "madhyahna-aarti": {
       "priorLanguages": [
@@ -124,8 +124,8 @@
         [209, "hi"]
       ],
       "reason": "The Marathi ārati and Sanskrit prayers are punctuated by Hindi kī jaya calls, including the line beginning Śrī Nārāyaṇa Vāsudevāya. They acclaim the same guru and do not change the prayers.",
-      "sourceHash": "98d350e9c940311cc392398874d0f8551c4b796a177141864c0675b08e017c3e",
-      "reviewHash": "b0aa60f237211f62ba8e85461de19dfb886cab3998247fe0dfa86f2ca0798657"
+      "sourceHash": "a5fbd86bdf7ba3e95362383779cb522ab299c78230d7f2c149bf1accbd7e4750",
+      "reviewHash": "2374c687b7274d0c6a2bd61492861d9080e9fcfb2d07beb4a3dc6265099618cc"
     },
     "dhoop-aarti": {
       "priorLanguages": [
@@ -157,8 +157,8 @@
         [195, "hi"]
       ],
       "reason": "Tvameva and Sadā sadrūpam are Sanskrit passages alongside the late Vedic offering and the final forgiveness prayer. Marathi hymns resume at Anantā tulā and Ruso. The Hindi kī jaya calls acclaim Sāī throughout the service.",
-      "sourceHash": "a6239b69aba1c8861142aff8ea2635f9293aa02bc92faa52e94ecaf265d9ffde",
-      "reviewHash": "3a81c87101da3e81eacb1e0c2c36dfa26d8a03ad49aa271768dbd5b5642b9f5c"
+      "sourceHash": "3a905d0549b2784cc328b70a43c9ee6ab195cd0745437a360e7674e9af0910ff",
+      "reviewHash": "ae4f7e4732540cea9e779beefce078135f005e167f32abc3c59b734893bdf34b"
     },
     "shej-aarti": {
       "priorLanguages": [
@@ -262,8 +262,8 @@
         [6, "bra"]
       ],
       "reason": "The Sanskrit meditation on Bhairavī ends in bhairava-strī before the Braj petition maĩ dharū̃ tihāro dhyān. The existing lines already distinguish both parts of this meditation.",
-      "sourceHash": "39967d9fadbcebbcaf26c509e8e6546904db556855ff0538d6f3baaee45a0a92",
-      "reviewHash": "bacd4e9e270ae3701e1880caba84c5674e18aceb02e835f0444852aa8c2cdd66"
+      "sourceHash": "11e37ebfefea55a8eea7e29536decc1589a2275cd6f91623587c90f77f783a50",
+      "reviewHash": "268ce41c94713749288af926e7a4d9ddfda28427abf43efac676a4c6cf016e28"
     },
     "om-namah-shivaya-damaru-paani-shool": {
       "priorLanguages": [

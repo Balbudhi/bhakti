@@ -179,7 +179,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "devakī-paramānandaṁ kṛṣṇaṁ vande jagadgurum",
-    "english": "{2:The }{1:supreme }{2:joy }{0:of Devaki, }{3:to Krishna, }{5:the universal }{6:teacher, }{4:I bow.}",
+    "english": "{2:The }{1:supreme }{2:joy }{0:of Devaki, }{3:to Krishna, }{6:teacher }{5:of the world, }{4:I bow.}",
     "words": [
       {
         "roman": "devakī",
@@ -213,7 +213,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagad",
-        "gloss": "of the world, universal; jagat before g",
+        "gloss": "of the world; jagat before g",
         "concept_key": "",
         "preserve_in_english": false
       },

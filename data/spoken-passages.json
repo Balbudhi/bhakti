@@ -54,7 +54,7 @@
     },
     "devimahatmya-chapter-12": {
       "reason": "The recitation identifies the scripture, its speaker, author or rāga as part of the performed text.",
-      "sha256": "bafc37428d89e3291d8cffccb44f5df61fa012315d32dabb509d979608846cfd"
+      "sha256": "3fd44105785382d1535b95e2a5f5026e7d35228bf1b36385873d161e910d84ab"
     },
     "durga-apaduddharashtakam": {
       "reason": "The recitation identifies the scripture, its speaker, author or rāga as part of the performed text.",
@@ -79,6 +79,10 @@
     "jai-jai-ram-jai-shri-ram-rafi": {
       "reason": "Responsive victory calls and invocations belong to the worship itself.",
       "sha256": "3bb0cc2be2163e968924e83a3fd19223c24b73cf66f2cca43fd7a98295d5cee9"
+    },
+    "jai-jai-sai-mahantam": {
+      "reason": "The Hindi introduction explains Sāī’s avadhūta form and compassion, the subject of the mantra that follows.",
+      "sha256": "4932f718790255ac73f7be330847c2b16535a78b6df6fcef9a8d5da823ebd3b1"
     },
     "jai-shankar-bhole": {
       "reason": "The opening anticipates the verse on drinking poison. After the chant, a closing meditation asks how the ascetic Śiva gives His devotees so much.",
@@ -120,6 +124,10 @@
       "reason": "The singer voices Khusrau’s couplet and rejoinders within the qawwali. The exclamations answer the refrain.",
       "sha256": "3a8e72ab654a7c626a396af0762ebc5eb79e2c5a6a3db907e9189d723b9fd2fd"
     },
+    "mama-hridaya-kunje-nivasa-kuru": {
+      "reason": "The Hindi introduction gives the meaning of the prayer for the Guru to dwell in the heart, which is then sung.",
+      "sha256": "67685e8c6f53273fbc107416f2f14d0a0f9865529dab13a9575c4c70295efade"
+    },
     "maye-ni-mere-bhaag-jaga": {
       "reason": "Responsive victory calls and invocations belong to the worship itself.",
       "sha256": "430d37feb1b188fe6a340a4de2165fb228f490bad5d936d0314a0782a998212b"
@@ -160,6 +168,10 @@
       "reason": "The spoken portrait introduces the image of an ocean of beauty taken up in the sung praise of Nīlkaṇṭha.",
       "sha256": "396ea3a164406053b60ff9d01d0932e9c5405dce1edb183408e60f1311d8dee7"
     },
+    "om-namah-shiva-unknown": {
+      "reason": "The Hindi introduction praises Śiva’s mercy and leads directly into the chant of his name.",
+      "sha256": "2c93e2e60adca9c38cd0abca78b8e48b0dd0a53acd5563723cec4dc5c589ddbf"
+    },
     "pakad-lo-banh-ab-maiya": {
       "reason": "These calls invite the congregation to clap or raise hands in worship, an integral part of this live performance.",
       "sha256": "8178cc9334adc3e493cf051a4d0082aafbd72cc97e5d31129134d5128debdef4"
@@ -167,6 +179,10 @@
     "prabh-ju-to-kah-laj-hamari": {
       "reason": "Responsive victory calls and invocations belong to the worship itself.",
       "sha256": "e50657e84c73ccc4ba1a9f7142a3bfb86d3ac84591e174450ac57001a25b5828"
+    },
+    "pranamya-shirasa-devam": {
+      "reason": "“Nārada said” is the opening rubric of the hymn as recited.",
+      "sha256": "c2f48cf88d177080a7842e5daedb3236c4745f4a7f54def346fa003fd172d209"
     },
     "re-man-aiso-kar-sanyasa": {
       "reason": "The recitation identifies the scripture, its speaker, author or rāga as part of the performed text.",
@@ -204,9 +220,25 @@
       "reason": "The recited verses address or praise the object of worship.",
       "sha256": "3cd101b362f6633f72317f92ccd0a92f4d4b82fb5db94bd5232d7033bd7281d3"
     },
+    "shiva-sahasranama": {
+      "reason": "The spoken title names the hymn and Viṣṇu as its reciter before the thousand names begin.",
+      "sha256": "6eac00e3fbcf6fa51de62ee613f13beb9dfb8b3a5ebbc5d8a82d9f25122c839b"
+    },
+    "shiva-tandava-stotram-shruti-sadolikar": {
+      "reason": "The spoken colophon completes the recitation by naming the hymn and Rāvaṇa as its poet.",
+      "sha256": "129a6c6c5aecbffa6c612134a76047b0ef852d45b682447ef8b1b90ca0502ce5"
+    },
     "shri-guru-prarthana": {
       "reason": "The speaker names the bond of guru and disciple as the inner theme of the prayer over its continuing music.",
       "sha256": "5b6fcb3b4f1c461054c23918fd982abba8f132f766375e46e84e8b9ed57016de"
+    },
+    "shri-sainathaya-namo-namah": {
+      "reason": "The Hindi introduction describes devotees’ devotion to Sāī’s feet, which the following chant offers.",
+      "sha256": "2e43e2928e26c931193c2f40814d5c537df3701774d44851cc0e9697559c70cc"
+    },
+    "shri-sainathaya-sharanam": {
+      "reason": "The Hindi introduction explains taking refuge in the true Guru, the act of the following chant.",
+      "sha256": "f4ac0f8a008c5d7e87a2f0a526e8549b1ca09326651c5c14ed949f22bf164970"
     },
     "siddha-kunjika-stotram": {
       "reason": "The recitation identifies the scripture, its speaker, author or rāga as part of the performed text.",
@@ -223,6 +255,14 @@
     "thara-rang-mahal-me": {
       "reason": "The prompts and the Hindi and English account of a shared ghāṭ connect Kabīr’s verses on human divisions to the singer’s return to the image of one landing.",
       "sha256": "9489c1d9295561e3d0b5da38655667dbd1c93238f0c81698570170c21488baae"
+    },
+    "vishnu-sahasranama-phalashruti": {
+      "reason": "The speaker rubrics mark the dialogue of the recited epic text.",
+      "sha256": "a9db9da15f6135bc7be3b4787d9d9ed413b96c035305ba5146cce91af09db26c"
+    },
+    "vishnu-vandana-sanjeev-abhyankar": {
+      "reason": "The spoken homage to Viṣṇu is part of the worship.",
+      "sha256": "0e57986cb0bed244a1e6ed9c9e1daceb37dbdc39b23ac5212ab2b4f5414483d9"
     }
   }
 }

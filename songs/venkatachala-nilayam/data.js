@@ -102,7 +102,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "vēṅkaṭācala",
-        "gloss": "Mount Veṅkaṭa",
+        "gloss": "the mountain Veṅkaṭa; Tirumala, home of the Lord Veṅkaṭeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -114,7 +114,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaikuṇṭhapura",
-        "gloss": "the city of Vaikuṇṭha",
+        "gloss": "the city Vaikuṇṭha; highest abode of Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -372,13 +372,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "guṇanāmaṁ",
-        "gloss": "one having auspicious qualities and divine names",
+        "gloss": "whose virtues, guṇa, and names, nāma, are",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
     "nameTable": false,
-    "grammarNote": "Coordinate accusative singular compounds: ambujōdbhava-vinutaṁ (instrumental tatpuruṣa) and agaṇita-guṇanāmaṁ (bahuvrīhi: 'whose virtues and divine names are innumerable')."
+    "grammarNote": "Coordinate accusative singular compounds: ambujōdbhava-vinutaṁ (instrumental tatpuruṣa) and agaṇita-guṇanāmaṁ (bahuvrīhi: ‘whose virtues and names are innumerable’)."
   },
   "tumburu-narada": {
     "source": "ತುಂಬುರು ನಾರದ ಗಾನವಿಲೋಲಂ",
@@ -518,7 +518,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktapōṣaka śrī purandara viṭhalaṁ",
-    "english": "{0:Nourisher of devotees}, {1:glorious }{2:Purandara }{3:Viṭhala}!",
+    "english": "{0:Nourisher of devotees}, {1:glorious }{2:Purandara }{3:Viṭhala}.",
     "words": [
       {
         "roman": "bhaktapōṣaka",
@@ -534,7 +534,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "purandara",
-        "gloss": "destroyer of strongholds; Purandara Viṭṭhala",
+        "gloss": "destroyer of strongholds; poet’s signature Purandara Viṭṭhala",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -570,7 +570,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "vēṅkaṭācala",
-        "gloss": "Mount Veṅkaṭa",
+        "gloss": "the mountain Veṅkaṭa; Tirumala, home of the Lord Veṅkaṭeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -606,7 +606,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "vaikuṇṭhapura",
-        "gloss": "the city of Vaikuṇṭha",
+        "gloss": "the city Vaikuṇṭha; highest abode of Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },

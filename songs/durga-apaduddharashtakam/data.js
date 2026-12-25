@@ -453,7 +453,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namaste mahāyogivijñānarūpe",
-    "english": "{0:Homage to you,}{3,4: the realized knowledge}{1: of great}{2: yogins.}",
+    "english": "{0:Homage to you, }{4:whose form is }{3:the realized knowledge }{1:of great }{2:yogins.}",
     "words": [
       {
         "roman": "namaste",
@@ -1341,7 +1341,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nyanekākhilākrodhanā krodhaniṣṭhā",
-    "english": "{0:manifold} and {1:all-encompassing}, {2:wrathful} and {4:abiding }{3:in wrath}.",
+    "english": "{0:manifold, }{1:whole, }{2:free of wrath }{4:and abiding }{3:in wrath.}",
     "words": [
       {
         "roman": "nyanek",
@@ -1351,13 +1351,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ākhilā",
-        "gloss": "all-encompassing; akhilā",
+        "gloss": "whole, entire; akhilā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "krodhanā",
-        "gloss": "wrathful",
+        "gloss": "free of wrath; akrodhanā, its a joined to the ā before it",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1375,7 +1375,7 @@ window.SONG_LINES = {
       }
     ],
     "nameTable": false,
-    "grammarNote": "Across the line break, satyavādinī + anekā + akhilā + krodhanā are feminine nominatives describing the Goddess, followed by krodhaniṣṭhā. Krodhanā means wrathful, and krodhaniṣṭhā means abiding in wrath; the repeated wrath imagery is retained."
+    "grammarNote": "Across the line break, satyavādinī + anekā + akhilā + akrodhanā are feminine nominatives describing the Goddess, followed by krodhaniṣṭhā. She is one (ekā) and manifold (anekā), free of wrath (akrodhanā) and abiding in wrath (krodhaniṣṭhā)."
   },
   "ida-pingala-tvam-sushumna-ca-nadi": {
     "source": "इडा पिङ्गला त्वं सुषुम्ना च नाडी",
@@ -1423,13 +1423,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "iḍā",
-        "gloss": "a named subtle channel; Iḍā in traditional yoga",
+        "gloss": "libation, refreshing draught; the subtle channel to the left of the spine; Iḍā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "piṅgalā",
-        "gloss": "tawny or golden one; subtle channel Piṅgalā",
+        "gloss": "tawny one; the subtle channel to the right of the spine; Piṅgalā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1441,7 +1441,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "suṣumnā",
-        "gloss": "gracious or favorable one; subtle channel Suṣumnā",
+        "gloss": "the subtle channel in the middle, between Iḍā and Piṅgalā; Suṣumnā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1635,7 +1635,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vibhūtiḥ satāṃ kālarātriḥ svarūpe",
-    "english": "{3:In your forms as}{0: the }{0:splendor} {1:of the good} {3:and as} {2:Kālarātri}.",
+    "english": "{3:You whose true form is }{0:the splendor }{1:of the good, }{2:is Kālarātri—}",
     "words": [
       {
         "roman": "vibhūtiḥ",
@@ -1657,7 +1657,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svarūpe",
-        "gloss": "O you in these forms",
+        "gloss": "O you whose true form is: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }

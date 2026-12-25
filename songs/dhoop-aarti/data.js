@@ -2693,30 +2693,36 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "बन्धुश्च",
+        "text": "बन्धु",
         "wordIndices": [
           6
         ]
       },
       {
-        "text": "सखा",
+        "text": "श्च",
         "wordIndices": [
           7
         ]
       },
       {
-        "text": "त्वमेव",
+        "text": "सखा",
         "wordIndices": [
           8
         ]
+      },
+      {
+        "text": "त्वमेव",
+        "wordIndices": [
+          9
+        ]
       }
     ],
-    "roman": "Tvameva mātā ca pitā tvameva tvameva bandhuśca sakhā tvameva",
-    "english": "{0:You alone are }{1:mother }{2:and }{3:father, }{4:you alone; }{5:you alone are }{6:kinsman and }{7:friend, }{8:you alone.}",
+    "roman": "tvameva mātā ca pitā tvameva tvameva bandhuśca sakhā tvameva",
+    "english": "{0:You alone are }{1:mother, }{2:and }{3:father }{4:you alone; }{5:you alone are }{6:kinsman, }{7:and }{8:friend }{9:you alone;}",
     "words": [
       {
-        "roman": "Tvameva",
-        "gloss": "you alone",
+        "roman": "tvameva",
+        "gloss": "you alone; tvam + eva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2751,14 +2757,20 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "bandhuśca",
-        "gloss": "kinsman and",
+        "roman": "bandhuś",
+        "gloss": "kinsman; bandhuḥ",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ca",
+        "gloss": "and",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sakhā",
-        "gloss": "companion / friend",
+        "gloss": "friend, companion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2769,7 +2781,7 @@ window.SONG_LINES = {
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit nominal equational verse. Tvameva = tvam (2sg nom.) + eva (emphatic); bandhuśca = bandhuḥ (nom. sg.) + ca (sandhi ḥ -> ś before c)."
+    "grammarNote": ""
   },
   "line-036": {
     "source": "त्वमेव विद्या द्रविणं त्वमेव त्वमेव सर्वं मम देवदेव",
@@ -2818,36 +2830,36 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "देवदेव",
+        "text": "देव",
         "wordIndices": [
           7
         ]
+      },
+      {
+        "text": "देव",
+        "wordIndices": [
+          8
+        ]
       }
     ],
-    "roman": "Tvameva vidyā draviṇaṁ tvameva tvameva sarvaṁ mama devadeva",
-    "english": "{0:You alone are }{1:knowledge, }{2:wealth }{3:you alone; }{4:you alone are }{6:my }{5:everything, }{7:O God of gods.}",
+    "roman": "tvameva vidyā draviṇaṃ tvameva tvameva sarvaṃ mama devadeva",
+    "english": "{0:you alone are }{1:knowledge, }{2:wealth }{3:you alone; }{4:you alone are }{6:my }{5:all, }{8:O God }{7:of gods.}",
     "words": [
       {
-        "roman": "Tvameva",
+        "roman": "tvameva",
         "gloss": "you alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vidyā",
-        "gloss": "knowledge; learning",
+        "gloss": "knowledge, learning",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "draviṇaṁ",
-        "gloss": "wealth; treasure",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "tvameva",
-        "gloss": "you alone",
+        "roman": "draviṇaṃ",
+        "gloss": "wealth, treasure",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2858,28 +2870,40 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "sarvaṁ",
-        "gloss": "all; everything",
+        "roman": "tvameva",
+        "gloss": "you alone",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sarvaṃ",
+        "gloss": "all, everything",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mama",
-        "gloss": "my / of me",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "devadeva",
-        "gloss": "O God of gods",
+        "roman": "deva",
+        "gloss": "of the gods; first member of the compound",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "deva",
+        "gloss": "O God; vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Draviṇaṁ and sarvaṁ are neuter nominative singulars; mama is 1st person genitive singular; devadeva is a vocative compound."
+    "grammarNote": ""
   },
   "line-037": {
-    "source": "कायेन वाचा मनसेंद्रियैर्वा बुद्ध्यात्मना वा प्रकृतिस्वभावात्",
+    "source": "कायेन वाचा मनसेन्द्रियैर्वा बुद्ध्यात्मना वा प्रकृतिस्वभावात्",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
@@ -2895,13 +2919,13 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "मनसें",
+        "text": "मनसे",
         "wordIndices": [
           2
         ]
       },
       {
-        "text": "द्रियै",
+        "text": "न्द्रियै",
         "wordIndices": [
           3
         ]
@@ -2943,30 +2967,30 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "Kāyena vācā manasendriyairvā buddhyātmanā vā prakṛtisvabhāvāt",
-    "english": "{0:By the body, }{1:by speech, }{2:by the mind, }{4:or }{3:by the senses, }{5:by intellect, }{6:by the self, }{7:or }{9:from the innate drive }{8:of nature,}",
+    "roman": "kāyena vācā manasendriyairvā buddhyātmanā vā prakṛtisvabhāvāt",
+    "english": "{0:With body, }{1:with speech, }{2:with mind }{4:or }{3:senses, }{5:with intellect, }{6:with self, }{7:or }{9:from the inborn bent }{8:of nature,}",
     "words": [
       {
-        "roman": "Kāyena",
-        "gloss": "by the body",
+        "roman": "kāyena",
+        "gloss": "with the body: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vācā",
-        "gloss": "by speech",
+        "gloss": "with speech: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "manas",
-        "gloss": "by the mind; manasā, vowel joined to indriya",
+        "gloss": "with the mind; manasā, instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "endriyair",
-        "gloss": "by the senses; indriyaiḥ, instrumental plural",
+        "gloss": "with the senses; indriyaiḥ, instrumental plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2978,13 +3002,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "buddhy",
-        "gloss": "by intellect; buddhyā, vowel joined to ātman",
+        "gloss": "with the intellect; buddhyā, instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātmanā",
-        "gloss": "by the self; instrumental",
+        "gloss": "with the self: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2996,18 +3020,18 @@ window.SONG_LINES = {
       },
       {
         "roman": "prakṛti",
-        "gloss": "material nature",
+        "gloss": "nature, one’s own make",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svabhāvāt",
-        "gloss": "from innate drive or disposition; ablative",
+        "gloss": "from the inborn disposition: ablative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Instrumental singulars (kāyena, vācā, buddhyā, ātmanā) and plural (indriyaiḥ); manasendriyairvā has sandhi manasā + indriyaiḥ + vā; buddhyātmanā has sandhi buddhyā + ātmanā; prakṛtisvabhāvāt is ablative singular of cause."
+    "grammarNote": ""
   },
   "line-038": {
     "source": "करोमि यद्यत् सकलं परस्मै नारायणायेति समर्पयामि",
@@ -3038,59 +3062,71 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "नारायणायेति",
+        "text": "नारायणाये",
         "wordIndices": [
           4
         ]
       },
       {
-        "text": "समर्पयामि",
+        "text": "ति",
         "wordIndices": [
           5
         ]
+      },
+      {
+        "text": "समर्पयामि",
+        "wordIndices": [
+          6
+        ]
       }
     ],
-    "roman": "Karomi yadyat sakalaṁ parasmai Nārāyaṇāyeti samarpayāmi",
-    "english": "{1:Whatever }{0:I perform, }{2:all of it }{5:I surrender }{3:to the Supreme }{4:Nārāyaṇa.}",
+    "roman": "karomi yadyat sakalaṃ parasmai nārāyaṇāyeti samarpayāmi",
+    "english": "{1:whatever }{0:I do, }{2:all of it, }{3:“To the Supreme }{4:Nārāyaṇa,” }{5:so saying, }{6:I offer.}",
     "words": [
       {
-        "roman": "Karomi",
-        "gloss": "I do / I perform",
+        "roman": "karomi",
+        "gloss": "I do",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yadyat",
-        "gloss": "whatever; whatsoever",
+        "gloss": "whatever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "sakalaṁ",
-        "gloss": "the entirety; all of it",
+        "roman": "sakalaṃ",
+        "gloss": "all of it, entire",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parasmai",
-        "gloss": "to the Supreme",
+        "gloss": "to the Supreme: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Nārāyaṇāyeti",
-        "gloss": "unto the refuge of living beings, thus saying; Nārāyaṇa, Viṣṇu",
+        "roman": "nārāyaṇāy",
+        "gloss": "to the refuge of all beings; Viṣṇu: dative",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "eti",
+        "gloss": "thus saying; iti, closing the words of offering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samarpayāmi",
-        "gloss": "I dedicate / I surrender",
+        "gloss": "I offer, I make over",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Karomi and samarpayāmi are 1st person singular present active verbs; yadyat is a reduplicated relative neuter pronoun; parasmai Nārāyaṇāya are dative singulars; Nārāyaṇāyeti has sandhi Nārāyaṇāya + iti."
+    "grammarNote": ""
   },
   "line-039": {
     "source": "अच्युतं केशवं रामनारायणं कृष्णदामोदरं वासुदेवं हरिम्",
@@ -3145,62 +3181,62 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "Acyutaṁ Keśavaṁ Rāmanārāyaṇaṁ Kṛṣṇadāmodaraṁ Vāsudevaṁ Harim",
-    "english": "{0:Acyuta, }{1:Keśava, }{2:Rāma}-{3:Nārāyaṇa, }{4:Kṛṣṇa}-{5:Dāmodara, }{6:Vāsudeva, }{7:Hari,}",
+    "roman": "acyutaṃ keśavaṃ rāmanārāyaṇaṃ kṛṣṇadāmodaraṃ vāsudevaṃ harim",
+    "english": "{0:Acyuta, }{1:Keśava, }{2:Rāma-}{3:Nārāyaṇa, }{4:Kṛṣṇa-}{5:Dāmodara, }{6:Vāsudeva, }{7:Hari,}",
     "words": [
       {
-        "roman": "Acyutaṁ",
-        "gloss": "infallible one; Viṣṇu/Kṛṣṇa",
+        "roman": "acyutaṃ",
+        "gloss": "unfailing one; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Keśavaṁ",
-        "gloss": "fine-haired one; Viṣṇu/Kṛṣṇa",
+        "roman": "keśavaṃ",
+        "gloss": "beautiful-haired one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Rāma",
-        "gloss": "delightful; Rāma, Viṣṇu’s avatāra",
+        "roman": "rāma",
+        "gloss": "delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "nārāyaṇaṁ",
-        "gloss": "refuge of living beings, resting upon primordial waters; Viṣṇu; accusative",
+        "roman": "nārāyaṇaṃ",
+        "gloss": "refuge of all beings; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Kṛṣṇa",
-        "gloss": "dark-hued; Kṛṣṇa",
+        "roman": "kṛṣṇa",
+        "gloss": "dark-hued one; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "dāmodaraṁ",
-        "gloss": "having a rope around the belly; child bound by Yaśodā; Kṛṣṇa",
+        "roman": "dāmodaraṃ",
+        "gloss": "one bound by a cord around the belly; Yaśodā’s child; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Vāsudevaṁ",
+        "roman": "vāsudevaṃ",
         "gloss": "son of Vasudeva; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Harim",
-        "gloss": "remover of evil and suffering; Viṣṇu/Kṛṣṇa",
+        "roman": "harim",
+        "gloss": "remover of suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Series of masculine singular accusative nouns (Acyutaṁ, Keśavaṁ, Rāmanārāyaṇaṁ, Kṛṣṇadāmodaraṁ, Vāsudevaṁ, Harim) functioning as objects of the transitive verb bhaje in the subsequent line."
+    "grammarNote": ""
   },
   "line-040": {
-    "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचंद्रं भजे",
+    "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचन्द्रं भजे",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
@@ -3240,7 +3276,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "रामचंद्रं",
+        "text": "रामचन्द्रं",
         "wordIndices": [
           6
         ]
@@ -3252,59 +3288,59 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "Śrīdharaṁ Mādhavaṁ Gopikāvallabhaṁ Jānakīnāyakaṁ Rāmacandraṁ bhaje",
-    "english": "{7:I worship }{0:Śrīdhara, }{1:Mādhava, }{3:the beloved }{2:of the cowherd maidens, }{5:the lord }{4:of Jānakī, }{6:Rāmacandra.}",
+    "roman": "śrīdharaṃ mādhavaṃ gopikāvallabhaṃ jānakīnāyakaṃ rāmacandraṃ bhaje",
+    "english": "{0:Śrīdhara, }{1:Mādhava, }{3:beloved }{2:of the cowherd maidens, }{5:lord }{4:of Jānakī, }{6:Rāmacandra, }{7:I worship.}",
     "words": [
       {
-        "roman": "Śrīdharaṁ",
-        "gloss": "bearer of Śrī (Lakṣmī); Viṣṇu",
+        "roman": "śrīdharaṃ",
+        "gloss": "bearer of Śrī; Lakṣmī’s consort; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Mādhavaṁ",
-        "gloss": "consort of Lakṣmī; Viṣṇu/Kṛṣṇa",
+        "roman": "mādhavaṃ",
+        "gloss": "consort of Lakṣmī; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Gopikā",
-        "gloss": "cowherd maiden",
+        "roman": "gopikā",
+        "gloss": "cowherd maidens",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "vallabhaṁ",
-        "gloss": "beloved; accusative",
+        "roman": "vallabhaṃ",
+        "gloss": "beloved; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Jānakī",
+        "roman": "jānakī",
         "gloss": "daughter of Janaka; Sītā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "nāyakaṁ",
-        "gloss": "lord; accusative",
+        "roman": "nāyakaṃ",
+        "gloss": "lord, husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Rāmacandraṁ",
-        "gloss": "moon-like, delightful one; Rāmacandra",
+        "roman": "rāmacandraṃ",
+        "gloss": "moonlike Rāma; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaje",
-        "gloss": "I worship / I adore",
+        "gloss": "I worship, I adore",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Accusative masculine singular endings in -aṁ across all epithet titles governed by the first-person singular present middle verb bhaje."
+    "grammarNote": ""
   },
   "line-041": {
     "source": "हरे राम हरे राम राम राम हरे हरे",
@@ -3359,59 +3395,59 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "Hare Rāma Hare Rāma Rāma Rāma Hare Hare",
-    "english": "{0:Hare }{1:Rāma, }{2:Hare }{3:Rāma, }{4:Rāma }{5:Rāma, }{6:Hare }{7:Hare.}",
+    "roman": "hare rāma hare rāma rāma rāma hare hare",
+    "english": "{0:Hare }{1:Rāma, }{2:Hare }{3:Rāma, }{4:Rāma }{5:Rāma, }{6:Hare }{7:Hare;}",
     "words": [
       {
-        "roman": "Hare",
-        "gloss": "O remover of evil and suffering; Viṣṇu/Kṛṣṇa",
+        "roman": "hare",
+        "gloss": "O remover of suffering; Hari, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "roman": "rāma",
+        "gloss": "O delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Hare",
-        "gloss": "O remover of evil and suffering; Viṣṇu/Kṛṣṇa",
+        "roman": "hare",
+        "gloss": "O remover of suffering; Hari, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "roman": "rāma",
+        "gloss": "O delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "roman": "rāma",
+        "gloss": "O delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Rāma",
-        "gloss": "delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra",
+        "roman": "rāma",
+        "gloss": "O delightful one; Sītā’s husband; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Hare",
-        "gloss": "O remover of evil and suffering; Viṣṇu/Kṛṣṇa",
+        "roman": "hare",
+        "gloss": "O remover of suffering; Hari, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Hare",
-        "gloss": "O remover of evil and suffering; Viṣṇu/Kṛṣṇa",
+        "roman": "hare",
+        "gloss": "O remover of suffering; Hari, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Vocative singular forms throughout (Hare from Harā/Hari, Rāma vocative of stem Rāma)."
+    "grammarNote": ""
   },
   "line-042": {
     "source": "हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे",
@@ -3466,59 +3502,59 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "Hare Kṛṣṇa Hare Kṛṣṇa Kṛṣṇa Kṛṣṇa Hare Hare",
+    "roman": "hare kṛṣṇa hare kṛṣṇa kṛṣṇa kṛṣṇa hare hare",
     "english": "{0:Hare }{1:Kṛṣṇa, }{2:Hare }{3:Kṛṣṇa, }{4:Kṛṣṇa }{5:Kṛṣṇa, }{6:Hare }{7:Hare.}",
     "words": [
       {
-        "roman": "Hare",
-        "gloss": "O remover of evil and suffering; Viṣṇu/Kṛṣṇa",
+        "roman": "hare",
+        "gloss": "O remover of suffering; Hari, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Kṛṣṇa",
-        "gloss": "O dark-hued one; Cowherd Lord; Kṛṣṇa",
+        "roman": "kṛṣṇa",
+        "gloss": "O dark-hued one; the cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Hare",
-        "gloss": "O remover of evil and suffering; Viṣṇu/Kṛṣṇa",
+        "roman": "hare",
+        "gloss": "O remover of suffering; Hari, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Kṛṣṇa",
-        "gloss": "O dark-hued one; Cowherd Lord; Kṛṣṇa",
+        "roman": "kṛṣṇa",
+        "gloss": "O dark-hued one; the cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Kṛṣṇa",
-        "gloss": "O dark-hued one; Cowherd Lord; Kṛṣṇa",
+        "roman": "kṛṣṇa",
+        "gloss": "O dark-hued one; the cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Kṛṣṇa",
-        "gloss": "O dark-hued one; Cowherd Lord; Kṛṣṇa",
+        "roman": "kṛṣṇa",
+        "gloss": "O dark-hued one; the cowherd Lord; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Hare",
-        "gloss": "O remover of evil and suffering; Viṣṇu/Kṛṣṇa",
+        "roman": "hare",
+        "gloss": "O remover of suffering; Hari, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Hare",
-        "gloss": "O remover of evil and suffering; Viṣṇu/Kṛṣṇa",
+        "roman": "hare",
+        "gloss": "O remover of suffering; Hari, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Vocative singular forms throughout (Hare from Harā/Hari, Kṛṣṇa vocative of stem Kṛṣṇa)."
+    "grammarNote": ""
   },
   "line-043": {
     "source": "श्री गुरुदेव दत्त",
@@ -3543,29 +3579,29 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "Śrī Gurudeva Datta",
-    "english": "{0:Holy }{1:Divine Guru }{2:Datta!}",
+    "roman": "śrī gurudeva datta",
+    "english": "{0:Śrī }{1:Gurudeva }{2:Datta!}",
     "words": [
       {
-        "roman": "Śrī",
-        "gloss": "holy / revered",
+        "roman": "śrī",
+        "gloss": "holy, revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Gurudeva",
-        "gloss": "divine guru / master",
+        "roman": "gurudeva",
+        "gloss": "the teacher who is God",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "Datta",
-        "gloss": "given one; Divine Teacher; Dattātreya",
+        "roman": "datta",
+        "gloss": "given one; Atri and Anasūyā’s son; Dattātreya",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Compound nominal vocative/nominative phrase functioning as an exclamatory salutation."
+    "grammarNote": ""
   },
   "line-044": {
     "source": "अनंता तुला ते कसें रे स्तवावें",
@@ -6676,7 +6712,7 @@ window.SONG_LINES = {
     "grammarNote": "Marathi. 'hī kāyā' is feminine nom./acc.; 'lāviśī' is 2nd sing. future/habitual/optative; 'gāyā' is dative infinitive of purpose ('gāvāyā'); 'yeī bā' repeats the refrain imperative."
   },
   "line-087": {
-    "source": "सदा सद्रूपं चिदानन्दकन्दं",
+    "source": "सदा सत्स्वरूपं चिदानन्दकन्दं",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
@@ -6692,7 +6728,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "द्रूपं",
+        "text": "त्स्वरूपं",
         "wordIndices": [
           2
         ]
@@ -6716,30 +6752,30 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "sadā sadrūpaṁ cidānandakandam",
-    "english": "{0:Forever }{2:the embodiment }{1:of true existence, }{5:the root }{3:of consciousness }{4:and bliss,}",
+    "roman": "sadā satsvarūpaṃ cidānandakandaṃ",
+    "english": "{2:In his own nature }{0:ever }{1:Being, }{5:the root }{3:of consciousness }{4:and bliss,}",
     "words": [
       {
         "roman": "sadā",
-        "gloss": "always; ever",
+        "gloss": "ever, always",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "sad",
-        "gloss": "true existence; sat before r",
+        "roman": "sat",
+        "gloss": "Being, what truly is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "rūpaṁ",
-        "gloss": "whose form is, embodiment; accusative",
+        "roman": "svarūpaṃ",
+        "gloss": "whose own nature is: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cid",
-        "gloss": "consciousness; cit before a vowel",
+        "gloss": "consciousness; cit",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6750,13 +6786,13 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "kandam",
-        "gloss": "root; accusative",
+        "roman": "kandaṃ",
+        "gloss": "root, bulb from which it grows: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'sadā' is an adverb; 'sadrūpaṁ' and 'cidānandakandam' are bahuvrīhi/tatpuruṣa compounds in accusative singular masculine/neuter agreeing with 'sāīnātham' (line 90)."
+    "grammarNote": ""
   },
   "line-088": {
     "source": "जगत्सम्भवस्थानसंहारहेतुम्",
@@ -6793,41 +6829,41 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "jagatsambhavasthānasaṁhārahetum",
-    "english": "{4:the cause }{0:of the universe's }{1:creation, }{2:sustenance, }{3:and dissolution,}",
+    "roman": "jagatsambhavasthānasaṃhārahetum",
+    "english": "{4:the cause }{0:of the universe’s }{1:birth, }{2:abiding }{3:and dissolution,}",
     "words": [
       {
         "roman": "jagat",
-        "gloss": "universe; world",
+        "gloss": "the universe",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sambhava",
-        "gloss": "creation; origination",
+        "gloss": "birth, coming into being",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sthāna",
-        "gloss": "sustenance; maintenance",
+        "gloss": "abiding, continuance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "saṁhāra",
-        "gloss": "dissolution",
+        "roman": "saṃhāra",
+        "gloss": "dissolution, drawing back in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hetum",
-        "gloss": "cause; accusative",
+        "gloss": "cause: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. Single massive tatpuruṣa compound in accusative singular masculine: 'jagat' + 'sambhava' + 'sthāna' + 'saṁhāra' + 'hetum'."
+    "grammarNote": ""
   },
   "line-089": {
     "source": "स्वभक्तेच्छया मानुषं दर्शयन्तं",
@@ -6864,8 +6900,8 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "svabhaktecchayā mānuṣaṁ darśayantam",
-    "english": "{4:displaying }{3:a human form }{2:by the longing }{1:of }{0:his own }{1:devotees,}",
+    "roman": "svabhaktecchayā mānuṣaṃ darśayantaṃ",
+    "english": "{4:showing }{3:a human form }{2:by the wish }{0:of his own }{1:devotees,}",
     "words": [
       {
         "roman": "sva",
@@ -6875,77 +6911,101 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhakt",
-        "gloss": "devotee; bhakta, vowel joined to icchā",
+        "gloss": "devotees; bhakta",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ecchayā",
-        "gloss": "by the longing; icchayā, instrumental",
+        "gloss": "by the wish; icchayā, instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "mānuṣaṁ",
-        "gloss": "human form",
+        "roman": "mānuṣaṃ",
+        "gloss": "human form: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "darśayantam",
-        "gloss": "revealing; displaying",
+        "roman": "darśayantaṃ",
+        "gloss": "showing, making visible: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'svabhaktecchayā' is instrumental singular feminine ('sva-bhakta-icchayā'); 'mānuṣaṁ' is accusative singular neuter/masculine; 'darśayantam' is present active participle in accusative singular masculine."
+    "grammarNote": ""
   },
   "line-090": {
     "source": "नमामीश्वरं सद्गुरुं साईनाथम्",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
-        "text": "नमामीश्वरं",
+        "text": "नमामी",
         "wordIndices": [
           0
         ]
       },
       {
-        "text": "सद्गुरुं",
+        "text": "श्वरं",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "साईनाथम्",
+        "text": "स",
         "wordIndices": [
           2
         ]
+      },
+      {
+        "text": "द्गुरुं",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "साईनाथम्",
+        "wordIndices": [
+          4
+        ]
       }
     ],
-    "roman": "namāmīśvaraṁ sadguruṁ sāīnātham",
-    "english": "{0:I bow to the Supreme Lord, }{1:the Sadguru, }{2:Sāīnātha.}",
+    "roman": "namāmīśvaraṃ sadguruṃ sāīnātham",
+    "english": "{0:I bow }{1:to the Lord, }{2:the true }{3:Guru, }{4:Sāīnātha.}",
     "words": [
       {
-        "roman": "namāmīśvaraṁ",
-        "gloss": "I bow to the Supreme Lord",
+        "roman": "namāmī",
+        "gloss": "I bow to; namāmi",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "sadguruṁ",
-        "gloss": "to the true spiritual teacher",
+        "roman": "śvaraṃ",
+        "gloss": "the Lord; īśvaram, accusative",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sad",
+        "gloss": "true; sat",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "guruṃ",
+        "gloss": "teacher: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīnātham",
-        "gloss": "to the holy master; Śirḍī Sāī Bābā",
+        "gloss": "holy master and protector; Śirḍī Sāī Bābā: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'namāmīśvaraṁ' contains sandhi: 'namāmi' (1st sing. present active) + 'īśvaram' (acc. sing. masc.); 'sadguruṁ' and 'sāīnātham' are accusative singular masculine."
+    "grammarNote": ""
   },
   "line-091": {
     "source": "भवध्वान्तविध्वंसमार्तण्डमीड्यं",
@@ -6982,12 +7042,12 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "bhavadhvāntavidhvaṁsamārtaṇḍamīḍyam",
-    "english": "{3:The sun }{2:destroying }{1:the darkness }{0:of worldly existence, }{4:the praiseworthy one,}",
+    "roman": "bhavadhvāntavidhvaṃsamārtaṇḍamīḍyaṃ",
+    "english": "{4:Worthy of praise, }{3:the sun }{2:destroying }{1:the darkness }{0:of worldly existence,}",
     "words": [
       {
         "roman": "bhava",
-        "gloss": "worldly existence",
+        "gloss": "worldly existence, becoming",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6998,28 +7058,28 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "vidhvaṁsa",
-        "gloss": "destroying; destruction",
+        "roman": "vidhvaṃsa",
+        "gloss": "destroying",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mārtaṇḍam",
-        "gloss": "sun; accusative",
+        "gloss": "the sun: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "īḍyam",
-        "gloss": "praiseworthy; accusative",
+        "roman": "īḍyaṃ",
+        "gloss": "worthy of praise: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. Sandhi compound: 'bhava-dhvānta-vidhvaṁsa-mārtaṇḍam' (acc. sing. masc.) + 'īḍyam' (gerundive / adjective in acc. sing. masc., 'worthy of praise')."
+    "grammarNote": ""
   },
   "line-092": {
-    "source": "मनोवागतीतं मुनिर्ध्यानगम्यम्",
+    "source": "मनोवागतीतं मुनिध्यानगम्यम्",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
@@ -7029,13 +7089,13 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "वा",
+        "text": "वाग",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "गतीतं",
+        "text": "तीतं",
         "wordIndices": [
           2
         ]
@@ -7047,7 +7107,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "र्ध्यान",
+        "text": "ध्यान",
         "wordIndices": [
           4
         ]
@@ -7059,30 +7119,30 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "manovāgatītaṁ munirdhyānagamyam",
-    "english": "{2:transcending }{0:mind }{1:and speech, }{5:attainable }{4:through the meditation }{3:of sages,}",
+    "roman": "manovāgatītaṃ munidhyānagamyam",
+    "english": "{2:beyond }{0:mind }{1:and speech, }{5:to be reached }{4:in the meditation }{3:of sages,}",
     "words": [
       {
         "roman": "mano",
-        "gloss": "mind; manas before v",
+        "gloss": "mind; manas",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāg",
-        "gloss": "speech; vāc before a vowel",
+        "gloss": "speech; vāc",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "atītaṁ",
-        "gloss": "transcending; gone beyond, accusative",
+        "roman": "atītaṃ",
+        "gloss": "gone beyond: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "munir",
-        "gloss": "sage; muni, written with r before dh",
+        "roman": "muni",
+        "gloss": "sage",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7094,59 +7154,83 @@ window.SONG_LINES = {
       },
       {
         "roman": "gamyam",
-        "gloss": "attainable; accusative",
+        "gloss": "to be reached, attainable: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'manovāgatītaṁ' is an accusative singular masculine compound ('manas' + 'vāk' + 'atītam'); 'munirdhyānagamyam' is 'muni-dhyāna-gamyam' (acc. sing. masc.) with poetic sandhi/spelling."
+    "grammarNote": ""
   },
   "line-093": {
-    "source": "जगद्व्यापकं निर्मलं निर्गुणत्वां",
+    "source": "जगद्व्यापकं निर्मलं निर्गुणं त्वां",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
-        "text": "जगद्व्यापकं",
+        "text": "जग",
         "wordIndices": [
           0
         ]
       },
       {
-        "text": "निर्मलं",
+        "text": "द्व्यापकं",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "निर्गुणत्वां",
+        "text": "निर्मलं",
         "wordIndices": [
           2
         ]
+      },
+      {
+        "text": "निर्गुणं",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "त्वां",
+        "wordIndices": [
+          4
+        ]
       }
     ],
-    "roman": "jagadvyāpakaṁ nirmalaṁ nirguṇatvām",
-    "english": "{0:all-pervading in the universe, }{1:stainless, }{2:you who are free from qualities,}",
+    "roman": "jagadvyāpakaṃ nirmalaṃ nirguṇaṃ tvāṃ",
+    "english": "{4:to you, }{1:pervading }{0:the universe, }{2:stainless, }{3:beyond all qualities,}",
     "words": [
       {
-        "roman": "jagadvyāpakaṁ",
-        "gloss": "all-pervading throughout the universe",
+        "roman": "jagad",
+        "gloss": "the universe; jagat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "nirmalaṁ",
-        "gloss": "stainless; spotless; pure",
+        "roman": "vyāpakaṃ",
+        "gloss": "pervading: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "nirguṇatvām",
-        "gloss": "you who are free from natural constituent qualities",
+        "roman": "nirmalaṃ",
+        "gloss": "stainless: accusative",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "nirguṇaṃ",
+        "gloss": "without the qualities of nature: accusative",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "tvāṃ",
+        "gloss": "you: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'jagadvyāpakaṁ' and 'nirmalaṁ' are accusative singular masculine; 'nirguṇatvām' represents sandhi 'nirguṇaṁ tvām' (acc. sing. adjective + 2nd pers. acc. pronoun 'tvām')."
+    "grammarNote": ""
   },
   "line-094": {
     "source": "भवाम्भोधिमग्नार्दितानां जनानां",
@@ -7183,12 +7267,12 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "bhavāmbhodhimagnārditānāṁ janānām",
-    "english": "{4:Of mortal beings }{2:submerged }{3:and tormented }{1:in the ocean }{0:of worldly existence,}",
+    "roman": "bhavāmbhodhimagnārditānāṃ janānāṃ",
+    "english": "{4:for people }{2:sunk }{3:and tormented }{1:in the ocean }{0:of worldly existence,}",
     "words": [
       {
         "roman": "bhav",
-        "gloss": "worldly existence; bhava, vowel joined to ambhodhi",
+        "gloss": "worldly existence; bhava",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7200,24 +7284,24 @@ window.SONG_LINES = {
       },
       {
         "roman": "magn",
-        "gloss": "submerged; magna, vowel joined to ardita",
+        "gloss": "sunk; magna",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "ārditānāṁ",
+        "roman": "ārditānāṃ",
         "gloss": "of those tormented; arditānām, genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "janānām",
-        "gloss": "of people; of mortal beings",
+        "roman": "janānāṃ",
+        "gloss": "of people: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'bhavāmbhodhimagnārditānāṁ' is genitive plural masculine compound ('bhava' + 'ambhodhi' + 'magna' + 'arditānām'); 'janānām' is genitive plural masculine."
+    "grammarNote": ""
   },
   "line-095": {
     "source": "स्वपादाश्रितानां स्वभक्तिप्रियाणाम्",
@@ -7260,8 +7344,8 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "svapādāśritānāṁ svabhaktipriyāṇām",
-    "english": "{2:who have taken refuge }{1:at }{0:his }{1:feet, }{5:and hold }{4:devotion }{3:to him }{5:dear,}",
+    "roman": "svapādāśritānāṃ svabhaktipriyāṇām",
+    "english": "{2:who have taken refuge }{1:at }{0:his own }{1:feet, }{4:to whom devotion }{3:to him }{5:is dear,}",
     "words": [
       {
         "roman": "sva",
@@ -7271,19 +7355,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pād",
-        "gloss": "foot; pāda, vowel joined to āśrita",
+        "gloss": "feet; pāda",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "āśritānāṁ",
-        "gloss": "of those who have taken refuge; genitive plural",
+        "roman": "āśritānāṃ",
+        "gloss": "of those who have taken refuge: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sva",
-        "gloss": "his own; here toward himself",
+        "gloss": "to himself, his own",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7295,12 +7379,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "priyāṇām",
-        "gloss": "of those to whom it is dear; genitive plural",
+        "gloss": "of those to whom it is dear: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Svapādāśritānāṁ and svabhaktipriyāṇām are genitive plural masculine compounds modifying janānām. The latter describes people for whom devotion to him is dear."
+    "grammarNote": ""
   },
   "line-096": {
     "source": "समुद्धारणार्थं कलौ सम्भवन्तं",
@@ -7331,38 +7415,38 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "samuddhāraṇārthaṁ kalau sambhavantam",
-    "english": "{3:manifesting }{2:in the Kali age }{1:for their }{0:complete uplifting,}",
+    "roman": "samuddhāraṇārthaṃ kalau sambhavantaṃ",
+    "english": "{3:taking birth }{2:in the Kali age }{1:to }{0:lift them wholly out,}",
     "words": [
       {
         "roman": "samuddhāraṇ",
-        "gloss": "complete uplifting, liberation; samuddhāraṇa",
+        "gloss": "lifting wholly out, deliverance; samuddhāraṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "ārthaṁ",
+        "roman": "ārthaṃ",
         "gloss": "for the sake of; artham",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kalau",
-        "gloss": "in the age of Kali",
+        "gloss": "in the Kali age: locative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "sambhavantam",
-        "gloss": "manifesting; taking birth",
+        "roman": "sambhavantaṃ",
+        "gloss": "taking birth, appearing: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'samuddhāraṇārthaṁ' is an adverbial accusative compound of purpose ('samuddhāraṇa' + 'artham'); 'kalau' is locative singular masculine of 'kali'; 'sambhavantam' is present active participle in accusative singular masculine."
+    "grammarNote": ""
   },
   "line-098": {
-    "source": "सदा निम्बवृक्षस्य मूलाधिवासात् सुधास्राविणं तिक्तमप्यप्रियन्तम् । तरुं कल्पवृक्षाधिकं साधयन्तं",
+    "source": "सदा निम्बवृक्षस्य मूलाधिवासात् सुधास्राविणं तिक्तमप्यप्रियं तम् । तरुं कल्पवृक्षाधिकं साधयन्तं",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
@@ -7416,47 +7500,58 @@ window.SONG_LINES = {
       {
         "text": "मप्य",
         "wordIndices": [
-          8,
-          9
+          8
         ]
       },
       {
-        "text": "प्रियन्तम्",
+        "text": "प्रियं",
         "wordIndices": [
           9
         ]
       },
       {
-        "text": "तरुं",
+        "text": "तम्",
         "wordIndices": [
           10
         ]
       },
       {
-        "text": "कल्पवृक्षा",
+        "text": "तरुं",
         "wordIndices": [
           11
         ]
       },
       {
-        "text": "धिकं",
+        "text": "कल्प",
         "wordIndices": [
           12
         ]
       },
       {
-        "text": "साधयन्तं",
+        "text": "वृक्षा",
         "wordIndices": [
           13
         ]
+      },
+      {
+        "text": "धिकं",
+        "wordIndices": [
+          14
+        ]
+      },
+      {
+        "text": "साधयन्तं",
+        "wordIndices": [
+          15
+        ]
       }
     ],
-    "roman": "sadā nimbavṛkṣasya mūlādhivāsāt sudhāsrāviṇaṃ tiktamapyapriyantam | taruṃ kalpavṛkṣādhikaṃ sādhayantam",
-    "english": "{4:By }{0:always }{4:dwelling }{3:at the root }{2:of the }{1:neem }{2:tree, }{13:transforming }{10:that tree}—{8:though }{7:bitter }{9:and unpleasant}—into one {6:dripping }{5:with nectar }{12:and superior }{11:to the wish-fulfilling tree,}",
+    "roman": "sadā nimbavṛkṣasya mūlādhivāsāt sudhāsrāviṇaṃ tiktamapyapriyaṃ tam taruṃ kalpavṛkṣādhikaṃ sādhayantaṃ",
+    "english": "{4:By dwelling }{0:always }{3:at the root }{1:of the neem }{2:tree, }{8:though }{10:it }{7:is bitter }{9:and displeasing, }{6:dripping }{5:with nectar, }{15:making }{11:that tree }{14:greater }{12:than the wish-granting }{13:tree,}",
     "words": [
       {
         "roman": "sadā",
-        "gloss": "always; continuously",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7468,19 +7563,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "vṛkṣasya",
-        "gloss": "of the tree; genitive",
+        "gloss": "of the tree: genitive",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mūl",
-        "gloss": "root, base; mūla, vowel joined to adhivāsa",
+        "gloss": "root; mūla",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādhivāsāt",
-        "gloss": "from dwelling; adhivāsāt, ablative",
+        "gloss": "by dwelling; adhivāsāt, ablative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7492,57 +7587,69 @@ window.SONG_LINES = {
       },
       {
         "roman": "srāviṇaṃ",
-        "gloss": "dripping; accusative",
+        "gloss": "dripping with, flowing with: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tiktam",
-        "gloss": "bitter; accusative",
+        "gloss": "bitter: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apy",
-        "gloss": "though; api before a vowel",
+        "gloss": "though, even; api",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "apriyantam",
-        "gloss": "unpleasant, not pleasing; accusative",
+        "roman": "apriyaṃ",
+        "gloss": "displeasing, disliked: accusative",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "tam",
+        "gloss": "that, with “tree”: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taruṃ",
-        "gloss": "the tree",
+        "gloss": "the tree: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "kalpavṛkṣ",
-        "gloss": "wish-fulfilling tree; kalpavṛkṣa, vowel joined to adhika",
+        "roman": "kalpa",
+        "gloss": "wish-granting",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "vṛkṣ",
+        "gloss": "tree; vṛkṣa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādhikaṃ",
-        "gloss": "superior to; adhikam, accusative",
+        "gloss": "greater than; adhikam, accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "sādhayantam",
-        "gloss": "rendering; making; transforming",
+        "roman": "sādhayantaṃ",
+        "gloss": "making, bringing about: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'mūlādhivāsāt' is ablative singular masculine expressing cause; 'tiktamapyapriyantam' is sandhi compound 'tiktam' + 'api' + 'apriyam' + 'tam'; 'taruṃ' is acc. sing. masc.; 'sādhayantam' is pres. act. participle acc. sing. masc."
+    "grammarNote": ""
   },
   "line-099": {
-    "source": "सदा कल्पवृक्षस्य तस्याधिमूले भवद्भावबुद्ध्या सपर्यादिसेवाम् । नृणां कुर्वतां भुक्तिमुक्तिप्रदन्तं",
+    "source": "सदा कल्पवृक्षस्य तस्याधिमूले भवद्भावबुद्ध्या सपर्यादिसेवाम् । नृणां कुर्वतां भुक्तिमुक्तिप्रदं तं",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
@@ -7594,60 +7701,72 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "सपर्यादि",
+        "text": "सपर्या",
         "wordIndices": [
           8
         ]
       },
       {
-        "text": "सेवाम्",
+        "text": "दि",
         "wordIndices": [
           9
         ]
       },
       {
-        "text": "नृणां",
+        "text": "सेवाम्",
         "wordIndices": [
           10
         ]
       },
       {
-        "text": "कुर्वतां",
+        "text": "नृणां",
         "wordIndices": [
           11
         ]
       },
       {
-        "text": "भुक्ति",
+        "text": "कुर्वतां",
         "wordIndices": [
           12
         ]
       },
       {
-        "text": "मुक्ति",
+        "text": "भुक्ति",
         "wordIndices": [
           13
         ]
       },
       {
-        "text": "प्रदन्तं",
+        "text": "मुक्ति",
         "wordIndices": [
           14
         ]
+      },
+      {
+        "text": "प्रदं",
+        "wordIndices": [
+          15
+        ]
+      },
+      {
+        "text": "तं",
+        "wordIndices": [
+          16
+        ]
       }
     ],
-    "roman": "sadā kalpavṛkṣasya tasyādhimūle bhavadbhāvabuddhyā saparyādisevām | nṛṇāṃ kurvatāṃ bhuktimuktipradantam",
-    "english": "{0:Always }{14:bestowing }{12:worldly enjoyment }{13:and liberation }{10:upon people }{11:who perform }{8:worship }{9:and service }{4:at the foot }{3:of that }{1:wish-fulfilling }{2:tree }{7:with their intellect }{6:and heart }{5:fixed on you,}",
+    "roman": "sadā kalpavṛkṣasya tasyādhimūle bhavadbhāvabuddhyā saparyādisevām nṛṇāṃ kurvatāṃ bhuktimuktipradaṃ taṃ",
+    "english": "{0:Always, }{4:at the root }{3:of that }{1:wish-granting }{2:tree, }{8:worship }{9:and other }{10:service }{7:in the awareness }{5:of your }{6:presence—}{16:him }{15:who grants }{11:those people }{12:who perform it }{13:enjoyment }{14:and liberation,}",
     "words": [
       {
         "roman": "sadā",
-        "gloss": "always; perpetually",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kalpa",
-        "gloss": "wish; wish-yielding",
+        "gloss": "wish-granting",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7658,38 +7777,44 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "tasyā",
-        "gloss": "of that [tree]; tasya, joined a + a",
+        "roman": "tasy",
+        "gloss": "of that; tasya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "dhimūle",
-        "gloss": "at the foot, at the very root; adhimūle, locative",
+        "roman": "ādhimūle",
+        "gloss": "at the root; adhimūle, locative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhavad",
-        "gloss": "on you; bhavat, the respectful “you”",
+        "gloss": "your; bhavat, the respectful “you”",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāva",
-        "gloss": "feeling; heart",
+        "gloss": "being, presence",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "buddhyā",
-        "gloss": "with the intellect: instrumental",
+        "gloss": "in the awareness that: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "saparyādi",
-        "gloss": "ritual worship and the rest; saparyā + ādi",
+        "roman": "sapary",
+        "gloss": "worship; saparyā",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ādi",
+        "gloss": "and other, “beginning with”",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7701,19 +7826,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "nṛṇāṃ",
-        "gloss": "of men; to people",
+        "gloss": "to people: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kurvatāṃ",
-        "gloss": "of those who perform",
+        "gloss": "performing it: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhukti",
-        "gloss": "worldly enjoyment",
+        "gloss": "enjoyment of the world",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7724,13 +7849,19 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "pradantam",
-        "gloss": "bestowing: accusative",
+        "roman": "pradaṃ",
+        "gloss": "who grants: accusative",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "taṃ",
+        "gloss": "him: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'tasyādhimūle' is 'tasya' (genitive) + 'adhimūle' (locative); 'bhavadbhāvabuddhyā' is instrumental singular feminine compound; 'nṛṇāṃ kurvatāṃ' is genitive plural participle construction; 'bhuktimuktipradantam' is accusative singular masculine participle."
+    "grammarNote": ""
   },
   "line-100": {
     "source": "अनेकाश्रुतातर्क्यलीलाविलासैः समाविष्कृतेशानभास्वत्प्रभावम् । अहंभावहीनं प्रसन्नात्मभावं",
@@ -7791,78 +7922,84 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "अहंभाव",
+        "text": "अहं",
         "wordIndices": [
           9
         ]
       },
       {
-        "text": "हीनं",
+        "text": "भाव",
         "wordIndices": [
           10
         ]
       },
       {
-        "text": "प्रसन्ना",
+        "text": "हीनं",
         "wordIndices": [
           11
         ]
       },
       {
-        "text": "त्म",
+        "text": "प्रसन्ना",
         "wordIndices": [
           12
         ]
       },
       {
-        "text": "भावं",
+        "text": "त्म",
         "wordIndices": [
           13
         ]
+      },
+      {
+        "text": "भावं",
+        "wordIndices": [
+          14
+        ]
       }
     ],
-    "roman": "anekāśrutātarkyalīlāvilāsaiḥ samāviṣkṛteśānabhāsvatprabhāvam | ahaṃbhāvahīnaṃ prasannātmabhāvaṃ",
-    "english": "{5:Who fully reveals }{7:the radiant }{8:majesty }{6:of the Supreme Lord }{4:through }{0:many }{1:unheard-of }{2:and inconceivable }{3,4:divine plays; }{10:free }{9:of ego, }{13:and }{11:serene }{12:within,}",
+    "roman": "anekāśrutātarkyalīlāvilāsaiḥ samāviṣkṛteśānabhāsvatprabhāvam ahaṃbhāvahīnaṃ prasannātmabhāvaṃ",
+    "english": "{0:By countless }{1:unheard-of }{2:and unfathomable }{4:displays }{3:of divine play }{5:fully revealing }{6:the Lord’s }{7:radiant }{8:majesty, }{11:free of }{10:the sense }{9:of “I,” }{14:whose state }{13:of self }{12:is serene,}",
     "words": [
       {
         "roman": "anek",
-        "gloss": "manifold; aneka, joined a + a",
+        "gloss": "countless, “not one”; aneka",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āśrut",
-        "gloss": "unheard-of; aśruta, joined a + a",
+        "gloss": "unheard-of; aśruta",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātarkya",
-        "gloss": "inconceivable, beyond reasoning; atarkya",
+        "gloss": "unfathomable, beyond reasoning; atarkya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "līlā",
-        "gloss": "divine play; sacred sport",
+        "gloss": "divine play",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vilāsaiḥ",
-        "gloss": "through sportive displays: instrumental plural",
+        "gloss": "by playful displays: instrumental plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samāviṣkṛt",
-        "gloss": "fully revealed; samāviṣkṛta, its a joined with the next ī as e",
+        "gloss": "by whom is fully revealed; samāviṣkṛta",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eśāna",
-        "gloss": "the Supreme Lord; īśāna, joined a + ī",
+        "gloss": "the Lord, the ruler; īśāna",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7879,20 +8016,26 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "ahaṃbhāva",
-        "gloss": "ego-sense; the feeling of “I”",
+        "roman": "ahaṃ",
+        "gloss": "“I”",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhāva",
+        "gloss": "sense, feeling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hīnaṃ",
-        "gloss": "devoid of; free from: accusative",
+        "gloss": "free of, without: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prasann",
-        "gloss": "serene, joyful; prasanna, joined a + ā",
+        "gloss": "serene, gracious; prasanna",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7904,15 +8047,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāvaṃ",
-        "gloss": "whose state of being is: accusative",
+        "gloss": "whose state is: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'anekāśrutātarkyalīlāvilāsaiḥ' is instrumental plural masculine/neuter compound; 'samāviṣkṛteśānabhāsvatprabhāvam', 'ahaṃbhāvahīnaṃ', and 'prasannātmabhāvaṃ' are bahuvrīhi accusative singular masculine compounds."
+    "grammarNote": ""
   },
   "line-101": {
-    "source": "सतां विश्रामाराममेवाभिरामं सदा सज्जनैः संस्तुतं सन्नमद्भिः । जनामोददं भक्तभद्रप्रदन्तं",
+    "source": "सतां विश्रमाराममेवाभिरामं सदा सज्जनैः संस्तुतं सन्नमद्भिः । जनामोददं भक्तभद्रप्रदं तं",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
@@ -7922,7 +8065,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "विश्रामा",
+        "text": "विश्रमा",
         "wordIndices": [
           1
         ]
@@ -7952,84 +8095,96 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "सज्जनैः",
+        "text": "स",
         "wordIndices": [
           6
         ]
       },
       {
-        "text": "संस्तुतं",
+        "text": "ज्जनैः",
         "wordIndices": [
           7
         ]
       },
       {
-        "text": "सन्नमद्भिः",
+        "text": "संस्तुतं",
         "wordIndices": [
           8
         ]
       },
       {
-        "text": "जना",
+        "text": "सन्नमद्भिः",
         "wordIndices": [
           9
         ]
       },
       {
-        "text": "मोद",
+        "text": "जना",
         "wordIndices": [
           10
         ]
       },
       {
-        "text": "दं",
+        "text": "मोद",
         "wordIndices": [
           11
         ]
       },
       {
-        "text": "भक्त",
+        "text": "दं",
         "wordIndices": [
           12
         ]
       },
       {
-        "text": "भद्र",
+        "text": "भक्त",
         "wordIndices": [
           13
         ]
       },
       {
-        "text": "प्रदन्तं",
+        "text": "भद्र",
         "wordIndices": [
           14
         ]
+      },
+      {
+        "text": "प्रदं",
+        "wordIndices": [
+          15
+        ]
+      },
+      {
+        "text": "तं",
+        "wordIndices": [
+          16
+        ]
       }
     ],
-    "roman": "satāṃ viśrāmārāmamevābhirāmaṃ sadā sajjanaiḥ saṃstutaṃ sannamadbhiḥ | janāmodadaṃ bhaktabhadrapradantam",
-    "english": "{3:Verily }{4:the delightful }{2:garden }{1:of rest }{0:for the righteous, }{5:always }{7:extolled }{6:by good people }{8:bowing in reverence, }{11:granting }{10:joy }{9:to people, }{14:bestowing }{13:auspicious welfare }{12:upon devotees.}",
+    "roman": "satāṃ viśramārāmamevābhirāmaṃ sadā sajjanaiḥ saṃstutaṃ sannamadbhiḥ janāmodadaṃ bhaktabhadrapradaṃ taṃ",
+    "english": "{0:for the good, }{3:the very }{2:garden }{1:of rest, }{4:delightful, }{5:always }{8:praised }{6:by good }{7:people }{9:bowing low, }{16:him }{12:who gives }{11:joy }{10:to people, }{15:who grants }{14:well-being }{13:to devotees,}",
     "words": [
       {
         "roman": "satāṃ",
-        "gloss": "of the virtuous; for the righteous",
+        "gloss": "of the good: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "viśrām",
-        "gloss": "rest, repose; viśrāma, joined a + ā",
+        "roman": "viśram",
+        "gloss": "rest; viśrama",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ārāmam",
-        "gloss": "pleasure-garden: accusative",
+        "gloss": "garden, place of delight: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ev",
-        "gloss": "verily, itself; eva, joined a + a",
+        "gloss": "the very, indeed; eva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8041,31 +8196,37 @@ window.SONG_LINES = {
       },
       {
         "roman": "sadā",
-        "gloss": "always; continuously",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "sajjanaiḥ",
-        "gloss": "by good and holy people",
+        "roman": "saj",
+        "gloss": "good; sat",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "janaiḥ",
+        "gloss": "by people: instrumental plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṃstutaṃ",
-        "gloss": "extolled; praised with hymns",
+        "gloss": "praised in hymns: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sannamadbhiḥ",
-        "gloss": "by those bowing down in deep reverence",
+        "gloss": "by those bowing low: instrumental plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jan",
-        "gloss": "people; jana, joined a + ā",
+        "gloss": "people; jana",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8077,7 +8238,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "daṃ",
-        "gloss": "granting; giver of: accusative",
+        "gloss": "who gives: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8089,18 +8250,24 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhadra",
-        "gloss": "auspicious welfare",
+        "gloss": "well-being, good fortune",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "pradantam",
-        "gloss": "bestowing: accusative",
+        "roman": "pradaṃ",
+        "gloss": "who grants: accusative",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "taṃ",
+        "gloss": "him: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'satāṃ' is genitive plural masc.; 'viśrāmārāmamevābhirāmaṃ' is sandhi 'viśrāma-ārāmam' + 'eva' + 'abhirāmam' (acc. sing. masc.); 'sajjanaiḥ sannamadbhiḥ' are instrumental plural masc.; 'saṃstutaṃ', 'janāmodadaṃ', and 'bhaktabhadrapradantam' are accusative singular masculine."
+    "grammarNote": ""
   },
   "line-102": {
     "source": "अजन्माद्यमेकं परब्रह्म साक्षात् स्वयं सम्भवं राममेवावतीर्णम् । भवद्दर्शनात्संपुनीतः प्रभोऽहं",
@@ -8203,18 +8370,18 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "ajanmādyamekaṃ parabrahma sākṣāt svayaṃ sambhavaṃ rāmamevāvatīrṇam | bhavaddarśanātsaṃpunītaḥ prabho'haṃ",
-    "english": "{0:Unborn, }{1:primal, }{2:and one, }{5:the very }{3:supreme }{4:reality, }{6:self-}{7:manifest, }{8:Rāma }{9:himself }{10:descended—}{12:by beholding }{11:you, }{14:O Lord, }{15:I am }{13:thoroughly purified.}",
+    "roman": "ajanmādyamekaṃ parabrahma sākṣāt svayaṃ sambhavaṃ rāmamevāvatīrṇam bhavaddarśanātsaṃpunītaḥ prabho'haṃ",
+    "english": "{0:The birthless, }{1:the first, }{2:the one, }{3:supreme }{4:Brahman }{5:in person, }{6:self-}{7:born, }{8:Rāma }{9:himself }{10:descended—}{12:by the sight }{11:of you, }{14:O Lord, }{15:I am }{13:wholly purified.}",
     "words": [
       {
         "roman": "ajanm",
-        "gloss": "unborn; ajanma, joined a + ā",
+        "gloss": "birthless; ajanman",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādyam",
-        "gloss": "primal, first",
+        "gloss": "first, primal: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8232,43 +8399,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "brahma",
-        "gloss": "supreme reality",
+        "gloss": "the infinite reality; Brahman",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sākṣāt",
-        "gloss": "in person; the very reality itself",
+        "gloss": "in person, before one’s eyes",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svayaṃ",
-        "gloss": "himself; spontaneously",
+        "gloss": "of himself",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sambhavaṃ",
-        "gloss": "self-manifested; appearing",
+        "gloss": "born, come into being: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāmam",
-        "gloss": "delightful; Rāma; accusative",
+        "gloss": "delightful one; Sītā’s husband; Rāma: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ev",
-        "gloss": "himself, indeed; eva, joined a + a",
+        "gloss": "himself, none other; eva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvatīrṇam",
-        "gloss": "descended incarnate; avatīrṇam, accusative",
+        "gloss": "descended to earth; avatīrṇam, accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8280,13 +8447,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "darśanāt",
-        "gloss": "by beholding: ablative of cause",
+        "gloss": "by the sight, by beholding: ablative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṃpunītaḥ",
-        "gloss": "thoroughly purified",
+        "gloss": "wholly purified",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8298,12 +8465,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "'haṃ",
-        "gloss": "I [am]; aham, its first a elided",
+        "gloss": "I; aham",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'ajanmādyamekaṃ' is 'ajanma-ādyam' + 'ekam'; 'rāmamevāvatīrṇam' is 'rāmam' + 'eva' + 'avatīrṇam' (acc. sing. masc.); 'bhavaddarśanātsaṃpunītaḥ' is ablative compound 'bhavad-darśanāt' + nom. sing. masc. participle 'saṃpunītaḥ'; 'prabho'haṃ' is vocative 'prabho' + nom. pronoun 'aham'."
+    "grammarNote": ""
   },
   "line-103": {
     "source": "श्रीसाईश कृपानिधेऽखिलनृणां सर्वार्थसिद्धिप्रद युष्मत्पादरजःप्रभावमतुलं धातापि वक्ताऽक्षमः ।",
@@ -8430,12 +8597,12 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "śrī-sāīśa kṛpānidhe'khilanṛṇāṃ sarvārthasiddhiprada yuṣmatpādarajaḥprabhāvamatulaṃ dhātāpi vaktā'kṣamaḥ |",
-    "english": "{0:O glorious }{2:Lord }{1:Sāī, }{4:O treasure-house }{3:of mercy }{6:for }{5:all }{6:people, }{10:O bestower }{9:of the attainment }{7:of all }{8:aims, }{17:even }{16:the Creator }{19:is powerless }{18:to describe }{15:the peerless }{14:power }{13:of the dust }{11:of your }{12:feet.}",
+    "roman": "śrīsāīśa kṛpānidhe'khilanṛṇāṃ sarvārthasiddhiprada yuṣmatpādarajaḥprabhāvamatulaṃ dhātāpi vaktā'kṣamaḥ",
+    "english": "{0:O holy }{2:Lord }{1:Sāī, }{4:treasure }{3:of grace, }{10:who grant }{5:all }{6:people }{9:the attainment }{7:of every }{8:aim, }{17:even }{16:the Creator }{19:has no power }{18:to tell }{15:the matchless }{14:greatness }{13:of the dust }{11:of your }{12:feet.}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "glorious; auspicious",
+        "gloss": "holy, glorious",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8447,43 +8614,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "śa",
-        "gloss": "O Lord; īśa, its ī joined with that of Sāī",
+        "gloss": "O Lord; īśa, vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛpā",
-        "gloss": "mercy",
+        "gloss": "grace, mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nidhe",
-        "gloss": "O treasure-house: vocative",
+        "gloss": "O treasure, treasure-store: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "'khila",
-        "gloss": "all; akhila, its first a elided",
+        "gloss": "all; akhila",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nṛṇāṃ",
-        "gloss": "for people: genitive plural",
+        "gloss": "to people: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarv",
-        "gloss": "all; sarva, joined a + a",
+        "gloss": "every, all; sarva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ārtha",
-        "gloss": "aims of life; artha",
+        "gloss": "aim of life; artha",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8495,7 +8662,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prada",
-        "gloss": "O bestower: vocative",
+        "gloss": "O granter: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8519,45 +8686,45 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhāvam",
-        "gloss": "power, glory: accusative",
+        "gloss": "greatness, power: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "atulaṃ",
-        "gloss": "peerless, incomparable: accusative",
+        "gloss": "matchless: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhātā",
-        "gloss": "Creator; Brahmā",
+        "gloss": "the Creator; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pi",
-        "gloss": "even; api, its a joined with the preceding ā",
+        "gloss": "even; api",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vaktā",
-        "gloss": "as one who describes; to describe",
+        "gloss": "as one who tells",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "'kṣamaḥ",
-        "gloss": "unable, powerless; akṣamaḥ, its first a elided",
+        "gloss": "unable, powerless; akṣamaḥ",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. Vocatives: 'śrī-sāīśa', 'kṛpānidhe', 'sarvārthasiddhiprada'; 'kṛpānidhe'khilanṛṇāṃ' is vocative + genitive plural 'akhilanṛṇāṃ'; 'yuṣmatpādarajaḥprabhāvamatulaṃ' is accusative singular compound; 'dhātāpi' is nom. sing. masc. 'dhātā' + 'api'; 'vaktā'kṣamaḥ' is periphrastic agent noun 'vaktā' + nom. sing. masc. 'akṣamaḥ'."
+    "grammarNote": ""
   },
   "line-104": {
-    "source": "सद्भक्त्या शरणं कृताञ्जलिपुटः संप्रापितोऽस्मि प्रभो श्रीमत्साईपरेशपादकमलान्नान्यच्छरण्यं मम ॥",
+    "source": "सद्भक्त्या शरणं कृताञ्जलिपुटः सम्प्रापितोऽस्मि प्रभो श्रीमत्साईपरेशपादकमलान्नान्यच्छरण्यं मम ॥",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
@@ -8585,90 +8752,96 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "ञ्जलिपुटः",
+        "text": "ञ्जलि",
         "wordIndices": [
           4
         ]
       },
       {
-        "text": "संप्रापितो",
+        "text": "पुटः",
         "wordIndices": [
           5
         ]
       },
       {
-        "text": "ऽस्मि",
+        "text": "सम्प्रापितो",
         "wordIndices": [
           6
         ]
       },
       {
-        "text": "प्रभो",
+        "text": "ऽस्मि",
         "wordIndices": [
           7
         ]
       },
       {
-        "text": "श्रीम",
+        "text": "प्रभो",
         "wordIndices": [
           8
         ]
       },
       {
-        "text": "त्साई",
+        "text": "श्रीम",
         "wordIndices": [
           9
         ]
       },
       {
-        "text": "परेश",
+        "text": "त्साई",
         "wordIndices": [
           10
         ]
       },
       {
-        "text": "पाद",
+        "text": "परेश",
         "wordIndices": [
           11
         ]
       },
       {
-        "text": "कमला",
+        "text": "पाद",
         "wordIndices": [
           12
         ]
       },
       {
-        "text": "न्ना",
+        "text": "कमला",
         "wordIndices": [
           13
         ]
       },
       {
-        "text": "न्य",
+        "text": "न्ना",
         "wordIndices": [
           14
         ]
       },
       {
-        "text": "च्छरण्यं",
+        "text": "न्य",
         "wordIndices": [
           15
         ]
       },
       {
-        "text": "मम",
+        "text": "च्छरण्यं",
         "wordIndices": [
           16
         ]
+      },
+      {
+        "text": "मम",
+        "wordIndices": [
+          17
+        ]
       }
     ],
-    "roman": "sadbhaktyā śaraṇaṃ kṛtāñjalipuṭaḥ saṃprāpito'smi prabho śrīmat-sāīpareśapādakamalānnānyaccharaṇyaṃ mama ||",
-    "english": "{1:With }{0:true }{1:devotion, }{4:with palms }{3:folded }{4:in reverence, }{6:I have }{5:come }{2:for refuge, }{7:O Lord; }{12:other than the lotus }{11:feet }{8:of the glorious }{10:Supreme Lord }{9:Sāī, }{13:there is no }{14:other }{15:refuge }{16:for me.}",
+    "roman": "sadbhaktyā śaraṇaṃ kṛtāñjalipuṭaḥ samprāpito'smi prabho śrīmatsāīpareśapādakamalānnānyaccharaṇyaṃ mama",
+    "english": "{0:With true }{1:devotion, }{3:folding }{5:the cup }{4:of my palms, }{7:I have }{6:come }{2:for refuge, }{8:O Lord; }{13:apart from the lotus }{12:feet }{9:of glorious }{10:Sāī, }{11:the Supreme Lord, }{17:for me }{14:there is no }{15:other }{16:refuge.}",
     "words": [
       {
         "roman": "sad",
-        "gloss": "true, steadfast; sat",
+        "gloss": "true; sat",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8680,37 +8853,43 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇaṃ",
-        "gloss": "refuge; surrender",
+        "gloss": "for refuge: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛt",
-        "gloss": "made, formed; kṛta, joined a + a",
+        "gloss": "made, folded; kṛta",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "āñjalipuṭaḥ",
-        "gloss": "with palms cupped together in reverence; añjali + puṭa",
+        "roman": "āñjali",
+        "gloss": "palms joined in reverence; añjali",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "saṃprāpito",
-        "gloss": "arrived, come; saṃprāpitaḥ",
+        "roman": "puṭaḥ",
+        "gloss": "the hollow they form: “by whom the hollow is made”",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "samprāpito",
+        "gloss": "come, arrived; samprāpitaḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "'smi",
-        "gloss": "I am, I have; asmi, its first a elided",
+        "gloss": "I am, I have; asmi",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabho",
-        "gloss": "O Lord",
+        "gloss": "O Lord: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8740,36 +8919,36 @@ window.SONG_LINES = {
       },
       {
         "roman": "kamalān",
-        "gloss": "than the lotus; kamalāt, ablative, t changed to n before n",
+        "gloss": "than the lotus; kamalāt, ablative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "nā",
-        "gloss": "not, there is no; na, joined a + a",
+        "roman": "n",
+        "gloss": "not, there is no; na",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "nyac",
-        "gloss": "other; anyat, t changed to c before ś",
+        "roman": "ānyac",
+        "gloss": "other; anyat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "charaṇyaṃ",
-        "gloss": "refuge; śaraṇyam, ś changed to ch after c",
+        "gloss": "refuge; śaraṇyam",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mama",
-        "gloss": "for me; of mine",
+        "gloss": "for me, my",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'kṛtāñjalipuṭaḥ' is bahuvrīhi nom. sing. masc.; 'saṃprāpito'smi' is nom. sing. masc. participle 'saṃprāpitaḥ' + 1st sing. copula 'asmi'; 'śrīmat-sāīpareśapādakamalānnānyaccharaṇyaṃ' contains ablative 'śrīmat-sāīpareśapādakamalāt' + 'na' + 'anyat' + 'śaraṇyam' (nom. sing. neut.)."
+    "grammarNote": ""
   },
   "line-105": {
     "source": "साईरूपधरराघवोत्तमं भक्तकामविबुधद्रुमं प्रभुम् ।",
@@ -8836,8 +9015,8 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "sāīrūpadhararāghavottamaṃ bhaktakāmavibudhadrumaṃ prabhum |",
-    "english": "{4:Upon the foremost }{3:of the Raghus }{2:assuming }{1:the form }{0:of Sāī, }{7:the celestial }{8:wish-fulfilling tree }{6:for the desires }{5:of devotees, }{9:the Lord—}",
+    "roman": "sāīrūpadhararāghavottamaṃ bhaktakāmavibudhadrumaṃ prabhum",
+    "english": "{4:The best }{3:of Raghu’s line, }{2:wearing }{0:Sāī’s }{1:form, }{9:the Lord, }{7:heaven’s }{8:tree }{6:for the wishes }{5:of devotees—}",
     "words": [
       {
         "roman": "sāī",
@@ -8853,19 +9032,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhara",
-        "gloss": "assuming, bearing",
+        "gloss": "wearing, bearing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāghav",
-        "gloss": "scion of Raghu; Rāma",
+        "gloss": "descendant of Raghu; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ottamaṃ",
-        "gloss": "the foremost, supreme; uttamam, accusative",
+        "gloss": "best, highest; uttamam, accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8877,30 +9056,30 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāma",
-        "gloss": "desires",
+        "gloss": "wishes, desires",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vibudha",
-        "gloss": "celestial; of the gods",
+        "gloss": "the gods; of heaven",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "drumaṃ",
-        "gloss": "tree; with vibudha, the wish-granting tree of heaven: accusative",
+        "gloss": "tree; with vibudha, the wish-granting tree: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhum",
-        "gloss": "the Lord; the Master",
+        "gloss": "the Lord: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'sāīrūpadhararāghavottamaṃ' and 'bhaktakāmavibudhadrumaṃ' are accusative singular masculine tatpuruṣa/karmadhāraya compounds qualifying 'prabhum' (acc. sing. masc.)."
+    "grammarNote": ""
   },
   "line-106": {
     "source": "माययोपहतचित्तशुद्धये चिन्तयाम्यहमहर्निशं मुदा ॥",
@@ -8931,13 +9110,13 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "चिन्तयाम्य",
+        "text": "चिन्तया",
         "wordIndices": [
           4
         ]
       },
       {
-        "text": "ह",
+        "text": "म्यह",
         "wordIndices": [
           5
         ]
@@ -8961,18 +9140,18 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "māyayopahatacittaśuddhaye cintayāmyahamaharniśaṃ mudā ||",
-    "english": "{3:For the purification }{2:of the mind }{1:afflicted }{0:by worldly appearance, }{5:I }{4:meditate }{6:day }{7:and night }{8:with joy.}",
+    "roman": "māyayopahatacittaśuddhaye cintayāmyahamaharniśaṃ mudā",
+    "english": "{3:to purify }{2:a mind }{1:stricken }{0:by māyā, }{5:I }{4:meditate on him }{6:day }{7:and night }{8:with joy.}",
     "words": [
       {
         "roman": "māyay",
-        "gloss": "by worldly appearance; māyayā, instrumental, joined ā + u",
+        "gloss": "by the power that makes the world appear other than it is; māyayā, instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "opahata",
-        "gloss": "afflicted, clouded; upahata",
+        "gloss": "stricken, clouded; upahata",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8984,19 +9163,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "śuddhaye",
-        "gloss": "for the purification: dative",
+        "gloss": "for the purifying: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cintayāmy",
-        "gloss": "I meditate; cintayāmi, i changed to y before a vowel",
+        "gloss": "I meditate on; cintayāmi",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aham",
-        "gloss": "the pronoun “I”",
+        "gloss": "I",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9008,21 +9187,21 @@ window.SONG_LINES = {
       },
       {
         "roman": "niśaṃ",
-        "gloss": "and night; niśam",
+        "gloss": "night; aharniśam, day and night",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mudā",
-        "gloss": "with joyful delight",
+        "gloss": "with joy: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'māyayopahatacittaśuddhaye' is sandhi: instrumental 'māyayā' + dative singular feminine of purpose 'upahata-citta-śuddhaye'; 'cintayāmyahamaharniśaṃ' is 'cintayāmi' (1st sing. pres.) + 'aham' (nom. pronoun) + 'aharniśam' (adverb); 'mudā' is instrumental singular feminine used adverbially."
+    "grammarNote": ""
   },
   "line-107": {
-    "source": "शरत्सुधांशुप्रतिमं प्रकाशं कृपाऽऽतपत्रं तव साईनाथ ।",
+    "source": "शरत्सुधांशुप्रतिमं प्रकाशं कृपातपत्रं तव साईनाथ ।",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
@@ -9056,7 +9235,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "ऽऽतपत्रं",
+        "text": "तपत्रं",
         "wordIndices": [
           5
         ]
@@ -9074,8 +9253,8 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "śaratsudhāṃśupratimaṃ prakāśaṃ kṛpātapatraṃ tava sāīnātha |",
-    "english": "{7:O Sāīnātha, }{6:your }{3:radiant }{5:parasol }{4:of mercy, }{2:resembling }{0:the autumn }{1:nectar-rayed moon—}",
+    "roman": "śaratsudhāṃśupratimaṃ prakāśaṃ kṛpātapatraṃ tava sāīnātha",
+    "english": "{3:Shining }{2:like }{0:autumn’s }{1:nectar-rayed moon, }{6:your }{5:parasol }{4:of grace, }{7:O Sāīnātha,}",
     "words": [
       {
         "roman": "śarat",
@@ -9085,31 +9264,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "sudhāṃśu",
-        "gloss": "nectar-rayed moon; sudhā, nectar + aṃśu, ray",
+        "gloss": "the moon, whose rays are nectar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pratimaṃ",
-        "gloss": "resembling",
+        "gloss": "like, resembling",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prakāśaṃ",
-        "gloss": "luminous; radiant; brilliant",
+        "gloss": "shining, bright",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛp",
-        "gloss": "mercy; kṛpā, joined ā + ā",
+        "gloss": "grace, mercy; kṛpā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātapatraṃ",
-        "gloss": "sheltering parasol",
+        "gloss": "parasol, “guard from the heat”",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9121,12 +9300,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnātha",
-        "gloss": "O master and protector; Śirḍī Sāī Bābā",
+        "gloss": "holy master and protector; Śirḍī Sāī Bābā: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'śaratsudhāṃśupratimaṃ' and 'prakāśaṃ' are accusative/nominative neuter singular adjectives modifying the compound noun 'kṛpātapatraṃ'; 'tava' is 2nd sing. genitive; 'sāīnātha' is vocative singular masculine."
+    "grammarNote": ""
   },
   "line-108": {
     "source": "त्वदीयपादाब्जसमाश्रितानां स्वच्छायया तापमपाकरोतु ॥",
@@ -9181,8 +9360,8 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "tvadīyapādābjasamāśritānāṃ svacchāyayā tāpamapākarotu ||",
-    "english": "{5:By }{4:its own }{5:shade, }{7:may it dispel }{6:the scorching heat }{3:of those who have taken refuge }{0:at your }{2:lotus }{1:feet.}",
+    "roman": "tvadīyapādābjasamāśritānāṃ svacchāyayā tāpamapākarotu",
+    "english": "{3:for those who have sought refuge }{0:at your }{2:lotus }{1:feet, }{7:may it dispel }{6:the burning heat }{4:with its own }{5:shade.}",
     "words": [
       {
         "roman": "tvadīya",
@@ -9192,13 +9371,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pād",
-        "gloss": "feet; pāda, joined a + a",
+        "gloss": "feet; pāda",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ābja",
-        "gloss": "lotus; abja, water-born",
+        "gloss": "lotus, “water-born”; abja",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9216,24 +9395,24 @@ window.SONG_LINES = {
       },
       {
         "roman": "cchāyayā",
-        "gloss": "by [its] soothing shade; chāyayā, instrumental",
+        "gloss": "with shade; chāyayā, instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāpam",
-        "gloss": "scorching heat of suffering: accusative",
+        "gloss": "burning heat, affliction: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apākarotu",
-        "gloss": "may it remove, dispel: imperative",
+        "gloss": "may it dispel: imperative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'tvadīyapādābjasamāśritānāṃ' is genitive plural masculine compound; 'svacchāyayā' is instrumental singular feminine; 'tāpamapākarotu' is sandhi: accusative singular masculine 'tāpam' + 3rd sing. imperative 'apākarotu'."
+    "grammarNote": ""
   },
   "line-109": {
     "source": "उपासनादैवत साईनाथ स्तवैर्मयोपासनिना स्तुतस्त्वम् ।",
@@ -9288,42 +9467,42 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "upāsanādaivata sāīnātha stavairmayopāsaninā stutastvam |",
-    "english": "{1:O chosen deity }{0:of worship, }{2:O Sāīnātha, }{7:you are }{6:praised }{3:through hymns of praise }{4:by me, }{5:Upāsanī.}",
+    "roman": "upāsanādaivata sāīnātha stavairmayopāsaninā stutastvam",
+    "english": "{1:O deity }{0:of worship, }{2:O Sāīnātha, }{7:you }{6:are praised }{3:with hymns }{4:by me, }{5:Upāsanī;}",
     "words": [
       {
         "roman": "upāsanā",
-        "gloss": "worship, meditation",
+        "gloss": "worship, meditation on a chosen form",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "daivata",
-        "gloss": "O chosen deity: vocative",
+        "gloss": "deity: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīnātha",
-        "gloss": "O master and protector; Śirḍī Sāī Bābā",
+        "gloss": "holy master and protector; Śirḍī Sāī Bābā: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "stavair",
-        "gloss": "through hymns of praise; stavaiḥ, instrumental plural",
+        "gloss": "with hymns; stavaiḥ, instrumental plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "may",
-        "gloss": "by me; mayā, joined ā + u",
+        "gloss": "by me; mayā, instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "opāsaninā",
-        "gloss": "Upāsanī, the hymn's author; upāsaninā, instrumental",
+        "gloss": "“worshipper”; the hymn’s poet; Upāsanī: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9335,12 +9514,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "tvam",
-        "gloss": "you [are]",
+        "gloss": "you",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. Vocatives: 'upāsanādaivata', 'sāīnātha'; 'stavairmayopāsaninā' contains instrumental plural 'stavaiḥ' + 1st pers. instrumental pronoun 'mayā' + instrumental singular proper noun 'upāsaninā'; 'stutastvam' is nom. sing. masc. participle 'stutaḥ' + nom. 2nd pers. pronoun 'tvam'."
+    "grammarNote": ""
   },
   "line-110": {
     "source": "रमेन्मनो मे तव पादयुग्मे भृङ्गो यथाब्जे मकरन्दलुब्धः ॥",
@@ -9413,12 +9592,12 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "ramenmano me tava pādayugme bhṛṅgo yathābje makarandalubdhaḥ ||",
-    "english": "{0:May }{2:my }{1:mind }{0:delight }{3:in your }{5:pair }{4:of feet, }{7:just as }{6:a bee }{10:yearning }{9:for nectar }{8:in a lotus.}",
+    "roman": "ramenmano me tava pādayugme bhṛṅgo yathābje makarandalubdhaḥ",
+    "english": "{0:may }{2:my }{1:mind }{0:delight }{5:in the pair }{3:of your }{4:feet }{7:like }{6:a bee }{8:in a lotus, }{10:greedy }{9:for nectar.}",
     "words": [
       {
         "roman": "ramen",
-        "gloss": "may [it] delight, revel; ramet, optative, t changed to n before m",
+        "gloss": "may it delight; ramet, optative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9430,13 +9609,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "me",
-        "gloss": "my; of me",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tava",
-        "gloss": "in your",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9454,13 +9633,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhṛṅgo",
-        "gloss": "a bee",
+        "gloss": "a bee; bhṛṅgaḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yath",
-        "gloss": "just as; yathā, joined ā + a",
+        "gloss": "as, like; yathā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9472,18 +9651,18 @@ window.SONG_LINES = {
       },
       {
         "roman": "makaranda",
-        "gloss": "nectar, sweet honey",
+        "gloss": "the nectar of flowers",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lubdhaḥ",
-        "gloss": "greedy, yearning for",
+        "gloss": "greedy, longing",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'ramenmano' is 3rd sing. optative 'ramet' + nom. sing. neut. 'manaḥ'; 'me' and 'tava' are genitives; 'pādayugme' is locative singular neuter; 'bhṛṅgo' is nom. sing. masc. 'bhṛṅgaḥ'; 'yathābje' is 'yathā' + locative sing. neuter 'ambje'; 'makarandalubdhaḥ' is nom. sing. masc. bahuvrīhi."
+    "grammarNote": ""
   },
   "line-111": {
     "source": "अनेकजन्मार्जितपापसंक्षयो भवेद्भवत्पादसरोजदर्शनात् ।",
@@ -9550,24 +9729,24 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "anekajanmārjitapāpasaṃkṣayo bhavedbhavatpādasarojadarśanāt |",
-    "english": "{5:May }{9:beholding }{6:your }{8:lotus }{7:feet }{4:destroy }{3:the sins }{2:accumulated }{1:through }{0:many }{1:births.}",
+    "roman": "anekajanmārjitapāpasaṃkṣayo bhavedbhavatpādasarojadarśanāt",
+    "english": "{4:Utter destruction }{3:of the sins }{2:gathered }{0:over many }{1:births—}{5:may it come }{9:from the sight }{6:of your }{8:lotus }{7:feet;}",
     "words": [
       {
         "roman": "aneka",
-        "gloss": "many",
+        "gloss": "many, “not one”",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janm",
-        "gloss": "births, lifetimes; janma, joined a + a",
+        "gloss": "births; janma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ārjita",
-        "gloss": "accumulated; arjita",
+        "gloss": "gathered, earned; arjita",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9579,13 +9758,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃkṣayo",
-        "gloss": "complete destruction; saṃkṣayaḥ",
+        "gloss": "utter destruction; saṃkṣayaḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaved",
-        "gloss": "may [it] occur; bhavet, optative",
+        "gloss": "may it come to be; bhavet, optative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9603,21 +9782,21 @@ window.SONG_LINES = {
       },
       {
         "roman": "saroja",
-        "gloss": "lotus; lake-born",
+        "gloss": "lotus, “lake-born”",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darśanāt",
-        "gloss": "through beholding: ablative of cause",
+        "gloss": "from the sight: ablative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'anekajanmārjitapāpasaṃkṣayo' is nom. sing. masc. compound ('aneka-janma-arjita-pāpa-saṃkṣayaḥ'); 'bhavedbhavatpādasarojadarśanāt' is sandhi: 3rd sing. optative 'bhavet' + ablative singular masculine compound 'bhavat-pāda-saroja-darśanāt'."
+    "grammarNote": ""
   },
   "line-112": {
-    "source": "क्षमस्व सर्वानपराधपुञ्जान् प्रसीद साईश सद्गुरो दयानिधे ॥",
+    "source": "क्षमस्व सर्वानपराधपुञ्जकान् प्रसीद साईश गुरो दयानिधे ॥",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
@@ -9639,7 +9818,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "पुञ्जान्",
+        "text": "पुञ्जकान्",
         "wordIndices": [
           3
         ]
@@ -9663,7 +9842,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "सद्गुरो",
+        "text": "गुरो",
         "wordIndices": [
           7
         ]
@@ -9681,12 +9860,12 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "kṣamasva sarvānaparādhapuñjān prasīda sāīśa sadguro dayānidhe ||",
-    "english": "{0:Forgive }{1:all }{3:heaps }{2:of offenses, }{4:be gracious, }{6:O Lord }{5:Sāī, }{7:O Sadguru, }{9:O ocean }{8:of compassion.}",
+    "roman": "kṣamasva sarvānaparādhapuñjakān prasīda sāīśa guro dayānidhe",
+    "english": "{0:forgive }{1:all }{3:the heaps }{2:of my offences; }{4:be gracious, }{6:Lord }{5:Sāī, }{7:Guru, }{9:treasure }{8:of kindness.}",
     "words": [
       {
         "roman": "kṣamasva",
-        "gloss": "forgive; pardon",
+        "gloss": "forgive: imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9698,19 +9877,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "aparādha",
-        "gloss": "offenses",
+        "gloss": "offences",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "puñjān",
-        "gloss": "heaps, multitudes: accusative plural",
+        "roman": "puñjakān",
+        "gloss": "heaps: accusative plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prasīda",
-        "gloss": "be gracious; be pleased",
+        "gloss": "be gracious: imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9722,30 +9901,30 @@ window.SONG_LINES = {
       },
       {
         "roman": "śa",
-        "gloss": "O Lord; īśa, its ī joined with that of Sāī",
+        "gloss": "O Lord; īśa, vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "sadguro",
-        "gloss": "O true spiritual teacher",
+        "roman": "guro",
+        "gloss": "O teacher: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dayā",
-        "gloss": "compassion",
+        "gloss": "kindness, compassion",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nidhe",
-        "gloss": "O ocean, treasury: vocative",
+        "gloss": "O treasure, treasure-store: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'kṣamasva' is 2nd sing. imperative ātmanepada; 'sarvānaparādhapuñjān' is accusative plural masculine compound ('sarvān' + 'aparādha-puñjān'); 'prasīda' is 2nd sing. imperative parasmaipada; 'sāīśa', 'sadguro', and 'dayānidhe' are vocatives."
+    "grammarNote": ""
   },
   "line-113": {
     "source": "श्रीसाईनाथचरणामृतपूतचित्तास्तत्पादसेवनरताः सततं च भक्त्या ।",
@@ -9830,24 +10009,24 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "śrī-sāīnāthacaraṇāmṛtapūtacittāstatpādasevanaratāḥ satataṃ ca bhaktyā |",
-    "english": "{5:Those whose minds }{4:are purified }{3:by the nectar }{0:of Śrī }{1:Sāīnātha's }{2:feet }{9:and who are immersed }{8:in serving }{6:his }{7:feet, }{10:constantly }{11:and }{12:with devotion—}",
+    "roman": "śrīsāīnāthacaraṇāmṛtapūtacittāstatpādasevanaratāḥ satataṃ ca bhaktyā",
+    "english": "{5:Those whose minds }{4:are purified }{3:by the nectar }{2:of the feet }{0:of holy }{1:Sāīnātha, }{11:and }{10:ever }{9:delighting }{8:in the service }{6:of his }{7:feet }{12:with devotion,}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "glorious; honorific",
+        "gloss": "holy, glorious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīnātha",
-        "gloss": "master and protector; Śirḍī Sāī Bābā",
+        "gloss": "holy master and protector; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "caraṇ",
-        "gloss": "feet; caraṇa, joined a + a",
+        "gloss": "feet; caraṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9865,7 +10044,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cittās",
-        "gloss": "those whose minds are; cittāḥ, nominative plural",
+        "gloss": "whose minds are; cittāḥ, plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9883,19 +10062,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "sevana",
-        "gloss": "serving, service",
+        "gloss": "service",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ratāḥ",
-        "gloss": "immersed, delighting in: nominative plural",
+        "gloss": "delighting in, given over to: plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "satataṃ",
-        "gloss": "constantly; unceasingly",
+        "gloss": "ever, constantly",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9907,12 +10086,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaktyā",
-        "gloss": "with devotion",
+        "gloss": "with devotion: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'śrī-sāīnāthacaraṇāmṛtapūtacittāstatpādasevanaratāḥ' contains two nom. pl. masc. compounds joined by sandhi: 'śrī-sāīnātha-caraṇāmṛta-pūta-cittāḥ' + 'tat-pāda-sevana-ratāḥ'; 'satataṃ' is adverb; 'bhaktyā' is instrumental singular feminine."
+    "grammarNote": ""
   },
   "line-114": {
     "source": "संसारजन्यदुरितौघविनिर्गतास्ते कैवल्यधाम परमं समवाप्नुवन्ति ॥",
@@ -9979,24 +10158,24 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "saṃsārajanyaduritaughavinirgatāste kaivalyadhāma paramaṃ samavāpnuvanti ||",
-    "english": "{4:having emerged }{3:from the flood }{2:of sins }{1:born }{0:of the cycle of worldly existence, }{5:they }{9:fully attain }{8:the supreme }{7:abode }{6:of absolute liberation.}",
+    "roman": "saṃsārajanyaduritaughavinirgatāste kaivalyadhāma paramaṃ samavāpnuvanti",
+    "english": "{4:freed }{3:from the flood }{2:of evils }{1:born }{0:of worldly existence, }{5:they }{9:fully attain }{8:the supreme }{7:abode }{6:of absolute freedom.}",
     "words": [
       {
         "roman": "saṃsāra",
-        "gloss": "the cycle of worldly existence",
+        "gloss": "worldly existence, the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janya",
-        "gloss": "born of, arising from",
+        "gloss": "born of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "durit",
-        "gloss": "sins; durita, joined a + o",
+        "gloss": "evils, sins; durita",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10008,42 +10187,42 @@ window.SONG_LINES = {
       },
       {
         "roman": "vinirgatās",
-        "gloss": "having emerged, escaped; vinirgatāḥ, nominative plural",
+        "gloss": "come out of, freed; vinirgatāḥ, plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "te",
-        "gloss": "they; those",
+        "gloss": "they",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kaivalya",
-        "gloss": "absolute liberation",
+        "gloss": "absolute freedom, final liberation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhāma",
-        "gloss": "abode, realm: accusative",
+        "gloss": "abode: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paramaṃ",
-        "gloss": "highest; transcendental",
+        "gloss": "supreme: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samavāpnuvanti",
-        "gloss": "they fully attain; they reach",
+        "gloss": "they fully attain",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'saṃsārajanyaduritaughavinirgatāste' is nom. pl. masc. compound 'vinirgatāḥ' + nom. pl. pronoun 'te'; 'kaivalyadhāma paramaṃ' is accusative singular neuter; 'samavāpnuvanti' is 3rd plural present active verb."
+    "grammarNote": ""
   },
   "line-115": {
     "source": "स्तोत्रमेतत्पठेद्भक्त्या यो नरस्तन्मनाः सदा ।",
@@ -10104,8 +10283,8 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "stotrametatpaṭhedbhaktyā yo narastanmanāḥ sadā |",
-    "english": "{4:Whichever }{5:person }{7:with mind absorbed }{6:in him }{8:always }{2:recites }{1:this }{0:hymn }{3:with devotion,}",
+    "roman": "stotrametatpaṭhedbhaktyā yo narastanmanāḥ sadā",
+    "english": "{2:One who recites }{1:this }{0:hymn }{3:with devotion, }{4:any }{5:person }{7:whose mind }{8:is always }{6:on him,}",
     "words": [
       {
         "roman": "stotram",
@@ -10121,7 +10300,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paṭhed",
-        "gloss": "recites, may recite; paṭhet, optative",
+        "gloss": "would recite; paṭhet, optative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10133,95 +10312,131 @@ window.SONG_LINES = {
       },
       {
         "roman": "yo",
-        "gloss": "whichever; who",
+        "gloss": "who, whichever; yaḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "naras",
-        "gloss": "man, person; naraḥ",
+        "gloss": "person; naraḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tan",
-        "gloss": "in him; tat, t changed to n before m",
+        "gloss": "on him; tat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "manāḥ",
-        "gloss": "with mind absorbed: nominative",
+        "gloss": "whose mind is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sadā",
-        "gloss": "always; regularly",
+        "gloss": "always",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'stotrametatpaṭhedbhaktyā' contains acc. sing. neut. 'stotram' + 'etat' + 3rd sing. optative 'paṭhet' + instr. sing. fem. 'bhaktyā'; 'yo' is nom. sing. masc. 'yaḥ'; 'narastanmanāḥ' is 'naraḥ' + nom. sing. masc. bahuvrīhi 'tat-manāḥ'."
+    "grammarNote": ""
   },
   "line-116": {
     "source": "सद्गुरोः साईनाथस्य कृपापात्रं भवेद्ध्रुवम् ॥",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
-        "text": "सद्गुरोः",
+        "text": "स",
         "wordIndices": [
           0
         ]
       },
       {
-        "text": "साईनाथस्य",
+        "text": "द्गुरोः",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "कृपापात्रं",
+        "text": "साईनाथस्य",
         "wordIndices": [
           2
         ]
       },
       {
-        "text": "भवेद्ध्रुवम्",
+        "text": "कृपा",
         "wordIndices": [
           3
         ]
+      },
+      {
+        "text": "पात्रं",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "भवे",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "द्ध्रुवम्",
+        "wordIndices": [
+          6
+        ]
       }
     ],
-    "roman": "sadguroḥ sāīnāthasya kṛpāpātraṃ bhaveddhruvam ||",
-    "english": "{3:surely becomes }{2:a vessel of grace }{0:of the Sadguru, }{1:Sāīnātha.}",
+    "roman": "sadguroḥ sāīnāthasya kṛpāpātraṃ bhaveddhruvam",
+    "english": "{0:the true }{1:Guru }{2:Sāīnātha, }{6:shall surely }{5:become }{4:a vessel }{3:of his grace.}",
     "words": [
       {
-        "roman": "sadguroḥ",
-        "gloss": "of the true Guru",
+        "roman": "sad",
+        "gloss": "true; sat",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "guroḥ",
+        "gloss": "of the teacher: genitive, with “grace”",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāīnāthasya",
-        "gloss": "of the master and protector; Śirḍī Sāī Bābā",
+        "gloss": "of the holy master and protector; Śirḍī Sāī Bābā: genitive",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "kṛpāpātraṃ",
-        "gloss": "a fit vessel and recipient of grace",
+        "roman": "kṛpā",
+        "gloss": "grace, mercy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "bhaveddhruvam",
-        "gloss": "surely and certainly becomes",
+        "roman": "pātraṃ",
+        "gloss": "vessel, worthy recipient",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bhaved",
+        "gloss": "shall become; bhavet, optative",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "dhruvam",
+        "gloss": "surely",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sanskrit. 'sadguroḥ' and 'sāīnāthasya' are genitive singular masculine; 'kṛpāpātraṃ' is nominative singular neuter compound; 'bhaveddhruvam' is sandhi: 3rd sing. optative 'bhavet' + adverb 'dhruvam'."
+    "grammarNote": ""
   },
   "line-117": {
     "source": "रुसो मम प्रियाम्बिका मजवरी पिताही रुसो",
@@ -13661,42 +13876,42 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "hariḥ oṁ yajñena yajñamayajanta devāstāni dharmāṇi prathamānyāsan |",
-    "english": "{0:Hariḥ }{1:Oṁ. }{2:With sacrifice }{5:the gods }{4:sacrificed }{3:to the sacrifice; }{6:those }{9:were }{8:the first }{7:dharmas.}",
+    "roman": "hariḥ oṃ yajñena yajñamayajanta devāstāni dharmāṇi prathamānyāsan",
+    "english": "{0:Hariḥ }{1:Oṃ. }{2:With sacrifice }{5:the gods }{4:sacrificed to }{3:the Sacrifice; }{6:those }{9:were }{8:the first }{7:ordinances.}",
     "words": [
       {
         "roman": "hariḥ",
-        "gloss": "remover of evil and suffering; Viṣṇu",
+        "gloss": "remover of suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "oṁ",
-        "gloss": "Om; the sacred primordial syllable",
+        "roman": "oṃ",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yajñena",
-        "gloss": "by sacrifice; through sacrificial worship",
+        "gloss": "with sacrifice, by the rite: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yajñam",
-        "gloss": "to the sacrifice: accusative",
+        "gloss": "the Sacrifice, God as the one worshipped in it: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ayajanta",
-        "gloss": "sacrificed: imperfect, third plural",
+        "gloss": "sacrificed to, worshipped: third plural, past",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "devās",
-        "gloss": "the gods; devāḥ",
+        "gloss": "the gods; devāḥ, plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13708,24 +13923,24 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharmāṇi",
-        "gloss": "right order, duty, or sustaining principle",
-        "concept_key": "dharma",
-        "preserve_in_english": true
+        "gloss": "ordinances, sacred laws that uphold the world: neuter plural",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "prathamāny",
-        "gloss": "first; prathamāni, i changed to y before ā",
+        "gloss": "first, earliest; prathamāni",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āsan",
-        "gloss": "were: imperfect, third plural",
+        "gloss": "were: third plural, past",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Vedic Sanskrit: 'yajñamayajanta' = 'yajñam' (acc.) + 'ayajanta' (imperfect middle 3pl). 'devāstāni' = 'devāḥ' (nom. pl.) + 'tāni' (acc. pl. neuter). 'prathamānyāsan' = 'prathamāni' + 'āsan'."
+    "grammarNote": ""
   },
   "line-153": {
     "source": "ते ह नाकं महिमानः सचन्त यत्र पूर्वे साध्याः सन्ति देवाः ॥",
@@ -13792,8 +14007,8 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "te ha nākaṁ mahimānaḥ sacanta yatra pūrve sādhyāḥ santi devāḥ ||",
-    "english": "{0:They }{1:indeed, }{3:the mighty powers, }{4:reached }{2:the sorrowless heaven, }{5:where }{6:the ancient }{7:Sādhyas, }{9:the gods, }{8:dwell.}",
+    "roman": "te ha nākaṃ mahimānaḥ sacanta yatra pūrve sādhyāḥ santi devāḥ",
+    "english": "{0:They }{1:indeed, }{3:the great ones, }{4:reached }{2:heaven, }{5:where }{6:the ancient }{7:Sādhyas, }{9:the gods, }{8:dwell.}",
     "words": [
       {
         "roman": "te",
@@ -13803,25 +14018,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ha",
-        "gloss": "indeed; verily",
+        "gloss": "indeed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "nākaṁ",
-        "gloss": "heaven; the sorrowless realm",
+        "roman": "nākaṃ",
+        "gloss": "heaven, the realm without sorrow: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahimānaḥ",
-        "gloss": "the mighty powers; the great ones",
+        "gloss": "great ones, mighty in glory: with “they”",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sacanta",
-        "gloss": "attained; reached",
+        "gloss": "reached, attained: third plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13833,30 +14048,30 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūrve",
-        "gloss": "ancient; earlier",
+        "gloss": "ancient, earlier: plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sādhyāḥ",
-        "gloss": "Sadhyas; primordial divine beings",
+        "gloss": "gods of an elder order; the Sādhyas",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "santi",
-        "gloss": "are; dwell",
+        "gloss": "are, dwell",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "devāḥ",
-        "gloss": "gods; shining ones",
+        "gloss": "the gods: plural",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "'nākaṁ' is accusative singular (na + aka = sorrowless / heaven). 'sacanta' is 3pl imperfect middle of root 'sac' (to accompany/attain). 'mahimānaḥ' is nominative plural masculine."
+    "grammarNote": ""
   },
   "line-154": {
     "source": "ॐ राजाधिराजाय प्रसह्यसाहिने । नमो वयं वैश्रवणाय कुर्महे ।",
@@ -13917,65 +14132,65 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "oṁ rājādhirājāya prasahyasāhine | namo vayaṁ vaiśravaṇāya kurmahe |",
-    "english": "{0:Oṁ. }{2:To the King }{1:of kings, }{3:the all-}{4:conquering one, }{7:unto Vaiśravaṇa }{6:we }{8:render }{5:homage.}",
+    "roman": "oṃ rājādhirājāya prasahyasāhine namo vayaṃ vaiśravaṇāya kurmahe",
+    "english": "{0:Oṃ. }{2:To the king }{1:of kings, }{3:the overpowering }{4:conqueror, }{7:to Vaiśravaṇa }{6:we }{8:offer }{5:homage.}",
     "words": [
       {
-        "roman": "oṁ",
-        "gloss": "Om; sacred primordial syllable",
+        "roman": "oṃ",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāj",
-        "gloss": "kings; rājā, joined ā + a",
+        "gloss": "kings; rājan, rāja- in the compound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādhirājāya",
-        "gloss": "to the supreme king, king above; adhirājāya, dative",
+        "gloss": "to the overlord, the king above; adhirājāya, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prasahya",
-        "gloss": "overpoweringly, by force",
+        "gloss": "by force, overpoweringly",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāhine",
-        "gloss": "to the conquering one: dative",
+        "gloss": "to the one who conquers: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namo",
-        "gloss": "salutation; homage",
+        "gloss": "homage; namaḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "vayaṁ",
+        "roman": "vayaṃ",
         "gloss": "we",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vaiśravaṇāya",
-        "gloss": "to the son of Viśravas; Kubera",
+        "gloss": "to the son of Viśravas; lord of wealth; Kubera",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kurmahe",
-        "gloss": "we render; we make",
+        "gloss": "we make, we offer",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "'rājādhirājāya' is rājā + adhirāja, literally a king above kings; it, 'prasahyasāhine', and 'vaiśravaṇāya' are dative singular masculine. Vaiśravaṇa is the patronymic \"son of Viśravas,\" used here for Kubera. 'kurmahe' is present middle 1st person plural of 'kṛ'."
+    "grammarNote": ""
   },
   "line-155": {
     "source": "स मे कामान् कामकामाय मह्यम् । कामेश्वरो वैश्रवणो दधातु ।",
@@ -14000,89 +14215,113 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "कामकामाय",
+        "text": "काम",
         "wordIndices": [
           3
         ]
       },
       {
-        "text": "मह्यम्",
+        "text": "कामाय",
         "wordIndices": [
           4
         ]
       },
       {
-        "text": "कामेश्वरो",
+        "text": "मह्यम्",
         "wordIndices": [
           5
         ]
       },
       {
-        "text": "वैश्रवणो",
+        "text": "कामे",
         "wordIndices": [
           6
         ]
       },
       {
-        "text": "दधातु",
+        "text": "श्वरो",
         "wordIndices": [
           7
         ]
+      },
+      {
+        "text": "वैश्रवणो",
+        "wordIndices": [
+          8
+        ]
+      },
+      {
+        "text": "दधातु",
+        "wordIndices": [
+          9
+        ]
       }
     ],
-    "roman": "sa me kāmān kāmakāmāya mahyam | kāmeśvaro vaiśravaṇo dadhātu |",
-    "english": "{0:May he—}{6:Vaiśravaṇa, Kubera, }{5:the Lord of desires—}{7:grant }{4:me, }{3:who long for them, }{1,2:the things I desire.}",
+    "roman": "sa me kāmān kāmakāmāya mahyam kāmeśvaro vaiśravaṇo dadhātu",
+    "english": "{1:My }{2:desires, }{5:for me }{4:who desire }{3:desires, }{0:may he, }{7:the lord }{6:of desires, }{8:Vaiśravaṇa, }{9:grant.}",
     "words": [
       {
         "roman": "sa",
-        "gloss": "he",
+        "gloss": "he; saḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "me",
-        "gloss": "for me; my",
+        "gloss": "my",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāmān",
-        "gloss": "desired things; objects of desire",
-        "concept_key": "kama",
+        "gloss": "desires, things desired: accusative plural",
+        "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "kāmakāmāya",
-        "gloss": "to one who longs for desired things",
+        "roman": "kāma",
+        "gloss": "desires",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kāmāya",
+        "gloss": "to one who desires: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahyam",
-        "gloss": "to me",
+        "gloss": "for me, to me: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "kāmeśvaro",
-        "gloss": "lord of desires",
+        "roman": "kām",
+        "gloss": "desires; kāma",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "eśvaro",
+        "gloss": "lord; īśvaraḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vaiśravaṇo",
-        "gloss": "son of Viśravas; Kubera",
+        "gloss": "son of Viśravas; lord of wealth; Kubera",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dadhātu",
-        "gloss": "may he grant; bestow",
+        "gloss": "may he grant, bestow: imperative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "'kāmān' is accusative plural masculine. 'kāmakāmāya' is kāma + kāma, \"one who desires desires,\" in dative singular agreeing with 'mahyam'. Vaiśravaṇa is the patronymic \"son of Viśravas,\" a name of Kubera. 'dadhātu' is 3sg imperative of 'dhā'."
+    "grammarNote": ""
   },
   "line-156": {
     "source": "कुबेराय वैश्रवणाय महाराजाय नमः ॥",
@@ -14101,24 +14340,30 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "महाराजाय",
+        "text": "महा",
         "wordIndices": [
           2
         ]
       },
       {
-        "text": "नमः",
+        "text": "राजाय",
         "wordIndices": [
           3
         ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          4
+        ]
       }
     ],
-    "roman": "kuberāya vaiśravaṇāya mahārājāya namaḥ ||",
-    "english": "{3:Salutations }{0:unto Kubera, }{1:unto Vaiśravaṇa, }{2:the Great King.}",
+    "roman": "kuberāya vaiśravaṇāya mahārājāya namaḥ",
+    "english": "{0:To Kubera, }{1:to Vaiśravaṇa, }{2:to the great }{3:king, }{4:salutations.}",
     "words": [
       {
         "roman": "kuberāya",
-        "gloss": "to the God of wealth; Kubera",
+        "gloss": "to the lord of wealth; king of the yakṣas; Kubera",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14129,19 +14374,25 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "mahārājāya",
-        "gloss": "unto the great king",
+        "roman": "mahā",
+        "gloss": "great",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "rājāya",
+        "gloss": "to the king: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "All three names are dative singular and are governed by 'namaḥ'. Vaiśravaṇa is not a second figure here: it is Kubera's patronymic, \"son of Viśravas.\""
+    "grammarNote": ""
   },
   "line-157": {
     "source": "ॐ स्वस्ति साम्राज्यं भौज्यं स्वाराज्यं वैराज्यं पारमेष्ठ्यं राज्यं महाराज्यमाधिपत्यमयं समन्तपर्यायी स्यात्",
@@ -14238,54 +14489,54 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "oṁ svasti sāmrājyaṁ bhaujyaṁ svārājyaṁ vairājyaṁ pārameṣṭhyaṁ rājyaṁ mahārājyamādhipatyamayaṁ samantaparyāyī syāt",
-    "english": "{0:Oṁ, }{1:well-being! }{2:Imperial sovereignty, }{3:paramount rule, }{4:autonomous dominion, }{5:sovereign excellence, }{6:the highest station, }{7:kingship, }{8:great }{9:kingship, }{10:and paramount suzerainty—}{14:may }{11:this ruler }{14:be }{13:all-encompassing }{12:all around,}",
+    "roman": "oṃ svasti sāmrājyaṃ bhaujyaṃ svārājyaṃ vairājyaṃ pārameṣṭhyaṃ rājyaṃ mahārājyamādhipatyamayaṃ samantaparyāyī syāt",
+    "english": "{0:Oṃ. }{1:Well-being! }{2:Empire, }{3:bounteous rule, }{4:self-rule, }{5:pre-eminent rule, }{6:the highest station, }{7:kingship, }{8:great }{9:kingship, }{10:overlordship! }{11:May this one, }{13:reaching }{12:to every side, }{14:be}",
     "words": [
       {
-        "roman": "oṁ",
-        "gloss": "Om; sacred primordial syllable",
+        "roman": "oṃ",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svasti",
-        "gloss": "well-being; prosperity",
+        "gloss": "well-being, blessing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "sāmrājyaṁ",
-        "gloss": "universal empire; imperial sovereignty",
+        "roman": "sāmrājyaṃ",
+        "gloss": "empire, rule over all kings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "bhaujyaṁ",
-        "gloss": "paramount rule; enjoyment of domain",
+        "roman": "bhaujyaṃ",
+        "gloss": "bounteous rule, rich in enjoyment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "svārājyaṁ",
-        "gloss": "autonomous dominion; self-rule",
+        "roman": "svārājyaṃ",
+        "gloss": "self-rule, independence",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "vairājyaṁ",
-        "gloss": "sovereign excellence; distinction",
+        "roman": "vairājyaṃ",
+        "gloss": "pre-eminent rule, distinction among kings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "pārameṣṭhyaṁ",
-        "gloss": "supreme creator-rank; highest station",
+        "roman": "pārameṣṭhyaṃ",
+        "gloss": "the highest station; the rank of Parameṣṭhin, the Creator",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "rājyaṁ",
-        "gloss": "kingship; royal rule",
+        "roman": "rājyaṃ",
+        "gloss": "kingship",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14303,36 +14554,36 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādhipatyam",
-        "gloss": "paramount suzerainty, overlordship",
+        "gloss": "overlordship, supreme lordship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "ayaṁ",
-        "gloss": "this [ruler]",
+        "roman": "ayaṃ",
+        "gloss": "this one, the king being consecrated",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samanta",
-        "gloss": "on every side, all around",
+        "gloss": "every side, all around",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paryāyī",
-        "gloss": "encompassing",
+        "gloss": "reaching round, encompassing: with “this one”",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "syāt",
-        "gloss": "may [he] be; may there be",
+        "gloss": "may he be: optative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "'mahārājyamādhipatyamayaṁ' is sandhi of 'mahārājyam' + 'ādhipatyam' + 'ayam'. 'syāt' is 3sg potential/optative of root 'as' (to be)."
+    "grammarNote": ""
   },
   "line-158": {
     "source": "सार्वभौमः सार्वायुष आन्तादापरार्धात् पृथिव्यै समुद्रपर्यन्ताया",
@@ -14394,47 +14645,47 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sārvabhaumaḥ sārvāyuṣa āntādāparārdhāt pṛthivyai samudraparyantāyā",
-    "english": "{0:a universal }{1:monarch, }{3:endowed with }{2:full }{3:lifespan }{4:unto }{5:the furthest }{4:limit }{5:of time, }{6:over the earth }{8:extending }{7:to the ocean,}",
+    "english": "{1:sovereign of }{0:the whole }{1:earth, }{2:of full }{3:life, }{4:to the end, }{5:to time’s farthest reach, }{6:of the earth }{8:bounded }{7:by the ocean}",
     "words": [
       {
         "roman": "sārva",
-        "gloss": "universal, over all; from sarva",
+        "gloss": "all, whole; from sarva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaumaḥ",
-        "gloss": "monarch of the earth; from bhūmi, earth",
+        "gloss": "lord of the earth; from bhūmi",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sārv",
-        "gloss": "full, entire; from sarva, joined a + ā",
+        "gloss": "full, whole; from sarva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āyuṣa",
-        "gloss": "endowed with a lifespan; āyuṣaḥ",
+        "gloss": "having a span of life; āyuṣaḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āntād",
-        "gloss": "unto the end, limit; ā + antāt, ablative",
+        "gloss": "up to the end; ā + antāt, ablative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āparārdhāt",
-        "gloss": "up to the furthest measure of time; ā + parārdhāt, ablative",
+        "gloss": "up to the farthest measure of time; ā + parārdhāt, ablative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pṛthivyai",
-        "gloss": "of the earth",
+        "gloss": "of the earth: feminine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14446,15 +14697,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "paryantāyā",
-        "gloss": "extending to, bounded by; paryantāyāḥ",
+        "gloss": "having as its boundary; paryantāyāḥ, with “earth”",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "'āntādāparārdhāt' is sandhi of 'ā antāt' (up to the end) + 'ā parārdhāt' (up to the cosmic half/infinity). 'pṛthivyai samudraparyantāyāḥ' is genitive/dative singular feminine."
+    "grammarNote": ""
   },
   "line-159": {
-    "source": "एकराळिति तदप्येष श्लोकोऽभिगीतो मरुतः परिवेष्टारो मरुत्तस्यावसन् गृहे । आविक्षितस्य कामप्रेर्विश्वेदेवाः सभासद इति ॥",
+    "source": "एकराळिति तदप्येष श्लोकोऽभिगीतो मरुतः परिवेष्टारो मरुत्तस्यावसन् गृहे । आविक्षितस्य कामप्रेर्विश्वे देवाः सभासद इति ॥",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
@@ -14566,20 +14817,26 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "सभासद",
+        "text": "सभा",
         "wordIndices": [
           18
         ]
       },
       {
-        "text": "इति",
+        "text": "सद",
         "wordIndices": [
           19
         ]
+      },
+      {
+        "text": "इति",
+        "wordIndices": [
+          20
+        ]
       }
     ],
-    "roman": "ekarāḷiti tadapyeṣa śloko'bhigīto marutaḥ pariveṣṭāro maruttasyāvasan gṛhe | āvikṣitasya kāmaprerviśvedevāḥ sabhāsada iti ||",
-    "english": "{0:‘the sole }{1:sovereign!’ }{3:Regarding that, }{5:this }{6:verse }{7:is }{4:also }{7:sung: }{8:‘The Maruts }{9:were attendants }{11:dwelling }{12:in the house }{10:of Marutta, }{13:son of Avikṣit, }{15:the fulfiller }{14:of desires, }{16:and all }{17:the gods }{18:were courtiers.’ }{2,19:Thus.}",
+    "roman": "ekarāḷiti tadapyeṣa śloko'bhigīto marutaḥ pariveṣṭāro maruttasyavasan gṛhe āvikṣitasya kāmaprerviśve devāḥ sabhāsada iti",
+    "english": "{0:the sole }{1:king: }{2:thus. }{3:On that }{4:too }{5:this }{6:verse }{7:is sung: }{8:“The Maruts, }{9:serving the food, }{11:dwelt }{12:in the house }{10:of Marutta, }{13:Avikṣit’s son, }{15:fulfiller }{14:of desires; }{16:all }{17:the gods }{19:sat }{18:in his assembly”—}{20:thus.}",
     "words": [
       {
         "roman": "eka",
@@ -14589,79 +14846,79 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāḷ",
-        "gloss": "sovereign; rāṭ, ṭ changed to ḷ before a vowel",
+        "gloss": "king; rāṭ, ṭ becoming ḷ before a vowel",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "iti",
-        "gloss": "thus: closes the quotation",
+        "gloss": "thus: closes the words of blessing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tad",
-        "gloss": "regarding that; tat",
+        "gloss": "on that; tat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apy",
-        "gloss": "also; api, i changed to y before a vowel",
+        "gloss": "too, also; api",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "eṣa",
-        "gloss": "this; eṣaḥ",
+        "gloss": "this; eṣaḥ, with “verse”",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śloko",
-        "gloss": "traditional verse; ślokaḥ",
+        "gloss": "verse; ślokaḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "'bhigīto",
-        "gloss": "is sung, recited; abhigītaḥ, its first a elided",
+        "gloss": "is sung, celebrated; abhigītaḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "marutaḥ",
-        "gloss": "the Maruts; storm deities",
+        "gloss": "storm gods, Indra’s companions; the Maruts",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pariveṣṭāro",
-        "gloss": "servers; attendants at the feast",
+        "gloss": "those who serve food at a feast; pariveṣṭāraḥ, plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maruttasy",
-        "gloss": "of Marutta; maruttasya, genitive, joined a + ā",
+        "gloss": "of the king Marutta; maruttasya, genitive",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "āvasan",
-        "gloss": "dwelt, resided: imperfect, third plural",
+        "roman": "avasan",
+        "gloss": "dwelt: third plural, past",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gṛhe",
-        "gloss": "in the palace; in the house",
+        "gloss": "in the house: locative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āvikṣitasya",
-        "gloss": "of the son of Avikshit",
+        "gloss": "of the son of Avikṣit; Marutta: genitive",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14673,36 +14930,42 @@ window.SONG_LINES = {
       },
       {
         "roman": "prer",
-        "gloss": "of the fulfiller; preḥ, genitive of pri",
+        "gloss": "of the one who fulfils; preḥ, genitive",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "viśve",
-        "gloss": "all",
+        "gloss": "all: plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "devāḥ",
-        "gloss": "the gods: nominative plural",
+        "gloss": "the gods: plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "sabhāsada",
-        "gloss": "courtiers; council members",
+        "roman": "sabhā",
+        "gloss": "assembly, court",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sada",
+        "gloss": "sitting in; sadaḥ, plural: courtiers",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "iti",
-        "gloss": "thus",
+        "gloss": "thus: closes the verse",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "'ekarāḷiti' = 'ekarāṭ' (sole ruler) + 'iti'. 'tadapyeṣa' = 'tat' + 'api' + 'eṣa'. 'śloko'bhigīto' = 'ślokaḥ' + 'abhigītaḥ'. 'maruttasyāvasan' = 'maruttasya' + 'avasan' (3pl imperfect of 'vas'). 'kāmaprerviśvedevāḥ' = 'kāmapreḥ' (genitive of kāmaprī) + 'viśvedevāḥ'."
+    "grammarNote": ""
   },
   "line-160": {
     "source": "श्री नारायण वासुदेवाय सच्चिदानन्द सद्गुरु साईनाथ महाराज की जय",
@@ -14924,8 +15187,8 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "karacaraṇakṛtaṁ vākkāyajaṁ karmajaṁ vā śravaṇanayanajaṁ vā mānasaṁ vāparādham |",
-    "english": "{15:Whatever wrong I have done—}{2:whether }{0:with my hands }{1:or feet, }{5:through }{3:speech }{4:or body, }{8:or }{7:through }{6:my actions, }{12:or }{11:through }{9:hearing }{10:or sight, }{14:or }{13:in my mind—}",
+    "roman": "karacaraṇakṛtaṃ vākkāyajaṃ karmajaṃ vā śravaṇanayanajaṃ vā mānasaṃ vāparādham",
+    "english": "{2:Done }{0:with hands }{1:or feet, }{5:born }{3:of speech }{4:or body, }{8:or }{7:born }{6:of deeds, }{12:whether }{11:born }{9:of the ears }{10:or eyes }{14:or }{13:of the mind—}{15:whatever the offence,}",
     "words": [
       {
         "roman": "kara",
@@ -14940,8 +15203,8 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "kṛtaṁ",
-        "gloss": "done by",
+        "roman": "kṛtaṃ",
+        "gloss": "done with: with “offence”",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14958,19 +15221,19 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "jaṁ",
+        "roman": "jaṃ",
         "gloss": "born of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karma",
-        "gloss": "action, duties",
+        "gloss": "deeds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "jaṁ",
+        "roman": "jaṃ",
         "gloss": "born of",
         "concept_key": "",
         "preserve_in_english": false
@@ -14989,12 +15252,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "nayana",
-        "gloss": "eyes",
+        "gloss": "eyes, sight",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "jaṁ",
+        "roman": "jaṃ",
         "gloss": "born of",
         "concept_key": "",
         "preserve_in_english": false
@@ -15006,25 +15269,25 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "mānasaṁ",
-        "gloss": "mental; born of the mind",
+        "roman": "mānasaṃ",
+        "gloss": "of the mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vā",
-        "gloss": "or; joined ā + a",
+        "gloss": "or",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parādham",
-        "gloss": "[any] transgression, fault; aparādham",
+        "gloss": "offence; aparādham, accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Compound adjectives in accusative singular neuter/masculine agreeing with the patient aparādham (acc. sg. masc./neut.). Dīrgha sandhi in vāparādham (vā + aparādham)."
+    "grammarNote": ""
   },
   "line-162": {
     "source": "विहितमविहितं वा सर्वमेतत्क्षमस्व जय जय करुणाब्धे श्रीप्रभो साईनाथ ॥",
@@ -15109,18 +15372,18 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "vihitamavihitaṁ vā sarvametatkṣamasva jaya jaya karuṇābdhe śrīprabho sāīnātha ||",
-    "english": "{0:whether in prescribed acts }{2:or }{1:unprescribed ones—}{5:forgive }{3:all }{4:this! }{6:Victory, }{7:victory, }{9:O ocean }{8:of compassion, }{10:O glorious }{11:Lord, }{12:O Sāīnātha!}",
+    "roman": "vihitamavihitaṃ vā sarvametatkṣamasva jaya jaya karuṇābdhe śrīprabho sāīnātha",
+    "english": "{0:in what is prescribed }{2:or }{1:what is not, }{5:forgive }{3:all }{4:this. }{6:Victory, }{7:victory, }{9:O ocean }{8:of compassion, }{10:O holy }{11:Lord }{12:Sāīnātha!}",
     "words": [
       {
         "roman": "vihitam",
-        "gloss": "prescribed",
+        "gloss": "prescribed, enjoined",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "avihitaṁ",
-        "gloss": "unprescribed, forbidden",
+        "roman": "avihitaṃ",
+        "gloss": "not prescribed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15132,7 +15395,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarvam",
-        "gloss": "all",
+        "gloss": "all: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15144,25 +15407,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṣamasva",
-        "gloss": "forgive!: imperative",
+        "gloss": "forgive: imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "triumph! / be victorious!",
+        "gloss": "victory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "triumph! / be victorious!",
+        "gloss": "victory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karuṇ",
-        "gloss": "compassion; karuṇā, joined ā + a",
+        "gloss": "compassion; karuṇā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15174,7 +15437,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrī",
-        "gloss": "glorious",
+        "gloss": "holy, glorious",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15186,12 +15449,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīnātha",
-        "gloss": "O master and protector; Śirḍī Sāī Bābā",
+        "gloss": "holy master and protector; Śirḍī Sāī Bābā: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Internal sandhi: vihitam + avihitaṁ -> vihitamavihitaṁ; sarvam + etat + kṣamasva -> sarvametatkṣamasva. kṣamasva is 2nd sg. imperative ātmanepada of root kṣam. Vocative singulars: karuṇābdhe (from -i stem), śrīprabho (from -u stem), sāīnātha (from -a stem)."
+    "grammarNote": ""
   },
   "line-163": {
     "source": "श्री सच्चिदानन्द सद्गुरु साईनाथ महाराज की जय",

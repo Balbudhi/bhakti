@@ -713,7 +713,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lokaika",
-        "gloss": "worlds and the one pair alone",
+        "gloss": "worlds; and alone, you two and no other",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -817,7 +817,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaṅkālakalyāṇavapurdharābhyām",
-    "english": "{3:who take }{2:two forms, }{0:one of bare bones, }{1:one of auspicious beauty,}",
+    "english": "{3:who bear }{2:two forms, }{0:one of bare bones, }{1:one of auspicious beauty,}",
     "words": [
       {
         "roman": "kaṅkāla",
@@ -956,7 +956,7 @@ window.SONG_LINES = {
     "grammarNote": ""
   },
   "garlands": {
-    "source": "बिल्वच्छदामल्लिकादामभृद्भ्याम्",
+    "source": "बिल्वच्छदामल्लिकदामभृद्भ्याम्",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
@@ -972,7 +972,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "मल्लिका",
+        "text": "मल्लिक",
         "wordIndices": [
           2
         ]
@@ -990,7 +990,7 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "bilvacchadāmallikādāmabhṛdbhyām",
+    "roman": "bilvacchadāmallikadāmabhṛdbhyām",
     "english": "{4:who wear }{3:garlands }{0:of bael }{1:leaves }{2:and jasmine,}",
     "words": [
       {
@@ -1006,8 +1006,8 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "mallikā",
-        "gloss": "jasmine blossoms",
+        "roman": "mallika",
+        "gloss": "jasmine blossoms; mallikā, shortened for the metre",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1223,10 +1223,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 37.45,
-    "end": 49.0
+    "end": 49
   },
   {
-    "start": 49.0,
+    "start": 49,
     "end": 54.8
   },
   {
