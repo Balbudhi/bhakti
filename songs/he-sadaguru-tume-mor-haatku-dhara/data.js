@@ -18,11 +18,11 @@ window.SONG_META = {
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/he-sadaguru-tume-mor-haatku-dhara.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/eb9b67db65f472970954b3646e405670a914bc068afa0961918e501ed0405353.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/he-sadaguru-tume-mor-haatku-dhara.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/2a86704ed49ea1c2bfedd9bd8a8acdd14722775c00b96a4e456ddf49b3a01f80.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -2324,75 +2324,75 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 0,
-    "end": 54.58
+    "start": 24.19,
+    "end": 78.77
   },
   {
-    "start": 54.58,
-    "end": 67
+    "start": 78.77,
+    "end": 91.19
   },
   {
-    "start": 67,
-    "end": 75.03
+    "start": 91.19,
+    "end": 99.22
   },
   {
-    "start": 75.03,
-    "end": 85.515
+    "start": 99.22,
+    "end": 109.705
   },
   {
-    "start": 85.515,
-    "end": 101.04
+    "start": 109.705,
+    "end": 125.23
   },
   {
-    "start": 101.04,
-    "end": 113.6
+    "start": 125.23,
+    "end": 137.79
   },
   {
-    "start": 113.6,
-    "end": 121.59
+    "start": 137.79,
+    "end": 145.78
   },
   {
-    "start": 121.59,
-    "end": 154.85
+    "start": 145.78,
+    "end": 179.04
   },
   {
-    "start": 154.85,
-    "end": 185.9
+    "start": 179.04,
+    "end": 210.09
   },
   {
-    "start": 185.9,
-    "end": 201.33
+    "start": 210.09,
+    "end": 225.52
   },
   {
-    "start": 201.33,
-    "end": 214.05
+    "start": 225.52,
+    "end": 238.24
   },
   {
-    "start": 214.05,
-    "end": 221.815
+    "start": 238.24,
+    "end": 246.005
   },
   {
-    "start": 221.815,
-    "end": 254.965
+    "start": 246.005,
+    "end": 279.155
   },
   {
-    "start": 254.965,
-    "end": 286.18
+    "start": 279.155,
+    "end": 310.37
   },
   {
-    "start": 286.18,
-    "end": 301.53
+    "start": 310.37,
+    "end": 325.72
   },
   {
-    "start": 301.53,
-    "end": 314.33
+    "start": 325.72,
+    "end": 338.52
   },
   {
-    "start": 314.33,
-    "end": 322.07
+    "start": 338.52,
+    "end": 346.26
   },
   {
-    "start": 322.07,
-    "end": 366.349
+    "start": 346.26,
+    "end": 390.531
   }
 ];

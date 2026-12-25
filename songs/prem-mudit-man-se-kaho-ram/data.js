@@ -24,11 +24,11 @@ window.SONG_META = {
   "sourceUrl": "https://www.youtube.com/watch?v=YeZQhJtcmrw",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/49bf8d3e77b205f9f06651672ffd3e4feedd13ddf459b226a5d7f3d5d97bd24a.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0835802ec4441b9a9654184095cb808410317940cf6ae7a780e1a939bdda34f6.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/aba415f0b874a69add7062a38d8a402fcdb5e2b718c384a6a84ad5df91b19d0c.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/fc20300e2c6e1982b1f736960a0cc19e6984dbaa2bc3fe17226630afb8f850d9.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -1476,10 +1476,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 69.74,
-    "end": 87.0
+    "end": 87
   },
   {
-    "start": 87.0,
+    "start": 87,
     "end": 115.36
   },
   {
@@ -1508,122 +1508,122 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 175.6,
-    "end": 225.85
+    "end": 228.74
   },
   {
-    "start": 225.85,
-    "end": 248.29
+    "start": 228.74,
+    "end": 251.18
   },
   {
-    "start": 248.29,
-    "end": 255.99
+    "start": 251.18,
+    "end": 258.88
   },
   {
-    "start": 255.99,
-    "end": 263.15
+    "start": 258.88,
+    "end": 266.04
   },
   {
-    "start": 263.15,
-    "end": 277.83
+    "start": 266.04,
+    "end": 280.72
   },
   {
-    "start": 277.83,
-    "end": 285.33
+    "start": 280.72,
+    "end": 288.22
   },
   {
-    "start": 285.33,
-    "end": 288.39
+    "start": 288.22,
+    "end": 291.28
   },
   {
-    "start": 288.39,
-    "end": 292.29
+    "start": 291.28,
+    "end": 295.18
   },
   {
-    "start": 292.29,
-    "end": 334.79
+    "start": 295.18,
+    "end": 337.68
   },
   {
-    "start": 334.79,
-    "end": 342.21
+    "start": 337.68,
+    "end": 345.1
   },
   {
-    "start": 342.21,
-    "end": 346.33
+    "start": 345.1,
+    "end": 349.22
   },
   {
-    "start": 346.33,
-    "end": 353.51
+    "start": 349.22,
+    "end": 356.4
   },
   {
-    "start": 353.51,
-    "end": 361.13
+    "start": 356.4,
+    "end": 364.02
   },
   {
-    "start": 361.13,
-    "end": 368.45
+    "start": 364.02,
+    "end": 371.34
   },
   {
-    "start": 368.45,
-    "end": 376.07
+    "start": 371.34,
+    "end": 378.96
   },
   {
-    "start": 376.07,
-    "end": 387.17
+    "start": 378.96,
+    "end": 390.06
   },
   {
-    "start": 387.17,
-    "end": 401.17
+    "start": 390.06,
+    "end": 404.06
   },
   {
-    "start": 401.17,
-    "end": 408.37
+    "start": 404.06,
+    "end": 411.26
   },
   {
-    "start": 408.37,
-    "end": 419.31
+    "start": 411.26,
+    "end": 422.2
   },
   {
-    "start": 419.31,
-    "end": 422.89
+    "start": 422.2,
+    "end": 425.78
   },
   {
-    "start": 422.89,
-    "end": 437.37
+    "start": 425.78,
+    "end": 440.26
   },
   {
-    "start": 437.37,
-    "end": 444.85
+    "start": 440.26,
+    "end": 447.74
   },
   {
-    "start": 444.85,
-    "end": 451.89
+    "start": 447.74,
+    "end": 454.78
   },
   {
-    "start": 451.89,
-    "end": 466.15
+    "start": 454.78,
+    "end": 469.04
   },
   {
-    "start": 466.15,
-    "end": 470.11
+    "start": 469.04,
+    "end": 473
   },
   {
-    "start": 470.11,
-    "end": 473.35
+    "start": 473,
+    "end": 476.24
   },
   {
-    "start": 473.35,
-    "end": 483.55
+    "start": 476.24,
+    "end": 486.44
   },
   {
-    "start": 483.55,
-    "end": 492.21
+    "start": 486.44,
+    "end": 495.1
   },
   {
-    "start": 492.21,
-    "end": 495.49
+    "start": 495.1,
+    "end": 498.38
   },
   {
-    "start": 495.49,
-    "end": 521.32
+    "start": 498.38,
+    "end": 524.221
   }
 ];
