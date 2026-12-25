@@ -28,6 +28,7 @@ const path = require("node:path");
     const playback = {
       play(...args) { calls.play++; calls.playArgs.push(args); audio.paused = false; emit("bhakti:playback-state"); },
       pause() { calls.pause++; audio.paused = true; playing = false; emit("bhakti:playback-state"); },
+      seek(time, fast) { if (fast) audio.fastSeek(time); else audio.currentTime = time; },
       isPlaying: () => playing && !audio.paused && !audio.ended,
     };
     const handlers = {};

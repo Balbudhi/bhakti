@@ -1479,7 +1479,33 @@ function getPlaybackController(audio) {
     const event = new CustomEvent("bhakti:playback-problem", { cancelable: true, detail: { message, advance } });
     if (audio.dispatchEvent(event)) showControlStatus(message);
   };
+  // An installed iPhone app can lose its background audio session at a
+  // native end. Arm the element's own loop during the last part of a track
+  // only when the queue has another occurrence. The browser's return to the
+  // start, never proximity to the end, is the signal to change sources.
+  let continuous = false;
+  const disarm = () => { if (audio.loop) audio.loop = false; };
+  const seek = (position, fast = false) => {
+    disarm(); // Explicit rewinds must never count as a native loop.
+    if (fast && typeof audio.fastSeek === "function") audio.fastSeek(position);
+    else audio.currentTime = position;
+  };
+  const canContinue = () => continuous && activeRequest() && audio.readyState >= 1
+    && !audio.error && audioSession?.state !== "interrupted"
+    && Number.isFinite(audio.duration) && audio.duration > 0;
+  const armContinuation = () => {
+    if (canContinue() && !audio.seeking && !audio.loop
+      && audio.currentTime >= audio.duration * 0.75 && audio.currentTime < audio.duration) {
+      audio.loop = true;
+    }
+  };
+  const setContinuation = enabled => {
+    continuous = enabled;
+    if (enabled) armContinuation();
+    else disarm();
+  };
   const cancelRequest = () => {
+    disarm();
     request++;
     intent = false;
     awaitingMotion = false;
@@ -1517,11 +1543,11 @@ function getPlaybackController(audio) {
     if (!intent) {
       // A paused reload may finish before the next Play. Keep its position
       // without resurrecting a cancelled request or starting playback.
-      if (audio.paused && !failed && pausedAt > 0 && audio.currentTime === 0) audio.currentTime = pausedAt;
+      if (audio.paused && !failed && pausedAt > 0 && audio.currentTime === 0) seek(pausedAt);
       return;
     }
     if (pendingSeek === null) return;
-    audio.currentTime = pendingSeek;
+    seek(pendingSeek);
     observedTime = audio.currentTime;
     pendingSeek = null;
   };
@@ -1688,13 +1714,26 @@ function getPlaybackController(audio) {
     if (wasPlaying || progressTimer === null) startMonitoring();
     notify();
   });
-  const finish = () => {
-    // A late ended may belong to the old source, after load() or repeat.
-    if (!intent || !audio.ended) return;
+  const complete = () => {
     cancelRequest();
     notify();
     audio.dispatchEvent(new CustomEvent("bhakti:playback-ended"));
   };
+  const finish = () => {
+    // A late ended may belong to the old source, after load() or repeat.
+    if (intent && audio.ended) complete();
+  };
+  const checkWrap = () => {
+    if (audio.loop && canContinue() && audio.currentTime < Math.min(2, audio.duration / 4)) {
+      complete(); // Disarm before the synchronous queue handoff.
+    }
+  };
+  audio.addEventListener("seeking", checkWrap);
+  audio.addEventListener("seeked", checkWrap);
+  audio.addEventListener("timeupdate", checkWrap);
+  audio.addEventListener("timeupdate", armContinuation);
+  audio.addEventListener("playing", armContinuation);
+  audio.addEventListener("seeked", armContinuation);
   audio.addEventListener("pause", () => {
     if (!audio.paused) return; // A queued pause may belong to the replaced recording.
     if (audio.ended) {
@@ -1709,6 +1748,7 @@ function getPlaybackController(audio) {
   });
   audio.addEventListener("ended", finish);
   audio.addEventListener("emptied", () => {
+    disarm();
     playing = false;
     notify(); // load() can queue this after the latest play/seek request.
   });
@@ -1734,8 +1774,12 @@ function getPlaybackController(audio) {
   host?.addEventListener("online", refreshMonitoring);
   host?.addEventListener("pageshow", refreshMonitoring);
   host?.addEventListener("pagehide", stopMonitoring);
-  audioSession?.addEventListener?.("statechange", refreshMonitoring);
-  const controller = Object.freeze({ play, pause, reset,
+  audioSession?.addEventListener?.("statechange", () => {
+    if (audioSession.state === "interrupted") disarm();
+    else armContinuation();
+    refreshMonitoring();
+  });
+  const controller = Object.freeze({ play, pause, reset, seek, setContinuation,
     isPlaying: () => playing && !audio.paused && !audio.ended,
     isPending: () => intent && !playing,
   });
@@ -1815,7 +1859,7 @@ function setupAudioPlayer() {
   const seekTo = position => {
     const length = seekableDuration();
     if (!length || !Number.isFinite(position)) return;
-    audio.currentTime = Math.max(0, Math.min(length, position));
+    playback.seek(Math.max(0, Math.min(length, position)));
     updateTime();
   };
   progEl.addEventListener("keydown", e => {

@@ -32,7 +32,7 @@ function setup(length = 125) {
   const document = { getElementById: id => ids[id], createElement: () => element(), addEventListener() {} };
   vm.runInNewContext(source.slice(start, end) + "setupAudioPlayer(); setupAudioPlayer();", { document, getPlaybackController: () => ({
     isPlaying: () => false, isPending: () => false,
-    play() { transportCalls++; }, pause() { transportCalls++; },
+    seek(time) { audio.currentTime = time; }, play() { transportCalls++; }, pause() { transportCalls++; },
   }) });
   const press = key => {
     let prevented = false;

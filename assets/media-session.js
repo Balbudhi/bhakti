@@ -38,8 +38,7 @@ export function attach({ audio, playback, getSong, canPrevious, canNext, previou
   const seek = (time, fast = false) => {
     if (!getSong() || !ready() || !Number.isFinite(time)) return;
     const position = Math.max(0, Math.min(audio.duration, time));
-    if (fast && typeof audio.fastSeek === "function") audio.fastSeek(position);
-    else audio.currentTime = position;
+    playback.seek(position, fast);
     syncPosition();
   };
   const handlers = {

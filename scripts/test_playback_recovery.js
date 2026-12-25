@@ -285,6 +285,32 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
     assert.equal(app.requests.length, 1, "Switching apps must not resume a pause");
     return {...app, actions, media: session};
   }
+  // Native controls, interruptions and loss of metadata can all move the
+  // clock to the beginning without the browser actually looping.
+  for (const reason of ["seek", "pause", "interrupted", "evicted", "error", "reset", "wrap"]) {
+    app = pausedInBackground();
+    let completions = 0;
+    app.audio.addEventListener("bhakti:playback-ended", () => completions++);
+    app.playback.setContinuation(true);
+    app.actions.play();
+    app.audio.emit("playing");
+    app.audio.currentTime = 239.75;
+    app.audio.emit("timeupdate");
+    assert.equal(app.audio.loop, true);
+    if (reason === "seek") app.actions.seekto({seekTime: 0});
+    if (reason === "pause") app.actions.pause();
+    if (reason === "interrupted") {
+      app.session.state = "interrupted";
+      app.session.emit("statechange");
+    }
+    if (reason === "evicted") { app.audio.readyState = 0; app.audio.emit("emptied"); }
+    if (reason === "error") app.audio.error = {code: 2};
+    if (reason === "reset") app.playback.reset();
+    app.audio.currentTime = 0;
+    for (const event of ["seeking", "timeupdate", "seeked"]) app.audio.emit(event);
+    assert.equal(completions, reason === "wrap" ? 1 : 0, reason);
+    app.playback.pause();
+  }
   for (const path of ["handler", "native", "unsettled"]) {
     app = pausedInBackground();
     if (path === "native") app.audio.play();
