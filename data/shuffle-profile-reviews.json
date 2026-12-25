@@ -277118,6 +277118,50 @@
     },
     "7c5595d8": {
       "slug": "akashi-zep-ghe-re-pakhara",
+      "semantic": {
+        "assessment": "reviewed",
+        "outcome": "known",
+        "inputHash": "d24963f907237b945fc020a64f1fceb31979001a9815a0653a0358ce890af9c9",
+        "method": {
+          "id": "source-grounded-semantic-review",
+          "version": 4,
+          "model": "google/gemini-3.7-flash",
+          "fingerprint": "9ba75380b2d80aca6114f0faac0f0e34a038303da72333e8cbc997fcd7aa7bb8",
+          "projectionVersion": 3,
+          "projectionFingerprint": "b704a519139e12c8e619e509c7c4a8f3e8666dcfd08b514e84a48c9308a09527"
+        },
+        "review": {
+          "kind": "independent-model",
+          "recordHash": "cb9c84f873e0869fb026d5a4954af60ec976ae639e41058737e03a0f69ce3ed5",
+          "extractionRequestIds": [
+            "80a141d5bc18411eb49869c8fe8a9e30"
+          ],
+          "reviewRequestIds": [
+            "ee8b129e0e9c4d76a7a0a6ebe4eac966"
+          ],
+          "coveredLineCount": 22
+        },
+        "features": {
+          "themes": [
+            {
+              "id": "theme.detachment",
+              "weight": 0.4166666666666667
+            },
+            {
+              "id": "theme.ethical_conduct",
+              "weight": 0.16666666666666669
+            },
+            {
+              "id": "theme.liberation",
+              "weight": 0.4166666666666667
+            }
+          ],
+          "actions": [],
+          "subjects": []
+        },
+        "qualificationVersion": 1,
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+      },
       "audio": {
         "inputHash": "8e732b68c64d832120e74b7c581ef4805f0c57267806ff6bbdd0d9fc21a6ead5",
         "mediaSha256": "3cf16d32b97e29e5694a36ed846c43211a5ca1e95c02d75387f0c81a7ce582b3",
@@ -277166,300 +277210,6 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
-      },
-      "semantic": {
-        "assessment": "reviewed",
-        "outcome": "known",
-        "inputHash": "bc44b9cff662fca99e3f547788c4b1c755b2e07eca46ed0bfeba52fc805d4233",
-        "method": {
-          "id": "source-grounded-semantic-review",
-          "version": 4,
-          "model": "google/gemini-3.7-flash",
-          "fingerprint": "9ba75380b2d80aca6114f0faac0f0e34a038303da72333e8cbc997fcd7aa7bb8",
-          "projectionVersion": 3,
-          "projectionFingerprint": "b704a519139e12c8e619e509c7c4a8f3e8666dcfd08b514e84a48c9308a09527"
-        },
-        "review": {
-          "kind": "independent-model",
-          "recordHash": "818ff15454918c6e660db280a29d21652b0050e88db8fdebda8d3d9a32c7e7ab",
-          "extractionRequestIds": [
-            "5ce7330d62d64ff6acad6b92fc98bf34"
-          ],
-          "reviewRequestIds": [
-            "11558668b3234052bb1bc100a694d4f9"
-          ],
-          "coveredLineCount": 22
-        },
-        "features": {
-          "themes": [
-            {
-              "id": "theme.detachment",
-              "weight": 0.4166666666666667
-            },
-            {
-              "id": "theme.ethical_conduct",
-              "weight": 0.16666666666666669
-            },
-            {
-              "id": "theme.liberation",
-              "weight": 0.4166666666666667
-            }
-          ],
-          "actions": [],
-          "subjects": []
-        },
-        "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
-        "editorialReview": {
-          "kind": "independent-assistant",
-          "inputHash": "bc44b9cff662fca99e3f547788c4b1c755b2e07eca46ed0bfeba52fc805d4233",
-          "baseFeaturesHash": "4e139594bfdfe5638330226f9467a8cafb718ce525c15d0ad73b8b13b6e16f22",
-          "evidenceHash": "6d58848852faba43a37738cbea4940d7b1cdc872e480fb88dcea93d1c1cd99e3"
-        },
-        "editorialAdjustments": [],
-        "editorialTextRevision": {
-          "version": 1,
-          "priorLines": {
-            "ha-kuthavara-vedya-ghesi-asara": {
-              "source": "हा कुठवर वेड्या घेशी आसरा",
-              "sourceLanguage": "mr",
-              "roman": "hā kuṭhavara veḍyā gheśī āsarā",
-              "english": "{1:How long,}{2: O foolish one,}{3: will you take}{0: this}{4: shelter?}",
-              "words": [
-                {
-                  "roman": "hā",
-                  "gloss": "this"
-                },
-                {
-                  "roman": "kuṭhavara",
-                  "gloss": "how long / up to what point"
-                },
-                {
-                  "roman": "veḍyā",
-                  "gloss": "O foolish one"
-                },
-                {
-                  "roman": "gheśī",
-                  "gloss": "you will take / you take"
-                },
-                {
-                  "roman": "āsarā",
-                  "gloss": "shelter / refuge"
-                }
-              ],
-              "grammarNote": "Rhetorical interrogative clause; 'veḍyā' is vocative masculine singular; 'gheśī' is a 2nd-person singular poetic present/future form.",
-              "sourceWords": [
-                {
-                  "text": "हा",
-                  "wordIndices": [
-                    0
-                  ]
-                },
-                {
-                  "text": "कुठवर",
-                  "wordIndices": [
-                    1
-                  ]
-                },
-                {
-                  "text": "वेड्या",
-                  "wordIndices": [
-                    2
-                  ]
-                },
-                {
-                  "text": "घेशी",
-                  "wordIndices": [
-                    3
-                  ]
-                },
-                {
-                  "text": "आसरा",
-                  "wordIndices": [
-                    4
-                  ]
-                }
-              ]
-            },
-            "ghara-kasale-hi-tara-kara": {
-              "source": "घर कसले ही तर कारा",
-              "sourceLanguage": "mr",
-              "roman": "ghara kasale hī tara kārā",
-              "english": "{1:What kind of }{0:home is this? }{3:Rather, }{2:this }{4:is a prison!}",
-              "words": [
-                {
-                  "roman": "ghara",
-                  "gloss": "house / home"
-                },
-                {
-                  "roman": "kasale",
-                  "gloss": "what kind of / no real"
-                },
-                {
-                  "roman": "hī",
-                  "gloss": "this"
-                },
-                {
-                  "roman": "tara",
-                  "gloss": "rather / on the contrary"
-                },
-                {
-                  "roman": "kārā",
-                  "gloss": "prison / captivity"
-                }
-              ],
-              "grammarNote": "Rhetorical contrastive statement; 'kasale' functions as a dismissive interrogative, and feminine 'hī' agrees with predicate noun 'kārā'.",
-              "sourceWords": [
-                {
-                  "text": "घर",
-                  "wordIndices": [
-                    0
-                  ]
-                },
-                {
-                  "text": "कसले",
-                  "wordIndices": [
-                    1
-                  ]
-                },
-                {
-                  "text": "ही",
-                  "wordIndices": [
-                    2
-                  ]
-                },
-                {
-                  "text": "तर",
-                  "wordIndices": [
-                    3
-                  ]
-                },
-                {
-                  "text": "कारा",
-                  "wordIndices": [
-                    4
-                  ]
-                }
-              ]
-            },
-            "ja-olanduniya-sarita-sagara": {
-              "source": "जा ओलांडुनिया सरिता सागरा",
-              "sourceLanguage": "mr",
-              "roman": "jā olāṇḍuniyā saritā sāgarā",
-              "english": "{0:go,}{1: crossing over}{2: the rivers}{3: and oceans!}",
-              "words": [
-                {
-                  "roman": "jā",
-                  "gloss": "go"
-                },
-                {
-                  "roman": "olāṇḍuniyā",
-                  "gloss": "having crossed over"
-                },
-                {
-                  "roman": "saritā",
-                  "gloss": "rivers"
-                },
-                {
-                  "roman": "sāgarā",
-                  "gloss": "oceans / seas"
-                }
-              ],
-              "grammarNote": "Conjunctive participial construction with archaic/poetic absolutive suffix '-uniyā' ('olāṇḍuniyā') preceding imperative verb 'jā'.",
-              "sourceWords": [
-                {
-                  "text": "जा",
-                  "wordIndices": [
-                    0
-                  ]
-                },
-                {
-                  "text": "ओलांडुनिया",
-                  "wordIndices": [
-                    1
-                  ]
-                },
-                {
-                  "text": "सरिता",
-                  "wordIndices": [
-                    2
-                  ]
-                },
-                {
-                  "text": "सागरा",
-                  "wordIndices": [
-                    3
-                  ]
-                }
-              ]
-            },
-            "ha-yoga-jivani-ala-sajira": {
-              "source": "हा योग जीवनी आला साजरा",
-              "sourceLanguage": "mr",
-              "roman": "hā yoga jīvanī ālā sājirā",
-              "english": "{0:this}{4: beautiful, auspicious}{1: occasion}{3: has arrived}{2: in life.}",
-              "words": [
-                {
-                  "roman": "hā",
-                  "gloss": "this"
-                },
-                {
-                  "roman": "yoga",
-                  "gloss": "auspicious occasion / conjunction"
-                },
-                {
-                  "roman": "jīvanī",
-                  "gloss": "in life"
-                },
-                {
-                  "roman": "ālā",
-                  "gloss": "arrived / came"
-                },
-                {
-                  "roman": "sājirā",
-                  "gloss": "beautiful / auspicious"
-                }
-              ],
-              "grammarNote": "Discontinuous subject phrase 'hā yoga ... sājirā' with masculine singular perfective verb 'ālā' and locative 'jīvanī'.",
-              "sourceWords": [
-                {
-                  "text": "हा",
-                  "wordIndices": [
-                    0
-                  ]
-                },
-                {
-                  "text": "योग",
-                  "wordIndices": [
-                    1
-                  ]
-                },
-                {
-                  "text": "जीवनी",
-                  "wordIndices": [
-                    2
-                  ]
-                },
-                {
-                  "text": "आला",
-                  "wordIndices": [
-                    3
-                  ]
-                },
-                {
-                  "text": "साजरा",
-                  "wordIndices": [
-                    4
-                  ]
-                }
-              ]
-            }
-          },
-          "originalInputHash": "bc44b9cff662fca99e3f547788c4b1c755b2e07eca46ed0bfeba52fc805d4233",
-          "inputHash": "11d67691361135b012d80aa465715eba0dc066855376a0fc0a1597f953d03ac6",
-          "baseFeaturesHash": "4e139594bfdfe5638330226f9467a8cafb718ce525c15d0ad73b8b13b6e16f22",
-          "evidenceHash": "5b5f33ffe5ef1407b79d4a2f093683173554794ae70f31aa802b6da68f57af34"
-        }
       }
     },
     "3cada786": {

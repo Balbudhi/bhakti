@@ -667,11 +667,11 @@ window.BHAKTI_SONGS = [
     "composer": "Kailash Kher",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c45cfe3eedd266c29198612692e47a15b6e6791cf34df006dc89ebc7ccd7e862.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0c3cd16a4500821472bcc87a9fb8165553c2c818486e9b4cdfbb6ee3179f63be.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0ace416ec2892a1e093c2dde25ddc1d701a5df85ad902fb33653cc8c62bf7162.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/93933c27a075acf6f7aa5bac32aeff7da53cfde3c423e400d9f2acb99148f841.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -13777,11 +13777,11 @@ window.BHAKTI_SONGS = [
     "composer": "",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/49bf8d3e77b205f9f06651672ffd3e4feedd13ddf459b226a5d7f3d5d97bd24a.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0835802ec4441b9a9654184095cb808410317940cf6ae7a780e1a939bdda34f6.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/aba415f0b874a69add7062a38d8a402fcdb5e2b718c384a6a84ad5df91b19d0c.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/fc20300e2c6e1982b1f736960a0cc19e6984dbaa2bc3fe17226630afb8f850d9.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -17811,11 +17811,11 @@ window.BHAKTI_SONGS = [
     "composer": "Pandurang Dixit",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-baba-bolo-2aa2a9a3dfcc4a6bae0a1f94c5821472b12a2ac1fb8f6946662be6374d536397.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/212d1b7df271345f4495ac62fc4ef64bce8c9d8f8101c5dae2689c7a3ec6f652.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sai-baba-bolo-d19b02212977c7f03fc16303b371b7f84f3054efafa2d71a047acdb61596ef4e.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e5c7eb068577d0d5adf37f7da7c1839e4ca2e91c758444fe5ea77ff968553905.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -26378,11 +26378,11 @@ window.BHAKTI_SONGS = [
     "composer": "Shri Chandra Bhanu Satpathy",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/he-sadaguru-tume-mor-haatku-dhara.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/eb9b67db65f472970954b3646e405670a914bc068afa0961918e501ed0405353.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/he-sadaguru-tume-mor-haatku-dhara.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/2a86704ed49ea1c2bfedd9bd8a8acdd14722775c00b96a4e456ddf49b3a01f80.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -27098,11 +27098,11 @@ window.BHAKTI_SONGS = [
     "composer": "Shri Chandra Bhanu Satpathy",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jhare-tumo-krupa-ghana.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f1d92d5781cbf2b2865a44bf5b7dac0336062b13280a245bf141d39cda0cb62e.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jhare-tumo-krupa-ghana.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4ea03ba554ccc62720e2ecfada6073be30801d0e24c78455069770aa8252a07e.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -29179,11 +29179,11 @@ window.BHAKTI_SONGS = [
     "composer": "Sudhir Phadke",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/akashi-zep-ghe-re-pakhara.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0c453f15a987f57097c5cdd251484bb0eed9137230f9967f27218391b021ea97.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/akashi-zep-ghe-re-pakhara.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/03fecabeebea7875b12ba9cf20341aae305a4297be9110db10c088aa089011e5.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -34432,4 +34432,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "b7211876081d129e63844e6cee046a8446719467a88590129321cd2c3b4c4bf7";
+window.BHAKTI_SHUFFLE_REVISION = "f25b6aa83052893a49a9a3dfec9c06ae748324bcdf8be7e6bbb04c017ead15d3";

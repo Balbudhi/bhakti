@@ -340,6 +340,11 @@
       "id": 68,
       "inputDigest": "1f9642ee4655c51c985c3bb624869baf86bf87259af94ff1a8aeef6e601f25da",
       "archiveSha256": "0c5021a162638c13426a83d3390887dac98351b3d9b8aae0036d7579e9e5a0f5"
+    },
+    {
+      "id": 69,
+      "inputDigest": "da31e824671b5a5acb96fb438ec8f579f7fa6a037b4107ca3dff351ea472e772",
+      "archiveSha256": "a04d28d083b40c77a5e490e8a2f71e6a5db76bc1b7008918edb28b785dafadc8"
     }
   ]
 }
