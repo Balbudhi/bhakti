@@ -24,11 +24,11 @@ window.SONG_META = {
   "titleScript": "गणेश शरणम्",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4cfcc651458d89ad58d966f0109053a69b178054f8f5e7f8e51f5fc8d9636384.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d658ebdaa745a939f229ba251352ed0395d8b0c94722715992871518710b5abf.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0a96efab4be2c45f793ebdef3a235d7667cb4747b22d072655117e0ed3673152.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/2d3fa840e1c3531fae065f0d6070c4e60bd7074c790f66897c27fc354736ee98.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -519,6 +519,6 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 166.64,
-    "end": 186.461
+    "end": 172.141
   }
 ];

@@ -26,7 +26,7 @@ window.SONG_META = {
   "titleScript": "मङ्गलाचरणम्",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/74907a5fbdf6ea66660a60b39d6a9ec31fee8a4422f6dbb41eb06e95661efa5f.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/66a2985d900f3509208c890a78f366219115ab360a1f1374a642537b7977bd47.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -742,6 +742,6 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 357.34,
-    "end": 431.682
+    "end": 415.566
   }
 ];

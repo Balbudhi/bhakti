@@ -33,11 +33,11 @@ window.SONG_META = {
   "titleScript": "श्री शान्तिदुर्गा स्मृतिमाला",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/855c011270a94be66bb7f574d0c97f1982ec74d321170f2729862b1b8e53aee6.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6be4ef1338c57b19e1b5d55705549d4d8961d5b33480054b3ed306f69a4de169.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/19c02394b9f29140eedc6e81597d79fa0828e7b17c1555259080ca39a0824526.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9c17396fa2a73908b5b0d3eb8cadb2dfcc4fab2cd5af7fea129f1a4595db5e72.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -4413,6 +4413,6 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 515.18,
-    "end": 550.721
+    "end": 531.701
   }
 ];

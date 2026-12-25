@@ -26,11 +26,11 @@ window.SONG_META = {
   "titleScript": "शिवसङ्कल्पसूक्तम्",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5383d55ce95577324a131053be55036d42dddbef8e7aa06df2121bed1924ffbd.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1d789d1325e9bb0cf183176463a74b4f1c107f039e21b4ccdf7c45c2c9b9f353.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f213254619024337f26af66bfae8b39e27c937f6b5d188545a38e840c66e5c12.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4eed95a9bc12e2fa4dfb0287923b318e7c8f4137c632aa1b58608ce949dea007.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -2105,6 +2105,6 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 410.68,
-    "end": 445.181
+    "end": 432.741
   }
 ];

@@ -26,11 +26,11 @@ window.SONG_META = {
   "searchTitle": "Rudra Rudra Maharudra Shiv Shankar Pralayankar",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6f775ca7f7707fc8dcc37fe1210c009136a3ab645111acee4d114fb0c39b849e.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/780e3a211cd25d6d177e8082aee0f618d1617e45bb84e6b91ce16afae4424db2.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b72bc7a1440c0775248efc431faa18f8b2d993f20e70f531c91befa4f73e319e.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8ed7f945b6d928ed3e24a5525e9f2033f1417cc0ed012a39fc627e780b156403.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -2261,6 +2261,6 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 400.64,
-    "end": 445.881
+    "end": 427.461
   }
 ];

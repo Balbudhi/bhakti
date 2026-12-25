@@ -2693,11 +2693,11 @@ window.BHAKTI_SONGS = [
     "composer": "Kedar Pandit",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/19fbbb871ee7bba3aaa0affeda9fc96fb07631c23fa100f5497d0d5f1a5c23b3.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/04cc92a7d632a34b53733b3f06e1dec39c11820fe0b1136289a5dfac9779796d.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d7d7264dc95900af7029a7f30808effdf4b5de2e26b8ed3975f67eadc5a4413d.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6047ca4663ab51eaf7eaa3eb8cdb014e78e0fe9f01e14b03c64d14c922380aa5.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -2731,11 +2731,11 @@ window.BHAKTI_SONGS = [
     "composer": "Arun Paudwal",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ambe-tu-hai-jagdambe-kali-bbb4cc528d13be2e6d9688d34158d4db183b80cde54e40cf6afa9447326be8e8.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/474ebacc138db16c19c9be8239fc325ed37932e388f54e39922fb9746abc7ce8.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ambe-tu-hai-jagdambe-kali-c80722ac71f6fa7eab7b686d8489fe52dcf2787ad2420058803ffd13f1b35bea.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/45b7ad9851cfa3f317feddace5a5de98668677b1284f4956005a0b6b72596b4f.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -5597,11 +5597,11 @@ window.BHAKTI_SONGS = [
     "composer": "",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5345bc76fa3c900b7556f12f3daab12c78e5a6845c5e680116c91c8836fbc1a3.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/180aac5250aebf46629077234d4dc9f62183fa1bf9f69ab5123354173771c122.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/97057bbad28b7eebf10615498fb7728164b82656b0e50727b24b090d87c861e2.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5c0a3e2c439f69ccf7fb55592c2b28f6340766b264ad2b64ed6f705d0e811204.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -6585,11 +6585,11 @@ window.BHAKTI_SONGS = [
     "composer": "Shrinivas Khale",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/vaishnavaghari-sarvakal-eba09facec4400479f443c506c0bad3feb3ad2c04f051a87f2914130d6a39a6c.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6cfacbfea5ad0091157a51c36f24de40634d2d58e930000f93b5a1152e72cb01.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/vaishnavaghari-sarvakal-ea16223b7a589bf53109f8f6c65e2f280bc84c9edebaf4509bf4b1fd44d79ad7.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d52dddcced0e84c463a8478010cd25a221430ee114e078675d77f288b75d4dbf.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -8997,11 +8997,11 @@ window.BHAKTI_SONGS = [
     "composer": "Gaiea Sanskrit",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5383d55ce95577324a131053be55036d42dddbef8e7aa06df2121bed1924ffbd.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1d789d1325e9bb0cf183176463a74b4f1c107f039e21b4ccdf7c45c2c9b9f353.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f213254619024337f26af66bfae8b39e27c937f6b5d188545a38e840c66e5c12.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4eed95a9bc12e2fa4dfb0287923b318e7c8f4137c632aa1b58608ce949dea007.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -11806,11 +11806,11 @@ window.BHAKTI_SONGS = [
     "composer": "",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/324e4a7e08b3f4c0020717cb6099388fc12d0727f4132bac7ed1aab9b927a27e.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/13aa4cc5163df715d3e3b21a8e54a900c5751e883614945fb8501c299a87121f.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/327451b47f745f3e3bfe18c5fde19144625f729a4cb5c35f9258794c73f612c3.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e8112c08e058d360c9d6d1e3b365b64cbe5a7bf72fa4c902339e9587fc601a87.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -11955,11 +11955,11 @@ window.BHAKTI_SONGS = [
     "composer": "",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6a66e5e2f4a9e232e9a6ca9054c153c48778d1689e6ea2d2453ac2bcb239ecce.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/008e9c1e81e952185a8b89388c05b67339e6628bf43d7b9e9fdd79eab4f505e3.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9f86ecc4d86ff863a779637f5743d675e5eba93b06da93860888b682351f81f0.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/18f561d932cc7251505197d01abb3d44dfdddcd9dd3328abb4be90a052b3901f.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -13779,11 +13779,11 @@ window.BHAKTI_SONGS = [
     "composer": "",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0835802ec4441b9a9654184095cb808410317940cf6ae7a780e1a939bdda34f6.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0aa59332db60c66e064939ee6f5072a8521e9717b045d37b340be40c4af7d8df.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/fc20300e2c6e1982b1f736960a0cc19e6984dbaa2bc3fe17226630afb8f850d9.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/dcc936e44f77f461cb0f8d801ccff7c128e059c1f211d681e90f1302e1545d23.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -14248,11 +14248,11 @@ window.BHAKTI_SONGS = [
     "composer": "",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/855c011270a94be66bb7f574d0c97f1982ec74d321170f2729862b1b8e53aee6.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6be4ef1338c57b19e1b5d55705549d4d8961d5b33480054b3ed306f69a4de169.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/19c02394b9f29140eedc6e81597d79fa0828e7b17c1555259080ca39a0824526.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9c17396fa2a73908b5b0d3eb8cadb2dfcc4fab2cd5af7fea129f1a4595db5e72.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -16309,11 +16309,11 @@ window.BHAKTI_SONGS = [
     "composer": "",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/50800f4bff408de4c5e5ac45c471b02e41afd849abbd7fad196636402e62034b.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/32612415071cc448ba6f84e8436c72918a9c92c47ad9a6496b120418e7efe243.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/96b4080ad5cf991e47ca13db6d5de1ca59f511ce55e25eda3c3cb1d317b840a4.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/75482dd2e58b5b64b586572ab9496cc56c61ab1f323d967a474356c64ee41089.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -17266,11 +17266,11 @@ window.BHAKTI_SONGS = [
     "composer": "",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/999f5efe24163f186ca6ee8044fd77f4b629a6c852c76b1b27a86d348a15565a.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9eef66f654534e9d7e38ea5c7584997b448b0f042648b3e86821b51f562b7a16.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/030ebdc8213c21a498c486f4c3a016d105d111e21f433666309bd746ef4022b0.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/dca6bf6304e6caf029264363cf3b4c78048105d1733324ee30bf21615e10855b.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -21784,11 +21784,11 @@ window.BHAKTI_SONGS = [
     "composer": "",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4cfcc651458d89ad58d966f0109053a69b178054f8f5e7f8e51f5fc8d9636384.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d658ebdaa745a939f229ba251352ed0395d8b0c94722715992871518710b5abf.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0a96efab4be2c45f793ebdef3a235d7667cb4747b22d072655117e0ed3673152.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/2d3fa840e1c3531fae065f0d6070c4e60bd7074c790f66897c27fc354736ee98.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -23563,11 +23563,11 @@ window.BHAKTI_SONGS = [
     "composer": "",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/dd0c623ef2e5d1b60375a6aaa2b65ac54712173d6a3ab29cd43ffcd9b30f0a9a.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b8674e63dff982697755b9a6a753fa867e55acaea96e5e4a3d053e022918d140.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ee89f4a754e8688103c3d4314e81e0529610e9e656fdc278020666c160ee0fb9.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b707ac6154ff617d63afd99914d4c57aca3c21f984de675d2eb5c5fac466052a.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -25703,11 +25703,11 @@ window.BHAKTI_SONGS = [
     "composer": "Jaidev",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jaise-suraj-ki-garmi-se.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/2e179528a16d01b2843401a6bf83e7da88296a1ec82fa87370be1f05ef8b0889.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jaise-suraj-ki-garmi-se.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a66f0bcd6105661209b3c3b0963e3dde9a3ab30638e534ae19a75ff75a7a9282.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -25906,11 +25906,11 @@ window.BHAKTI_SONGS = [
     "composer": "Bhai Surjan Singh",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/682843ac47df9a035760f49bac10c6c864474de4e2d60e561db23140b8ca0c91.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5a329d0336e7f68737d4102384000dfd92216e28d1e6c26830e55887cea59a54.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4539b6a123cb91894a14600b981399248d6b2dea536a51a38922ca48df65050c.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/679abf041086df14a7908643a6c19797e13d89adfddc9a66131036d124de0497.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -27909,11 +27909,11 @@ window.BHAKTI_SONGS = [
     "composer": "Ketan Patwardhan",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/790cc19babb48995f5352fa941d34d5815ae5735703f76d717194e7f5f050f06.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/696d6ce947429a8ea83b0442cff3bb3cada5d076108da1569dfc8a6d82f8178b.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f07170e704c665cad1353217dd9f9569eb71909afa1d1a3860537be3223955e9.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f72fb28d94f87d7713c0f3512bcebbd89cb8dc34960a3d3b30e014e85787a7d3.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -28693,11 +28693,11 @@ window.BHAKTI_SONGS = [
     "composer": "Delhi Sri A. S. Raghavan",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/77a099afab3e75b2aca6cead7a5e38fccaf85bccf51b7b99c86f9bd344d24e94.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9d841a3ca60b67c3be096d8839baa22507e11bccf4b2eed3d0251b72604365be.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4f92222bfd1574a2f37e4b54b9b41295b39ebf6eec82b82c37fbab5be8cdeecf.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4a4b3b8461ccfdf63cc322a74b8f4a2481f7c65336be46e421d50234f1d28b15.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -31253,11 +31253,11 @@ window.BHAKTI_SONGS = [
     "composer": "Shaarang Dev",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6f775ca7f7707fc8dcc37fe1210c009136a3ab645111acee4d114fb0c39b849e.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/780e3a211cd25d6d177e8082aee0f618d1617e45bb84e6b91ce16afae4424db2.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b72bc7a1440c0775248efc431faa18f8b2d993f20e70f531c91befa4f73e319e.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8ed7f945b6d928ed3e24a5525e9f2033f1417cc0ed012a39fc627e780b156403.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -32314,7 +32314,7 @@ window.BHAKTI_SONGS = [
     "composer": "",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/74907a5fbdf6ea66660a60b39d6a9ec31fee8a4422f6dbb41eb06e95661efa5f.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/66a2985d900f3509208c890a78f366219115ab360a1f1374a642537b7977bd47.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -34325,11 +34325,11 @@ window.BHAKTI_SONGS = [
     "composer": "",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/961c64f055c2e763d121afaf0ccc69be6891035a0d10f5388a7b877707aa10d5.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7cc786e26bf534eccb925576c1da930c8cabe9e3815352e5963e89bb975f2269.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/93c87e3ea193d0f43fb66e110d06fe4da17fa2af18c2bdb9664e410a6622b8ab.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c838201dd3b160c5afe8f3c6049a87fe9b32fd73ca97ac9739316a5acb1a3920.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -34443,4 +34443,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "475c13e5738180761fe1e63e40abc9e70814222bcf422c6af40db07d320d2f2b";
+window.BHAKTI_SHUFFLE_REVISION = "560349b47d1fa2b5b2d5b985ef1d4e0b3129f8fd8602960ae5357df8ec7f5b97";

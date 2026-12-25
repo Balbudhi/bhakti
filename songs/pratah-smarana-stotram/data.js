@@ -24,11 +24,11 @@ window.SONG_META = {
   "titleScript": "प्रातः स्मरण स्तोत्रम्",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/961c64f055c2e763d121afaf0ccc69be6891035a0d10f5388a7b877707aa10d5.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7cc786e26bf534eccb925576c1da930c8cabe9e3815352e5963e89bb975f2269.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/93c87e3ea193d0f43fb66e110d06fe4da17fa2af18c2bdb9664e410a6622b8ab.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c838201dd3b160c5afe8f3c6049a87fe9b32fd73ca97ac9739316a5acb1a3920.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -1223,10 +1223,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 105.74,
-    "end": 126.18
+    "end": 119.14
   },
   {
-    "start": 126.18,
-    "end": 134.661
+    "start": 119.14,
+    "end": 127.621
   }
 ];
