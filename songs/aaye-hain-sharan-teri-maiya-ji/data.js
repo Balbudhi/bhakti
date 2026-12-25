@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Āe Haiṃ Śaraṇ Terī Maiyā Jī",
   "subtitle": "Śakti",
-  "credit": "Maninder Ji",
+  "credit": "Anandmurti Gurumaa · Maninder Ji",
   "pageCredit": "Maninder Ji",
-  "writer": "",
+  "writer": "Anandmurti Gurumaa",
   "singer": "Maninder Ji",
   "composer": "",
   "languages": [

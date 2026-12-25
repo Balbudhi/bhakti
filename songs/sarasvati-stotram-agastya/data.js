@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Śrī Sarasvatī Stotram",
   "subtitle": "Sarasvatī",
-  "credit": "Agastya · Jayasree & Syama",
+  "credit": "Agastya · Jayasree & Syama · Azeez",
   "pageCredit": "Jayasree & Syama",
   "writer": "Agastya",
   "singer": "Jayasree & Syama",
-  "composer": "",
+  "composer": "Azeez",
   "languages": [
     "Sanskrit"
   ],

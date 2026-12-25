@@ -2,7 +2,7 @@ window.SONG_META = {
   "title": "Hari Oṃ",
   "subtitle": "Viṣṇu",
   "credit": "Ravi Shankar",
-  "pageCredit": "",
+  "pageCredit": "Ravi Shankar",
   "writer": "",
   "singer": "",
   "composer": "Ravi Shankar",

@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Oṃ Namo Bhagavate Śrī Ramaṇāya",
   "subtitle": "Ramaṇa Maharṣi",
-  "credit": "Ramana Balachandhran",
+  "credit": "T. K. Sundaresa Iyer · Ramana Balachandhran · Balachandhran",
   "pageCredit": "Ramana Balachandhran",
-  "writer": "",
+  "writer": "T. K. Sundaresa Iyer",
   "singer": "Ramana Balachandhran",
   "composer": "Balachandhran",
   "languages": [

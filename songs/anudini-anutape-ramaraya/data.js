@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Anudinī Anutāpe Tāpalo Rāmarāyā",
   "subtitle": "Rāma",
-  "credit": "Samarth Rāmdās",
-  "pageCredit": "Samarth Rāmdās",
+  "credit": "Samarth Rāmdās · Shri Shakti M",
+  "pageCredit": "Shri Shakti M",
   "writer": "Samarth Rāmdās",
-  "singer": "",
+  "singer": "Shri Shakti M",
   "composer": "",
   "languages": [
     "Marathi"

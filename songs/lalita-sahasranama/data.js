@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Lalitā Sahasranāma Stotram",
   "subtitle": "Śakti",
-  "credit": "Sri Ganapathi Sachchidananda Swamiji",
-  "pageCredit": "Sri Ganapathi Sachchidananda Swamiji",
-  "writer": "",
-  "singer": "Sri Ganapathi Sachchidananda Swamiji",
+  "credit": "Vyāsa · Sri Ganapathy Sachchidananda Swamiji",
+  "pageCredit": "Sri Ganapathy Sachchidananda Swamiji",
+  "writer": "Vyāsa",
+  "singer": "Sri Ganapathy Sachchidananda Swamiji",
   "composer": "",
   "languages": [
     "Sanskrit"

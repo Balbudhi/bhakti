@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Śrī Śiva Sahasranāma Stotram",
   "subtitle": "Śiva",
-  "credit": "Vyāsa · Anuradha Paudwal",
+  "credit": "Vyāsa · Anuradha Paudwal · Dhananjay Mishra",
   "pageCredit": "Anuradha Paudwal",
   "writer": "Vyāsa",
   "singer": "Anuradha Paudwal",
-  "composer": "",
+  "composer": "Dhananjay Mishra",
   "languages": [
     "Sanskrit"
   ],

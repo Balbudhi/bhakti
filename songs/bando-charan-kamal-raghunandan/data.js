@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Surbhi Chahal",
   "writer": "",
   "singer": "Surbhi Chahal",
-  "composer": "",
+  "composer": "Mohan Chahal",
   "languages": [
     "Braj"
   ],
@@ -32,7 +32,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Mohan Chahal"
+  "musicDirector": ""
 };
 
 window.SONG_LINES = {

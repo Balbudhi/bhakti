@@ -2,7 +2,7 @@ window.SONG_META = {
   "title": "Gāyatrī Mantra",
   "subtitle": "Sūrya",
   "credit": "Viśvāmitra · Ashit Desai",
-  "pageCredit": "Viśvāmitra",
+  "pageCredit": "Viśvāmitra · Ashit Desai",
   "writer": "Viśvāmitra",
   "singer": "",
   "composer": "Ashit Desai",

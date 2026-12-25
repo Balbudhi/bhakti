@@ -4,7 +4,7 @@ window.SONG_META = {
   "writer": "Tulsīdās",
   "writerAttribution": "Poet",
   "singer": "Rameshbhai Oza",
-  "composer": "",
+  "composer": "Rameshbhai Oza",
   "languages": [
     "Sanskrit"
   ],
@@ -34,7 +34,8 @@ window.SONG_META = {
       "type": "audio/mp4"
     }
   ],
-  "sourceNote": "Rāmcaritmānas · Uttarakāṇḍa."
+  "sourceNote": "Rāmcaritmānas · Uttarakāṇḍa.",
+  "pageCredit": "Rameshbhai Oza"
 };
 
 window.SONG_LINES = {

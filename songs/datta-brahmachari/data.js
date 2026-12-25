@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Anandraj Manik Prabhu",
   "vocalist": "",
-  "composer": "",
+  "composer": "Māṇik Prabhu",
   "ensemble": "",
   "languages": [
     "Marathi"

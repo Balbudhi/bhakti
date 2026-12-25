@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Āśutoṣ Śaśāṅk Śekhar",
   "subtitle": "Śiva",
-  "credit": "Sonu Nigam",
+  "credit": "Sonu Nigam · Nikhil-Vinay",
   "pageCredit": "Sonu Nigam",
   "writer": "",
   "singer": "Sonu Nigam",
-  "composer": "",
+  "composer": "Nikhil-Vinay",
   "languages": [
     "Hindi"
   ],
@@ -19,7 +19,7 @@ window.SONG_META = {
     "Asutos Sasank Sekhar",
     "Siva"
   ],
-  "musicDirector": "Nikhil - Vinay",
+  "musicDirector": "",
   "sourceUrl": "https://www.youtube.com/watch?v=JfXPpBVPkcU",
   "audioSources": [
     {

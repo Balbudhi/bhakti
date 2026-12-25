@@ -4,7 +4,7 @@ window.SONG_META = {
   "writer": "Sālabega",
   "writerAttribution": "Poet",
   "singer": "Bhikari Bal",
-  "composer": "",
+  "composer": "Bhikari Bal",
   "languages": [
     "Odia"
   ],
@@ -31,7 +31,8 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ahe-nila-saila-cb9ce671201c0fb46e7bb173c2bc1ea7b9658375ec08f0333cdefffb1c87708b.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "pageCredit": "Bhikari Bal"
 };
 
 window.SONG_LINES = {

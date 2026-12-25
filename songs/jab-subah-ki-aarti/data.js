@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Jab Subah Kī Āratī",
   "subtitle": "Sai Teri Kripa Se",
-  "credit": "Sanjayraj Gourinandan · Pramod Medhi · Sudhanshu–Samir",
+  "credit": "Sanjayraj Gaurinandan · Pramod Medhi · Sudhanshu–Samir",
   "pageCredit": "Pramod Medhi",
-  "writer": "Sanjayraj Gourinandan",
+  "writer": "Sanjayraj Gaurinandan",
   "singer": "Pramod Medhi",
   "composer": "Sudhanshu–Samir",
   "languages": [

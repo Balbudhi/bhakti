@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Hari Tum Haro",
   "subtitle": "Kṛṣṇa",
-  "credit": "Mīrābāī · M. S. Subbulakshmi · S. V. Venkatraman & Ramnath & Naresh Bhattacharya",
-  "pageCredit": "M. S. Subbulakshmi",
+  "credit": "Mīrābāī · M. S. Subbulakshmi & Radha Viswanathan · R. Vaidyanathan",
+  "pageCredit": "M. S. Subbulakshmi & Radha Viswanathan",
   "writer": "Mīrābāī",
-  "singer": "M. S. Subbulakshmi",
-  "composer": "S. V. Venkatraman & Ramnath & Naresh Bhattacharya",
+  "singer": "M. S. Subbulakshmi & Radha Viswanathan",
+  "composer": "R. Vaidyanathan",
   "languages": [
     "Braj"
   ],
@@ -20,7 +20,10 @@ window.SONG_META = {
     "Meerabai",
     "Mirabai",
     "Krsna",
-    "Visnu"
+    "Visnu",
+    "M S Subbulakshmi",
+    "M S Subbulaxmi",
+    "MS Subbulaxmi"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=Hl_Ht2GdQr8",
   "audioSources": [

@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Śrī Sāī Aṣṭottaraśatanāmāvalī",
   "subtitle": "Śirḍī Sāī",
-  "credit": "B. V. Narasiṃha Svāmī · Pramod Medhi",
+  "credit": "B. V. Narasiṃha Svāmī · Pramod Medhi · Sudhanshu & S. P. Dube",
   "pageCredit": "Pramod Medhi",
   "writer": "B. V. Narasiṃha Svāmī",
   "singer": "Pramod Medhi",
-  "composer": "",
+  "composer": "Sudhanshu & S. P. Dube",
   "languages": [
     "Sanskrit"
   ],

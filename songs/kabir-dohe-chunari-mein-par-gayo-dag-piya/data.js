@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Shujaat Khan",
   "writer": "Kabīr",
   "singer": "Shujaat Khan",
-  "composer": "",
+  "composer": "Shujaat Khan",
   "languages": [
     "Hindi"
   ],

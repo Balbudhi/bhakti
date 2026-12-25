@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Duṃ Duṃ Durgā",
   "subtitle": "Durgā",
-  "credit": "Bindu Subramaniam & Ambi Subramaniam & Vivek Sadasivam · Sri Ganapathy Sachchidananda Swamiji",
+  "credit": "Sri Ganapathy Sachchidananda Swamiji · Bindu Subramaniam & Ambi Subramaniam & Vivek Sadasivam",
   "pageCredit": "Bindu Subramaniam & Ambi Subramaniam & Vivek Sadasivam",
-  "writer": "",
+  "writer": "Sri Ganapathy Sachchidananda Swamiji",
   "singer": "Bindu Subramaniam & Ambi Subramaniam & Vivek Sadasivam",
   "composer": "Sri Ganapathy Sachchidananda Swamiji",
   "languages": [

@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Hari Om Sharan",
   "writer": "Tulsīdās",
   "singer": "Hari Om Sharan",
-  "composer": "",
+  "composer": "Hari Om Sharan",
   "languages": [
     "Hindi"
   ],

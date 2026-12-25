@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Siddhakuñjikā Stotram",
   "subtitle": "Śakti",
-  "credit": "Shri Mata Vaishno Devi Bhawan",
+  "credit": "Sadāśiva · Shri Mata Vaishno Devi Bhawan",
   "pageCredit": "Shri Mata Vaishno Devi Bhawan",
-  "writer": "",
+  "writer": "Sadāśiva",
   "writerAttribution": "",
   "translator": "",
   "translatorAttribution": "",

@@ -4,7 +4,7 @@ window.SONG_META = {
   "writer": "Gurū Gobind Siṅgh",
   "writerAttribution": "Poet",
   "singer": "Bhai Harjinder Singh (Srinagar Wale)",
-  "composer": "",
+  "composer": "Bhai Harjinder Singh (Srinagar Wale)",
   "languages": [
     "Braj",
     "Punjabi"
@@ -45,7 +45,8 @@ window.SONG_META = {
       "sequenceIndex": 19,
       "title": "Bole So Nihāl"
     }
-  ]
+  ],
+  "pageCredit": "Bhai Harjinder Singh (Srinagar Wale)"
 };
 
 window.SONG_LINES = {

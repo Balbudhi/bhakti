@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Subrahmaṇya Aṣṭakam",
   "subtitle": "Kārtikeya",
-  "credit": "Ādi Śaṅkarācārya · G. Gayathri Devi & Saindhavi & Sruthi · Stephen Devassy",
-  "pageCredit": "G. Gayathri Devi & Saindhavi & Sruthi",
+  "credit": "Ādi Śaṅkarācārya · G. Gayathri Devi & Saindhavi & R. Shruti · Stephen Devassy",
+  "pageCredit": "G. Gayathri Devi & Saindhavi & R. Shruti",
   "writer": "Ādi Śaṅkarācārya",
-  "singer": "G. Gayathri Devi & Saindhavi & Sruthi",
+  "singer": "G. Gayathri Devi & Saindhavi & R. Shruti",
   "composer": "Stephen Devassy",
   "languages": [
     "Sanskrit"

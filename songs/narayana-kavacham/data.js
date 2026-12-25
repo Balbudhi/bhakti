@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Nārāyaṇa Kavacam",
   "subtitle": "Viṣṇu",
-  "credit": "Vyāsa · Bhagwat Acharya Shri Venu Gopal Goswamiji",
+  "credit": "Vyāsa · Bhagwat Acharya Shri Venu Gopal Goswamiji · Kedar Pandit",
   "pageCredit": "Bhagwat Acharya Shri Venu Gopal Goswamiji",
   "writer": "Vyāsa",
   "singer": "Bhagwat Acharya Shri Venu Gopal Goswamiji",
-  "composer": "",
+  "composer": "Kedar Pandit",
   "languages": [
     "Sanskrit"
   ],

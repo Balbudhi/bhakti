@@ -1,15 +1,15 @@
 window.SONG_META = {
   "title": "Hari Jīu Kripā Karahu",
   "subtitle": "",
-  "credit": "Gurū Amar Dās · Bhai Satvinder Singh (Delhi Wale) & Bhai Harvinder Singh Ji (Delhi Wale)",
-  "pageCredit": "Bhai Satvinder Singh (Delhi Wale) & Bhai Harvinder Singh Ji (Delhi Wale)",
+  "credit": "Gurū Amar Dās · Bhai Satvinder Singh (Delhi Wale) & Bhai Harvinder Singh (Delhi Wale)",
+  "pageCredit": "Bhai Satvinder Singh (Delhi Wale) & Bhai Harvinder Singh (Delhi Wale)",
   "writer": "Gurū Amar Dās",
   "writerAttribution": "",
   "translator": "",
   "translatorAttribution": "",
-  "singer": "Bhai Satvinder Singh (Delhi Wale) & Bhai Harvinder Singh Ji (Delhi Wale)",
+  "singer": "Bhai Satvinder Singh (Delhi Wale) & Bhai Harvinder Singh (Delhi Wale)",
   "vocalist": "",
-  "composer": "Bhai Harvinder Singh Ji (Delhi Wale)",
+  "composer": "Bhai Harvinder Singh (Delhi Wale)",
   "ensemble": "",
   "languages": [
     "Punjabi"

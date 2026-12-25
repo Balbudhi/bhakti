@@ -1,8 +1,8 @@
 window.SONG_META = {
   "title": "Raham Nazar Karo · Sāī̃ Raham Nazar Karnā",
   "subtitle": "Shirdi Ke Sai Baba (1977)",
-  "credit": "Dās Gaṇū Mahārāj",
-  "pageCredit": "Dās Gaṇū Mahārāj",
+  "credit": "Dās Gaṇū Mahārāj · Pandurang Dixit",
+  "pageCredit": "Dās Gaṇū Mahārāj · Pandurang Dixit",
   "writer": "Dās Gaṇū Mahārāj",
   "singer": "",
   "composer": "",

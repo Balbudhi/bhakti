@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Kinne Vārī Maiṃ Dukhṛe Saṇāe",
   "subtitle": "Śakti",
-  "credit": "Yashpal Yash · Aman Ji",
+  "credit": "Yashpal Yash · Aman Ji · Varinder Bachchan",
   "pageCredit": "Aman Ji",
   "writer": "Yashpal Yash",
   "singer": "Aman Ji",
-  "composer": "",
+  "composer": "Varinder Bachchan",
   "languages": [
     "Dogri",
     "Punjabi",

@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Oṃ Sāī Namo Namaḥ",
   "subtitle": "Śirḍī Sāī",
-  "credit": "",
-  "pageCredit": "",
+  "credit": "Pramod Medhi · Sanjayraj Gaurinandan",
+  "pageCredit": "Pramod Medhi",
   "writer": "",
-  "singer": "",
-  "composer": "",
+  "singer": "Pramod Medhi",
+  "composer": "Sanjayraj Gaurinandan",
   "languages": [
     "Sanskrit"
   ],

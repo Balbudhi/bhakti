@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Govindam Ādipuruṣam",
   "subtitle": "Kṛṣṇa",
-  "credit": "Yamuna Devi & The Radha Krsna Temple (London) · John Barham & Mukunda Das Adhikary & George Harrison",
+  "credit": "Brahmā · Yamuna Devi & The Radha Krsna Temple (London) · John Barham & Mukunda Das Adhikary & George Harrison",
   "pageCredit": "Yamuna Devi & The Radha Krsna Temple (London)",
-  "writer": "",
+  "writer": "Brahmā",
   "singer": "Yamuna Devi & The Radha Krsna Temple (London)",
   "composer": "",
   "languages": [

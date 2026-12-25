@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Bālamukundāṣṭakam",
   "subtitle": "Kṛṣṇa",
-  "credit": "",
-  "pageCredit": "",
-  "writer": "",
+  "credit": "Bilvamaṅgala",
+  "pageCredit": "Bilvamaṅgala",
+  "writer": "Bilvamaṅgala",
   "singer": "",
   "composer": "",
   "languages": [

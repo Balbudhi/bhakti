@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Hiranā Samajh Būjh Ban Carnā",
   "subtitle": "Nirguṇa",
-  "credit": "Kabīr · Ravi Joshi",
+  "credit": "Kabīr · Ravi Joshi · Kumar Gandharva",
   "pageCredit": "Ravi Joshi",
   "writer": "Kabīr",
   "singer": "Ravi Joshi",
-  "composer": "",
+  "composer": "Kumar Gandharva",
   "languages": [
     "Hindi"
   ],

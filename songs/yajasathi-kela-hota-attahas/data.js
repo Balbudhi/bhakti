@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Yācasāṭhī Kelā Hotā Aṭṭāhās",
   "subtitle": "",
-  "credit": "Tukārām · Bhimsen Joshi",
+  "credit": "Tukārām · Bhimsen Joshi · Shrinivas Khale",
   "pageCredit": "Bhimsen Joshi",
   "writer": "Tukārām",
   "writerAttribution": "Poet",
@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Bhimsen Joshi",
   "vocalist": "",
-  "composer": "",
+  "composer": "Shrinivas Khale",
   "ensemble": "",
   "languages": [
     "Marathi"

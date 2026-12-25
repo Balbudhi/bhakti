@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Śiva Tāṇḍava Stotram",
   "subtitle": "Śiva",
-  "credit": "Rāvaṇa · Shruti Sadolikar",
+  "credit": "Rāvaṇa · Shruti Sadolikar · Ulhas Bapat",
   "pageCredit": "Shruti Sadolikar",
   "writer": "Rāvaṇa",
   "singer": "Shruti Sadolikar",
-  "composer": "",
+  "composer": "Shruti Sadolikar & Ulhas Bapat",
   "languages": [
     "Sanskrit"
   ],

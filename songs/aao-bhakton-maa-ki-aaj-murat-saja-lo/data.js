@@ -42,7 +42,8 @@ window.SONG_META = {
       "sequenceIndex": 20,
       "title": "Ho Sapnõ Kī Māyā Kā Saṃsār Jhūṭhā"
     }
-  ]
+  ],
+  "pageCredit": "Maninder Ji"
 };
 
 window.SONG_LINES = {

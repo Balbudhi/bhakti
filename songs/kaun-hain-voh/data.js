@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Kaun Hai Vo",
   "subtitle": "Śiva",
-  "credit": "Manoj Muntashir · Kailash Kher & Mounima · M. M. Keeravani",
+  "credit": "Manoj Muntashir Shukla · Kailash Kher & Mounima · M. M. Keeravani",
   "pageCredit": "Kailash Kher & Mounima",
-  "writer": "Manoj Muntashir",
+  "writer": "Manoj Muntashir Shukla",
   "singer": "Kailash Kher & Mounima",
   "composer": "M. M. Keeravani",
   "languages": [

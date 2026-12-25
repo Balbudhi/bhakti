@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Doṣ Kāro Naẏ Go Mā",
   "subtitle": "Kālī",
-  "credit": "Dāśarathi Rāẏ · Pannalal Bhattacharya",
+  "credit": "Dāśarathi Rāẏ · Pannalal Bhattacharya · Chitta Roy",
   "pageCredit": "Pannalal Bhattacharya",
   "writer": "Dāśarathi Rāẏ",
   "singer": "Pannalal Bhattacharya",
-  "composer": "",
+  "composer": "Chitta Roy",
   "languages": [
     "Bengali"
   ],

@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Mantra Puṣpam",
   "subtitle": "",
-  "credit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
+  "credit": "Aruṇa Ṛṣis · Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya · Franco Simon & Sangeeth & Stephen Devassy",
   "pageCredit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
-  "writer": "",
+  "writer": "Aruṇa Ṛṣis",
   "singer": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
   "composer": "",
   "languages": [
@@ -29,7 +29,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy"
 };
 
 window.SONG_LINES = {

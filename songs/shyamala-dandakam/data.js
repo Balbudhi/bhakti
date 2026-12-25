@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Śyāmalā Daṇḍakam",
-  "credit": "Kālidāsa · D. K. Pattammal",
+  "credit": "Kālidāsa · D. K. Pattammal · S. Y. Krishnaswami",
   "writer": "Kālidāsa",
   "writerAttribution": "Poet",
   "singer": "D. K. Pattammal",
-  "composer": "",
+  "composer": "S. Y. Krishnaswami",
   "languages": [
     "Sanskrit"
   ],
@@ -41,7 +41,8 @@ window.SONG_META = {
       "sequenceIndex": 13,
       "title": "Jaya Janani"
     }
-  ]
+  ],
+  "pageCredit": "D. K. Pattammal"
 };
 
 window.SONG_LINES = {

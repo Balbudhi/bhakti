@@ -2,7 +2,7 @@ window.SONG_META = {
   "title": "Universal Chants",
   "subtitle": "Śiva",
   "credit": "Ashit Desai",
-  "pageCredit": "",
+  "pageCredit": "Ashit Desai",
   "writer": "",
   "singer": "",
   "composer": "Ashit Desai",

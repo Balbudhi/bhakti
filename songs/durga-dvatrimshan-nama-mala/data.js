@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Durgā Dvātriṃśannāmamālā",
   "subtitle": "Durgā",
-  "credit": "",
-  "pageCredit": "",
+  "credit": "Hari Om Sharan · Triveni-Bhavani",
+  "pageCredit": "Hari Om Sharan",
   "writer": "",
-  "singer": "",
-  "composer": "",
+  "singer": "Hari Om Sharan",
+  "composer": "Triveni-Bhavani",
   "languages": [
     "Sanskrit"
   ],

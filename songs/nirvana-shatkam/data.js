@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Nirvāṇa Ṣaṭkam",
   "subtitle": "Śiva",
-  "credit": "Ādi Śaṅkarācārya · Isha Samskriti",
+  "credit": "Ādi Śaṅkarācārya · Isha Samskriti · Swami Suyagna",
   "pageCredit": "Isha Samskriti",
   "writer": "Ādi Śaṅkarācārya",
   "singer": "Isha Samskriti",
-  "composer": "",
+  "composer": "Swami Suyagna",
   "languages": [
     "Sanskrit"
   ],

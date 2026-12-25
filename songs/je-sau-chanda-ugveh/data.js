@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Je Sau Candā Ugavahi",
   "subtitle": "Gurbāṇī",
-  "credit": "Gurū Aṅgad · Bhai Jaswant Singh",
+  "credit": "Gurū Aṅgad · Bhai Jaswant Singh · K.S. Narula",
   "pageCredit": "Bhai Jaswant Singh",
   "writer": "Gurū Aṅgad",
   "writerAttribution": "Poet",
@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Bhai Jaswant Singh",
   "vocalist": "",
-  "composer": "",
+  "composer": "K.S. Narula",
   "ensemble": "",
   "languages": [
     "Punjabi"

@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Pañcamukha Hanumat Kavacam",
   "subtitle": "Hanumān",
-  "credit": "",
-  "pageCredit": "",
-  "writer": "",
-  "singer": "",
+  "credit": "Brahmā · Sankara Sasthri & Bharadhwaja Sasthri",
+  "pageCredit": "Sankara Sasthri & Bharadhwaja Sasthri",
+  "writer": "Brahmā",
+  "singer": "Sankara Sasthri & Bharadhwaja Sasthri",
   "composer": "",
   "languages": [
     "Sanskrit"

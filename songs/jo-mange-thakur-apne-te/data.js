@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Jo Māgahi Ṭhākur Apune Te",
   "subtitle": "Gurbāṇī",
-  "credit": "Gurū Arjan · Shivpreet Singh",
+  "credit": "Gurū Arjan · Shivpreet Singh · Bhai Surjan Singh · Ustad Ahsan Ali",
   "pageCredit": "Shivpreet Singh",
   "writer": "Gurū Arjan",
   "singer": "Shivpreet Singh",
-  "composer": "",
+  "composer": "Bhai Surjan Singh",
   "languages": [
     "Punjabi"
   ],
@@ -37,7 +37,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Ustad Ahsan Ali"
 };
 
 window.SONG_LINES = {

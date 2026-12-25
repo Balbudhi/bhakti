@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Śāradā Vidyādānī Dayānī",
   "subtitle": "Śakti",
-  "credit": "Bhimsen Joshi",
+  "credit": "Bhimsen Joshi · Shrinivas Khale",
   "pageCredit": "Bhimsen Joshi",
   "writer": "",
   "singer": "Bhimsen Joshi",
-  "composer": "",
+  "composer": "Shrinivas Khale",
   "languages": [
     "Braj"
   ],

@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Sarvadharmasthāpakas Tvam",
   "subtitle": "Rāmakṛṣṇa Paramahaṃsa",
-  "credit": "Swami Purushottamananda",
+  "credit": "Svāmī Śāradānanda · Swami Purushottamananda",
   "pageCredit": "Swami Purushottamananda",
-  "writer": "",
+  "writer": "Svāmī Śāradānanda",
   "singer": "Swami Purushottamananda",
   "composer": "",
   "languages": [

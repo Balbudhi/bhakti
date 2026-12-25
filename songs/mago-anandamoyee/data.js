@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Pannalal Bhattacharya",
   "writer": "Rāmprasād Sen",
   "singer": "Pannalal Bhattacharya",
-  "composer": "",
+  "composer": "Robin Chatterjee",
   "languages": [
     "Bengali"
   ],
@@ -22,7 +22,7 @@ window.SONG_META = {
     "Durga",
     "Sakti"
   ],
-  "musicDirector": "Robin Chatterjee",
+  "musicDirector": "",
   "sourceUrl": "https://www.youtube.com/watch?v=Q2FjkZokjgA",
   "audioSources": [
     {

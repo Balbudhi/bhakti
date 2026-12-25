@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Kanakāmbara Kamalāsana",
   "subtitle": "Rāma",
-  "credit": "Swami Purushottamananda & Members of Swami Vivekananda Yuvaka Sangha",
-  "pageCredit": "Swami Purushottamananda & Members of Swami Vivekananda Yuvaka Sangha",
+  "credit": "Swami Purushottamananda & Vivekananda Yuvaka Sangha",
+  "pageCredit": "Swami Purushottamananda & Vivekananda Yuvaka Sangha",
   "writer": "",
-  "singer": "Swami Purushottamananda & Members of Swami Vivekananda Yuvaka Sangha",
+  "singer": "Swami Purushottamananda & Vivekananda Yuvaka Sangha",
   "composer": "",
   "languages": [
     "Sanskrit"

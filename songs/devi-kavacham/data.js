@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Devī Kavacam",
   "subtitle": "Durgā",
-  "credit": "Bhanumathi Narasimhan",
+  "credit": "Vyāsa · Bhanumathi Narasimhan",
   "pageCredit": "Bhanumathi Narasimhan",
-  "writer": "",
+  "writer": "Vyāsa",
   "singer": "Bhanumathi Narasimhan",
   "composer": "",
   "languages": [

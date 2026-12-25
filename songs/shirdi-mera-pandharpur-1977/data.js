@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Śirḍī Merā Paṇḍharpur",
   "subtitle": "Shirdi Ke Sai Baba (1977)",
-  "credit": "Dās Gaṇū Mahārāj",
-  "pageCredit": "Dās Gaṇū Mahārāj",
-  "writer": "Dās Gaṇū Mahārāj",
+  "credit": "Dās Gaṇū Mahārāj & Pandurang Dixit",
+  "pageCredit": "Dās Gaṇū Mahārāj & Pandurang Dixit",
+  "writer": "Dās Gaṇū Mahārāj & Pandurang Dixit",
   "singer": "",
-  "composer": "",
+  "composer": "Pandurang Dixit",
   "languages": [
     "Hindi"
   ],
@@ -36,7 +36,7 @@ window.SONG_META = {
     "Visnu",
     "Krsna"
   ],
-  "musicDirector": "Pandurang Dixit",
+  "musicDirector": "",
   "sourceUrl": "https://www.youtube.com/watch?v=FVInutULq58&t=3871s",
   "writerAttribution": "Poet (source hymn)",
   "sectionNotices": [

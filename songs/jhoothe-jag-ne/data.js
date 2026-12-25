@@ -27,7 +27,8 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jhoothe-jag-ne.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "pageCredit": "Maninder Ji"
 };
 
 window.SONG_LINES = {

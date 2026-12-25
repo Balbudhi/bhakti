@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Harivarāsanam (Śāstā Aṣṭakam)",
   "subtitle": "Ayyappa",
-  "credit": "Konnakath Janaki Amma · G. Gayathri Devi & Saindhavi & Sruthi · Stephen Devassy",
-  "pageCredit": "G. Gayathri Devi & Saindhavi & Sruthi",
+  "credit": "Konnakath Janaki Amma · G. Gayathri Devi & Saindhavi & R. Shruti · Stephen Devassy",
+  "pageCredit": "G. Gayathri Devi & Saindhavi & R. Shruti",
   "writer": "Konnakath Janaki Amma",
-  "singer": "G. Gayathri Devi & Saindhavi & Sruthi",
+  "singer": "G. Gayathri Devi & Saindhavi & R. Shruti",
   "composer": "Stephen Devassy",
   "languages": [
     "Sanskrit"

@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Oṃ Hrīṃ Ṛtaṃ",
   "subtitle": "Rāmakṛṣṇa Paramahaṃsa",
-  "credit": "Svāmī Vivekānanda · Swami Purushottamananda & Members of Swami Vivekananda Yuvaka Sangha",
-  "pageCredit": "Swami Purushottamananda & Members of Swami Vivekananda Yuvaka Sangha",
+  "credit": "Svāmī Vivekānanda · Swami Purushottamananda & Vivekananda Yuvaka Sangha",
+  "pageCredit": "Swami Purushottamananda & Vivekananda Yuvaka Sangha",
   "writer": "Svāmī Vivekānanda",
-  "singer": "Swami Purushottamananda & Members of Swami Vivekananda Yuvaka Sangha",
+  "singer": "Swami Purushottamananda & Vivekananda Yuvaka Sangha",
   "composer": "",
   "languages": [
     "Sanskrit"

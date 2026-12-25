@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Nirañjanī Nārāyaṇī",
   "subtitle": "Śakti",
-  "credit": "Maharaja Jaywant Singh Waghela · Pandit Jasraj · Pandit Maniram",
+  "credit": "Maharaja Jaiwant Singhji Vaghela · Pandit Jasraj · Pandit Maniram",
   "pageCredit": "Pandit Jasraj",
-  "writer": "Maharaja Jaywant Singh Waghela",
+  "writer": "Maharaja Jaiwant Singhji Vaghela",
   "singer": "Pandit Jasraj",
   "composer": "Pandit Maniram",
   "languages": [

@@ -35,6 +35,9 @@ jobs:
         run: python3 scripts/assemble_public_site.py
       - name: Check player and PWA contracts
         run: |
+          python3 -m py_compile scripts/*.py
+          # Independent checks run four at a time; speed measurements then run alone.
+          cat > "$RUNNER_TEMP/checks" <<'CHECKS'
           node scripts/test_library_filters.js
           node scripts/test_library_search.js
           node scripts/test_lyric_search.js
@@ -71,7 +74,6 @@ jobs:
           python3 scripts/test_automatic_semantic_repair.py
           python3 scripts/audit_bhakti_contract.py
           python3 scripts/search_song_subjects.py --check
-          python3 -m py_compile scripts/*.py
           node scripts/test_player_progress.js
           node scripts/test_player_keyboard.js
           node scripts/test_player_viewport.js
@@ -92,6 +94,11 @@ jobs:
           node scripts/test_repeat_playback.js
           node scripts/test_view_transitions.js
           node scripts/test_visit.js
+          CHECKS
+          export log="$RUNNER_TEMP/check"
+          run='"$@" > "$log.$$" 2>&1 || { echo "FAIL $*"; cat "$log.$$"; exit 1; }'
+          grep -vE 'performance|scaling' "$RUNNER_TEMP/checks" | xargs -P 4 -L 1 bash -c "$run" check
+          grep -E 'performance|scaling' "$RUNNER_TEMP/checks" | xargs -L 1 bash -c "$run" check
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:

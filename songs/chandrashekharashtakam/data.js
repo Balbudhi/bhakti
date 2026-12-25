@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Candraśekhara Aṣṭakam",
   "subtitle": "Śiva",
-  "credit": "Mārkaṇḍeya · Madhvi Madhukar Jha",
+  "credit": "Mārkaṇḍeya · Madhvi Madhukar Jha · Nikhil Bisht & Rajkumar",
   "pageCredit": "Madhvi Madhukar Jha",
   "writer": "Mārkaṇḍeya",
   "singer": "Madhvi Madhukar Jha",

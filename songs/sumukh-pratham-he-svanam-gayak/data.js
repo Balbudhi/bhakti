@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Sumukha Prathama He",
   "subtitle": "Gaṇeśa",
-  "credit": "Vāsudevānanda Sarasvatī · Shruti Sadolikar",
+  "credit": "Vāsudevānanda Sarasvatī · Shruti Sadolikar · Ulhas Bapat",
   "pageCredit": "Shruti Sadolikar",
   "writer": "Vāsudevānanda Sarasvatī",
   "writerAttribution": "Poet",
@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Shruti Sadolikar",
   "vocalist": "",
-  "composer": "",
+  "composer": "Ulhas Bapat",
   "ensemble": "",
   "languages": [
     "Sanskrit"

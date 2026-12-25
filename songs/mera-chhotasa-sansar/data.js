@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Merā Choṭā Sā Saṃsār",
   "subtitle": "Śirḍī Sāī",
-  "credit": "Shubhram Bahal & Pramod Medhi · Sudhanshu–Samir",
-  "pageCredit": "Shubhram Bahal & Pramod Medhi",
+  "credit": "Shubhram Bahal · Sudhanshu–Samir",
+  "pageCredit": "Shubhram Bahal",
   "writer": "",
-  "singer": "Shubhram Bahal & Pramod Medhi",
+  "singer": "Shubhram Bahal",
   "composer": "Sudhanshu–Samir",
   "languages": [
     "Hindi"

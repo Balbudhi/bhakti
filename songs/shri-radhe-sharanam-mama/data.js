@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Śrī Rādhe Śaraṇaṃ Mama: Rādhāvarāṣṭakam",
   "subtitle": "Rādhā",
-  "credit": "Nimbārkācārya · Pandit Jasraj",
+  "credit": "Svāmī Brahmānanda · Pandit Jasraj",
   "pageCredit": "Pandit Jasraj",
-  "writer": "Nimbārkācārya",
+  "writer": "Svāmī Brahmānanda",
   "singer": "Pandit Jasraj",
   "composer": "Pandit Jasraj",
   "languages": [

@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Śrī Durgādevī Dhyānam",
   "subtitle": "Durgā",
-  "credit": "Vyāsa · G. Gayathri Devi & Saindhavi & Sruthi · Stephen Devassy",
-  "pageCredit": "G. Gayathri Devi & Saindhavi & Sruthi",
+  "credit": "Vyāsa · G. Gayathri Devi & Saindhavi & R. Shruti · Stephen Devassy",
+  "pageCredit": "G. Gayathri Devi & Saindhavi & R. Shruti",
   "writer": "Vyāsa",
-  "singer": "G. Gayathri Devi & Saindhavi & Sruthi",
+  "singer": "G. Gayathri Devi & Saindhavi & R. Shruti",
   "composer": "Stephen Devassy",
   "languages": [
     "Sanskrit"

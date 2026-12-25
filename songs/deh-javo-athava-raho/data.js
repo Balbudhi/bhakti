@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Deh Jāo Athavā Rāho",
   "subtitle": "Viṣṇu",
-  "credit": "Nāmadev · Suman Kalyanpur",
+  "credit": "Nāmadev · Suman Kalyanpur · Kamlakar Bhagwat",
   "pageCredit": "Suman Kalyanpur",
   "writer": "Nāmadev",
   "writerAttribution": "Poet",
@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Suman Kalyanpur",
   "vocalist": "",
-  "composer": "",
+  "composer": "Kamlakar Bhagwat",
   "ensemble": "",
   "languages": [
     "Marathi"

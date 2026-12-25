@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Rudrī Pāṭha: Śrī Rudram",
   "subtitle": "Śiva",
-  "credit": "",
-  "pageCredit": "",
-  "writer": "",
+  "credit": "Aghora Ṛṣi",
+  "pageCredit": "Aghora Ṛṣi",
+  "writer": "Aghora Ṛṣi",
   "singer": "",
   "composer": "",
   "languages": [

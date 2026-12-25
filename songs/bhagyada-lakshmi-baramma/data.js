@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Bhāgyada Lakṣmī Bārāmma",
   "subtitle": "Lakṣmī",
-  "credit": "Purandaradāsa",
-  "pageCredit": "Purandaradāsa",
+  "credit": "Purandaradāsa · B. R. Chaya & Chandrika Gururaj · M. S. Maruthi",
+  "pageCredit": "B. R. Chaya & Chandrika Gururaj",
   "writer": "Purandaradāsa",
-  "singer": "",
+  "singer": "B. R. Chaya & Chandrika Gururaj",
   "composer": "",
   "languages": [
     "Kannada"
@@ -46,7 +46,8 @@ window.SONG_META = {
       "title": "Bhāgyada Lakṣmī Bārāmma",
       "poet": "Purandaradāsa"
     }
-  ]
+  ],
+  "musicDirector": "M. S. Maruthi"
 };
 
 window.SONG_LINES = {

@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Śrī Rudra Laghunyāsa",
   "subtitle": "Śiva",
-  "credit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
+  "credit": "Aghora Ṛṣi · Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya · Franco Simon & Sangeeth & Stephen Devassy",
   "pageCredit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
-  "writer": "",
+  "writer": "Aghora Ṛṣi",
   "singer": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
   "composer": "",
   "languages": [
@@ -32,7 +32,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy"
 };
 
 window.SONG_LINES = {

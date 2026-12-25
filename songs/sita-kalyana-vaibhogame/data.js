@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Sītā Kalyāṇa Vaibhōgamē",
   "subtitle": "Rāma",
-  "credit": "Tyāgarāja · Hyderabad Vocals",
-  "pageCredit": "Hyderabad Vocals",
+  "credit": "Tyāgarāja · A. V. N. Pavan Kumar",
+  "pageCredit": "Tyāgarāja · A. V. N. Pavan Kumar",
   "writer": "Tyāgarāja",
-  "singer": "Hyderabad Vocals",
+  "singer": "",
   "composer": "Tyāgarāja",
   "languages": [
     "Sanskrit",
@@ -43,7 +43,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "A. V. N. Pavan Kumar"
 };
 
 window.SONG_LINES = {

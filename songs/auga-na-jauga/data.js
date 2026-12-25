@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Āū̃gā Nā Jāū̃gā",
   "subtitle": "Nirguṇa",
-  "credit": "Kabīr · Maulvi Haider Hassan Vehranwale Qawwal and Party",
-  "pageCredit": "Maulvi Haider Hassan Vehranwale Qawwal and Party",
+  "credit": "Kabīr · Maulvi Haider Hassan & Zameer Hassan Khan & Saqib Hassan · Nasir Hasan",
+  "pageCredit": "Maulvi Haider Hassan & Zameer Hassan Khan & Saqib Hassan",
   "writer": "Kabīr",
-  "singer": "Maulvi Haider Hassan Vehranwale Qawwal and Party",
+  "singer": "Maulvi Haider Hassan & Zameer Hassan Khan & Saqib Hassan",
   "vocalist": "",
   "composer": "",
   "ensemble": "",
@@ -120,8 +120,8 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "singerGroup": true,
-  "writerAttribution": "Poet (main song)"
+  "writerAttribution": "Poet (main song)",
+  "musicDirector": "Nasir Hasan"
 };
 
 window.SONG_LINES = {

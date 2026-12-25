@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Bhairavī Jaya Bhairavī",
   "subtitle": "Śakti",
-  "credit": "Rasika Balaji · Maa Janani",
+  "credit": "Rasika Balaji · Maa Janani · Sivani Saraswatula & Bharadwaj Ravi",
   "pageCredit": "Maa Janani",
   "writer": "Rasika Balaji",
   "singer": "Maa Janani",
-  "composer": "",
+  "composer": "Sivani Saraswatula & Bharadwaj Ravi",
   "languages": [
     "Sanskrit"
   ],

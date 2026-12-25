@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Rāma Rakṣā Stotram",
   "subtitle": "Rāma",
-  "credit": "Budhakauśika · Shrirang Bhave · Kamlesh Bhadkamkar",
+  "credit": "Budhakauśika · Shrirang Bhave · Ketan Patwardhan · Kamlesh Bhadkamkar",
   "pageCredit": "Shrirang Bhave",
   "writer": "Budhakauśika",
   "singer": "Shrirang Bhave",
-  "composer": "",
+  "composer": "Ketan Patwardhan",
   "languages": [
     "Sanskrit"
   ],

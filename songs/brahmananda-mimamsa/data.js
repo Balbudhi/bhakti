@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Brahmānanda Mīmāṃsā",
   "subtitle": "Taittirīya Upaniṣad",
-  "credit": "Gautham Baradwaj & G. Gayathri Devi & Saindhavi & Priya · Stephen Devassy",
-  "pageCredit": "Gautham Baradwaj & G. Gayathri Devi & Saindhavi & Priya",
+  "credit": "Gautham Baradwaj & G. Gayathri Devi & Saindhavi & Priya & R. Shruti · Stephen Devassy",
+  "pageCredit": "Gautham Baradwaj & G. Gayathri Devi & Saindhavi & Priya & R. Shruti",
   "writer": "",
-  "singer": "Gautham Baradwaj & G. Gayathri Devi & Saindhavi & Priya",
+  "singer": "Gautham Baradwaj & G. Gayathri Devi & Saindhavi & Priya & R. Shruti",
   "composer": "Stephen Devassy",
   "languages": [
     "Sanskrit"

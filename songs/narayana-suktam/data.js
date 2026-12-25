@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Nārāyaṇa Sūktam",
   "subtitle": "Viṣṇu",
-  "credit": "",
-  "pageCredit": "",
+  "credit": "S. Prakash Kaushik",
+  "pageCredit": "S. Prakash Kaushik",
   "writer": "",
-  "singer": "",
+  "singer": "S. Prakash Kaushik",
   "composer": "",
   "languages": [
     "Sanskrit"

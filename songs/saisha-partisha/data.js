@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Sāīśa Partīśa Praśānti Vāsa",
   "subtitle": "Sathya Sāī",
-  "credit": "",
-  "pageCredit": "",
+  "credit": "Sapna Mukherjee · Pandurang Dixit",
+  "pageCredit": "Sapna Mukherjee",
   "writer": "",
-  "singer": "",
-  "composer": "",
+  "singer": "Sapna Mukherjee",
+  "composer": "Pandurang Dixit",
   "languages": [
     "Sanskrit"
   ],

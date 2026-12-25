@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Manu Na Rahai",
   "subtitle": "Gurbāṇī",
-  "credit": "Gurū Arjan · Bhai Harvinder Singh",
-  "pageCredit": "Bhai Harvinder Singh",
+  "credit": "Gurū Arjan · Bhai Harvinder Singh (Delhi Wale)",
+  "pageCredit": "Bhai Harvinder Singh (Delhi Wale)",
   "writer": "Gurū Arjan",
-  "singer": "Bhai Harvinder Singh",
+  "singer": "Bhai Harvinder Singh (Delhi Wale)",
   "composer": "",
   "languages": [
     "Punjabi"

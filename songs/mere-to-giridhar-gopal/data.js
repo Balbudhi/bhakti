@@ -1,12 +1,12 @@
 window.SONG_META = {
   "title": "Mere To Giridhara Gopāla",
   "subtitle": "Kṛṣṇa",
-  "credit": "Mīrābāī · Anuradha Paudwal",
+  "credit": "Mīrābāī · Anuradha Paudwal · Vishwa Prakash",
   "pageCredit": "Anuradha Paudwal",
   "writer": "Mīrābāī",
   "singer": "Anuradha Paudwal",
   "vocalist": "",
-  "composer": "",
+  "composer": "Vishwa Prakash",
   "ensemble": "",
   "languages": [
     "Braj"

@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Mṛtasañjīvana Stotram",
   "subtitle": "Śiva",
-  "credit": "Vasiṣṭha · Uma Mohan & G. Gayathri Devi",
+  "credit": "Vasiṣṭha · Uma Mohan & G. Gayathri Devi · Franco Simon & Sangeeth & Stephen Devassy",
   "pageCredit": "Uma Mohan & G. Gayathri Devi",
   "writer": "Vasiṣṭha",
   "singer": "Uma Mohan & G. Gayathri Devi",
@@ -34,7 +34,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy"
 };
 
 window.SONG_LINES = {

@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Kishori Amonkar",
   "vocalist": "",
-  "composer": "",
+  "composer": "Kishori Amonkar",
   "ensemble": "",
   "languages": [
     "Marathi"

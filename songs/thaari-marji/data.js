@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Thārī Marjī",
   "subtitle": "Kṛṣṇa",
-  "credit": "Sarita Joshi · Nirmal B Pawaar",
+  "credit": "Sarita Joshi · Nirmal B Pawaar · Rajiv Bhatt",
   "pageCredit": "Sarita Joshi",
   "writer": "",
   "singer": "Sarita Joshi",
@@ -32,7 +32,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Rajiv Bhatt"
 };
 
 window.SONG_LINES = {

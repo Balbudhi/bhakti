@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Paṇḍharīnivāsā Sakhyā Pāṇḍuraṅgā",
   "subtitle": "Viṣṇu",
-  "credit": "Nāmadev · Bhimsen Joshi · Ram Pathak",
+  "credit": "Nāmadev · Bhimsen Joshi · Ram Phatak",
   "pageCredit": "Bhimsen Joshi",
   "writer": "Nāmadev",
   "writerAttribution": "Poet",
@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Bhimsen Joshi",
   "vocalist": "",
-  "composer": "Ram Pathak",
+  "composer": "Ram Phatak",
   "ensemble": "",
   "languages": [
     "Marathi"
