@@ -8,6 +8,15 @@ Goal of the site: someone who does not know the language hears a line, sees it i
 script and in IAST, taps any word for what that word means here, and reads English that
 carries the meaning and feeling of what is being sung.
 
+**Scope of a song request.** Use only the supported commands below and the files they
+return. For a YouTube link, pass the exact URL to the documented resolver and reuse the
+owner’s standing permission declaration. Do not inspect tool implementations or provider
+internals. Change only the requested song and its required publication artifacts. A song
+request gives no permission to change project code, documentation, agreements or procedures.
+Resolve routine editorial questions from the recording and sources. If an issue remains
+after the documented checks or would require going outside this scope, consult the owner
+directly before proceeding.
+
 ## Who does what, and where it is
 
 | Job | Done by |
@@ -619,6 +628,6 @@ reconcile the evidence; a registered song is never charged again.
   about $0.03 a song, capped at $0.50 and four calls.
 - Keys: only the owner-only key file named by `OPENROUTER_API_KEY_FILE` (`draft` and `assess`
   know its usual place). Never print, copy or commit it. Never use browser cookies to get past a sign-in page; try later.
-- Stop and ask only for: a recording that is a different song from its name, a text you
+- Stop and consult the owner for a recording that is a different song from its name, a text you
   cannot establish, a boundary you cannot settle, or anything that deletes published work.
 - Tell the owner, per song: poet, singer, what is uncertain. Nothing else.
