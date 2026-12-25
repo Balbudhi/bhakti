@@ -4,6 +4,12 @@ Known unfinished work, so nobody rediscovers it or takes it for a blocker. Remov
 it is settled. New songs are not listed here: the queue is `.transcription/local-bhajans.txt`
 and `python3 scripts/song.py todo`.
 
+**Older English that still reads like a draft.** The songs published before 24 November 2026
+began as pipeline drafts and were corrected rather than rewritten. 129 of them need the English
+written again under the current standard, and 156 more are worth a reading. The lists and how they
+were chosen are in [`data/translation-rework-2026-12-25.json`](../data/translation-rework-2026-12-25.json).
+Never touch owner-written English; ask which songs those are before starting.
+
 **Passages whose meaning is still open.** Songs marked `needs_source_review` in
 [`data/translation-review-status.json`](../data/translation-review-status.json), with the exact
 question and evidence in `data/translation-review-2026-11-25.json`. Fix one when you have a new

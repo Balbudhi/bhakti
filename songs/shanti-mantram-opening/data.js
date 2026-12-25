@@ -9,7 +9,9 @@ window.SONG_META = {
   "languages": [
     "Sanskrit"
   ],
-  "subjectTags": [],
+  "subjectTags": [
+    "Śānti"
+  ],
   "searchAliases": [
     "Shanti Mantram Opening",
     "Shanti Mantra",

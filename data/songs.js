@@ -3476,7 +3476,9 @@ window.BHAKTI_SONGS = [
     "languageTags": [
       "Sanskrit"
     ],
-    "subjectTags": [],
+    "subjectTags": [
+      "Śānti"
+    ],
     "searchAliases": [
       "Shanti Mantra",
       "Om Dyauh Shantir Antariksham Shantih",
@@ -15400,41 +15402,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 264
   },
   {
-    "slug": "maitrim-bhajata",
-    "queueId": "d3cffc56",
-    "title": "Maitrīṃ Bhajata",
-    "credit": "Candraśekharendra Sarasvatī · M. S. Subbulakshmi · Vasant Desai",
-    "languageTags": [
-      "Sanskrit"
-    ],
-    "subjectTags": [],
-    "searchAliases": [
-      "Maithreem Bhajatha",
-      "Maitreem Bhajata",
-      "Maitrim Bhajata",
-      "Akhila Hrit Jetrim",
-      "United Nations benediction",
-      "Chandrasekharendra Saraswati",
-      "Kanchi Paramacharya",
-      "MS Subbulakshmi",
-      "Candrasekharendra Sarasvati"
-    ],
-    "writer": "Candraśekharendra Sarasvatī",
-    "singer": "M. S. Subbulakshmi",
-    "composer": "Vasant Desai",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4e48960fe9dfbc1896bc9c11726f296a046911fcb24768492f4c8aa9c3603afb.webm",
-        "type": "audio/webm; codecs=opus"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/09d607b8748d4d5bdd2ea4c9afb7f8aa5b8cbe098d1bbd4df09a9b80ae0a5bfd.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "queueNumber": 859
-  },
-  {
     "slug": "kanakadhara-stotram",
     "queueId": "b9b86354",
     "title": "Kanakadhārā Stotram",
@@ -15502,6 +15469,43 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Viṣṇu",
     "queueNumber": 649
+  },
+  {
+    "slug": "maitrim-bhajata",
+    "queueId": "d3cffc56",
+    "title": "Maitrīṃ Bhajata",
+    "credit": "Candraśekharendra Sarasvatī · M. S. Subbulakshmi · Vasant Desai",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śānti"
+    ],
+    "searchAliases": [
+      "Maithreem Bhajatha",
+      "Maitreem Bhajata",
+      "Maitrim Bhajata",
+      "Akhila Hrit Jetrim",
+      "United Nations benediction",
+      "Chandrasekharendra Saraswati",
+      "Kanchi Paramacharya",
+      "MS Subbulakshmi",
+      "Candrasekharendra Sarasvati"
+    ],
+    "writer": "Candraśekharendra Sarasvatī",
+    "singer": "M. S. Subbulakshmi",
+    "composer": "Vasant Desai",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4e48960fe9dfbc1896bc9c11726f296a046911fcb24768492f4c8aa9c3603afb.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/09d607b8748d4d5bdd2ea4c9afb7f8aa5b8cbe098d1bbd4df09a9b80ae0a5bfd.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 859
   },
   {
     "slug": "dasana-madiko-enna",
@@ -23954,7 +23958,9 @@ window.BHAKTI_SONGS = [
     "languageTags": [
       "Sanskrit"
     ],
-    "subjectTags": [],
+    "subjectTags": [
+      "Śānti"
+    ],
     "searchAliases": [
       "Saha Navavatu",
       "Sahanaa Vavatu",
@@ -25128,7 +25134,9 @@ window.BHAKTI_SONGS = [
     "languageTags": [
       "Sanskrit"
     ],
-    "subjectTags": [],
+    "subjectTags": [
+      "Śānti"
+    ],
     "searchAliases": [
       "Sarvesham Svastir Bhavatu",
       "Sarve Shaam",
@@ -31545,120 +31553,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 785
   },
   {
-    "slug": "mangalacharan-sacred-chants",
-    "queueId": "8852196c",
-    "title": "Maṅgalācaraṇam",
-    "credit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
-    "languageTags": [
-      "Sanskrit"
-    ],
-    "subjectTags": [],
-    "searchAliases": [
-      "Mangalacharan",
-      "Mangalacharanam",
-      "Sarvesham Svastir Bhavatu",
-      "Sarvesham Swastir Bhavatu",
-      "Sarve Bhavantu Sukhinah",
-      "Shanti Mantra",
-      "Shanthi Mantram",
-      "Peace Prayer",
-      "Mangalacaranam"
-    ],
-    "writer": "",
-    "singer": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/74907a5fbdf6ea66660a60b39d6a9ec31fee8a4422f6dbb41eb06e95661efa5f.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "singers": [
-      "Uma Mohan",
-      "G. Gayathri Devi",
-      "Saindhavi",
-      "R. Ramya"
-    ],
-    "subtitle": "Peace for All",
-    "queueNumber": 783
-  },
-  {
-    "slug": "shanti-mantram-closing",
-    "queueId": "92fb2ad3",
-    "title": "Śānti Mantra: Closing",
-    "credit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya · Stephen Devassy",
-    "languageTags": [
-      "Sanskrit"
-    ],
-    "subjectTags": [],
-    "searchAliases": [
-      "Shanti Mantram Closing",
-      "Shanti Mantra",
-      "Santhi Mantram",
-      "Sham No Mitrah Sham Varunah",
-      "Shanno Mitrah",
-      "Hari Om Tat Sat",
-      "Brahmarpanam Astu",
-      "Taittiriya Upanishad",
-      "Santi Mantra: Closing"
-    ],
-    "writer": "",
-    "singer": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
-    "composer": "Stephen Devassy",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4d59c3695e60caf85e33431f9f9c372529fa8e2e9b746ed357af2875b7bf5794.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "singers": [
-      "Uma Mohan",
-      "G. Gayathri Devi",
-      "Saindhavi",
-      "R. Ramya"
-    ],
-    "queueNumber": 801
-  },
-  {
-    "slug": "shanti-mantram-opening",
-    "queueId": "b538147f",
-    "title": "Śānti Mantra: Opening",
-    "credit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya · Stephen Devassy · Franco Simon & Sangeeth",
-    "languageTags": [
-      "Sanskrit"
-    ],
-    "subjectTags": [],
-    "searchAliases": [
-      "Shanti Mantram Opening",
-      "Shanti Mantra",
-      "Santhi Mantram",
-      "Saha Navavatu",
-      "Om Sahana Vavatu",
-      "Gananam Tva Ganapatim Havamahe",
-      "Sham No Mitrah Sham Varunah",
-      "Purnamadah Purnamidam",
-      "Taittiriya Upanishad",
-      "Santi Mantra: Opening"
-    ],
-    "writer": "",
-    "singer": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
-    "composer": "Stephen Devassy",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/2ddd9cb37166c05f11aa3baf98fd3c948f2bf333a1d0fe5b7141d7b439727d8e.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "singers": [
-      "Uma Mohan",
-      "G. Gayathri Devi",
-      "Saindhavi",
-      "R. Ramya"
-    ],
-    "musicDirector": "Franco Simon & Sangeeth",
-    "queueNumber": 802
-  },
-  {
     "slug": "annapurna-stotram",
     "queueId": "cca74e91",
     "title": "Annapūrṇā Stotram",
@@ -32399,6 +32293,126 @@ window.BHAKTI_SONGS = [
     "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy",
     "subtitle": "Śiva",
     "queueNumber": 796
+  },
+  {
+    "slug": "mangalacharan-sacred-chants",
+    "queueId": "8852196c",
+    "title": "Maṅgalācaraṇam",
+    "credit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śānti"
+    ],
+    "searchAliases": [
+      "Mangalacharan",
+      "Mangalacharanam",
+      "Sarvesham Svastir Bhavatu",
+      "Sarvesham Swastir Bhavatu",
+      "Sarve Bhavantu Sukhinah",
+      "Shanti Mantra",
+      "Shanthi Mantram",
+      "Peace Prayer",
+      "Mangalacaranam"
+    ],
+    "writer": "",
+    "singer": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/74907a5fbdf6ea66660a60b39d6a9ec31fee8a4422f6dbb41eb06e95661efa5f.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Uma Mohan",
+      "G. Gayathri Devi",
+      "Saindhavi",
+      "R. Ramya"
+    ],
+    "subtitle": "Peace for All",
+    "queueNumber": 783
+  },
+  {
+    "slug": "shanti-mantram-closing",
+    "queueId": "92fb2ad3",
+    "title": "Śānti Mantra: Closing",
+    "credit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya · Stephen Devassy",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śānti"
+    ],
+    "searchAliases": [
+      "Shanti Mantram Closing",
+      "Shanti Mantra",
+      "Santhi Mantram",
+      "Sham No Mitrah Sham Varunah",
+      "Shanno Mitrah",
+      "Hari Om Tat Sat",
+      "Brahmarpanam Astu",
+      "Taittiriya Upanishad",
+      "Santi Mantra: Closing"
+    ],
+    "writer": "",
+    "singer": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
+    "composer": "Stephen Devassy",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4d59c3695e60caf85e33431f9f9c372529fa8e2e9b746ed357af2875b7bf5794.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Uma Mohan",
+      "G. Gayathri Devi",
+      "Saindhavi",
+      "R. Ramya"
+    ],
+    "queueNumber": 801
+  },
+  {
+    "slug": "shanti-mantram-opening",
+    "queueId": "b538147f",
+    "title": "Śānti Mantra: Opening",
+    "credit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya · Stephen Devassy · Franco Simon & Sangeeth",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śānti"
+    ],
+    "searchAliases": [
+      "Shanti Mantram Opening",
+      "Shanti Mantra",
+      "Santhi Mantram",
+      "Saha Navavatu",
+      "Om Sahana Vavatu",
+      "Gananam Tva Ganapatim Havamahe",
+      "Sham No Mitrah Sham Varunah",
+      "Purnamadah Purnamidam",
+      "Taittiriya Upanishad",
+      "Santi Mantra: Opening"
+    ],
+    "writer": "",
+    "singer": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
+    "composer": "Stephen Devassy",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/2ddd9cb37166c05f11aa3baf98fd3c948f2bf333a1d0fe5b7141d7b439727d8e.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Uma Mohan",
+      "G. Gayathri Devi",
+      "Saindhavi",
+      "R. Ramya"
+    ],
+    "musicDirector": "Franco Simon & Sangeeth",
+    "queueNumber": 802
   },
   {
     "slug": "gurvashtakam",
@@ -34228,7 +34242,9 @@ window.BHAKTI_SONGS = [
     "languageTags": [
       "Sanskrit"
     ],
-    "subjectTags": [],
+    "subjectTags": [
+      "Śānti"
+    ],
     "searchAliases": [
       "Asato Ma Sadgamaya",
       "Asatoma",
@@ -34263,7 +34279,9 @@ window.BHAKTI_SONGS = [
     "languageTags": [
       "Sanskrit"
     ],
-    "subjectTags": [],
+    "subjectTags": [
+      "Śānti"
+    ],
     "searchAliases": [
       "Purnamadah Purnamidam",
       "Poornamadah Poornamidam",
@@ -34432,4 +34450,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "f25b6aa83052893a49a9a3dfec9c06ae748324bcdf8be7e6bbb04c017ead15d3";
+window.BHAKTI_SHUFFLE_REVISION = "461d772f1addc5407462a8c13390002991496a60953d639487d0597fd747284c";
