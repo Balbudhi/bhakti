@@ -152,7 +152,7 @@ class SongUiContractTests(unittest.TestCase):
             self.assertEqual(starts, sorted(set(starts)))
             self.assertTrue(timing["start"] <= starts[0] and starts[-1] < timing["end"])
         self.assertEqual(meta["translator"], "")
-        self.assertEqual(meta["sourceNote"], "Meanings after Swami Chinmayananda.")
+        self.assertEqual(meta["sourceNote"], "Meanings adapted from Swami Chinmayananda’s commentary.")
 
     def test_the_generator_still_reproduces_every_committed_song_page(self) -> None:
         """Compare complete templates before assembly assigns final content hashes.
