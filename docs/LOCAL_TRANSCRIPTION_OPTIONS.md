@@ -1,5 +1,8 @@
 # Local transcription options
 
+**Closed record. Local speech-to-text is not used in this project.** Transcribe with
+`song.py draft`, which uses OpenRouter; see [ADD_A_SONG.md](ADD_A_SONG.md).
+
 This is an offline evaluation record for the Bhakti pipeline. No local model
 may replace Gemini unless it matches the reviewed devotional-song corpus with
 no missing, hallucinated, reordered, or mistranscribed lyric.
