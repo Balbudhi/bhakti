@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Tripurasundarī Mā̃",
   "subtitle": "Śāradā Devī",
-  "credit": "",
-  "pageCredit": "",
+  "credit": "Swami Swatmaramananda",
+  "pageCredit": "Swami Swatmaramananda",
   "writer": "",
-  "singer": "",
+  "singer": "Swami Swatmaramananda",
   "composer": "",
   "languages": [
     "Sanskrit"
