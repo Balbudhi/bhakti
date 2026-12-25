@@ -99,9 +99,13 @@ try {
   assert.equal(w.document.querySelector('.line-english').textContent,'Our home & shelter');
   assert.equal(w.document.querySelector('#ln-1-a').dataset.start,'4');
   assert.ok(!html.includes('PrivateReviewNeedle')&&!html.includes('UnperformedNeedle')&&!html.includes('AlternateEditionNeedle')&&!html.includes('LegacyTranslationNeedle'));
+  assert.ok(w.document.title.endsWith(' – Lyrics, Meaning & Translation'),'search engines receive a descriptive title');
+  assert.ok(w.document.querySelector('meta[name="description"]').content.includes('English translation'));
+  const servedTitle=w.document.title;
   // The real reader replaces the static content and keeps its seek occurrences.
   w.matchMedia=()=>({matches:false});w.eval(data);w.eval(fs.readFileSync(path.join(root,'assets/song.js'),'utf8'));
   w.eval('render()');
+  assert.equal(w.document.title,servedTitle,'running the page keeps the title search engines were served');
   assert.equal(w.document.querySelectorAll('#songRoot article.line').length,2);
   assert.equal(w.document.querySelector('.line-english').textContent,'Our home & shelter');
   assert.equal(fs.readFileSync(path.join(fixture,'songs/example/data.js'),'utf8'),data,'source reader identity is unchanged');

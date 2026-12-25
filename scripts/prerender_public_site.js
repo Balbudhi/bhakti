@@ -5,6 +5,9 @@
 // No bot-specific content, private fields, browser network, or source writes.
 const fs = require('node:fs'), path = require('node:path'), vm = require('node:vm');
 const {JSDOM} = require('jsdom');
+const {readLibrary} = require('./search_titles.js');
+
+const escapeHtml = text => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 function prerenderPublicSite(root) {
   const homePath = path.join(root, 'index.html');
@@ -25,6 +28,7 @@ function prerenderPublicSite(root) {
     } finally {dom.window.close();}
   }
   const songSlot = /(<section\b[^>]*\bid="songRoot"[^>]*>)(\s*)(<\/section>)/;
+  const heads = readLibrary(root);
   let renderer;
   for (const slug of fs.readdirSync(path.join(root, 'songs')).sort()) {
     const page = path.join(root, 'songs', slug, 'index.html');
@@ -44,6 +48,10 @@ function prerenderPublicSite(root) {
     // Keep default edition, normalized IAST, notices, names tables and every
     // performed occurrence. Rich word links are attached by the live reader.
     const content = vm.runInContext('renderLineRange(lineRenderContext(), 0, PAGE_SEQUENCE.length, false)', context, {timeout: 5000});
+    const head = heads.get(slug);
+    // Search results only. The page heading and og:title stay in reviewed IAST.
+    html = html.replace(/<title>[^<]*<\/title>/, () => `<title>${escapeHtml(head.title)}</title>`)
+      .replace(/(<meta name="description" content=")[^"]*/, (_match, open) => open + escapeHtml(head.description));
     html = html.replace(songSlot, (_match, open, _empty, close) => open + content + close);
     fs.writeFileSync(page, html);
   }

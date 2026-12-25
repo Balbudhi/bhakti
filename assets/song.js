@@ -576,7 +576,6 @@ function renderSongMeta() {
 
   const title = hero.querySelector(".song-title");
   if (title && meta.title) title.textContent = meta.title;
-  if (meta.title) document.title = meta.title;
 
   hero.querySelectorAll(".song-attrib, .song-credit").forEach(element => element.remove());
   const rows = new Map();
@@ -1340,7 +1339,7 @@ function setupTopControls() {
       const url = canonicalSongUrl();
       if (shouldUseNativeShare()) {
         try {
-          await navigator.share({ title: document.title, url });
+          await navigator.share({ title: PAGE_META?.title || document.title, url });
           return;
         } catch (error) {
           // Cancelling native share is intentional; do not turn it into a

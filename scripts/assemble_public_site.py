@@ -16,6 +16,7 @@ import playback_levels
 import bhakti_shuffle_profiles as shuffle_profiles
 import build_shuffle_editions as shuffle_editions
 from build_search_index import build_search_index
+import notify_search
 
 from bhakti_boundary_timebase import (boundary_transaction, boundary_snapshot,
     require_boundary_snapshot, require_completed_boundary_transaction)
@@ -232,6 +233,7 @@ def _assemble_locked(root: Path, songs: list[Path]) -> None:
         # response; use the live renderers before binding document integrity.
         subprocess.run(['node', str(Path(__file__).with_name('prerender_public_site.js')),
                         str(staged)], check=True, text=True)
+        (staged / notify_search.KEY_FILE).write_text(notify_search.KEY)
         prepare_release(staged)
         destination = root / '_site'
         if destination.is_symlink():

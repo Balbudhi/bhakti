@@ -56,6 +56,11 @@ class SongText(unittest.TestCase):
         self.assertEqual(meta['sectionNotices'][0]['poet'], 'Mīrābāī')
         self.assertEqual(meta['writerAttribution'], 'Poet (original verses)')
 
+    def test_search_title_is_optional_plain_spelling(self):
+        self.assertNotIn("searchTitle", self.compile(GOOD)[0])
+        self.assertEqual(self.compile("searchTitle: Shiv Naam\n" + GOOD)[0]["searchTitle"], "Shiv Naam")
+        self.assertIn("searchTitle", self.rejected("searchTitle: Śiva Nāma\n" + GOOD))
+
     def test_reviewed_empty_subjects(self):
         text = """title: Vāsāṃsi Jīrṇāni
 languages: Sanskrit
