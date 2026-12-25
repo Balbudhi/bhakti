@@ -51,6 +51,9 @@ to it, and a finished plan or dated review moves to `docs/history/`.
 - `python3 scripts/song.py check` runs every release check, including the ones Pages runs. It
   publishes nothing and calls no paid model. `release` runs it for you. In the main checkout six
   old trim records are known to fail ([list](docs/OPEN_ITEMS.md)); anything else is new.
+- Every song must be findable by its ordinary spelling. Read the webpage title that `build`
+  prints ([how a song appears in search](docs/ADD_A_SONG.md#how-the-song-appears-in-google-and-other-search-engines));
+  the page heading stays in reviewed IAST.
 - For a visible change, look at desktop and 390px mobile in the built-in browser of the app you
   are working in (the Codex in-app Browser). Do not use Chrome, Zen, browser extensions or
   Playwright. Every line must seek to its own first syllable.

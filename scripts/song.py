@@ -45,7 +45,7 @@ WORK = MAIN / ".transcription" / "songs"
 MUSIC = Path.home() / "Music" / "Music" / "Media.localized"
 AUDIO = (".m4a", ".mp3", ".webm", ".opus", ".flac", ".wav", ".aac", ".ogg", ".aif", ".aiff")
 FIELDS = ("title", "subtitle", "writer", "singer", "composer", "musicDirector", "ensemble", "languages",
-          "subjects", "aliases", "source", "sourceNote", "writerAttribution", "originalPoet", "singerGroup", "sectionNotices")
+          "subjects", "aliases", "searchTitle", "source", "sourceNote", "writerAttribution", "originalPoet", "singerGroup", "sectionNotices")
 SECTIONS = {"invocation", "refrain", "verse", "bridge", "closing", "spoken", "instrumental"}
 READER = ('global.window={};eval(require("fs").readFileSync(process.argv[1],"utf8"));'
           'process.stdout.write(JSON.stringify([window.SONG_META,window.SONG_TIMINGS]))')
@@ -329,6 +329,10 @@ def compile_song(slug):
     for key in ("sourceNote", "writerAttribution", "originalPoet"):
         if meta.get(key):
             full[key] = meta[key]
+    if meta.get("searchTitle"):
+        if not re.fullmatch(r"[A-Za-z0-9' ,-]+", meta["searchTitle"]):
+            fail("searchTitle: write it the way people type it, in plain English letters")
+        full["searchTitle"] = meta["searchTitle"]
     if "singerGroup" in meta:
         if meta["singerGroup"] not in ("true", "false"):
             fail("singerGroup must be true or false")
@@ -555,6 +559,8 @@ def build(slug):
     (folder / "index.html").write_text(pipeline.page_html(pipeline.load_song_meta(folder), slug))
     print("\n".join(re.sub(r"\{[\d,]+:([^}]*)\}", r"\1", lines[r["ref"]]["english"]) for r in sequence))
     print("\nRead the English above aloud. Built", folder)
+    head = subprocess.run(["node", "scripts/search_titles.js", slug], cwd=ROOT, capture_output=True, text=True, check=True)
+    print("\nIn search results (if people spell it differently, set searchTitle: in song.txt):\n" + head.stdout)
 
 
 def assess(slug):
@@ -912,6 +918,8 @@ def check_commands(workflow):
         if not re.match(r'^(?:node|python3)\s', command):
             continue
         arguments = shlex.split(command, comments=True)
+        if arguments[1:2] == ['scripts/notify_search.py']:
+            continue  # tells search engines about a live deployment; never a check
         if (len(arguments) > 1 and re.fullmatch(r'scripts/[\w-]+\.(?:js|py)', arguments[1])):
             commands.append(tuple(arguments))
         elif arguments[:3] == ['python3', '-m', 'py_compile']:
