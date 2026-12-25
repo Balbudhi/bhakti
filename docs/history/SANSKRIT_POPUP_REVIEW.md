@@ -1,8 +1,10 @@
 # Sanskrit / Vedic popup review
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 **Historical bounded review; not current instructions or a replacement table.**
-Use [Names and popups](ADD_A_SONG.md#names-and-popups) and
-[Language and source evidence](ADD_A_SONG.md#language-and-source-evidence) for
+Use [Names and popups](../ADD_A_SONG.md#names-and-popups) and
+[Language and source evidence](../ADD_A_SONG.md#language-and-source-evidence) for
 current work. The table below preserves earlier proposals, including wording now
 superseded by the concise popup policy. Its retention suggestions do not override
 contextual English for ordinary concepts. Recheck each actual occurrence and its

@@ -1,5 +1,7 @@
 # Recording and passage credits · 24 December 2026
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 Start with the [previous catalogue review](credit-review-2026-12-23.md). This pass screened the role fields of 726 readers, checked the recording descriptions available for incomplete bylines and followed up on uncertain passages. A count of empty writer, singer and composer fields alone overstates the problem. Of 21 such entries, seven already had a named ensemble or passage credit. The opening of one more now has a poet. Thirteen have no established personal or group attribution in these fields. These observations concern names, not translation quality or a fresh listening review.
 
 ## Sabsoṃ Ū̃cī Prem Sagāī

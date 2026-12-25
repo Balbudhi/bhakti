@@ -1,9 +1,11 @@
 # Translation, reference tags and search repair — 23 November 2026
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 This work reopens the library after the owner's concrete reports about Prabh Jū,
 missing divine forms and misleading English. Historical `finished` marks do not
 override a demonstrated defect. The active checklist is in
-[`LIBRARY_REPAIR_TASKS.md`](../LIBRARY_REPAIR_TASKS.md).
+[`LIBRARY_REPAIR_TASKS.md`](../history/LIBRARY_REPAIR_TASKS.md).
 
 ## What failed
 

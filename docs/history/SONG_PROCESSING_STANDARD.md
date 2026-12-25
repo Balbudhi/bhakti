@@ -1,5 +1,7 @@
 # Song processing standard
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 Reference only. The procedure for adding or revising a song is `docs/ADD_A_SONG.md`; do not
 read this file to add a song.
 
@@ -305,7 +307,7 @@ so `Shirdi Sai`, `Akkamahadevi`, `Ishwar`, and source-preferred artist spellings
 find the reviewed display form. Aliases are search metadata and are never
 rendered as competing credits.
 
-Follow the [credit and component rules](ADD_A_SONG.md#titles-people-and-works-within-a-recording)
+Follow the [credit and component rules](../ADD_A_SONG.md#titles-people-and-works-within-a-recording)
 for all recordings. Use `sourceNote` for a whole-song source or variant and
 `SONG_META.sectionNotices` at reviewed component boundaries. The catalogue
 projects individual singers and component poets for filtering. Review joint
@@ -629,7 +631,7 @@ a video unless the user specifically asks. You may pass a `music.youtube.com`
 watch/share URL directly; yt-dlp resolves it to the canonical `youtube.com/watch`
 URL before download, and the intake keeps the best original listener audio
 stream plus an `audio.m4a` compatibility copy. Do not manually rewrite the URL
-to some other host just to make it work. Apply the [recording boundary review](ADD_A_SONG.md#recording-boundaries)
+to some other host just to make it work. Apply the [recording boundary review](../ADD_A_SONG.md#recording-boundaries)
 to introductions, interludes and endings. Keep musical passages, prayers,
 spoken passages that frame the verses and intentional live exchanges.
 Preserve uncertain passages pending review. Remove confirmed non-song

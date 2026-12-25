@@ -95,7 +95,7 @@ GLOSSES = {
     # Recurrent Sanskrit devotional titles.  These are deliberately short
     # song-page cards: explain the word and its established referent without
     # pretending that the surrounding vernacular line has received a formal
-    # grammatical parse.  See docs/SANSKRIT_POPUP_REVIEW.md.
+    # grammatical parse.  See docs/history/SANSKRIT_POPUP_REVIEW.md.
     "datta": "“the given one”; Dattātreya, revered teacher-deity",
     "dattā": "“the given one”; Dattātreya, revered teacher-deity",
     "bhavānī": "she who belongs to Bhava (Śiva); epithet of Pārvatī",
@@ -148,7 +148,7 @@ GLOSSES = {
 # words elsewhere may have another referent, so they must never be promoted to
 # the global form table above.  The explanations are based on the local lyric
 # context and, where relevant, the documented Odia music / named-aarti sources
-# in docs/SANSKRIT_POPUP_REVIEW.md.
+# in docs/history/SANSKRIT_POPUP_REVIEW.md.
 CONTEXTUAL_GLOSSES = {
     ("chalo-shirdi-ku-jibare-sabhien", "verse2-1", 3): "high-pitched Odia double-headed drum",
     ("e-barashe-aasi-achi", "v1-ghanta", 3): "principal percussion drum of Odissi music",

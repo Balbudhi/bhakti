@@ -1,5 +1,7 @@
 # Contextual translation engine
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 ## Current state: compact requests and reviewed local corrections
 
 **Outcome:** minimize repeated text and redundant model stages while preserving
@@ -253,7 +255,7 @@ model, perfect translation or globally optimal cost claim follows from a small t
    requires exact audio seeks, contextual tags, shuffle qualification and reader checks.
 
 The command interface is [BHAKTI_INTAKE.md](BHAKTI_INTAKE.md); the maintained editorial
-rules are [ADD_A_SONG.md](ADD_A_SONG.md). Ordinary callers need neither provider internals
+rules are [ADD_A_SONG.md](../ADD_A_SONG.md). Ordinary callers need neither provider internals
 nor the historical experiment record below.
 
 ### What comes from Aurobindo, and what is our engineering
@@ -764,14 +766,14 @@ by this failed qualification alone.
 
 The maintained Vedanta design is source-first: exact witness and context → word
 division and grammar → traditional adjudication where needed → reviewed English.
-Its [translation standard](../../vedanta-timeline/docs/SANSKRIT_TRANSLATION_STANDARD.md),
+Its [translation standard](../../../vedanta-timeline/docs/SANSKRIT_TRANSLATION_STANDARD.md),
 especially §§6.3, 7 and 8, requires contextual senses, complete grammar, concrete
 images and meaningful names. Ordinary concepts become precise English phrases;
 preservation in IAST requires a deliberate reason. Multiple meanings can remain
 active when the passage supports them; neither the surface referent nor its
 poetry should disappear.
 
-The current [grammar tooling boundary](../../vedanta-timeline/docs/GRAMMAR_ENGINE_INTEGRATION_PLAN.md)
+The current [grammar tooling boundary](../../../vedanta-timeline/docs/GRAMMAR_ENGINE_INTEGRATION_PLAN.md)
 explicitly supersedes the older parser-confidence design. Dictionary lookup,
 parser agreement and embedding similarity are retrieval aids, not grammatical
 or publication authority. The original research found no implemented embedding
@@ -786,9 +788,9 @@ semantic qualification of the wider design.
 | `scripts/bhakti_pipeline.py` | Audited performed text; gloss → frame → English → independent review; actual neighboring source context; exact caches, scheduler, deterministic generation | Faithfulness flags are model claims; the demonstrated Har Jīu agency error passed them |
 | `scripts/editorial_baselines.py` | Saved owner English enforcement before writing | Never rewrite the owner's English to fit a new analysis; report conflicts separately |
 | `scripts/audit_translation_style.py` / `scripts/retranslate_bhakti.py` | Existing-text audit and explicit gloss reconstruction | Choose reconstruction when glosses are wrong; polishing English cannot repair them |
-| [Vedanta source locator](../../vedanta-timeline/docs/SOURCE_LOCATOR.md) and [provider registry](../../vedanta-timeline/docs/SOURCE_DATABASE_REGISTRY.md) | Existing discovery map, source pointers and acquisition records | A provider listing is not an admitted lexical entry |
-| [Prakriya source manifest](../../prakriya/sources/manifest/clean_witnesses.json) | Read-only Sanskrit witnesses, hashes, raw/clean links, limitations; Amara, Yādava, Halāyudha, Vaijayantī and grammatical sources | Research eligibility is not semantic approval; preserve apparatus and unresolved readings; do not import its unfinished interpreter |
-| [Prakriya lexical method](../../prakriya/research/recovery-v1/agent-workflow-20261020/lexical-method.md) | Complete entry/context, local restrictions, competing attachments, discriminating evidence, narrow result | A research procedure with pending qualifications, not executable or universally verified rules |
+| [Vedanta source locator](../../../vedanta-timeline/docs/SOURCE_LOCATOR.md) and [provider registry](../../../vedanta-timeline/docs/SOURCE_DATABASE_REGISTRY.md) | Existing discovery map, source pointers and acquisition records | A provider listing is not an admitted lexical entry |
+| [Prakriya source manifest](../../../prakriya/sources/manifest/clean_witnesses.json) | Read-only Sanskrit witnesses, hashes, raw/clean links, limitations; Amara, Yādava, Halāyudha, Vaijayantī and grammatical sources | Research eligibility is not semantic approval; preserve apparatus and unresolved readings; do not import its unfinished interpreter |
+| [Prakriya lexical method](../../../prakriya/research/recovery-v1/agent-workflow-20261020/lexical-method.md) | Complete entry/context, local restrictions, competing attachments, discriminating evidence, narrow result | A research procedure with pending qualifications, not executable or universally verified rules |
 
 Apply those source principles to each song's actual language. Do not force Hindi
 dictionary meanings onto Punjabi, or Sanskrit derivation rules onto a modern
@@ -935,22 +937,22 @@ without claiming that a dictionary index solved all translation problems.
 ## Reusing the existing agent harness
 
 Read-only research found a working adaptive-worker boundary in
-[`shilpa/scripts/task-together.mjs`](../../shilpa/scripts/task-together.mjs)
-(`openTogether`), [`src/together.ts`](../../shilpa/src/together.ts)
-(`create_together_driver`) and [`src/provider.ts`](../../shilpa/src/provider.ts).
+[`shilpa/scripts/task-together.mjs`](../../../shilpa/scripts/task-together.mjs)
+(`openTogether`), [`src/together.ts`](../../../shilpa/src/together.ts)
+(`create_together_driver`) and [`src/provider.ts`](../../../shilpa/src/provider.ts).
 It composes DSH tools and retained sessions, explicit tool/write scope, request
 identities, cancellation/reconciliation, request limits and absolute deadlines.
 Its provider transport delegates monetary accounting to a separate broker and
 budget. Reuse must retain a Bhakti-owned reservation; another project's wallet
 or old run allowance is not transferable.
 
-The [Prakriya direct Together study](../../prakriya/docs/DIRECT_TOGETHER_AGENT.md)
+The [Prakriya direct Together study](../../../prakriya/docs/DIRECT_TOGETHER_AGENT.md)
 records successful transport/source access but a rejected lexical-procedure
 report: valid citations did not prevent wrong local-symbol and attachment rules.
-Shilpa's [status](../../shilpa/README.md) likewise separates working components
+Shilpa's [status](../../../shilpa/README.md) likewise separates working components
 from unfinished whole-workflow qualification. Time Crystals' current
-[procedure](../../somu/time-crystals/RESEARCH-PROCEDURE.md) and
-[implementation ledger](../../somu/time-crystals/planning/research-design-tasks.md)
+[procedure](../../../somu/time-crystals/RESEARCH-PROCEDURE.md) and
+[implementation ledger](../../../somu/time-crystals/planning/research-design-tasks.md)
 distinguish archived controllers from the partially implemented replacement.
 None establishes a qualified Bhakti agent engine.
 

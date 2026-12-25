@@ -1,5 +1,7 @@
 # Seeded ordering engine: numerical benchmark
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../../AGENTS.md#documents).
+
 15 November 2026. Synthetic frozen features, 16 paired seeds, 32 and 337 occurrences. This evaluates the stated engineering objective, not musical preference or annotation quality. No model calls or network access.
 
 Base revision: `a2a610e89ff028fc68b451286b622900394ecb0c`. Engine SHA-256: `69ae9ab3cfbec42fe5b89929b18e26c818564aebbc7dacb1cba87ff46f136327`. Runtime: `v21.4.0`. Raw trials, counters, wall/process CPU times, calibration and paired summaries: [engine-benchmark-synthetic.json](engine-benchmark-synthetic.json).

@@ -1,7 +1,9 @@
 # Whole-library repair task
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 Dated entries record historical decisions. Current tag selection follows
-[the devotional discovery procedure](ADD_A_SONG.md#subject-tags-are-a-separate-review)
+[the devotional discovery procedure](../ADD_A_SONG.md#subject-tags-are-a-separate-review)
 and the [7 December review](#devotional-discovery-tag-review--7-december-2026);
 earlier assembly/manifestation eligibility examples are superseded.
 
@@ -332,7 +334,7 @@ preserved. Five unsupported shuffle features are reduced with explicit evidence.
 The current ledger has 361 screened readers, 23 with 33 open source questions, and two
 owner-protected readers. No new blanket completion marks were made. Historical claims
 below that every reader was complete are superseded by this evidence, not erased.
-See [the repair report](research/library-repair-2026-11-23.md) and
+See [the repair report](../research/library-repair-2026-11-23.md) and
 `data/translation-review-2026-11-23.json` for exact coverage and open passages.
 
 Next: targeted source follow-up and reconciliation of historical trim records. Misspellings, phonetic
@@ -353,7 +355,7 @@ run receive focused search and assembled-resource checks before adoption.
 
 ## Focused resolution of the remaining 39 readers — 21 November 2026
 
-The owner authorized integrating and publishing only the 14 prepared readers. They are now integrated: 19 existing English definitions, 10 annotation-only definitions, and two restored Sundarakāṇḍa couplets. Jayagaḷu’s literal stick refrain is preserved. Current registry: 350 finished, 2 protected, 14 pending; those 14 pending readers are deferred at the owner’s request. See [the integration record](research/translation-source-resolution-2026-11-21.md#integration-release). Release assembly and desktop/mobile checks pass; this batch is ready for deployment and live verification. Reuse completed marks; do not reopen the deferred readers without a new request.
+The owner authorized integrating and publishing only the 14 prepared readers. They are now integrated: 19 existing English definitions, 10 annotation-only definitions, and two restored Sundarakāṇḍa couplets. Jayagaḷu’s literal stick refrain is preserved. Current registry: 350 finished, 2 protected, 14 pending; those 14 pending readers are deferred at the owner’s request. See [the integration record](../research/translation-source-resolution-2026-11-21.md#integration-release). Release assembly and desktop/mobile checks pass; this batch is ready for deployment and live verification. Reuse completed marks; do not reopen the deferred readers without a new request.
 
 ## Word-sized popups and meaning-first English — 23 November 2026
 
@@ -375,14 +377,14 @@ The owner authorized integrating and publishing only the 14 prepared readers. Th
 
 - [x] Released researched credits and component notices for 31 readers after matching each to its completed translation review.
 - [x] Resolved kakad-aarti line-116 and main-kismat-ka-mara v2-2; corrected Śrī Sāī Āratī languages.
-- [x] Marked all 31 readers complete in `data/translation-review-status.json`. See [the record](research/translation-review-2026-11-22.md).
+- [x] Marked all 31 readers complete in `data/translation-review-status.json`. See [the record](../research/translation-review-2026-11-22.md).
 - [x] Resolved the twelve remaining open readers and reviewed the nineteen newest readers; every reader now has a completion mark.
 
 ## Kanakadhārā and library wording repair — 21 November 2026
 
 The owner’s screenshot prompted a complete screen of all 365 readers / 8,859 definitions at `57c3c740`. A separately published Bhor Bhaī reader was preserved and its 12 definitions checked, bringing release coverage to 366 readers/8,871 definitions. The final conservative selection improves 305 English definitions across 83 readers, with 61 glosses, eight notes and 26 concept flags aligned; two further definitions have annotation-only repairs. It rejects 163 unnecessary or weaker proposals. Source, Roman text, audio, sequence, timings and protected owner English are preserved.
 
-[The review record](research/translation-review-2026-11-21.md) separates grounded corrections from open readings. `data/translation-review-status.json` marks completed, protected and source-dependent work against exact reader bytes; reuse those marks instead of restarting unchanged translations. The final source-bound ranking metadata is refreshed and reviewed, with audio profiles preserved. Next research work is confined to the retained source questions or newly demonstrated defects.
+[The review record](../research/translation-review-2026-11-21.md) separates grounded corrections from open readings. `data/translation-review-status.json` marks completed, protected and source-dependent work against exact reader bytes; reuse those marks instead of restarting unchanged translations. The final source-bound ranking metadata is refreshed and reviewed, with audio profiles preserved. Next research work is confined to the retained source questions or newly demonstrated defects.
 
 ## Reopened poetic and divine-name repair — 17 November 2026
 
@@ -446,7 +448,7 @@ The model screen is stopped: 191 settled requests cost $3.37652625, with no outs
 
 The first independently adjudicated release batch repairs 45 readers, including Chakar Rakho Ji, Guru He Mote Ete Para Kian Kala, Jaake Priya Na Rama, Kakad Aarti, Prabhu Kar Sab Dukh Door Hamare and Shree Radhey Govinda. It corrects misleading identity/sense popups, a plural misreading, limiting syntax and awkward English while preserving source text, performance order, timing and audio. A separate producer fix removes global name-to-identity substitutions from final gloss cleanup, including the false Mādhava poet-signature fallback; meaningful occurrence-specific explanations survive fresh generation and cache rebuilds. Actual consumer regressions accompany the fix. The release passes the 365-reader contract audit, retained-audio audit and profile audit, Python compilation, whitespace checks and public-site assembly. Representative corrected sentences and popups were inspected at desktop and 390px mobile widths. Source/order/timing/audio bytes are preserved; this is not a new listening or first-syllable audit. The historical trim audit has no private receipts in this isolated checkout, so its zero-record result is not additional audio evidence.
 
-Next step: finish source-grounded adjudication of the wider screen and English flags, apply exact accepted changes through the checked reader-generation route, refresh affected shuffle semantic receipts, verify rendered popups/English and publish scoped batches after release checks. Owner English remains locked; the imported Viṣṇu Sahasranāma commentary-derived English needs source-reader-aware review. The current reader, not an old generated packet, is the baseline. The rhythm investigation is recorded separately in [the follow-up report](research/shuffle-qualification-2026-11-15/rhythm-followup.md); no BPM feature is enabled by this editorial task.
+Next step: finish source-grounded adjudication of the wider screen and English flags, apply exact accepted changes through the checked reader-generation route, refresh affected shuffle semantic receipts, verify rendered popups/English and publish scoped batches after release checks. Owner English remains locked; the imported Viṣṇu Sahasranāma commentary-derived English needs source-reader-aware review. The current reader, not an old generated packet, is the baseline. The rhythm investigation is recorded separately in [the follow-up report](../research/shuffle-qualification-2026-11-15/rhythm-followup.md); no BPM feature is enabled by this editorial task.
 
 
 ## Active goal and delivery order — 23 October 2026
@@ -2049,7 +2051,7 @@ workflow before deployment; no private review records enter the public site.
 The owner's follow-up identified that the expanded subject filters included incidental
 cast members. The earlier review had treated some named actions, rescue beneficiaries,
 ritual roles and list entries as sufficient devotional portrayal. The subject procedure
-in [ADD_A_SONG.md](ADD_A_SONG.md#subject-tags-are-a-separate-review) now asks whether
+in [ADD_A_SONG.md](../ADD_A_SONG.md#subject-tags-are-a-separate-review) now asks whether
 the song is a useful devotional choice under that subject, with contrasting examples.
 It sets no tag cap or minimum song count. Named gurus retain their specific tags;
 `Guru` remains abstract or unspecified devotion, and `Śakti` remains the umbrella for
@@ -2057,7 +2059,7 @@ Goddess forms. The So Dar assembly and the Hanumān/Viṭṭhala prayer relation
 eligible. Uncertain identifications require documented evidence questions and contextual
 judgment, with further evidence sought when material; retention or removal is not automatic.
 
-The [refinement record](../data/subject-tag-refinement-2026-12-06.json) records the
+The [refinement record](../../data/subject-tag-refinement-2026-12-06.json) records the
 specific decisions that supersede the earlier subject review, along with retained
 cases and validation. Incidental names remain searchable in performed lyrics and
 word meanings without becoming filter categories. This is a subject-tag correction,
@@ -2085,7 +2087,7 @@ recordings, timings or private artifacts and does not claim listening clearance.
 The owner clarified that filters must find songs devoted to a figure. Prior reviews
 correctly identified many names but over-expanded tags from manifested forms,
 celestial choirs, supporting characters and name lists. The maintained rule is now
-[Subject tags are a separate review](ADD_A_SONG.md#subject-tags-are-a-separate-review).
+[Subject tags are a separate review](../ADD_A_SONG.md#subject-tags-are-a-separate-review).
 Actual successive homage remains eligible, including Namaskār Merā's different
 recipients. A name's identity and its eligibility as a discovery category are
 separate judgments. Earlier instructions that automatically retained So Dar's
@@ -2100,7 +2102,7 @@ release. Source, translation, popups, audio and timings remain unchanged.
 The adjudicated review removes 436 assignments from 135 songs: 1,207 assignments
 become 771, and 164 filter categories become 90. The complete retained/removed
 decisions and all 123 rare-category reviews are recorded in
-[`data/subject-tag-discovery-2026-12-07.json`](../data/subject-tag-discovery-2026-12-07.json).
+[`data/subject-tag-discovery-2026-12-07.json`](../../data/subject-tag-discovery-2026-12-07.json).
 Direct Hari devotions, joint invitations and actual closing salutations were
 retained during cross-batch review; name frequency did not override context.
 
@@ -2135,13 +2137,13 @@ other Mother/Śerāṃvālī songs without a distinct Durgā invocation.
 
 ### 7 December 2026 — category collapse after owner correction
 
-The [corrective category review](../data/subject-tag-collapse-2026-12-07.json)
+The [corrective category review](../../data/subject-tag-collapse-2026-12-07.json)
 supersedes the preceding discovery review for its changed pairs. The 387-song
 catalogue now has 41 subject categories rather than 90: 166 assignments removed
 across 60 songs, plus Madhumatī Śyāmalā consolidated into Śyāmalā. Allāh, Jesus
 and Mīrā no longer appear as filters. Names and translations remain in the readers
 and full-text search. The maintained rule is in
-[ADD_A_SONG.md](ADD_A_SONG.md#subject-tags-are-a-separate-review): whole-performance
+[ADD_A_SONG.md](../ADD_A_SONG.md#subject-tags-are-a-separate-review): whole-performance
 devotional usefulness or an independently useful constituent devotion; salutations,
 rosters, companion roles and inclusive identifications alone are insufficient.
 Earlier permissive examples are historical. Dedicated rare subjects, real prayer

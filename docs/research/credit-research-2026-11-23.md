@@ -1,5 +1,7 @@
 # Credit research — 23 November 2026
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 Owner request: no bare names; find and attribute missing poets and singers.
 
 Evidence order: official release role credits (label metadata); identity of our recording established by matching its audio against the official preview, or by exact duration plus title and singer; signatures in the sung text. Voice comparison was used only inside one album or against many songs of one singer. A distributor’s artist name is not evidence of the voice: six Satpathy songs so labelled hold at least three voices. The owner rejected a “Traditional” label on 2026-11-23: attribution follows the tradition, and an unnamed poet is left empty. Unknown roles stay blank.
@@ -174,7 +176,7 @@ The [credit rules](../ADD_A_SONG.md#titles-people-and-works-within-a-recording) 
 
 ### Āratī and morning hymns
 
-The Sāī service order and original credits follow [Kākaḍ](../KAKAD_ARTI_SOURCES.md) and [the other services](../SAI_AARTI_SOURCES.md). See the November credit research above for the recording-level credits. A song merely about an āratī, such as Jab Subah Kī Āratī, and a single continuous hymn do not acquire artificial divisions.
+The Sāī service order and original credits follow [Kākaḍ](KAKAD_ARTI_SOURCES.md) and [the other services](SAI_AARTI_SOURCES.md). See the November credit research above for the recording-level credits. A song merely about an āratī, such as Jab Subah Kī Āratī, and a single continuous hymn do not acquire artificial divisions.
 
 - Nāmadev’s Ghālin Loṭāṅgaṇ ends with his signature. The Sanskrit prayers begin at 176 in Kākaḍ, 77 at noon and 46 at sunset. The distinct prayers are Gāndhārī’s speech in [Pāṇḍava Gītā 28](https://sanskritdocuments.org/doc_giitaa/pandavagita.html), a first-person recasting of [Bhāgavata Purāṇa 11.2.36](https://vedabase.io/en/library/sb/11/2/36/), the first stanza of [Śaṅkarācārya’s Acyutāṣṭakam](https://sanskritdocuments.org/doc_vishhnu/achyuta8.html) and the sixteen names in [Kalisantaraṇa Upaniṣad 2](https://sanskritdocuments.org/doc_upanishhat/kalisantarana_upan.html). The invocation of Datta falls outside that mantra. The three Vedic passages and the dedication begin at 185/187/190/194, 92/94/100/110 and 184/186/189/192 respectively. At noon, the verse on Marutta stops after the reference to his house.
 - The evening lullaby beginning at 89 of Śej Āratī retains the [Datta prayer](https://www.transliteral.org/pages/z130927053416/view) of [Nirañjan Raghunāth](https://www.transliteral.org/pages/z240620204622/view), with Sāīnātha added in seven refrains. The notice distinguishes the original poet from the existing attribution of the Sāī version. The unrelated slug `shejarti` is a continuous recitation of 108 names.

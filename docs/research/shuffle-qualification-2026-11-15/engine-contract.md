@@ -1,5 +1,7 @@
 # Pure shuffle engine contract — review before implementation
 
+> Still current: the behavior of the live shuffle engine, linked from [PLAYLIST_SHARING.md](../../PLAYLIST_SHARING.md). Its measurements are dated.
+
 Owned files: assets/shuffle.js, scripts/test_smart_shuffle.js, scripts/benchmark_shuffle.js in /tmp/bhakti-shuffle-20261115. No queue integration changes.
 
 API: UMD/CommonJS `BHAKTI_SHUFFLE.order(items, options)` returns `{items, score, baselineScore, stats}`; `score(items, options)` evaluates the same objective. Options: uint32 `seed` (default 0), integer `fixedPrefix` length (default 0), `profiles` plain object keyed queueId, `algorithm` random/ils/mmas (default ils), `budget:{constructions:8, localProposals:256}`, `archiveSize:8`, `qualitySlack:0.02`. Slack is absolute objective per movable occurrence; output may be this much worse than best but never worse than the seeded Fisher–Yates baseline. `stats` reports constructions, extensionEvaluations, fullEvaluations, localProposals, acceptedMoves, archiveSize, bestScore. Deterministic work limits rather than wall-clock aborts keep seed replay stable.

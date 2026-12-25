@@ -2481,7 +2481,7 @@
       "lineId": "line-105",
       "reason": "English attaches in Muslim form to recipient one, whereas likely Sai manifests in Muslim form. Source yavan svarupi ek ko permits attachment question; must establish performed/source syntax before agent switch.",
       "evidence": [
-        "docs/KAKAD_ARTI_SOURCES.md",
+        "docs/research/KAKAD_ARTI_SOURCES.md",
         "https://www.shirdiusa.com/images/madyaan%20noon/Madhyaan_English.pdf",
         "Compared the corresponding Marathi source in songs/madhyahna-aarti/data.js; comparison is not independent lexical evidence."
       ]
@@ -2491,7 +2491,7 @@
       "lineId": "line-114",
       "reason": "Supreme Maya opaque and paramaya segmentation uncertain. Requires contextual definition rather than universal illusion substitution.",
       "evidence": [
-        "docs/KAKAD_ARTI_SOURCES.md",
+        "docs/research/KAKAD_ARTI_SOURCES.md",
         "https://www.shirdiusa.com/images/madyaan%20noon/Madhyaan_English.pdf",
         "Compared the corresponding Marathi source in songs/madhyahna-aarti/data.js; comparison is not independent lexical evidence."
       ]
@@ -2501,7 +2501,7 @@
       "lineId": "line-183",
       "reason": "Serpent-matted hair is opaque. Need source-backed compound resolution before expanding to hair adorned with serpents.",
       "evidence": [
-        "docs/KAKAD_ARTI_SOURCES.md",
+        "docs/research/KAKAD_ARTI_SOURCES.md",
         "https://www.shirdiusa.com/images/madyaan%20noon/Madhyaan_English.pdf",
         "Compared the corresponding Marathi source in songs/madhyahna-aarti/data.js; comparison is not independent lexical evidence."
       ]
@@ -3667,7 +3667,7 @@
       "disposition": "unresolved",
       "changed": false,
       "evidence": [
-        "docs/KAKAD_ARTI_SOURCES.md",
+        "docs/research/KAKAD_ARTI_SOURCES.md",
         "https://www.shirdiusa.com/images/madyaan%20noon/Madhyaan_English.pdf",
         "Compared the corresponding Marathi source in songs/madhyahna-aarti/data.js; comparison is not independent lexical evidence."
       ],
@@ -3680,7 +3680,7 @@
       "disposition": "unresolved",
       "changed": false,
       "evidence": [
-        "docs/KAKAD_ARTI_SOURCES.md",
+        "docs/research/KAKAD_ARTI_SOURCES.md",
         "https://www.shirdiusa.com/images/madyaan%20noon/Madhyaan_English.pdf",
         "Compared the corresponding Marathi source in songs/madhyahna-aarti/data.js; comparison is not independent lexical evidence."
       ],
@@ -3693,7 +3693,7 @@
       "disposition": "resolved_keep_existing",
       "changed": false,
       "evidence": [
-        "docs/research/translation-review-2026-11-22.md:7",
+        "docs/research/translation-review-2026-11-22.md:9",
         "Existing reader grammarNote records tvad-yaśa de do and the best-supported usako reading."
       ],
       "limits": "The short syllable run remains a documented hearing limit. No new audio adjudication was performed; the present evidence does not establish a new error."
@@ -3705,7 +3705,7 @@
       "disposition": "unresolved",
       "changed": false,
       "evidence": [
-        "docs/KAKAD_ARTI_SOURCES.md",
+        "docs/research/KAKAD_ARTI_SOURCES.md",
         "https://www.shirdiusa.com/images/madyaan%20noon/Madhyaan_English.pdf",
         "Compared the corresponding Marathi source in songs/madhyahna-aarti/data.js; comparison is not independent lexical evidence."
       ],

@@ -1,5 +1,7 @@
 # Shuffle profile intake and release integration — research only
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../../AGENTS.md#documents).
+
 Inspected 2026-11-15. No production edits, media processing, or paid calls. Published-source baseline is `/tmp/bhakti-notice-20261115`, origin/main a87bfbef25aaa71d6fee146e9601a0f00b8f243f, 337 songs. `/Users/eeshan/Dev/bhakti` has a stale 270-song catalogue and extensive unrelated dirty pipeline work; its larger pipeline is not the published baseline. References below are to the published baseline unless marked working-copy. None of the profile modules/formats proposed below exists today.
 
 ## Actual caller and artifact map

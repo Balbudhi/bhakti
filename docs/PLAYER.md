@@ -1,0 +1,56 @@
+# Player behaviour
+
+Rules the audio player must keep, and the device problems still open. Read it before
+changing playback, the queue, media keys, the service worker or the installed app. Visual
+rules are in [DESIGN_STANDARD.md](DESIGN_STANDARD.md).
+
+## Who owns what
+
+- `assets/queue.js`: ordered occurrences, the cursor and session repeat (`off`, `one`, `all`).
+  `advance(state, {reason})` tells a natural end, an explicit Next and failed media apart.
+  Failure moves forward and never wraps. Removing history keeps the current occurrence.
+- `assets/app.js`: the one audio element, which survives navigation, and queue changes.
+- `assets/song.js`: play intent, recovery and seeking.
+- `assets/media-session.js`: metadata, position, Play/Pause, Previous/Next and seek-to.
+  Interval seeking stays disabled because it hides the track buttons on iOS.
+
+## Rules
+
+- **Play and pause.** Show what the audio element is actually doing. A pause by the listener
+  or the system, a denied `play()`, a replacement or an interruption always wins over recovery.
+- **Track end.** Start the next occurrence on the same element. Accept a pause with `ended`
+  true. Never infer the end from a position near it, a pause or a stall. A late event from the
+  previous song must not skip or cancel the new one.
+- **Stalls.** Allow 32 seconds without data or progress, then reconnect once at the same
+  position. A second stall waits for the listener. Offline, wait; do not skip. A ready but
+  frozen clock gets one reconnect. Never poll healthy background playback.
+- **After an app switch.** An explicit Play seeks the paused recording to its own position
+  inside the gesture. Issue `play()` synchronously from the media-session handler.
+- **Failed media.** Try the next source, then move forward; never loop on an unavailable list.
+  An idle preload never starts playback.
+- **Seeking** keeps the paused state and any later scrub, and works by pointer and keyboard.
+- **Keys.** Use the standard track events and leave numbered function keys to the system.
+  Never invent a next song for a single page.
+- **Following the lyrics.** Movement starts 200 ms before the cue; seeks use the recording's
+  own clock. Manual scrolling, unlinking and navigation stop it. Reduced motion is immediate.
+- **Updates.** An idle page may reload for a new release. A page that has started playing must not.
+- **Installed app.** The player sits in the normal layout below a scrolling area. Never fix or
+  translate it, move its audio element, or size the resting shell from a stored viewport.
+
+## Checking a change
+
+Run the queue, controller, media-session and service-worker tests (`song.py check` runs them
+all), then test the assembled site at 390 px and desktop. Simulated events and muted playback
+do not prove sound on a phone, delivery of media keys or background playback; say which of
+those were not tested.
+
+## Still open
+
+- On the owner's iPhone (iOS 26.3.1) tapping the Lock Screen title opens TimeCrystals instead
+  of Bhakti. The system chooses that destination, and WebKit bugs 267810, 318944 and 321673
+  describe it. A fresh install, a new name and manifest changes all failed; do not repeat them.
+- The player drifting upward after rotation or restoration on an installed iPhone was rebuilt
+  on 18 November 2026. Desktop tests cannot confirm the phone. If it recurs, record the layout,
+  viewport and player bounds together before changing anything.
+
+Earlier investigations: [player](history/PLAYER_RELIABILITY.md), [interface](history/UI_REPAIR_TASKS.md).

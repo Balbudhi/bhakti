@@ -1,5 +1,7 @@
 # Reader credits and parts · 18 December 2026
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 The initial review covered 387 published performances. It continued the
 [recording and source research](credit-research-2026-11-23.md). It left their
 sung texts, translations, timing maps, audio and prior translation reviews

@@ -1,5 +1,7 @@
 # Recent-song editorial repair — 22 October 2026
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 The previous model reviews and structural checks did not establish readable, faithful English. This pass read the source, word map, English and adjoining verse for all ten recent additions, plus Hari Jīu and Koī Āṇi Milāvai. A second reviewer challenged proposed meaning changes; the final whole-verse read caught additional dangling clauses.
 
 Reviewed 195 stored lyric definitions across 12 readers. Corrected 97 definitions: 93 English fields changed; the others have popup, grammar or Romanization repairs. Two title vowels were corrected. Source script, source-word mapping, performance order, repetitions, audio and timestamps remain unchanged. Three Tamil Romanization corrections mirror the already-stored native script. Supplied English baselines remain exact. No paid model calls were made for this editorial pass.

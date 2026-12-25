@@ -1,5 +1,7 @@
 # Semantic shuffle qualification — 2026-11-15
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../../AGENTS.md#documents).
+
 The final catalogue contains 353 recordings. All 350 recordings with supported reviewed-text statuses received a fresh extraction and a separate critical-review invocation using `google/gemini-3.7-flash`. The resulting source-bound profiles contain 349 known semantic subsets and one reviewed unknown. The unknown is *Baḷada Beka Re Lāgilā Ghaṇṭi*: its bondage and lost-self-awareness allegory does not fit the current vocabulary cleanly. It remains playable. No recording is excluded from shuffle because its meaning is unknown.
 
 The vocabulary contains 31 theme/action concepts and 32 named entities. These are expandable editorial categories, not a complete ontology. There is no mandatory tag quota. Themes, devotional actions, and named subjects have separate roles; a signature is not automatically a worship focus. Central and supporting prominence have weights 1 and 0.4, normalized to at most 1 per facet. Repeated performances of an identical source line do not accumulate semantic strength.

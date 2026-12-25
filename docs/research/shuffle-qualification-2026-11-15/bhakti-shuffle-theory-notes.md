@@ -1,5 +1,7 @@
 # Theoretical sequencing research notes
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../../AGENTS.md#documents).
+
 Research only. No shuffle implementation or model calls. Research cutoff: 2026-11-15. The proposed Bhakti adaptations below are not claims of published validation on devotional music.
 
 ## Recommendation

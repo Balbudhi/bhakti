@@ -1,5 +1,7 @@
 # Rhythm follow-up — 15 November 2026
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../../AGENTS.md#documents).
+
 Beat This now runs locally on checksum-verified author-supplied weights. That resolves acquisition and computational feasibility; it does **not** establish reliable rhythm or BPM for this library. All production BPM fields remain disabled. This follow-up made no production changes and used no paid APIs.
 
 The original JKU `small0` download routes still returned HTTP 500. An [author comment in upstream issue 20](https://github.com/CPJKU/beat_this/issues/20#issuecomment-6340829870) provides a working mirror and confirms the checkpoint checksums. We downloaded the [author-hosted small0 checkpoint](https://f0k.de/pubs/2024_ismir/beat_this-small0.ckpt): 8,451,101 bytes, SHA-256 `6074be2c4d490c5f6101fcc374a1ec72ae93456e23bb6019783b849f5dc7d47b`, matching the author-confirmed value exactly. The [README](https://github.com/CPJKU/beat_this#license) and [author clarification](https://github.com/CPJKU/beat_this/issues/21#issuecomment-6393969027) expressly release the published weights under MIT; the README separately notes the training recordings’ copyright and limited-license terms.

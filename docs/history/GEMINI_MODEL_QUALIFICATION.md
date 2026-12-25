@@ -1,5 +1,7 @@
 # Gemini model qualification
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 ## Current intake transport (6 December 2026)
 
 The supported [song tool](BHAKTI_INTAKE.md) accepts Gemini 4 Hydrogen, Neon and

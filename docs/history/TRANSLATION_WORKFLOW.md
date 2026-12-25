@@ -1,6 +1,8 @@
 # Translation and library review workflow
 
-Reference for the older model pipeline. [ADD_A_SONG.md](ADD_A_SONG.md) is the
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
+Reference for the older model pipeline. [ADD_A_SONG.md](../ADD_A_SONG.md) is the
 maintained editorial authority and ordinary song procedure. Its current translation,
 popup, language-evidence and subject-tag rules govern this pipeline too. The dated
 experiments below retain their original scope; do not treat them as current editorial
@@ -9,11 +11,11 @@ instructions or read this file as a prerequisite to adding a song.
 ## Contextual names and completed poetic English
 
 Shared translation policy 12 implements the current
-[name-popup rules](ADD_A_SONG.md#names-and-popups) and
-[translation rules](ADD_A_SONG.md#2-the-translation). Keep that prompt aligned
+[name-popup rules](../ADD_A_SONG.md#names-and-popups) and
+[translation rules](../ADD_A_SONG.md#2-the-translation). Keep that prompt aligned
 with the editorial authority: evidenced meaning, contextual referent, concise
 semicolon ordering, preserved proper names and readable source-faithful English.
-The [translation review section](ADD_A_SONG.md#translation-review-and-records)
+The [translation review section](../ADD_A_SONG.md#translation-review-and-records)
 defines what review states establish; the [repair record](LIBRARY_REPAIR_TASKS.md)
 documents actual findings and remaining work. Passing prompt, cache or mapping
 tests does not establish linguistic accuracy.
@@ -460,7 +462,7 @@ names may remain, with their evidenced literal/traditional meaning and referent
 explained on click. Unknown etymology is not invented. Existing owner English is
 still protected. These rules were introduced in policy version 9 and remain in
 current policy version 12. The maintained editorial rule is in
-[Language and source evidence](ADD_A_SONG.md#language-and-source-evidence).
+[Language and source evidence](../ADD_A_SONG.md#language-and-source-evidence).
 
 Retention is a wording decision after source meaning has been established.
 The glossary still explains the source in English; its legacy
@@ -752,7 +754,7 @@ English retain their guards. Source/order changes invalidate dependent timing an
 semantic work; gloss changes invalidate affected English/review, and timing-only
 changes need not rerun translation. Publication still requires the content,
 audio, trim and in-app-browser checks in [the processing standard](SONG_PROCESSING_STANDARD.md)
-and [design standard](DESIGN_STANDARD.md), followed by review of the exact scoped
+and [design standard](../DESIGN_STANDARD.md), followed by review of the exact scoped
 diff. The library runner produces private candidates and has no `--publish` flag.
 
 ### Lexical evidence and language resolution

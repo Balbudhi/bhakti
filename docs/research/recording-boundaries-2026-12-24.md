@@ -1,5 +1,7 @@
 # Which spoken passages belong to a bhajan?
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 Editorial review of commit `dd6ca7ac` against its parent `70055a5a`, 24 December 2026.
 
 ## Restoration decision

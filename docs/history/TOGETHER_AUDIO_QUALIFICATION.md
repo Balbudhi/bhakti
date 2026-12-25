@@ -1,5 +1,7 @@
 # Together audio qualification: Gurbāṇī pilot
 
+> Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
+
 2026-10-22. **Not qualified for transcription verification or first-syllable timing.**
 The six successful inference responses contain material omissions and corrupted
 words. This invalidates the proposed Whisper-to-text-reconciler route for this
