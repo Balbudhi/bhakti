@@ -89,6 +89,11 @@ credits, timings and assessments; never put new audio under another performance'
   Check those lines only. If a line still cannot be made out after a second source and a
   second listen, transcribe that passage once more; if it is still unclear, leave the song
   unpublished with a note. Never guess a line.
+- For a doubtful word, first let the verse narrow it: count the beats against the neighboring
+  lines, check the rhyme and the grammar, and ask whether the sense suits the figure addressed.
+  Then have Astra (`codex exec -m gpt-6.3-astra --effort high`) hear short clips, without
+  telling it your candidates, and compare the sound with words the same singer sings elsewhere.
+  Keep the reading that passes sound, meter and sense. Record the evidence privately.
 - `python3 scripts/audit_lyric_pacing.py SLUG` flags lines of a built song that flash past or
   run unusually fast (no slug: the whole catalogue). Compare the line and its neighbors with
   the recording and the repeat count. Keep genuine vocal overlaps. Move a cue only when
