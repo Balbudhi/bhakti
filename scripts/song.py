@@ -3,7 +3,8 @@
 
   todo                     local bhajans that are not on the site yet
   new SLUG AUDIO           bring in audio, print credit evidence, write song.txt
-  draft SLUG               optional local speech-to-text, a hint and never the text
+  draft SLUG [SLUG ...]    transcribe through OpenRouter, in parallel (about $0.01 a minute)
+  meaning WORD [WORD ...]  how the library already explains a word, then the Sanskrit dictionaries
   align SLUG               line starts from the recording, with a score per line
   build SLUG               check song.txt and write songs/SLUG
   assess SLUG              shuffle assessment (about $0.03, capped at $0.25)
@@ -384,13 +385,6 @@ def isolated(packages, code, *arguments):
                           stderr=subprocess.DEVNULL, check=True).stdout
 
 
-DRAFT = '''
-import sys, mlx_whisper
-r = mlx_whisper.transcribe(sys.argv[1], path_or_hf_repo="mlx-community/whisper-large-v3-mlx", language=sys.argv[2],
-                           condition_on_previous_text=False)
-for s in r["segments"]: print(f"{s['start']:7.1f} {s['text'].strip()}")
-'''
-
 ALIGN = '''
 import json, sys, wave, numpy as np, torch, torchaudio
 b = torchaudio.pipelines.MMS_FA; M = b.get_model(with_star=True).eval(); D = b.get_dict(star="*")
@@ -421,12 +415,98 @@ def spoken(roman):
     return re.sub(r"[^a-z ]", "", text).replace("chh", "ch")
 
 
-def draft(slug):
-    meta, _, _ = parse(slug)
-    code = CODES.get(meta.get("languages", "").split(",")[0].strip(), "hi")
-    supported = {"hi", "mr", "pa", "kn", "sa", "te", "ta", "gu", "bn", "ur"}
-    print("A hint only: sung words are often misheard. Check every line by meaning and by align scores.")
-    print(isolated(["mlx-whisper", "numpy"], DRAFT, wav(slug), code if code in supported else "hi"))
+DRAFT_MODEL = "google/gemini-3.7-flash"
+
+
+def draft(slugs):
+    """Transcribe recordings through OpenRouter, several songs and passages at once, into WORK/SLUG/draft.txt.
+
+    Each 42-second passage is saved in WORK/SLUG/heard as it returns, so running this again pays only for
+    passages that are missing. A draft is written only when every passage of that song has returned.
+    """
+    import tempfile
+    import transcribe_bhakti_openrouter as hearing
+    key = hearing.read_api_key(None)
+
+    def cut(slug, folder):
+        audio, whole, heard = listener(slug), Path(folder) / f"{slug}.wav", WORK / slug / "heard"
+        heard.mkdir(parents=True, exist_ok=True)
+        length, passages = probe(audio)[0], []
+        for index in range(max(1, -int(-(length - .01) // 42))):
+            start, end = max(0.0, index * 42 - 2), min(length, index * 42 + 44)
+            passages.append(hearing.Chunk(index, start, end, Path(folder) / f"{slug}-{index}.m4a"))
+        missing = [p for p in passages if not (heard / f"{p.index:03d}.json").exists()]
+        if missing:
+            subprocess.run(["ffmpeg", "-v", "error", "-i", str(audio), "-ac", "1", "-ar", "24000", str(whole)], check=True)
+        for p in missing:
+            subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{p.start:.3f}", "-t", f"{p.end - p.start:.3f}", "-i", str(whole),
+                            "-c:a", "aac", "-b:a", "96k", str(p.path)], check=True)
+        whole.unlink(missing_ok=True)
+        return passages, missing
+
+    def hear(slug, p):
+        for attempt in range(12):
+            try:
+                answer = hearing.send_request(key, DRAFT_MODEL, p.path, hearing.prompt_for(p, {}, []), 180)
+                break
+            except (RuntimeError, OSError) as problem:
+                busy = "HTTP 402" in str(problem) and "in-flight" in str(problem)
+                if attempt == 11 or not busy and ("HTTP 40" in str(problem) or attempt > 2):
+                    return 0.0, f"{slug} passage {p.index}: {str(problem)[:200]}"
+                time.sleep(4 + 2 * attempt)
+        answer["chunk"] = {"index": p.index, "start": p.start, "end": p.end}
+        (WORK / slug / "heard" / f"{p.index:03d}.json").write_text(json.dumps(answer, ensure_ascii=False))
+        return float(answer["usage"].get("cost") or 0), None
+
+    with tempfile.TemporaryDirectory(prefix="bhakti-draft-") as folder:
+        with ThreadPoolExecutor(4) as pool:
+            songs = dict(zip(slugs, pool.map(lambda slug: cut(slug, folder), slugs)))
+        with ThreadPoolExecutor(10) as pool:
+            results = list(pool.map(lambda job: hear(*job), [(slug, p) for slug in slugs for p in songs[slug][1]]))
+    problems = [problem for _, problem in results if problem]
+    for slug in slugs:
+        saved = [WORK / slug / "heard" / f"{p.index:03d}.json" for p in songs[slug][0]]
+        if not all(path.exists() for path in saved):
+            continue
+        rows = []
+        for answer in (json.loads(path.read_text()) for path in saved):
+            for event in answer["report"]["events"]:
+                if isinstance(event, dict):
+                    start = answer["chunk"]["start"] + float(event.get("vocal_start") or 0)
+                    text = str(event.get("heard_text") or "").replace("\n", " / ")
+                    rows.append(f"[{answer['chunk']['index']}] {start:.1f} {event.get('kind')}: {text}")
+        (WORK / slug / "draft.txt").write_text("\n".join(rows) + "\n")
+        print(f"{WORK / slug / 'draft.txt'}: {len(rows)} lines")
+    print(f"cost ${sum(cost for cost, _ in results):.3f}")
+    if problems:
+        fail("some passages failed; run draft again to retry only those\n  " + "\n  ".join(problems[:10]))
+
+
+PRAKRIYA = Path.home() / "Dev" / "vidya" / "projects" / "prakriya"
+
+
+def plain(word):
+    word = unicodedata.normalize("NFKD", unicodedata.normalize("NFC", word.lower()).replace("ṃ", "m").replace("ṁ", "m"))
+    return re.sub(r"[^a-z]", "", "".join(c for c in word if not unicodedata.combining(c)))
+
+
+def meaning(words):
+    """Print reviewed meanings from published readers and dictionary entries; both are evidence, not replacements."""
+    pair = re.compile(r'"roman":\s*"([^"]*)",\s*"gloss":\s*"([^"]*)"')
+    seen = {plain(word): {} for word in words}
+    for path in sorted((ROOT / "songs").glob("*/data.js")):
+        for roman, gloss in pair.findall(path.read_text()):
+            if plain(roman) in seen:
+                seen[plain(roman)].setdefault((roman.strip(" ,.!?|"), gloss), []).append(path.parent.name)
+    for word in words:
+        print(f"== {word}")
+        for (roman, gloss), slugs in sorted(seen[plain(word)].items(), key=lambda item: -len(item[1]))[:12]:
+            print(f"  library  {roman}: {gloss}  [{len(slugs)}x, {slugs[0]}]")
+        if (PRAKRIYA / "scripts/lookup/lookup.py").exists():
+            found = subprocess.run([sys.executable, "scripts/lookup/lookup.py", "kosha", word, "--dict", "skd,vcp,ap90"],
+                                   cwd=PRAKRIYA, capture_output=True, text=True).stdout
+            for entry in json.loads(found or "[]")[:6]:
+                print(f"  {entry['dict']:7}  {entry['headword_iast']}: {' '.join(entry['text'].split())[:420]}")
 
 
 def align(slug):
@@ -850,7 +930,7 @@ def check():
 
 
 def main(arguments):
-    one = {"draft": draft, "align": align, "build": build, "assess": assess, "prepare-language": prepare_language}
+    one = {"align": align, "build": build, "assess": assess, "prepare-language": prepare_language}
     if arguments[:1] == ["todo"]:
         todo()
     elif arguments == ["credits"]:
@@ -859,6 +939,10 @@ def main(arguments):
         check()
     elif arguments[:1] == ["new"] and len(arguments) == 3:
         new(*arguments[1:])
+    elif arguments[:1] == ["draft"] and len(arguments) > 1:
+        draft(arguments[1:])
+    elif arguments[:1] == ["meaning"] and len(arguments) > 1:
+        meaning(arguments[1:])
     elif arguments[:1] == ["release"] and len(arguments) > 1:
         release(arguments[1:])
     elif arguments[:1] == ["retag"] and len(arguments) > 1:

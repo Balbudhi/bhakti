@@ -48,6 +48,8 @@ rights or permissions needed for songs they request; reuse that declaration and
 do not start routine investigations or repeatedly ask them to restate it.
 
 Follow `docs/ADD_A_SONG.md`: one page, with `scripts/song.py` for every mechanical step.
+Transcription goes through OpenRouter with `song.py draft`; never use a local speech-to-text
+model. Translation is the agent’s own work; never send it to an OpenRouter model.
 The agent writes the text, the word meanings and the English itself and looks things up
 when needed. Do not read the rest of `docs/` first, and do not start the older paid
 pipeline, a library-wide audit, or a chain of review agents for an ordinary song.

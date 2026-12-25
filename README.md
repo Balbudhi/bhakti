@@ -52,6 +52,7 @@ assets/                    Stylesheets, client JavaScript, icons
 data/songs.js              Generated catalogue used by search and the queue
 data/media.json            Audio release manifest (URL + SHA-256 per song)
 data/preserved_terms.json  Legacy preserved-term metadata for existing readers
+scripts/song.py            The one command for adding a song (docs/ADD_A_SONG.md)
 scripts/                   Content pipeline, audits, and tests (Python + Node)
 docs/                      Design and content standards
 ```

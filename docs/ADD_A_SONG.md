@@ -13,6 +13,24 @@ and returned files, without inspecting API code or provider internals. `run` use
 local subscription-backed Codex to author and review the English under this same
 procedure; `prepare` leaves an editable handoff for the current agent.
 
+## Who does what, and where it is
+
+| Job | Done by |
+|---|---|
+| Transcription: hearing the words | OpenRouter only, through `song.py draft` |
+| Translation, word meanings, review | The agent itself (and its sub-agents), never an OpenRouter model |
+| Line timing | `song.py align`, local and free; it places known words and transcribes nothing |
+| Shuffle data | `song.py release`, a small OpenRouter call per new song |
+
+| File | What it is |
+|---|---|
+| `.transcription/local-bhajans.txt` | The owner’s queue of recordings; `song.py todo` prints what is still missing |
+| `.transcription/songs/SLUG/` | Private work for one song: `draft.txt` heard words, `song.txt` your text and translation, `align.json` timings |
+| `songs/SLUG/data.js` | The published reader, written by `build` |
+| `data/` | Catalogue, audio list, tags and review receipts, written by `release` |
+
+The queue is a work list. A song on it is wanted now unless the owner says otherwise.
+
 Goal of the site: someone who does not know the language hears a line, sees it in its own
 script and in IAST, taps any word for what that word means here, and reads English that
 carries the meaning and feeling of what is being sung.
@@ -21,6 +39,7 @@ carries the meaning and feeling of what is being sung.
 git worktree add .claude/worktrees/NAME -b work/NAME origin/main && cd .claude/worktrees/NAME
 python3 scripts/song.py todo                       # local bhajans not on the site
 python3 scripts/song.py new SLUG /path/audio.m4a   # audio, duplicates, credit evidence, song.txt
+python3 scripts/song.py draft SLUG [SLUG …]        # OpenRouter transcription, in parallel
 #   write .transcription/songs/SLUG/song.txt (in the main checkout; steps 1–3)
 python3 scripts/song.py align SLUG                 # line starts and a score per line
 python3 scripts/song.py build SLUG                 # names every mistake in song.txt
@@ -70,12 +89,15 @@ full service together when that is the requested work.
   Agreement between independent textual witnesses supports a reading; copies of the
   same text are not independent, and a source count does not establish correctness.
 - The recording decides what is sung: omitted verses, changed words, repeats, refrains.
-  `song.py draft SLUG` gives free local speech-to-text as a hint; it is never the text.
+  `song.py draft SLUG [SLUG …]` transcribes through OpenRouter, many songs at once, into
+  `.transcription/songs/SLUG/draft.txt`: what is heard, when, with every repeat. Use it for
+  identity, order and repeats, and as the source when no published text exists. A known
+  text supplies the spelling. Do not run Whisper or any other local speech-to-text.
 - Write every performed line, in order, in its own script. Give a recurring line one id
   and list it each time in `order:`; write `*2` only for immediate identical repeats.
 - A wrong, missing or misplaced line shows in `align` as a low score or a strange length.
   Check those lines only. If a line still cannot be made out after a second source and a
-  second listen, use the paid audio model once for that passage (section 5), then leave
+  second listen, transcribe that passage once more (section 5), then leave
   the song unpublished with a note if it is still unclear. Never guess a line.
 - For an assembled reader in the catalogue, run `python3 scripts/audit_lyric_pacing.py SLUG`
   to flag lines that flash past or run unusually fast. Omit the slug to screen the
@@ -172,9 +194,10 @@ CWSA 18, pp. 167–170). These are contextual principles, not a universal retain
 or a requirement to imitate his diction. The source distinctions and engineering
 applications are recorded in [the engine plan](TRANSLATION_ENGINE_PLAN.md).
 
-Look things up when a word is uncertain, rare, regional or doctrinally loaded:
-Sanskrit with `cd ~/Dev/prakriya && python3 scripts/lookup/lookup.py kosha WORD --dict ap90`;
-other languages in their own dictionaries. Follow `/Users/eeshan/Dev/RESEARCH-SOURCES.md`
+Look things up when a word is uncertain, rare, regional or doctrinally loaded.
+`python3 scripts/song.py meaning WORD …` prints how this library already explains the word
+and the Sanskrit dictionary entries (Śabdakalpadruma, Vācaspatya, Apte). Other languages
+use their own dictionaries. Follow `/Users/eeshan/Dev/RESEARCH-SOURCES.md`
 for local holdings, research tools and source acquisition. Read the actual cited
 entry or textual witness; generated definitions, lookup rankings and parser output
 are not source evidence. Dictionary senses are candidates chosen by grammar and
@@ -214,6 +237,26 @@ For *moh*, preserve the delusion or infatuation where the passage activates it;
 “worldly attachment” can explain the binding effect in the popup but must not
 silently erase that meaning from the English. Neither is a global substitution:
 choose each occurrence from its language and whole passage.
+
+### Sanskrit: how a meaning is derived
+
+Every Sanskrit line, new or already published, is settled in this order. The sources are
+in the Prakriyā project, `~/Dev/vidya/projects/prakriya`; its interpreter is unfinished,
+but its texts and lookup commands work now.
+
+1. **Grammar.** Undo sandhi. Fix each word’s stem, case, number and gender, or its root and
+   ending. Construe the whole verse as one sentence before rendering any part of it. State
+   what each compound is: a bahuvrīhi describes its bearer (“whose garment is space”), a
+   tatpuruṣa does not (“dwelling in space”).
+2. **Parts.** The root’s sense (`lookup.py dhatu ROOT`), the affix (`lookup.py sutra A.P.S`)
+   and every compound member.
+3. **Traditional dictionaries and commentary** for each rare, doctrinal, name-like or
+   doubtful word: `song.py meaning`, `lookup.py amara WORD`, and the hymn’s own commentary.
+4. **The passage** chooses among those senses. A popular internet translation is something
+   to check against, never the source.
+
+Check the established text against two independent witnesses where they exist, and record
+the witnesses, chosen readings and consequential decisions privately.
 
 ### Translation review and records
 
@@ -649,10 +692,11 @@ Preparation cannot recharge a registered song. Release remains separate.
 - One agent per album, at most four at once. No reviews of reviews, no rerunning passing
   checks, no library-wide audits, no new documents. Fix what `build` names and go on.
 - A fresh `assess` or `prepare-language` costs about $0.03 per song with a
-  $0.25 cap, four calls at most and one concurrent request. The older paid pipeline
-  (`scripts/bhakti_pipeline.py`, `docs/TRANSLATION_WORKFLOW.md`) transcribes and drafts
-  with a model at $0.10–0.50 a song. Use it for a passage or song whose words cannot be
-  found any other way, with `--budget-usd`, and still write the translation yourself.
+  $0.25 cap, four calls at most and one concurrent request. Transcription
+  with `song.py draft` costs about $0.01 a minute of audio and is part of the ordinary
+  procedure; it needs no separate approval. The older pipeline
+  (`scripts/bhakti_pipeline.py`, `docs/TRANSLATION_WORKFLOW.md`) also drafts the English
+  with a model. It serves hosted intake; do not use it for work an agent is doing.
 - Keys: only the owner-only key file named by `OPENROUTER_API_KEY_FILE`. Never print,
   copy or commit it. Never use browser cookies to get past a sign-in page; try later.
 - Stop and ask only for: a recording that is a different song from its name, a text you
