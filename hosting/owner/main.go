@@ -31,8 +31,14 @@ func serveWeb(w http.ResponseWriter, r *http.Request) {
 	case "/owner.js":
 		name = "owner.js"
 		mime = "text/javascript; charset=utf-8"
-	case "/world.svg":
-		name = "world.svg"
+	case "/manifest.webmanifest":
+		name = "manifest.webmanifest"
+		mime = "application/manifest+json"
+	case "/assets/favicon-32.png", "/assets/favicon.png", "/assets/icon-192.png", "/assets/icon-maskable-512.png":
+		name = r.URL.Path[1:]
+		mime = "image/png"
+	case "/world.svg", "/assets/favicon.svg":
+		name = r.URL.Path[1:]
 		mime = "image/svg+xml"
 	case "/fonts/cormorant-garamond-latin.woff2", "/fonts/inter-latin-ext.woff2", "/fonts/inter-latin.woff2":
 		name = r.URL.Path[1:]
