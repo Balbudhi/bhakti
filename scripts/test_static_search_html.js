@@ -99,7 +99,7 @@ try {
   assert.equal(w.document.querySelector('.line-english').textContent,'Our home & shelter');
   assert.equal(w.document.querySelector('#ln-1-a').dataset.start,'4');
   assert.ok(!html.includes('PrivateReviewNeedle')&&!html.includes('UnperformedNeedle')&&!html.includes('AlternateEditionNeedle')&&!html.includes('LegacyTranslationNeedle'));
-  assert.ok(w.document.title.endsWith(' – Lyrics, Meaning & Translation'),'search engines receive a descriptive title');
+  assert.ok(w.document.title.endsWith(' – Lyrics & Translation'),'search engines receive a descriptive title');
   assert.ok(w.document.querySelector('meta[name="description"]').content.includes('English translation'));
   const servedTitle=w.document.title;
   // The real reader replaces the static content and keeps its seek occurrences.

@@ -4,6 +4,10 @@
 // "Vaiṣṇav Jan To". `node scripts/search_titles.js SLUG` prints both.
 const fs = require('node:fs'), path = require('node:path'), vm = require('node:vm');
 
+// Titles in their own script for songs that never sing the title and have no
+// titleScript in their song.txt.
+const TITLE_SCRIPTS = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/title-scripts.json'), 'utf8'));
+
 const strip = text => text.normalize('NFD').replace(/\p{M}/gu, '');
 const words = text => text.trim().split(/\s+/);
 
@@ -68,22 +72,43 @@ function ordinaryTitle(meta, slug) {
   return capitalise(words(best).join(' '));
 }
 
-// The title in its own script, only where a performed line contains exactly those
-// words and its script and roman words align one to one. Otherwise omit it.
-function nativeTitle(reader) {
-  const plain = text => strip(text).toLowerCase().replace(/[^a-z]/g, '');
-  const title = words(reader.SONG_META.title).map(plain).filter(Boolean);
+// One word romanised two ways: rāma/Rām, meṁ/Mẽ, sāīm̐/Sāī̃. The strict form still
+// separates vowel length, so calīsā (forty) never supplies Cālīsā.
+const nasal = word => word.normalize('NFD').replace(/m\u0310|m\u0307|m\u0323/gi, 'n').replace(/\u0303/g, 'n').normalize('NFC').toLowerCase();
+const strictKey = word => nasal(word).replace(/[^\p{L}\p{M}]/gu, '').replace(/ē/g, 'e').replace(/ō/g, 'o').replace(/ẏ/g, 'y')
+  .replace(/n(?=[^aāiīuūeoṛ]|$)/g, '').replace(/(?<=[^aāiīuūeo])a$/, '');
+const soundsLike = word => (/^[aā]/.test(nasal(word)) ? 'a' : '') + (soundKey(nasal(word)).replace(/n$/, '') || strictKey(word));
+
+const scriptOf = text => ['Devanagari', 'Bengali', 'Gurmukhi', 'Gujarati', 'Oriya', 'Tamil', 'Telugu', 'Kannada']
+  .find(script => new RegExp(`\\p{Script=${script}}`, 'u').test(text));
+const bare = word => word.replace(/^[^\p{L}]+|[^\p{L}\p{M}]+$/gu, '');
+
+// The title in its own script, built only from words this song performs, in lines
+// whose script and roman words align one to one. An unmatched word means no answer:
+// a guess is never published. An author's titleScript is final.
+function nativeTitle(reader, slug = '') {
+  if (reader.SONG_META.titleScript || TITLE_SCRIPTS[slug]) return reader.SONG_META.titleScript || TITLE_SCRIPTS[slug];
+  const title = words(reader.SONG_META.title.replace(/[·—–:,]/g, ' ')).filter(Boolean);
+  const heard = title.map(soundsLike), exact = title.map(strictKey);
+  const known = new Map();
+  let phrase = '', alike = '';
   for (const {ref} of reader.SONG_SEQUENCE) {
     const line = reader.SONG_LINES[ref];
     if (!line?.source || !line.roman) continue;
-    const roman = words(line.roman).map(plain), source = words(line.source);
+    const roman = words(line.roman), source = words(line.source);
     if (roman.length !== source.length) continue;
-    const at = roman.findIndex((_, i) => title.every((word, j) => roman[i + j] === word));
-    if (title.length && at >= 0) {
-      return source.slice(at, at + title.length).join(' ').replace(/^[^\p{L}]+|[^\p{L}\p{M}]+$/gu, '');
-    }
+    const sung = (wanted, key) => {
+      const keys = roman.map(key), at = keys.findIndex((_, i) => wanted.every((word, j) => word && keys[i + j] === word));
+      return at < 0 ? '' : source.slice(at, at + wanted.length).map(bare).join(' ');
+    };
+    phrase ||= sung(exact, strictKey);
+    // Sounding alike is only convincing across a whole phrase.
+    if (title.length > 2) alike ||= sung(heard, soundsLike);
+    roman.map(strictKey).forEach((key, i) => { if (key && bare(source[i]) && !known.has(key)) known.set(key, bare(source[i])); });
   }
-  return '';
+  const text = phrase || alike || (exact.every(word => known.has(word)) ? exact.map(word => known.get(word)).join(' ') : '');
+  const scripts = new Set(words(text).map(scriptOf));
+  return text && scripts.size === 1 && !scripts.has(undefined) ? text : '';
 }
 
 // "Tulsīdās" is searched as Tulsidas. Words already in English letters stay as written.
@@ -92,11 +117,12 @@ const everydayName = name => name.replace(/\S+/g, word => /[^\x00-\x7e]/.test(wo
 function searchHead(reader, slug, repeated) {
   const meta = reader.SONG_META, ordinary = ordinaryTitle(meta, slug);
   const languages = meta.languages || [], english = languages.length === 1 && languages[0] === 'English';
-  const singer = meta.singer || '', original = nativeTitle(reader) || meta.title;
+  const singer = meta.singer || '', native = nativeTitle(reader, slug);
   return {
-    title: ordinary + (repeated && singer ? ` (${singer})` : '')
-      + (english ? ' – Lyrics & Meaning' : ' – Lyrics, Meaning & Translation'),
-    description: ordinary + (original !== ordinary ? ` (${original})` : '') + `: ${languages.join(' and ')} lyrics with `
+    native,
+    title: ordinary + (native ? ` (${native})` : '') + (repeated && singer ? `, ${singer}` : '')
+      + (english ? ' – Lyrics' : ' – Lyrics & Translation'),
+    description: ordinary + (meta.title !== ordinary ? ` (${meta.title})` : '') + `: ${languages.join(' and ')} lyrics with `
       + (english ? '' : 'English translation, transliteration and ') + 'the meaning of every word.'
       + (meta.writer ? ` ${meta.writerAttribution || 'Poet'}: ${everydayName(meta.writer)}.` : '') + (singer ? ` Sung by ${everydayName(singer)}.` : ''),
   };
@@ -126,6 +152,7 @@ if (require.main === module) {
     const head = heads.get(slug);
     if (!head) throw Error(`no such song: ${slug}`);
     console.log(`${head.title}\n  ${head.description}`);
+    if (!head.native && !head.title.endsWith(' – Lyrics')) process.exitCode = 3;
   }
 }
 module.exports = {ordinaryTitle, nativeTitle, searchHead, readLibrary};
