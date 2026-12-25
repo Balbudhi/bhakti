@@ -21,14 +21,14 @@ window.SONG_META = {
     "Athreya",
     "Sirdi Sai"
   ],
-  "sourceUrl": "https://www.youtube.com/watch?v=2QhcmEzO3Iw",
+  "sourceUrl": "https://www.youtube.com/watch?v=xBow9NtFJH4",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/655fd6d69ab76775d31ebb977e27215e227b6b34ec64be138617a6f4b2c0729b.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d4d1b160fce2d89f78ed525faaa5a0533f3da4aa1712982f1d56903ee789c7ba.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a64d4b586a7027f106b28e814cc773a4250253b9222bc73695f4f6ec68622805.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/779ef89616e3fbe467708853ba2961e2dd9e5e11e581b16f1041a78ac24c2052.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -38,6 +38,114 @@ window.SONG_META = {
 };
 
 window.SONG_LINES = {
+  "line-25": {
+    "source": "సాయి బాబా",
+    "sourceLanguage": "te",
+    "sourceWords": [
+      {
+        "text": "సాయి",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "బాబా",
+        "wordIndices": [
+          1
+        ]
+      }
+    ],
+    "roman": "sāyi bābā",
+    "english": "{0:Sāyi }{1:Bābā!}",
+    "words": [
+      {
+        "roman": "sāyi",
+        "gloss": "revered saint of Śirḍī; Sāī Bābā",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bābā",
+        "gloss": "Father; Sāī Bābā of Śirḍī",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "line-26": {
+    "source": "సాయి నాథా",
+    "sourceLanguage": "te",
+    "sourceWords": [
+      {
+        "text": "సాయి",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "నాథా",
+        "wordIndices": [
+          1
+        ]
+      }
+    ],
+    "roman": "sāyi nāthā",
+    "english": "{0:Sāyi, }{1:my Lord!}",
+    "words": [
+      {
+        "roman": "sāyi",
+        "gloss": "revered saint of Śirḍī; Sāī Bābā",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "nāthā",
+        "gloss": "O Lord",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
+  "line-27": {
+    "source": "సాయి దేవా",
+    "sourceLanguage": "te",
+    "sourceWords": [
+      {
+        "text": "సాయి",
+        "wordIndices": [
+          0
+        ]
+      },
+      {
+        "text": "దేవా",
+        "wordIndices": [
+          1
+        ]
+      }
+    ],
+    "roman": "sāyi dēvā",
+    "english": "{0:Sāyi, }{1:my God!}",
+    "words": [
+      {
+        "roman": "sāyi",
+        "gloss": "revered saint of Śirḍī; Sāī Bābā",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "dēvā",
+        "gloss": "O God",
+        "concept_key": "",
+        "preserve_in_english": false
+      }
+    ],
+    "nameTable": false,
+    "grammarNote": ""
+  },
   "line-0": {
     "source": "సత్యం నిత్యం నీవే కావా",
     "sourceLanguage": "te",
@@ -403,66 +511,6 @@ window.SONG_LINES = {
       {
         "roman": "mēmōpalēmu",
         "gloss": "we cannot bear",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
-  },
-  "line-7": {
-    "source": "నువ్వు లేక అనాథలం బ్రతుకం…",
-    "sourceLanguage": "te",
-    "sourceWords": [
-      {
-        "text": "నువ్వు",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "లేక",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "అనాథలం",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "బ్రతుకం…",
-        "wordIndices": [
-          3
-        ]
-      }
-    ],
-    "roman": "nuvvu lēka anāthalaṃ bratukaṃ…",
-    "english": "{1:Without }{0:you }{2:we are orphans. }{3:All of life…}",
-    "words": [
-      {
-        "roman": "nuvvu",
-        "gloss": "you",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "lēka",
-        "gloss": "without",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "anāthalaṃ",
-        "gloss": "we are orphans",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "bratukaṃ…",
-        "gloss": "all of life, broken off",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1693,106 +1741,25 @@ window.SONG_LINES = {
     ],
     "nameTable": false,
     "grammarNote": ""
-  },
-  "line-24": {
-    "source": "జై శ్రీ షిర్డీ నాథా సాయి దేవా ప్రభో",
-    "sourceLanguage": "te",
-    "sourceWords": [
-      {
-        "text": "జై",
-        "wordIndices": [
-          0
-        ]
-      },
-      {
-        "text": "శ్రీ",
-        "wordIndices": [
-          1
-        ]
-      },
-      {
-        "text": "షిర్డీ",
-        "wordIndices": [
-          2
-        ]
-      },
-      {
-        "text": "నాథా",
-        "wordIndices": [
-          3
-        ]
-      },
-      {
-        "text": "సాయి",
-        "wordIndices": [
-          4
-        ]
-      },
-      {
-        "text": "దేవా",
-        "wordIndices": [
-          5
-        ]
-      },
-      {
-        "text": "ప్రభో",
-        "wordIndices": [
-          6
-        ]
-      }
-    ],
-    "roman": "jai śrī śirḍī nāthā sāyi dēvā prabhō",
-    "english": "{0:Victory to }{1:the glorious }{3:Lord of }{2:Śirḍī, }{4:Sāyi, }{5:O God, }{6:O Master!}",
-    "words": [
-      {
-        "roman": "jai",
-        "gloss": "victory to",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "śrī",
-        "gloss": "glorious",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "śirḍī",
-        "gloss": "town where Sāī Bābā lived",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "nāthā",
-        "gloss": "O Lord",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "sāyi",
-        "gloss": "revered saint of Śirḍī; Sāī Bābā",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "dēvā",
-        "gloss": "O God",
-        "concept_key": "",
-        "preserve_in_english": false
-      },
-      {
-        "roman": "prabhō",
-        "gloss": "O Master",
-        "concept_key": "",
-        "preserve_in_english": false
-      }
-    ],
-    "nameTable": false,
-    "grammarNote": ""
   }
 };
 
 window.SONG_SEQUENCE = [
+  {
+    "ref": "line-25",
+    "section": "invocation",
+    "repeats": 2
+  },
+  {
+    "ref": "line-26",
+    "section": "invocation",
+    "repeats": 1
+  },
+  {
+    "ref": "line-27",
+    "section": "invocation",
+    "repeats": 1
+  },
   {
     "ref": "line-0",
     "section": "invocation",
@@ -1829,7 +1796,12 @@ window.SONG_SEQUENCE = [
     "repeats": 1
   },
   {
-    "ref": "line-7",
+    "ref": "line-3",
+    "section": "refrain",
+    "repeats": 1
+  },
+  {
+    "ref": "line-4",
     "section": "refrain",
     "repeats": 1
   },
@@ -1967,157 +1939,164 @@ window.SONG_SEQUENCE = [
     "ref": "line-23",
     "section": "closing",
     "repeats": 1
-  },
-  {
-    "ref": "line-24",
-    "section": "closing",
-    "repeats": 1
   }
 ];
 
 window.SONG_TIMINGS = [
   {
-    "start": 0.14,
-    "end": 10.78
+    "start": 0.38,
+    "end": 11.34
   },
   {
-    "start": 10.78,
-    "end": 16.48
+    "start": 11.34,
+    "end": 16.16
   },
   {
-    "start": 16.48,
-    "end": 22.04
+    "start": 16.16,
+    "end": 20.68
   },
   {
-    "start": 22.04,
-    "end": 27.58
+    "start": 20.68,
+    "end": 31.24
   },
   {
-    "start": 27.58,
-    "end": 33.66
+    "start": 31.24,
+    "end": 36.91
   },
   {
-    "start": 33.66,
-    "end": 39.18
+    "start": 36.91,
+    "end": 42.43
   },
   {
-    "start": 39.18,
-    "end": 43.76
+    "start": 42.43,
+    "end": 47.93
   },
   {
-    "start": 43.76,
-    "end": 69.58
+    "start": 47.93,
+    "end": 53.96
   },
   {
-    "start": 69.58,
-    "end": 81.48
+    "start": 53.96,
+    "end": 59.46
   },
   {
-    "start": 81.48,
-    "end": 92.38
+    "start": 59.46,
+    "end": 64.0
   },
   {
-    "start": 92.38,
-    "end": 109.46
+    "start": 64.0,
+    "end": 69.98
   },
   {
-    "start": 109.46,
-    "end": 115.12
+    "start": 69.98,
+    "end": 100.25
   },
   {
-    "start": 115.12,
-    "end": 120.68
+    "start": 100.25,
+    "end": 111.64
   },
   {
-    "start": 120.68,
-    "end": 126.24
+    "start": 111.64,
+    "end": 122.89
   },
   {
-    "start": 126.24,
-    "end": 131.82
+    "start": 122.89,
+    "end": 139.86
   },
   {
-    "start": 131.82,
-    "end": 137.37
+    "start": 139.86,
+    "end": 145.7
   },
   {
-    "start": 137.37,
-    "end": 179.18
+    "start": 145.7,
+    "end": 151.22
   },
   {
-    "start": 179.18,
-    "end": 190.48
+    "start": 151.22,
+    "end": 156.75
   },
   {
-    "start": 190.48,
-    "end": 201.72
+    "start": 156.75,
+    "end": 162.29
   },
   {
-    "start": 201.72,
-    "end": 218.66
+    "start": 162.29,
+    "end": 167.81
   },
   {
-    "start": 218.66,
-    "end": 224.38
+    "start": 167.81,
+    "end": 209.38
   },
   {
-    "start": 224.38,
-    "end": 230.14
+    "start": 209.38,
+    "end": 220.62
   },
   {
-    "start": 230.14,
-    "end": 235.64
+    "start": 220.62,
+    "end": 231.8
   },
   {
-    "start": 235.64,
-    "end": 241.18
+    "start": 231.8,
+    "end": 248.65
   },
   {
-    "start": 241.18,
-    "end": 246.76
+    "start": 248.65,
+    "end": 254.34
   },
   {
-    "start": 246.76,
-    "end": 252.78
+    "start": 254.34,
+    "end": 260.07
   },
   {
-    "start": 252.78,
-    "end": 258.32
+    "start": 260.07,
+    "end": 265.54
   },
   {
-    "start": 258.32,
-    "end": 263.36
+    "start": 265.54,
+    "end": 271.06
   },
   {
-    "start": 263.36,
-    "end": 268.93
+    "start": 271.06,
+    "end": 276.61
   },
   {
-    "start": 268.93,
-    "end": 296.1
+    "start": 276.61,
+    "end": 282.6
   },
   {
-    "start": 296.1,
-    "end": 306.0
+    "start": 282.6,
+    "end": 288.11
   },
   {
-    "start": 306.0,
-    "end": 315.46
+    "start": 288.11,
+    "end": 293.13
   },
   {
-    "start": 315.46,
-    "end": 329.56
+    "start": 293.13,
+    "end": 298.67
   },
   {
-    "start": 329.56,
-    "end": 343.56
+    "start": 298.67,
+    "end": 304.13
   },
   {
-    "start": 343.56,
-    "end": 345.82
+    "start": 304.13,
+    "end": 313.98
   },
   {
-    "start": 345.82,
-    "end": 355.701
+    "start": 313.98,
+    "end": 323.38
+  },
+  {
+    "start": 323.38,
+    "end": 337.43
+  },
+  {
+    "start": 337.43,
+    "end": 351.38
+  },
+  {
+    "start": 351.38,
+    "end": 355.801
   }
 ];
