@@ -243,6 +243,8 @@ def joined(tokens, column):
 
 
 def compile_song(slug):
+    import gloss_policy
+    import normalize_embedded_repeats
     import source_word_map
     meta, lines, order = parse(slug)
     languages = [x.strip() for x in meta.get("languages", "").split(",") if x.strip()]
@@ -273,6 +275,11 @@ def compile_song(slug):
         for i, t in enumerate(tokens):
             if not t[1]:
                 bad(f"word {i} {t[0]} has no meaning")
+            elif gloss_policy.is_self_referential(words[i]["roman"], t[1]):
+                bad(f"word {i} {t[0]}: the popup only repeats the word; explain it")
+        copies = normalize_embedded_repeats.repeat_factor(words)
+        if copies > 1:
+            bad(f"says one phrase {copies} times; write it once and list it as {key}*{copies} in order:")
         spans = re.findall(r"\{([\d,]+):([^{}]*)\}", line["en"])
         if re.sub(r"\{[\d,]+:[^{}]*\}", "", line["en"]).strip():
             bad("en: has text outside {n:...}")
@@ -295,6 +302,8 @@ def compile_song(slug):
         if key not in lines:
             problems.append(f"order: no line {key}")
             continue
+        if sequence and sequence[-1]["ref"] == key:
+            problems.append(f"order: write {key} {key} as one {key}*N")
         sequence.append({"ref": key, "section": lines[key]["section"], "repeats": int(times or 1)})
     unused = set(lines) - {r["ref"] for r in sequence}
     if unused:
@@ -561,6 +570,27 @@ def build(slug):
     print("\nRead the English above aloud. Built", folder)
     head = subprocess.run(["node", "scripts/search_titles.js", slug], cwd=ROOT, capture_output=True, text=True, check=True)
     print("\nIn search results (if people spell it differently, set searchTitle: in song.txt):\n" + head.stdout)
+    for need in unrecorded_reviews(slug):
+        print("Before release, record:", need)
+
+
+def unrecorded_reviews(slug):
+    """Return the subject and spoken-passage decisions the release checks will ask for."""
+    import search_song_subjects as subjects
+    readers = subjects.load_readers(ROOT, slugs=[slug])
+    decided = json.loads((ROOT / "data/subject-tag-review.json").read_text())
+    needs = [f"why {row['candidateTag']} is not a subject, or add it to subjects: (data/subject-tag-review.json)"
+             for row in subjects.check_candidates(readers, decided)["unresolved"]]
+    reader = readers[slug]
+    spoken = [[row["ref"], row.get("repeats") or 1, line["source"], line["english"]]
+              for row in reader["SONG_SEQUENCE"] if row["section"] == "spoken"
+              for line in [reader["SONG_LINES"][row["ref"]]]]
+    if spoken:
+        sha = hashlib.sha256(json.dumps(spoken, ensure_ascii=False, separators=(",", ":")).encode()).hexdigest()
+        kept = json.loads((ROOT / "data/spoken-passages.json").read_text())["songs"].get(slug, {})
+        if kept.get("sha256") != sha:
+            needs.append(f"why the spoken passages belong (data/spoken-passages.json, sha256 {sha})")
+    return needs
 
 
 def assess(slug):

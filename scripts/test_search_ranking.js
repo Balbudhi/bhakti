@@ -104,7 +104,8 @@ test('actual input/render path preserves title order after deferred lyrics, face
   await new Promise(r=>setImmediate(r));await new Promise(r=>setImmediate(r));
   assert.deepEqual(shown().slice(0,2),['parvati-hanuman-ansh','parvati-devi-mahamayavini']);
   const facet=[...main.querySelectorAll('[data-kind="singer"]')].find(b=>b.dataset.tag==='Shruti Sadolikar');
-  facet.click();assert.deepEqual(shown(),['parvati-devi-mahamayavini','aarti-kijiye-shailsuta-ki']);facet.click();input.focus();
+  facet.click();assert.deepEqual(shown().slice(0,2),['parvati-devi-mahamayavini','aarti-kijiye-shailsuta-ki']);
+  assert.ok(shown().every(slug=>catalogue.find(song=>song.slug===slug).singer.includes('Shruti Sadolikar')));facet.click();input.focus();
   assert.equal(w.document.activeElement,input);assert.equal(audio.currentTime,42);
   assert.equal(w.document.querySelector('audio'),audio);assert.deepEqual(new Set(main.querySelectorAll('.song-card')),new Set(cards));
   type('');assert.deepEqual(shown(),before);

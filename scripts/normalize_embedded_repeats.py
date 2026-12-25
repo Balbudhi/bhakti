@@ -31,9 +31,16 @@ def key(value: object) -> str:
     return re.sub(r"[^a-z0-9]+", "", text.casefold())
 
 
+def word_key(value: object) -> str:
+    """Compare performed words: long and short vowels differ (udbhavā, udbhāvā); a final m or ṃ does not."""
+    text = unicodedata.normalize("NFKD", str(value or "")).casefold()
+    text = "".join(char for char in text if char == "\u0304" or not unicodedata.combining(char))
+    return re.sub(r"[^a-z0-9\u0304]+", "", text)
+
+
 def repeat_factor(words: list[dict[str, Any]]) -> int:
-    tokens = [key(word.get("roman")) for word in words]
-    if len(tokens) < 4 or any(not token for token in tokens):
+    tokens = [word_key(word.get("roman")) for word in words]
+    if len(tokens) < 4 or len(set(tokens)) == 1 or any(not token for token in tokens):
         return 1
     for period in range(2, len(tokens) // 2 + 1):
         if len(tokens) % period == 0 and all(token == tokens[index % period] for index, token in enumerate(tokens)):

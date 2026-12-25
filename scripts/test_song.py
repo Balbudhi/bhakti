@@ -28,6 +28,11 @@ note: A compound: the name of Śiva.
 
 order: r-1*2
 """
+TWO_LINES = """[r-2 refrain]
+japa | chant; second person imperative | जप
+en: {0:Chant!}
+
+order: r-1 r-2"""
 
 
 class SongText(unittest.TestCase):
@@ -52,9 +57,16 @@ class SongText(unittest.TestCase):
         self.assertEqual(self.compile(text)[0]['sourceNote'], 'A variant.')
         notice = 'sectionNotices: [{"sequenceIndex":1,"title":"Next work","poet":"Mīrābāī"}]\n'
         self.assertIn('sectionNotices', self.rejected(notice + text))
-        meta = self.compile(notice + text.replace('r-1*2', 'r-1 r-1'))[0]
+        meta = self.compile(notice + text.replace('order: r-1*2', TWO_LINES))[0]
         self.assertEqual(meta['sectionNotices'][0]['poet'], 'Mīrābāī')
         self.assertEqual(meta['writerAttribution'], 'Poet (original verses)')
+
+    def test_one_phrase_said_twice_is_written_once(self):
+        self.assertIn("r-1*N", self.rejected(GOOD.replace("order: r-1*2", "order: r-1 r-1")))
+        tokens = "śiva | Śiva, the auspicious one | शिव\n+nāma | name | नाम\njapa | chant; second person imperative | जप\n"
+        twice = GOOD.replace(tokens, tokens * 2).replace("{0:of Śiva.}", "{0:of Śiva. }{5:Chant }{4:the name }{3:of Śiva.}")
+        self.assertIn("r-1*2", self.rejected(twice))
+        self.assertIn("only repeats the word", self.rejected(GOOD.replace("| name |", "| nāma |")))
 
     def test_search_title_is_optional_plain_spelling(self):
         self.assertNotIn("searchTitle", self.compile(GOOD)[0])
