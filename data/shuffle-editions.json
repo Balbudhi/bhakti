@@ -325,6 +325,11 @@
       "id": 65,
       "inputDigest": "a5cd2de18b931d43503dca1675341ee712ae88dacc822639bfdad494be2b95c5",
       "archiveSha256": "45ecf17d7bdcd31ee35d9ed60b90642c7d2337f1f2fe56469300125b5f7f2a39"
+    },
+    {
+      "id": 66,
+      "inputDigest": "dbec1625181634ccac4f410e0b522d3ba4c190a6b9b2d0fee64775dc50503dbe",
+      "archiveSha256": "3b140a8d7d5e0a369d3e94a0ff38d03a1b4da3a0662eec49b80024af644517dc"
     }
   ]
 }

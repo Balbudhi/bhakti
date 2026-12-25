@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Śrī Gurvaṣṭakam",
   "subtitle": "Guru",
-  "credit": "Viśvanātha Cakravartī Ṭhākura",
-  "pageCredit": "Viśvanātha Cakravartī Ṭhākura",
+  "credit": "Viśvanātha Cakravartī Ṭhākura · Swarup Damodar Prabhu",
+  "pageCredit": "Swarup Damodar Prabhu",
   "writer": "Viśvanātha Cakravartī Ṭhākura",
-  "singer": "",
+  "singer": "Swarup Damodar Prabhu",
   "composer": "",
   "languages": [
     "Sanskrit"

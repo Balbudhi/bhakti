@@ -415451,7 +415451,7 @@
       "semantic": {
         "assessment": "reviewed",
         "outcome": "known",
-        "inputHash": "f93b0aecb9c33878cc58df1d2324120d60176c5a52564565fb8e8d28526fca16",
+        "inputHash": "e01108c7181164f9f502d84f75707e45f10df11264c9dfbee4750ee07ae0008b",
         "method": {
           "id": "source-grounded-semantic-review",
           "version": 4,
@@ -415462,14 +415462,14 @@
         },
         "review": {
           "kind": "independent-model",
-          "recordHash": "96b1b1d8629641291f662261b3d9b482f04b2e029e7c427c917a3b21ac768864",
+          "recordHash": "7b51f5198674e4ca4cd28f1e4c731a6713bb95350208e3c734dd2de3c380c6f7",
           "extractionRequestIds": [
-            "14780a1392f14af8a0837905ee48e411"
+            "ab651d7be6f74ab591a4c0f1eba6830a"
           ],
           "reviewRequestIds": [
-            "34330159e7554818875ac46d91b6ebbc"
+            "dc2ef533799a4317a34f9f5388d85d54"
           ],
-          "coveredLineCount": 22
+          "coveredLineCount": 23
         },
         "features": {
           "themes": [
@@ -415485,15 +415485,11 @@
           "actions": [
             {
               "id": "action.invitation",
-              "weight": 0.3333333333333333
+              "weight": 0.4
             },
             {
               "id": "action.praise",
-              "weight": 0.3333333333333333
-            },
-            {
-              "id": "action.remembrance",
-              "weight": 0.3333333333333333
+              "weight": 0.4
             }
           ],
           "subjects": [
@@ -415508,8 +415504,8 @@
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
       },
       "audio": {
-        "inputHash": "5f3f4248c97864bca8e12f2e283c5979a02e041e939902c2c9296e43c898a4b0",
-        "mediaSha256": "bc7ed5011b9de397f51c2e2a16ee73c5e180629ee9a476533ad97972cbcff559",
+        "inputHash": "fccbfbb2b3910f105dcaa634acdf3b605fa86e487b72ef25d26b8b73d85613df",
+        "mediaSha256": "64868b5368032441798f4498399967048586acf61088464ec06672efb166197b",
         "assessment": "measured",
         "outcome": "known",
         "methodFingerprint": "0bd55d38d1771b16cd11db92fd11697d1b06406a58da4d749f88074a7e9eba58",
@@ -415522,34 +415518,34 @@
           "codec": "opus",
           "sampleRate": 48000,
           "channels": 2,
-          "durationSeconds": 355.701
+          "durationSeconds": 355.821
         },
-        "receiptHash": "3933746aa957bbacd78245cca4f095612e719c05b06ea27a0b50ec6d93bd2b1d",
+        "receiptHash": "06c22fedfc2e9290285d3eff5ef7a0dc726eff56560cdcc9ce60082c16f10faa",
         "physical": {
           "whole": {
-            "integratedLufs": -16.6,
-            "truePeakDbfs": -4.8,
-            "rmsDbfs": -17.068761979754736,
-            "centroidHz": 1695.2738085687395
+            "integratedLufs": -4.9,
+            "truePeakDbfs": 2.1,
+            "rmsDbfs": -7.464716530175075,
+            "centroidHz": 2175.605182839823
           },
           "profiles": {
             "beginning": {
               "startSeconds": 0,
               "endSeconds": 30.0,
-              "rmsDbfs": -17.125390484304674,
-              "centroidHz": 910.2607092379876
+              "rmsDbfs": -8.826178526308599,
+              "centroidHz": 1981.889782722002
             },
             "body": {
               "startSeconds": 0,
-              "endSeconds": 355.68325,
-              "rmsDbfs": -17.068761979754736,
-              "centroidHz": 1695.2738085687395
+              "endSeconds": 355.7935,
+              "rmsDbfs": -7.464716530175075,
+              "centroidHz": 2175.605182839823
             },
             "end": {
-              "startSeconds": 325.68325,
-              "endSeconds": 355.68325,
-              "rmsDbfs": -16.718017264699828,
-              "centroidHz": 2175.04745781002
+              "startSeconds": 325.7935,
+              "endSeconds": 355.7935,
+              "rmsDbfs": -6.370554730852382,
+              "centroidHz": 2440.519620602818
             }
           }
         },
