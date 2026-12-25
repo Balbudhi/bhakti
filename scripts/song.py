@@ -561,11 +561,25 @@ def assess(slug):
     _assess(slug, prepare=False)
 
 
+def assess_ahead(slugs, workers=8):
+    """Fill the private per-song caches in parallel. Only the later assess stores a result.
+
+    Each song needs its own process: the spending limits are environment settings.
+    A failure is left for assess, which repeats the step and reports it.
+    """
+    from concurrent.futures import ThreadPoolExecutor
+    def run(slug):
+        subprocess.run([sys.executable, __file__, "assess-ahead", slug], capture_output=True)
+        print("prepared", slug, flush=True)
+    with ThreadPoolExecutor(workers) as pool:
+        list(pool.map(run, slugs))
+
+
 def prepare_language(slug):
     _assess(slug, prepare=True)
 
 
-def _assess(slug, *, prepare):
+def _assess(slug, *, prepare, store=True):
     import bhakti_shuffle_audio as audio
     import bhakti_shuffle_profiles as profiles
     import bhakti_shuffle_semantics as semantics
@@ -622,7 +636,7 @@ def _assess(slug, *, prepare):
         if not cached_only:
             os.environ.update(BHAKTI_GEMINI_PROVIDER="openrouter", BHAKTI_API_MAX_CONCURRENCY="1",
                               BHAKTI_API_RUN_LEDGER=str(here / f"assess-{int(time.time())}.json"),
-                              BHAKTI_API_RUN_BUDGET_USD="0.25", BHAKTI_API_RUN_MAX_CALLS="4")
+                              BHAKTI_API_RUN_BUDGET_USD="0.50", BHAKTI_API_RUN_MAX_CALLS="4")
         raw = semantics.assess_semantics(reader, taxonomy, options=semantics.SemanticOptions(
             allow_paid=not cached_only, deadline_at=time.time() + 900), cache_dir=here / "semantic")
         part = profiles.stamp_qualification(semantics.semantic_summary(reader, taxonomy, raw), "semantic", policy)
@@ -633,6 +647,8 @@ def _assess(slug, *, prepare):
         profiles._qualified(part, "semantic", reader, policy, slug=slug, taxonomy=taxonomy)
     except (ValueError, RuntimeError, FileNotFoundError) as exc:
         fail(f"assessment needs review: {exc}")
+    if not store:
+        return
     profiles.store_reviewed_profile(ROOT, slug, reader, digest, {"slug": slug, "semantic": part, "audio": heard})
     print("assessed", slug)
 
@@ -841,6 +857,8 @@ def release(slugs):
     known = json.loads((ROOT / "data" / "media.json").read_text())["songs"]
     fresh = [s for s in slugs if s not in known]
     if fresh:
+        if not shutil.which("mp3rgain"):
+            fail("release needs mp3rgain on PATH: cargo install mp3rgain --version 3.20.0 --locked")
         # Store only the listener bytes for each required format. Existing
         # readers keep their stable URLs, including legacy media releases.
         command = [sys.executable, "scripts/publish_media_release.py", "--tag", "media-v2"]
@@ -867,6 +885,9 @@ def release(slugs):
                     children = sources + children
                 page = page[:old.start(1)] + children + page[old.end(1):]
             (folder / "index.html").write_text(page)
+    if len(slugs) > 1:
+        assess_ahead(slugs)
+    for slug in slugs:
         assess(slug)
     pipeline.write_catalogue()
     # Publication mechanics do not establish or renew a translation review.
@@ -917,13 +938,24 @@ def check():
         subprocess.run(["npm", "ci", "--silent", "--no-audit", "--no-fund"], cwd=ROOT, check=True)
     workflow = (ROOT / ".github/workflows/deploy-pages.yml").read_text()
     commands = check_commands(workflow)
+    def run(arguments):
+        return subprocess.run(arguments, cwd=ROOT, capture_output=True, text=True, stdin=subprocess.DEVNULL)
+    # The first command assembles the site that later ones read. Speed measurements need a quiet
+    # machine, so they follow the rest one at a time. The others are independent.
+    from concurrent.futures import ThreadPoolExecutor
+    timed = [c for c in commands[1:] if re.search("performance|scaling", " ".join(c))]
+    results = {commands[0]: run(commands[0])}
+    others = [c for c in commands[1:] if c not in timed]
+    with ThreadPoolExecutor(4) as pool:
+        results.update(zip(others, pool.map(run, others)))
+    results.update((c, run(c)) for c in timed)
     failed = []
     for arguments in commands:
-        command = shlex.join(arguments)
-        run = subprocess.run(arguments, cwd=ROOT, capture_output=True, text=True, stdin=subprocess.DEVNULL)
-        if run.returncode:
+        if results[arguments].returncode:
+            command = shlex.join(arguments)
             failed.append(command)
-            print("FAIL", command, "\n   ", "\n    ".join((run.stdout + run.stderr).strip().splitlines()[-8:]))
+            output = results[arguments].stdout + results[arguments].stderr
+            print("FAIL", command, "\n   ", "\n    ".join(output.strip().splitlines()[-8:]))
     if failed:
         fail(f"{len(failed)} checks failed")
     print(f"{len(commands)} checks passed")
@@ -947,6 +979,8 @@ def main(arguments):
         release(arguments[1:])
     elif arguments[:1] == ["retag"] and len(arguments) > 1:
         retag(arguments[1:])
+    elif arguments[:1] == ["assess-ahead"] and len(arguments) == 2:  # release runs this itself
+        _assess(arguments[1], prepare=False, store=False)
     elif len(arguments) == 2 and arguments[0] in one:
         one[arguments[0]](arguments[1])
     else:

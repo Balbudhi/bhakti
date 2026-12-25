@@ -515,7 +515,7 @@ reconcile the evidence; a registered song is never charged again.
 - One agent per album, at most four at once. No reviews of reviews, no rerunning passing
   checks, no library-wide audits, no new documents. Fix what `build` names and go on.
 - `draft` costs about $0.01 a minute of audio and needs no separate approval. `assess` costs
-  about $0.03 a song, capped at $0.25 and four calls.
+  about $0.03 a song, capped at $0.50 and four calls.
 - Keys: only the owner-only key file named by `OPENROUTER_API_KEY_FILE` (`draft` and `assess`
   know its usual place). Never print, copy or commit it. Never use browser cookies to get past a sign-in page; try later.
 - Stop and ask only for: a recording that is a different song from its name, a text you
