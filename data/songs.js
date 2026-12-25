@@ -6956,43 +6956,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 845
   },
   {
-    "slug": "panchamukha-hanuman-kavacham",
-    "queueId": "2fb7e520",
-    "title": "Pañcamukha Hanumat Kavacam",
-    "credit": "Brahmā",
-    "languageTags": [
-      "Sanskrit"
-    ],
-    "subjectTags": [
-      "Hanumān"
-    ],
-    "searchAliases": [
-      "Panchamukha Hanuman Kavacham",
-      "Panchmukhi Hanuman Kavach",
-      "Panchamukhi Hanumat Kavacham",
-      "Five Faced Hanuman Armour",
-      "Hari Markata Markataya",
-      "Panchavaktram Mahabhimam",
-      "Pancamukha Hanumat Kavacam",
-      "Hanuman"
-    ],
-    "writer": "Brahmā",
-    "singer": "",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8d0d94e71a9de242704efaa2e400c891466a7d41024cc176c47e3b3d592d7afa.webm",
-        "type": "audio/webm; codecs=opus"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6ee0b9d23c733b3f3e1a658f25ebcd6e4444c14d32ee341874ced4de972a6312.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Hanumān",
-    "queueNumber": 875
-  },
-  {
     "slug": "manojavam-maruta-tulya-vegam",
     "queueId": "6c7e010d",
     "title": "Manojavaṃ Mārutatulyavegam",
@@ -22941,7 +22904,7 @@ window.BHAKTI_SONGS = [
       "Prabhu Ji Daya Karo"
     ],
     "writer": "Ravi Shankar",
-    "singer": "",
+    "singer": "Ravi Shankar",
     "composer": "Ravi Shankar",
     "audioSources": [
       {
@@ -23410,11 +23373,11 @@ window.BHAKTI_SONGS = [
     "composer": "Ilaiyaraaja",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/655fd6d69ab76775d31ebb977e27215e227b6b34ec64be138617a6f4b2c0729b.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d4d1b160fce2d89f78ed525faaa5a0533f3da4aa1712982f1d56903ee789c7ba.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a64d4b586a7027f106b28e814cc773a4250253b9222bc73695f4f6ec68622805.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/779ef89616e3fbe467708853ba2961e2dd9e5e11e581b16f1041a78ac24c2052.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -24780,6 +24743,47 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Buddha",
     "queueNumber": 662
+  },
+  {
+    "slug": "panchamukha-hanuman-kavacham",
+    "queueId": "2fb7e520",
+    "title": "Pañcamukha Hanumat Kavacam",
+    "credit": "Brahmā · Sankara Sasthri & Bharadhwaja Sasthri",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Hanumān"
+    ],
+    "searchAliases": [
+      "Panchamukha Hanuman Kavacham",
+      "Panchmukhi Hanuman Kavach",
+      "Panchamukhi Hanumat Kavacham",
+      "Five Faced Hanuman Armour",
+      "Hari Markata Markataya",
+      "Panchavaktram Mahabhimam",
+      "Pancamukha Hanumat Kavacam",
+      "Hanuman"
+    ],
+    "writer": "Brahmā",
+    "singer": "Sankara Sasthri & Bharadhwaja Sasthri",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8d0d94e71a9de242704efaa2e400c891466a7d41024cc176c47e3b3d592d7afa.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6ee0b9d23c733b3f3e1a658f25ebcd6e4444c14d32ee341874ced4de972a6312.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Sankara Sasthri",
+      "Bharadhwaja Sasthri"
+    ],
+    "subtitle": "Hanumān",
+    "queueNumber": 875
   },
   {
     "slug": "bhavayami-raghuramam",
@@ -30913,6 +30917,45 @@ window.BHAKTI_SONGS = [
     "queueNumber": 915
   },
   {
+    "slug": "samsara-davanala",
+    "queueId": "2ef2b426",
+    "title": "Śrī Gurvaṣṭakam",
+    "credit": "Viśvanātha Cakravartī Ṭhākura · Swarup Damodar Prabhu",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Guru"
+    ],
+    "searchAliases": [
+      "Samsara Davanala",
+      "Samsara Davanala Lidha Loka",
+      "Sri Sri Gurvastakam",
+      "Gurvashtakam",
+      "Guruvashtakam",
+      "Sri Guru Devashtakam",
+      "Vande Guroh Sri Charanaravindam",
+      "ISKCON Mangala Aarti",
+      "Sri Gurvastakam",
+      "Visvanatha Cakravarti Thakura"
+    ],
+    "writer": "Viśvanātha Cakravartī Ṭhākura",
+    "singer": "Swarup Damodar Prabhu",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3eb1bd8032449d7648af2c12756def95a6a8da5cb501909deb86dc60e2d1486f.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c1ba4a69799297ef9e61164d11c10727f7d82e6ac9a6ed0968932ced50f397f8.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Guru",
+    "queueNumber": 886
+  },
+  {
     "slug": "shri-guru-vandana",
     "queueId": "ee0f9f6f",
     "title": "Śrī Guru Vandanā · Śrīguru Caraṇa Padma",
@@ -33912,45 +33955,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 272
   },
   {
-    "slug": "samsara-davanala",
-    "queueId": "2ef2b426",
-    "title": "Śrī Gurvaṣṭakam",
-    "credit": "Viśvanātha Cakravartī Ṭhākura",
-    "languageTags": [
-      "Sanskrit"
-    ],
-    "subjectTags": [
-      "Guru"
-    ],
-    "searchAliases": [
-      "Samsara Davanala",
-      "Samsara Davanala Lidha Loka",
-      "Sri Sri Gurvastakam",
-      "Gurvashtakam",
-      "Guruvashtakam",
-      "Sri Guru Devashtakam",
-      "Vande Guroh Sri Charanaravindam",
-      "ISKCON Mangala Aarti",
-      "Sri Gurvastakam",
-      "Visvanatha Cakravarti Thakura"
-    ],
-    "writer": "Viśvanātha Cakravartī Ṭhākura",
-    "singer": "",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3eb1bd8032449d7648af2c12756def95a6a8da5cb501909deb86dc60e2d1486f.webm",
-        "type": "audio/webm; codecs=opus"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c1ba4a69799297ef9e61164d11c10727f7d82e6ac9a6ed0968932ced50f397f8.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Guru",
-    "queueNumber": 886
-  },
-  {
     "slug": "gayatri-mantra-chants-of-india",
     "queueId": "f553740e",
     "title": "Gāyatrī Mantra",
@@ -34474,4 +34478,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "06a392c6394c830d8574d5107cde881a335ed462c1570e30c06185b5262e43b2";
+window.BHAKTI_SHUFFLE_REVISION = "de8f9e01adfa131cfe050296ee9dbedf9e14ee7744aa2b4eaa5f0197c1ba034d";

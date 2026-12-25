@@ -681,7 +681,7 @@ def _assess(slug, *, prepare, store=True):
         here.mkdir(parents=True, exist_ok=True)
         audio_path = here / "audio.json"
         heard = stored.get("audio") if not (prepare or cached_only) else None
-        if not heard:
+        if not heard or heard.get("mediaSha256") != digest:  # a replaced recording is measured again
             receipt = (profiles.read_json(audio_path) if cached_only else
                        audio.analyze_audio(listener(slug), expected_sha256=digest, cache_path=audio_path))
             heard = profiles.stamp_qualification(audio.audio_summary(receipt), "audio", policy)
