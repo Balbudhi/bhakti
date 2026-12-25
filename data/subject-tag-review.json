@@ -10084,37 +10084,22 @@
       "Sītā": {
         "decision": "dismiss",
         "reason": "The matching word is sitā, sugar, one of the offerings for the liṅga.",
-        "inputHash": "9335d6ae873f46157f941ff4d4b0bb3ec04d365ceda5b49ce1f3023c1baa36ba"
+        "inputHash": "74f2147268d02945866b673187d17c8d62b6ea4dfbc7fa7903d832c2cea969b1"
       },
       "Pārvatī": {
         "decision": "dismiss",
         "reason": "She is named only to call Śiva her beloved.",
-        "inputHash": "71c107477baabd53c9d670db6320fb3c64ce6c0edfc6bfa5967239cd1334539b"
+        "inputHash": "9478b60f9e44304479313cc2c31b6555d97954549b8b35a8528db2ee330cb340"
       },
       "Lakṣmī": {
         "decision": "dismiss",
         "reason": "The word is fortune, said to be as fickle as a wave.",
-        "inputHash": "738cf30ee5bb61ef0190213bcbe137ffe1703719a9018c348c2071cbcac48f2e"
+        "inputHash": "c5353ea2451d42df242fefa99efde8e7d45ea773371bacca0b4638f8674bfd29"
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "reason": "Hari is named in a closing invocation and a quoted Hindi verse; the hymn asks forgiveness of Śiva.",
-        "inputHash": "8a15d76dcc8a6b837d08bc630356e6330c4810384792d0faa19a46e4211eba11"
-      },
-      "Gaṇeśa": {
-        "decision": "dismiss",
-        "reason": "Gaṇeśa receives only the customary opening salutation.",
-        "inputHash": "cf28d7ba4e0a36d3012da6a54a64eb42ca9c9565f68a56b13e71cd0e53dceed2"
-      },
-      "Sarasvatī": {
-        "decision": "dismiss",
-        "reason": "Sarasvatī receives only the customary opening salutation.",
-        "inputHash": "280f8b3ccfa6283f1e2b14dc6a0426e585253192c0b13fb436d27849969c7660"
-      },
-      "Kṛṣṇa": {
-        "decision": "dismiss",
-        "reason": "Hari is named in one quoted Hindi verse; the hymn asks forgiveness of Śiva.",
-        "inputHash": "02767d2be31af7838ebd62979893a0e0297c6f777fc567ccabe229f20da0e4f8"
+        "reason": "Hariḥ Oṃ closes the prayer to Śiva. It is the only invocation of Hari.",
+        "inputHash": "d555c141dd26147b8d02d57548846b87c1413aef3abcb4975d28e0d278a3b85f"
       }
     },
     "shri-ganeshaya-dhimahi": {

@@ -30875,8 +30875,7 @@ window.BHAKTI_SONGS = [
     "title": "Śiva Aparādha Kṣamāpaṇa Stotram",
     "credit": "Ādi Śaṅkarācārya · Swami Tejomayananda",
     "languageTags": [
-      "Sanskrit",
-      "Hindi"
+      "Sanskrit"
     ],
     "subjectTags": [
       "Śiva"
@@ -30900,19 +30899,13 @@ window.BHAKTI_SONGS = [
     "composer": "",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/79f742fc8ae39f75e5a7c2a6eaba96876d9791af52f24ad36a8c3d12970c2527.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7780def48c834658d4f0c2b6b78ac5fc6a362818e308fd2e774f43979f951257.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b75bf9333086cc3e95f327fd53e50efb190491b18c271c2fa317ef9e13554797.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3414714e88b707cc9c63ff9ebe6ee67193112979d0d6113648a5c12a4b40ae58.m4a",
         "type": "audio/mp4"
       }
-    ],
-    "sectionPoets": [
-      "Ādi Śaṅkarācārya",
-      "Tulsīdās",
-      "Bhartṛhari",
-      "Sūrdās"
     ],
     "subtitle": "Śiva",
     "queueNumber": 915
@@ -34450,4 +34443,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "461d772f1addc5407462a8c13390002991496a60953d639487d0597fd747284c";
+window.BHAKTI_SHUFFLE_REVISION = "475c13e5738180761fe1e63e40abc9e70814222bcf422c6af40db07d320d2f2b";

@@ -233,8 +233,8 @@
       "sha256": "3cd101b362f6633f72317f92ccd0a92f4d4b82fb5db94bd5232d7033bd7281d3"
     },
     "shiva-aparadha-kshamapana-stotram": {
-      "reason": "The title opens the recitation, and the verses are recited within the teacher’s own talk between the hymn and the closing chant.",
-      "sha256": "2d737c617301e1b1d1aa5df46cd39d8a856d738ae21970ed9bfb49822a2fc870"
+      "reason": "The spoken Sanskrit title names the hymn and its poet immediately before the first verse.",
+      "sha256": "7ef1b219fb87beffc8eebcd0b2c5f971973baa5bf7e0f1738831f664093e23ec"
     },
     "shiva-sahasranama": {
       "reason": "The spoken title names the hymn and Viṣṇu as its reciter before the thousand names begin.",

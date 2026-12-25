@@ -8496,16 +8496,14 @@
     ],
     "shiva-aparadha-kshamapana-stotram": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/79f742fc8ae39f75e5a7c2a6eaba96876d9791af52f24ad36a8c3d12970c2527.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7780def48c834658d4f0c2b6b78ac5fc6a362818e308fd2e774f43979f951257.webm",
         "type": "audio/webm; codecs=opus",
-        "sha256": "79f742fc8ae39f75e5a7c2a6eaba96876d9791af52f24ad36a8c3d12970c2527",
-        "masterSha256": "19db9b827507ba98ee917b553a83a6edc789951a16c6ddc5e8eb9e425cab81ce"
+        "sha256": "7780def48c834658d4f0c2b6b78ac5fc6a362818e308fd2e774f43979f951257"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b75bf9333086cc3e95f327fd53e50efb190491b18c271c2fa317ef9e13554797.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3414714e88b707cc9c63ff9ebe6ee67193112979d0d6113648a5c12a4b40ae58.m4a",
         "type": "audio/mp4",
-        "sha256": "b75bf9333086cc3e95f327fd53e50efb190491b18c271c2fa317ef9e13554797",
-        "masterSha256": "cc80ea9473e47c974f9e9deb79b3f50fd8aab1501ee92d63353796be66f0ffc0"
+        "sha256": "3414714e88b707cc9c63ff9ebe6ee67193112979d0d6113648a5c12a4b40ae58"
       }
     ],
     "shiva-manasa-puja": [

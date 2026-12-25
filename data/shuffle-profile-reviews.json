@@ -454865,7 +454865,7 @@
       "semantic": {
         "assessment": "reviewed",
         "outcome": "known",
-        "inputHash": "ff4aebd67cdc6695df6af1ad466a401bdf5466ea6a0bafda1a66ef3d6ff72edc",
+        "inputHash": "9fa09b9ab1f7481da71a54c13f35cd8924cc681d9a8e3533a202614312d10500",
         "method": {
           "id": "source-grounded-semantic-review",
           "version": 4,
@@ -454876,34 +454876,50 @@
         },
         "review": {
           "kind": "independent-model",
-          "recordHash": "ad2bca2947bb3378be44f8bab455252922b1d9264b416601b677d60c6c0a5664",
+          "recordHash": "50c6fe96de8ea3c10a92c9b80dfefa0feba566978fb66316073a6afa818b2a04",
           "extractionRequestIds": [
-            "03ca9b1440af4af38d83674860c0046a"
+            "6679bb8c6890411d8b10d9fc63ac5663"
           ],
           "reviewRequestIds": [
-            "64bddb207a64403db369daba8c01e9a1"
+            "c169e7ad59ac4ef7a92d345af6cdfeaa"
           ],
-          "coveredLineCount": 71
+          "coveredLineCount": 49
         },
         "features": {
           "themes": [
             {
+              "id": "theme.compassion",
+              "weight": 0.16666666666666666
+            },
+            {
+              "id": "theme.detachment",
+              "weight": 0.16666666666666666
+            },
+            {
               "id": "theme.humility",
-              "weight": 0.5555555555555556
+              "weight": 0.16666666666666666
             },
             {
               "id": "theme.impermanence",
-              "weight": 0.22222222222222224
+              "weight": 0.16666666666666666
+            },
+            {
+              "id": "theme.liberation",
+              "weight": 0.16666666666666666
             },
             {
               "id": "theme.refuge",
-              "weight": 0.22222222222222224
+              "weight": 0.16666666666666666
             }
           ],
           "actions": [
             {
               "id": "action.petition",
-              "weight": 1.0
+              "weight": 0.7142857142857143
+            },
+            {
+              "id": "action.praise",
+              "weight": 0.28571428571428575
             }
           ],
           "subjects": [
@@ -454918,8 +454934,8 @@
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
       },
       "audio": {
-        "inputHash": "e9fa0d19d39571586713bde46cd9415590beefbcebea71c7d9cafd59da08e18b",
-        "mediaSha256": "19db9b827507ba98ee917b553a83a6edc789951a16c6ddc5e8eb9e425cab81ce",
+        "inputHash": "dca934e96a3c6691000b2ffbc5f2d1e6986e396cf6a8ca5f2f2afcde711d069d",
+        "mediaSha256": "7780def48c834658d4f0c2b6b78ac5fc6a362818e308fd2e774f43979f951257",
         "assessment": "measured",
         "outcome": "known",
         "methodFingerprint": "0bd55d38d1771b16cd11db92fd11697d1b06406a58da4d749f88074a7e9eba58",
@@ -454932,15 +454948,15 @@
           "codec": "opus",
           "sampleRate": 48000,
           "channels": 2,
-          "durationSeconds": 2478.541
+          "durationSeconds": 477.461
         },
-        "receiptHash": "a95726cfa0994620cb305bc7c616bb1cbf96e5809d07ca760eaf4a142844e778",
+        "receiptHash": "7356cefef19c75e06e064f8e5e56db32b63b1a7ec92e2b04d78d0f36443ea661",
         "physical": {
           "whole": {
-            "integratedLufs": -19.8,
-            "truePeakDbfs": -0.5,
-            "rmsDbfs": -22.271159129504547,
-            "centroidHz": 1765.2728527697134
+            "integratedLufs": -19.0,
+            "truePeakDbfs": -4.0,
+            "rmsDbfs": -19.66470620101666,
+            "centroidHz": 1392.6226812564887
           },
           "profiles": {
             "beginning": {
@@ -454951,15 +454967,15 @@
             },
             "body": {
               "startSeconds": 0,
-              "endSeconds": 2478.5211875,
-              "rmsDbfs": -22.271159129504547,
-              "centroidHz": 1765.2728527697134
+              "endSeconds": 477.4535,
+              "rmsDbfs": -19.66470620101666,
+              "centroidHz": 1392.6226812564887
             },
             "end": {
-              "startSeconds": 2448.5211875,
-              "endSeconds": 2478.5211875,
-              "rmsDbfs": -23.277595268741695,
-              "centroidHz": 1664.3423543562283
+              "startSeconds": 447.4535,
+              "endSeconds": 477.4535,
+              "rmsDbfs": -21.087065092437328,
+              "centroidHz": 1318.00521840504
             }
           }
         },
