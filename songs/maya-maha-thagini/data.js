@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Māyā Mahā Ṭhaganī",
   "subtitle": "Nirguṇa",
-  "credit": "Kabīr · Sounds of Isha",
-  "pageCredit": "Kabīr",
+  "credit": "Kabīr · Isha Samskriti",
+  "pageCredit": "Isha Samskriti",
   "writer": "Kabīr",
-  "singer": "",
-  "composer": "Sounds of Isha",
+  "singer": "Isha Samskriti",
+  "composer": "",
   "languages": [
     "Hindi"
   ],
@@ -35,7 +35,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {

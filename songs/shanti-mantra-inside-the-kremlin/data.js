@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Śānti Mantra: Dyauḥ Śāntiḥ",
   "subtitle": "",
-  "credit": "Dadhyaṅ Ātharvaṇa · Ashit Desai & Ravindra Sathe & Ratna Mala & Hemangini Desai & Harihar Rao · Ravi Shankar",
+  "credit": "Dadhyaṅ Ātharvaṇa · Ashit Desai & Ravindra Sathe & Ratna Mala & Hemangini Desai & Harihar Rao · Ravi Shankar · Suresh Lalwani & Kumar Bose & Tarun Bhattacharya & Ramesh Mishra & Vishwa Mohan Bhatt & Daya Shankar & Ronu Mazumdar & Kailash Sharma & Shubhendra Rao & Parimal Sadaphal & Parthasarthy Chowdhury & Balachandra Joshi & Vikram Patil & T. R. Sundaresan",
   "pageCredit": "Ashit Desai & Ravindra Sathe & Ratna Mala & Hemangini Desai & Harihar Rao",
   "writer": "Dadhyaṅ Ātharvaṇa",
   "singer": "Ashit Desai & Ravindra Sathe & Ratna Mala & Hemangini Desai & Harihar Rao",
@@ -36,7 +36,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Suresh Lalwani & Kumar Bose & Tarun Bhattacharya & Ramesh Mishra & Vishwa Mohan Bhatt & Daya Shankar & Ronu Mazumdar & Kailash Sharma & Shubhendra Rao & Parimal Sadaphal & Parthasarthy Chowdhury & Balachandra Joshi & Vikram Patil & T. R. Sundaresan"
 };
 
 window.SONG_LINES = {

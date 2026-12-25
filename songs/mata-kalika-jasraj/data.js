@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Mātā Kālikā",
   "subtitle": "Śakti",
-  "credit": "Pandit Jasraj & Tripti Mukherjee · Pandit Maniram",
+  "credit": "Pandit Jasraj & Tripti Mukherjee · Pandit Maniram · Kedar Pandit",
   "pageCredit": "Pandit Jasraj & Tripti Mukherjee",
   "writer": "",
   "singer": "Pandit Jasraj & Tripti Mukherjee",
@@ -50,7 +50,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Kedar Pandit"
 };
 
 window.SONG_LINES = {

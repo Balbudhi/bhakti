@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Bhai Harjinder Singh (Srinagar Wale)",
   "vocalist": "",
-  "composer": "",
+  "composer": "Bhai Harjinder Singh (Srinagar Wale)",
   "ensemble": "",
   "languages": [
     "Punjabi"

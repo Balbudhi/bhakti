@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Tū Hī More Lagan Lagāī Re Fakīrvā",
-  "credit": "Shri Chandra Bhanu Satpathy · Deepak Kumar",
+  "credit": "Shri Chandra Bhanu Satpathy · Deepak Kumar · Amit Vishanoi & Raj Ravat",
   "pageCredit": "Deepak Kumar",
   "writer": "Shri Chandra Bhanu Satpathy",
   "singer": "Deepak Kumar",
-  "composer": "Shri Chandra Bhanu Satpathy",
+  "composer": "Amit Vishanoi & Raj Ravat",
   "searchAliases": [
     "Tumhi Mere Lagan Lagai Re",
     "Satpathy Baba",

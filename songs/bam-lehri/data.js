@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Bam Lehrī",
   "subtitle": "Śiva",
-  "credit": "Bansi Jogi and Party",
+  "credit": "Bansi Jogi · Bansi Jogi and Party",
   "pageCredit": "Bansi Jogi and Party",
-  "writer": "",
+  "writer": "Bansi Jogi",
   "singer": "Bansi Jogi and Party",
-  "composer": "",
+  "composer": "Bansi Jogi",
   "languages": [
     "Haryanvi",
     "Hindi"

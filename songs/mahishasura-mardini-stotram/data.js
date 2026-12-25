@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Mahiṣāsuramardinī Stotram",
   "subtitle": "Durgā",
-  "credit": "Ādi Śaṅkarācārya · Uma Mohan & G. Gayathri Devi",
+  "credit": "Ādi Śaṅkarācārya · Uma Mohan & G. Gayathri Devi · Priya Shankar & Srinivas",
   "pageCredit": "Uma Mohan & G. Gayathri Devi",
   "writer": "Ādi Śaṅkarācārya",
   "singer": "Uma Mohan & G. Gayathri Devi",
-  "composer": "",
+  "composer": "Priya Shankar & Srinivas",
   "languages": [
     "Sanskrit"
   ],

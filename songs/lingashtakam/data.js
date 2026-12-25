@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Liṅgāṣṭakam",
   "subtitle": "Śiva",
-  "credit": "Ādi Śaṅkarācārya · Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
+  "credit": "Ādi Śaṅkarācārya · Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya · Stephen Devassy & Sangeeth",
   "pageCredit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
   "writer": "Ādi Śaṅkarācārya",
   "singer": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
-  "composer": "",
+  "composer": "Stephen Devassy & Sangeeth",
   "languages": [
     "Sanskrit"
   ],

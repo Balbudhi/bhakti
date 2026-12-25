@@ -368539,8 +368539,8 @@
             "Vaiṣṇo Devī"
           ],
           "originalInputHash": "e743f2162c43a2649fc90990abf54e090c1782be9ade8fe9987d431a9419267f",
-          "inputHash": "623a7a8cbde229705aefc50adcbf8db5bcbb7722b4f4bf46154e6188a94c91d2",
-          "evidenceHash": "f925e73aebc9b920b0d30d4dc6820582391f9c90a8f9aa8c5bf406211cef377a"
+          "inputHash": "93dac01e514e286a739ddc8e427633b9e50497a0efeb08478fa276ba17478a3a",
+          "evidenceHash": "ac606a49396bba3da33a24eaa29e7b5e2d454c452a0d205eebafed5710cb60c7"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -369147,7 +369147,7 @@
             }
           },
           "originalInputHash": "e743f2162c43a2649fc90990abf54e090c1782be9ade8fe9987d431a9419267f",
-          "inputHash": "417410f9f2b94ea9c35d28aaff24dbe591db964b098c6872e407afdfb2792b29",
+          "inputHash": "5956eee3dc7c03d04816db0df1df1736c023c86bb646ab849e0593a5b3331b40",
           "baseFeaturesHash": "28c10daad960239aa1c9a6368f5d66006c3ed08ea7f54a870d4c142ed55533d5",
           "evidenceHash": "7b55cf9df268944f23a84f232d14ee28f72ceb6ae08b59c4deb986b8b92326cb"
         }
@@ -369911,20 +369911,9 @@
             }
           },
           "originalInputHash": "cb8dc2f32597459669072f96f8f1fa6e5ec17f5c9061bff6450c5a7668bfb705",
-          "inputHash": "1b3e766efd507fc482f1566b239ded981b63a0c001c9694e8030a41beb097954",
+          "inputHash": "b58ef43e773e573de181e23e1c60a27469a562914163462afbbef8e1683cec0f",
           "baseFeaturesHash": "6a95829b2a467b77615641a9b24098a2b7d447508a067e1502bfcd43668383fe",
           "evidenceHash": "1c0b8aa04443f9af61ae27ae78bdb869ea7723196d4931b066b41e06f0c9989f"
-        },
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Śakti",
-            "Vaiṣṇo Devī",
-            "Durgā"
-          ],
-          "originalInputHash": "cb8dc2f32597459669072f96f8f1fa6e5ec17f5c9061bff6450c5a7668bfb705",
-          "inputHash": "5f942dbb5ee757e256ac249682a82b2fba6627e839b93b9851077912c1f1bd92",
-          "evidenceHash": "375d38d6741b53caaa468fc3f1c92dab696a333c64c8a0c148778e51aca24a01"
         }
       },
       "audio": {
@@ -370378,19 +370367,9 @@
             }
           },
           "originalInputHash": "e382f0be339544785572bcb04f726ec3bc38d890c9625c0a1989fbcc5bd97c5a",
-          "inputHash": "6ddc0e5e08a5db7123e4e4dca16033c2ac63eeb23b01c18057686979cf67f4ea",
+          "inputHash": "b52f9f980c7806cadbc8369025869cbdd89e2a9605968e099e6cb18b5110f387",
           "baseFeaturesHash": "5bb1c97cccc0496008cbe7975d6b5f537ee2f39b0bf2e37a86efb5f7c0bb16b6",
           "evidenceHash": "e9e0bfc98c448eb2ea7673165b399c5b736b75401da8f24728c74c145097f015"
-        },
-        "subjectTagRevision": {
-          "version": 1,
-          "priorTags": [
-            "Śakti",
-            "Vaiṣṇo Devī"
-          ],
-          "originalInputHash": "e382f0be339544785572bcb04f726ec3bc38d890c9625c0a1989fbcc5bd97c5a",
-          "inputHash": "85156b5e1cbd235007669fc58071eabea59b418be84073940ff6062618941aec",
-          "evidenceHash": "337b9e88934da83a93ecaec3ff1380cbf465fc5726ab8c86e3293094a72ddbd3"
         }
       },
       "audio": {
@@ -370509,8 +370488,8 @@
             "Kālī"
           ],
           "originalInputHash": "1a766d313a20eb7a0de857aa204e3cb32e2c1abd310c74047be529d06e611393",
-          "inputHash": "36dccdfa1d51a5e2b8fb8dcea1800f9b2a321a4b12f14c0ac149b1232fda81ff",
-          "evidenceHash": "17cac32074310b934437267ad66703b8be0cc8eb5faf618eeae82548fc9ba00a"
+          "inputHash": "fb07403a6950dc4db7db6264aa1cc7baa611b5f425590f87330b641b4d326eb8",
+          "evidenceHash": "e3d915ba5f157c67d4d9081af5b3f0ae0c5f36672a4663c8621e70e0b7a7bcc5"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -371969,7 +371948,7 @@
             }
           },
           "originalInputHash": "1a766d313a20eb7a0de857aa204e3cb32e2c1abd310c74047be529d06e611393",
-          "inputHash": "9845a05c0737ddafaf3255925605d4cd90ad3d498cf56b357bb09b59eeb09b98",
+          "inputHash": "fcc4ecc8adf46cfce90b124805ee752ec9fa339001cb09d8f48f76ab898b5e8c",
           "baseFeaturesHash": "23eb8b7ee01249301cc823416b2cbe5ba98445ed81aa56b428eecefd1308aacc",
           "evidenceHash": "5521c0c9cd6226f4901add018c896c4c94422fd64654e950164ea1bd4b9daf1e"
         }
@@ -372317,8 +372296,8 @@
             "Sarasvatī"
           ],
           "originalInputHash": "cd03ed65e19595361d0788614f36a3283484f7520179e520c24dc761ea58b786",
-          "inputHash": "4c2c7e8250abb97c3fb5715981076068faff68b52fce8e95386d27070adf47b7",
-          "evidenceHash": "e497025f9c3ad457bd46fa95b9a74cd5d7e37f5c7156e72497398f68f4250023"
+          "inputHash": "fe8fd37554e0bf16e5a73dca49ca2be557b339da407f9ca1fbbc4543316aa8b5",
+          "evidenceHash": "bcc6ae1a472fe59d274827d8d6f6400261b639b452d130ef9759c30860acbb88"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -378913,7 +378892,7 @@
             }
           },
           "originalInputHash": "cd03ed65e19595361d0788614f36a3283484f7520179e520c24dc761ea58b786",
-          "inputHash": "8fa2357994d7f7c4557c918d4fa91341a3a0d5392a9524e0d9464cda99333cde",
+          "inputHash": "b90ac9f4c9fa09664c0ae4a8fcfc4b4ba9b59777e154914b54ffdb9926e1d55e",
           "baseFeaturesHash": "92cedb2fcaf02b89277c06cf6f2bbaa86cfaaa973e702a72210cd097d8deff14",
           "evidenceHash": "9ac0cef6a06dbcb91f3f6eadb6aa1e24cfd0b6894c5af765387e61a661e89c93"
         }
@@ -389293,7 +389272,7 @@
             }
           },
           "originalInputHash": "b5f9ca1b187f84a101e3ae02b52c3b7a881e92ed1187e984ced1bb9ffe724cb8",
-          "inputHash": "a32af779cc6c042427bb46db8c944b94cb0de9edd775efb44cd82f661f607c78",
+          "inputHash": "57d6fee7ae9f3a9d6f09ddbcb891f55f6d4f42927fc6d8075137ee9fcd89a650",
           "baseFeaturesHash": "5a429915648fc627ed9fc9bb4e3230bac3c758b9b571624a044bc2341dce0c13",
           "evidenceHash": "63dc2f8f2b28e064efc67a3d74e2ce696170a280437d066f5790254d3e20943a"
         },
@@ -389304,8 +389283,8 @@
             "Vaiṣṇo Devī"
           ],
           "originalInputHash": "b5f9ca1b187f84a101e3ae02b52c3b7a881e92ed1187e984ced1bb9ffe724cb8",
-          "inputHash": "324081f6077e34d5e9989fc567c1216a8a0b32e9ee8965c1f17c0a14e4fabd38",
-          "evidenceHash": "6003ebdab6636188334b0502403b2c9a23b0cf12139f135a133ae20808539bfe"
+          "inputHash": "35f559c52de167a4dfda0ec297df810b16d5d3b15e3d7b0b015541f96325b302",
+          "evidenceHash": "c2733db6ef9821d4bd4f5b67704f12dcc734d946cd2ed3f275d2c30bdadf21e5"
         }
       },
       "audio": {
@@ -389443,8 +389422,8 @@
             "Vaiṣṇo Devī"
           ],
           "originalInputHash": "d7c26ca5e622fcd1942c951460c4a706c65eb6787cde81d9cc00ce088e924e2c",
-          "inputHash": "13d1f51daf4c6a4f54971d2f4ffe5658f4eac49f733f0b1e79295ae78c9379df",
-          "evidenceHash": "efa7e7811f2aa166aa8c1399b72645a84ef6d3050cacac991325a3aa822a32cd"
+          "inputHash": "d222d47d7c32252aa44ce29875a428d43ceb14004b211edc147cc1e8bb4b463f",
+          "evidenceHash": "e9b1b903072bd79d82de2c84b3136d8732429e621ac1a3285f4dae95018edeb8"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -391623,7 +391602,7 @@
             }
           },
           "originalInputHash": "d7c26ca5e622fcd1942c951460c4a706c65eb6787cde81d9cc00ce088e924e2c",
-          "inputHash": "89e2b5642ba153c5a8d4ed2888ea075e1b515f5be2d7f4ec5e4be71f4d285341",
+          "inputHash": "f002be57002c27a20231eef78a6c70c415a0a3e2589b6f4311c3620fb8f12942",
           "baseFeaturesHash": "6e1ef4c07ceee8fd012ce3f9c766b5e7e271f59c5edb07f68f6b0548bd63c32e",
           "evidenceHash": "3cfad833f6975df12ab81528f2c4ad6df74dccbceb5093ae9a8dd33270968a75"
         }
@@ -392019,7 +391998,7 @@
             }
           },
           "originalInputHash": "9e7fc54883aacab88a635a4966a5e8183f8d204852b34596fc00ecb7a6ca162c",
-          "inputHash": "80421dfd696b74f0d5c90bac3694a50538416491ece711fd1fc008549b3cc6ad",
+          "inputHash": "99799b95a58d86b412b12cfc8209fa8e27d0da377389cf9003b2496559bcd52d",
           "baseFeaturesHash": "33ba8f988a82d72f2e29f43b46a334e6d214f0076c9bc4a4187ae8986447a573",
           "evidenceHash": "d13840ec66513502b2feafaa81dc7e79585c5b672c29a3dd6d9679db9ac38988"
         },
@@ -392033,8 +392012,8 @@
             "Kālī"
           ],
           "originalInputHash": "9e7fc54883aacab88a635a4966a5e8183f8d204852b34596fc00ecb7a6ca162c",
-          "inputHash": "629b797d0024055383808a125dacdb6d50227057ef880bf722aae4ed40c419a3",
-          "evidenceHash": "35e4f568311075cf09369915c18eb7b4d2bb370abe63e71b49ea554eac6af03a"
+          "inputHash": "53446545f6fdaf3e3730cd918639490f3abefa112d90dd6e2e8e2b9952cd3b2f",
+          "evidenceHash": "6d8fc2da729371fb7a4c17e127047582e391a495d676af3feb8316e8728199e0"
         }
       },
       "audio": {
@@ -392152,8 +392131,8 @@
             "Vaiṣṇo Devī"
           ],
           "originalInputHash": "d023b2a6b782003ad12d946ef31a708a4b6623a55e6f8a620d9e9e6a3c149438",
-          "inputHash": "c4111dd310013182109f8f2fd4df061fa8f9f13d597b0050871315e1340dceaf",
-          "evidenceHash": "c303c4a16ffea80fc8a3e6cdef329e3440e49da40fcb7f70e9b1e5d0e8fffab2"
+          "inputHash": "c39428f22502f300a4baaf3e319238fedf99d4f11a1e427d0297ed24713612b7",
+          "evidenceHash": "c5c004a302ebf853c33676d530b0b771c08700634f80ee6afb0bc02d486c85c6"
         },
         "editorialTextRevision": {
           "version": 1,
@@ -392988,7 +392967,7 @@
             }
           },
           "originalInputHash": "d023b2a6b782003ad12d946ef31a708a4b6623a55e6f8a620d9e9e6a3c149438",
-          "inputHash": "dbf820477e2694ceb59150a3e3ab2d93ef96d46513d1c524a10fd33e3eb3454c",
+          "inputHash": "a283e762e0a7d7123cf497796f1c14bf8b4c09372391ac2a2ae84fccf276a7cd",
           "baseFeaturesHash": "7b90ecc1f7c21d5da270643428d9671866ff9cbf14b03b575fc2c25be976981d",
           "evidenceHash": "0d67ee3a5bb9933e705b99b929a16e4a3b92876f094e9c736c67dde99287cafb"
         }

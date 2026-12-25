@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Mā̃ Jaga Jananī Jaya Jaya",
   "subtitle": "Śakti",
-  "credit": "Hari Om Sharan",
+  "credit": "Hanuman Prasad Poddar · Hari Om Sharan",
   "pageCredit": "Hari Om Sharan",
-  "writer": "",
+  "writer": "Hanuman Prasad Poddar",
   "singer": "Hari Om Sharan",
   "composer": "",
   "languages": [

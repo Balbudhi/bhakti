@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Rajan Mishra & Sajan Mishra",
   "writer": "",
   "singer": "Rajan Mishra & Sajan Mishra",
-  "composer": "",
+  "composer": "Rajan Mishra",
   "languages": [
     "Braj"
   ],

@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Mana Masta Huā",
   "subtitle": "Viṣṇu",
-  "credit": "Kabīr · Sounds of Isha",
-  "pageCredit": "Sounds of Isha",
+  "credit": "Kabīr · Isha Samskriti",
+  "pageCredit": "Isha Samskriti",
   "writer": "Kabīr",
-  "singer": "Sounds of Isha",
+  "singer": "Isha Samskriti",
   "composer": "",
   "languages": [
     "Hindi",
@@ -48,7 +48,8 @@ window.SONG_META = {
       "title": "Mana Masta Huā",
       "poet": "Kabīr"
     }
-  ]
+  ],
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {

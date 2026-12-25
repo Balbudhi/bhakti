@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Nāga Stuti",
   "subtitle": "Nāga",
-  "credit": "Sounds of Isha",
-  "pageCredit": "Sounds of Isha",
+  "credit": "Sivani Saraswatula & Srimalli & Achinta",
+  "pageCredit": "Sivani Saraswatula & Srimalli & Achinta",
   "writer": "",
-  "singer": "",
-  "composer": "Sounds of Isha",
+  "singer": "Sivani Saraswatula & Srimalli & Achinta",
+  "composer": "",
   "languages": [
     "Sanskrit"
   ],
@@ -22,7 +22,6 @@ window.SONG_META = {
     "Sounds of Isha",
     "Naga"
   ],
-  "ensemble": "Sounds of Isha",
   "titleScript": "नाग स्तुति",
   "audioSources": [
     {
@@ -36,7 +35,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {

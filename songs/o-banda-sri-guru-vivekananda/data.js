@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Ō Banda Śrī Guru Vivēkānanda",
   "subtitle": "Vivekānanda",
-  "credit": "G. S. Shivarudrappa",
-  "pageCredit": "G. S. Shivarudrappa",
+  "credit": "G. S. Shivarudrappa · Swami Swatmaramananda",
+  "pageCredit": "Swami Swatmaramananda",
   "writer": "G. S. Shivarudrappa",
-  "singer": "",
+  "singer": "Swami Swatmaramananda",
   "composer": "",
   "languages": [
     "Kannada",

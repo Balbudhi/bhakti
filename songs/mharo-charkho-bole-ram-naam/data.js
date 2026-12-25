@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Mhāro Carkho Bole Rām Nām",
   "subtitle": "Nirguṇa",
-  "credit": "Kabīr · Mooralala Marwada",
+  "credit": "Kabīr · Mooralala Marwada · Parbat Jogi & Dana Bharmal & Shukriya Naru & Sukhdev",
   "pageCredit": "Mooralala Marwada",
   "writer": "Kabīr",
   "singer": "Mooralala Marwada",
@@ -58,7 +58,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Parbat Jogi & Dana Bharmal & Shukriya Naru & Sukhdev"
 };
 
 window.SONG_LINES = {

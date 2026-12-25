@@ -19563,7 +19563,8 @@
     },
     "bhagavati-stotram": {
       "addTags": [
-        "Durgā"
+        "Durgā",
+        "Vaiṣṇo Devī"
       ],
       "evidence": [
         {
@@ -19791,32 +19792,11 @@
           "reason": "Bhagavatī/Mahiṣamardinī is the sustained praised subject in the reviewed shrine performance. Gods bowing or praising support her glory; sun/moon eyes are iconography, not worship directed to them."
         },
         {
-          "operation": "remove",
+          "operation": "add",
           "tag": "Vaiṣṇo Devī",
           "lineId": "jaya-bhagavati-devi-namo-varade",
           "source": "जय भगवति देवि नमो वरदे",
-          "reason": "The composition praises Bhagavatī in the demon-slaying Durgā form and asks her grace. It contains no independent Vaiṣṇo-specific devotional development; generic recitation in a shrine context is insufficient for that extra filter. Retain Durgā and Śakti."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "jaya-sumbhanisumbha-kapaladhare",
-          "source": "जय शुम्भनिशुम्भकपालधरे",
-          "reason": "The composition praises Bhagavatī in the demon-slaying Durgā form and asks her grace. It contains no independent Vaiṣṇo-specific devotional development; generic recitation in a shrine context is insufficient for that extra filter. Retain Durgā and Śakti."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "jaya-mahisavimardini-sulakare",
-          "source": "जय महिषविमर्दिनि शूलकरे",
-          "reason": "The composition praises Bhagavatī in the demon-slaying Durgā form and asks her grace. It contains no independent Vaiṣṇo-specific devotional development; generic recitation in a shrine context is insufficient for that extra filter. Retain Durgā and Śakti."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "jaya-vyadhivinasini-moksakare",
-          "source": "जय व्याधिविनाशिनि मोक्षकरे",
-          "reason": "The composition praises Bhagavatī in the demon-slaying Durgā form and asks her grace. It contains no independent Vaiṣṇo-specific devotional development; generic recitation in a shrine context is insufficient for that extra filter. Retain Durgā and Śakti."
+          "reason": "Sung to Vaiṣṇo Devī in the daily āratī at her Bhawan and taken from that recording. The owner browses it as Vaiṣṇo Devī worship. This replaces the 7 December removal."
         }
       ],
       "removeTags": [
@@ -19825,8 +19805,7 @@
         "Brahmā",
         "Indra",
         "Kārtikeya",
-        "Sūrya",
-        "Vaiṣṇo Devī"
+        "Sūrya"
       ],
       "performedSourcesSha256": "640d576323294f8ea1c577ad49a3d2f8aa59827cd9a7c69983475219eacfc63d"
     },
@@ -21084,7 +21063,8 @@
     },
     "narayani-stuti": {
       "addTags": [
-        "Śakti"
+        "Śakti",
+        "Vaiṣṇo Devī"
       ],
       "evidence": [
         {
@@ -22551,39 +22531,11 @@
           "reason": "The object is the protecting Goddess Durgā/Nārāyaṇī, performed in the established Vaiṣṇo worship context. Her successive forms and future manifestation stories describe the same central Goddess; they do not make this a separate discovery result for each Mātṛkā, rare form or male deity. Gaṇeśa is a brief prefatory rite. Indra/Agni introduce the praising gods."
         },
         {
-          "operation": "remove",
+          "operation": "add",
           "tag": "Vaiṣṇo Devī",
           "lineId": "om-sri-durgayai-namah",
           "source": "ॐ श्री दुर्गायै नमः",
-          "reason": "The performed Devīmāhātmya passage worships Durgā/Nārāyaṇī and unfolds her many forms. Retain Durgā and Śakti; the recording’s shrine context does not establish an additional Vaiṣṇo focus. Do not recreate filters for every named manifestation."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "sarvasvarupe-sarveshe",
-          "source": "सर्वस्वरूपे सर्वेशे सर्वशक्तिसमन्विते।\nभयेभ्यस्त्राहि नो देवि दुर्गे देवि नमोऽस्तु ते॥",
-          "reason": "The performed Devīmāhātmya passage worships Durgā/Nārāyaṇī and unfolds her many forms. Retain Durgā and Śakti; the recording’s shrine context does not establish an additional Vaiṣṇo focus. Do not recreate filters for every named manifestation."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "etatte-vadanam-saumyam",
-          "source": "एतत्ते वदनं सौम्यं लोचनत्रयभूषितम्।\nपातु नः सर्वभीतिभ्यः कात्यायनि नमोऽस्तु ते॥",
-          "reason": "The performed Devīmāhātmya passage worships Durgā/Nārāyaṇī and unfolds her many forms. Retain Durgā and Śakti; the recording’s shrine context does not establish an additional Vaiṣṇo focus. Do not recreate filters for every named manifestation."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "etatkritam-yatkadanam",
-          "source": "एतत्कृतं यत्कदनं त्वयाद्य धर्मद्विषां देवि महासुराणाम्।\nरूपैरनेकैर्बहुधाऽऽत्ममूर्तिं कृत्वाम्बिके तत्प्रकरोति कान्या॥",
-          "reason": "The performed Devīmāhātmya passage worships Durgā/Nārāyaṇī and unfolds her many forms. Retain Durgā and Śakti; the recording’s shrine context does not establish an additional Vaiṣṇo focus. Do not recreate filters for every named manifestation."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "durgadeviti-vikhyatam",
-          "source": "दुर्गादेवीति विख्यातं तन्मे नाम भविष्यति।\nपुनश्चाहं यदा भीमं रूपं कृत्वा हिमाचले॥",
-          "reason": "The performed Devīmāhātmya passage worships Durgā/Nārāyaṇī and unfolds her many forms. Retain Durgā and Śakti; the recording’s shrine context does not establish an additional Vaiṣṇo focus. Do not recreate filters for every named manifestation."
+          "reason": "Sung to Vaiṣṇo Devī in the daily āratī at her Bhawan and taken from that recording. The owner browses it as Vaiṣṇo Devī worship. This replaces the 7 December removal."
         }
       ],
       "removeTags": [
@@ -22610,8 +22562,7 @@
         "Śākambharī",
         "Bhīmā Devī",
         "Bhrāmarī",
-        "Śivadūtī",
-        "Vaiṣṇo Devī"
+        "Śivadūtī"
       ],
       "performedSourcesSha256": "e1615fc6ff186b773dea3e3515ddefe46067c18b3dcead0dfd10d057d2eb0422"
     },
@@ -22719,7 +22670,8 @@
         "Kālī",
         "Lakṣmī",
         "Sarasvatī",
-        "Śakti"
+        "Śakti",
+        "Vaiṣṇo Devī"
       ],
       "evidence": [
         {
@@ -22769,32 +22721,17 @@
           "reason": "Brahmā’s earlier praise is recalled in one identifying clause, without a developed worship scene or independent invocation in this performance. Like other brief worship precedents, the clause alone does not make him a devotional subject."
         },
         {
-          "operation": "remove",
+          "operation": "add",
           "tag": "Vaiṣṇo Devī",
           "lineId": "line_02",
           "source": "नीलाश्मद्युतिमास्यपाददशकां सेवे महाकालिकां यामस्तौत्स्वपिते हरौ कमलजो हन्तुं मधुं कैटभम् ॥",
-          "reason": "Three independently developed meditations explicitly worship Mahākālī, Mahālakṣmī and Mahāsarasvatī. Retain those major forms with Śakti. The recital’s venue/album context does not create a fourth compositional devotion to Vaiṣṇo Devī."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "line_04",
-          "source": "शूलं पाशसुदर्शने च दधतीं हस्तैः प्रसन्नाननां सेवे सैरिभमर्दिनीमिह महालक्ष्मीं सरोजस्थिताम् ॥",
-          "reason": "Three independently developed meditations explicitly worship Mahākālī, Mahālakṣmī and Mahāsarasvatī. Retain those major forms with Śakti. The recital’s venue/album context does not create a fourth compositional devotion to Vaiṣṇo Devī."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "line_06",
-          "source": "गौरीदेहसमुद्भवां त्रिजगतामाधारभूतां महापूर्वामत्र सरस्वतीमनुभजे शुम्भादिदैत्यार्दिनीम् ॥",
-          "reason": "Three independently developed meditations explicitly worship Mahākālī, Mahālakṣmī and Mahāsarasvatī. Retain those major forms with Śakti. The recital’s venue/album context does not create a fourth compositional devotion to Vaiṣṇo Devī."
+          "reason": "Sung to Vaiṣṇo Devī in the daily āratī at her Bhawan and taken from that recording. The owner browses it as Vaiṣṇo Devī worship. This replaces the 7 December removal."
         }
       ],
       "removeTags": [
         "Pārvatī",
         "Viṣṇu",
-        "Brahmā",
-        "Vaiṣṇo Devī"
+        "Brahmā"
       ],
       "performedSourcesSha256": "b8e0be274b0802a330e1ccdb90fc27ce1ebcb0237bbb5b911cf4398747a5b41a"
     },
@@ -25571,7 +25508,8 @@
     "siddha-kunjika-stotram": {
       "addTags": [
         "Durgā",
-        "Cāmuṇḍā"
+        "Cāmuṇḍā",
+        "Vaiṣṇo Devī"
       ],
       "evidence": [
         {
@@ -25763,54 +25701,26 @@
           "reason": "The core rite explicitly invokes Cāmuṇḍā repeatedly and activates the Durgā text in its reviewed shrine performance. Śiva is the teacher/speaker, Pārvatī the listener; Kālikā and Bhairavī appear in the seed-syllable name series, not independent devotions."
         },
         {
-          "operation": "remove",
+          "operation": "add",
           "tag": "Vaiṣṇo Devī",
           "lineId": "yena-mantra-prabhavena",
           "source": "येन मन्त्रप्रभावेण चण्डीजापः शुभो भवेत्",
-          "reason": "The performed devotion concerns Caṇḍī/Durgā and the repeatedly sounded Cāmuṇḍā mantra; its specific ritual aim makes Cāmuṇḍā useful, not a passing epithet. Vaiṣṇo Devī comes only from recording context, not this composition’s devotional focus."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "kunjika-patha-matrena",
-          "source": "कुञ्जिकापाठमात्रेण दुर्गापाठफलं लभेत्",
-          "reason": "The performed devotion concerns Caṇḍī/Durgā and the repeatedly sounded Cāmuṇḍā mantra; its specific ritual aim makes Cāmuṇḍā useful, not a passing epithet. Vaiṣṇo Devī comes only from recording context, not this composition’s devotional focus."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "om-aim-hrim-klim-camundayai-vicce",
-          "source": "ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे",
-          "reason": "The performed devotion concerns Caṇḍī/Durgā and the repeatedly sounded Cāmuṇḍā mantra; its specific ritual aim makes Cāmuṇḍā useful, not a passing epithet. Vaiṣṇo Devī comes only from recording context, not this composition’s devotional focus."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "camunda-candaghati-ca",
-          "source": "चामुण्डा चण्डघाती च यैकारी वरदायिनी",
-          "reason": "The performed devotion concerns Caṇḍī/Durgā and the repeatedly sounded Cāmuṇḍā mantra; its specific ritual aim makes Cāmuṇḍā useful, not a passing epithet. Vaiṣṇo Devī comes only from recording context, not this composition’s devotional focus."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "mantra-siddhim-kurushva-me",
-          "source": "मन्त्रसिद्धिं कुरुष्व मे",
-          "reason": "The performed devotion concerns Caṇḍī/Durgā and the repeatedly sounded Cāmuṇḍā mantra; its specific ritual aim makes Cāmuṇḍā useful, not a passing epithet. Vaiṣṇo Devī comes only from recording context, not this composition’s devotional focus."
+          "reason": "Sung to Vaiṣṇo Devī in the daily āratī at her Bhawan and taken from that recording. The owner browses it as Vaiṣṇo Devī worship. This replaces the 7 December removal."
         }
       ],
       "removeTags": [
         "Śiva",
         "Kālī",
         "Pārvatī",
-        "Bhairavī",
-        "Vaiṣṇo Devī"
+        "Bhairavī"
       ],
       "performedSourcesSha256": "e789b165430b2ab51df26c4d74815d063e9f96cef0301adc065bb0e81874abb1"
     },
     "devimahatmya-chapter-12": {
       "addTags": [
         "Durgā",
-        "Śakti"
+        "Śakti",
+        "Vaiṣṇo Devī"
       ],
       "evidence": [
         {
@@ -25967,61 +25877,18 @@
           "reason": "The meditation and chapter concern Durgā/Caṇḍikā and the value of her worship. Brahmā is a cited composer; Mahākālī and Lakṣmī/Alakṣmī explain dissolution and fortune as the Goddess’s functions. These closing illustrations do not establish independent devotional filters."
         },
         {
-          "operation": "remove",
+          "operation": "add",
           "tag": "Vaiṣṇo Devī",
           "lineId": "invocation-dhyana",
           "source": "ॐ विद्युद्दामसमप्रभां मृगपतिस्कन्धस्थितां भीषणां कन्याभिः करवालखेटविलसद्धस्ताभिरासेविताम् । हस्तैश्चक्रगदासिखेटविशिखांश्चापं गुणं तर्जनीं बिभ्राणामनलात्मिकां शशधरां दुर्गां त्रिनेत्रां भजे ॥",
-          "reason": "The opening explicitly meditates on Durgā and the chapter concerns the Goddess’s deeds, worship and benefits of reciting her greatness. Vaiṣṇo is a recording-context label, not the subject developed in this performed chapter. Retain Durgā and Śakti without adding each passing manifestation."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "v002",
-          "source": "एभिः स्तवैश्च मां नित्यं स्तोष्यते यः समाहितः तस्याहं सकलां बाधां नाशयिष्याम्यसंशयम्",
-          "reason": "The opening explicitly meditates on Durgā and the chapter concerns the Goddess’s deeds, worship and benefits of reciting her greatness. Vaiṣṇo is a recording-context label, not the subject developed in this performed chapter. Retain Durgā and Śakti without adding each passing manifestation."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "v003",
-          "source": "मधुकैटभनाशं च महिषासुरघातनम् कीर्तयिष्यन्ति ये तद्वद्वधं शुम्भनिशुम्भयोः",
-          "reason": "The opening explicitly meditates on Durgā and the chapter concerns the Goddess’s deeds, worship and benefits of reciting her greatness. Vaiṣṇo is a recording-context label, not the subject developed in this performed chapter. Retain Durgā and Śakti without adding each passing manifestation."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "v032",
-          "source": "इत्युक्त्वा सा भगवती चण्डिका चण्डविक्रमा पश्यतामेव देवानां तत्रैवान्तरधीयत",
-          "reason": "The opening explicitly meditates on Durgā and the chapter concerns the Goddess’s deeds, worship and benefits of reciting her greatness. Vaiṣṇo is a recording-context label, not the subject developed in this performed chapter. Retain Durgā and Śakti without adding each passing manifestation."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "v036",
-          "source": "एवं भगवती देवी सा नित्यापि पुनः पुनः सम्भूय कुरुते भूप जगतः परिपालनम्",
-          "reason": "The opening explicitly meditates on Durgā and the chapter concerns the Goddess’s deeds, worship and benefits of reciting her greatness. Vaiṣṇo is a recording-context label, not the subject developed in this performed chapter. Retain Durgā and Śakti without adding each passing manifestation."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "v038",
-          "source": "व्याप्तं तयैतत्सकलं ब्रह्माण्डं मनुजेश्वर महाकाल्या महाकाले महामारीस्वरूपया",
-          "reason": "The opening explicitly meditates on Durgā and the chapter concerns the Goddess’s deeds, worship and benefits of reciting her greatness. Vaiṣṇo is a recording-context label, not the subject developed in this performed chapter. Retain Durgā and Śakti without adding each passing manifestation."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "v040",
-          "source": "भवकाले नृणां सैव लक्ष्मीर्वृद्धिप्रदा गृहे सैवाभावे तथाऽलक्ष्मीर्विनाशायोपजायते",
-          "reason": "The opening explicitly meditates on Durgā and the chapter concerns the Goddess’s deeds, worship and benefits of reciting her greatness. Vaiṣṇo is a recording-context label, not the subject developed in this performed chapter. Retain Durgā and Śakti without adding each passing manifestation."
+          "reason": "Sung to Vaiṣṇo Devī in the daily āratī at her Bhawan and taken from that recording. The owner browses it as Vaiṣṇo Devī worship. This replaces the 7 December removal."
         }
       ],
       "removeTags": [
         "Lakṣmī",
         "Kālī",
         "Brahmā",
-        "Alakṣmī",
-        "Vaiṣṇo Devī"
+        "Alakṣmī"
       ],
       "performedSourcesSha256": "8fda73029f115570484b0bf2ed4fe861a857b2f0959e97ee5c8d82d2fcd0f6a4"
     },
@@ -30964,7 +30831,9 @@
       "performedSourcesSha256": "ca6bfdea7bb0f98d6cfac0c8d44c700871d02f7f2c10a40e5a02a6e1baa4343d"
     },
     "durga-apaduddharashtakam": {
-      "addTags": [],
+      "addTags": [
+        "Vaiṣṇo Devī"
+      ],
       "evidence": [
         {
           "operation": "remove",
@@ -31009,38 +30878,16 @@
           "reason": "Durgā receives sustained repeated protection petitions. Established exact Vaiṣṇo Devī Bhawan performance context remains relevant to shrine devotion. Kālarātri occurs only as one form near the end and should not spawn a singleton filter for this Durgā hymn."
         },
         {
-          "operation": "remove",
+          "operation": "add",
           "tag": "Vaiṣṇo Devī",
           "lineId": "atha-durgapaduddharashtakam",
           "source": "अथ दुर्गापदुद्धाराष्टकम्",
-          "reason": "The composition explicitly and repeatedly petitions Durgā for rescue. Its performance/album context does not transform the specific Durgā stotra into a separately Vaiṣṇo-focused composition. Retain Durgā and Śakti."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "namaste-jagattarini-trahi-durge",
-          "source": "नमस्ते जगत्तारिणि त्राहि दुर्गे",
-          "reason": "The composition explicitly and repeatedly petitions Durgā for rescue. Its performance/album context does not transform the specific Durgā stotra into a separately Vaiṣṇo-focused composition. Retain Durgā and Śakti."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "namo-devi-durge-shive-bhimanade",
-          "source": "नमो देवि दुर्गे शिवे भीमनादे",
-          "reason": "The composition explicitly and repeatedly petitions Durgā for rescue. Its performance/album context does not transform the specific Durgā stotra into a separately Vaiṣṇo-focused composition. Retain Durgā and Śakti."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "tvamasi-sharanameka-devi-durge-prasida",
-          "source": "त्वमसि शरणमेका देवि दुर्गे प्रसीद",
-          "reason": "The composition explicitly and repeatedly petitions Durgā for rescue. Its performance/album context does not transform the specific Durgā stotra into a separately Vaiṣṇo-focused composition. Retain Durgā and Śakti."
+          "reason": "Sung to Vaiṣṇo Devī in the daily āratī at her Bhawan and taken from that recording. The owner browses it as Vaiṣṇo Devī worship. This replaces the 7 December removal."
         }
       ],
       "removeTags": [
         "Indra",
-        "Kālarātri",
-        "Vaiṣṇo Devī"
+        "Kālarātri"
       ],
       "performedSourcesSha256": "494620be3f4be87b98ed057a51dec0849c636b60043497d5d05784b17f8f5413"
     },
@@ -32067,7 +31914,9 @@
       "performedSourcesSha256": "95ebb978a2b3ad431517da53bf47185d27db9876bd2978730889516156f93a35"
     },
     "ya-devi-sarvabhuteshu": {
-      "addTags": [],
+      "addTags": [
+        "Vaiṣṇo Devī"
+      ],
       "evidence": [
         {
           "operation": "remove",
@@ -32161,81 +32010,25 @@
           "reason": "The opening instruction to say Oṃ is a brief ritual pickup, not sustained Oṃ worship or chanting as a separate focus."
         },
         {
-          "operation": "remove",
+          "operation": "add",
           "tag": "Vaiṣṇo Devī",
           "lineId": "line_02",
           "source": "या देवी सर्वभूतेषु",
-          "reason": "The recitation worships the Goddess present in all beings. Vaiṣṇo appears in a brief closing sequence alongside Bhadrakālī, Lakṣmī and Sarasvatī; this does not make any one listed form a separate focus. Retain Śakti only."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "line_03",
-          "source": "बुद्धिरूपेण संस्थिता",
-          "reason": "The recitation worships the Goddess present in all beings. Vaiṣṇo appears in a brief closing sequence alongside Bhadrakālī, Lakṣmī and Sarasvatī; this does not make any one listed form a separate focus. Retain Śakti only."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "line_06",
-          "source": "शक्तिरूपेण संस्थिता",
-          "reason": "The recitation worships the Goddess present in all beings. Vaiṣṇo appears in a brief closing sequence alongside Bhadrakālī, Lakṣmī and Sarasvatī; this does not make any one listed form a separate focus. Retain Śakti only."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "line_08",
-          "source": "लक्ष्मी रूपेण संस्थिता",
-          "reason": "The recitation worships the Goddess present in all beings. Vaiṣṇo appears in a brief closing sequence alongside Bhadrakālī, Lakṣmī and Sarasvatī; this does not make any one listed form a separate focus. Retain Śakti only."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "line_10",
-          "source": "मातृरूपेण संस्थिता",
-          "reason": "The recitation worships the Goddess present in all beings. Vaiṣṇo appears in a brief closing sequence alongside Bhadrakālī, Lakṣmī and Sarasvatī; this does not make any one listed form a separate focus. Retain Śakti only."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "line_11",
-          "source": "भद्रकाली माता की जय",
-          "reason": "The recitation worships the Goddess present in all beings. Vaiṣṇo appears in a brief closing sequence alongside Bhadrakālī, Lakṣmī and Sarasvatī; this does not make any one listed form a separate focus. Retain Śakti only."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "line_12",
-          "source": "वैष्णो माता की जय",
-          "reason": "The recitation worships the Goddess present in all beings. Vaiṣṇo appears in a brief closing sequence alongside Bhadrakālī, Lakṣmī and Sarasvatī; this does not make any one listed form a separate focus. Retain Śakti only."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "line_13",
-          "source": "लक्ष्मी माता की जय",
-          "reason": "The recitation worships the Goddess present in all beings. Vaiṣṇo appears in a brief closing sequence alongside Bhadrakālī, Lakṣmī and Sarasvatī; this does not make any one listed form a separate focus. Retain Śakti only."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "line_14",
-          "source": "सरस्वती माता की जय",
-          "reason": "The recitation worships the Goddess present in all beings. Vaiṣṇo appears in a brief closing sequence alongside Bhadrakālī, Lakṣmī and Sarasvatī; this does not make any one listed form a separate focus. Retain Śakti only."
+          "reason": "Sung to Vaiṣṇo Devī in the daily āratī at her Bhawan and taken from that recording. The owner browses it as Vaiṣṇo Devī worship. This replaces the 7 December removal."
         }
       ],
       "removeTags": [
         "Lakṣmī",
         "Sarasvatī",
         "Kālī",
-        "Oṃ",
-        "Vaiṣṇo Devī"
+        "Oṃ"
       ],
       "performedSourcesSha256": "3010cf93baa3171991cbd27fd6bd966185cf98052e7b583539f666dae29dd0f1"
     },
     "yeh-mantra-hai-maa-chamunda-ka": {
       "addTags": [
-        "Cāmuṇḍā"
+        "Cāmuṇḍā",
+        "Vaiṣṇo Devī"
       ],
       "evidence": [
         {
@@ -32253,31 +32046,14 @@
           "reason": "Cāmuṇḍā is explicitly named as the Mother whose mantra is recited; specific central form."
         },
         {
-          "operation": "remove",
+          "operation": "add",
           "tag": "Vaiṣṇo Devī",
           "lineId": "line_03",
           "source": "ये मंत्र है माँ चामुंडा का इसमें महाशक्ति समाती है",
-          "reason": "The whole short song explains and chants Mother Cāmuṇḍā’s mantra. Keep Cāmuṇḍā and Śakti. Generic lion-rider/court cries and shrine context do not establish another Vaiṣṇo devotional focus."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "line_04",
-          "source": "हर एक चिंता हर एक बाधा इसे जपने से मिट जाती है",
-          "reason": "The whole short song explains and chants Mother Cāmuṇḍā’s mantra. Keep Cāmuṇḍā and Śakti. Generic lion-rider/court cries and shrine context do not establish another Vaiṣṇo devotional focus."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "line_07",
-          "source": "ॐ ऐं ह्रीं क्लीं चामुण्डायै विच्चे",
-          "reason": "The whole short song explains and chants Mother Cāmuṇḍā’s mantra. Keep Cāmuṇḍā and Śakti. Generic lion-rider/court cries and shrine context do not establish another Vaiṣṇo devotional focus."
+          "reason": "Sung to Vaiṣṇo Devī in the daily āratī at her Bhawan and taken from that recording. The owner browses it as Vaiṣṇo Devī worship. This replaces the 7 December removal."
         }
       ],
-      "performedSourcesSha256": "5c74b0897895ebb62cdd1b557931d5863b506f0518bd8d2a27b37798b4f73130",
-      "removeTags": [
-        "Vaiṣṇo Devī"
-      ]
+      "performedSourcesSha256": "5c74b0897895ebb62cdd1b557931d5863b506f0518bd8d2a27b37798b4f73130"
     },
     "gagan-mein-thaal": {
       "addTags": [],
@@ -33066,45 +32842,16 @@
       "performedSourcesSha256": "0160f8518cac0626d577c1eda2cf3d87eee9d6bd030623d10a3ad30ec686f261"
     },
     "devi-kshama-prarthana": {
-      "addTags": [],
-      "removeTags": [
+      "addTags": [
         "Vaiṣṇo Devī"
       ],
       "evidence": [
         {
-          "operation": "remove",
+          "operation": "add",
           "tag": "Vaiṣṇo Devī",
           "lineId": "dasoyamiti-mam-matva",
           "source": "दासोऽयमिति मां मत्वा क्षमस्व परमेश्वरि ॥",
-          "reason": "The Sanskrit prayer asks the universal Mother’s forgiveness and acceptance of worship; its generic closing Mother-of-flames cry does not create a Vaiṣṇo devotional focus. Keep Śakti and do not add Kāmeśvarī merely for one formulaic address."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "saparadhosmi-sharanam",
-          "source": "सापराधोऽस्मि शरणं प्राप्तस्त्वां जगदम्बिके ।",
-          "reason": "The Sanskrit prayer asks the universal Mother’s forgiveness and acceptance of worship; its generic closing Mother-of-flames cry does not create a Vaiṣṇo devotional focus. Keep Śakti and do not add Kāmeśvarī merely for one formulaic address."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "kameshvari-jaganmatah",
-          "source": "कामेश्वरि जगन्मातः सच्चिदानन्दविग्रहे ।",
-          "reason": "The Sanskrit prayer asks the universal Mother’s forgiveness and acceptance of worship; its generic closing Mother-of-flames cry does not create a Vaiṣṇo devotional focus. Keep Śakti and do not add Kāmeśvarī merely for one formulaic address."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "siddhirbhavatu-me-devi",
-          "source": "सिद्धिर्भवतु मे देवि त्वत्प्रसादात्सुरेश्वरि ॥",
-          "reason": "The Sanskrit prayer asks the universal Mother’s forgiveness and acceptance of worship; its generic closing Mother-of-flames cry does not create a Vaiṣṇo devotional focus. Keep Śakti and do not add Kāmeśvarī merely for one formulaic address."
-        },
-        {
-          "operation": "remove",
-          "tag": "Vaiṣṇo Devī",
-          "lineId": "sacciyan-jotan-vali-mata",
-          "source": "सच्चियाँ जोतां वाली माता",
-          "reason": "The Sanskrit prayer asks the universal Mother’s forgiveness and acceptance of worship; its generic closing Mother-of-flames cry does not create a Vaiṣṇo devotional focus. Keep Śakti and do not add Kāmeśvarī merely for one formulaic address."
+          "reason": "Sung to Vaiṣṇo Devī in the daily āratī at her Bhawan and taken from that recording. The owner browses it as Vaiṣṇo Devī worship. This replaces the 7 December removal."
         }
       ],
       "performedSourcesSha256": "ff441d923d411acdb8d6496c99de77ca803a465be9696f76da2e624c2a23da35"

@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Rāma Rakṣā Stotram",
   "subtitle": "Rāma",
-  "credit": "Budhakauśika · Shrirang Bhave",
+  "credit": "Budhakauśika · Shrirang Bhave · Kamlesh Bhadkamkar",
   "pageCredit": "Shrirang Bhave",
   "writer": "Budhakauśika",
   "singer": "Shrirang Bhave",
@@ -38,7 +38,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Kamlesh Bhadkamkar"
 };
 
 window.SONG_LINES = {

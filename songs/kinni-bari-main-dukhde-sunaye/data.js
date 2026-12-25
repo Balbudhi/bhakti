@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Kinne Vārī Maiṃ Dukhṛe Saṇāe",
   "subtitle": "Śakti",
-  "credit": "Aman Ji",
+  "credit": "Yashpal Yash · Aman Ji",
   "pageCredit": "Aman Ji",
-  "writer": "",
+  "writer": "Yashpal Yash",
   "singer": "Aman Ji",
   "composer": "",
   "languages": [

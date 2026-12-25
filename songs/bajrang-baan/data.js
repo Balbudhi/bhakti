@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Bajraṅg Bāṇ",
   "subtitle": "Hanumān",
-  "credit": "Tulsīdās",
-  "pageCredit": "Tulsīdās",
+  "credit": "Tulsīdās · Hariharan",
+  "pageCredit": "Hariharan",
   "writer": "Tulsīdās",
-  "singer": "",
+  "singer": "Hariharan",
   "composer": "",
   "languages": [
     "Awadhi"

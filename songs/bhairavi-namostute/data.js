@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Bhairavi Namo'stu Te",
   "subtitle": "Śakti",
-  "credit": "Sounds of Isha",
-  "pageCredit": "Sounds of Isha",
-  "writer": "",
-  "singer": "",
-  "composer": "",
+  "credit": "Vyāsa · Isha Samskriti · Jayashree Aravind",
+  "pageCredit": "Isha Samskriti",
+  "writer": "Vyāsa",
+  "singer": "Isha Samskriti",
+  "composer": "Jayashree Aravind",
   "languages": [
     "Sanskrit"
   ],
@@ -28,7 +28,6 @@ window.SONG_META = {
     "Sakti",
     "Durga"
   ],
-  "ensemble": "Sounds of Isha",
   "titleScript": "भैरवि नमोऽस्तु ते",
   "audioSources": [
     {
@@ -42,7 +41,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {

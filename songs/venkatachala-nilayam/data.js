@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Rahul Vellal",
   "vocalist": "",
-  "composer": "",
+  "composer": "Purandaradāsa",
   "ensemble": "",
   "languages": [
     "Sanskrit"

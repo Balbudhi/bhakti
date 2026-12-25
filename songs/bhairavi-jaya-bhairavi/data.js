@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Bhairavī Jaya Bhairavī",
   "subtitle": "Śakti",
-  "credit": "Rasika Balaji",
-  "pageCredit": "Rasika Balaji",
+  "credit": "Rasika Balaji · Maa Janani",
+  "pageCredit": "Maa Janani",
   "writer": "Rasika Balaji",
-  "singer": "",
+  "singer": "Maa Janani",
   "composer": "",
   "languages": [
     "Sanskrit"
@@ -21,7 +21,6 @@ window.SONG_META = {
     "Sounds of Isha",
     "Sakti"
   ],
-  "ensemble": "Sounds of Isha",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ddd1e5469ef6435d90bb788be17755185a6006558a7ef7f0b9e22985eef0134e.webm",
@@ -34,7 +33,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {

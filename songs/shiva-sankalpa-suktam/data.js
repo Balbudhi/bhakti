@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Śivasaṅkalpa Sūktam",
   "subtitle": "Śiva",
-  "credit": "",
-  "pageCredit": "",
+  "credit": "Gaiea Sanskrit",
+  "pageCredit": "Gaiea Sanskrit",
   "writer": "",
-  "singer": "",
+  "singer": "Gaiea Sanskrit",
   "composer": "",
   "languages": [
     "Sanskrit"

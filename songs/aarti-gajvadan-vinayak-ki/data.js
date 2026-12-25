@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Āratī Gajavadana Vināyaka Kī",
   "subtitle": "Gaṇeśa",
-  "credit": "Shruti Sadolikar",
+  "credit": "Hanuman Prasad Poddar · Shruti Sadolikar",
   "pageCredit": "Shruti Sadolikar",
-  "writer": "",
+  "writer": "Hanuman Prasad Poddar",
   "singer": "Shruti Sadolikar",
   "composer": "",
   "languages": [

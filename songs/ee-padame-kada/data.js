@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "G. Balakrishna Prasad",
   "vocalist": "",
-  "composer": "",
+  "composer": "G. Balakrishna Prasad",
   "ensemble": "",
   "languages": [
     "Telugu"

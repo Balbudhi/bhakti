@@ -29,7 +29,7 @@ window.SONG_META = {
     "Guru Gobind",
     "Guru Govind Singh"
   ],
-  "composer": "",
+  "composer": "Bhai Balbir Singh Ji",
   "timingStatus": "start-only-reviewed",
   "translationStatus": "word-gloss-reviewed",
   "sourceStatus": "audio-reviewed",
@@ -75,7 +75,8 @@ window.SONG_META = {
       "title": "Re Man Aiso Kari Sannyāsā",
       "poet": "Gurū Gobind Siṅgh"
     }
-  ]
+  ],
+  "pageCredit": "Bhai Balbir Singh Ji"
 };
 
 window.SONG_LINES = {

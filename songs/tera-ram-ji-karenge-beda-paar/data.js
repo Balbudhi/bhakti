@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Terā Rām Jī Kareṅge Beṛā Pār",
   "subtitle": "Rāma",
-  "credit": "Hari Om Sharan",
+  "credit": "Balbir Nirdosh · Hari Om Sharan · Murli Manohar Swarup",
   "pageCredit": "Hari Om Sharan",
-  "writer": "",
+  "writer": "Balbir Nirdosh",
   "singer": "Hari Om Sharan",
-  "composer": "",
+  "composer": "Murli Manohar Swarup",
   "languages": [
     "Hindi"
   ],

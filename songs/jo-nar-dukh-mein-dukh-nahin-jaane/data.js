@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Bhai Nirmal Singh Khalsa",
   "vocalist": "",
-  "composer": "",
+  "composer": "Bhai Nirmal Singh Khalsa",
   "ensemble": "",
   "languages": [
     "Punjabi"

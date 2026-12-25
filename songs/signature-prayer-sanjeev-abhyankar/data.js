@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Dhyānamūlaṃ Guror Mūrtiḥ",
   "subtitle": "Guru",
-  "credit": "Pandit Jasraj",
+  "credit": "Vyāsa · Pandit Jasraj · Kedar Pandit",
   "pageCredit": "Pandit Jasraj",
-  "writer": "",
+  "writer": "Vyāsa",
   "singer": "Pandit Jasraj",
-  "composer": "",
+  "composer": "Kedar Pandit",
   "languages": [
     "Sanskrit"
   ],

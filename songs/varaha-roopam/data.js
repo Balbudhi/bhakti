@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Varāha Rūpaṃ",
   "subtitle": "Varāha",
-  "credit": "Shashiraj Kavoor · Sai Vignesh · B. Ajaneesh Loknath",
+  "credit": "Shashiraj Kavoor · Sai Vignesh · B. Ajaneesh Loknath · Durwin Dsoza & Embaar Kannan & Nadasbala Balasubramani",
   "pageCredit": "Sai Vignesh",
   "writer": "Shashiraj Kavoor",
   "singer": "Sai Vignesh",
@@ -32,7 +32,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Durwin Dsoza & Embaar Kannan & Nadasbala Balasubramani"
 };
 
 window.SONG_LINES = {

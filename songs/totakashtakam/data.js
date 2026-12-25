@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Toṭakāṣṭakam",
   "subtitle": "Ādi Śaṅkarācārya",
-  "credit": "Toṭakācārya · Uma Mohan & G. Gayathri Devi",
+  "credit": "Toṭakācārya · Uma Mohan & G. Gayathri Devi · Sangeeth",
   "pageCredit": "Uma Mohan & G. Gayathri Devi",
   "writer": "Toṭakācārya",
   "singer": "Uma Mohan & G. Gayathri Devi",
-  "composer": "",
+  "composer": "Sangeeth",
   "languages": [
     "Sanskrit"
   ],

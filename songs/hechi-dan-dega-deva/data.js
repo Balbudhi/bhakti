@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Heci Dān De Gā Devā",
   "subtitle": "Viṣṇu",
-  "credit": "Tukārām · Pandit Jitendra Abhisheki",
+  "credit": "Tukārām · Pandit Jitendra Abhisheki · Anna Joshi",
   "pageCredit": "Pandit Jitendra Abhisheki",
   "writer": "Tukārām",
   "writerAttribution": "Poet",
@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Pandit Jitendra Abhisheki",
   "vocalist": "",
-  "composer": "",
+  "composer": "Anna Joshi",
   "ensemble": "",
   "languages": [
     "Marathi"

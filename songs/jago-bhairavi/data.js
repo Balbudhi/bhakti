@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Jāgo Bhairavī",
   "subtitle": "Śakti",
-  "credit": "Sounds of Isha",
-  "pageCredit": "Sounds of Isha",
+  "credit": "Isha Samskriti",
+  "pageCredit": "Isha Samskriti",
   "writer": "",
-  "singer": "Sounds of Isha",
+  "singer": "Isha Samskriti",
   "composer": "",
   "languages": [
     "Hindi"
@@ -34,7 +34,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {

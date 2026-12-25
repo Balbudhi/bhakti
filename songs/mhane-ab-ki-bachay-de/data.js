@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Mhāne Ab Ke Bacāī Le",
   "subtitle": "Nirguṇa",
-  "credit": "Kabīr · Padma Ram",
+  "credit": "Kabīr · Padma Ram · Pappe Khan & Bhugde Khan",
   "pageCredit": "Padma Ram",
   "writer": "Kabīr",
   "singer": "Padma Ram",
@@ -57,7 +57,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Pappe Khan & Bhugde Khan"
 };
 
 window.SONG_LINES = {

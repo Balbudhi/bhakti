@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Vaidyanāthāṣṭakam",
   "subtitle": "Śiva",
-  "credit": "Ādi Śaṅkarācārya · Uma Mohan & G. Gayathri Devi",
+  "credit": "Ādi Śaṅkarācārya · Uma Mohan & G. Gayathri Devi · Sangeeth",
   "pageCredit": "Uma Mohan & G. Gayathri Devi",
   "writer": "Ādi Śaṅkarācārya",
   "singer": "Uma Mohan & G. Gayathri Devi",
-  "composer": "",
+  "composer": "Sangeeth",
   "languages": [
     "Sanskrit"
   ],

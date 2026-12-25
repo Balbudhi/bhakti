@@ -134,7 +134,7 @@ function searchHead(reader, slug, repeated) {
     title: [ordinary, native, repeated && singer, english ? 'Lyrics' : 'Lyrics & Translation'].filter(Boolean).join(' – '),
     description: ordinary + (meta.title !== ordinary ? ` (${meta.title})` : '') + `: ${languages.join(' and ')} lyrics with `
       + (english ? '' : 'English translation, transliteration and ') + 'the meaning of every word.'
-      + (meta.writer ? ` ${meta.writerAttribution || 'Poet'}: ${everydayName(meta.writer)}.` : '') + (singer ? ` Sung by ${everydayName(singer)}.` : ''),
+      + (meta.writer ? ` Poet: ${everydayName(meta.writer)}.` : '') + (singer ? ` Sung by ${everydayName(singer)}.` : ''),
   };
 }
 

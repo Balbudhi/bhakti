@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Eṉṉappaṉ Allavā",
   "subtitle": "Śiva",
-  "credit": "Pāpanācam Civaṉ · Sandeep Narayan · M. T. Parthasarathy · S. Rajeswara Rao",
+  "credit": "Pāpanācam Civaṉ · Sandeep Narayan · M. T. Parthasarathy & S. Rajeswara Rao",
   "pageCredit": "Sandeep Narayan",
   "writer": "Pāpanācam Civaṉ",
   "singer": "Sandeep Narayan",

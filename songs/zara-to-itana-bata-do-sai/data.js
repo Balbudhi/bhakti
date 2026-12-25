@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Zarā To Itnā Batā Do Sāī̃",
-  "credit": "Shri Chandra Bhanu Satpathy · Deepak Kumar",
+  "credit": "Shri Chandra Bhanu Satpathy · Deepak Kumar · Amit Vishanoi & Raj Ravat",
   "pageCredit": "Deepak Kumar",
   "writer": "Shri Chandra Bhanu Satpathy",
   "singer": "Deepak Kumar",
-  "composer": "Shri Chandra Bhanu Satpathy",
+  "composer": "Amit Vishanoi & Raj Ravat",
   "searchAliases": [
     "Zara To Itana Bata Do Sai",
     "Satpathy Baba",

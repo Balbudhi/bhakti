@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Hanumān Cālīsā",
   "subtitle": "Hanumān",
-  "credit": "Tulsīdās · Hari Om Sharan",
+  "credit": "Tulsīdās · Hari Om Sharan · Navin-Manish",
   "pageCredit": "Hari Om Sharan",
   "writer": "Tulsīdās",
   "singer": "Hari Om Sharan",
-  "composer": "",
+  "composer": "Navin-Manish",
   "languages": [
     "Awadhi"
   ],

@@ -2,7 +2,7 @@ window.SONG_META = {
   "title": "Śaraṇu Siddhivināyaka",
   "writer": "Purandaradāsa",
   "singer": "M. L. Vasanthakumari",
-  "composer": "",
+  "composer": "H. Hanumanthachar",
   "subjectTags": [
     "Gaṇeśa"
   ],
@@ -17,7 +17,7 @@ window.SONG_META = {
   "languages": [
     "Kannada"
   ],
-  "credit": "Purandaradāsa · M. L. Vasanthakumari",
+  "credit": "Purandaradāsa · M. L. Vasanthakumari · H. Hanumanthachar",
   "writerAttribution": "Poet",
   "timingStatus": "start-only-reviewed",
   "translationStatus": "word-gloss-reviewed",
@@ -31,7 +31,8 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/saranu-siddhi-vinayaka-05215c307a1c1c9ceba7d1cba89034f11b6285876436ec474eee8c3dfeccf331.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "pageCredit": "M. L. Vasanthakumari"
 };
 
 window.SONG_LINES = {

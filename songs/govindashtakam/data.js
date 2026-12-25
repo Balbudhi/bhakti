@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Govindāṣṭakam",
   "subtitle": "Kṛṣṇa",
-  "credit": "Svāmī Brahmānanda · Anuradha Paudwal",
+  "credit": "Svāmī Brahmānanda · Anuradha Paudwal · Shekhar Sen",
   "pageCredit": "Anuradha Paudwal",
   "writer": "Svāmī Brahmānanda",
   "singer": "Anuradha Paudwal",
-  "composer": "",
+  "composer": "Shekhar Sen",
   "languages": [
     "Sanskrit"
   ],

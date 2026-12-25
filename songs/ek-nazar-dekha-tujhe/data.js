@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Ek Nazar Dekhā Tujhe",
   "subtitle": "Guru",
-  "credit": "Maa Janani · Aishwarya Nigam · Sekar Venkatraman",
+  "credit": "Maa Janani · Aishwarya Nigam · Sekar Venkatraman · Bharadwaj Ravi & Sameer Rao",
   "pageCredit": "Aishwarya Nigam",
   "writer": "Maa Janani",
   "singer": "Aishwarya Nigam",
@@ -31,7 +31,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Bharadwaj Ravi & Sameer Rao"
 };
 
 window.SONG_LINES = {

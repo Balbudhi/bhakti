@@ -79,6 +79,12 @@ class SongText(unittest.TestCase):
         for wrong in ("Śiva Nāma", "शिव Nāma", "१२"):
             self.assertIn("titleScript", self.rejected(f"titleScript: {wrong}\n" + GOOD))
 
+    def test_hidden_ensemble_never_becomes_the_credit(self):
+        text = GOOD.replace("writer: Purandaradāsa\nsinger: Asha Rao & Uma Rao\ncomposer: Uma Rao\n",
+                            "ensemble: Producing Body\n")
+        meta = self.compile(text)[0]
+        self.assertEqual((meta["credit"], meta["pageCredit"], meta["ensemble"]), ("", "", "Producing Body"))
+
     def test_reviewed_empty_subjects(self):
         text = """title: Vāsāṃsi Jīrṇāni
 languages: Sanskrit

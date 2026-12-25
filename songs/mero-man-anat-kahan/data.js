@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Mero Man Anat Kahā̃ Sukh Pāve",
   "subtitle": "Kṛṣṇa",
-  "credit": "Sūrdās · Sounds of Isha",
-  "pageCredit": "Sounds of Isha",
+  "credit": "Sūrdās · Isha Samskriti",
+  "pageCredit": "Isha Samskriti",
   "writer": "Sūrdās",
-  "singer": "Sounds of Isha",
+  "singer": "Isha Samskriti",
   "composer": "",
   "languages": [
     "Braj"
@@ -35,7 +35,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {

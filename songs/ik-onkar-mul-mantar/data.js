@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Ik Oaṅkār · Mūl Mantar",
   "subtitle": "Gurbāṇī",
-  "credit": "Gurū Nānak · Asees Kaur",
+  "credit": "Gurū Nānak · Asees Kaur · Raghav Sachar",
   "pageCredit": "Asees Kaur",
   "writer": "Gurū Nānak",
   "singer": "Asees Kaur",
@@ -37,7 +37,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Raghav Sachar"
 };
 
 window.SONG_LINES = {

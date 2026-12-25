@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Nirguṇa Galiyā̃",
   "subtitle": "",
-  "credit": "Kabīr",
-  "pageCredit": "Kabīr",
+  "credit": "Kabīr · Isha Samskriti",
+  "pageCredit": "Isha Samskriti",
   "writer": "Kabīr",
-  "singer": "",
+  "singer": "Isha Samskriti",
   "composer": "",
   "languages": [
     "Rajasthani"
@@ -34,7 +34,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {

@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Prajñā Vivardhana Stotra",
   "subtitle": "Kārtikeya",
-  "credit": "Shankar Mahadevan · Kedar Pandit",
+  "credit": "Sanatkumāra · Shankar Mahadevan · Kedar Pandit",
   "pageCredit": "Shankar Mahadevan",
-  "writer": "",
+  "writer": "Sanatkumāra",
   "singer": "Shankar Mahadevan",
   "vocalist": "",
   "composer": "Kedar Pandit",

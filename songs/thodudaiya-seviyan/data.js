@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Dharmapuram P. Swaminathan",
   "vocalist": "",
-  "composer": "",
+  "composer": "Tirujñānasambandar",
   "ensemble": "",
   "languages": [
     "Tamil"

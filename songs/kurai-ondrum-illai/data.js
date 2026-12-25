@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Kuṟai Oṉṟum Illai",
   "subtitle": "Kṛṣṇa",
-  "credit": "C. Rajagopalachari · G. Gayathri Devi & Saindhavi",
+  "credit": "C. Rajagopalachari · G. Gayathri Devi & Saindhavi · Kadayanallur Venkataraman · Stephen Devassy & Sangeeth",
   "pageCredit": "G. Gayathri Devi & Saindhavi",
   "writer": "C. Rajagopalachari",
   "writerAttribution": "",
@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "G. Gayathri Devi & Saindhavi",
   "vocalist": "",
-  "composer": "",
+  "composer": "Kadayanallur Venkataraman",
   "ensemble": "",
   "languages": [
     "Tamil"
@@ -34,7 +34,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Stephen Devassy & Sangeeth"
 };
 
 window.SONG_LINES = {

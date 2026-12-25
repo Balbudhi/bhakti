@@ -47,7 +47,8 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "Gurū Granth Sāhib · Aṅg 6 · Japu Jī Sāhib · Pauṛī 27."
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 6 · Japu Jī Sāhib · Pauṛī 27.",
+  "musicDirector": "Bhai Nirmal Singh Khalsa"
 };
 
 window.SONG_LINES = {

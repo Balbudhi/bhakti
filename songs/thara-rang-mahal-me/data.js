@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Thārā Raṅg Mahal Meṃ",
   "subtitle": "Nirguṇa",
-  "credit": "Kabīr · Prahlad Singh Tipanya",
+  "credit": "Kabīr · Prahlad Singh Tipanya · Ashok Tipanya & Ajay Tipanya & Devnarayan Saroliya",
   "pageCredit": "Prahlad Singh Tipanya",
   "writer": "Kabīr",
   "singer": "Prahlad Singh Tipanya",
@@ -85,7 +85,8 @@ window.SONG_META = {
       "poet": "Kabīr"
     }
   ],
-  "writerAttribution": "Poet (verses)"
+  "writerAttribution": "Poet (verses)",
+  "musicDirector": "Ashok Tipanya & Ajay Tipanya & Devnarayan Saroliya"
 };
 
 window.SONG_LINES = {

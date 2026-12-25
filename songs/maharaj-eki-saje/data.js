@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Mahārāj Eki Sāje",
   "subtitle": "",
-  "credit": "Rabindranath Tagore · Sahana Bajpaie",
+  "credit": "Rabindranath Tagore · Sahana Bajpaie · Samantak Sinha",
   "pageCredit": "Sahana Bajpaie",
   "writer": "Rabindranath Tagore",
   "singer": "Sahana Bajpaie",
@@ -29,7 +29,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Samantak Sinha"
 };
 
 window.SONG_LINES = {

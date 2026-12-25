@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Govindam Ādipuruṣam",
   "subtitle": "Kṛṣṇa",
-  "credit": "Yamuna Devi",
-  "pageCredit": "Yamuna Devi",
+  "credit": "Yamuna Devi & The Radha Krsna Temple (London) · John Barham & Mukunda Das Adhikary & George Harrison",
+  "pageCredit": "Yamuna Devi & The Radha Krsna Temple (London)",
   "writer": "",
-  "singer": "Yamuna Devi",
+  "singer": "Yamuna Devi & The Radha Krsna Temple (London)",
   "composer": "",
   "languages": [
     "Sanskrit"
@@ -22,9 +22,9 @@ window.SONG_META = {
     "Brahma Samhita Prayers",
     "George Harrison Govinda",
     "Govindam Adipurusam",
-    "Krsna"
+    "Krsna",
+    "The Radha Krsna Temple (London)"
   ],
-  "ensemble": "The Radha Krsna Temple (London)",
   "sourceUrl": "https://www.youtube.com/watch?v=CLRwDBlBM0o",
   "titleScript": "गोविन्दमादिपुरुषम्",
   "audioSources": [
@@ -39,7 +39,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "John Barham & Mukunda Das Adhikary & George Harrison"
 };
 
 window.SONG_LINES = {

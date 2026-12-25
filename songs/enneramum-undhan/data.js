@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Ennēramum Untaṉ",
   "subtitle": "Śiva",
-  "credit": "Gopalakrishna Bharati · Sounds of Isha",
-  "pageCredit": "Sounds of Isha",
+  "credit": "Gopalakrishna Bharati · Isha Samskriti",
+  "pageCredit": "Isha Samskriti",
   "writer": "Gopalakrishna Bharati",
-  "singer": "Sounds of Isha",
+  "singer": "Isha Samskriti",
   "composer": "Gopalakrishna Bharati",
   "languages": [
     "Tamil"
@@ -34,7 +34,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {

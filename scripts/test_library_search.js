@@ -117,18 +117,22 @@ const ekNazar = bySlug("ek-nazar-dekha-tujhe");
 assert.deepEqual([ekNazar.writer, ekNazar.singer, ekNazar.composer],
   ["Maa Janani", "Aishwarya Nigam", "Sekar Venkatraman"]);
 assert.ok(matchesSearch(ekNazar, "Sounds of Isha"));
-const ishaSingers = filterSongs(catalogue, {singers: ["Sounds of Isha"]});
-assert.ok(ishaSingers.includes(bySlug("bhulo-jaave-re")));
-for (const slug of ["kya-karun", "uma-maheshwara-stotram", "naiharwa", "nirguna-galiya",
-                    "ya-ghat-bheetar", "ji-ji-ra-gondhal"]) {
-  const recording = bySlug(slug);
-  assert.ok(matchesSearch(recording, "Sounds of Isha"), slug);
-  assert.ok(!ishaSingers.includes(recording), slug);
-  assert.ok(!recording.singer, slug);
+// The producing organisation is never credited in any role. Its name stays a hidden search term,
+// and Isha Samskriti is the singer when no individual is named.
+for (const track of catalogue) {
+  for (const role of ["writer", "singer", "composer", "musicDirector"]) {
+    assert.ok(!String(track[role] || "").includes("Sounds of Isha"), `${track.slug} ${role}`);
+  }
 }
-for (const track of catalogue) assert.notEqual(track.writer, "Sounds of Isha", track.slug);
-assert.equal(bySlug("alakh-niranjan").composer, "Ram Miriyala & Sounds of Isha");
-assert.equal(bySlug("jauban-dhan").composer, "Sounds of Isha");
+assert.equal(filterSongs(catalogue, {singers: ["Sounds of Isha"]}).length, 0);
+for (const slug of ["bhulo-jaave-re", "kya-karun", "uma-maheshwara-stotram", "naiharwa",
+                    "nirguna-galiya", "ya-ghat-bheetar", "ji-ji-ra-gondhal", "naga-stuti"]) {
+  assert.ok(matchesSearch(bySlug(slug), "Sounds of Isha"), slug);
+  if (slug !== "naga-stuti") assert.equal(bySlug(slug).singer, "Isha Samskriti", slug);
+}
+assert.equal(bySlug("alakh-niranjan").composer, "Ram Miriyala");
+assert.deepEqual(Array.from(bySlug("naga-stuti").singers),
+  ["Sivani Saraswatula", "Srimalli", "Achinta"]);
 assert.deepEqual(Array.from(bySlug("sojugada-suju-mallige").singers),
   ["Ananya Bhat", "Bharath Naik", "Girish K.P"]);
 assert.equal(filterSongs(catalogue, {singers: ["Chorus"]}).length, 0);

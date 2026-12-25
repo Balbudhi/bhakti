@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Uṭho Uṭho Nandalāl",
   "subtitle": "Kṛṣṇa",
-  "credit": "Sadhu Charan Das",
+  "credit": "Adaitya Kundu · Sadhu Charan Das",
   "pageCredit": "Sadhu Charan Das",
-  "writer": "",
+  "writer": "Adaitya Kundu",
   "singer": "Sadhu Charan Das",
   "composer": "Sadhu Charan Das",
   "languages": [

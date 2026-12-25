@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Jay Jay Kedārā",
   "subtitle": "Śiva",
-  "credit": "Amitabh Bachchan & Suresh Wadkar & Anup Jalota & Hema Malini & Sonu Nigam & Kailash Kher & Anandan Sivamani & Shankar Mahadevan & Prasoon Joshi & Shreya Ghoshal & Shaan & Babul Supriyo & Arijit Singh",
+  "credit": "Kailash Kher · Amitabh Bachchan & Suresh Wadkar & Anup Jalota & Hema Malini & Sonu Nigam & Anandan Sivamani & Shankar Mahadevan & Prasoon Joshi & Shreya Ghoshal & Shaan & Babul Supriyo & Arijit Singh · Aakash Patwari & Neil Andrew & Sivamani & Sanket Naik & Tejas Vinchurkar & Sanjoy Das & Pradipta Sengupta & Naresh Kamath",
   "pageCredit": "Amitabh Bachchan & Suresh Wadkar & Anup Jalota & Hema Malini & Sonu Nigam & Kailash Kher & Anandan Sivamani & Shankar Mahadevan & Prasoon Joshi & Shreya Ghoshal & Shaan & Babul Supriyo & Arijit Singh",
   "writer": "Kailash Kher",
   "singer": "Amitabh Bachchan & Suresh Wadkar & Anup Jalota & Hema Malini & Sonu Nigam & Kailash Kher & Anandan Sivamani & Shankar Mahadevan & Prasoon Joshi & Shreya Ghoshal & Shaan & Babul Supriyo & Arijit Singh",
@@ -52,7 +52,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Aakash Patwari & Neil Andrew & Sivamani & Sanket Naik & Tejas Vinchurkar & Sanjoy Das & Pradipta Sengupta & Naresh Kamath"
 };
 
 window.SONG_LINES = {

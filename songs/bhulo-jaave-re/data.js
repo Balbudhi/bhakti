@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Bhūlo Jāve Re",
   "subtitle": "Guru",
-  "credit": "Jiyā Rām · Sounds of Isha",
-  "pageCredit": "Sounds of Isha",
+  "credit": "Jiyā Rām · Isha Samskriti",
+  "pageCredit": "Isha Samskriti",
   "writer": "Jiyā Rām",
-  "singer": "Sounds of Isha",
+  "singer": "Isha Samskriti",
   "composer": "",
   "languages": [
     "Rajasthani"
@@ -32,7 +32,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {

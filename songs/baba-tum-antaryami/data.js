@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Bābā Tum Antaryāmī",
-  "credit": "Shri Chandra Bhanu Satpathy · Deepak Kumar",
+  "credit": "Shri Chandra Bhanu Satpathy · Deepak Kumar · G. L. Bakshi & Sandeep",
   "pageCredit": "Deepak Kumar",
   "writer": "Shri Chandra Bhanu Satpathy",
   "singer": "Deepak Kumar",
-  "composer": "Shri Chandra Bhanu Satpathy",
+  "composer": "G. L. Bakshi & Sandeep",
   "searchAliases": [
     "Baba Tum Antaryami",
     "Satpathy Baba",

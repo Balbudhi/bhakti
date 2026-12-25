@@ -1,12 +1,12 @@
 window.SONG_META = {
   "title": "Kheḷ Māṇḍīyelā",
   "subtitle": "",
-  "credit": "Tukārām · Anuradha Paudwal",
+  "credit": "Tukārām · Anuradha Paudwal · Shrinivas Khale",
   "pageCredit": "Anuradha Paudwal",
   "writer": "Tukārām",
   "singer": "Anuradha Paudwal",
   "vocalist": "",
-  "composer": "",
+  "composer": "Shrinivas Khale",
   "ensemble": "",
   "languages": [
     "Marathi"

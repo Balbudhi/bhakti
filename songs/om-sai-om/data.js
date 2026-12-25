@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Mere Sāī̃ Bigṛī Banā De Bābā",
   "subtitle": "Śirḍī Sāī",
-  "credit": "",
-  "pageCredit": "",
+  "credit": "Deepak Kumar · G. L. Bakshi & Sandeep",
+  "pageCredit": "Deepak Kumar",
   "writer": "",
-  "singer": "",
-  "composer": "",
+  "singer": "Deepak Kumar",
+  "composer": "G. L. Bakshi & Sandeep",
   "languages": [
     "Hindi"
   ],

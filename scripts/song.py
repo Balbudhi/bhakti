@@ -329,8 +329,8 @@ def compile_song(slug):
             aliases.append(plain(extra))
     full = {"title": meta["title"], "subtitle": meta.get("subtitle", "") or (subjects[0] if subjects else ""),
             "credit": " · ".join(p for i, p in enumerate(people[:3])
-                                  if p and not any(p in q for q in people[:i])) or meta.get("ensemble", ""),
-            "pageCredit": meta.get("singer") or meta.get("writer") or meta.get("ensemble", ""),
+                                  if p and not any(p in q for q in people[:i])),
+            "pageCredit": meta.get("singer") or meta.get("writer", ""),
             "writer": meta.get("writer", ""), "singer": meta.get("singer", ""),
             "composer": meta.get("composer", ""),
             "languages": languages, "subjectTags": subjects, "searchAliases": aliases}

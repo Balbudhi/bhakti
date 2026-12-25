@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Merā Āpkī Kṛpā Se Sab Kām Ho Rahā Hai",
   "subtitle": "Sanwariya Le Chal Parli Paar",
-  "credit": "Baldev Kishan Sehgal",
+  "credit": "Baldev Kishan Sehgal · Balram Gupta",
   "pageCredit": "Baldev Kishan Sehgal",
   "writer": "",
   "singer": "Baldev Kishan Sehgal",
-  "composer": "",
+  "composer": "Balram Gupta",
   "languages": [
     "Hindi",
     "Urdu"

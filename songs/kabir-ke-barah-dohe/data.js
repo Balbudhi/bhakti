@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Kabīr Ke Bārah Dohe",
   "subtitle": "Nirguṇa",
-  "credit": "Kabīr · Jubin Nautiyal · Raaj Aashoo",
+  "credit": "Kabīr · Jubin Nautiyal · Raaj Aashoo · Anmol Daniel & Tejas Vinchurkar",
   "pageCredit": "Jubin Nautiyal",
   "writer": "Kabīr",
   "singer": "Jubin Nautiyal",
@@ -154,7 +154,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Anmol Daniel & Tejas Vinchurkar"
 };
 
 window.SONG_LINES = {

@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Lenā Hue So",
   "subtitle": "Nirguṇa",
-  "credit": "Rohal Faqir · Sounds of Isha",
-  "pageCredit": "Sounds of Isha",
+  "credit": "Rohal Faqir · Isha Samskriti",
+  "pageCredit": "Isha Samskriti",
   "writer": "Rohal Faqir",
-  "singer": "Sounds of Isha",
+  "singer": "Isha Samskriti",
   "composer": "",
   "languages": [
     "Rajasthani"
@@ -33,7 +33,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {

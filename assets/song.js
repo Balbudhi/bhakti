@@ -579,22 +579,25 @@ function renderSongMeta() {
 
   hero.querySelectorAll(".song-attrib, .song-credit").forEach(element => element.remove());
   const rows = new Map();
-  const poetRole = /^Poet(?: \([^)]+\))?$/.test(meta.writerAttribution) ? meta.writerAttribution : "Poet";
-  for (const [field, role] of [["writer", poetRole], ["originalPoet", "Poet (original)"],
-                               ["singer", "Singer"], ["composer", "Composer"]]) {
-    const group = field === "originalPoet" || (field === "singer" && meta.singerGroup);
-    const names = creditNames(meta[field] || "", group);
+  // The four standard roles. Music repeats nobody already named as Composer.
+  const composers = creditNames(meta.composer || "");
+  for (const [role, names] of [
+    ["Poet", [...new Set([...creditNames(meta.writer || ""), ...creditNames(meta.originalPoet || "", true)])]],
+    ["Singer", creditNames(meta.singer || "", meta.singerGroup)],
+    ["Composer", composers],
+    ["Music", creditNames(meta.musicDirector || "").filter(name => !composers.includes(name))],
+  ]) {
     if (!names.length) continue;
     const key = names.length === 1 ? names[0] : names;
     if (!rows.has(key)) rows.set(key, { names, roles: [] });
     rows.get(key).roles.push(role);
   }
   const credits = [...rows.values()].map(({ names, roles }) => {
-    const kind = role => role.startsWith("Poet") ? "poet" : role === "Singer" ? "singer" : "";
+    const kind = role => role === "Poet" ? "poet" : role === "Singer" ? "singer" : "";
     const choices = roles.map(kind).filter(Boolean);
     // Only a solo billing can combine roles. A shared list links each name separately.
     const labels = roles.map(role => {
-      if (names.length > 1) return escapeHtml(role.replace(/^\w+/, "$&s"));
+      if (names.length > 1) return role === "Music" ? role : role + "s";
       return choices.length > 1 && kind(role) ? libraryButton(kind(role), names[0], role) : escapeHtml(role);
     }).join(" · ");
     const links = names.map(name => choices.length === 1 ? libraryButton(choices[0], name) : escapeHtml(name));

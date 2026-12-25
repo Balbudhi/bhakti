@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Kācī Che Kāyā Thārī",
   "subtitle": "Nirguṇa",
-  "credit": "Gorakhnāth · Kalpana Gandharv · Sounds of Isha",
+  "credit": "Gorakhnāth · Kalpana Gandharv",
   "pageCredit": "Kalpana Gandharv",
   "writer": "Gorakhnāth",
   "singer": "Kalpana Gandharv",
-  "composer": "Sounds of Isha",
+  "composer": "",
   "languages": [
     "Rajasthani"
   ],

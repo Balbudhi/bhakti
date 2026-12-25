@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Śrī Gaṇeśāya Dhīmahi",
   "subtitle": "Gaṇeśa",
-  "credit": "Ajay-Atul · Shankar Mahadevan",
+  "credit": "Ajay-Atul · Shankar Mahadevan · Deepak Borkar & Jitendra Thakur & Suresh Lalwani & Kishore Singh Sodha & Madhav Pawar & Rakesh Chaurasia & Sridhar Parthasarathy",
   "pageCredit": "Shankar Mahadevan",
   "writer": "Ajay-Atul",
   "singer": "Shankar Mahadevan",
@@ -38,7 +38,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Deepak Borkar & Jitendra Thakur & Suresh Lalwani & Kishore Singh Sodha & Madhav Pawar & Rakesh Chaurasia & Sridhar Parthasarathy"
 };
 
 window.SONG_LINES = {

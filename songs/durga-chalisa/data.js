@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Durgā Cālīsā",
   "subtitle": "Śakti",
-  "credit": "Devidāsa · Hari Om Sharan",
+  "credit": "Devidāsa · Hari Om Sharan · Triveni-Bhavani",
   "pageCredit": "Hari Om Sharan",
   "writer": "Devidāsa",
   "singer": "Hari Om Sharan",
-  "composer": "",
+  "composer": "Triveni-Bhavani",
   "languages": [
     "Hindi"
   ],

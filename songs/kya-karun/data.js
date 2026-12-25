@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Kyā Karū̃ Kyā Nā Karū̃",
   "subtitle": "Guru",
-  "credit": "Utkarsh Naithani · Maa Janani",
-  "pageCredit": "Utkarsh Naithani",
+  "credit": "Utkarsh Naithani · Isha Samskriti · Maa Janani",
+  "pageCredit": "Isha Samskriti",
   "writer": "Utkarsh Naithani",
-  "singer": "",
+  "singer": "Isha Samskriti",
   "composer": "Maa Janani",
   "languages": [
     "Hindi"
@@ -23,7 +23,6 @@ window.SONG_META = {
     "Ek Taraf Hai Ghar Mera",
     "Sounds of Isha"
   ],
-  "musicDirector": "Sounds of Isha",
   "sourceUrl": "https://www.youtube.com/watch?v=41cn42LltI4",
   "audioSources": [
     {
@@ -37,7 +36,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "ensemble": "Sounds of Isha"
 };
 
 window.SONG_LINES = {
