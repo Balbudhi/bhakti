@@ -415,12 +415,20 @@
     unresolvedPlaylist = null;
     queueState = state;
     currentSong = state?.items[state.currentIndex] || null;
+    syncContinuation();
     persistQueue();
     renderQueuePill();
     updateViewToggle();
     replaceHistoryMarker();
     if (!queueSheet.hidden) renderQueueSheet();
     systemMedia?.refresh();
+  };
+
+  // Only the installed Apple player needs to avoid going idle between songs.
+  const syncContinuation = () => {
+    if (window.navigator?.standalone === true) {
+      playback.setContinuation(Boolean(queueState && (queueState.repeat === "one" || canNext())));
+    }
   };
 
   const resolvedSources = item => (item.audioSources || []).map(source => ({
@@ -1060,6 +1068,7 @@
     renderQueuePill();
     updateViewToggle();
     replaceHistoryMarker();
+    syncContinuation();
     // The adapter may have attached while a shared queue was decoding.
     // Matching reader sources intentionally skip selectAudioSong above.
     systemMedia?.refresh();

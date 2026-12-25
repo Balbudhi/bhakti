@@ -21,6 +21,13 @@ rules are in [DESIGN_STANDARD.md](DESIGN_STANDARD.md).
 - **Track end.** Start the next occurrence on the same element. Accept a pause with `ended`
   true. Never infer the end from a position near it, a pause or a stall. A late event from the
   previous song must not skip or cancel the new one.
+- **Installed iPhone playlists.** Keep the active audio session through a track
+  change. When another occurrence is due, use native looping and route the
+  actual return from the end to the start to the same queue completion handler,
+  synchronously. A near-end position alone never advances the queue. Disarm on
+  every explicit seek, cancellation, replacement or removal of the successor.
+  A final track with repeat off must end normally. Preserve ordinary browser
+  playback and never run a second or silent player.
 - **Stalls.** Allow 32 seconds without data or progress, then reconnect once at the same
   position. A second stall waits for the listener. Offline, wait; do not skip. A ready but
   frozen clock gets one reconnect. Never poll healthy background playback.

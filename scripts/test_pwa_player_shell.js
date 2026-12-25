@@ -444,3 +444,67 @@ test('hidden terminal pause hands off once even if history is unavailable and en
     assert.equal(audio.dataset.songSlug,w.BHAKTI_SONGS[1].slug);
   } finally {dom.window.close();}
 });
+
+// An installed player can lose permission to start background audio as soon
+// as the first track ends. Model that loss at native end, not at a loop seek.
+test('installed playlist keeps the session alive across two hidden changes and stops on the last song', async () => {
+  const {dom,w,d,audio}=await boot();
+  try {
+    const songs=w.BHAKTI_SONGS.slice(0,2);
+    const starts=[];
+    let session=true;
+    const emit=name=>audio.dispatchEvent(new w.Event(name));
+    audio.load=()=>{audio.ended=false;audio.currentTime=0;};
+    audio.play=()=>{
+      if(!session) return Promise.reject(new w.DOMException('inactive','NotAllowedError'));
+      audio.paused=false; starts.push(audio.dataset.songSlug); emit('play');emit('playing');
+      return Promise.resolve();
+    };
+    audio.readyState=4;
+    d.getElementById('apPlayPause').click();
+    for(const song of songs) d.dispatchEvent(new w.CustomEvent('bhakti:add-to-queue',{detail:{song,position:'end'}}));
+    Object.defineProperty(d,'visibilityState',{configurable:true,value:'hidden'});
+    d.dispatchEvent(new w.Event('visibilitychange'));
+    for(let i=0;i<=songs.length;i++){
+      audio.currentTime=audio.duration-0.4;emit('timeupdate');
+      assert.equal(w.BHAKTI_APP.getQueue().currentIndex,i,'the entire recording plays');
+      if(audio.loop){
+        audio.currentTime=0;
+        emit(i===0?'seeking':'timeupdate');
+        emit('seeked');emit('timeupdate');
+      }else{
+        session=false; audio.paused=true; audio.ended=true; emit('pause');emit('ended');
+      }
+      if(i<songs.length){
+        assert.equal(starts[i+1],songs[i].slug,'next play must begin while the audio session is active');
+        assert.equal(audio.paused,false); assert.equal(audio,d.querySelector('audio'));
+        audio.currentTime=1;emit('timeupdate');
+      }
+    }
+    assert.equal(session,false);assert.equal(audio.loop,false);assert.equal(starts.length,3);
+    assert.equal(w.BHAKTI_APP.getQueue().currentIndex,2);
+  } finally {dom.window.close();}
+});
+
+test('a rewind, pause or removed successor cannot become a playlist handoff',async()=>{
+  for(const ios of [true,false]){
+    const {dom,w,d,audio}=await boot({ios});
+    try{
+      const button=d.getElementById('apPlayPause');
+      d.dispatchEvent(new w.CustomEvent('bhakti:add-to-queue',{detail:{song:w.BHAKTI_SONGS[0],position:'end'}}));
+      audio.readyState=4; button.click();audio.dispatchEvent(new w.Event('playing'));
+      const tail=()=>{audio.currentTime=audio.duration-0.2;audio.dispatchEvent(new w.Event('timeupdate'));};
+      tail();assert.equal(audio.loop,ios);
+      d.getElementById('apProgress').dispatchEvent(new w.KeyboardEvent('keydown',{key:'Home',bubbles:true}));
+      audio.dispatchEvent(new w.Event('seeking'));audio.dispatchEvent(new w.Event('seeked'));
+      assert.equal(audio.currentTime,0);assert.equal(w.BHAKTI_APP.getQueue().currentIndex,0);
+      tail();button.click();assert.equal(audio.loop,false);
+      audio.currentTime=0;audio.dispatchEvent(new w.Event('timeupdate'));
+      assert.equal(audio.paused,true);assert.equal(w.BHAKTI_APP.getQueue().currentIndex,0);
+      button.click();audio.dispatchEvent(new w.Event('playing'));tail();
+      d.querySelector('[aria-controls="queueSheet"]').click();
+      d.querySelector('[data-queue-action="remove"]').click();
+      assert.equal(w.BHAKTI_APP.getQueue().items.length,1);assert.equal(audio.loop,false);
+    }finally{dom.window.close();}
+  }
+});
