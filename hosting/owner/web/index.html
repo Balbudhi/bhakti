@@ -40,16 +40,19 @@
     <section id="inbox" aria-label="Library activity" hidden>
       <section id="visitors" aria-labelledby="visitors-heading">
         <div class="section-heading">
-          <h2 id="visitors-heading" tabindex="-1">Listening</h2>
+          <h2 id="visitors-heading" tabindex="-1">Songs played</h2>
+        </div>
+        <p id="visitors-status" class="hint" role="status" aria-live="polite"></p>
+        <p id="listens-total" class="figure"></p>
+        <p id="listens-since" class="hint"></p>
+        <details id="visitor-detail" hidden>
+          <summary>Visitors and daily numbers</summary>
           <div class="ranges" role="group" aria-label="Date range">
             <button id="range-7" type="button" aria-pressed="false">7 days</button>
             <button id="range-30" type="button" aria-pressed="true">30 days</button>
             <button id="range-90" type="button" aria-pressed="false">90 days</button>
             <button id="range-400" type="button" aria-pressed="false">All</button>
           </div>
-        </div>
-        <p id="visitors-status" class="hint" role="status" aria-live="polite"></p>
-        <div id="visitor-detail" hidden>
           <div class="figures" role="group" aria-label="Shown in the chart">
             <button id="show-listens" type="button" aria-pressed="true"><span class="figure-name">Songs played</span><span id="figure-listens" class="figure"></span><span id="note-listens" class="figure-note"></span></button>
             <button id="show-visitors" type="button" aria-pressed="false"><span class="figure-name">Visitors</span><span id="figure-visitors" class="figure"></span><span id="note-visitors" class="figure-note"></span></button>
@@ -78,7 +81,7 @@
             <summary>How this is counted</summary>
             <p class="hint">A song counts after 30 seconds of listening, or half of a shorter song, every time anyone plays it. A device counts as one visitor a day and once in the total. Clearing the browser makes it look new. Days follow New York time. Places are estimates and can be off by a city or more. Nothing recorded identifies a listener or says which song was played. <a href="https://db-ip.com" rel="noreferrer">IP Geolocation by DB-IP</a>.</p>
           </details>
-        </div>
+        </details>
       </section>
       <section id="queue-section" aria-labelledby="pending-heading">
         <div class="section-heading"><h2 id="pending-heading" tabindex="-1">Requests</h2></div>
