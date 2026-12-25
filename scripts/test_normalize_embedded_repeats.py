@@ -42,6 +42,12 @@ class NormalizeEmbeddedRepeatsTests(unittest.TestCase):
             repeats.repeat_factor([{"roman": "Rām"}, {"roman": "Rām"}]),
             1,
         )
+        self.assertEqual(repeats.repeat_factor([{"roman": "madhuraṃ"}] * 3 + [{"roman": "madhuram"}]), 1)
+
+    def test_words_that_differ_only_in_vowel_length_are_not_a_repeat(self) -> None:
+        line = lambda *words: [{"roman": word} for word in words]
+        self.assertEqual(repeats.repeat_factor(line("kāl", "odbhāvā", "kāl", "odbhavā")), 1)
+        self.assertEqual(repeats.repeat_factor(line("tataḥ", "kiṃ", "tataḥ", "kim")), 2)
 
 
 if __name__ == "__main__":

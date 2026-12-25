@@ -526,8 +526,9 @@ interruption by deleting only its words or relabelling a section. Then remove ob
 notices, shift later cues and recheck roles, languages and tags. A different recording needs new
 assessments and new media URLs.
 
-For each spoken passage you keep, record in `data/spoken-passages.json` why it belongs and the
-fingerprint from the all-line check, after reading it. That check covers declared speech and the
+`build` ends by naming the subject and spoken-passage decisions still to record. For each spoken
+passage you keep, record in `data/spoken-passages.json` why it belongs and that fingerprint,
+after reading it. That check covers declared speech and the
 trim audit covers saved trim receipts; neither proves that untranscribed material is absent.
 
 ### Private shuffle review for a new language
