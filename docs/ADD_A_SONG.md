@@ -317,7 +317,7 @@ part of adding a song, and nearly all of it is automatic. Two titles do two jobs
 | | Example | Where it shows |
 |---|---|---|
 | Heading (`title:`) | Vaiṣṇav Jan To | On the page, in the library and in shared links. Reviewed IAST, nothing added |
-| Webpage title | Vaishnav Jan To (વૈષ્ણવ જન તો) – Lyrics & Translation | The search result, and the browser tab when the page is opened directly |
+| Webpage title | Vaishnav Jan To – વૈષ્ણવ જન તો – Lyrics & Translation | The search result, and the browser tab when the page is opened directly |
 
 The webpage title is the text search engines show, so it has the spelling people type,
 the title in the song's own script, and “Lyrics & Translation”. Add nothing else to it.

@@ -42,12 +42,12 @@ assert.equal(nativeTitle(reader('Rām Nām', lines, ['a'], {titleScript: 'रा
 const full = reader('Rām Nām', lines, ['c'], {writer: 'Ādi Śaṅkarācārya · Narsiṃh', singer: 'Lucky <B>'});
 assert.deepEqual(searchHead(full, 'ram-naam', false), {
   native: 'राम नाम',
-  title: 'Ram Naam (राम नाम) – Lyrics & Translation',
+  title: 'Ram Naam – राम नाम – Lyrics & Translation',
   description: 'Ram Naam (Rām Nām): Hindi lyrics with English translation, transliteration and the meaning of every word. Poet: Adi Shankaracharya · Narsinh. Sung by Lucky <B>.',
 });
-assert.equal(searchHead(full, 'ram-naam', true).title, 'Ram Naam (राम नाम), Lucky <B> – Lyrics & Translation', 'repeated titles name the singer');
+assert.equal(searchHead(full, 'ram-naam', true).title, 'Ram Naam – राम नाम – Lucky <B> – Lyrics & Translation', 'repeated titles name the singer');
 assert.equal(searchHead(reader('Rām Nām', lines, ['a']), 'x', false).title, 'Ram Nam – Lyrics & Translation', 'an unknown script is left out');
-assert.equal(searchHead(reader('Rām Nām', lines, ['c'], {languages: ['English']}), 'x', false).title, 'Ram Nam (राम नाम) – Lyrics');
+assert.equal(searchHead(reader('Rām Nām', lines, ['c'], {languages: ['English']}), 'x', false).title, 'Ram Nam – राम नाम – Lyrics');
 // The author's own spelling is final.
 assert.equal(ordinaryTitle(meta('Kṛṣṇa', ['Krishna'], {searchTitle: 'Krushna'}), 'krishna'), 'Krushna');
 
