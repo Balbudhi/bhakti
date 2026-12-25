@@ -45,6 +45,9 @@ git add … && git commit && git push origin HEAD:main   # release prints the pa
 `python3 scripts/resolve_youtube_music_audio.py URL`, download the audio-only stream
 (`yt-dlp -f ba`) and read its title and caption for the credits.
 
+To correct a published song, edit `songs/SLUG/data.js`; `release` keeps it as it is. If you
+revise `song.txt` instead, first check that it matches the published text, then run `build`.
+
 Do the songs of one album together: they share poets, credits, vocabulary and refrains.
 Run `new`, `align` and `build` for several songs at once; run `release` once for all of
 them. Pushing main publishes. Confirm the deploy succeeded and stop.

@@ -864,9 +864,12 @@ def release(slugs):
         command = [sys.executable, "scripts/publish_media_release.py", "--tag", "media-v2"]
         subprocess.run(command + [x for s in fresh for x in ("--song", s)], cwd=ROOT, check=True)
     for slug in slugs:
-        if (WORK / slug / "song.txt").is_file():
+        published = subprocess.run(["git", "cat-file", "-e", f"HEAD:songs/{slug}/data.js"],
+                                   cwd=ROOT, capture_output=True).returncode == 0
+        # A published reader may have been corrected since its song.txt was written.
+        if not published and (WORK / slug / "song.txt").is_file():
             build(slug)
-        else:  # edited by hand: refresh generated metadata and listener sources
+        else:  # published or edited by hand: refresh generated metadata and listener sources
             folder = ROOT / "songs" / slug
             page, fresh_page = (folder / "index.html").read_text(), pipeline.page_html(pipeline.load_song_meta(folder), slug)
             page = refresh_header(page, fresh_page)

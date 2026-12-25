@@ -5,6 +5,7 @@ import unittest
 import contextlib
 import io
 import json
+import subprocess
 from unittest.mock import patch
 from pathlib import Path
 
@@ -217,6 +218,31 @@ class ReleaseReviewStatus(unittest.TestCase):
             song.assess_ahead(["a", "b", "c"])
         self.assertEqual(sorted(call.args[0][2:] for call in run.call_args_list),
                          [["assess-ahead", slug] for slug in "abc"])
+
+    def test_release_builds_only_unpublished_songs_from_their_private_draft(self):
+        import bhakti_pipeline
+        git = ["git", "-c", "user.name=t", "-c", "user.email=t@example.invalid"]
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / "data").mkdir()
+            (root / "data/media.json").write_text(json.dumps({"songs": {"live": [], "new": []}}))
+            for slug in ("live", "new"):
+                for place in (root / "songs" / slug, root / "work" / slug):
+                    place.mkdir(parents=True)
+                (root / "work" / slug / "song.txt").write_text("title: Older draft")
+                (root / "songs" / slug / "index.html").write_text("<html></html>")
+                (root / "songs" / slug / "data.js").write_text("corrected")
+            for command in (["init", "-q"], ["add", "songs/live"], ["commit", "-qm", "live"]):
+                subprocess.run(git + command, cwd=root, check=True)
+            with patch.object(song, "ROOT", root), patch.object(song, "WORK", root / "work"), \
+                 patch.object(song, "build") as build, patch.object(song, "assess"), \
+                 patch.object(song, "assess_ahead"), patch.object(song, "check"), \
+                 patch.object(song, "release_paths", return_value=[]), \
+                 patch.object(bhakti_pipeline, "load_song_meta", return_value={}), \
+                 patch.object(bhakti_pipeline, "page_html", return_value="<html></html>"), \
+                 patch.object(bhakti_pipeline, "write_catalogue"):
+                song.release(["live", "new"])
+            build.assert_called_once_with("new")
 
     def test_release_does_not_certify_or_rebind_translation_review(self):
         # Release mechanics cannot establish that changed English was reviewed.
