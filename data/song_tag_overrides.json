@@ -33433,6 +33433,141 @@
         "Rāma"
       ],
       "performedSourcesSha256": "0d03ef439c62f09560b2b92eef245b883596bf0f4a16ba0fb86e575add130a8e"
+    },
+    "shanti-mantra-inside-the-kremlin": {
+      "addTags": [
+        "Śānti"
+      ],
+      "evidence": [
+        {
+          "operation": "add",
+          "tag": "Śānti",
+          "lineId": "s1",
+          "source": "ॐ द्यौः शान्तिरन्तरिक्षं शान्तिः",
+          "reason": "The performance is the Vedic peace invocation itself: sky, earth, waters, plants, gods and all things are named as peace."
+        }
+      ],
+      "performedSourcesSha256": "9936650a2913b8345d53464ee3bc9a3d6cb0a4164bef6cd41b886bad8a4d1854"
+    },
+    "saha-navavatu-chants-of-india": {
+      "addTags": [
+        "Śānti"
+      ],
+      "evidence": [
+        {
+          "operation": "add",
+          "tag": "Śānti",
+          "lineId": "sn4",
+          "source": "मा विद्विषावहै",
+          "reason": "A complete Upaniṣadic śānti mantra, asking that teacher and student never hate each other, closed by the threefold peace."
+        }
+      ],
+      "performedSourcesSha256": "2bdd60d9103e4b6d05b7d2b00c5d3522fe7777ecdf2df7ac0bbf855b7472ff65"
+    },
+    "sarvesham-chants-of-india": {
+      "addTags": [
+        "Śānti"
+      ],
+      "evidence": [
+        {
+          "operation": "add",
+          "tag": "Śānti",
+          "lineId": "peace",
+          "source": "सर्वेषां शान्तिर्भवतु",
+          "reason": "The whole chant asks well-being, peace and freedom from sorrow for everyone, closed by the threefold peace."
+        }
+      ],
+      "performedSourcesSha256": "953f73f00c6773406d965ccaa1a48cc20173a1585167054cbcf0cf40266a2d95"
+    },
+    "mangalacharan-sacred-chants": {
+      "addTags": [
+        "Śānti"
+      ],
+      "evidence": [
+        {
+          "operation": "add",
+          "tag": "Śānti",
+          "lineId": "shanti",
+          "source": "सर्वेषां शान्तिर्भवतु",
+          "reason": "The whole chant asks well-being, peace and freedom from sorrow for everyone, closed by the threefold peace."
+        }
+      ],
+      "performedSourcesSha256": "b2750f1cd3c5f70723bf33193b4814d6ca186ac6ffe597df94af832029a3f0b6"
+    },
+    "shanti-mantram-closing": {
+      "addTags": [
+        "Śānti"
+      ],
+      "evidence": [
+        {
+          "operation": "add",
+          "tag": "Śānti",
+          "lineId": "sh1",
+          "source": "शं नो मित्रः शं वरुणः",
+          "reason": "The closing śānti mantra of the Taittirīya Upaniṣad, performed as a peace invocation and titled so."
+        }
+      ],
+      "performedSourcesSha256": "6393ea609976ea1c81b62782b6e929fd71981a1e0d4f00da17a4051f999ef52b"
+    },
+    "shanti-mantram-opening": {
+      "addTags": [
+        "Śānti"
+      ],
+      "evidence": [
+        {
+          "operation": "add",
+          "tag": "Śānti",
+          "lineId": "sh1",
+          "source": "शं नो मित्रः शं वरुणः",
+          "reason": "Upaniṣadic śānti mantras chanted together as an opening peace invocation and titled so."
+        }
+      ],
+      "performedSourcesSha256": "10497186b11d560d5e96aca52262bdd4f280ca63e1b68e3df571021398c137d7"
+    },
+    "purnam-adah-chants-of-india": {
+      "addTags": [
+        "Śānti"
+      ],
+      "evidence": [
+        {
+          "operation": "add",
+          "tag": "Śānti",
+          "lineId": "pu1",
+          "source": "पूर्णमदः पूर्णमिदं पूर्णात् पूर्णमुदच्यते",
+          "reason": "The śānti mantra of the Īśa and Bṛhadāraṇyaka Upaniṣads, closed by the threefold peace."
+        }
+      ],
+      "performedSourcesSha256": "60e51627e8096df9b6b70cabb41e334af0ff1f1a5d68fec4fa43f108147883a3"
+    },
+    "asato-ma-chants-of-india": {
+      "addTags": [
+        "Śānti"
+      ],
+      "evidence": [
+        {
+          "operation": "add",
+          "tag": "Śānti",
+          "lineId": "v1-a",
+          "source": "असतो मा सद्गमय",
+          "reason": "The Pavamāna prayer of Bṛhadāraṇyaka Upaniṣad 1.3.28, chanted by itself and customarily used as a śānti mantra. No deity is addressed."
+        }
+      ],
+      "performedSourcesSha256": "9aba0b4bf5b1138e84e2d352c6cc3a3252a203566ec7b3b0e7c3f993a8043ce6"
+    },
+    "maitrim-bhajata": {
+      "addTags": [
+        "Śānti"
+      ],
+      "evidence": [
+        {
+          "operation": "add",
+          "tag": "Śānti",
+          "lineId": "v1-c",
+          "source": "युद्धं त्यजत स्पर्धां त्यजत",
+          "reason": "A benediction for world peace throughout: cherish friendship, renounce war, rivalry and assault, and may the highest good come to all people."
+        }
+      ],
+      "performedSourcesSha256": "c088892fa8073f9bad01438121df492bbb7e70d1d8c8fe7886e941c4b253c04f"
     }
   }
 }

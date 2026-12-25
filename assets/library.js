@@ -40,6 +40,8 @@
   // A loaded release owns immutable catalogue objects. Weak keys let a replaced
   // catalogue be collected without retaining another full set of search data.
   const songSearchFields = new WeakMap();
+  // Other names listeners type for a subject.
+  const TAG_SEARCH_NAMES = { "Alakh Nirañjana": ["Alekha Niranjana", "Alak Niranjan"], "Śānti": ["Peace"] };
   const fieldsForSong = song => {
     if (!songSearchFields.has(song)) {
       const { title, writer, singer, composer, ensemble, credit, subtitle, slug } = song;
@@ -48,7 +50,7 @@
           ...(song.sectionPoets || [])],
         [subtitle, slug, ...(song.searchAliases || [])],
         [...(song.subjectTags || []), ...(song.languageTags || []),
-          ...(song.subjectTags?.includes("Alakh Nirañjana") ? ["Alekha Niranjana", "Alak Niranjan"] : [])],
+          ...(song.subjectTags || []).flatMap(tag => TAG_SEARCH_NAMES[tag] || [])],
       ].map(values => values.filter(Boolean).flatMap(searchForms));
       songSearchFields.set(song, { fields, all: fields.flat(), tie: [
         sortKey(title), sortKey(singer || writer || credit || title || slug), sortKey(slug),
