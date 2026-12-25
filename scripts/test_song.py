@@ -2,6 +2,8 @@
 """song.txt is read exactly, mistakes are named, and duplicates are recognised."""
 import tempfile
 import unittest
+import contextlib
+import io
 import json
 from unittest.mock import patch
 from pathlib import Path
@@ -190,14 +192,31 @@ class ReleaseReviewStatus(unittest.TestCase):
             (root / "data/media.json").write_text(json.dumps({"songs": {"existing": []}}))
             # Stop at the upload boundary, before any network or assessment call.
             with patch.object(song, "ROOT", root), patch.object(
-                song.subprocess, "run", side_effect=InterruptedError
-            ) as run:
+                song.shutil, "which", return_value="/bin/mp3rgain"
+            ), patch.object(song.subprocess, "run", side_effect=InterruptedError) as run:
                 with self.assertRaises(InterruptedError):
                     song.release(["new", "existing", "another"])
             run.assert_called_once_with(
                 [song.sys.executable, "scripts/publish_media_release.py", "--tag", "media-v2",
                  "--song", "new", "--song", "another"], cwd=root, check=True
             )
+
+    def test_release_names_a_missing_loudness_tool_before_uploading(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / "data").mkdir()
+            (root / "data/media.json").write_text(json.dumps({"songs": {}}))
+            with patch.object(song, "ROOT", root), patch.object(song.shutil, "which", return_value=None), \
+                 patch.object(song.subprocess, "run") as run, self.assertRaisesRegex(SystemExit, "mp3rgain"):
+                song.release(["new"])
+            run.assert_not_called()
+
+    def test_assess_ahead_gives_each_song_its_own_process_and_survives_failure(self):
+        with patch.object(song.subprocess, "run", return_value=song.subprocess.CompletedProcess([], 1)) as run, \
+             contextlib.redirect_stdout(io.StringIO()):
+            song.assess_ahead(["a", "b", "c"])
+        self.assertEqual(sorted(call.args[0][2:] for call in run.call_args_list),
+                         [["assess-ahead", slug] for slug in "abc"])
 
     def test_release_does_not_certify_or_rebind_translation_review(self):
         # Release mechanics cannot establish that changed English was reviewed.
@@ -216,7 +235,7 @@ class ReleaseReviewStatus(unittest.TestCase):
                 (target / "index.html").write_text("<html></html>")
                 (target / "data.js").write_text('window.SONG_LINES = {"changed": {"english": "Unreviewed edit"}};')
             with patch.object(song, "ROOT", root), patch.object(song, "WORK", root / "work"), \
-                 patch.object(song, "assess"), patch.object(song, "check"), \
+                 patch.object(song, "assess"), patch.object(song, "assess_ahead"), patch.object(song, "check"), \
                  patch.object(bhakti_pipeline, "load_song_meta", return_value={}), \
                  patch.object(bhakti_pipeline, "page_html", return_value="<html></html>"), \
                  patch.object(bhakti_pipeline, "write_catalogue"):

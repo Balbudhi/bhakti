@@ -4,11 +4,13 @@ from __future__ import annotations
 import hashlib
 import json
 import math
+import os
 from pathlib import Path
 import re
 import shutil
 import struct
 import subprocess
+from concurrent.futures import ThreadPoolExecutor
 
 
 def quantum(ext: str) -> float:
@@ -104,24 +106,26 @@ def pending_uploads(files: list[Path], assets: dict[str, str]) -> list[Path]:
 
 def prepare_copies(originals: dict[str, Path], previous: dict, staging: Path) -> tuple[dict, list[Path]]:
     """Prepare and verify gain changes without publishing any audio."""
-    records = previous.copy()
-    copies = []
-    for digest, src in originals.items():
-        if digest in records:
-            continue
+    def prepare(item):
+        digest, src = item
         loudness, peak = measure(src)
         units = steps(src.suffix, loudness, peak)
         row = {'lufs': loudness, 'peak': peak, 'steps': units}
-        if units:
-            dest = staging / ('matched' + src.suffix)
-            adjust(src, dest, units)
-            verify_gain(src, dest, units * quantum(src.suffix))
-            with dest.open('rb') as stream:
-                row['sha256'] = hashlib.file_digest(stream, 'sha256').hexdigest()
-            copies.append(dest.rename(staging / (row['sha256'] + src.suffix)))
-        records[digest] = row
+        if not units:
+            return digest, row, None
+        dest = staging / (f'matched-{digest}' + src.suffix)
+        adjust(src, dest, units)
+        verify_gain(src, dest, units * quantum(src.suffix))
+        with dest.open('rb') as stream:
+            row['sha256'] = hashlib.file_digest(stream, 'sha256').hexdigest()
+        return digest, row, dest.rename(staging / (row['sha256'] + src.suffix))
 
-    return records, copies
+    records = previous.copy()
+    # ffmpeg does the work, so threads are enough. Results keep the input order.
+    with ThreadPoolExecutor(min(8, os.cpu_count() or 1)) as pool:
+        done = list(pool.map(prepare, [item for item in originals.items() if item[0] not in previous]))
+    records.update((digest, row) for digest, row, _ in done)
+    return records, [path for _, _, path in done if path]
 
 
 def publish_copies(repository: str, originals: dict[str, Path], previous: dict,
