@@ -38,6 +38,7 @@ jobs:
           node scripts/test_library_filters.js
           node scripts/test_library_search.js
           node scripts/test_lyric_search.js
+          node scripts/test_search_titles.js
           node scripts/test_static_search_html.js
           node scripts/test_search_ranking.js
           node scripts/test_queue.js
@@ -55,6 +56,7 @@ jobs:
           node scripts/test_app_loading.js
           node scripts/test_all_line_seeks.js
           python3 scripts/test_naming.py
+          python3 scripts/test_notify_search.py
           python3 scripts/test_tag_taxonomy.py
           python3 scripts/test_reviewed_subject_tags.py
           python3 scripts/test_search_song_subjects.py
@@ -110,5 +112,10 @@ jobs:
           done
           echo "Pages artifact did not become visible within 60 seconds."
           exit 1
+      - name: Remember which songs are live
+        run: curl -fsS --retry 2 https://bhakti.eeshan.xyz/sw.js -o "$RUNNER_TEMP/live-sw.js" || true
       - id: deployment
         uses: actions/deploy-pages@f33f41b675f0ab2dc5a6863c9a170fe83af3571e # v4.0.0: REST artifact lookup; see LIBRARY_REPAIR_TASKS.md
+      - name: Tell search engines which songs changed
+        continue-on-error: true
+        run: python3 scripts/notify_search.py --before "$RUNNER_TEMP/live-sw.js"

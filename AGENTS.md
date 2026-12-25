@@ -119,6 +119,11 @@ In a single āratī or a jointly written bhajan, mark meaningful turns in the
 prayer without inventing author changes. Verify the sung language of each part
 and follow each person’s role from the reader to the matching library results.
 
+Every song must also be findable by its ordinary spelling in search engines. Read the
+webpage title that `song.py build` prints and follow
+[how a song appears in search](docs/ADD_A_SONG.md#how-the-song-appears-in-google-and-other-search-engines).
+The page heading stays in reviewed IAST; never add search words to it.
+
 ## Subject-tag review
 
 Use the maintained [subject-tag procedure](docs/ADD_A_SONG.md#subject-tags-are-a-separate-review),

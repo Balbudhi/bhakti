@@ -42,7 +42,7 @@ python3 scripts/song.py new SLUG /path/audio.m4a   # audio, duplicates, credit e
 python3 scripts/song.py draft SLUG [SLUG …]        # OpenRouter transcription, in parallel
 #   write .transcription/songs/SLUG/song.txt (in the main checkout; steps 1–3)
 python3 scripts/song.py align SLUG                 # line starts and a score per line
-python3 scripts/song.py build SLUG                 # names every mistake in song.txt
+python3 scripts/song.py build SLUG                 # names every mistake in song.txt; shows the search result
 python3 scripts/song.py release SLUG               # audio, catalogue, every check
 git add … && git commit && git push origin HEAD:main   # release prints the paths
 ```
@@ -308,6 +308,40 @@ another version of a song did not write this one. If a role is unknown leave it 
 move on: five minutes of searching per song, no more. Tags are subjects, not albums:
 `Śiva`, `Viṣṇu`, `Rāma`, `Kṛṣṇa`, `Śakti`, `Durgā`, `Kālī`, `Lakṣmī`, `Sarasvatī`, `Gaṇeśa`,
 `Hanumān`, `Guru`, `Śirḍī Sāī`, `Vaiṣṇo Devī`, `Nirguṇa`, `Gurbāṇī`, and others already used.
+
+### How the song appears in Google and other search engines
+
+Every song must be findable by someone who types its name the ordinary way. This is
+part of adding a song, and nearly all of it is automatic. Two titles do two jobs:
+
+| | Example | Where it shows |
+|---|---|---|
+| Heading (`title:`) | Vaiṣṇav Jan To | On the page, in the library and in shared links. Reviewed IAST, nothing added |
+| Webpage title | Vaishnav Jan To – Lyrics, Meaning & Translation | The search result, and the browser tab when the page is opened directly |
+
+The webpage title is the text search engines show, so it uses the spelling people type.
+Never put that spelling, or words like “lyrics”, in the heading.
+
+`build` prints the webpage title and description. Read them once, as someone looking
+for the song. The spelling comes from the slug, then the aliases, then the IAST. So:
+
+- Choose a slug in the common spelling of the title: `vaishnav-jan-to`, not
+  `vaisnav-jan-to` or a shortened name.
+- Put the usual spelling first in `aliases:`, then real alternatives. Do not pad the
+  list with keywords.
+- If the printed title is still not how people write it, set `searchTitle: Vaishnav Jan To`
+  in `song.txt`. For a song without `song.txt`, set `searchTitle` in `SONG_META`.
+
+The build also writes the full lyrics and translation into the page itself, adds the song
+to the sitemap, and names the singer when two songs share a title. The deployment tells Bing
+and the other IndexNow search engines which songs were added, changed or removed.
+Google does not take part in IndexNow; it finds pages by following links and the sitemap.
+There is nothing to submit by hand and no account to keep.
+
+To see any song's result, run `node scripts/search_titles.js SLUG`. After changing how
+titles are written for the whole library, wait until it is live, then send every page
+once from an up-to-date checkout: `python3 scripts/assemble_public_site.py`, then
+`python3 scripts/notify_search.py --all`. Do not send unchanged pages otherwise.
 
 ### Titles, people and works within a recording
 
