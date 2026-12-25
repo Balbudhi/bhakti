@@ -21,11 +21,11 @@ window.SONG_META = {
   ],
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jhare-tumo-krupa-ghana.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f1d92d5781cbf2b2865a44bf5b7dac0336062b13280a245bf141d39cda0cb62e.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jhare-tumo-krupa-ghana.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4ea03ba554ccc62720e2ecfada6073be30801d0e24c78455069770aa8252a07e.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -991,75 +991,75 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 43.69,
-    "end": 52.24
+    "start": 44.82,
+    "end": 53.37
   },
   {
-    "start": 52.24,
-    "end": 60.855
+    "start": 53.37,
+    "end": 61.985
   },
   {
-    "start": 60.855,
-    "end": 69.51
+    "start": 61.985,
+    "end": 70.64
   },
   {
-    "start": 69.51,
-    "end": 130.29
+    "start": 70.64,
+    "end": 131.42
   },
   {
-    "start": 130.29,
-    "end": 147.785
+    "start": 131.42,
+    "end": 148.915
   },
   {
-    "start": 147.785,
-    "end": 156.53
+    "start": 148.915,
+    "end": 157.66
   },
   {
-    "start": 156.53,
-    "end": 165.25
+    "start": 157.66,
+    "end": 166.38
   },
   {
-    "start": 165.25,
-    "end": 173.875
+    "start": 166.38,
+    "end": 175.005
   },
   {
-    "start": 173.875,
-    "end": 182.575
+    "start": 175.005,
+    "end": 183.705
   },
   {
-    "start": 182.575,
-    "end": 235.225
+    "start": 183.705,
+    "end": 236.355
   },
   {
-    "start": 235.225,
-    "end": 252.8
+    "start": 236.355,
+    "end": 253.93
   },
   {
-    "start": 252.8,
-    "end": 261.5
+    "start": 253.93,
+    "end": 262.63
   },
   {
-    "start": 261.5,
-    "end": 270.2
+    "start": 262.63,
+    "end": 271.33
   },
   {
-    "start": 270.2,
-    "end": 278.9
+    "start": 271.33,
+    "end": 280.03
   },
   {
-    "start": 278.9,
-    "end": 287.65
+    "start": 280.03,
+    "end": 288.78
   },
   {
-    "start": 287.65,
-    "end": 296.4
+    "start": 288.78,
+    "end": 297.53
   },
   {
-    "start": 296.4,
-    "end": 305.05
+    "start": 297.53,
+    "end": 306.18
   },
   {
-    "start": 305.05,
-    "end": 344.177
+    "start": 306.18,
+    "end": 345.331
   }
 ];

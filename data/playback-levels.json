@@ -9346,5 +9346,63 @@
     "peak": -1.1,
     "steps": -6,
     "sha256": "0597d8b6ec9ee234926f3f7a6febf33a52d4692310024fc118d0b19724209545"
+  },
+  "5e390632023047a3587393f0377c1b2c3d294cabbf7485901139577df91b1720": {
+    "lufs": -10.6,
+    "peak": 0.9,
+    "steps": -2150,
+    "sha256": "eb9b67db65f472970954b3646e405670a914bc068afa0961918e501ed0405353"
+  },
+  "34649299162f8a6e2b1751d35c8f12d3dc5b55617a5b14dc417f27af9e9d9ec6": {
+    "lufs": -10.7,
+    "peak": 1.0,
+    "steps": -6,
+    "sha256": "2a86704ed49ea1c2bfedd9bd8a8acdd14722775c00b96a4e456ddf49b3a01f80"
+  },
+  "3cf16d32b97e29e5694a36ed846c43211a5ca1e95c02d75387f0c81a7ce582b3": {
+    "lufs": -15.8,
+    "peak": -3.2,
+    "steps": -819,
+    "sha256": "0c453f15a987f57097c5cdd251484bb0eed9137230f9967f27218391b021ea97"
+  },
+  "86503bcb599e5fa763bcc31061b4f6909d2d5d97888d2d35364223ef3010cb8e": {
+    "lufs": -15.8,
+    "peak": -3.4,
+    "steps": -2,
+    "sha256": "03fecabeebea7875b12ba9cf20341aae305a4297be9110db10c088aa089011e5"
+  },
+  "c442a7f515c19ff24a3f4e8896f5e88cdf73dff1a9051f45ed2764b95c01c11a": {
+    "lufs": -4.6,
+    "peak": 1.6,
+    "steps": -3686,
+    "sha256": "f1d92d5781cbf2b2865a44bf5b7dac0336062b13280a245bf141d39cda0cb62e"
+  },
+  "15eef1d7c06a78bb8381afde029233201c00c5c7dd069a89e4de2d1673737be2": {
+    "lufs": -4.6,
+    "peak": 1.0,
+    "steps": -10,
+    "sha256": "4ea03ba554ccc62720e2ecfada6073be30801d0e24c78455069770aa8252a07e"
+  },
+  "1976415f3778eb932e6bc6e9ca4241242eb8f3ece6b606897a36a4390e5d668d": {
+    "lufs": -18.9,
+    "peak": -3.1,
+    "steps": -26,
+    "sha256": "0c3cd16a4500821472bcc87a9fb8165553c2c818486e9b4cdfbb6ee3179f63be"
+  },
+  "93933c27a075acf6f7aa5bac32aeff7da53cfde3c423e400d9f2acb99148f841": {
+    "lufs": -19.5,
+    "peak": -5.4,
+    "steps": 0
+  },
+  "8c4fc2274aca1676472265f44b8b2ded7c9a89365680b2829f564f88a7bebe11": {
+    "lufs": -18.7,
+    "peak": -7.9,
+    "steps": -77,
+    "sha256": "212d1b7df271345f4495ac62fc4ef64bce8c9d8f8101c5dae2689c7a3ec6f652"
+  },
+  "e5c7eb068577d0d5adf37f7da7c1839e4ca2e91c758444fe5ea77ff968553905": {
+    "lufs": -18.7,
+    "peak": -8.2,
+    "steps": 0
   }
 }
