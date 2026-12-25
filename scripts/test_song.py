@@ -58,6 +58,12 @@ class SongText(unittest.TestCase):
         self.assertEqual(self.compile("searchTitle: Shiv Naam\n" + GOOD)[0]["searchTitle"], "Shiv Naam")
         self.assertIn("searchTitle", self.rejected("searchTitle: Śiva Nāma\n" + GOOD))
 
+    def test_title_script_is_optional_and_never_roman(self):
+        self.assertNotIn("titleScript", self.compile(GOOD)[0])
+        self.assertEqual(self.compile("titleScript: शिव नाम\n" + GOOD)[0]["titleScript"], "शिव नाम")
+        for wrong in ("Śiva Nāma", "शिव Nāma", "१२"):
+            self.assertIn("titleScript", self.rejected(f"titleScript: {wrong}\n" + GOOD))
+
     def test_reviewed_empty_subjects(self):
         text = """title: Vāsāṃsi Jīrṇāni
 languages: Sanskrit

@@ -49,8 +49,8 @@ the device and uses no tracking cookie or persistent visitor ID.
 ## Finding a song from a search engine
 
 Each song has its own page with the complete lyrics and translation in the HTML. The
-heading keeps reviewed IAST, while the webpage title uses the spelling people type:
-“Vaishnav Jan To – Lyrics, Meaning & Translation”. The sitemap lists every song, and each
+heading keeps reviewed IAST, while the webpage title uses the spelling people type and
+the original script: “Vaishnav Jan To (વૈષ્ણવ જન તો) – Lyrics & Translation”. The sitemap lists every song, and each
 deployment tells search engines through [IndexNow](https://www.indexnow.org/) which songs changed.
 [How it works for new songs](docs/ADD_A_SONG.md#how-the-song-appears-in-google-and-other-search-engines).
 
