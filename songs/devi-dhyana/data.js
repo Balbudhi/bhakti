@@ -171,7 +171,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "khaḍgaṁ cakragadeṣucāpaparighāñchūlaṁ bhuśuṇḍīṁ śiraḥ śaṅkhaṁ sandadhatīṁ karaistrinayanāṁ sarvāṅgabhūṣāvṛtām |",
-    "english": "{10:She bears}{11: in her hands}{0: a sword,}{1: discus,}{2: mace,}{3: arrows,}{4: bow,}{5: iron bar}{6: and trident,}{7: a bhuśuṇḍī weapon,}{8: a head}{9: and a conch;}{13: she is}{12: three}-{13:eyed,}{17: adorned}{16: with ornaments}{15: over}{14: every}{15: limb.}",
+    "english": "{10:She bears}{11: in her hands}{0: a sword,}{1: discus,}{2: mace,}{3: arrows,}{4: bow,}{5: iron bar}{6: and trident,}{7: a bhuśuṇḍī sling,}{8: a head}{9: and a conch;}{13: she is}{12: three-}{13:eyed,}{17: adorned}{16: with ornaments}{15: over}{14: every}{15: limb.}",
     "words": [
       {
         "roman": "khaḍgaṁ",
@@ -217,7 +217,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhuśuṇḍīṁ",
-        "gloss": "a weapon, called bhuśuṇḍī; its precise type is not specified here",
+        "gloss": "bhuśuṇḍī, a leather sling for hurling stones; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },

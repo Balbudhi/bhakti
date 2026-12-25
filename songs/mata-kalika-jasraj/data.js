@@ -810,7 +810,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yā devī sarvabhūteṣu śaktirūpeṇa saṃsthitā",
-    "english": "{1:the Goddess }{0:who }{4:abides }{2:in all beings }{3:as power,}",
+    "english": "{1:the Goddess }{0:who }{4:abides }{2:in all beings }{3:in the form of power,}",
     "words": [
       {
         "roman": "yā",
@@ -882,7 +882,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yā devī sarvabhūteṣu śraddhārūpeṇa saṃsthitā",
-    "english": "{1:the Goddess }{0:who }{4:abides }{2:in all beings }{3:as faith,}",
+    "english": "{1:the Goddess }{0:who }{4:abides }{2:in all beings }{3:in the form of faith,}",
     "words": [
       {
         "roman": "yā",
@@ -954,7 +954,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yā devī sarvabhūteṣu śāntirūpeṇa saṃsthitā",
-    "english": "{1:the Goddess }{0:who }{4:abides }{2:in all beings }{3:as peace,}",
+    "english": "{1:the Goddess }{0:who }{4:abides }{2:in all beings }{3:in the form of peace,}",
     "words": [
       {
         "roman": "yā",

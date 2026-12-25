@@ -49,30 +49,54 @@ window.SONG_LINES = {
     "sourceLanguage": "sa",
     "sourceWords": [
       {
-        "text": "कर्पूरगौरं",
+        "text": "कर्पूर",
         "wordIndices": [
           0
         ]
       },
       {
-        "text": "करुणावतारम्",
+        "text": "गौरं",
         "wordIndices": [
           1
         ]
+      },
+      {
+        "text": "करुणा",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "वतारम्",
+        "wordIndices": [
+          3
+        ]
       }
     ],
-    "roman": "karpūragauram karuṇāvatāram",
-    "english": "{0:White as camphor,} {1:the incarnation of compassion,}",
+    "roman": "karpūragauraṁ karuṇāvatāram",
+    "english": "{1:White }{0:as camphor, }{3:the incarnation }{2:of compassion,}",
     "words": [
       {
-        "roman": "karpūragauram",
-        "gloss": "white as camphor",
+        "roman": "karpūra",
+        "gloss": "camphor",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "karuṇāvatāram",
-        "gloss": "the incarnation of compassion",
+        "roman": "gauraṁ",
+        "gloss": "white: accusative",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "karuṇ",
+        "gloss": "compassion (karuṇā)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "āvatāram",
+        "gloss": "incarnation (avatāra): accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -155,30 +179,54 @@ window.SONG_LINES = {
     "sourceLanguage": "sa",
     "sourceWords": [
       {
-        "text": "सदावसन्तं",
+        "text": "सदा",
         "wordIndices": [
           0
         ]
       },
       {
-        "text": "हृदयारविन्दे",
+        "text": "वसन्तं",
         "wordIndices": [
           1
+        ]
+      },
+      {
+        "text": "हृदया",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "रविन्दे",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "sadāvasantaṁ hṛdayāravinde",
-    "english": "{0:Ever dwelling} {1:in the lotus of the heart,}",
+    "english": "{0:Ever }{1:dwelling }{3:in the lotus }{2:of the heart,}",
     "words": [
       {
-        "roman": "sadāvasantaṁ",
-        "gloss": "ever residing / dwelling eternally",
+        "roman": "sadā",
+        "gloss": "ever",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "hṛdayāravinde",
-        "gloss": "in the lotus of the heart",
+        "roman": "vasantaṁ",
+        "gloss": "dwelling: accusative",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "hṛday",
+        "gloss": "heart (hṛdaya)",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "āravinde",
+        "gloss": "in the lotus (aravinda): locative",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -1085,7 +1085,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "na teṣāṃ duṣkṛtaṃ kiñcidduṣkṛtotthā na cāpadaḥ bhaviṣyati na dāridryaṃ na caiveṣṭaviyojanam",
-    "english": "{1:for them}{8: there will be}{0,3: no}{2: wrongdoing}{6,7: or misfortunes}{5: arising}{4: from wrongdoing,}{9: no}{10: poverty,}{12: and}{11: no}{14: separation}{13: from what is dear.}",
+    "english": "{1:for them}{8: there will be}{0: no}{2: sin}{3: whatever,}{6: nor}{7: misfortunes}{5: arising}{4: from sin,}{9: no}{10: poverty,}{12: and}{11: no}{14: separation}{13: from what is dear.}",
     "words": [
       {
         "roman": "na",
@@ -1101,7 +1101,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "duṣkṛtaṃ",
-        "gloss": "wrongdoing; a bad deed",
+        "gloss": "sin; an evil deed and its burden",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1113,7 +1113,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "duṣkṛt",
-        "gloss": "wrongdoing; duṣkṛta, vowel joined to uttha",
+        "gloss": "sin; duṣkṛta, vowel joined to uttha",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1653,7 +1653,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "trividham",
-        "gloss": "threefold",
+        "gloss": "threefold: in the sky, in the air and on the earth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2833,7 +2833,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ripavaḥ saṅkṣayaṃ yānti kalyāṇaṃ copapadyate nandate ca kulaṃ puṃsāṃ māhātmyaṃ mama śṛṇvatām",
-    "english": "{0:The enemies}{9,12: of those who hear }{10:this account of }{11:my }{10:greatness}{2: meet }{1:destruction,}{3: well-being }{4,5:comes about,}{7: and }{9:their }{8:families }{6:rejoice.}",
+    "english": "{0:The enemies}{9,12: of those who hear }{10:this account of }{11:my }{10:greatness}{2: meet }{1:destruction,}{3: well-being }{4,5:comes about,}{7: and }{9:their }{8:family }{6:flourishes.}",
     "words": [
       {
         "roman": "ripavaḥ",
@@ -2873,7 +2873,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nandate",
-        "gloss": "rejoices; flourishes",
+        "gloss": "flourishes; prospers",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4709,7 +4709,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "araṇye prāntare vāpi dāvāgniparivāritaḥ dasyubhirvā vṛtaḥ śūnye gṛhīto vāpi śatrubhiḥ",
-    "english": "{0:In a forest}{2: or}{1: wilderness,}{4: surrounded}{3: by wildfire;}{6: encircled}{5: by robbers}{7: in a deserted place,}{9: or}{8: captured}{10: by enemies—}",
+    "english": "{0:In a forest}{2: or}{1: on a long, lonely road,}{4: surrounded}{3: by wildfire;}{5: or}{6: encircled}{5: by robbers}{7: in a deserted place,}{9: or}{8: captured}{10: by enemies—}",
     "words": [
       {
         "roman": "araṇye",
@@ -4719,7 +4719,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prāntare",
-        "gloss": "in the wilderness",
+        "gloss": "on a long, deserted road",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4779,7 +4779,7 @@ window.SONG_LINES = {
       }
     ],
     "nameTable": false,
-    "grammarNote": "The masculine participles refer forward to naraḥ, the person in29. These are conditions of peril, not separate injunctions. Prāntara is a wilderness/open lonely tract; do not require a paved path."
+    "grammarNote": "The masculine participles refer forward to naraḥ, the person, in verse 29. These are conditions of peril. Prāntara is a long, deserted road."
   },
   "v027": {
     "source": "सिंहव्याघ्रानुयातो वा वने वा वनहस्तिभिः राज्ञा क्रुद्धेन चाज्ञप्तो वध्यो बन्धगतोऽपि वा",
@@ -5045,7 +5045,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āghūrṇito vā vātena sthitaḥ pote mahārṇave  patatsu cāpi śastreṣu saṅgrāme bhṛśadāruṇe",
-    "english": "{0,1,2:Tossed about by wind}{3,4,5: while aboard a boat on the great sea,}{6,7,8: or amid falling weapons}{9,10: in a terribly fierce battle—}",
+    "english": "{0:Tossed about}{2: by wind}{3: while aboard}{4: a boat}{5: on the great sea,}{1,7: or}{6: amid falling}{8: weapons}{10: in a terribly fierce}{9: battle—}",
     "words": [
       {
         "roman": "āghūrṇito",
@@ -5363,7 +5363,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mama prabhāvātsiṃhādyā dasyavo vairiṇastathā dūrādeva palāyante smarataścaritaṃ mama",
-    "english": "{1:By}{0: my}{1: power,}{2: lions}{3: and the like,}{4: robbers}{6: and}{5: enemies}{8: flee}{7: far}{9: from one who remembers}{11: my}{10: deeds.}",
+    "english": "{1:By}{0: my}{1: power,}{2: lions}{3: and the like,}{4: robbers}{6: and}{5: enemies}{8: flee}{7: while still far off}{9: from one who remembers}{11: my}{10: deeds.}",
     "words": [
       {
         "roman": "mama",
@@ -5409,7 +5409,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dūrādeva",
-        "gloss": "far away indeed",
+        "gloss": "from afar, while still at a distance: dūrāt + eva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5453,11 +5453,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ṛṣiruvāca",
-    "english": "{0:The sage said:}",
+    "english": "{0:The seer said:}",
     "words": [
       {
         "roman": "ṛṣiruvāca",
-        "gloss": "the sage said",
+        "gloss": "the seer said: ṛṣiḥ + uvāca",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6174,7 +6174,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "evaṃ bhagavatī devī sā nityāpi punaḥ punaḥ sambhūya kurute bhūpa jagataḥ paripālanam",
-    "english": "{0,9:Thus, O king,}{4: though eternal,}{1,2,3: the revered Goddess}{5,6,7: manifests again and again}{8,10,11: and protects the world.}",
+    "english": "{0:Thus,}{9: O king,}{3: she,}{1: the revered}{2: Goddess,}{4: though eternal,}{7: comes into being}{5: again}{6: and again}{8: and accomplishes}{11: the protection}{10: of the world.}",
     "words": [
       {
         "roman": "evaṃ",
@@ -6220,7 +6220,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sambhūya",
-        "gloss": "manifesting",
+        "gloss": "coming into being, manifesting",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -773,7 +773,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yasya smaraṇamātreṇa janmasaṃsārabandhanāt |\nvimucyate namastasmai viṣṇave prabhaviṣṇave ||",
-    "english": "{4:Obeisance} {5:to him}, {6:to Viṣṇu}, {7:to all-powerful Viṣṇu}, {0:by whose} {1:mere remembrance} one {3:is released} {2:from the bondage of birth and repeated worldly existence}.",
+    "english": "{4:Obeisance} {5:to him}, {6:to Viṣṇu}, {7:the all-powerful}, {0:by whose} {1:mere remembrance} {3:one is released} {2:from the bondage of birth and repeated worldly existence}.",
     "words": [
       {
         "roman": "yasya",
@@ -842,7 +842,7 @@ window.SONG_LINES = {
         "roman": "prabhaviṣṇave",
         "citationRoman": "prabhaviṣṇave",
         "deva": "प्रभविष्णवे",
-        "gloss": "to the mighty Lord, Viṣṇu",
+        "gloss": "to the all-powerful",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -881,7 +881,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ namo viṣṇave prabhaviṣṇave ||",
-    "english": "{0:Oṃ}. {1:Obeisance} {2:to Viṣṇu}, {3:to all-powerful Viṣṇu}.",
+    "english": "{0:Oṃ}. {1:Obeisance} {2:to Viṣṇu}, {3:the all-powerful}.",
     "words": [
       {
         "roman": "oṃ",
@@ -914,7 +914,7 @@ window.SONG_LINES = {
         "roman": "prabhaviṣṇave",
         "citationRoman": "prabhaviṣṇave",
         "deva": "प्रभविष्णवे",
-        "gloss": "to the mighty Lord, Viṣṇu",
+        "gloss": "to the all-powerful",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -1049,7 +1049,7 @@ window.SONG_LINES = {
         "roman": "śāntanavaṃ",
         "citationRoman": "śāntanavam",
         "deva": "शान्तनवम्",
-        "gloss": "the son of Śantanu",
+        "gloss": "the son of Śantanu; grandsire of the Pāṇḍavas; Bhīṣma",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -1162,7 +1162,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kimekaṃ daivataṃ loke kiṃ vāpyekaṃ parāyaṇam |\nstuvantaḥ kaṃ kamarcantaḥ prāpnuyurmānavāḥ śubham ||",
-    "english": "{0,1:Who is the one} {2:deity} {3:in the world}? {5,6:And} {4:what} is the {7:one} {8:supreme refuge}? {9:Praising} {10:whom}, and {12:worshipping} {11:whom}, might {14:human beings} {13:attain} {15:blessing}?",
+    "english": "{0,1:Who is the one} {2:deity} {3:in the world}? {5,6:Or} {4:what} {7:is the one} {8:supreme refuge}? {9:Praising} {10:whom}, {12:worshipping} {11:whom}, {13:might} {14:human beings} {13:attain} {15:blessing}?",
     "words": [
       {
         "roman": "kim",
@@ -1673,7 +1673,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tameva cārcayannityaṃ  bhaktyā puruṣamavyayam |\ndhyāyan stuvan namasyaṃśca yajamānastameva ca ||",
-    "english": "{2:and} {3:worshipping} {0:him} {1:alone} {4:always} {5:with devotion}, {8:meditating on}, {9:praising}, {10:bowing to}, {11:and} {12:sacrificing to} {6:the} {7:imperishable Person}, {13:him} {14:alone} {15:indeed},",
+    "english": "{2:And} {3:worshipping} {0:him} {1:alone}, {7:the imperishable} {6:Person}, {4:always} {5:with devotion}, {8:meditating on}, {9:praising}, {11:and} {10:bowing to}, {15:and} {12:sacrificing to} {13:him} {14:alone},",
     "words": [
       {
         "roman": "tam",
@@ -1999,7 +1999,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "brahmaṇyaṃ sarvadharmajñaṃ lokānāṃ kīrtivardhanam |\nlokanāthaṃ mahadbhūtaṃ sarvabhūtabhavodbhavam ||",
-    "english": "{0:Protector of sacred wisdom and its keepers}, {1:knower of every duty}, {3:who increases} {2:the worlds’} {3:glory}, {4:the Lord of the worlds}, {6:the} {5:great being}, {7:the source from which all beings arise}.",
+    "english": "{0:Protector of sacred wisdom and its keepers}, {1:knower of every duty}, {3:who increases} {2:the worlds’} {3:glory}, {4:the Lord of the worlds}, {5:the great} {6:being}, {7:the source from which all beings arise}.",
     "words": [
       {
         "roman": "brahmaṇyaṃ",
@@ -2345,7 +2345,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paramaṃ yo mahattejaḥ paramaṃ yo mahattapaḥ |\nparamaṃ yo mahadbrahma paramaṃ yaḥ parāyaṇam ||",
-    "english": "{1:He who is} {2:great} {3:radiance} {0:beyond all}; {5:he who is} {6:great} {7:austerity} {4:beyond all}; {9:he who is} {10:great} {11:absolute reality} {8:beyond all}; {13:he who is} {14:the highest refuge} {12:beyond all}.",
+    "english": "{1:He who is} {2:great} {3:radiance} {0:beyond all}; {5:he who is} {6:great} {7:austerity} {4:beyond all}; {9:he who is} {10:great} {11:Brahman} {8:beyond all}; {13:he who is} {14:the highest refuge} {12:beyond all}.",
     "words": [
       {
         "roman": "paramaṃ",
@@ -2450,7 +2450,7 @@ window.SONG_LINES = {
         "roman": "brahma",
         "citationRoman": "brahma",
         "deva": "ब्रह्म",
-        "gloss": "absolute reality",
+        "gloss": "the boundless reality; Brahman",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -2565,7 +2565,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pavitrāṇāṃ pavitraṃ yo maṅgalānāṃ ca maṅgalam |\ndaivataṃ daivatānāṃ ca bhūtānāṃ yo'vyayaḥ pitā ||",
-    "english": "{2:He who is} {1:the purifier} {0:among purifiers} {4:and} {5:the auspicious} {3:among auspicious things}, {6:the deity} {7:among deities}, {8:and} {10:he who is} {12:the} {11:imperishable father} {9:of beings}.",
+    "english": "{2:He who is} {1:the purifier} {0:among purifiers} {4:and} {5:the auspicious} {3:among auspicious things}, {6:the deity} {7:among deities}, {8:and} {10:he who is} {11:the imperishable} {12:father} {9:of beings}.",
     "words": [
       {
         "roman": "pavitrāṇāṃ",
@@ -3533,7 +3533,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṣṇuṃ jiṣṇuṃ mahāviṣṇuṃ prabhaviṣṇuṃ maheśvaram |\nanekarūpadaityāntaṃ namāmi puruṣottamam ||",
-    "english": "{7:I bow to} {0:Viṣṇu}, {1:the conqueror}, {2:great Viṣṇu}, {3:all-powerful Viṣṇu}, {4:the great Lord}, {5:of many forms}, {6:destroyer of the Daityas}, {8:the highest Person}.",
+    "english": "{7:I bow to} {0:Viṣṇu}, {1:the conqueror}, {2:great Viṣṇu}, {3:the all-powerful}, {4:the great Lord}, {6:destroyer of the Daityas} {5:of many forms}, {8:the highest Person}.",
     "words": [
       {
         "roman": "viṣṇuṃ",
@@ -3566,7 +3566,7 @@ window.SONG_LINES = {
         "roman": "prabhaviṣṇuṃ",
         "citationRoman": "prabhaviṣṇum",
         "deva": "प्रभविष्णुम्",
-        "gloss": "the mighty Lord, Viṣṇu",
+        "gloss": "the all-powerful",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -3584,7 +3584,7 @@ window.SONG_LINES = {
         "roman": "anekarūpa",
         "citationRoman": "aneka-rūpam",
         "deva": "अनेकरूपम्",
-        "gloss": "of many forms",
+        "gloss": "of many forms: describes the Daityas",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -3711,7 +3711,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīvedavyāso bhagavān ṛṣiḥ ||",
-    "english": "{0:Blessed Vedavyāsa}, {1:the Blessed One}, is {2:the seer}.",
+    "english": "{0:Revered Vedavyāsa}, {1:the Blessed One}, {2:is the seer}.",
     "words": [
       {
         "roman": "śrīvedavyāso",
@@ -3883,7 +3883,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "amṛtāṃśūdbhavo bhānuriti bījam ||",
-    "english": "‘{0:The source of the nectar-rayed moon}, {1:radiance},’ {2:thus}, is {3:the seed}.",
+    "english": "‘{0:The source of the nectar-rayed moon}, {1:the shining one},’ {2:thus}, {3:is the seed}.",
     "words": [
       {
         "roman": "amṛtāṃśūdbhavo",
@@ -3898,7 +3898,7 @@ window.SONG_LINES = {
         "roman": "bhānur",
         "citationRoman": "bhānuḥ",
         "deva": "भानुः",
-        "gloss": "radiance",
+        "gloss": "the shining one",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -4034,7 +4034,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "udbhavaḥ kṣobhaṇo deva iti paramo mantraḥ ||",
-    "english": "‘{0:The source}, {1:the agitator}, {2:God},’ {3:thus}, is {4:the supreme} {5:sacred formula}.",
+    "english": "‘{0:The source}, {1:the stirrer of creation}, {2:the radiant God},’ {3:thus}, {4:is the supreme} {5:sacred formula}.",
     "words": [
       {
         "roman": "udbhavaḥ",
@@ -4049,7 +4049,7 @@ window.SONG_LINES = {
         "roman": "kṣobhaṇo",
         "citationRoman": "kṣobhaṇaḥ",
         "deva": "क्षोभणः",
-        "gloss": "agitator",
+        "gloss": "he who stirs creation into motion",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -4058,7 +4058,7 @@ window.SONG_LINES = {
         "roman": "deva",
         "citationRoman": "devaḥ",
         "deva": "देवः",
-        "gloss": "God",
+        "gloss": "the radiant God",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -4120,7 +4120,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaṅkhabhṛnnandakī cakrīti kīlakam ||",
-    "english": "‘{0:Bearer of the conch}, {1:bearer of Nandaka}, {2:bearer of the discus},’ {3:thus}, is {4:the key}.",
+    "english": "‘{0:Bearer of the conch}, {1:bearer of Nandaka}, {2:bearer of the discus},’ {3:thus}, {4:is the pin}.",
     "words": [
       {
         "roman": "śaṅkhabhṛn",
@@ -4162,7 +4162,7 @@ window.SONG_LINES = {
         "roman": "kīlakam",
         "citationRoman": "kīlakam",
         "deva": "कीलकम्",
-        "gloss": "key",
+        "gloss": "pin; the bolt that holds the mantra fast",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -4412,7 +4412,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ānandaṃ parabrahmeti yoniḥ ||",
-    "english": "‘{0:Bliss}, {1:supreme absolute reality},’ {2:thus}, is {3:the source}.",
+    "english": "‘{0:Bliss}, {1:the supreme Brahman},’ {2:thus}, {3:is the source}.",
     "words": [
       {
         "roman": "ānandaṃ",
@@ -4427,7 +4427,7 @@ window.SONG_LINES = {
         "roman": "parabrahm",
         "citationRoman": "para-brahma",
         "deva": "परब्रह्म",
-        "gloss": "supreme absolute reality",
+        "gloss": "the supreme, boundless reality; Brahman",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -5823,7 +5823,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namaḥ samastabhūtānāmādibhūtāya bhūbhṛte |\nanekarūparūpāya viṣṇave prabhaviṣṇave ||",
-    "english": "{0:Obeisance} {2:to the primal being} {1:of all beings}, {3:to the bearer of the earth}, {4:whose form is manifold}, {5:to Viṣṇu}, {6:to all-powerful Viṣṇu}.",
+    "english": "{0:Obeisance} {2:to the primal being} {1:of all beings}, {3:to the bearer of the earth}, {4:whose form is manifold}, {5:to Viṣṇu}, {6:the all-powerful}.",
     "words": [
       {
         "roman": "namaḥ",
@@ -5883,7 +5883,7 @@ window.SONG_LINES = {
         "roman": "prabhaviṣṇave",
         "citationRoman": "prabhaviṣṇave",
         "deva": "प्रभविष्णवे",
-        "gloss": "to the mighty Lord, Viṣṇu",
+        "gloss": "to the all-powerful",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false
@@ -6724,7 +6724,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvaḥ śarvaḥ śivaḥ sthāṇur bhūtādir nidhiravyayaḥ sambhavo bhāvano bhartā prabhavaḥ prabhur īśvaraḥ",
-    "english": "{0:The All} · {1:Śarva, the destroyer} · {2:Śiva, the auspicious and pure one} · {3:The unshakable one} · {4:The origin of beings} · {5:The imperishable treasury} · {6:He who manifests by his own will} · {7:Giver of the fruits of deeds} · {8:The sustainer} · {9:The source of all} · {10:The mighty Lord} · {11:The sovereign Lord}",
+    "english": "{0:The All} · {1:Śarva, the destroyer} · {2:Śiva, the auspicious and pure one} · {3:The immovable one} · {4:The origin of beings} · {5:The imperishable treasury} · {6:He who manifests by his own will} · {7:Giver of the fruits of deeds} · {8:The sustainer} · {9:The source of all} · {10:The mighty Lord} · {11:The sovereign Lord}",
     "words": [
       {
         "roman": "sarvaḥ",
@@ -6757,7 +6757,7 @@ window.SONG_LINES = {
         "roman": "sthāṇur",
         "citationRoman": "sthāṇuḥ",
         "deva": "स्थाणुः",
-        "gloss": "The unshakable one",
+        "gloss": "The immovable one",
         "analysis": "sthāṇu — firm; motionless · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -7036,7 +7036,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aprameyo hṛṣīkeśaḥ padmanābho 'maraprabhuḥ viśvakarmā manus tvaṣṭā sthaviṣṭhaḥ sthaviro dhruvaḥ",
-    "english": "{0:He beyond all measure} · {1:Hṛṣīkeśa, Lord of the senses} · {2:Padmanābha, from whose navel the lotus springs} · {3:Lord of the immortals} · {4:Maker of the universe} · {5:Manu, the thinker} · {6:Tvaṣṭṛ, who reduces forms at dissolution} · {7:The vast cosmic form} · {8:The ancient, steadfast one}",
+    "english": "{0:He beyond all measure} · {1:Hṛṣīkeśa, Lord of the senses} · {2:Padmanābha, from whose navel the lotus springs} · {3:Lord of the immortals} · {4:Maker of the universe} · {5:Manu, the thinker} · {6:Tvaṣṭṛ, who reduces forms at dissolution} · {7:The most massive one} · {8:The ancient, steadfast one}",
     "words": [
       {
         "roman": "aprameyo",
@@ -7105,7 +7105,7 @@ window.SONG_LINES = {
         "roman": "sthaviṣṭhaḥ",
         "citationRoman": "sthaviṣṭaḥ",
         "deva": "स्थविष्टः",
-        "gloss": "The vast cosmic form",
+        "gloss": "Most massive; his body is the universe",
         "analysis": "sthaviṣṭhaḥ — The vast cosmic form",
         "concept_key": "",
         "preserve_in_english": false
@@ -7183,7 +7183,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "agrāhyaḥ śāśvataḥ kṛṣṇo lohitākṣaḥ pratardanaḥ prabhūtas trikakubdhāma pavitraṃ maṅgalaṃparam",
-    "english": "{0:The ungraspable one} · {1:The eternal one} · {2:Kṛṣṇa, the dark-hued one} · {3:The red-eyed one} · {4:The destroyer} · {5:He who abounds in excellence} · {6:Support of the three regions} · {7:The purifier} · {8:Supreme auspiciousness}",
+    "english": "{0:The ungraspable one} · {1:The eternal one} · {2:Kṛṣṇa, the dark-hued one} · {3:The red-eyed one} · {4:The destroyer} · {5:He who abounds in excellence} · {6:Abode of the three regions} · {7:The purifier} · {8:Supreme auspiciousness}",
     "words": [
       {
         "roman": "agrāhyaḥ",
@@ -7243,7 +7243,7 @@ window.SONG_LINES = {
         "roman": "trikakubdhāma",
         "citationRoman": "tri-kakub-dhāma",
         "deva": "त्रि-ककुब्-धाम",
-        "gloss": "Support of the three regions",
+        "gloss": "Abode of the three regions: above, below and between",
         "analysis": "tri — three · kakubh — quarter; region; direction · dhāman — abode; support; luminous seat · √dhā — put, place, support · nominative singular neuter",
         "concept_key": "",
         "preserve_in_english": false
@@ -7336,7 +7336,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "īśānaḥ prāṇadaḥ prāṇo jyeṣṭhaḥ śreṣṭhaḥ prajāpatiḥ hiraṇyagarbho bhūgarbho mādhavo madhusūdanaḥ",
-    "english": "{0:The ruler of all} · {1:Giver of life-breath} · {2:Life-breath itself} · {3:The eldest} · {4:The most excellent} · {5:Prajāpati, Lord of creatures} · {6:Hiraṇyagarbha, the golden womb of creation} · {7:He who holds the earth within} · {8:Mādhava, husband of Lakṣmī} · {9:Madhusūdana, slayer of Madhu}",
+    "english": "{0:The ruler of all} · {1:Giver of life-breath} · {2:Life-breath itself} · {3:The eldest} · {4:The most excellent} · {5:Prajāpati, Lord of creatures} · {6:Hiraṇyagarbha, dwelling within the golden egg} · {7:He who holds the earth within} · {8:Mādhava, husband of Lakṣmī} · {9:Madhusūdana, slayer of Madhu}",
     "words": [
       {
         "roman": "īśānaḥ",
@@ -7396,7 +7396,7 @@ window.SONG_LINES = {
         "roman": "hiraṇyagarbho",
         "citationRoman": "hiraṇyagarbhaḥ",
         "deva": "हिरण्यगर्भः",
-        "gloss": "golden womb; Divine Creator in the primordial egg; Hiraṇyagarbha",
+        "gloss": "dwelling within the golden egg; Brahmā the creator, whose Self is Viṣṇu; Hiraṇyagarbha",
         "analysis": "hiraṇya — golden; radiant · garbha — womb; interior · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -7670,7 +7670,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sureśaḥ śaraṇaṃ śarma viśvaretāḥ prajābhavaḥ ahaḥ saṃvatsaro vyālaḥ pratyayaḥ sarvadarśanaḥ",
-    "english": "{0:Lord of the gods} · {1:Refuge} · {2:Bliss} · {3:The seed of the universe} · {4:The source of living beings} · {5:Daylight} · {6:The year, the course of time} · {7:The ungraspable serpent} · {8:Awareness} · {9:The all-seeing one}",
+    "english": "{0:Lord of the gods} · {1:Refuge} · {2:Bliss} · {3:The seed of the universe} · {4:The source of living beings} · {5:Daylight} · {6:The year, the course of time} · {7:The ungraspable serpent} · {8:Awareness} · {9:He who sees through every eye}",
     "words": [
       {
         "roman": "sureśaḥ",
@@ -7757,7 +7757,7 @@ window.SONG_LINES = {
         "roman": "sarvadarśanaḥ",
         "citationRoman": "sarva-darśanaḥ",
         "deva": "सर्व-दर्शनः",
-        "gloss": "The all-seeing one",
+        "gloss": "All-seeing; every eye is his",
         "analysis": "sarva — all; every · darśana — seeing; vision · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -7959,7 +7959,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vasur vasumanāḥ satyaḥ samātmā sammitaḥ samaḥ amoghaḥ puṇḍarīkākṣo vṛṣakarmā vṛṣākṛtiḥ",
-    "english": "{0:The indwelling refuge of beings} · {1:He of the pure and noble mind} · {2:Truth} · {3:The Self present equally in all} · {4:The immeasurable one} · {5:The ever-equal one} · {6:He whose purpose never fails} · {7:The lotus-eyed one} · {8:He whose deeds are righteous} · {9:He whose form embodies righteousness}",
+    "english": "{0:The indwelling refuge of beings} · {1:He of the pure and noble mind} · {2:Truth} · {3:The Self present equally in all} · {4:The immeasurable one} · {5:The ever-equal one} · {6:He whose purpose never fails} · {7:The lotus-eyed one} · {8:He whose deeds are righteous} · {9:He who takes form for righteousness’ sake}",
     "words": [
       {
         "roman": "vasur",
@@ -8001,7 +8001,7 @@ window.SONG_LINES = {
         "roman": "sammitaḥ",
         "citationRoman": "sammitaḥ",
         "deva": "सम्मितः",
-        "gloss": "The immeasurable one; asammita, with its initial a joined to the preceding ā of samātmā",
+        "gloss": "The immeasurable one: a-sammita",
         "analysis": "asammita — not measured; immeasurable · the initial a joins the preceding ā of samātmā in continuous recitation · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -8046,8 +8046,8 @@ window.SONG_LINES = {
         "roman": "vṛṣākṛtiḥ",
         "citationRoman": "vṛṣākṛtiḥ",
         "deva": "वृषाकृतिः",
-        "gloss": "He whose form embodies righteousness",
-        "analysis": "vṛṣa — righteousness; ākṛti — form; he whose form embodies righteousness · nominative singular masculine",
+        "gloss": "He who takes form for righteousness’ sake",
+        "analysis": "vṛṣa — righteousness, dharma · ākṛti — form; he whose form is for the sake of dharma · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -8105,7 +8105,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rudro bahuśirā babhrur viśvayoniḥ śuciśravāḥ amṛtaḥ śāśvatasthāṇur varāroho mahātapāḥ",
-    "english": "{0:Rudra, who dispels suffering} · {1:He of many heads} · {2:The bearer of the worlds} · {3:The womb of the universe} · {4:He whose names are pure to hear} · {5:The immortal one} · {6:The eternally steadfast one} · {7:The highest ascent} · {8:He of great contemplative power}",
+    "english": "{0:Rudra, who dispels suffering} · {1:He of many heads} · {2:The bearer of the worlds} · {3:The womb of the universe} · {4:He whose names are pure to hear} · {5:The immortal one} · {6:The eternally steadfast one} · {7:He to whom ascent is highest} · {8:He of great contemplative power}",
     "words": [
       {
         "roman": "rudro",
@@ -8174,7 +8174,7 @@ window.SONG_LINES = {
         "roman": "varāroho",
         "citationRoman": "varārohaḥ",
         "deva": "वरारोहः",
-        "gloss": "The highest ascent",
+        "gloss": "He whose ascent is highest; those who reach him never return",
         "analysis": "varāroha — He who is the most Glorious (Vara) Destination (Aaroha) · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -8248,13 +8248,13 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvagaḥ sarvavidbhānur viṣvakseno janārdanaḥ vedo vedavid avyaṅgo vedāṅgo vedavit kaviḥ",
-    "english": "{0:The all-pervading one} · {1:The all-knowing radiance} · {2:Viṣvaksena, before whom hostile armies scatter} · {3:Janārdana, chastiser of the wicked and refuge of seekers} · {4:The Veda itself} · {5:Knower of the Veda} · {6:The flawless one} · {7:He whose limbs are the Vedas} · {8:Contemplator of the Veda} · {9:The all-seeing seer}",
+    "english": "{0:He who goes everywhere} · {1:The all-knowing radiance} · {2:Viṣvaksena, before whom hostile armies scatter} · {3:Janārdana, chastiser of the wicked and refuge of seekers} · {4:The Veda itself} · {5:Knower of the Veda} · {6:The flawless one} · {7:He whose limbs are the Vedas} · {8:Contemplator of the Veda} · {9:The all-seeing seer}",
     "words": [
       {
         "roman": "sarvagaḥ",
         "citationRoman": "sarvagaḥ",
         "deva": "सर्वगः",
-        "gloss": "The all-pervading one",
+        "gloss": "He who goes everywhere",
         "analysis": "sarvaga — going everywhere; all-pervading · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -8522,7 +8522,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhrājiṣṇur bhojanaṃ bhoktā sahiṣṇur jagadādijaḥ anagho vijayo jetā viśvayoniḥ punarvasuḥ",
-    "english": "{0:The radiant one} · {1:Food} · {2:The enjoyer} · {3:The forbearing one} · {4:He born at the world's beginning} · {5:The sinless one} · {6:Victory} · {7:The conqueror} · {8:The source of the universe} · {9:He who dwells in beings again and again}",
+    "english": "{0:The radiant one} · {1:Food} · {2:The enjoyer} · {3:He who overpowers his foes} · {4:He born at the world's beginning} · {5:The sinless one} · {6:Triumph} · {7:The conqueror} · {8:The source of the universe} · {9:He who dwells in beings again and again}",
     "words": [
       {
         "roman": "bhrājiṣṇur",
@@ -8555,8 +8555,8 @@ window.SONG_LINES = {
         "roman": "sahiṣṇur",
         "citationRoman": "sahiṣṇuḥ",
         "deva": "सहिष्णुः",
-        "gloss": "The forbearing one",
-        "analysis": "√sah — to endure; bear · iṣṇu — capable; enduring suffixal formation · nominative singular masculine",
+        "gloss": "He who overpowers foes such as Hiraṇyākṣa",
+        "analysis": "√sah — to overpower; to bear · iṣṇu — agent suffix · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8582,7 +8582,7 @@ window.SONG_LINES = {
         "roman": "vijayo",
         "citationRoman": "vijayaḥ",
         "deva": "विजयः",
-        "gloss": "Victory",
+        "gloss": "Triumph; he surpasses all in knowledge, dispassion and lordship",
         "analysis": "vijaya — The Victorious · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -8686,7 +8686,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "upendro vāmanaḥ prāṃśur amoghaḥ śucir ūrjitaḥ atīndraḥ saṅgrahaḥ sargo dhṛtātmā niyamo yamaḥ",
-    "english": "{0:Upendra, Indra's younger brother} · {1:Vāmana, the dwarf} · {2:He grown to cosmic height} · {3:He whose acts never fail} · {4:The pure one} · {5:The mighty one} · {6:He who surpasses Indra} · {7:He who gathers all into himself} · {8:Creation itself} · {9:He whose Self is steadfast} · {10:The ordainer} · {11:The inner ruler}",
+    "english": "{0:Upendra, Indra's younger brother} · {1:Vāmana, the dwarf} · {2:He grown to cosmic height} · {3:He whose acts never fail} · {4:The pure one} · {5:The mighty one} · {6:He who surpasses Indra} · {7:He who gathers all into himself} · {8:Creation itself} · {9:He whose Self is steadfast} · {10:He who sets beings to their duties} · {11:The inner ruler}",
     "words": [
       {
         "roman": "upendro",
@@ -8782,7 +8782,7 @@ window.SONG_LINES = {
         "roman": "niyamo",
         "citationRoman": "niyamaḥ",
         "deva": "नियमः",
-        "gloss": "The ordainer",
+        "gloss": "He who sets beings to their duties",
         "analysis": "niyama — the appointing and ordering authority · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -8866,7 +8866,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vedyo vaidyaḥ sadāyogī vīrahā mādhavo madhuḥ atīndriyo mahāmāyo mahotsāho mahābalaḥ",
-    "english": "{0:He who is to be known} · {1:The divine physician} · {2:He ever united in yoga} · {3:Slayer of mighty foes} · {4:Mādhava, Lord of sacred knowledge} · {5:He sweet as honey} · {6:He beyond the senses} · {7:Master of the great power of appearance} · {8:He of boundless endeavour} · {9:He of immense strength}",
+    "english": "{0:He who is to be known} · {1:Knower of all learning} · {2:He ever united in yoga} · {3:Slayer of mighty foes} · {4:Mādhava, Lord of sacred knowledge} · {5:He sweet as honey} · {6:He beyond the senses} · {7:Master of the great power of appearance} · {8:He of boundless endeavour} · {9:He of immense strength}",
     "words": [
       {
         "roman": "vedyo",
@@ -8881,8 +8881,8 @@ window.SONG_LINES = {
         "roman": "vaidyaḥ",
         "citationRoman": "vaidyaḥ",
         "deva": "वैद्यः",
-        "gloss": "The divine physician",
-        "analysis": "vaidya — physician; healer · nominative singular masculine",
+        "gloss": "Knower of all learning",
+        "analysis": "vidyā — learning · a — one who knows it · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9001,7 +9001,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahābuddhir mahāvīryo mahāśaktir mahādyutiḥ anirdeśyavapuḥ śrīmān ameyātmā mahādridhṛk",
-    "english": "{0:He of great wisdom} · {1:He of great creative potency} · {2:He of great power} · {3:He of great radiance} · {4:He whose form cannot be described} · {5:He possessed of splendour} · {6:He whose Self is immeasurable} · {7:Bearer of the great mountain}",
+    "english": "{0:He of great wisdom} · {1:He of great creative potency} · {2:He of great power} · {3:He of great radiance} · {4:He whose form cannot be described} · {5:He possessed of splendour} · {6:He whose mind none can measure} · {7:Bearer of the great mountain}",
     "words": [
       {
         "roman": "mahābuddhir",
@@ -9061,7 +9061,7 @@ window.SONG_LINES = {
         "roman": "ameyātmā",
         "citationRoman": "ameyātmā",
         "deva": "अमेयात्मा",
-        "gloss": "He whose Self is immeasurable",
+        "gloss": "He whose mind no being can measure",
         "analysis": "ameyātman — He whose Essence (ātmā) is inestimable and immeasurable (Ameya) · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -9145,7 +9145,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maheṣvāso mahībhartā śrīnivāsaḥ satāṃ gatiḥ aniruddhaḥ surānando govindo govidāṃ patiḥ",
-    "english": "{0:Wielder of the mighty bow} · {1:Bearer of the earth} · {2:Śrīnivāsa, abode of Lakṣmī} · {3:The goal of the good} · {4:Aniruddha, the unobstructed one} · {5:Delight of the gods} · {6:Govinda, finder of the earth and Lord of cattle} · {7:Lord of those who know sacred speech}",
+    "english": "{0:Wielder of the mighty bow} · {1:He who bore up the earth} · {2:Śrīnivāsa, abode of Lakṣmī} · {3:The goal of the good} · {4:Aniruddha, the unobstructed one} · {5:Delight of the gods} · {6:Govinda, finder of the earth and Lord of cattle} · {7:Lord of those who know sacred speech}",
     "words": [
       {
         "roman": "maheṣvāso",
@@ -9160,7 +9160,7 @@ window.SONG_LINES = {
         "roman": "mahībhartā",
         "citationRoman": "mahībhartā",
         "deva": "महीभर्ता",
-        "gloss": "Bearer of the earth",
+        "gloss": "He who bore up the earth when the ocean covered it",
         "analysis": "mahī — earth · bhartṛ — bearer; supporter · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -9437,7 +9437,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "amṛtyuḥ sarvadṛk siṃhaḥ sandhātā sandhimān sthiraḥ ajo durmarṣaṇaḥ śāstā viśrutātmā surārihā",
-    "english": "{0:The deathless one} · {1:The all-seeing one} · {2:The lion} · {3:He who joins beings to the fruits of their deeds} · {4:He who experiences those fruits} · {5:The steadfast one} · {6:The unborn one} · {7:The invincible one} · {8:The teacher and ruler} · {9:He whose Self is widely renowned} · {10:Slayer of the gods' enemies}",
+    "english": "{0:The deathless one} · {1:The all-seeing one} · {2:The lion} · {3:He who joins beings to the fruits of their deeds} · {4:He who experiences those fruits} · {5:The steadfast one} · {6:He who goes forth and casts away} · {7:The irresistible one} · {8:The teacher and ruler} · {9:He whose Self is widely renowned} · {10:Slayer of the gods' enemies}",
     "words": [
       {
         "roman": "amṛtyuḥ",
@@ -9497,8 +9497,8 @@ window.SONG_LINES = {
         "roman": "ajo",
         "citationRoman": "ajaḥ",
         "deva": "अजः",
-        "gloss": "The unborn one",
-        "analysis": "aja — Unborn · nominative singular masculine",
+        "gloss": "He who goes forth and casts away: from aj, to go, to hurl",
+        "analysis": "√aj — to go; to throw · a — agent suffix · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9506,7 +9506,7 @@ window.SONG_LINES = {
         "roman": "durmarṣaṇaḥ",
         "citationRoman": "durmarṣaṇaḥ",
         "deva": "दुर्मर्षणः",
-        "gloss": "The invincible one",
+        "gloss": "He whom no demon can withstand",
         "analysis": "dur — bad; difficult · marṣaṇa — enduring, forgiving · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -9891,7 +9891,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āvartano nivṛttātmā saṃvṛtaḥ sampramardanaḥ ahaḥ saṃvartako vahnir anilo dharaṇīdharaḥ",
-    "english": "{0:He who turns the wheel of existence} · {1:The Self free from worldly bonds} · {2:He veiled from sight} · {3:The great destroyer} · {4:He who sets the days in motion} · {5:Fire} · {6:The all-pervading wind} · {7:Bearer of the earth}",
+    "english": "{0:He who turns the wheel of existence} · {1:The Self free from worldly bonds} · {2:He veiled from sight} · {3:He who crushes all} · {4:He who sets the days in motion} · {5:Fire, bearer of the offering} · {6:The wind without a resting place} · {7:Bearer of the earth}",
     "words": [
       {
         "roman": "āvartano",
@@ -9924,7 +9924,7 @@ window.SONG_LINES = {
         "roman": "sampramardanaḥ",
         "citationRoman": "sampramardanaḥ",
         "deva": "सम्प्रमर्दनः",
-        "gloss": "The great destroyer",
+        "gloss": "He who utterly crushes all, as Rudra and as Death",
         "analysis": "sampramardana — complete crusher or destroyer · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -9942,7 +9942,7 @@ window.SONG_LINES = {
         "roman": "vahnir",
         "citationRoman": "vahniḥ",
         "deva": "वह्निः",
-        "gloss": "Fire",
+        "gloss": "Fire, which bears the offering to the gods",
         "analysis": "vahni — Fire · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -9951,7 +9951,7 @@ window.SONG_LINES = {
         "roman": "anilo",
         "citationRoman": "anilaḥ",
         "deva": "अनिलः",
-        "gloss": "The all-pervading wind",
+        "gloss": "The wind; without resting place or beginning",
         "analysis": "anilaḥ — The all-pervading wind",
         "concept_key": "",
         "preserve_in_english": false
@@ -10175,11 +10175,11 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "asaṅkhyeyo' prameyātmā viśiṣṭaḥ śiṣṭakṛc chuciḥ siddhārthaḥ siddhasaṅkalpaḥ siddhidaḥ siddhisādhanaḥ",
+    "roman": "asaṅkhyeyo 'prameyātmā viśiṣṭaḥ śiṣṭakṛc chuciḥ siddhārthaḥ siddhasaṅkalpaḥ siddhidaḥ siddhisādhanaḥ",
     "english": "{0:The uncountable one} · {1:He whose Self cannot be measured} · {2:The unsurpassed one} · {3:He who establishes righteous order} · {4:The pure one} · {5:He whose purposes are fulfilled} · {6:He whose resolve is fulfilled} · {7:Giver of attainment} · {8:The means of attainment}",
     "words": [
       {
-        "roman": "asaṅkhyeyo'",
+        "roman": "asaṅkhyeyo",
         "citationRoman": "asaṅkhyeyaḥ",
         "deva": "असङ्ख्येयः",
         "gloss": "The uncountable one",
@@ -10188,7 +10188,7 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "prameyātmā",
+        "roman": "'prameyātmā",
         "citationRoman": "aprameyātmā",
         "deva": "अप्रमेयात्मा",
         "gloss": "He whose Self cannot be measured",
@@ -10318,7 +10318,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vṛṣāhī vṛṣabho viṣṇur vṛṣaparvā vṛṣodaraḥ vardhano vardhamānaś viviktaḥ śrutisāgaraḥ",
-    "english": "{0:He whose sacrifice is righteousness} · {1:The mighty bull who showers blessings} · {2:Viṣṇu, the all-pervading one} · {3:He whose ascending steps are righteousness} · {4:He from whose womb beings pour forth} · {5:The nourisher} · {6:The ever-growing one} · {7:He who remains distinct} · {8:The ocean of sacred revelation}",
+    "english": "{0:He whose sacrifice is righteousness} · {1:The mighty bull who showers blessings} · {2:Viṣṇu, the all-pervading one} · {3:He whose ascending steps are righteousness} · {4:He from whose womb beings pour forth} · {5:He who makes all things grow} · {6:The ever-growing one} · {7:He who remains distinct} · {8:The ocean of sacred revelation}",
     "words": [
       {
         "roman": "vṛṣāhī",
@@ -10369,7 +10369,7 @@ window.SONG_LINES = {
         "roman": "vardhano",
         "citationRoman": "vardhanaḥ",
         "deva": "वर्धनः",
-        "gloss": "The nourisher",
+        "gloss": "He who makes all things grow",
         "analysis": "√vṛdh — increase; make grow · lyuṭ — action/agent-forming suffix · nominative singular masculine derivative noun",
         "concept_key": "",
         "preserve_in_english": false
@@ -10743,7 +10743,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "amṛtāṃśūdbhavo bhānuḥ śaśabinduḥ sureśvaraḥ auṣadhaṃ jagataḥ setuḥ satyadharmaparākramaḥ",
-    "english": "{0:Source of the nectar-rayed moon} · {1:The shining one} · {2:The hare-marked moon} · {3:Lord of the gods} · {4:The healing remedy} · {5:The bridge across worldly existence} · {6:He whose virtues and valour never fail}",
+    "english": "{0:Source of the nectar-rayed moon} · {1:The shining one} · {2:The hare-marked moon} · {3:Sovereign of the gods} · {4:The healing remedy} · {5:The bridge across worldly existence} · {6:He whose virtues and valour never fail}",
     "words": [
       {
         "roman": "amṛtāṃśūdbhavo",
@@ -10776,7 +10776,7 @@ window.SONG_LINES = {
         "roman": "sureśvaraḥ",
         "citationRoman": "sureśvaraḥ",
         "deva": "सुरेश्वरः",
-        "gloss": "Lord of the gods",
+        "gloss": "Sovereign of the gods",
         "analysis": "sureśvara — a lord of the gods, R · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -10868,7 +10868,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhūtabhavyabhavannāthaḥ pavanaḥ pāvano 'nalaḥ kāmahā kāmakṛt kāntaḥ kāmaḥ kāmapradaḥ prabhuḥ",
-    "english": "{0:Lord of past, future, and present} · {1:The wind} · {2:The purifier} · {3:Fire} · {4:Destroyer of desire} · {5:Fulfiller of desire} · {6:The beautiful one} · {7:The beloved} · {8:Giver of desired blessings} · {9:The Lord}",
+    "english": "{0:Lord of past, future, and present} · {1:The wind} · {2:He who makes the wind blow} · {3:He whose Self is every life-breath} · {4:Destroyer of desire} · {5:Fulfiller of desire} · {6:The beautiful one} · {7:The desired one} · {8:Giver of desired blessings} · {9:The Lord}",
     "words": [
       {
         "roman": "bhūtabhavyabhavannāthaḥ",
@@ -10892,7 +10892,7 @@ window.SONG_LINES = {
         "roman": "pāvano",
         "citationRoman": "pāvanaḥ",
         "deva": "पावनः",
-        "gloss": "The purifier",
+        "gloss": "He who makes the wind blow and purify",
         "analysis": "pāvana — giver of the wind's life-sustaining and purifying power · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -10901,8 +10901,8 @@ window.SONG_LINES = {
         "roman": "'nalaḥ",
         "citationRoman": "analaḥ",
         "deva": "अनलः",
-        "gloss": "Fire",
-        "analysis": "anala — (√ an), fire · nominative singular masculine",
+        "gloss": "He who takes the life-breaths, ana, as his own Self",
+        "analysis": "ana — life-breath · √lā — to take · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10937,7 +10937,7 @@ window.SONG_LINES = {
         "roman": "kāmaḥ",
         "citationRoman": "kāmaḥ",
         "deva": "कामः",
-        "gloss": "The beloved",
+        "gloss": "He whom seekers of life’s goals desire",
         "analysis": "kāma — desire · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -11142,7 +11142,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "iṣṭo 'viśiṣṭaḥ śiṣṭeṣṭaḥ śikhaṇḍī nahuṣo vṛṣaḥ krodhahā krodhakṛtkartā viśvabāhur mahīdharaḥ",
-    "english": "{0:The beloved} · {1:He present equally in all} · {2:Beloved of the wise and good} · {3:Wearer of the peacock plume} · {4:Nahuṣa, who binds beings through his power of appearance} · {5:The bull of righteousness} · {6:Destroyer of anger} · {7:Destroyer of the wrathful} · {8:He whose arms are everywhere} · {9:Bearer of the earth}",
+    "english": "{0:The beloved} · {1:He present equally in all} · {2:Beloved of the wise and good} · {3:Wearer of the peacock plume} · {4:Nahuṣa, who binds beings through his power of appearance} · {5:The bull of righteousness} · {6:Destroyer of anger} · {7:Destroyer of the wrathful} · {8:He whose arms are everywhere} · {9:Holder of the earth and of worship}",
     "words": [
       {
         "roman": "iṣṭo",
@@ -11229,7 +11229,7 @@ window.SONG_LINES = {
         "roman": "mahīdharaḥ",
         "citationRoman": "mahīdharaḥ",
         "deva": "महीधरः",
-        "gloss": "Bearer of the earth",
+        "gloss": "Holder of the earth; receiver of worship: mahī means both",
         "analysis": "mahī — earth · dhara — bearing; supporting · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -11288,7 +11288,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "acyutaḥ prathitaḥ prāṇaḥ prāṇado vāsavānujaḥ apāṃnidhir adhiṣṭhānam apramattaḥ pratiṣṭhitaḥ",
-    "english": "{0:Acyuta, the unchanging one} · {1:The renowned one} · {2:The life-breath} · {3:Giver of life-breath} · {4:Indra's younger brother} · {5:The ocean, treasury of waters} · {6:The foundation of all} · {7:The ever-watchful one} · {8:He established in his own greatness}",
+    "english": "{0:Acyuta, the unchanging one} · {1:The renowned one} · {2:The life-breath} · {3:Giver of strength} · {4:Indra's younger brother} · {5:The ocean, treasury of waters} · {6:The foundation of all} · {7:The ever-watchful one} · {8:He established in his own greatness}",
     "words": [
       {
         "roman": "acyutaḥ",
@@ -11321,7 +11321,7 @@ window.SONG_LINES = {
         "roman": "prāṇado",
         "citationRoman": "prāṇadaḥ",
         "deva": "प्राणदः",
-        "gloss": "Giver of life-breath",
+        "gloss": "He who gives the gods strength and takes it from the demons",
         "analysis": "prāṇa — life-breath; vital force · da — giver · √dā — give · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -11568,7 +11568,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aśokas tāraṇas tāraḥ śūraḥ śaurir janeśvaraḥ anukūlaḥ śatāvartaḥ padmī padmanibhekṣaṇaḥ",
-    "english": "{0:He free from sorrow} · {1:He who ferries beings across} · {2:Saviour from rebirth} · {3:The valiant one} · {4:Śauri, Kṛṣṇa of Śūra's lineage} · {5:Lord of living beings} · {6:Friend of all} · {7:He of countless manifestations} · {8:The lotus-bearer} · {9:He whose eyes resemble lotuses}",
+    "english": "{0:He free from sorrow} · {1:He who ferries beings across} · {2:Saviour from rebirth} · {3:The brave one} · {4:Śauri, Kṛṣṇa of Śūra's lineage} · {5:Lord of living beings} · {6:Friend of all} · {7:He of countless manifestations} · {8:The lotus-bearer} · {9:He whose eyes resemble lotuses}",
     "words": [
       {
         "roman": "aśokas",
@@ -11601,7 +11601,7 @@ window.SONG_LINES = {
         "roman": "śūraḥ",
         "citationRoman": "śūraḥ",
         "deva": "शूरः",
-        "gloss": "The valiant one",
+        "gloss": "The brave one",
         "analysis": "śūra — valiant hero · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -11714,14 +11714,14 @@ window.SONG_LINES = {
       }
     ],
     "roman": "padmanābho 'ravindākṣaḥ padmagarbhaḥ śarīrabhṛt maharddhir ṛddho vṛddhātmā mahākṣo garuḍadhvajaḥ",
-    "english": "{0:Padmanābha, the lotus-navelled one} · {1:The lotus-eyed one} · {2:He within the lotus of the heart} · {3:Sustainer of bodies} · {4:He of great prosperity} · {5:He expanded as the universe} · {6:The ancient Self} · {7:The great-eyed one} · {8:He whose banner bears Garuḍa}",
+    "english": "{0:Padmanābha, seated at the lotus’s centre} · {1:The lotus-eyed one} · {2:He within the lotus of the heart} · {3:Sustainer of bodies} · {4:He of great prosperity} · {5:He expanded as the universe} · {6:The ancient Self} · {7:The great-eyed one} · {8:He whose banner bears Garuḍa}",
     "words": [
       {
         "roman": "padmanābho",
         "citationRoman": "padma-nābhaḥ",
         "deva": "पद्म-नाभः",
-        "gloss": "lotus-navelled; contemplated in the heart-lotus; Padmanābha",
-        "analysis": "padma — lotus; nābha — navel; he whose navel bears the lotus · nominative singular masculine",
+        "gloss": "seated at the centre, nābhi, of the heart-lotus; Padmanābha",
+        "analysis": "padma — lotus · nābhi — centre; he who is at the centre of the lotus · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11989,13 +11989,13 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vikṣaro rohito mārgo hetur dāmodaraḥ sahaḥ mahīdharo mahābhāgo vegavān amitāśanaḥ",
-    "english": "{0:The imperishable one} · {1:Rohita, the fish incarnation} · {2:The path} · {3:The cause} · {4:Dāmodara, whose belly Yaśodā bound with a cord} · {5:The all-enduring one} · {6:Bearer of the earth} · {7:The greatly blessed one} · {8:The swift one} · {9:He of boundless appetite}",
+    "english": "{0:He free of all perishing} · {1:Rohita, the fish incarnation} · {2:The path} · {3:The reason for all things} · {4:Dāmodara, whose belly Yaśodā bound with a cord} · {5:The all-enduring one} · {6:He who holds the earth as its mountains} · {7:The greatly blessed one} · {8:The swift one} · {9:He of boundless appetite}",
     "words": [
       {
         "roman": "vikṣaro",
         "citationRoman": "vikṣaraḥ",
         "deva": "विक्षरः",
-        "gloss": "The imperishable one",
+        "gloss": "He free of all perishing",
         "analysis": "vi — apart from; free from · kṣara — perishing; decaying · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -12022,7 +12022,7 @@ window.SONG_LINES = {
         "roman": "hetur",
         "citationRoman": "hetuḥ",
         "deva": "हेतुः",
-        "gloss": "The cause",
+        "gloss": "The cause; both the matter and the maker of the world",
         "analysis": "hetu — cause; reason · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -12049,7 +12049,7 @@ window.SONG_LINES = {
         "roman": "mahīdharo",
         "citationRoman": "mahīdharaḥ",
         "deva": "महीधरः",
-        "gloss": "Bearer of the earth",
+        "gloss": "He who holds the earth as its mountains",
         "analysis": "mahī — earth · dhara — bearing; supporting · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -12156,8 +12156,8 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "udbhavaḥ , kṣobhaṇo devaḥ śrīgarbhaḥ parameśvaraḥ karaṇaṃ kāraṇaṃ kartā vikartā gahano guhaḥ",
-    "english": "{0:The source of creation} · {1:He who stirs creation into motion} · {2:The radiant God} · {3:He who holds splendour within} · {4:The supreme Lord} · {5:The instrument} · {6:The cause} · {7:The doer} · {8:Maker of manifold forms} · {9:The unfathomable one} · {10:He hidden from sight}",
+    "roman": "udbhavaḥ kṣobhaṇo devaḥ śrīgarbhaḥ parameśvaraḥ karaṇaṃ kāraṇaṃ kartā vikartā gahano guhaḥ",
+    "english": "{0:The source of creation} · {1:He who stirs creation into motion} · {2:The radiant God} · {3:He who holds splendour within} · {4:The supreme Lord} · {5:The instrument} · {6:The cause} · {7:The doer} · {8:Maker of manifold forms} · {9:The unfathomable one} · {10:He who hides himself}",
     "words": [
       {
         "roman": "udbhavaḥ",
@@ -12169,7 +12169,7 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": ", kṣobhaṇo",
+        "roman": "kṣobhaṇo",
         "citationRoman": "kṣobhaṇaḥ",
         "deva": "क्षोभणः",
         "gloss": "He who stirs creation into motion",
@@ -12253,7 +12253,7 @@ window.SONG_LINES = {
         "roman": "guhaḥ",
         "citationRoman": "guhaḥ",
         "deva": "गुहः",
-        "gloss": "He hidden from sight",
+        "gloss": "He who hides his own nature by his māyā",
         "analysis": "guha — hidden one; cave-dweller · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -12323,7 +12323,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vyavasāyo vyavasthānaḥ saṃsthānaḥ sthānado dhruvaḥ pararddhiḥ paramaspaṣṭas tuṣṭaḥ puṣṭaḥ śubhekṣaṇaḥ",
-    "english": "{0:Resolute awareness} · {1:The foundation of order} · {2:The final resting place} · {3:Giver of each being's abode} · {4:The steadfast one} · {5:He of supreme prosperity} · {6:The supremely clear presence} · {7:The contented one} · {8:The ever-full one} · {9:He whose gaze brings good}",
+    "english": "{0:Resolute awareness} · {1:The foundation of order} · {2:He in whom all things end} · {3:Giver of each being's abode} · {4:The enduring one} · {5:He of supreme prosperity} · {6:The supremely clear presence} · {7:The contented one} · {8:The ever-full one} · {9:He whose gaze brings good}",
     "words": [
       {
         "roman": "vyavasāyo",
@@ -12347,7 +12347,7 @@ window.SONG_LINES = {
         "roman": "saṃsthānaḥ",
         "citationRoman": "saṃsthānaḥ",
         "deva": "संस्थानः",
-        "gloss": "The final resting place",
+        "gloss": "He in whom beings come to rest at dissolution",
         "analysis": "saṃsthāna — \"The Ultimate Authority, State or Goal.\" · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -12365,7 +12365,7 @@ window.SONG_LINES = {
         "roman": "dhruvaḥ",
         "citationRoman": "dhruvaḥ",
         "deva": "ध्रुवः",
-        "gloss": "The steadfast one",
+        "gloss": "The enduring one, who never perishes",
         "analysis": "dhruva — The stable · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -12664,7 +12664,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vaikuṇṭhaḥ puruṣaḥ prāṇaḥ prāṇadaḥ praṇavaḥ pṛthuḥ hiraṇyagarbhaḥ śatrughno vyāpto vāyur adhokṣajaḥ",
-    "english": "{0:Vaikuṇṭha, who orders the elements of creation} · {1:The indwelling Person} · {2:Life-breath} · {3:He who withdraws life-breath} · {4:Praṇava, the sacred Oṃ} · {5:The vast one} · {6:Hiraṇyagarbha, the golden womb of creation} · {7:Destroyer of enemies} · {8:The all-pervading one} · {9:The wind} · {10:Adhokṣaja, beyond the reach of the senses}",
+    "english": "{0:Vaikuṇṭha, who orders the elements of creation} · {1:The indwelling Person} · {2:Life-breath} · {3:He who withdraws life-breath} · {4:Praṇava, the sacred Oṃ} · {5:The vast one} · {6:Hiraṇyagarbha, source of the golden egg} · {7:Destroyer of enemies} · {8:He who pervades every effect as its cause} · {9:The wind that carries fragrance} · {10:Adhokṣaja, beyond the reach of the senses}",
     "words": [
       {
         "roman": "vaikuṇṭhaḥ",
@@ -12724,7 +12724,7 @@ window.SONG_LINES = {
         "roman": "hiraṇyagarbhaḥ",
         "citationRoman": "hiraṇyagarbhaḥ",
         "deva": "हिरण्यगर्भः",
-        "gloss": "the golden womb of creation; Hiraṇyagarbha",
+        "gloss": "he from whose power the golden egg was born; Hiraṇyagarbha",
         "analysis": "hiraṇya — golden · garbha — womb; embryo; interior · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -12742,7 +12742,7 @@ window.SONG_LINES = {
         "roman": "vyāpto",
         "citationRoman": "vyāptaḥ",
         "deva": "व्याप्तः",
-        "gloss": "The all-pervading one",
+        "gloss": "He who pervades every effect as its cause",
         "analysis": "vi-āpta — pervaded; extended throughout · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -12751,7 +12751,7 @@ window.SONG_LINES = {
         "roman": "vāyur",
         "citationRoman": "vāyuḥ",
         "deva": "वायुः",
-        "gloss": "The wind",
+        "gloss": "The wind that carries the earth’s pure fragrance",
         "analysis": "vāyu — wind; air · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -13124,7 +13124,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "anirviṇṇaḥ sthaviṣṭho 'bhūr dharmayūpo mahāmakhaḥ nakṣatranemir nakṣatrī kṣamaḥ kṣāmaḥ samīhanaḥ",
-    "english": "{0:He never disheartened} · {1:The vast cosmic form} · {2:The unborn one} · {3:The sacrificial post to which righteous deeds are bound} · {4:The great sacrifice} · {5:The rim of the wheel of stars} · {6:The moon, Lord of the stars} · {7:The capable and patient one} · {8:He remaining when all forms have dwindled} · {9:He whose endeavour is auspicious}",
+    "english": "{0:He never disheartened} · {1:The most massive one} · {2:He without birth} · {3:The sacrificial post to which righteous deeds are bound} · {4:He in whom sacrifices become great} · {5:The rim of the wheel of stars} · {6:The moon, Lord of the stars} · {7:The capable and patient one} · {8:He remaining when all forms have dwindled} · {9:He whose endeavour is auspicious}",
     "words": [
       {
         "roman": "anirviṇṇaḥ",
@@ -13139,7 +13139,7 @@ window.SONG_LINES = {
         "roman": "sthaviṣṭho",
         "citationRoman": "sthaviṣṭhaḥ",
         "deva": "स्थविष्ठः",
-        "gloss": "The vast cosmic form",
+        "gloss": "Most massive; his body is the universe",
         "analysis": "sthaviṣṭha — very massive; grossest · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -13148,7 +13148,7 @@ window.SONG_LINES = {
         "roman": "'bhūr",
         "citationRoman": "abhūḥ",
         "deva": "अभूः",
-        "gloss": "The unborn one",
+        "gloss": "He without birth",
         "analysis": "a — not; un- · bhū — coming into being; birth · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -13166,7 +13166,7 @@ window.SONG_LINES = {
         "roman": "mahāmakhaḥ",
         "citationRoman": "mahāmakhaḥ",
         "deva": "महामखः",
-        "gloss": "The great sacrifice",
+        "gloss": "He in whom sacrifices, once offered, become great and yield liberation",
         "analysis": "mahā — great · makha — sacrifice; sacrificial rite · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -13292,7 +13292,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yajña ijyo mahejyaś kratuḥ satraṃ satāṃ gatiḥ sarvadarśī vimuktātmā sarvajño jñānamuttamam",
-    "english": "{0:Sacrifice itself} · {1:He worthy of worship} · {2:He supremely worthy of worship} · {3:The sacrificial rite} · {4:The sacred sacrificial assembly} · {5:The refuge of the good} · {6:The all-seeing one} · {7:The ever-free Self} · {8:The all-knowing one} · {9:Supreme knowledge}",
+    "english": "{0:Sacrifice itself} · {1:He worthy of worship} · {2:He supremely worthy of worship} · {3:The sacrificial rite} · {4:The sacred sacrificial assembly} · {5:The refuge of the good} · {6:The seer of all} · {7:The ever-free Self} · {8:The all-knowing one} · {9:Supreme knowledge}",
     "words": [
       {
         "roman": "yajña",
@@ -13352,8 +13352,8 @@ window.SONG_LINES = {
         "roman": "sarvadarśī",
         "citationRoman": "sarva-darśī",
         "deva": "सर्व-दर्शी",
-        "gloss": "The all-seeing one",
-        "analysis": "sarva — all; every · darśin — knowing, understanding, (G), ii, 64, 3 · nominative singular masculine",
+        "gloss": "The seer of all",
+        "analysis": "sarva — all · darśin — seeing · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13449,7 +13449,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "suvrataḥ sumukhaḥ sūkṣmaḥ sughoṣaḥ sukhadaḥ suhṛt manoharo jitakrodho vīrabāhur vidāraṇaḥ",
-    "english": "{0:He of the holy vow} · {1:He of the beautiful face} · {2:The subtle one} · {3:He of the sacred sound} · {4:Giver of happiness} · {5:The friend} · {6:Captivator of the heart} · {7:He who has conquered anger} · {8:He of mighty arms} · {9:He who tears evil apart}",
+    "english": "{0:He of the holy vow} · {1:He of the beautiful face} · {2:The subtle one} · {3:He of the sacred sound} · {4:Giver of happiness} · {5:The friend} · {6:Captivator of the heart} · {7:He who has conquered anger} · {8:He of mighty arms} · {9:He who tears the unrighteous apart}",
     "words": [
       {
         "roman": "suvrataḥ",
@@ -13536,7 +13536,7 @@ window.SONG_LINES = {
         "roman": "vidāraṇaḥ",
         "citationRoman": "vidāraṇaḥ",
         "deva": "विदारणः",
-        "gloss": "He who tears evil apart",
+        "gloss": "He who tears the unrighteous apart",
         "analysis": "vidāraṇa — splitting; tearing apart · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -13611,7 +13611,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāpanaḥ svavaśo vyāpī naikātmā naikakarmakṛt vatsaro vatsalo vatsī ratnagarbho dhaneśvaraḥ",
-    "english": "{0:He who brings sleep} · {1:The independent one} · {2:The all-pervading one} · {3:He manifest as many selves} · {4:Doer of manifold deeds} · {5:The year, dwelling place of all} · {6:He tender toward devotees} · {7:Keeper of the calves, father of creatures} · {8:The jewel-bearing ocean} · {9:Lord of wealth}",
+    "english": "{0:He who brings sleep} · {1:The independent one} · {2:The all-pervading one} · {3:He manifest as many selves} · {4:Doer of manifold deeds} · {5:The year, dwelling place of all} · {6:The tenderly loving one} · {7:Keeper of the calves, father of creatures} · {8:The jewel-bearing ocean} · {9:Lord of wealth}",
     "words": [
       {
         "roman": "svāpanaḥ",
@@ -13671,7 +13671,7 @@ window.SONG_LINES = {
         "roman": "vatsalo",
         "citationRoman": "vatsalaḥ",
         "deva": "वत्सलः",
-        "gloss": "He tender toward devotees",
+        "gloss": "The tenderly loving one",
         "analysis": "vatsala — The Supremely affectionate · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -14464,14 +14464,14 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ajo mahārhaḥ svābhāvyo jitāmitraḥ pramodanaḥ ānando nandano nandaḥ satyadharmā trivikramaḥ",
-    "english": "{0:The unborn one} · {1:He worthy of great worship} · {2:He perfect by his own nature} · {3:Conqueror of inner and outer foes} · {4:He who rejoices and gives joy} · {5:Bliss} · {6:Giver of delight} · {7:He abounding in joy} · {8:He whose virtues are true} · {9:Trivikrama, who strides across the three worlds}",
+    "english": "{0:Kāma, born of Viṣṇu} · {1:He worthy of great worship} · {2:He perfect by his own nature} · {3:Conqueror of inner and outer foes} · {4:He who rejoices and gives joy} · {5:Bliss} · {6:Giver of delight} · {7:He abounding in joy} · {8:He whose virtues are true} · {9:Trivikrama, who strides across the three worlds}",
     "words": [
       {
         "roman": "ajo",
         "citationRoman": "ajaḥ",
         "deva": "अजः",
-        "gloss": "The unborn one",
-        "analysis": "aja — Unborn · nominative singular masculine",
+        "gloss": "born of a, Viṣṇu; love; Kāma",
+        "analysis": "a — Viṣṇu · √jan — to be born · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -14887,13 +14887,13 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vedhāḥ svāṅgo 'jitaḥ kṛṣṇo dṛḍhaḥ saṅkarṣaṇo'cyutaḥ varuṇo vāruṇo vṛkṣaḥ puṣkarākṣo mahāmanāḥ",
-    "english": "{0:The creator} · {1:He whose own body is his instrument} · {2:The unconquered one} · {3:Kṛṣṇa Dvaipāyana, the dark sage Vyāsa} · {4:The firm one} · {5:Saṅkarṣaṇa, who draws all into himself and never falls} · {6:Varuṇa, the setting sun} · {7:The son of Varuṇa} · {8:The steadfast tree} · {9:The lotus-eyed one} · {10:He of the great mind}",
+    "english": "{0:He who makes and ordains} · {1:He whose own body is his instrument} · {2:The unconquered one} · {3:Kṛṣṇa Dvaipāyana, the dark sage Vyāsa} · {4:The firm one} · {5:Saṅkarṣaṇa, who draws all into himself and never falls} · {6:Varuṇa, the setting sun} · {7:The son of Varuṇa} · {8:The steadfast tree} · {9:The lotus-eyed one} · {10:He of the great mind}",
     "words": [
       {
         "roman": "vedhāḥ",
         "citationRoman": "vedhāḥ",
         "deva": "वेधाः",
-        "gloss": "The creator",
+        "gloss": "He who makes and ordains",
         "analysis": "vedhas — creator of the universe · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -15172,7 +15172,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sudhanvā khaṇḍaparaśur dāruṇo draviṇapradaḥ divaspṛk sarvadṛgvyāso vācaspatirayonijaḥ",
-    "english": "{0:Bearer of the splendid bow} · {1:Paraśurāma, wielder of the cleaving axe} · {2:He fearsome to the unrighteous} · {3:Giver of wealth} · {4:He who touches the sky} · {5:The all-seeing Vyāsa} · {6:Lord of speech, born from no womb}",
+    "english": "{0:Bearer of the splendid bow} · {1:Paraśurāma, wielder of the cleaving axe} · {2:He fearsome to the unrighteous} · {3:Giver of riches} · {4:He who touches the sky} · {5:The all-seeing Vyāsa} · {6:Lord of speech, born from no womb}",
     "words": [
       {
         "roman": "sudhanvā",
@@ -15205,7 +15205,7 @@ window.SONG_LINES = {
         "roman": "draviṇapradaḥ",
         "citationRoman": "draviṇapradaḥ",
         "deva": "द्रविणप्रदः",
-        "gloss": "Giver of wealth",
+        "gloss": "Giver of riches",
         "analysis": "draviṇaprada — giving wealth · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -15929,7 +15929,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svakṣaḥ svaṅgaḥ śatānando nandir jyotirgaṇeśvaraḥ vijitātmā vidheyātmā satkīrtiś chinnasaṃśayaḥ",
-    "english": "{0:He of beautiful eyes} · {1:He of beautiful limbs} · {2:He whose bliss takes a hundred forms} · {3:Delight itself} · {4:Lord of the hosts of lights} · {5:He who has mastered his mind} · {6:He subject to none} · {7:He of true renown} · {8:He whose doubts are cut away}",
+    "english": "{0:He of beautiful eyes} · {1:He of graceful limbs} · {2:He whose bliss takes a hundred forms} · {3:Delight itself} · {4:Lord of the hosts of lights} · {5:He who has mastered his mind} · {6:He subject to none} · {7:He of true renown} · {8:He whose doubts are cut away}",
     "words": [
       {
         "roman": "svakṣaḥ",
@@ -15944,7 +15944,7 @@ window.SONG_LINES = {
         "roman": "svaṅgaḥ",
         "citationRoman": "svaṅgaḥ",
         "deva": "स्वङ्गः",
-        "gloss": "He of beautiful limbs",
+        "gloss": "He of graceful limbs",
         "analysis": "svaṅga — having a beautiful body, well-shaped, fair-limbed · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -15989,7 +15989,7 @@ window.SONG_LINES = {
         "roman": "vidheyātmā",
         "citationRoman": "vidheyātmā",
         "deva": "विधेयात्मा",
-        "gloss": "Avidheyātmā: he whose own being is subject to no one; the initial a joins the preceding ā in the native text",
+        "gloss": "He whose being is subject to none: a-vidheya",
         "analysis": "avidheyātman — whose self or nature is not subject to another · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -16066,7 +16066,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "udīrṇaḥ sarvataścakṣur anīśaḥ śāśvatasthiraḥ bhūśayo bhūṣaṇo bhūtir viśokaḥ śokanāśanaḥ",
-    "english": "{0:The exalted one} · {1:He whose eyes are everywhere} · {2:He with no ruler above him} · {3:The eternally steadfast one} · {4:Rāma, reclining on the earth} · {5:Adornment of the world} · {6:Being and splendour} · {7:He free from sorrow} · {8:Destroyer of sorrow}",
+    "english": "{0:The exalted one} · {1:He whose eyes are everywhere} · {2:He with no ruler above him} · {3:The eternally steadfast one} · {4:Rāma, reclining on the earth} · {5:Adornment of the world} · {6:Being and splendour} · {7:The sorrowless one} · {8:Destroyer of sorrow}",
     "words": [
       {
         "roman": "udīrṇaḥ",
@@ -16135,8 +16135,8 @@ window.SONG_LINES = {
         "roman": "viśokaḥ",
         "citationRoman": "viśokaḥ",
         "deva": "विशोकः",
-        "gloss": "He free from sorrow",
-        "analysis": "vi — apart; distinctly · śoka — sorrow, affliction, anguish, pain, trouble, grief for (gen · nominative singular masculine",
+        "gloss": "The sorrowless one",
+        "analysis": "vi — without · śoka — sorrow · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16198,13 +16198,13 @@ window.SONG_LINES = {
       }
     ],
     "roman": "arciṣmān arcitaḥ kumbho viśuddhātmā viśodhanaḥ aniruddho 'pratirathaḥ pradyumno 'mitavikramaḥ",
-    "english": "{0:The radiant one} · {1:The worshipped one} · {2:The pot that holds all} · {3:The wholly pure Self} · {4:The purifier} · {5:Aniruddha, the unobstructed manifestation} · {6:He with no rival in battle} · {7:Pradyumna, rich in splendour} · {8:He of immeasurable valour}",
+    "english": "{0:He whose rays light sun and moon} · {1:The worshipped one} · {2:The pot that holds all} · {3:The wholly pure Self} · {4:He who cleanses of sin} · {5:Aniruddha, the unobstructed manifestation} · {6:He with no rival in battle} · {7:Pradyumna, rich in splendour} · {8:He of immeasurable valour}",
     "words": [
       {
         "roman": "arciṣmān",
         "citationRoman": "arciṣmān",
         "deva": "अर्चिष्मान्",
-        "gloss": "The radiant one",
+        "gloss": "He of flaming rays, by which sun and moon shine",
         "analysis": "arciṣmat — The Effulgent · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -16240,7 +16240,7 @@ window.SONG_LINES = {
         "roman": "viśodhanaḥ",
         "citationRoman": "viśodhanaḥ",
         "deva": "विशोधनः",
-        "gloss": "The purifier",
+        "gloss": "He who cleanses of sin those who merely remember him",
         "analysis": "viśodhana — The Great Purifier · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -16645,7 +16645,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "brahmaṇyo brahmakṛd brahmā brahma brahmavivardhanaḥ brahmavid brāhmaṇo brahmī brahmajño brāhmaṇapriyaḥ",
-    "english": "{0:Friend of sacred learning} · {1:Creator of sacred knowledge} · {2:Brahmā, the creator} · {3:Brahman, the boundless reality} · {4:Nourisher of sacred learning} · {5:Knower of the Veda} · {6:The Brāhmaṇa who teaches the Veda} · {7:He possessed of sacred knowledge} · {8:He who knows the Vedas as his own Self} · {9:Beloved of the Brāhmaṇas}",
+    "english": "{0:Friend of sacred learning} · {1:Creator of sacred knowledge} · {2:Brahmā, the creator} · {3:Brahman, the boundless reality} · {4:Nourisher of sacred learning} · {5:Knower of the Veda and its meaning} · {6:The Brāhmaṇa who teaches the Veda} · {7:He possessed of sacred knowledge} · {8:He who knows the Vedas as his own Self} · {9:Beloved of the Brāhmaṇas}",
     "words": [
       {
         "roman": "brahmaṇyo",
@@ -16696,7 +16696,7 @@ window.SONG_LINES = {
         "roman": "brahmavid",
         "citationRoman": "brahmavit",
         "deva": "ब्रह्मवित्",
-        "gloss": "Knower of the Veda",
+        "gloss": "Knower of the Veda and its meaning",
         "analysis": "brahma — the Veda and its meaning · vid — knowing; knower · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -16790,7 +16790,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahākramo mahākarmā mahātejā mahoragaḥ mahākratur mahāyajvā mahāyajño mahāhaviḥ",
-    "english": "{0:He of the great stride} · {1:Doer of great deeds} · {2:He of great radiance} · {3:The great serpent} · {4:The great sacrificial rite} · {5:The great sacrificer} · {6:The great sacrifice} · {7:The great offering}",
+    "english": "{0:He of the great stride} · {1:Doer of great deeds} · {2:He of great brilliance} · {3:The great serpent} · {4:The great sacrificial rite} · {5:The great sacrificer} · {6:The great sacrifice} · {7:The great offering}",
     "words": [
       {
         "roman": "mahākramo",
@@ -16814,7 +16814,7 @@ window.SONG_LINES = {
         "roman": "mahātejā",
         "citationRoman": "mahātejāḥ",
         "deva": "महातेजाः",
-        "gloss": "He of great radiance",
+        "gloss": "He of great brilliance, by which the sun blazes",
         "analysis": "mahā — great · tejas — radiance; energy · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -17806,7 +17806,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "suvarṇavarṇo hemāṅgo varāṅgaś candanāṅgadī vīrahā viṣamaḥ śūnyo ghṛtāśīr acalaś calaḥ",
-    "english": "{0:The golden-hued one} · {1:He of golden limbs} · {2:He of beautiful limbs} · {3:Wearer of lovely armlets} · {4:Slayer of mighty foes} · {5:The unequalled one} · {6:The void} · {7:He whose desires have melted away} · {8:The unmoving one} · {9:The moving one}",
+    "english": "{0:The golden-hued one} · {1:He of golden limbs} · {2:He of noble limbs} · {3:Wearer of lovely armlets} · {4:Slayer of mighty foes} · {5:The unequalled one} · {6:The void} · {7:He whose desires have melted away} · {8:The unmoving one} · {9:The moving one}",
     "words": [
       {
         "roman": "suvarṇavarṇo",
@@ -17830,7 +17830,7 @@ window.SONG_LINES = {
         "roman": "varāṅgaś",
         "citationRoman": "varāṅgaḥ",
         "deva": "वराङ्गः",
-        "gloss": "He of beautiful limbs",
+        "gloss": "He whose limbs are choice and beautiful",
         "analysis": "varāṅga — With beautiful limbs · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -17968,7 +17968,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "amānī mānado mānyo lokasvāmī trilokadhṛk sumedhā medhajo dhanyaḥ satyamedhā dharādharaḥ",
-    "english": "{0:He free from pride} · {1:Giver of honour} · {2:He worthy of honour} · {3:Lord of the worlds} · {4:Upholder of the three worlds} · {5:He of noble understanding} · {6:He born of sacrifice} · {7:The blessed one} · {8:He of unfailing understanding} · {9:Bearer of the earth}",
+    "english": "{0:He free from pride} · {1:Giver of honour} · {2:He worthy of honour} · {3:Master of the worlds} · {4:Upholder of the three worlds} · {5:He of noble understanding} · {6:He born of sacrifice} · {7:The blessed one} · {8:He of unfailing understanding} · {9:Supporter of the earth}",
     "words": [
       {
         "roman": "amānī",
@@ -18001,7 +18001,7 @@ window.SONG_LINES = {
         "roman": "lokasvāmī",
         "citationRoman": "lokasvāmī",
         "deva": "लोकस्वामी",
-        "gloss": "Lord of the worlds",
+        "gloss": "Master of the worlds",
         "analysis": "lokasvāmī — “Lord of the Universe.” · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -18055,7 +18055,7 @@ window.SONG_LINES = {
         "roman": "dharādharaḥ",
         "citationRoman": "dharādharaḥ",
         "deva": "धराधरः",
-        "gloss": "Bearer of the earth",
+        "gloss": "Supporter of the earth through his portions, such as Śeṣa",
         "analysis": "dharā — the earth · dhara — bearing; supporting · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -18364,14 +18364,14 @@ window.SONG_LINES = {
       }
     ],
     "roman": "samāvarto 'nivṛttātmā durjayo duratikramaḥ durlabho durgamo durgo durāvāso durārihā",
-    "english": "{0:He who turns the wheel of existence} · {1:He whose presence is never withdrawn} · {2:The invincible one} · {3:He whose command cannot be overstepped} · {4:He difficult to attain} · {5:He difficult to approach} · {6:The fortress hard to enter} · {7:He difficult to lodge in the heart} · {8:Slayer of formidable foes}",
+    "english": "{0:He who skilfully turns the wheel of existence} · {1:He whose presence is never withdrawn} · {2:The invincible one} · {3:He whose command cannot be overstepped} · {4:He difficult to attain} · {5:He difficult to approach} · {6:The fortress hard to enter} · {7:He difficult to lodge in the heart} · {8:Slayer of formidable foes}",
     "words": [
       {
         "roman": "samāvarto",
         "citationRoman": "samāvartaḥ",
         "deva": "समावर्तः",
-        "gloss": "He who turns the wheel of existence",
-        "analysis": "samāvarta — turning back; return · nominative singular masculine",
+        "gloss": "He who skilfully turns the wheel of existence",
+        "analysis": "sam — well · ā + √vṛt — to turn round · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18644,14 +18644,14 @@ window.SONG_LINES = {
       }
     ],
     "roman": "udbhavaḥ sundaraḥ sundo ratnanābhaḥ sulocanaḥ arko vājasanaḥ śṛṅgī jayantaḥ sarvavijjayī",
-    "english": "{0:Source of all arising} · {1:The beautiful one} · {2:The tender-hearted one} · {3:He whose navel is like a jewel} · {4:He of lovely eyes} · {5:The radiant sun} · {6:Giver of nourishment} · {7:The horned Fish} · {8:The victorious one} · {9:The all-knowing conqueror}",
+    "english": "{0:He of surpassing birth} · {1:He lovely beyond all} · {2:The tender-hearted one} · {3:He whose navel is like a jewel} · {4:He of lovely eyes} · {5:He whom even the worshipful worship} · {6:Giver of nourishment} · {7:The horned Fish} · {8:The victorious one} · {9:The all-knowing conqueror}",
     "words": [
       {
         "roman": "udbhavaḥ",
         "citationRoman": "udbhavaḥ",
         "deva": "उद्भवः",
-        "gloss": "Source of all arising",
-        "analysis": "udbhava — The ultimate source\" · nominative singular masculine",
+        "gloss": "He whose birth, taken by his own will, surpasses all",
+        "analysis": "ud — surpassing · bhava — birth · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18659,7 +18659,7 @@ window.SONG_LINES = {
         "roman": "sundaraḥ",
         "citationRoman": "sundaraḥ",
         "deva": "सुन्दरः",
-        "gloss": "The beautiful one",
+        "gloss": "He lovely beyond all",
         "analysis": "sundara — Of unrivalled beauty · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -18695,8 +18695,8 @@ window.SONG_LINES = {
         "roman": "arko",
         "citationRoman": "arkaḥ",
         "deva": "अर्कः",
-        "gloss": "The radiant sun",
-        "analysis": "arka — sun-form · nominative singular masculine",
+        "gloss": "He to be worshipped even by Brahmā and the gods",
+        "analysis": "√arc — to worship · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18908,7 +18908,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kumudaḥ kundaraḥ kundaḥ parjanyaḥ pāvano 'nilaḥ amṛtāśo 'mṛtavapuḥ sarvajñaḥ sarvatomukhaḥ",
-    "english": "{0:He who gladdens the earth} · {1:The Boar who tears through the earth} · {2:He pure as white jasmine} · {3:The raincloud} · {4:The purifier} · {5:The wind} · {6:He who drinks nectar} · {7:He whose body is immortal} · {8:The all-knowing one} · {9:He whose faces are everywhere}",
+    "english": "{0:He who gladdens the earth} · {1:The Boar who tears through the earth} · {2:He pure as white jasmine} · {3:The raincloud} · {4:The purifier} · {5:He whom none impels} · {6:He who drinks nectar} · {7:He whose body is immortal} · {8:The all-knowing one} · {9:He whose faces are everywhere}",
     "words": [
       {
         "roman": "kumudaḥ",
@@ -18959,8 +18959,8 @@ window.SONG_LINES = {
         "roman": "'nilaḥ",
         "citationRoman": "anilaḥ",
         "deva": "अनिलः",
-        "gloss": "The wind",
-        "analysis": "anila — Like the atmospheric air the Lord is the life-giver everywhere, and also He is All-pervading · nominative singular masculine",
+        "gloss": "He whom none impels; ever awake; easy for devotees to reach",
+        "analysis": "an — not · √il — to impel · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19176,13 +19176,13 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sahasrārciḥ saptajihvaḥ saptaidhāḥ saptavāhanaḥ amūrtir anagho 'cintyo bhayakṛd bhayanāśanaḥ",
-    "english": "{0:He of a thousand rays} · {1:He of seven tongues of flame} · {2:He of seven flames} · {3:He drawn by seven horses} · {4:The formless one} · {5:The sinless one} · {6:He beyond thought} · {7:He who awakens fear} · {8:Destroyer of fear}",
+    "english": "{0:He of a thousand flames} · {1:He of seven tongues of flame} · {2:He of seven flames} · {3:He drawn by seven horses} · {4:The formless one} · {5:The sinless one} · {6:He beyond thought} · {7:He who awakens fear} · {8:Destroyer of fear}",
     "words": [
       {
         "roman": "sahasrārciḥ",
         "citationRoman": "sahasrārciḥ",
         "deva": "सहस्रार्चिः",
-        "gloss": "He of a thousand rays",
+        "gloss": "He of a thousand flames",
         "analysis": "sahasrārcis — He Who in His Effulgence has thousands of rays · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -19326,7 +19326,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aṇur bṛhat kṛśaḥ sthūlo guṇabhṛn nirguṇo mahān adhṛtaḥ svadhṛtaḥ svāsyaḥ prāgvaṃśo vaṃśavardhanaḥ",
-    "english": "{0:The minute} · {1:The vast} · {2:The slender} · {3:The massive} · {4:Bearer of the qualities} · {5:He beyond all qualities} · {6:The great one} · {7:He supported by none} · {8:The self-supported one} · {9:He of the beautiful face} · {10:Source of the ancient lineage} · {11:He who extends the lineage}",
+    "english": "{0:The minute} · {1:The vast} · {2:The slender} · {3:The massive} · {4:Bearer of the qualities} · {5:He beyond all qualities} · {6:The great one} · {7:He supported by none} · {8:The self-supported one} · {9:He of the lovely mouth} · {10:He whose lineage came first} · {11:He who extends the lineage}",
     "words": [
       {
         "roman": "aṇur",
@@ -19413,7 +19413,7 @@ window.SONG_LINES = {
         "roman": "svāsyaḥ",
         "citationRoman": "svāsyaḥ",
         "deva": "स्वास्यः",
-        "gloss": "He of the beautiful face",
+        "gloss": "He of the lovely mouth, from which the Veda came",
         "analysis": "svāsya — “One Who has an Effulgent Face.” · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -19422,7 +19422,7 @@ window.SONG_LINES = {
         "roman": "prāgvaṃśo",
         "citationRoman": "prāgvaṃśaḥ",
         "deva": "प्राग्वंशः",
-        "gloss": "Source of the ancient lineage",
+        "gloss": "He whose lineage, the universe, came before all others",
         "analysis": "prāg — forward; eastward; before · vaṃśa — bamboo cane; lineage · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -19505,14 +19505,14 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "bhārabhṛt kathito yogī yogīśaḥ sarvakāmadaḥ āśramaḥ śramaṇaḥ , kṣāmaḥ suparṇo vāyuvāhanaḥ",
-    "english": "{0:Bearer of all burdens} · {1:He whom the scriptures proclaim} · {2:The yogi} · {3:Lord of yogis} · {4:Fulfiller of every longing} · {5:The refuge of rest} · {6:He who makes worldly beings toil} · {7:He who reduces all at dissolution} · {8:The fair-leaved tree} · {9:He who sets the wind in motion}",
+    "roman": "bhārabhṛt kathito yogī yogīśaḥ sarvakāmadaḥ āśramaḥ śramaṇaḥ kṣāmaḥ suparṇo vāyuvāhanaḥ",
+    "english": "{0:Bearer of the earth’s burden} · {1:He whom the scriptures proclaim} · {2:The yogi} · {3:Lord of yogis} · {4:Fulfiller of every longing} · {5:The refuge of rest} · {6:He who makes worldly beings toil} · {7:He who reduces all at dissolution} · {8:The fair-leaved tree} · {9:He who sets the wind in motion}",
     "words": [
       {
         "roman": "bhārabhṛt",
         "citationRoman": "bhārabhṛt",
         "deva": "भारभृत्",
-        "gloss": "Bearer of all burdens",
+        "gloss": "Bearer of the earth’s burden, as the serpent Ananta",
         "analysis": "bhāra — burden; load; weight · bhṛt — bearing; supporting · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -19572,7 +19572,7 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": ", kṣāmaḥ",
+        "roman": "kṣāmaḥ",
         "citationRoman": "kṣāmaḥ",
         "deva": "क्षामः",
         "gloss": "He who reduces all at dissolution",
@@ -19658,7 +19658,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dhanurdharo dhanurvedo daṇḍo damayitā damaḥ aparājitaḥ sarvasaho niyantā 'niyamo yamaḥ",
-    "english": "{0:Bearer of the bow} · {1:Master of the bow’s lore} · {2:The rod of discipline} · {3:He who subdues} · {4:Self-restraint} · {5:The unconquered one} · {6:He who can bear all} · {7:The ruler} · {8:He ruled by none} · {9:He beyond death}",
+    "english": "{0:Bearer of the bow} · {1:Master of the bow’s lore} · {2:The rod of discipline} · {3:He who subdues} · {4:The restraint that discipline brings} · {5:The undefeated one} · {6:He who can bear all} · {7:The ruler} · {8:He ruled by none} · {9:He beyond death}",
     "words": [
       {
         "roman": "dhanurdharo",
@@ -19700,7 +19700,7 @@ window.SONG_LINES = {
         "roman": "damaḥ",
         "citationRoman": "damaḥ",
         "deva": "दमः",
-        "gloss": "Self-restraint",
+        "gloss": "Self-restraint, the fruit of discipline in those subdued",
         "analysis": "dama — restraint; self-control · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -19709,7 +19709,7 @@ window.SONG_LINES = {
         "roman": "aparājitaḥ",
         "citationRoman": "aparājitaḥ",
         "deva": "अपराजितः",
-        "gloss": "The unconquered one",
+        "gloss": "The undefeated one",
         "analysis": "aparājita — The Invincible · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -19745,7 +19745,7 @@ window.SONG_LINES = {
         "roman": "yamaḥ",
         "citationRoman": "ayamaḥ",
         "deva": "अयमः",
-        "gloss": "He beyond death; the native text reads ayama, with its initial a joined to the preceding vowel",
+        "gloss": "He beyond death, with no Yama over him: a-yama",
         "analysis": "ayama — \"One Who knows no death.\" · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -19942,7 +19942,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vihāyasagatir jyotiḥ surucir hutabhug vibhuḥ ravir virocanaḥ sūryaḥ savitā ravilocanaḥ",
-    "english": "{0:He who moves through the sky} · {1:The light} · {2:He of lovely radiance} · {3:Enjoyer of the offerings} · {4:The all-pervading one} · {5:Ravi, the sun who draws up water} · {6:The radiant one} · {7:Sūrya, the nourishing sun} · {8:Savitṛ, the begetter} · {9:He whose eyes are the sun}",
+    "english": "{0:He who moves through the sky} · {1:The light} · {2:He of lovely radiance} · {3:Enjoyer of the offerings} · {4:The omnipresent one} · {5:Ravi, the sun who draws up water} · {6:He who shines in many ways} · {7:Sūrya, the nourishing sun} · {8:Savitṛ, the begetter} · {9:He whose eyes are the sun}",
     "words": [
       {
         "roman": "vihāyasagatir",
@@ -19984,7 +19984,7 @@ window.SONG_LINES = {
         "roman": "vibhuḥ",
         "citationRoman": "vibhuḥ",
         "deva": "विभुः",
-        "gloss": "The all-pervading one",
+        "gloss": "The omnipresent one",
         "analysis": "vibhū — All-pervading · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -20002,7 +20002,7 @@ window.SONG_LINES = {
         "roman": "virocanaḥ",
         "citationRoman": "virocanaḥ",
         "deva": "विरोचनः",
-        "gloss": "The radiant one",
+        "gloss": "He who shines in many ways: sun, moon and more",
         "analysis": "virocana — shining forth · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -20231,13 +20231,13 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sanāt sanātanatamaḥ kapilaḥ kapir avyayaḥ svastidaḥ svastikṛt svasti svastibhuk svastidakṣiṇaḥ",
-    "english": "{0:The ancient one} · {1:The most ancient one} · {2:Kapila, the tawny fire beneath the sea} · {3:Kapi, the sun who drinks the waters} · {4:The imperishable one} · {5:Giver of well-being} · {6:Maker of well-being} · {7:Well-being itself} · {8:Protector and enjoyer of well-being} · {9:He swift to bestow well-being}",
+    "english": "{0:Time everlasting} · {1:The most ancient one} · {2:Kapila, the tawny fire beneath the sea} · {3:Kapi, the sun who drinks the waters} · {4:The imperishable one} · {5:Giver of well-being} · {6:Maker of well-being} · {7:Well-being itself} · {8:Protector and enjoyer of well-being} · {9:He swift to bestow well-being}",
     "words": [
       {
         "roman": "sanāt",
         "citationRoman": "sanāt",
         "deva": "सनात्",
-        "gloss": "The ancient one",
+        "gloss": "From of old; time without beginning",
         "analysis": "sanāt — The Beginningless and the Endless factor is He · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -20522,7 +20522,7 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "akrūraḥ peśalo dakṣo dakṣiṇaḥ , kṣamiṇāṃ varaḥ vidvattamo vītabhayaḥ puṇyaśravaṇakīrtanaḥ",
+    "roman": "akrūraḥ peśalo dakṣo dakṣiṇaḥ kṣamiṇāṃ varaḥ vidvattamo vītabhayaḥ puṇyaśravaṇakīrtanaḥ",
     "english": "{0:He free of cruelty} · {1:The gracious one} · {2:The capable one} · {3:The dexterous one} · {4:Foremost among the forgiving} · {5:The most learned one} · {6:He free of fear} · {7:He whose praise, heard or sung, brings merit}",
     "words": [
       {
@@ -20562,7 +20562,7 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": ", kṣamiṇāṃ varaḥ",
+        "roman": "kṣamiṇāṃ varaḥ",
         "citationRoman": "kṣamiṇāṃ varaḥ",
         "deva": "क्षमिणां वरः",
         "gloss": "Foremost among the forgiving",
@@ -20661,7 +20661,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "uttāraṇo duṣkṛtihā puṇyo duḥsvapnanāśanaḥ vīrahā rakṣaṇaḥ santo jīvanaḥ paryavasthitaḥ",
-    "english": "{0:He who carries us across} · {1:Destroyer of evil deeds} · {2:The holy one} · {3:Destroyer of evil dreams} · {4:He who ends our wandering through rebirth} · {5:The protector} · {6:The good and saintly} · {7:Giver of life} · {8:He present all around}",
+    "english": "{0:He who carries us across} · {1:Destroyer of evil deeds} · {2:The holy one} · {3:Destroyer of evil dreams} · {4:He who ends our wandering through rebirth} · {5:The guardian} · {6:The good and saintly} · {7:He who keeps all alive} · {8:He present all around}",
     "words": [
       {
         "roman": "uttāraṇo",
@@ -20712,8 +20712,8 @@ window.SONG_LINES = {
         "roman": "rakṣaṇaḥ",
         "citationRoman": "rakṣaṇaḥ",
         "deva": "रक्षणः",
-        "gloss": "The protector",
-        "analysis": "rakṣaṇa — ‘protector’, N · nominative singular masculine",
+        "gloss": "The guardian of the three worlds",
+        "analysis": "√rakṣ — to protect · ana — agent suffix · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20730,7 +20730,7 @@ window.SONG_LINES = {
         "roman": "jīvanaḥ",
         "citationRoman": "jīvanaḥ",
         "deva": "जीवनः",
-        "gloss": "Giver of life",
+        "gloss": "He who keeps all beings alive as their life-breath",
         "analysis": "jīvana — life-giving; enlivening · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -20793,7 +20793,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "anantarūpo 'nantaśrīr jitamanyur bhayāpahaḥ caturaśro gabhīrātmā vidiśo vyādiśo diśaḥ",
-    "english": "{0:He of endless forms} · {1:He of endless splendour} · {2:He who has conquered anger} · {3:Remover of fear} · {4:He whose justice is even on every side} · {5:He of unfathomable depths} · {6:Giver of varied gifts} · {7:He who commands in many ways} · {8:He who assigns the fruits of deeds}",
+    "english": "{0:He of endless forms} · {1:He of endless splendour} · {2:He who has mastered his wrath} · {3:Remover of fear} · {4:He whose justice is even on every side} · {5:He of unfathomable depths} · {6:Giver of varied gifts} · {7:He who commands in many ways} · {8:He who assigns the fruits of deeds}",
     "words": [
       {
         "roman": "anantarūpo",
@@ -20817,7 +20817,7 @@ window.SONG_LINES = {
         "roman": "jitamanyur",
         "citationRoman": "jita-manyuḥ",
         "deva": "जित-मन्युः",
-        "gloss": "He who has conquered anger",
+        "gloss": "He who has mastered his wrath",
         "analysis": "jita — won, acquired, conquered, subdued · manyu — anger, wrath · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -21331,7 +21331,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhūrbhuvaḥsvastarus tāraḥ savitā prapitāmahaḥ yajño yajñapatir yajvā yajñāṅgo yajñavāhanaḥ",
-    "english": "{0:The tree of earth, midworld and heaven} · {1:He who carries us across} · {2:The begetter} · {3:The great-grandfather} · {4:The sacrifice} · {5:Lord of sacrifice} · {6:Performer of sacrifice} · {7:He whose limbs are the sacrifice} · {8:He who brings the sacrifice to fruition}",
+    "english": "{0:The tree of earth, midworld and heaven} · {1:The rescuer} · {2:The begetter} · {3:The great-grandfather} · {4:The sacrifice} · {5:Lord of sacrifice} · {6:Performer of sacrifice} · {7:He whose limbs are the sacrifice} · {8:He who brings the sacrifice to fruition}",
     "words": [
       {
         "roman": "bhūrbhuvaḥsvastarus",
@@ -21346,7 +21346,7 @@ window.SONG_LINES = {
         "roman": "tāraḥ",
         "citationRoman": "tāraḥ",
         "deva": "तारः",
-        "gloss": "He who carries us across",
+        "gloss": "He who rescues from the ocean of worldly existence",
         "analysis": "tāra — crossing aid; ferryman · nominative singular masculine",
         "concept_key": "",
         "preserve_in_english": false
@@ -21849,7 +21849,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvapraharaṇāyudhaḥ | oṃ nama iti ||",
-    "english": "{0:He for whom every implement is a weapon}. {1:Oṃ}; {3:thus we offer} {2:homage}.",
+    "english": "{0:He for whom every implement is a weapon}. {1:Oṃ}, {2:obeisance}: {3:thus it closes}.",
     "words": [
       {
         "roman": "sarvapraharaṇāyudhaḥ",
@@ -21882,7 +21882,7 @@ window.SONG_LINES = {
         "roman": "iti",
         "citationRoman": "iti",
         "deva": "इति",
-        "gloss": "thus",
+        "gloss": "thus; marks the close",
         "analysis": "",
         "concept_key": "",
         "preserve_in_english": false

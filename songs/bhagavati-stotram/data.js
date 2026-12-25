@@ -74,7 +74,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhagavatī",
-        "gloss": "Bhagavatī, the Goddess",
+        "gloss": "the blessed, majestic one; the Goddess; Bhagavatī",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -329,7 +329,7 @@
         {
           "operation": "remove",
           "tag": "Sītā",
-          "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचंद्रं भजे",
+          "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचन्द्रं भजे",
           "reason": "Jānakī occurs only in Jānakīnāyaka, an epithet of the worshipped Rāma. She has no independent invocation or action anywhere in the performed sequence. Other goddess subjects have independent evidence, including Lakṣmī dwelling in devotees’ houses and the address to Sarasvatī.",
           "lineId": "line-040"
         },
@@ -435,7 +435,7 @@
           "operation": "remove",
           "tag": "Śeṣa",
           "lineId": "line-040",
-          "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचंद्रं भजे",
+          "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचन्द्रं भजे",
           "reason": "This performed suite has substantial Sai ārati, Pandharpur identification/worship, independent Narayana surrender, Rama/Krishna bhajana and mantra, extended Datta meditation, and an actual Kubera homage-and-boon prayer. Retain those devotional sections; Śeṣa only illustrates inability to exhaust Sai’s praise."
         },
         {
@@ -568,7 +568,7 @@
           "operation": "remove",
           "tag": "Rāma",
           "lineId": "line-040",
-          "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचंद्रं भजे",
+          "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचन्द्रं भजे",
           "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
         },
         {
@@ -624,7 +624,7 @@
           "operation": "remove",
           "tag": "Kṛṣṇa",
           "lineId": "line-040",
-          "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचंद्रं भजे",
+          "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचन्द्रं भजे",
           "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
         },
         {
@@ -680,7 +680,7 @@
           "operation": "remove",
           "tag": "Viṣṇu",
           "lineId": "line-040",
-          "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचंद्रं भजे",
+          "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचन्द्रं भजे",
           "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
         },
         {
@@ -733,7 +733,7 @@
         "Kṛṣṇa",
         "Viṣṇu"
       ],
-      "performedSourcesSha256": "652987ad1b5a9aa6135d9fe7703196f15f0c148c6a74914adb79916aa2cb01ca"
+      "performedSourcesSha256": "9a261128c733087e272b089f57a14df2689db57962b5aba8f2e6b582208c7b96"
     },
     "doi-kar-teka-hei-matha": {
       "addTags": [
@@ -2334,7 +2334,7 @@
         {
           "operation": "remove",
           "tag": "Sītā",
-          "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचंद्रं भजे",
+          "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचन्द्रं भजे",
           "reason": "Jānakī occurs only in Jānakīnāyaka, identifying Rāma by his consort. All 249 stored definitions and the complete performed sequence were checked; no separate Sītā invocation or action occurs. The Śakti umbrella remains independently supported by Lakṣmī dwelling in devotees’ homes.",
           "lineId": "line-132"
         },
@@ -2454,7 +2454,7 @@
           "operation": "remove",
           "tag": "Kubera",
           "lineId": "line-139",
-          "source": "स मे कामान् कामकामाय मह्यं कामेश्वरो वैश्रवणो दधातु",
+          "source": "स मे कामान् कामकामाय मह्यम् कामेश्वरो वैश्रवणो दधातु",
           "reason": "The Kubera homage-and-wishes formula is genuinely performed, but it is one brief ritual insertion inside the extensive Sai arati suite. Under the stricter whole-performance discovery rule, it does not make this a Kubera-devoted song; this supersedes the previous rule that an independent salute-and-boon formula alone sufficed."
         },
         {
@@ -2524,7 +2524,7 @@
           "operation": "remove",
           "tag": "Viṭṭhala",
           "lineId": "line-139",
-          "source": "स मे कामान् कामकामाय मह्यं कामेश्वरो वैश्रवणो दधातु",
+          "source": "स मे कामान् कामकामाय मह्यम् कामेश्वरो वैश्रवणो दधातु",
           "reason": "The Shirdi-is-Pandharpur verse identifies Sai with Pandharpur’s Lord rather than developing independent Vitthala devotion. Retain Sai. The performed suite also includes actual Rama/Krishna chanting, Narayana offering, an extended Datta devotional hymn, and a separate Kubera boon prayer; these go beyond a roster of interchangeable names."
         },
         {
@@ -2552,7 +2552,7 @@
           "operation": "remove",
           "tag": "Rāma",
           "lineId": "line-132",
-          "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचंद्रं भजे",
+          "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचन्द्रं भजे",
           "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
         },
         {
@@ -2587,7 +2587,7 @@
           "operation": "remove",
           "tag": "Rāma",
           "lineId": "line-213",
-          "source": "स्वयं संभवं राममेवावतीर्णम्",
+          "source": "स्वयं सम्भवं राममेवावतीर्णम्",
           "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
         },
         {
@@ -2608,7 +2608,7 @@
           "operation": "remove",
           "tag": "Kṛṣṇa",
           "lineId": "line-132",
-          "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचंद्रं भजे",
+          "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचन्द्रं भजे",
           "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
         },
         {
@@ -2643,7 +2643,7 @@
           "operation": "remove",
           "tag": "Kṛṣṇa",
           "lineId": "line-213",
-          "source": "स्वयं संभवं राममेवावतीर्णम्",
+          "source": "स्वयं सम्भवं राममेवावतीर्णम्",
           "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
         },
         {
@@ -2664,7 +2664,7 @@
           "operation": "remove",
           "tag": "Viṣṇu",
           "lineId": "line-132",
-          "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचंद्रं भजे",
+          "source": "श्रीधरं माधवं गोपिकावल्लभं जानकीनायकं रामचन्द्रं भजे",
           "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
         },
         {
@@ -2699,7 +2699,7 @@
           "operation": "remove",
           "tag": "Viṣṇu",
           "lineId": "line-213",
-          "source": "स्वयं संभवं राममेवावतीर्णम्",
+          "source": "स्वयं सम्भवं राममेवावतीर्णम्",
           "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
         }
       ],
@@ -2719,7 +2719,7 @@
         "Kṛṣṇa",
         "Viṣṇu"
       ],
-      "performedSourcesSha256": "afd09bf1201e1e4469457da3316ac11ca726f1ac9e1d1a26543d98987fd33c0d"
+      "performedSourcesSha256": "f08052074c3576f3eb752e4648576269c04b2bb10f5d2a5e197fe5ae3ae1671c"
     },
     "kie-se-aamaku-paliba-kuha": {
       "addTags": [],
@@ -2791,7 +2791,7 @@
         {
           "operation": "remove",
           "tag": "Sītā",
-          "source": "जानकीनायकं रामचंद्रं भजे",
+          "source": "जानकीनायकं रामचन्द्रं भजे",
           "reason": "Jānakīnāyaka names the worshipped Rāmacandra as Jānakī’s husband; no independent Sītā subject occurs elsewhere in this complete performance. Whole-song check found no independent invocation, praise, appeal, or substantive action for this removed subject elsewhere.",
           "lineId": "line-071"
         },
@@ -2876,7 +2876,7 @@
           "operation": "remove",
           "tag": "Kubera",
           "lineId": "line-079",
-          "source": "स मे कामान्कामकामाय मह्यम्",
+          "source": "स मे कामान् कामकामाय मह्यम्",
           "reason": "The actual Kubera homage-and-wishes formula is a brief ritual insertion in the sustained Sai noon worship suite. A Kubera filter would mainly return Sai worship, so remove despite the true direct salutation; this supersedes the prior explicit-formula threshold."
         },
         {
@@ -2960,7 +2960,7 @@
           "operation": "remove",
           "tag": "Rāma",
           "lineId": "line-071",
-          "source": "जानकीनायकं रामचंद्रं भजे",
+          "source": "जानकीनायकं रामचन्द्रं भजे",
           "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
         },
         {
@@ -3023,7 +3023,7 @@
           "operation": "remove",
           "tag": "Kṛṣṇa",
           "lineId": "line-071",
-          "source": "जानकीनायकं रामचंद्रं भजे",
+          "source": "जानकीनायकं रामचन्द्रं भजे",
           "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
         },
         {
@@ -3086,7 +3086,7 @@
           "operation": "remove",
           "tag": "Viṣṇu",
           "lineId": "line-071",
-          "source": "जानकीनायकं रामचंद्रं भजे",
+          "source": "जानकीनायकं रामचन्द्रं भजे",
           "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
         },
         {
@@ -3138,7 +3138,7 @@
         "Kṛṣṇa",
         "Viṣṇu"
       ],
-      "performedSourcesSha256": "ae5ab7a148511917894f832142c115cfcf06b869d8945c9555bd80214307148f"
+      "performedSourcesSha256": "cc1d7ffcb9d5ef872185c7843e0c22a0ce6744d8823fa0016e0327223d0a0df0"
     },
     "main-kismat-ka-mara": {
       "addTags": [],
@@ -4497,7 +4497,7 @@
           "operation": "remove",
           "tag": "Guru",
           "lineId": "line-099",
-          "source": "ॐ श्री वेङ्कटेशारमणाय नमः",
+          "source": "ॐ श्री वेङ्कटेशरमणाय नमः",
           "reason": "The central devotional addressee is Śirḍī Sāī. Retain that specific subject; Guru must no longer be an automatic umbrella for a named spiritual teacher."
         },
         {
@@ -4546,7 +4546,7 @@
           "operation": "remove",
           "tag": "Kṛṣṇa",
           "lineId": "line-099",
-          "source": "ॐ श्री वेङ्कटेशारमणाय नमः",
+          "source": "ॐ श्री वेङ्कटेशरमणाय नमः",
           "reason": "All108 names praise Sai. Krishna/Rama/Shiva/Maruti forms in one compound, Lakshmi-Narayana, Venkatesha and other named forms remain Sai epithets inside this single litany, not separate devotional sections or discovery focuses."
         },
         {
@@ -4595,7 +4595,7 @@
           "operation": "remove",
           "tag": "Viṣṇu",
           "lineId": "line-099",
-          "source": "ॐ श्री वेङ्कटेशारमणाय नमः",
+          "source": "ॐ श्री वेङ्कटेशरमणाय नमः",
           "reason": "All108 names praise Sai. Krishna/Rama/Shiva/Maruti forms in one compound, Lakshmi-Narayana, Venkatesha and other named forms remain Sai epithets inside this single litany, not separate devotional sections or discovery focuses."
         },
         {
@@ -4644,7 +4644,7 @@
           "operation": "remove",
           "tag": "Rāma",
           "lineId": "line-099",
-          "source": "ॐ श्री वेङ्कटेशारमणाय नमः",
+          "source": "ॐ श्री वेङ्कटेशरमणाय नमः",
           "reason": "All108 names praise Sai. Krishna/Rama/Shiva/Maruti forms in one compound, Lakshmi-Narayana, Venkatesha and other named forms remain Sai epithets inside this single litany, not separate devotional sections or discovery focuses."
         },
         {
@@ -4693,7 +4693,7 @@
           "operation": "remove",
           "tag": "Śiva",
           "lineId": "line-099",
-          "source": "ॐ श्री वेङ्कटेशारमणाय नमः",
+          "source": "ॐ श्री वेङ्कटेशरमणाय नमः",
           "reason": "All108 names praise Sai. Krishna/Rama/Shiva/Maruti forms in one compound, Lakshmi-Narayana, Venkatesha and other named forms remain Sai epithets inside this single litany, not separate devotional sections or discovery focuses."
         },
         {
@@ -4742,7 +4742,7 @@
           "operation": "remove",
           "tag": "Hanumān",
           "lineId": "line-099",
-          "source": "ॐ श्री वेङ्कटेशारमणाय नमः",
+          "source": "ॐ श्री वेङ्कटेशरमणाय नमः",
           "reason": "All108 names praise Sai. Krishna/Rama/Shiva/Maruti forms in one compound, Lakshmi-Narayana, Venkatesha and other named forms remain Sai epithets inside this single litany, not separate devotional sections or discovery focuses."
         },
         {
@@ -4791,7 +4791,7 @@
           "operation": "remove",
           "tag": "Lakṣmī",
           "lineId": "line-099",
-          "source": "ॐ श्री वेङ्कटेशारमणाय नमः",
+          "source": "ॐ श्री वेङ्कटेशरमणाय नमः",
           "reason": "All108 names praise Sai. Krishna/Rama/Shiva/Maruti forms in one compound, Lakshmi-Narayana, Venkatesha and other named forms remain Sai epithets inside this single litany, not separate devotional sections or discovery focuses."
         },
         {
@@ -4840,7 +4840,7 @@
           "operation": "remove",
           "tag": "Śakti",
           "lineId": "line-099",
-          "source": "ॐ श्री वेङ्कटेशारमणाय नमः",
+          "source": "ॐ श्री वेङ्कटेशरमणाय नमः",
           "reason": "All108 names praise Sai. Krishna/Rama/Shiva/Maruti forms in one compound, Lakshmi-Narayana, Venkatesha and other named forms remain Sai epithets inside this single litany, not separate devotional sections or discovery focuses."
         },
         {
@@ -4889,7 +4889,7 @@
           "operation": "remove",
           "tag": "Veṅkaṭeśa",
           "lineId": "line-099",
-          "source": "ॐ श्री वेङ्कटेशारमणाय नमः",
+          "source": "ॐ श्री वेङ्कटेशरमणाय नमः",
           "reason": "All108 names praise Sai. Krishna/Rama/Shiva/Maruti forms in one compound, Lakshmi-Narayana, Venkatesha and other named forms remain Sai epithets inside this single litany, not separate devotional sections or discovery focuses."
         },
         {
@@ -4911,7 +4911,7 @@
         "Śakti",
         "Veṅkaṭeśa"
       ],
-      "performedSourcesSha256": "aa0791b7c93747a3f10506cf6cb6190cfa6489ab46333886fda723b72a884097"
+      "performedSourcesSha256": "7c1544481205d779221458fc1106e9c39a4a1eb71bdeb4f97edb3e5fa57ed171"
     },
     "shree-sai-aarti": {
       "addTags": [],
@@ -4955,14 +4955,14 @@
           "operation": "remove",
           "tag": "Rāma",
           "lineId": "line-shloka-2",
-          "source": "साईरूपधरं राघवोत्तमं भक्तकामविबुधद्रुमं प्रभुम् । माययोपहतचित्तशुद्धये चिन्तयाम्यहमहर्निशं मुदा ॥",
+          "source": "साईरूपधरराघवोत्तमं भक्तकामविबुधद्रुमं प्रभुम् । माययोपहतचित्तशुद्धये चिन्तयाम्यहमहर्निशं मुदा ॥",
           "reason": "Continuous Sai ārati and Sai hymn. Śrīraṅga, Datta avatāra and Raghava wearing Sai’s body interpret the worshipped Sai within brief verses; they are not independent devotion to those other subjects."
         },
         {
           "operation": "remove",
           "tag": "Rāma",
           "lineId": "line-shloka-5",
-          "source": "अनेकजन्मार्जितपापसंक्षयो भवेद्भवत्पादसरोजदर्शनात् । क्षमस्व सर्वानपराधपुञ्जान् प्रसीद साईश गुरो दयानिधे ॥",
+          "source": "अनेकजन्मार्जितपापसंक्षयो भवेद्भवत्पादसरोजदर्शनात् । क्षमस्व सर्वानपराधपुञ्जकान् प्रसीद साईश गुरो दयानिधे ॥",
           "reason": "Continuous Sai ārati and Sai hymn. Śrīraṅga, Datta avatāra and Raghava wearing Sai’s body interpret the worshipped Sai within brief verses; they are not independent devotion to those other subjects."
         },
         {
@@ -4990,14 +4990,14 @@
           "operation": "remove",
           "tag": "Viṣṇu",
           "lineId": "line-shloka-2",
-          "source": "साईरूपधरं राघवोत्तमं भक्तकामविबुधद्रुमं प्रभुम् । माययोपहतचित्तशुद्धये चिन्तयाम्यहमहर्निशं मुदा ॥",
+          "source": "साईरूपधरराघवोत्तमं भक्तकामविबुधद्रुमं प्रभुम् । माययोपहतचित्तशुद्धये चिन्तयाम्यहमहर्निशं मुदा ॥",
           "reason": "Continuous Sai ārati and Sai hymn. Śrīraṅga, Datta avatāra and Raghava wearing Sai’s body interpret the worshipped Sai within brief verses; they are not independent devotion to those other subjects."
         },
         {
           "operation": "remove",
           "tag": "Viṣṇu",
           "lineId": "line-shloka-5",
-          "source": "अनेकजन्मार्जितपापसंक्षयो भवेद्भवत्पादसरोजदर्शनात् । क्षमस्व सर्वानपराधपुञ्जान् प्रसीद साईश गुरो दयानिधे ॥",
+          "source": "अनेकजन्मार्जितपापसंक्षयो भवेद्भवत्पादसरोजदर्शनात् । क्षमस्व सर्वानपराधपुञ्जकान् प्रसीद साईश गुरो दयानिधे ॥",
           "reason": "Continuous Sai ārati and Sai hymn. Śrīraṅga, Datta avatāra and Raghava wearing Sai’s body interpret the worshipped Sai within brief verses; they are not independent devotion to those other subjects."
         },
         {
@@ -5025,14 +5025,14 @@
           "operation": "remove",
           "tag": "Dattātreya",
           "lineId": "line-shloka-2",
-          "source": "साईरूपधरं राघवोत्तमं भक्तकामविबुधद्रुमं प्रभुम् । माययोपहतचित्तशुद्धये चिन्तयाम्यहमहर्निशं मुदा ॥",
+          "source": "साईरूपधरराघवोत्तमं भक्तकामविबुधद्रुमं प्रभुम् । माययोपहतचित्तशुद्धये चिन्तयाम्यहमहर्निशं मुदा ॥",
           "reason": "Continuous Sai ārati and Sai hymn. Śrīraṅga, Datta avatāra and Raghava wearing Sai’s body interpret the worshipped Sai within brief verses; they are not independent devotion to those other subjects."
         },
         {
           "operation": "remove",
           "tag": "Dattātreya",
           "lineId": "line-shloka-5",
-          "source": "अनेकजन्मार्जितपापसंक्षयो भवेद्भवत्पादसरोजदर्शनात् । क्षमस्व सर्वानपराधपुञ्जान् प्रसीद साईश गुरो दयानिधे ॥",
+          "source": "अनेकजन्मार्जितपापसंक्षयो भवेद्भवत्पादसरोजदर्शनात् । क्षमस्व सर्वानपराधपुञ्जकान् प्रसीद साईश गुरो दयानिधे ॥",
           "reason": "Continuous Sai ārati and Sai hymn. Śrīraṅga, Datta avatāra and Raghava wearing Sai’s body interpret the worshipped Sai within brief verses; they are not independent devotion to those other subjects."
         }
       ],
@@ -5043,7 +5043,7 @@
         "Viṣṇu",
         "Dattātreya"
       ],
-      "performedSourcesSha256": "32cff80617e16db373990fa183f213202cc4b334cc05492d86da58e8151d47eb"
+      "performedSourcesSha256": "fcdb6705d196bda0345248d96bc03d2ad7388ac6b5c10ac7bc692c64f75c298a"
     },
     "thara-ku-thara-mu-adhia-paduchi": {
       "addTags": [],
@@ -21021,7 +21021,7 @@
           "operation": "remove",
           "tag": "Śiva",
           "lineId": "vikacha-kamala-patrair",
-          "source": "विकचकमलपत्रैरर्चयन्तीं महेशम्",
+          "source": "विकचकमलपत्रैरर्चयन्ती महेशम्",
           "reason": "Maheśa/Bhairava belongs to the preliminary Bhairavī iconographic description. The actual sung meditation requests knowledge from Kālī; it is not a Śiva devotional focus."
         },
         {
@@ -21042,7 +21042,7 @@
       "removeTags": [
         "Śiva"
       ],
-      "performedSourcesSha256": "5d3a6c0850777f6c528cf298ec53f701cd37cb5f6fdbf9cdbe902e2a46bd25ca"
+      "performedSourcesSha256": "a4ed44f84d1c54d6183da12c43b2b1f0d3df21ac31c6b9fe79bb45195dadf13b"
     },
     "rajabidiyolaginda-kasturi-ranga": {
       "addTags": [],
@@ -23002,7 +23002,7 @@
           "reason": "The saving Rama name and invoked Bajrang are the two sustained subjects. Sita occurs only inside the Sitārām chant formula; no independent Sita portrait or prayer follows."
         }
       ],
-      "performedSourcesSha256": "2f27d91356892d526d3adffe17208106eb27bae87aae7fccce677ddd8bd2997f",
+      "performedSourcesSha256": "99246a52c9014ba96242d7c9ff48544ebac1b77befa6e904f3853a012b6d5c61",
       "removeTags": [
         "Sītā",
         "Śakti"
@@ -26202,7 +26202,7 @@
           "operation": "remove",
           "tag": "Kṛṣṇa",
           "lineId": "l026",
-          "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+          "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
           "reason": "The continuous object is Śyāmalā/Mātaṅgī, with her music, body, meditation and requested protection developed throughout. Other gods are attendants, worshippers, comparisons or passing universal-Goddess names; individual filters for each would return a Śyāmalā hymn rather than devotion focused on them."
         },
         {
@@ -26286,7 +26286,7 @@
           "operation": "remove",
           "tag": "Śiva",
           "lineId": "l026",
-          "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+          "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
           "reason": "The continuous object is Śyāmalā/Mātaṅgī, with her music, body, meditation and requested protection developed throughout. Other gods are attendants, worshippers, comparisons or passing universal-Goddess names; individual filters for each would return a Śyāmalā hymn rather than devotion focused on them."
         },
         {
@@ -26370,7 +26370,7 @@
           "operation": "remove",
           "tag": "Lakṣmī",
           "lineId": "l026",
-          "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+          "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
           "reason": "The continuous object is Śyāmalā/Mātaṅgī, with her music, body, meditation and requested protection developed throughout. Other gods are attendants, worshippers, comparisons or passing universal-Goddess names; individual filters for each would return a Śyāmalā hymn rather than devotion focused on them."
         },
         {
@@ -26454,7 +26454,7 @@
           "operation": "remove",
           "tag": "Viṣṇu",
           "lineId": "l026",
-          "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+          "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
           "reason": "The continuous object is Śyāmalā/Mātaṅgī, with her music, body, meditation and requested protection developed throughout. Other gods are attendants, worshippers, comparisons or passing universal-Goddess names; individual filters for each would return a Śyāmalā hymn rather than devotion focused on them."
         },
         {
@@ -26538,7 +26538,7 @@
           "operation": "remove",
           "tag": "Pārvatī",
           "lineId": "l026",
-          "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+          "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
           "reason": "The continuous object is Śyāmalā/Mātaṅgī, with her music, body, meditation and requested protection developed throughout. Other gods are attendants, worshippers, comparisons or passing universal-Goddess names; individual filters for each would return a Śyāmalā hymn rather than devotion focused on them."
         },
         {
@@ -26622,7 +26622,7 @@
           "operation": "remove",
           "tag": "Durgā",
           "lineId": "l026",
-          "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+          "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
           "reason": "The continuous object is Śyāmalā/Mātaṅgī, with her music, body, meditation and requested protection developed throughout. Other gods are attendants, worshippers, comparisons or passing universal-Goddess names; individual filters for each would return a Śyāmalā hymn rather than devotion focused on them."
         },
         {
@@ -26706,7 +26706,7 @@
           "operation": "remove",
           "tag": "Gaṇeśa",
           "lineId": "l026",
-          "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+          "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
           "reason": "The continuous object is Śyāmalā/Mātaṅgī, with her music, body, meditation and requested protection developed throughout. Other gods are attendants, worshippers, comparisons or passing universal-Goddess names; individual filters for each would return a Śyāmalā hymn rather than devotion focused on them."
         },
         {
@@ -26790,7 +26790,7 @@
           "operation": "remove",
           "tag": "Brahmā",
           "lineId": "l026",
-          "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+          "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
           "reason": "The continuous object is Śyāmalā/Mātaṅgī, with her music, body, meditation and requested protection developed throughout. Other gods are attendants, worshippers, comparisons or passing universal-Goddess names; individual filters for each would return a Śyāmalā hymn rather than devotion focused on them."
         },
         {
@@ -26874,7 +26874,7 @@
           "operation": "remove",
           "tag": "Indra",
           "lineId": "l026",
-          "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+          "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
           "reason": "The continuous object is Śyāmalā/Mātaṅgī, with her music, body, meditation and requested protection developed throughout. Other gods are attendants, worshippers, comparisons or passing universal-Goddess names; individual filters for each would return a Śyāmalā hymn rather than devotion focused on them."
         },
         {
@@ -26958,7 +26958,7 @@
           "operation": "remove",
           "tag": "Vāyu",
           "lineId": "l026",
-          "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+          "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
           "reason": "The continuous object is Śyāmalā/Mātaṅgī, with her music, body, meditation and requested protection developed throughout. Other gods are attendants, worshippers, comparisons or passing universal-Goddess names; individual filters for each would return a Śyāmalā hymn rather than devotion focused on them."
         },
         {
@@ -27042,7 +27042,7 @@
           "operation": "remove",
           "tag": "Yama",
           "lineId": "l026",
-          "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+          "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
           "reason": "The continuous object is Śyāmalā/Mātaṅgī, with her music, body, meditation and requested protection developed throughout. Other gods are attendants, worshippers, comparisons or passing universal-Goddess names; individual filters for each would return a Śyāmalā hymn rather than devotion focused on them."
         },
         {
@@ -27126,7 +27126,7 @@
           "operation": "remove",
           "tag": "Varuṇa",
           "lineId": "l026",
-          "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+          "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
           "reason": "The continuous object is Śyāmalā/Mātaṅgī, with her music, body, meditation and requested protection developed throughout. Other gods are attendants, worshippers, comparisons or passing universal-Goddess names; individual filters for each would return a Śyāmalā hymn rather than devotion focused on them."
         },
         {
@@ -27210,7 +27210,7 @@
           "operation": "remove",
           "tag": "Kubera",
           "lineId": "l026",
-          "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+          "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
           "reason": "The continuous object is Śyāmalā/Mātaṅgī, with her music, body, meditation and requested protection developed throughout. Other gods are attendants, worshippers, comparisons or passing universal-Goddess names; individual filters for each would return a Śyāmalā hymn rather than devotion focused on them."
         },
         {
@@ -27294,7 +27294,7 @@
           "operation": "remove",
           "tag": "Agni",
           "lineId": "l026",
-          "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+          "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
           "reason": "The continuous object is Śyāmalā/Mātaṅgī, with her music, body, meditation and requested protection developed throughout. Other gods are attendants, worshippers, comparisons or passing universal-Goddess names; individual filters for each would return a Śyāmalā hymn rather than devotion focused on them."
         },
         {
@@ -27378,7 +27378,7 @@
           "operation": "remove",
           "tag": "Kālī",
           "lineId": "l026",
-          "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+          "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
           "reason": "The continuous object is Śyāmalā/Mātaṅgī, with her music, body, meditation and requested protection developed throughout. Other gods are attendants, worshippers, comparisons or passing universal-Goddess names; individual filters for each would return a Śyāmalā hymn rather than devotion focused on them."
         },
         {
@@ -27462,7 +27462,7 @@
           "operation": "remove",
           "tag": "Kāmadeva",
           "lineId": "l026",
-          "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+          "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
           "reason": "The continuous object is Śyāmalā/Mātaṅgī, with her music, body, meditation and requested protection developed throughout. Other gods are attendants, worshippers, comparisons or passing universal-Goddess names; individual filters for each would return a Śyāmalā hymn rather than devotion focused on them."
         },
         {
@@ -27546,7 +27546,7 @@
           "operation": "remove",
           "tag": "Rati",
           "lineId": "l026",
-          "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+          "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
           "reason": "The continuous object is Śyāmalā/Mātaṅgī, with her music, body, meditation and requested protection developed throughout. Other gods are attendants, worshippers, comparisons or passing universal-Goddess names; individual filters for each would return a Śyāmalā hymn rather than devotion focused on them."
         },
         {
@@ -27630,7 +27630,7 @@
           "operation": "remove",
           "tag": "Vasanta",
           "lineId": "l026",
-          "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+          "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
           "reason": "The continuous object is Śyāmalā/Mātaṅgī, with her music, body, meditation and requested protection developed throughout. Other gods are attendants, worshippers, comparisons or passing universal-Goddess names; individual filters for each would return a Śyāmalā hymn rather than devotion focused on them."
         },
         {
@@ -27714,7 +27714,7 @@
           "operation": "remove",
           "tag": "Bhairava",
           "lineId": "l026",
-          "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+          "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
           "reason": "The continuous object is Śyāmalā/Mātaṅgī, with her music, body, meditation and requested protection developed throughout. Other gods are attendants, worshippers, comparisons or passing universal-Goddess names; individual filters for each would return a Śyāmalā hymn rather than devotion focused on them."
         },
         {
@@ -27798,7 +27798,7 @@
           "operation": "remove",
           "tag": "Kṣetrapāla",
           "lineId": "l026",
-          "source": "दिव्याहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
+          "source": "दिव्यहालामदोद्वेलहेलालसच्चक्षुरान्दोलनश्रीसमाक्षिप्तकर्णैकनीलोत्पले श्यामले",
           "reason": "The continuous object is Śyāmalā/Mātaṅgī, with her music, body, meditation and requested protection developed throughout. Other gods are attendants, worshippers, comparisons or passing universal-Goddess names; individual filters for each would return a Śyāmalā hymn rather than devotion focused on them."
         },
         {
@@ -27888,7 +27888,7 @@
         "Bhairava",
         "Kṣetrapāla"
       ],
-      "performedSourcesSha256": "60992d1e291f053b0a16a2a0b6d6eecf042d7914f5a3815254ac86de4f19f0ac"
+      "performedSourcesSha256": "b071efe203b4fdd75af739e27b7c95c4cee411c222371a0d9b01324c17c0a412"
     },
     "kolaru-pathigam": {
       "addTags": [],

@@ -294,7 +294,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yena mantraprabhāveṇa caṇḍījāpaḥ śubho bhavet",
-    "english": "{2:Through}{0: its}{1: mantric}{2: power,}{4: the recitation}{3: of Caṇḍī}{6: may bear}{5: auspicious fruit.}",
+    "english": "{2:Through}{0: its}{1: mantric}{2: power,}{4: the recitation}{3: of Caṇḍī}{6: becomes}{5: auspicious.}",
     "words": [
       {
         "roman": "yena",
@@ -328,13 +328,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śubho",
-        "gloss": "auspicious; fruitful",
+        "gloss": "auspicious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhavet",
-        "gloss": "may become",
+        "gloss": "would become",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1838,11 +1838,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aiṅkārī sṛṣṭirūpāyai hrīṅkārī pratipālikā",
-    "english": "{0:Aiṃ—}{1:you whose form is creation;}{2: hrīṃ—}{3:you who sustain.}",
+    "english": "{0:You who are aiṃ,}{1: whose form is creation;}{2: you who are hrīṃ,}{3: the sustainer—}",
     "words": [
       {
         "roman": "aiṅkārī",
-        "gloss": "she who utters/manifests aiṃ",
+        "gloss": "she who is the sound aiṃ: aiṅkāra, feminine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1854,7 +1854,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hrīṅkārī",
-        "gloss": "she who utters/manifests hrīṃ",
+        "gloss": "she who is the sound hrīṃ: hrīṅkāra, feminine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1904,11 +1904,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "klīṅkārī kāmarūpiṇyai bījarūpe namo'stu te",
-    "english": "{0:Klīṃ—}{1:you whose form is desire;}{2: you whose form is the seed syllable,}{3: homage}{4: to you.}",
+    "english": "{0:you who are klīṃ,}{1: whose form is desire;}{2: you whose form is the seed syllable,}{3: homage}{4: to you.}",
     "words": [
       {
         "roman": "klīṅkārī",
-        "gloss": "she who utters/manifests klīṃ",
+        "gloss": "she who is the sound klīṃ: klīṅkāra, feminine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1976,7 +1976,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cāmuṇḍā caṇḍaghātī ca yaikārī varadāyinī",
-    "english": "{0:Cāmuṇḍā,}{1,2: slayer of Caṇḍa;}{3: yai,}{4: giver of boons.}",
+    "english": "{0:Cāmuṇḍā,}{1: slayer of Caṇḍa,}{2: and}{3: you who are yai,}{4: giver of boons;}",
     "words": [
       {
         "roman": "cāmuṇḍā",
@@ -1998,7 +1998,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yaikārī",
-        "gloss": "she who utters/manifests yai",
+        "gloss": "she who is the sound yai, the ending of Cāmuṇḍāyai: yaikāra, feminine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2462,7 +2462,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaṁ jaṁ jaṁ jambhanādinī",
-    "english": "{0:Jaṃ}{1: jaṃ}{2: jaṃ—}{3:Jambhanādinī.}",
+    "english": "{0:Jaṃ}{1: jaṃ}{2: jaṃ—}{3:she who roars with crushing jaws.}",
     "words": [
       {
         "roman": "jaṁ",
@@ -2484,13 +2484,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jambhanādinī",
-        "gloss": "Goddess invoked with the syllable jaṃ; Jambhanādinī",
+        "gloss": "roaring with crushing jaws: jambha, jaws + nādinī, roaring; fierce Goddess Jambhanādinī",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
     "nameTable": false,
-    "grammarNote": "The printed Hindi explanation retains Jambhanādinī as a Goddess epithet within this mantra; retain the proper epithet rather than impose an unestablished ordinary meaning of jambha."
+    "grammarNote": "Jambha-nādinī is a compound of jambha, the crushing jaws, and nādinī, she who roars, from the root nad, to sound."
   },
   "bhram-bhrim-bhrum-bhairavi-bhadre": {
     "source": "भ्रां भ्रीं भ्रूं भैरवी भद्रे",
@@ -3276,7 +3276,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mantra",
-        "gloss": "the sacred formula, sacred formula",
+        "gloss": "the sacred formula, mantra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3847,10 +3847,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 30.745,
-    "end": 35.0
+    "end": 35
   },
   {
-    "start": 35.0,
+    "start": 35,
     "end": 39.235
   },
   {
@@ -3883,10 +3883,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 60.5,
-    "end": 64.0
+    "end": 64
   },
   {
-    "start": 64.0,
+    "start": 64,
     "end": 68.175
   },
   {

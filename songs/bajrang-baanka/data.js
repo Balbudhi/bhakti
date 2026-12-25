@@ -87,22 +87,26 @@ window.SONG_LINES = {
     "sourceLanguage": "sa"
   },
   "l002": {
-    "source": "आर्जनं सुखसम्पदाम्",
-    "roman": "ārjanaṃ sukhasampadām",
+    "source": "अर्जनं सुखसम्पदाम्",
+    "roman": "arjanaṃ sukhasampadām",
     "english": "{0:acquires }{1:happiness and prosperity,}",
     "words": [
       {
-        "roman": "ārjanaṃ",
-        "gloss": "acquiring"
+        "roman": "arjanaṃ",
+        "gloss": "acquiring",
+        "concept_key": "",
+        "preserve_in_english": false
       },
       {
         "roman": "sukhasampadām",
-        "gloss": "of happiness and prosperity"
+        "gloss": "of happiness and prosperity",
+        "concept_key": "",
+        "preserve_in_english": false
       }
     ],
     "sourceWords": [
       {
-        "text": "आर्जनं",
+        "text": "अर्जनं",
         "wordIndices": [
           0
         ]
@@ -1270,10 +1274,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 26.4,
-    "end": 43.0
+    "end": 43
   },
   {
-    "start": 43.0,
+    "start": 43,
     "end": 66.7
   },
   {
@@ -1310,10 +1314,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 137.3,
-    "end": 156.0
+    "end": 156
   },
   {
-    "start": 156.0,
+    "start": 156,
     "end": 160.7
   },
   {

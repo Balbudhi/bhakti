@@ -181,7 +181,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "janana maraṇa bheda kleśa viccheda mantraṃ",
-    "english": "{5:the mantra }{4:that cuts away }{3:the anguish }{2:of the divide between }{0:birth }{1:and death,}",
+    "english": "{5:the mantra }{4:that cuts away }{3:the anguish }{2:of the many kinds of }{0:birth }{1:and death,}",
     "words": [
       {
         "roman": "janana",
@@ -197,7 +197,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bheda",
-        "gloss": "separation, the divide between the two",
+        "gloss": "kinds, varieties",
         "concept_key": "",
         "preserve_in_english": false
       },

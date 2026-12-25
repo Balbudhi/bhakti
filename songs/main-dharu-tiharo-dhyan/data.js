@@ -129,7 +129,7 @@ window.SONG_LINES = {
     "grammarNote": "Two locative singular compound nominals: 'sphaṭika-racita-pīṭhe' (tatpuruṣa) and 'ramya-kailāsa-śṛṅge' (karmadhāraya/tatpuruṣa)."
   },
   "vikacha-kamala-patrair": {
-    "source": "विकचकमलपत्रैरर्चयन्तीं महेशम्",
+    "source": "विकचकमलपत्रैरर्चयन्ती महेशम्",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
@@ -151,7 +151,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "रर्चयन्तीं",
+        "text": "रर्चयन्ती",
         "wordIndices": [
           3
         ]
@@ -163,7 +163,7 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "Vikaca-kamala-patrair-arcayantīṃ maheśam",
+    "roman": "Vikacakamalapatrairarcayantī maheśam",
     "english": "{3:worshipping }{4:the Great Lord }{2:with the petals }{0:of fully blossomed }{1:lotuses,}",
     "words": [
       {
@@ -185,19 +185,19 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "arcayantīṃ",
-        "gloss": "worshipping [him] (accusative feminine)",
+        "roman": "arcayantī",
+        "gloss": "worshipping: feminine nominative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maheśam",
-        "gloss": "Great Lord; Śiva",
+        "gloss": "Great Lord; Śiva: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sandhi merger: instrumental plural 'patraiḥ' + accusative feminine singular present active participle 'arcayantīm' (√arc); 'maheśam' is accusative masculine singular."
+    "grammarNote": "Patraiḥ (instrumental plural) joins arcayantī, the feminine nominative singular present participle of √arc, which agrees with bhairavī; maheśam is its object."
   },
   "kara-dhruta-ghana-vadya": {
     "source": "करधृतघनवाद्या",
@@ -229,7 +229,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kara-dhṛta-ghana-vādyā",
-    "english": "{1:holding }{2,3:solid percussion instruments }{0:in her hands,}",
+    "english": "{1:holding }{2,3:cymbals }{0:in her hands,}",
     "words": [
       {
         "roman": "Kara",
@@ -245,7 +245,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghana",
-        "gloss": "solid, the cymbal class of instrument",
+        "gloss": "solid, struck metal: the cymbal class",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -259,7 +259,7 @@ window.SONG_LINES = {
     "grammarNote": "Feminine nominative singular bahuvrīhi compound: kara (hand) + dhṛta (held) + ghana-vādya (solid musical instrument)."
   },
   "pita-varna-yatakshi": {
-    "source": "पीतवर्णाऽयताक्षी",
+    "source": "पीतवर्णायताक्षी",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
@@ -275,7 +275,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "ऽयता",
+        "text": "यता",
         "wordIndices": [
           2
         ]
@@ -287,7 +287,7 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "Pīta-varṇāyatākṣī",
+    "roman": "Pītavarṇāyatākṣī",
     "english": "{0:golden-}{1:complexioned }{2:with wide, elongated }{3:eyes,}",
     "words": [
       {
@@ -398,7 +398,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Bhairavī",
-        "gloss": "fierce feminine form or consort of Bhairava; Bhairavī",
+        "gloss": "the fierce goddess; Bhairava’s consort; the rāgiṇī Bhairavī",
         "concept_key": "",
         "preserve_in_english": false
       },

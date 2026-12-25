@@ -236,36 +236,84 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "शाश्वतमप्रमेयमनघं",
+        "text": "शाश्वतम",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "निर्वाणशान्तिप्रदं",
+        "text": "प्रमेयम",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नघं",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "निर्वाण",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "शान्ति",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "प्रदं",
+        "wordIndices": [
+          6
         ]
       }
     ],
     "roman": "śāntaṁ śāśvatamaprameyamanaghaṁ nirvāṇaśāntipradaṁ",
-    "english": "{0:Tranquil, }{1:eternal, immeasurable, stainless, }{2:bestowing the peace of liberation,}",
+    "english": "{0:Tranquil, }{1:eternal, }{2:immeasurable, }{3:stainless, }{6:bestowing }{5:the peace }{4:of liberation,}",
     "words": [
       {
         "roman": "śāntaṁ",
-        "gloss": "tranquil / undisturbed / peaceful",
+        "gloss": "tranquil, undisturbed",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "śāśvatamaprameyamanaghaṁ",
-        "gloss": "eternal, immeasurable, and faultless / stainless",
+        "roman": "śāśvatam",
+        "gloss": "eternal",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "nirvāṇaśāntipradaṁ",
-        "gloss": "bestowing the peace of liberation",
+        "roman": "aprameyam",
+        "gloss": "immeasurable, beyond every means of knowing",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "anaghaṁ",
+        "gloss": "stainless, without sin",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "nirvāṇa",
+        "gloss": "liberation",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "śānti",
+        "gloss": "peace",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pradaṁ",
+        "gloss": "bestowing: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -277,42 +325,102 @@ window.SONG_LINES = {
     "sourceLanguage": "sa",
     "sourceWords": [
       {
-        "text": "ब्रह्माशम्भुफणीन्द्रसेव्यमनिशं",
+        "text": "ब्रह्मा",
         "wordIndices": [
           0
         ]
       },
       {
-        "text": "वेदान्तवेद्यं",
+        "text": "शम्भु",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "विभुम्",
+        "text": "फणीन्द्र",
         "wordIndices": [
           2
         ]
+      },
+      {
+        "text": "सेव्यम",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "निशं",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "वेदान्त",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "वेद्यं",
+        "wordIndices": [
+          6
+        ]
+      },
+      {
+        "text": "विभुम्",
+        "wordIndices": [
+          7
+        ]
       }
     ],
-    "roman": "brahmāśambhuphaṇīndrasevyamaniśaṁ vedāntavedyaṁ vibhum .",
-    "english": "{0:unceasingly served by Brahmā, Śambhu, and the serpent-king, }{1:knowable through Vedānta, }{2:the all-pervading Lord,}",
+    "roman": "brahmāśambhuphaṇīndrasevyamaniśaṁ vedāntavedyaṁ vibhum",
+    "english": "{4:unceasingly }{3:to be served }{0:by Brahmā, }{1:Śambhu, }{2:and the serpent-king, }{6:knowable }{5:through Vedānta, }{7:the all-pervading Lord,}",
     "words": [
       {
-        "roman": "brahmāśambhuphaṇīndrasevyamaniśaṁ",
-        "gloss": "incessantly served by Brahmā, Śiva, and the serpent-king Śeṣa",
+        "roman": "brahmā",
+        "gloss": "creator of the worlds; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "vedāntavedyaṁ",
-        "gloss": "knowable through the culmination of Vedic wisdom (Vedānta)",
+        "roman": "śambhu",
+        "gloss": "source of well-being; Śiva",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "phaṇīndra",
+        "gloss": "king of the hooded serpents; Śeṣa",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sevyam",
+        "gloss": "to be served: gerundive, accusative",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "aniśaṁ",
+        "gloss": "unceasingly",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "vedānta",
+        "gloss": "the Upaniṣads, culmination of the Veda",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "vedyaṁ",
+        "gloss": "to be known: gerundive, accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vibhum",
-        "gloss": "all-pervading / omnipresent lord",
+        "gloss": "all-pervading Lord: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -531,36 +639,48 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "भवानखिलान्तरात्मा।",
+        "text": "भवान",
         "wordIndices": [
           3
         ]
+      },
+      {
+        "text": "खिलान्तरात्मा।",
+        "wordIndices": [
+          4
+        ]
       }
     ],
-    "roman": "satyaṁ vadāmi ca bhavānakhilāntarātmā.",
-    "english": "{1:I speak }{0:the truth, }{2:and }{3:You are the inner Self of all beings.}",
+    "roman": "satyaṁ vadāmi ca bhavānakhilāntarātmā",
+    "english": "{1:I speak }{0:the truth, }{2:and }{3:You are }{4:the inner Self of all beings.}",
     "words": [
       {
         "roman": "satyaṁ",
-        "gloss": "truly / the truth",
+        "gloss": "the truth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vadāmi",
-        "gloss": "I speak / I declare",
+        "gloss": "I speak",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ca",
-        "gloss": "and / indeed",
+        "gloss": "and",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "bhavānakhilāntarātmā.",
-        "gloss": "You [are] the inner Self of all beings",
+        "roman": "bhavān",
+        "gloss": "You: honorific, nominative",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "akhilāntarātmā",
+        "gloss": "the inner Self of all beings: nominative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -603,7 +723,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktiṁ prayaccha raghupuṅgava nirbharāṁ me",
-    "english": "{1:grant }{4:unto me, }{2:O eminent leader among the Raghus, }{3:unwavering }{0:devotion,}",
+    "english": "{1:grant }{4:unto me, }{2:O eminent leader among the Raghus, }{3:overflowing }{0:devotion,}",
     "words": [
       {
         "roman": "bhaktiṁ",
@@ -625,7 +745,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nirbharāṁ",
-        "gloss": "unwavering / intense / overflowing",
+        "gloss": "overflowing, full beyond measure",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -68,34 +68,34 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ śrī sāināthāya namaḥ",
-    "english": "{0:Om, }{3:salutations }{2:to }{1:venerable }{2:Lord Sai.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to }{1:holy }{2:Sāīnātha.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of ultimate reality",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "venerable; auspicious",
+        "gloss": "holy, revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāināthāya",
-        "gloss": "to the Lord and protective Master; Sāī",
+        "gloss": "to the holy master and protector; Śirḍī Sāī Bābā: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverent bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "sāināthāya is dative singular masculine of the tatpuruṣa compound sāinātha (sāi + nātha). namaḥ is an indeclinable governing the dative case."
+    "grammarNote": ""
   },
   "line-002": {
     "source": "ॐ लक्ष्मीनारायणाय नमः",
@@ -127,11 +127,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ lakṣmīnārāyaṇāya namaḥ",
-    "english": "{0:Om, }{3:salutations }{2:to }{1:Lakshmi-}{2:Narayana.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to }{1:Lakṣmī-}{2:Nārāyaṇa.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of ultimate reality",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -149,12 +149,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverent bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "lakṣmīnārāyaṇāya is dative singular masculine of the dvandva/tatpuruṣa compound lakṣmīnārāyaṇa. Governed by namaḥ."
+    "grammarNote": ""
   },
   "line-003": {
     "source": "ॐ कृष्णरामशिवमारुत्यादिरूपाय नमः",
@@ -210,11 +210,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ kṛṣṇarāmaśivamārutyādirūpāya namaḥ",
-    "english": "{0:Om, }{7:salutations }{6:to the one having the forms }{1:of Krishna, }{2:Rama, }{3:Shiva, }{4:Maruti, }{5:and others.}",
+    "english": "{0:Oṃ, }{7:salutations }{6:to the one having the forms }{1:of Kṛṣṇa, }{2:Rāma, }{3:Śiva, }{4:Māruti, }{5:and others.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of ultimate reality",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -256,12 +256,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverent bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "kṛṣṇarāmaśivamārutyādirūpāya is dative singular masculine of a complex bahuvrīhi compound: kṛṣṇa-rāma-śiva-māruti-ādi-rūpa (kṛṣṇa + rāma + śiva + māruti + ādi + rūpa)."
+    "grammarNote": ""
   },
   "line-004": {
     "source": "ॐ शेषशायिने नमः",
@@ -274,41 +274,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "शेषशायिने",
+        "text": "शेष",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "शायिने",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ śeṣaśāyine namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the one who reclines upon Shesha.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the one who reclines }{1:upon Śeṣa.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of ultimate reality",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "śeṣaśāyine",
-        "gloss": "to the one reclining upon the serpent Śeṣa; Viṣṇu invoked as Sāī",
+        "roman": "śeṣa",
+        "gloss": "the cosmic serpent, “what remains”; Viṣṇu’s couch; Śeṣa",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "śāyine",
+        "gloss": "to the one who reclines; Viṣṇu, invoked as Sāī: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverent bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "śeṣaśāyine is dative singular masculine of the upapada compound stem śeṣaśāyin (śeṣa + root śī + -in)."
+    "grammarNote": ""
   },
   "line-005": {
     "source": "ॐ गोदावरीतटशिरडीवासिने नमः",
@@ -352,11 +364,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ godāvarītaṭaśiraḍīvāsine namaḥ",
-    "english": "{0:Om, }{5:salutations }{4:to the dweller }{3:of Shirdi }{2:on the bank }{1:of the Godavari.}",
+    "english": "{0:Oṃ, }{5:salutations }{4:to the dweller }{3:in Śirḍī }{2:on the bank }{1:of the Godāvarī.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of ultimate reality",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -386,12 +398,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverent bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "godāvarītaṭaśiraḍīvāsine is dative singular masculine of the compound stem godāvarītaṭaśiraḍīvāsin (godāvarī + taṭa + śiraḍī + vāsin)."
+    "grammarNote": ""
   },
   "line-006": {
     "source": "ॐ भक्तहृदालयाय नमः",
@@ -429,11 +441,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhaktahṛdālayāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the one whose temple is }{1:the devotee's }{2:heart.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the one whose temple is }{1:the devotee's }{2:heart.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of ultimate reality",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -457,7 +469,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverent bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -500,11 +512,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sarvahṛnnilayāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the indweller }{1:of all }{2:hearts.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the indweller }{1:of all }{2:hearts.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of ultimate reality",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -528,7 +540,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverent bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -546,41 +558,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "भूतावासाय",
+        "text": "भूता",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "वासाय",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ bhūtāvāsāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the abode of all beings.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the abode }{1:of beings.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of ultimate reality",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "bhūtāvāsāya",
-        "gloss": "to the dwelling place/abode of all beings",
+        "roman": "bhūt",
+        "gloss": "beings; bhūta",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "āvāsāya",
+        "gloss": "to the abode: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverent bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "bhūtāvāsāya is dative singular masculine of the compound bhūtāvāsa (bhūta + āvāsa, with savarṇa dīrgha sandhi)."
+    "grammarNote": ""
   },
   "line-009": {
     "source": "ॐ भूतभविष्यद्भाववर्जिताय नमः",
@@ -624,11 +648,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhūtabhaviṣyadbhāvavarjitāya namaḥ",
-    "english": "{0:Om, }{5:salutations }{4:to the one beyond }{1:past }{2:and future }{3:existence.}",
+    "english": "{0:Oṃ, }{5:salutations }{4:to the one free of }{1:past }{2:and future }{3:states of being.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of ultimate reality",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -658,12 +682,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverent bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "bhūtabhaviṣyadbhāvavarjitāya is dative singular masculine of the compound bhūta-bhaviṣyat-bhāva-varjita (bhaviṣyat + bhāva undergoes regressive voicing sandhi to bhaviṣyadbhāva)."
+    "grammarNote": ""
   },
   "line-010": {
     "source": "ॐ कालातीताय नमः",
@@ -676,41 +700,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "कालातीताय",
+        "text": "काला",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "तीताय",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ kālātītāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the one who has transcended time.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the one gone beyond }{1:time.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of ultimate reality",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "kālātītāya",
-        "gloss": "to the one who has transcended time",
+        "roman": "kāl",
+        "gloss": "time; kāla",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ātītāya",
+        "gloss": "to the one gone beyond; atīta, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverent bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "kālātītāya is dative singular masculine of the compound kālātīta (kāla + atīta, with savarṇa dīrgha sandhi)."
+    "grammarNote": ""
   },
   "line-011": {
     "source": "ॐ कालाय नमः",
@@ -736,11 +772,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ kālāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to }{1:Time.}",
+    "english": "{0:Oṃ, }{2:salutations }{1:to }{1:Time.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of ultimate reality",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -752,7 +788,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverent bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -770,41 +806,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "कालकालाय",
+        "text": "काल",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "कालाय",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ kālakālāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the Destroyer of Time.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the Death }{1:of Death.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of ultimate reality",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "kālakālāya",
-        "gloss": "to the Death of Death; to the Destroyer of Time",
+        "roman": "kāla",
+        "gloss": "Death; Time",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "kālāya",
+        "gloss": "to the Death of; Śiva’s title as slayer of Death: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverent bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "kālakālāya is dative singular masculine of the genitive tatpuruṣa or reduplicative compound kālakāla (kāla + kāla: 'the time/death of time/death')."
+    "grammarNote": ""
   },
   "line-013": {
     "source": "ॐ कालदर्पदमनाय नमः",
@@ -842,11 +890,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ kāladarpadamanāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the subduer }{2:of the pride }{1:of Death.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the subduer }{2:of the pride }{1:of Death.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of ultimate reality",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -870,7 +918,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverent bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -888,41 +936,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "मृत्युञ्जयाय",
+        "text": "मृत्यु",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "ञ्जयाय",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ mṛtyuñjayāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the conqueror of death.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the conqueror }{1:of death.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of ultimate reality",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "mṛtyuñjayāya",
-        "gloss": "to the conqueror of death",
+        "roman": "mṛtyuñ",
+        "gloss": "death; mṛtyum, accusative",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "jayāya",
+        "gloss": "to the conqueror: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverent bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "mṛtyuñjayāya is dative singular masculine of the upapada compound mṛtyuñjaya (mṛtyum + root ji + a, with accusative marker retained as an assimilation anusvāra/ñ)."
+    "grammarNote": ""
   },
   "line-015": {
     "source": "ॐ अमर्त्याय नमः",
@@ -948,11 +1008,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ amartyāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the immortal one.}",
+    "english": "{0:Oṃ, }{2:salutations }{1:to the immortal one.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of ultimate reality",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -964,7 +1024,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverent bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1014,11 +1074,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ martyābhayapradāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the bestower }{2:of fearlessness }{1:upon mortals.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the bestower }{2:of fearlessness }{1:upon mortals.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of ultimate reality",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1042,7 +1102,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverent bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1060,41 +1120,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "जीवाधाराय",
+        "text": "जीवा",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "धाराय",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ jīvādhārāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the support of living beings.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the support }{1:of living beings.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of ultimate reality",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "jīvādhārāya",
-        "gloss": "to the support/substratum of living beings",
+        "roman": "jīv",
+        "gloss": "living beings; jīva",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ādhārāya",
+        "gloss": "to the support: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverent bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "jīvādhārāya is dative singular masculine of the tatpuruṣa compound jīvādhāra (jīva + ādhāra, with savarṇa dīrgha sandhi)."
+    "grammarNote": ""
   },
   "line-018": {
     "source": "ॐ सर्वाधाराय नमः",
@@ -1107,41 +1179,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "सर्वाधाराय",
+        "text": "सर्वा",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "धाराय",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ sarvādhārāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the support of all existence.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the support }{1:of all.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of ultimate reality",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "sarvādhārāya",
-        "gloss": "to the support/substratum of all existence",
+        "roman": "sarv",
+        "gloss": "all; sarva",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ādhārāya",
+        "gloss": "to the support: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverent bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "sarvādhārāya is dative singular masculine of the tatpuruṣa/karmadhāraya compound sarvādhāra (sarva + ādhāra, with savarṇa dīrgha sandhi)."
+    "grammarNote": ""
   },
   "line-019": {
     "source": "ॐ भक्तावनसमर्थाय नमः",
@@ -1186,11 +1270,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhaktāvanasamarthāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the one capable }{2:of protecting }{1:devotees.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the one capable }{2:of protecting }{1:devotees.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of ultimate reality",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1214,7 +1298,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverent bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1264,11 +1348,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhaktāvanapratijñāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the one vowed }{2:to protect }{1:devotees.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the one vowed }{2:to protect }{1:devotees.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of ultimate reality",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1292,7 +1376,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverent bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1335,11 +1419,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ annavastradāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the giver }{1:of food }{2:and clothing.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the giver }{1:of food }{2:and clothing.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om; primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1363,7 +1447,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverent salutation; bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1406,11 +1490,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ ārogyakṣemadāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the bestower }{1:of health }{2:and well-being.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the bestower }{1:of health }{2:and well-being.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om; primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1434,7 +1518,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverent salutation; bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1477,11 +1561,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ dhanamāṅgalyapradāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the bestower }{1:of wealth }{2:and auspiciousness.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the bestower }{1:of wealth }{2:and auspiciousness.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om; primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1505,7 +1589,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverent salutation; bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1548,11 +1632,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ ṛddhisiddhidāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the giver }{1:of prosperity }{2:and accomplishment.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the giver }{1:of prosperity }{2:and accomplishment.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om; primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1576,7 +1660,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverent salutation; bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1631,11 +1715,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ putramitrakalatrabandhudāya namaḥ",
-    "english": "{0:Om, }{6:salutations }{5:to the bestower }{1:of children, }{2:friends, }{3:spouse, }{4:and kinsfolk.}",
+    "english": "{0:Oṃ, }{6:salutations }{5:to the bestower }{1:of children, }{2:friends, }{3:spouse, }{4:and kinsfolk.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om; primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1671,7 +1755,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverent salutation; bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1714,11 +1798,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ yogakṣemavahāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the one who brings }{1:what is needed }{2:and safeguards it.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the one who brings }{1:what is needed }{2:and safeguards it.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om; primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1742,7 +1826,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverent salutation; bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1779,11 +1863,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ āpadbāndhavāya namaḥ",
-    "english": "{0:Om, }{3:salutations }{2:to the kinsman }{1:in times of distress.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the kinsman }{1:in times of distress.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om; primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1801,7 +1885,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverent salutation; bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1819,41 +1903,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "मार्गबन्धवे",
+        "text": "मार्ग",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "बन्धवे",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ mārgabandhave namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the companion on the path.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the companion }{1:on the path.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om; primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "mārgabandhave",
-        "gloss": "to the companion on the path",
+        "roman": "mārga",
+        "gloss": "path, road",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "bandhave",
+        "gloss": "to the kinsman, companion: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverent salutation; bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular of the masculine u-stem tatpuruṣa compound 'mārga-bandhu' ('bandhave') governed by 'namaḥ'."
+    "grammarNote": ""
   },
   "line-029": {
     "source": "ॐ भुक्तिमुक्तिस्वर्गापवर्गदाय नमः",
@@ -1903,11 +1999,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhuktimuktisvargāpavargadāya namaḥ",
-    "english": "{0:Om, }{6:salutations }{5:to the giver }{1:of enjoyment, }{2:liberation, }{3:heaven, }{4:and supreme beatitude.}",
+    "english": "{0:Oṃ, }{6:salutations }{5:to the giver }{1:of enjoyment, }{2:liberation, }{3:heaven, }{4:and supreme beatitude.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om; primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1943,7 +2039,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverent salutation; bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1974,11 +2070,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ priyāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the beloved one.}",
+    "english": "{0:Oṃ, }{2:salutations }{1:to the beloved one.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om; primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1990,7 +2086,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverent salutation; bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2027,11 +2123,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ prītivardhanāya namaḥ",
-    "english": "{0:Om, }{3:salutations }{2:to the one who deepens }{1:loving affection.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the one who deepens }{1:loving affection.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om; primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2049,7 +2145,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverent salutation; bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2067,41 +2163,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "अन्तर्यामिने",
+        "text": "अन्त",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "र्यामिने",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ antaryāmine namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the inner ruler.}",
+    "english": "{0:Oṃ, }{3:salutations }{1:to the inner }{2:ruler.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om; primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "antaryāmine",
-        "gloss": "to the inner ruler",
+        "roman": "antar",
+        "gloss": "within, inner",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "yāmine",
+        "gloss": "to the ruler, controller: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverent salutation; bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular of the masculine in-stem noun 'antaryāmin' ('antaryāmine') governed by 'namaḥ'."
+    "grammarNote": ""
   },
   "line-033": {
     "source": "ॐ सच्चिदात्मने नमः",
@@ -2114,41 +2222,65 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "सच्चिदात्मने",
+        "text": "स",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "च्चि",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "दात्मने",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          4
         ]
       }
     ],
     "roman": "oṃ saccidātmane namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the Self whose nature is existence and consciousness.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the one whose self is }{1:Being }{2:and consciousness.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om; primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "saccidātmane",
-        "gloss": "to the self whose nature is existence and consciousness",
+        "roman": "sac",
+        "gloss": "Being; sat",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "cid",
+        "gloss": "consciousness; cit",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ātmane",
+        "gloss": "to the one whose self is: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverent salutation; bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular of the an-stem compound 'sat-cit-ātman' ('saccidātmane') with dental assimilation/voicing sandhi (sat + cit -> saccit), governed by 'namaḥ'."
+    "grammarNote": ""
   },
   "line-034": {
     "source": "ॐ नित्यानन्दाय नमः",
@@ -2161,41 +2293,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "नित्यानन्दाय",
+        "text": "नित्या",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "नन्दाय",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ nityānandāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the one of eternal bliss.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the one whose bliss is }{1:eternal.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om; primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "nityānandāya",
-        "gloss": "to the one of eternal bliss",
+        "roman": "nity",
+        "gloss": "eternal; nitya",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ānandāya",
+        "gloss": "to the one whose bliss is: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverent salutation; bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular masculine compound 'nitya-ānanda-aya' (with savarṇadīrgha sandhi nitya + ānanda -> nityānanda) governed by 'namaḥ'."
+    "grammarNote": ""
   },
   "line-035": {
     "source": "ॐ परमसुखदाय नमः",
@@ -2233,11 +2377,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ paramasukhadāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the giver }{1:of supreme }{2:happiness.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the giver }{1:of supreme }{2:happiness.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om; primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2261,7 +2405,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverent salutation; bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2279,41 +2423,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "परमेश्वराय",
+        "text": "परमे",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "श्वराय",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ parameśvarāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the Supreme Lord.}",
+    "english": "{0:Oṃ, }{3:salutations }{1:to the Supreme }{2:Lord.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om; primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "parameśvarāya",
-        "gloss": "to the supreme sovereign Lord",
+        "roman": "param",
+        "gloss": "supreme; parama",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "eśvarāya",
+        "gloss": "to the Lord; īśvara, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverent salutation; bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular masculine karmadhāraya compound 'parama-īśvara-aya' (with guṇa sandhi a + ī -> e) governed by 'namaḥ'."
+    "grammarNote": ""
   },
   "line-037": {
     "source": "ॐ परब्रह्मणे नमः",
@@ -2326,41 +2482,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "परब्रह्मणे",
+        "text": "पर",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "ब्रह्मणे",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ parabrahmaṇe namaḥ",
-    "english": "{0:Oṃ, }{2:salutations }{1:to the supreme absolute reality.}",
+    "english": "{0:Oṃ, }{3:salutations }{1:to the supreme }{2:Brahman.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om; primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "parabrahmaṇe",
-        "gloss": "to the supreme absolute reality",
+        "roman": "para",
+        "gloss": "supreme",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "brahmaṇe",
+        "gloss": "to the infinite reality; Brahman: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverent salutation; bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular neuter an-stem compound 'para-brahman' ('parabrahmaṇe') governed by 'namaḥ'."
+    "grammarNote": ""
   },
   "line-038": {
     "source": "ॐ परमात्मने नमः",
@@ -2373,41 +2541,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "परमात्मने",
+        "text": "परमा",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "त्मने",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ paramātmane namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the Supreme Self.}",
+    "english": "{0:Oṃ, }{3:salutations }{1:to the Supreme }{2:Self.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om; primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "paramātmane",
-        "gloss": "to the supreme Self",
+        "roman": "param",
+        "gloss": "supreme; parama",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ātmane",
+        "gloss": "to the Self: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverent salutation; bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular masculine an-stem compound 'parama-ātman' ('paramātmane') (with savarṇadīrgha sandhi a + ā -> ā) governed by 'namaḥ'."
+    "grammarNote": ""
   },
   "line-039": {
     "source": "ॐ ज्ञानस्वरूपिणे नमः",
@@ -2439,11 +2619,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ jñānasvarūpiṇe namaḥ",
-    "english": "{0:Om, }{3:salutations }{2:to the embodiment }{1:of knowledge.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the one whose own nature }{1:is knowledge.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om; primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2461,12 +2641,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverent salutation; bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular of the masculine in-stem possessive compound 'jñāna-svarūpin' ('jñānasvarūpiṇe', with n -> ṇ retroflexion) governed by 'namaḥ'."
+    "grammarNote": ""
   },
   "line-040": {
     "source": "ॐ जगत्पित्रे नमः",
@@ -2479,41 +2659,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "जगत्पित्रे",
+        "text": "जग",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "त्पित्रे",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ jagatpitre namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the father of the universe.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the father }{1:of the universe.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om; primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "jagatpitre",
-        "gloss": "to the father of the universe",
+        "roman": "jagat",
+        "gloss": "the universe",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pitre",
+        "gloss": "to the father: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "reverent salutation; bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular of the masculine ṛ-stem tatpuruṣa compound 'jagat-pitṛ' ('pitre') governed by 'namaḥ'."
+    "grammarNote": ""
   },
   "line-041": {
     "source": "ॐ भक्तानां मातृधातृपितामहाय नमः",
@@ -2557,11 +2749,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhaktānāṃ mātṛdhātṛpitāmahāya namaḥ",
-    "english": "{0:Om, }{5:salutations }{2:to the mother, }{3:sustainer, }{4:and grandfather }{1:of devotees.}",
+    "english": "{0:Oṃ, }{5:salutations }{2:to the mother, }{3:sustainer, }{4:and grandfather }{1:of devotees.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2591,7 +2783,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2641,11 +2833,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhaktābhayapradāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the bestower }{2:of fearlessness }{1:upon devotees.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the bestower }{2:of fearlessness }{1:upon devotees.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2669,7 +2861,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2706,11 +2898,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhaktaparādhīnāya namaḥ",
-    "english": "{0:Om, }{3:salutations }{2:to the one subject }{1:to his devotees.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the one subject }{1:to his devotees.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2728,7 +2920,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2771,11 +2963,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhaktānugrahakātarāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the one eager }{2:to shower grace }{1:on devotees.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the one restless }{2:to show grace }{1:to his devotees.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2793,18 +2985,18 @@ window.SONG_LINES = {
       },
       {
         "roman": "kātarāya",
-        "gloss": "to the one eager; dative",
+        "gloss": "to the one restless, unable to hold back; kātara, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular compound bhakta-anugraha-kātara-āya governed by namaḥ."
+    "grammarNote": ""
   },
   "line-045": {
     "source": "ॐ शरणागतवत्सलाय नमः",
@@ -2842,11 +3034,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ śaraṇāgatavatsalāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the one affectionate }{2:toward those seeking }{1:refuge.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the one affectionate }{2:toward those who have come }{1:for refuge.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2858,7 +3050,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āgata",
-        "gloss": "those who have come to, seeking",
+        "gloss": "those who have come",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2870,12 +3062,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular compound śaraṇāgata-vatsala-āya governed by namaḥ."
+    "grammarNote": ""
   },
   "line-046": {
     "source": "ॐ भक्तिशक्तिप्रदाय नमः",
@@ -2913,11 +3105,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhaktiśaktipradāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the bestower }{1:of devotion }{2:and spiritual strength.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the bestower }{1:of devotion }{2:and strength.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2929,7 +3121,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śakti",
-        "gloss": "spiritual strength",
+        "gloss": "strength, power",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2941,12 +3133,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular compound bhakti-śakti-prada-āya governed by namaḥ."
+    "grammarNote": ""
   },
   "line-047": {
     "source": "ॐ ज्ञानवैराग्यदाय नमः",
@@ -2984,11 +3176,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ jñānavairāgyadāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the giver }{1:of knowledge }{2:and dispassion.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the giver }{1:of knowledge }{2:and dispassion.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3012,7 +3204,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3030,41 +3222,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "प्रेमप्रदाय",
+        "text": "प्रेम",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "प्रदाय",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ premapradāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the bestower of divine love.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the bestower }{1:of love.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "premapradāya",
-        "gloss": "to the bestower of divine love",
+        "roman": "prema",
+        "gloss": "love",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "pradāya",
+        "gloss": "to the bestower: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular compound prema-prada-āya governed by namaḥ."
+    "grammarNote": ""
   },
   "line-049": {
     "source": "ॐ संशय हृदयदौर्बल्य पापकर्म वासनाक्षयकराय नमः",
@@ -3083,54 +3287,60 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "हृदयदौर्बल्य",
+        "text": "हृदय",
         "wordIndices": [
           2
         ]
       },
       {
-        "text": "पाप",
+        "text": "दौर्बल्य",
         "wordIndices": [
           3
         ]
       },
       {
-        "text": "कर्म",
+        "text": "पाप",
         "wordIndices": [
           4
         ]
       },
       {
-        "text": "वासना",
+        "text": "कर्म",
         "wordIndices": [
           5
         ]
       },
       {
-        "text": "क्षय",
+        "text": "वासना",
         "wordIndices": [
           6
         ]
       },
       {
-        "text": "कराय",
+        "text": "क्षय",
         "wordIndices": [
           7
         ]
       },
       {
-        "text": "नमः",
+        "text": "कराय",
         "wordIndices": [
           8
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          9
         ]
       }
     ],
     "roman": "oṃ saṃśaya hṛdayadaurbalya pāpakarma vāsanākṣayakarāya namaḥ",
-    "english": "{0:Om, }{8:salutations }{7:to the one who }{6:destroys }{1:doubt, }{2:faintheartedness, }{3:sinful }{4:action }{5:and latent impressions.}",
+    "english": "{0:Oṃ, }{9:salutations }{8:to the one who }{7:destroys }{1:doubt, }{3:weakness }{2:of heart, }{4:sinful }{5:action }{6:and latent impressions.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3141,14 +3351,20 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "hṛdayadaurbalya",
-        "gloss": "faintheartedness",
+        "roman": "hṛdaya",
+        "gloss": "heart",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "daurbalya",
+        "gloss": "weakness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāpa",
-        "gloss": "sinful; sin",
+        "gloss": "sinful",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3160,7 +3376,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāsanā",
-        "gloss": "latent impressions",
+        "gloss": "impressions left in the mind by past acts",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3172,18 +3388,18 @@ window.SONG_LINES = {
       },
       {
         "roman": "karāya",
-        "gloss": "to the cause, the maker; dative",
+        "gloss": "to the one who brings about: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Complex dvandva/tatpuruṣa compound broken orthographically into constituent stems saṃśaya-, hṛdayadaurbalya-, pāpakarma-, terminating in the dative masculine vāsanā-kṣaya-kara-āya."
+    "grammarNote": ""
   },
   "line-050": {
     "source": "ॐ हृदयग्रन्थिभेदकाय नमः",
@@ -3221,11 +3437,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ hṛdayagranthibhedakāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the piercer }{2:of the knots }{1:of the heart.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the one who breaks open }{2:the knot }{1:of the heart.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3243,18 +3459,18 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhedakāya",
-        "gloss": "to the piercer; dative",
+        "gloss": "to the one who splits, breaks open; root bhid: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular compound hṛdaya-granthi-bhedaka-āya governed by namaḥ."
+    "grammarNote": ""
   },
   "line-051": {
     "source": "ॐ कर्मध्वंसिने नमः",
@@ -3286,17 +3502,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ karmadhvaṃsine namaḥ",
-    "english": "{0:Om, }{3:salutations }{2:to the destroyer }{1:of karmic bondage.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the destroyer }{1:of karma.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karma",
-        "gloss": "karmic bondage; action and its results",
+        "gloss": "actions and the results they bind one to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3308,12 +3524,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular of the in-stem masculine compound karmadhvaṃsin (karma-dhvaṃsin-e) governed by namaḥ."
+    "grammarNote": ""
   },
   "line-052": {
     "source": "ॐ शुद्धसत्त्वस्थिताय नमः",
@@ -3351,11 +3567,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ śuddhasattvasthitāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the one established }{1:in pure }{2:being.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the one established }{1:in pure }{2:sattva.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3367,7 +3583,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sattva",
-        "gloss": "being; the quality of purity",
+        "gloss": "the quality of clarity and goodness, first of nature’s three",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3379,12 +3595,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular compound śuddha-sattva-sthita-āya governed by namaḥ."
+    "grammarNote": ""
   },
   "line-053": {
     "source": "ॐ गुणातीतगुणात्मने नमः",
@@ -3428,11 +3644,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ guṇātītaguṇātmane namaḥ",
-    "english": "{0:Om, }{5:salutations }{2:to the one beyond }{1:the qualities }{4:yet the soul }{3:of all qualities.}",
+    "english": "{0:Oṃ, }{5:salutations }{2:to the one beyond }{1:the qualities, }{4:whose very self is }{3:the qualities.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3456,18 +3672,18 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmane",
-        "gloss": "to the soul of; ātman, dative",
+        "gloss": "to the one whose self is; ātman, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular of the an-stem compound guṇa-atīta-guṇa-ātman (guṇātītaguṇātmane) governed by namaḥ."
+    "grammarNote": ""
   },
   "line-054": {
     "source": "ॐ अनन्तकल्याणगुणाय नमः",
@@ -3505,11 +3721,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ anantakalyāṇaguṇāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the one endowed with }{1:infinite }{2:auspicious }{3:qualities.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the one endowed with }{1:infinite }{2:auspicious }{3:qualities.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3533,7 +3749,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3570,11 +3786,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ amitaparākramāya namaḥ",
-    "english": "{0:Om, }{3:salutations }{2:to the one of }{1:immeasurable }{2:prowess.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the one of }{1:immeasurable }{2:prowess.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3592,7 +3808,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3623,11 +3839,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ jayine namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the victorious one.}",
+    "english": "{0:Oṃ, }{2:salutations }{1:to the victorious one.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3639,7 +3855,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3683,11 +3899,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ durdharṣākṣobhyāya namaḥ",
-    "english": "{0:Om, }{3:salutations }{2:to the }{1:unassailable }{2:and imperturbable one.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the }{1:unassailable }{2:and imperturbable one.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3705,7 +3921,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3736,11 +3952,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ aparājitāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the unconquered one.}",
+    "english": "{0:Oṃ, }{2:salutations }{1:to the unconquered one.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3752,7 +3968,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3808,11 +4024,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ trilokeṣvavighātagataye namaḥ",
-    "english": "{0:Om, }{5:salutations }{4:to the one whose course }{3:is unobstructed }{2:in the }{1:three }{2:worlds.}",
+    "english": "{0:Oṃ, }{5:salutations }{4:to the one whose course }{3:is unobstructed }{2:in the }{1:three }{2:worlds.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3842,7 +4058,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3879,11 +4095,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ aśakyarahitāya namaḥ",
-    "english": "{0:Om, }{3:salutations }{2:to the one for whom nothing }{1:is impossible.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the one for whom nothing }{1:is impossible.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Om",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3901,7 +4117,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3944,11 +4160,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sarvaśaktimūrtaye namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the embodiment }{1:of all }{2:powers.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the embodiment }{1:of all }{2:powers.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable / primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3972,7 +4188,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4009,11 +4225,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ surūpasundarāya namaḥ",
-    "english": "{0:Om, }{3:salutations }{2:to the one }{1:of beautiful form }{2:and exquisite charm.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the one }{1:of beautiful form }{2:and exquisite charm.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable / primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4031,7 +4247,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4062,11 +4278,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sulocanāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the beautiful-eyed one.}",
+    "english": "{0:Oṃ, }{2:salutations }{1:to the beautiful-eyed one.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable / primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4078,7 +4294,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4121,11 +4337,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bahurūpaviśvamūrtaye namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the }{1:multiform one }{3:whose body is }{2:the universe.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the }{1:multiform one }{3:whose body is }{2:the universe.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable / primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4149,7 +4365,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4167,41 +4383,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "अरूपाव्यक्ताय",
+        "text": "अरूपा",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "व्यक्ताय",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ arūpāvyaktāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the formless and unmanifest one.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the }{1:formless }{2:and unmanifest one.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable / primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "arūpāvyaktāya",
-        "gloss": "to the formless and unmanifest one",
+        "roman": "arūp",
+        "gloss": "formless; arūpa",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "āvyaktāya",
+        "gloss": "to the unmanifest one; avyakta, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dvandva/Karmadharaya compound arūpa-avyakta with savarṇa-dīrgha sandhi (a + a -> ā), dative singular masculine (arūpāvyaktāya), governed by namaḥ."
+    "grammarNote": ""
   },
   "line-066": {
     "source": "ॐ अचिन्त्याय नमः",
@@ -4227,11 +4455,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ acintyāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the inconceivable one.}",
+    "english": "{0:Oṃ, }{2:salutations }{1:to the inconceivable one.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable / primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4243,7 +4471,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4274,11 +4502,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sūkṣmāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the subtle one.}",
+    "english": "{0:Oṃ, }{2:salutations }{1:to the subtle one.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable / primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4290,7 +4518,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4333,11 +4561,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sarvāntaryāmine namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the }{2:inner }{3:ruler }{1:of all.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the }{2:inner }{3:ruler }{1:of all.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable / primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4361,7 +4589,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4404,11 +4632,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ manovāgatītāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the one beyond }{1:mind }{2:and speech.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the one beyond }{1:mind }{2:and speech.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable / primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4432,7 +4660,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4450,41 +4678,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "प्रेममूर्तये",
+        "text": "प्रेम",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "मूर्तये",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ premamūrtaye namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the embodiment of divine love.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the embodiment }{1:of love.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable / primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "premamūrtaye",
-        "gloss": "to the embodiment of divine love",
+        "roman": "prema",
+        "gloss": "love",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "mūrtaye",
+        "gloss": "to the embodiment: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Compound prema-mūrti in dative singular masculine/feminine (premamūrtaye), governed by namaḥ."
+    "grammarNote": ""
   },
   "line-071": {
     "source": "ॐ सुलभदुर्लभाय नमः",
@@ -4516,11 +4756,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sulabhadurlabhāya namaḥ",
-    "english": "{0:Om, }{3:salutations }{2:to the one }{1:easily attained }{2:yet hard to attain.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the one }{1:easily attained }{2:yet hard to attain.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable / primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4538,7 +4778,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4575,11 +4815,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ asahāyasahāyāya namaḥ",
-    "english": "{0:Om, }{3:salutations }{2:to the helper }{1:of the helpless.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the helper }{1:of the helpless.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable / primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4597,7 +4837,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4646,11 +4886,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ anāthanāthadīnabandhave namaḥ",
-    "english": "{0:Om, }{5:salutations }{2:to the protector }{1:of the shelterless }{4:and friend }{3:of the afflicted.}",
+    "english": "{0:Oṃ, }{5:salutations }{2:to the protector }{1:of the shelterless }{4:and friend }{3:of the afflicted.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable / primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4680,7 +4920,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4723,11 +4963,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sarvabhārabhṛte namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the bearer }{1:of all }{2:burdens.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the bearer }{1:of all }{2:burdens.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable / primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4751,7 +4991,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4807,11 +5047,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ akarmānekakarmasukarmiṇe namaḥ",
-    "english": "{0:Om, }{5:salutations }{4:to the }{1:actionless one }{4:who performs }{2:manifold }{4:noble }{3:deeds.}",
+    "english": "{0:Oṃ, }{5:salutations }{4:to the }{1:actionless one }{4:who performs }{2:manifold }{4:noble }{3:deeds.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable / primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4841,7 +5081,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4884,11 +5124,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ puṇyaśravaṇakīrtanāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the one whom }{1:it is meritorious }{2:to hear of }{3:and praise.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the one whom }{1:it is meritorious }{2:to hear of }{3:and praise.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable / primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4912,7 +5152,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4943,11 +5183,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ tīrthāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the sacred ford.}",
+    "english": "{0:Oṃ, }{2:salutations }{1:to the sacred ford.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable / primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4959,7 +5199,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4990,11 +5230,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ vāsudevāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to Vasudeva.}",
+    "english": "{0:Oṃ, }{2:salutations }{1:to Vāsudeva.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable / primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5006,12 +5246,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Proper name/epithet vāsudeva in dative singular masculine (vāsudevāya), governed by namaḥ."
+    "grammarNote": ""
   },
   "line-079": {
     "source": "ॐ सतांगतये नमः",
@@ -5024,41 +5264,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "सतांगतये",
+        "text": "सतां",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "गतये",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ satāṃgataye namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the refuge of the virtuous.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the refuge }{1:of the good.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable / primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "satāṃgataye",
-        "gloss": "to the refuge / goal of the virtuous",
+        "roman": "satāṃ",
+        "gloss": "of the good: genitive plural of sat",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "gataye",
+        "gloss": "to the refuge, goal: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Compound/unspaced phrase satām (genitive plural of sat 'the good/virtuous') + gati (in dative singular feminine/masculine gataye), governed by namaḥ."
+    "grammarNote": ""
   },
   "line-080": {
     "source": "ॐ सत्परायणाय नमः",
@@ -5071,41 +5323,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "सत्परायणाय",
+        "text": "स",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "त्परायणाय",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ satparāyaṇāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the supreme resort of the good.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the highest resort }{1:of the good.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable / primordial invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "satparāyaṇāya",
-        "gloss": "to the supreme resort of the good",
+        "roman": "sat",
+        "gloss": "the good",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "parāyaṇāya",
+        "gloss": "to the highest resort: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations / reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Compound sat-parāyaṇa in dative singular masculine (satparāyaṇāya), governed by namaḥ."
+    "grammarNote": ""
   },
   "line-081": {
     "source": "ॐ लोकनाथाय नमः",
@@ -5118,41 +5382,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "लोकनाथाय",
+        "text": "लोक",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "नाथाय",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ lokanāthāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the Lord of all worlds.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the Lord }{1:of the worlds.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "lokanāthāya",
-        "gloss": "to the Lord and protector of all worlds",
+        "roman": "loka",
+        "gloss": "the worlds",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "nāthāya",
+        "gloss": "to the lord, protector: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular masculine compound lokanāthāya (loka + nātha) governed by the indeclinable noun namaḥ."
+    "grammarNote": ""
   },
   "line-082": {
     "source": "ॐ पावनानघाय नमः",
@@ -5165,41 +5441,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "पावनानघाय",
+        "text": "पावना",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "नघाय",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ pāvanānaghāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the purifying and sinless one.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the }{1:purifying }{2:and sinless one.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "pāvanānaghāya",
-        "gloss": "to the one who is purifying and spotless",
+        "roman": "pāvan",
+        "gloss": "purifying; pāvana",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ānaghāya",
+        "gloss": "to the sinless one; anagha, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular compound pāvanānaghāya formed from pāvana ('purifying') + anagha ('faultless') with dīrgha sandhi (a + a -> ā), governed by namaḥ."
+    "grammarNote": ""
   },
   "line-083": {
     "source": "ॐ अमृतांशवे नमः",
@@ -5212,41 +5500,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "अमृतांशवे",
+        "text": "अमृतां",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "शवे",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ amṛtāṃśave namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the nectar-rayed one.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the one whose rays are }{1:nectar.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "amṛtāṃśave",
-        "gloss": "to the nectar-rayed one; to the moon-like cooler of afflictions",
+        "roman": "amṛt",
+        "gloss": "nectar; amṛta",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "āṃśave",
+        "gloss": "to the one whose rays are, like the moon; aṃśu, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular masculine of u-stem noun amṛtāṃśu (amṛta + aṃśu, dative suffix -ave), governed by namaḥ."
+    "grammarNote": ""
   },
   "line-084": {
     "source": "ॐ भास्करप्रभाय नमः",
@@ -5278,11 +5578,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhāskaraprabhāya namaḥ",
-    "english": "{0:Om, }{3:salutations }{2:to the one with the brilliance }{1:of the sun.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the one with the brilliance }{1:of the sun.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5300,7 +5600,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5349,11 +5649,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ brahmacaryatapaścaryādisuvratāya namaḥ",
-    "english": "{0:Om, }{5:salutations }{4:to the one of noble vows }{3:such as }{1:celibacy }{2:and ascetic practice.}",
+    "english": "{0:Oṃ, }{5:salutations }{4:to the one of noble vows }{3:such as }{1:celibacy }{2:and ascetic practice.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5383,7 +5683,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5426,11 +5726,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ satyadharmaparāyaṇāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the one wholly dedicated }{1:to truth }{2:and righteousness.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the one wholly dedicated }{1:to truth }{2:and righteousness.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5454,7 +5754,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5472,41 +5772,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "सिद्धेश्वराय",
+        "text": "सिद्धे",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "श्वराय",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ siddheśvarāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the Lord of perfected adepts.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the Lord }{1:of the perfected.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "siddheśvarāya",
-        "gloss": "to the Lord and master of all perfected adepts",
+        "roman": "siddh",
+        "gloss": "perfected ones; siddha",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "eśvarāya",
+        "gloss": "to the Lord; īśvara, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Compound siddha + īśvara with guṇa sandhi (a + ī -> e), in masculine dative singular (-āya)."
+    "grammarNote": ""
   },
   "line-088": {
     "source": "ॐ सिद्धसङ्कल्पाय नमः",
@@ -5538,17 +5850,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ siddhasaṅkalpāya namaḥ",
-    "english": "{0:Om, }{3:salutations }{2:to the one whose resolve }{1:is ever fulfilled.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the one whose resolve }{1:is fulfilled.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siddha",
-        "gloss": "ever fulfilled, accomplished",
+        "gloss": "fulfilled, accomplished",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5560,12 +5872,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Bahuvrīhi compound siddha ('accomplished') + saṅkalpa ('will/resolve') in masculine dative singular (-āya)."
+    "grammarNote": ""
   },
   "line-089": {
     "source": "ॐ योगेश्वराय नमः",
@@ -5578,41 +5890,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "योगेश्वराय",
+        "text": "योगे",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "श्वराय",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ yogeśvarāya namaḥ",
-    "english": "{0:Oṃ, }{2:salutations }{1:to the Lord of spiritual discipline.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the Lord }{1:of yoga.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "yogeśvarāya",
-        "gloss": "to the Lord of spiritual discipline",
+        "roman": "yog",
+        "gloss": "the discipline of union; yoga",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "eśvarāya",
+        "gloss": "to the Lord; īśvara, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Tatpuruṣa compound yoga + īśvara with guṇa sandhi (a + ī -> e), in masculine dative singular (-āya)."
+    "grammarNote": ""
   },
   "line-090": {
     "source": "ॐ भगवते नमः",
@@ -5638,11 +5962,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhagavate namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the Blessed Lord.}",
+    "english": "{0:Oṃ, }{2:salutations }{1:to the Blessed Lord.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5654,7 +5978,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5691,11 +6015,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ bhaktavatsalāya namaḥ",
-    "english": "{0:Om, }{3:salutations }{2:to the one tenderly affectionate }{1:toward devotees.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the one tenderly affectionate }{1:toward devotees.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5713,7 +6037,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5731,41 +6055,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "सत्पुरुषाय",
+        "text": "स",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "त्पुरुषाय",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ satpuruṣāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the noble person.}",
+    "english": "{0:Oṃ, }{3:salutations }{1:to the good and true }{2:person.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "satpuruṣāya",
-        "gloss": "to the noble person; to the embodiment of true being",
+        "roman": "sat",
+        "gloss": "good, true",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "puruṣāya",
+        "gloss": "to the person: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Karmadhāraya compound sat ('good/true') + puruṣa ('person/spirit') in masculine dative singular (-āya)."
+    "grammarNote": ""
   },
   "line-093": {
     "source": "ॐ पुरुषोत्तमाय नमः",
@@ -5778,41 +6114,53 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "पुरुषोत्तमाय",
+        "text": "पुरुषो",
         "wordIndices": [
           1
         ]
       },
       {
-        "text": "नमः",
+        "text": "त्तमाय",
         "wordIndices": [
           2
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          3
         ]
       }
     ],
     "roman": "oṃ puruṣottamāya namaḥ",
-    "english": "{0:Om, }{2:salutations }{1:to the Supreme Person.}",
+    "english": "{0:Oṃ, }{3:salutations }{2:to the Supreme }{1:Person.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "puruṣottamāya",
-        "gloss": "to the Supreme Person; to the Highest Spirit",
+        "roman": "puruṣ",
+        "gloss": "person; puruṣa",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ottamāya",
+        "gloss": "to the highest; uttama; Viṣṇu’s title: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Compound puruṣa + uttama with guṇa sandhi (a + u -> o) in masculine dative singular (-āya)."
+    "grammarNote": ""
   },
   "line-094": {
     "source": "ॐ सत्यतत्त्वबोधकाय नमः",
@@ -5850,11 +6198,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ satyatattvabodhakāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the one who awakens us }{1:to true }{2:reality.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the one who makes }{1:true }{2:reality }{3:known.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5872,18 +6220,18 @@ window.SONG_LINES = {
       },
       {
         "roman": "bodhakāya",
-        "gloss": "to the awakener, teacher; dative",
+        "gloss": "to the one who makes known, awakens to: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Tatpuruṣa compound satya ('truth') + tattva ('principle/reality') + bodhaka ('teacher/awakener') in masculine dative singular (-āya)."
+    "grammarNote": ""
   },
   "line-095": {
     "source": "ॐ कामादिषड्वैरिध्वंसिने नमः",
@@ -5933,11 +6281,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ kāmādiṣaḍvairidhvaṃsine namaḥ",
-    "english": "{0:Om, }{6:salutations }{5:to the destroyer }{3:of the six }{4:enemies }{2:beginning with }{1:desire.}",
+    "english": "{0:Oṃ, }{6:salutations }{5:to the destroyer }{3:of the six }{4:enemies }{2:beginning with }{1:desire.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5973,7 +6321,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6022,11 +6370,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ abhedānandānubhavapradāya namaḥ",
-    "english": "{0:Om, }{5:salutations }{4:to the bestower }{3:of the direct experience }{1:of non-dual }{2:bliss.}",
+    "english": "{0:Oṃ, }{5:salutations }{4:to the bestower }{3:of the direct experience }{1:of non-dual }{2:bliss.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6056,7 +6404,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6099,11 +6447,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ samasarvasammatāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the }{1:equanimous one }{3:revered }{2:by all.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the }{1:equanimous one }{3:revered }{2:by all.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6127,7 +6475,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6164,11 +6512,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ śrī dakṣiṇāmūrtaye namaḥ",
-    "english": "{0:Om, }{3:salutations }{1:to the holy }{2:Dakshinamurti.}",
+    "english": "{0:Oṃ, }{3:salutations }{1:to holy }{2:Dakṣiṇāmūrti.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6186,15 +6534,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Dative singular masculine of i-stem proper name Dakṣiṇāmūrti (-aye), preceded by honorific prefix śrī and governed by namaḥ."
+    "grammarNote": ""
   },
   "line-099": {
-    "source": "ॐ श्री वेङ्कटेशारमणाय नमः",
+    "source": "ॐ श्री वेङ्कटेशरमणाय नमः",
     "sourceLanguage": "sa",
     "sourceWords": [
       {
@@ -6210,7 +6558,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "वेङ्कटेशा",
+        "text": "वेङ्कटेश",
         "wordIndices": [
           2
         ]
@@ -6228,41 +6576,41 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "oṃ śrī veṅkaṭeśāramaṇāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{1:to the holy, }{3:beloved }{2:Lord Venkatesha.}",
+    "roman": "oṃ śrī veṅkaṭeśaramaṇāya namaḥ",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the beloved, }{1:holy }{2:Veṅkaṭeśa.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "glorious; holy",
+        "gloss": "holy, revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "veṅkaṭeśā",
-        "gloss": "Lord of Veṅkaṭa; Veṅkaṭeśa",
+        "roman": "veṅkaṭeśa",
+        "gloss": "lord of Veṅkaṭa hill; Viṣṇu; Veṅkaṭeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ramaṇāya",
-        "gloss": "to the beloved, the delighting one; dative",
+        "gloss": "to the beloved, the one who gives delight: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Compound proper name veṅkaṭeśa + ramaṇa in masculine dative singular (-āya), preceded by honorific śrī and governed by namaḥ."
+    "grammarNote": ""
   },
   "line-100": {
     "source": "ॐ अद्भुतानन्दचर्याय नमः",
@@ -6300,11 +6648,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ adbhutānandacaryāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the one of }{1:wondrous }{2:and blissful }{3:conduct.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the one of }{1:wondrous }{2:and blissful }{3:conduct.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6328,7 +6676,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverence",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6371,11 +6719,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ prapannārtiharāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the remover }{2:of the distress }{1:of those who seek refuge.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the remover }{2:of the distress }{1:of those who seek refuge.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation; primordial sound",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6399,7 +6747,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverential bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6454,11 +6802,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ saṃsārasarvaduḥkhakṣayakarāya namaḥ",
-    "english": "{0:Om, }{6:salutations }{5:to the one who }{4:ends }{2:all }{3:the sorrows }{1:of worldly existence.}",
+    "english": "{0:Oṃ, }{6:salutations }{5:to the one who }{4:ends }{2:all }{3:the sorrows }{1:of worldly existence.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation; primordial sound",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6494,7 +6842,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverential bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6537,11 +6885,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sarvavitsarvatomukhāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the }{1:all-knowing one }{3:who faces }{2:in all directions.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the }{1:all-knowing one }{3:who faces }{2:in all directions.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation; primordial sound",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6565,7 +6913,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverential bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6614,11 +6962,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sarvāntarbahiḥsthitāya namaḥ",
-    "english": "{0:Om, }{5:salutations }{4:to the one residing }{2:inside }{3:and outside }{1:of all.}",
+    "english": "{0:Oṃ, }{5:salutations }{4:to the one residing }{2:inside }{3:and outside }{1:of all.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation; primordial sound",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6648,7 +6996,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverential bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6691,11 +7039,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sarvamaṅgalakarāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the creator }{1:of all }{2:auspiciousness.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the creator }{1:of all }{2:auspiciousness.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation; primordial sound",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6719,7 +7067,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverential bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6762,11 +7110,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sarvābhīṣṭapradāya namaḥ",
-    "english": "{0:Om, }{4:salutations }{3:to the giver }{1:of all }{2:that is cherished.}",
+    "english": "{0:Oṃ, }{4:salutations }{3:to the giver }{1:of all }{2:that is longed for.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation; primordial sound",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6778,7 +7126,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ābhīṣṭa",
-        "gloss": "cherished, longed-for; abhīṣṭa",
+        "gloss": "longed for, wished for; abhīṣṭa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6790,12 +7138,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverential bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Upapada-tatpuruṣa compound ending in root-derivative prada (pra-dā) inflected in dative singular masculine."
+    "grammarNote": ""
   },
   "line-107": {
     "source": "ॐ समरससन्मार्गस्थापनाय नमः",
@@ -6839,11 +7187,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ samarasasanmārgasthāpanāya namaḥ",
-    "english": "{0:Om, }{5:salutations }{4:to the one who establishes }{2:the true }{3:path }{1:of harmonious oneness.}",
+    "english": "{0:Oṃ, }{5:salutations }{4:to the one who establishes }{2:the true }{3:path }{1:of harmonious oneness.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation; primordial sound",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6873,7 +7221,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverential bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6903,65 +7251,77 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "सद्गुरु",
+        "text": "स",
         "wordIndices": [
           3
         ]
       },
       {
-        "text": "साईनाथाय",
+        "text": "द्गुरु",
         "wordIndices": [
           4
         ]
       },
       {
-        "text": "नमः",
+        "text": "साईनाथाय",
         "wordIndices": [
           5
+        ]
+      },
+      {
+        "text": "नमः",
+        "wordIndices": [
+          6
         ]
       }
     ],
     "roman": "oṃ śrī samartha sadguru sāināthāya namaḥ",
-    "english": "{0:Om, }{5:salutations to }{1:the holy, }{2:all-capable }{3:true master, }{4:Lord Sai.}",
+    "english": "{0:Oṃ, }{6:salutations }{5:to }{1:holy, }{2:all-capable }{5:Sāīnātha, }{3:the true }{4:Guru.}",
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable of invocation; primordial sound",
+        "gloss": "the sacred syllable; invocation of the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śrī",
-        "gloss": "venerable; holy; radiant",
+        "gloss": "holy, revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samartha",
-        "gloss": "all-capable; potent; sovereign in power",
+        "gloss": "all-capable, able",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "sadguru",
-        "gloss": "true spiritual master; benevolent guide to ultimate reality",
+        "roman": "sad",
+        "gloss": "true; sat",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "guru",
+        "gloss": "teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sāināthāya",
-        "gloss": "to the Lord and protective Master; Sāī; dative",
+        "gloss": "to the holy master and protector; Śirḍī Sāī Bābā: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "namaḥ",
-        "gloss": "salutations; reverential bow",
+        "gloss": "salutations; a reverent bow",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Sequence of honorific adjectives and appositional titles (śrī, samartha, sadguru) modifying the head noun sāināthāya in dative singular masculine, completed by namaḥ."
+    "grammarNote": ""
   }
 };
 

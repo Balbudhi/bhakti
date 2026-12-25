@@ -525,7 +525,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dhyānam\noṃ bālaravidyutimindukirīṭāṃ tuṅgakucāṃ nayanatrayayuktām |\nsmeramukhīṃ varadāṅkuśapāśābhītikarāṃ prabhaje bhuvaneśīm ||",
-    "english": "{0:Meditation.}{1: Oṃ.}{18: I worship}{19,20: Bhuvaneśī,} {20:sovereign} {19:of the worlds:}{4: radiant as} {2:the rising} {3:sun,} {5:moon-}{6:crowned,}{7: full-}{8:breasted,}{10: three-}{9,11:eyed}{12: and smiling,}{17: her hands} {13:granting boons} {16:and fearlessness} {17:and holding} {14:a goad} {15:and noose.}",
+    "english": "{0:Meditation.}{1: Oṃ.}{18: I worship}{19,20: Bhuvaneśī,} {20:sovereign} {19:of the worlds:}{4: radiant as} {2:the rising} {3:sun,} {5:moon-}{6:crowned,}{7: full-}{8:breasted,}{10: three-}{9,11:eyed,}{12: with a smiling face,}{17: her hands} {13:granting boons} {16:and fearlessness} {17:and holding} {14:a goad} {15:and noose.}",
     "words": [
       {
         "roman": "dhyānam",
@@ -1293,7 +1293,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ādhārabhūtā jagatastvamekā mahīsvarūpeṇa yataḥ sthitāsi |\napāṃ svarūpasthitayā tvayaitadāpyāyyate kṛtsnamalaṅghyavīrye ||",
-    "english": "{2:You} {3:alone}{0: uphold}{1: the world,}{6: for}{8: you} {7:abide}{5: as} {4:the earth.}{10: As} {9:water,}{11: you} {13:nourish}{12: it} {14:all,}{16: you whose might} {15:cannot be surpassed.}",
+    "english": "{2:You} {3:alone}{0: are the foundation}{1: of the world,}{6: for}{8: you} {7:abide}{5: as} {4:the earth.}{10: As} {9:water,}{11: you} {13:nourish}{12: it} {14:all,}{16: you whose might} {15:cannot be surpassed.}",
     "words": [
       {
         "roman": "ādhārabhūtā",
@@ -1527,7 +1527,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tvaṃ vaiṣṇavī śaktiranantavīryā viśvasya bījaṃ paramāsi māyā |\nsammohitaṃ devi samastametattvaṃ vai prasannā bhuvi muktihetuḥ ||",
-    "english": "{0:You} {8:are}{1: Viṣṇu’s}{2: power,} {3:boundless} {4:in might;}{8: you are} {6:the seed}{5: of the universe,}{7: the supreme}{9: power of manifestation.}{12: All} {13:this}{10: is bewildered,}{11: Goddess;}{15: yet} {16:when gracious,}{14: you are}{19: the cause} {18:of liberation}{17: in this world.}",
+    "english": "{0:You} {8:are}{1: Viṣṇu’s}{2: power,} {3:boundless} {4:in might;}{8: you are} {6:the seed}{5: of the universe,}{7: the supreme}{9: māyā.}{12: All} {13:this}{10: is bewildered,}{11: Goddess;}{15: yet} {16:when gracious,}{14: you are}{19: the cause} {18:of liberation}{17: in this world.}",
     "words": [
       {
         "roman": "tvaṃ",
@@ -1585,7 +1585,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māyā",
-        "gloss": "power of manifestation and bewilderment; māyā in this passage",
+        "gloss": "the power that brings forth the world and bewilders it; māyā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1785,7 +1785,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vidyāḥ samastāstava devi bhedāḥ striyaḥ samastāḥ sakalā jagatsu |\ntvayaikayā pūritamambayaitat kā te stutiḥ stavyaparā paroktiḥ ||",
-    "english": "{1:All} {0:forms of knowledge}{2: are your}{4: manifestations,}{3: Goddess,}{6,7: and every} {5:woman}{8: in the worlds.}{9: You} {10:alone,}{12: the Mother,} {11:fill} {13:all this.}{14: What}{16: praise}{15: of you}{14: could there be—what} {19:exalted} {20:words}{18: devoted} {17:to your praise?}",
+    "english": "{1:All} {0:forms of knowledge}{2: are your}{4: manifestations,}{3: Goddess,}{6: and so are all} {5:women}{8: in the worlds,}{7: with all their arts.}{9: You} {10:alone,}{12: the Mother,} {11:fill} {13:all this.}{14: What}{16: praise}{15: of you}{14: could there be—}{20:what words,}{18: direct}{19: or figurative,}{17: for one to be praised?}",
     "words": [
       {
         "roman": "vidyāḥ",
@@ -1831,7 +1831,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sakalā",
-        "gloss": "every one",
+        "gloss": "with their arts: sa-kalāḥ, having the sixty-four kalās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1891,19 +1891,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "stavya",
-        "gloss": "what is to be praised",
+        "gloss": "one who is to be praised",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "parā",
-        "gloss": "directed toward; devoted to",
+        "gloss": "primary, direct: para, its a joined with apara",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "par",
-        "gloss": "exalted; other: parā, joined ā + u",
+        "gloss": "secondary, figurative: apara, joined a + u",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1915,7 +1915,7 @@ window.SONG_LINES = {
       }
     ],
     "nameTable": false,
-    "grammarNote": "All knowledge and all women are presented as her forms; Mother fills the whole. Closing rhetorical phrase has a compressed/ambiguous parse, so avoid a confident assertion of a comparative beyond all praise."
+    "grammarNote": "Sakalāḥ is sa-kalāḥ, possessing the arts, beside samastāḥ, all. Stavya-parāpara-uktiḥ is speech, primary or secondary, about one to be praised; since nothing is apart from her, neither kind can be praise of her."
   },
   "sarvabhuta-yada-devi": {
     "source": "सर्वभूता यदा देवी स्वर्गमुक्तिप्रदायिनी।\nत्वं स्तुता स्तुतये का वा भवन्तु परमोक्तयः॥",
@@ -2343,11 +2343,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kalākāṣṭhādirūpeṇa pariṇāmapradāyini |\nviśvasyoparatau śakte nārāyaṇi namo'stu te ||",
-    "english": "{1:As} {0:the measures of time,}{3: you bring all things} {2:to change;}{6: you are the power}{5: in} {4:the universe’s} {5:ending.}{7: Nārāyaṇī,}{8: homage}{9: to you.}",
+    "english": "{1:As} {0:kalās, kāṣṭhās and other spans of time,}{3: you bring about}{2: change;}{6: you are the power}{5: in} {4:the universe’s} {5:ending.}{7: Nārāyaṇī,}{8: homage}{9: to you.}",
     "words": [
       {
         "roman": "kalākāṣṭhādi",
-        "gloss": "kalā, kāṣṭhā and other measures of time",
+        "gloss": "kalā, kāṣṭhā and the rest, ādi: a kāṣṭhā is eighteen blinks of the eye, a kalā thirty kāṣṭhās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2493,7 +2493,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvamaṅgalamāṅgalye śive sarvārthasādhike |\nśaraṇye tryambake gauri nārāyaṇi namo'stu te ||",
-    "english": "{2:Auspiciousness} {0:of all} {1:that is auspicious,}{3: Śivā}{6: who fulfils} {4:every} {5:aim,}{7: refuge-giving,}{8: three-eyed}{9: Gaurī—}{10:Nārāyaṇī,}{11: homage}{12: to you.}",
+    "english": "{2:Auspiciousness} {0:of all} {1:that is auspicious,}{3: Śivā}{6: who fulfils} {4:every} {5:aim,}{7: refuge,}{8: three-eyed}{9: Gaurī—}{10:Nārāyaṇī,}{11: homage}{12: to you.}",
     "words": [
       {
         "roman": "sarva",
@@ -2539,7 +2539,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇye",
-        "gloss": "O refuge-giving one",
+        "gloss": "O refuge, worthy to be sought for shelter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4461,7 +4461,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lakṣmi lajje mahāvidye śraddhe puṣṭisvadhe dhruve |\nmahārātri mahāvidye nārāyaṇi namo'stu te ||",
-    "english": "{0:Lakṣmī,}{1: modesty,}{2: great knowledge,}{3: faith,}{4: nourishment and the ancestral offering,}{5: steadfast one,}{6: great night,}{7: great knowledge—}{8:Nārāyaṇī,}{9: homage}{10: to you.}",
+    "english": "{0:Lakṣmī,}{1: modesty,}{2: great knowledge,}{3: faith,}{4: nourishment and the ancestral offering,}{5: steadfast one,}{6: great night,}{7: great ignorance—}{8:Nārāyaṇī,}{9: homage}{10: to you.}",
     "words": [
       {
         "roman": "lakṣmi",
@@ -4477,7 +4477,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahāvidye",
-        "gloss": "O great knowledge",
+        "gloss": "O great knowledge: mahā + vidye; the wisdom of the Upaniṣads",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4501,13 +4501,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahārātri",
-        "gloss": "O great night",
+        "gloss": "O great night; the night of cosmic dissolution",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahāvidye",
-        "gloss": "O great knowledge",
+        "gloss": "O great ignorance, the delusion that veils all: mahā + avidye",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4531,7 +4531,7 @@ window.SONG_LINES = {
       }
     ],
     "nameTable": false,
-    "grammarNote": "Repeated mahāvidye is performed twice and retained; no substitution of mahāmāye from another text."
+    "grammarNote": "The first mahāvidye is mahā + vidye, great knowledge; the second is mahā + avidye, great ignorance, joined ā + a."
   },
   "medhe-sarasvati-vare": {
     "source": "मेधे सरस्वति वरे भूति बाभ्रवि तामसि।\nनियते त्वं प्रसीदेशे नारायणि नमोऽस्तु ते॥",
@@ -4639,13 +4639,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābhravi",
-        "gloss": "O tawny one; Durgā",
+        "gloss": "she of Babhru, the tawny one: Śiva’s consort, the active power of rajas; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāmasi",
-        "gloss": "O dark one; Durgā",
+        "gloss": "O dark one, the power of tamas, nature’s quality of darkness; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5691,7 +5691,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rogānaśeṣānapahaṃsi tuṣṭā ruṣṭā tu kāmān sakalānabhīṣṭān |\ntvāmāśritānāṃ na vipannarāṇāṃ tvāmāśritā hyāśrayatāṃ prayānti ||",
-    "english": "{3:When pleased,}{2: you remove} {1:every} {0:disease;}{4,5: when angered,}{2: you destroy}{7: every} {8:cherished}{6: desire.}{11: No}{12: misfortune} {13:befalls}{10: those who seek refuge} {9:in you:}{14,15: they themselves}{17: become}{16: a refuge for others.}",
+    "english": "{3:When pleased,}{2: you remove} {1:every} {0:disease;}{5: but}{4: when angered,}{2: you destroy}{7: every} {8:cherished}{6: desire.}{11: No}{12: misfortune comes}{13: to people}{10: who have sought refuge} {9:in you;}{15: those who have sought refuge}{14: in you}{16: indeed}{17: become}{16: a refuge.}",
     "words": [
       {
         "roman": "rogān",
@@ -6441,7 +6441,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rakṣāṃsi yatrograviṣāśca nāgā yatrārayo dasyubalāni yatra |\ndāvānalo yatra tathābdhimadhye tatra sthitā tvaṃ paripāsi viśvam ||",
-    "english": "{1:Where there are} {0:demons}{4: and} {2:fiercely} {3:venomous} {5:serpents,}{6: enemies}{8,9: and bands} {7:of robbers,}{10: forest} {11,12:fire,}{13: and} {15:in the midst} {14:of the ocean—}{16:there}{18: you}{17: abide,}{19: protecting}{20: the world.}",
+    "english": "{1:Where there are} {0:demons}{4: and} {2:fiercely} {3:venomous} {5:serpents,}{6: where there are enemies,}{9: where there are} {8:bands} {7:of robbers,}{12: where there is} {10:forest} {11:fire,}{13: and likewise} {15:in the midst} {14:of the ocean—}{16:there}{18: you}{17: abide,}{19: protecting}{20: the world.}",
     "words": [
       {
         "roman": "rakṣāṃsi",
@@ -6969,7 +6969,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "devi prasīda paripālaya no'ribhīternityaṃ yathāsuravadhādadhunaiva sadyaḥ |\npāpāni sarvajagatāṃ praśamaṃ nayāśu utpātapākajanitāṃśca mahopasargān ||",
-    "english": "{1:Be gracious,}{0: Goddess.}{6: Always}{2: protect}{3: us} {5:from fear} {4:of enemies,}{11: just} {7:as you have done} {10,12:now} {9:by slaying} {8:the demons.}{18: Swiftly}{16,17: still}{13: the evils}{15: of} {14:every} {15:world}{22: and} {23:the great} {24:calamities}{21: born} {20:as} {19:ominous upheavals} {20:unfold.}",
+    "english": "{1:Be gracious,}{0: Goddess.}{6: Always}{2: protect}{3: us} {5:from fear} {4:of enemies,}{7: as you have done}{11: just}{10: now,}{12: in a moment,}{9: by slaying} {8:the demons.}{18: Swiftly}{16,17: still}{13: the evils}{15: of} {14:every} {15:world}{22: and} {23:the great} {24:calamities}{21: born} {20:of the ripening}{19: of evil portents.}",
     "words": [
       {
         "roman": "devi",
@@ -7045,7 +7045,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sadyaḥ",
-        "gloss": "at once",
+        "gloss": "at once; in a moment",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7087,13 +7087,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "utpāta",
-        "gloss": "portents; upheavals",
+        "gloss": "portents that foretell harm",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pāka",
-        "gloss": "ripening",
+        "gloss": "ripening; the time when they bear fruit",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7215,7 +7215,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "praṇatānāṃ prasīda tvaṃ devi viśvārtihāriṇi |\ntrailokyavāsināmīḍye lokānāṃ varadā bhava ||",
-    "english": "{1,2:Be gracious}{0: to those who bow,}{3: Goddess,}{6: remover of} {4:the world’s} {5:distress,}{9: praised} {8:by the dwellers} {7:of the three worlds.}{12,13: Bestow} {11:your boons}{10: upon the worlds.}",
+    "english": "{1,2:Be gracious}{0: to those who bow,}{3: Goddess,}{6: remover of} {4:the world’s} {5:distress,}{9: worthy of praise} {8:from the dwellers} {7:in the three worlds.}{12,13: Bestow} {11:your boons}{10: upon the worlds.}",
     "words": [
       {
         "roman": "praṇatānāṃ",
@@ -7273,7 +7273,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īḍye",
-        "gloss": "O praised one; vocative",
+        "gloss": "O you who are worthy of praise; vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7611,7 +7611,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvābādhāpraśamanaṃ trailokyasyākhileśvari |\nevameva tvayā kāryamasmadvairivināśanam ||",
-    "english": "{5:Sovereign} {4:of all,}{7,8: continue} {6:thus}{2: to still} {0:every} {1:affliction}{3: of the three worlds}{11: and destroy} {9:our} {10:enemies.}",
+    "english": "{5:Sovereign} {4:of all,}{6: in just this way}{7: you}{8: must bring about}{11: the destruction} {9:of our} {10:enemies,}{2: the stilling} {0:of every} {1:affliction}{3: of the three worlds.}",
     "words": [
       {
         "roman": "sarv",
@@ -7627,7 +7627,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "praśamanaṃ",
-        "gloss": "calming",
+        "gloss": "stilling; describes the destruction of the enemies",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7687,7 +7687,7 @@ window.SONG_LINES = {
       }
     ],
     "nameTable": false,
-    "grammarNote": "Two requested tasks: stilling troubles and destroying foes. Passive gerundive addressed respectfully."
+    "grammarNote": "Kāryam, to be done, takes vināśanam; praśamanam stands in apposition to it, and tvayā is the agent."
   },
   "devy-uvaca-2": {
     "source": "देव्युवाच॥",

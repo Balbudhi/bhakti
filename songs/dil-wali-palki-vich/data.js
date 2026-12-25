@@ -1644,7 +1644,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ardhāmbikeśam aniśaṃ vapur āśrayāmi",
-    "english": "{3:I }{1:always }{3:seek refuge in }{2:that form, }{0:half Ambikā, half Śiva.}",
+    "english": "{3:I }{1:always }{3:seek refuge in }{2:that form, }{0:half Ambikā, half Īśa.}",
     "words": [
       {
         "roman": "ardhāmbikeśam",
@@ -4965,7 +4965,7 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 0.0,
+    "start": 0,
     "end": 2.18
   },
   {
@@ -5002,10 +5002,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 31.7,
-    "end": 45.0
+    "end": 45
   },
   {
-    "start": 45.0,
+    "start": 45,
     "end": 47.28
   },
   {
@@ -5038,10 +5038,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 90.66,
-    "end": 96.0
+    "end": 96
   },
   {
-    "start": 96.0,
+    "start": 96,
     "end": 103.24
   },
   {

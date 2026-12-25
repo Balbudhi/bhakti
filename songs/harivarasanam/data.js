@@ -91,7 +91,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "harivarāsanaṃ",
-        "gloss": "whose seat is an excellent lion-throne"
+        "gloss": "hari, lion; vara, excellent; āsana, seat: whose seat is an excellent lion-throne"
       },
       {
         "roman": "svāmi",
@@ -177,7 +177,7 @@ window.SONG_LINES = {
   "l004": {
     "source": "अरिविमर्दनं स्वामि नित्यनर्तनम्",
     "roman": "arivimardanaṃ svāmi nityanartanam",
-    "english": "{1:O Lord}, {0:Crusher of foes}, {2:ever dancing},",
+    "english": "{1:O Lord}, {0:crusher of foes}, {2:ever dancing},",
     "words": [
       {
         "roman": "arivimardanaṃ",
@@ -347,7 +347,7 @@ window.SONG_LINES = {
   "l007": {
     "source": "भरणलोलुपं स्वामि नर्तनालसम्",
     "roman": "bharaṇalolupaṃ svāmi nartanālasam",
-    "english": "{2:O Lord}, {1:Eager }{0:to sustain and nurture}, {4:languid }{3:in dancing},",
+    "english": "{2:O Lord}, {1:eager }{0:to sustain and nurture}, {4:languid }{3:in dancing},",
     "words": [
       {
         "roman": "bharaṇa",
@@ -407,7 +407,7 @@ window.SONG_LINES = {
   "l008": {
     "source": "अरुणभासुरं स्वामि भूतनायकम्",
     "roman": "aruṇabhāsuraṃ svāmi bhūtanāyakam",
-    "english": "{1:O Lord}, {0:Shining red like the dawn}, {2:leader of beings},",
+    "english": "{1:O Lord}, {0:shining red like the dawn}, {2:leader of beings},",
     "words": [
       {
         "roman": "aruṇabhāsuraṃ",
@@ -447,7 +447,7 @@ window.SONG_LINES = {
   "l009": {
     "source": "प्रणयसत्यकं स्वामि प्राणनायकम्",
     "roman": "praṇayasatyakaṃ svāmi prāṇanāyakam",
-    "english": "{2:O Lord}, {1:True }{0:in love}, {4:lord }{3:of vital breath},",
+    "english": "{2:O Lord}, {1:true }{0:in love}, {4:lord }{3:of vital breath},",
     "words": [
       {
         "roman": "praṇaya",
@@ -507,7 +507,7 @@ window.SONG_LINES = {
   "l010": {
     "source": "प्रणतकल्पकं स्वामि सुप्रभाञ्चितम्",
     "roman": "praṇatakalpakaṃ svāmi suprabhāñcitam",
-    "english": "{2:O Lord}, {1:Wish-fulfilling tree }{0:for those who bow}, {4:adorned }{3:with splendid radiance},",
+    "english": "{2:O Lord}, {1:wish-fulfilling tree }{0:for those who bow}, {4:adorned }{3:with splendid radiance},",
     "words": [
       {
         "roman": "praṇata",
@@ -567,7 +567,7 @@ window.SONG_LINES = {
   "l011": {
     "source": "प्रणवमन्दिरं स्वामि कीर्तनप्रियम्",
     "roman": "praṇavamandiraṃ svāmi kīrtanapriyam",
-    "english": "{2:O Lord}, {1:Abode }{0:of the sacred syllable Oṃ}, {4:fond }{3:of songs of praise},",
+    "english": "{2:O Lord}, {1:abode }{0:of the sacred syllable Oṃ}, {4:fond }{3:of songs of praise},",
     "words": [
       {
         "roman": "praṇava",
@@ -627,7 +627,7 @@ window.SONG_LINES = {
   "l012": {
     "source": "तुरगवाहनं स्वामि सुन्दराननम्",
     "roman": "turagavāhanaṃ svāmi sundarānanam",
-    "english": "{1:O Lord}, {0:Whose mount is a horse}, {2:beautiful-faced},",
+    "english": "{1:O Lord}, {0:whose mount is a horse}, {2:beautiful-faced},",
     "words": [
       {
         "roman": "turagavāhanaṃ",
@@ -667,7 +667,7 @@ window.SONG_LINES = {
   "l013": {
     "source": "वरगदायुधं स्वामि वेदवर्णितम्",
     "roman": "varagadāyudhaṃ svāmi vedavarṇitam",
-    "english": "{3:O Lord}, {2:Whose weapon }{0:is an excellent }{1:mace}, {5:described }{4:in the Vedas},",
+    "english": "{3:O Lord}, {2:whose weapon }{0:is an excellent }{1:mace}, {5:described }{4:in the Vedas},",
     "words": [
       {
         "roman": "vara",
@@ -777,7 +777,7 @@ window.SONG_LINES = {
   "l015": {
     "source": "त्रिभुवनार्चितं स्वामि देवतात्मकम्",
     "roman": "tribhuvanārcitaṃ svāmi devatātmakam",
-    "english": "{3:O Lord}, {2:Worshipped }{0:by the three }{1:worlds}, {5:whose nature }{4:is divine},",
+    "english": "{3:O Lord}, {2:worshipped }{0:by the three }{1:worlds}, {5:whose nature }{4:is divine},",
     "words": [
       {
         "roman": "tri",
@@ -897,7 +897,7 @@ window.SONG_LINES = {
   "l017": {
     "source": "त्रिदशपूजितं स्वामि चिन्तितप्रदम्",
     "roman": "tridaśapūjitaṃ svāmi cintitapradam",
-    "english": "{2:O Lord}, {1:Worshipped }{0:by the gods}, {4:giver }{3:of what is wished for},",
+    "english": "{2:O Lord}, {1:worshipped }{0:by the gods}, {4:giver }{3:of what is wished for},",
     "words": [
       {
         "roman": "tridaśa",
@@ -957,7 +957,7 @@ window.SONG_LINES = {
   "l018": {
     "source": "भवभयापहं स्वामि भावुकावहम्",
     "roman": "bhavabhayāpahaṃ svāmi bhāvukāvaham",
-    "english": "{3:O Lord}, {2:Remover }{1:of fear }{0:of worldly existence}, {5:bringer }{4:of good fortune},",
+    "english": "{3:O Lord}, {2:remover }{1:of fear }{0:of worldly existence}, {5:bringer }{4:of good fortune},",
     "words": [
       {
         "roman": "bhava",
@@ -1027,7 +1027,7 @@ window.SONG_LINES = {
   "l019": {
     "source": "भुवनमोहनं स्वामि भूतिभूषणम्",
     "roman": "bhuvanamohanaṃ svāmi bhūtibhūṣaṇam",
-    "english": "{2:O Lord}, {1:Enchanter }{0:of the world}, {4:adorned }{3:with sacred ash},",
+    "english": "{2:O Lord}, {1:enchanter }{0:of the world}, {4:adorned }{3:with sacred ash},",
     "words": [
       {
         "roman": "bhuvana",
@@ -1147,7 +1147,7 @@ window.SONG_LINES = {
   "l021": {
     "source": "कळमृदुस्मितं स्वामि सुन्दराननम्",
     "roman": "kaḷamṛdusmitaṃ svāmi sundarānanam",
-    "english": "{3:O Lord}, {2:Whose smile }{0:is sweet }{1:and gentle}, {4:beautiful-}{5:faced},",
+    "english": "{3:O Lord}, {2:whose smile }{0:is sweet }{1:and gentle}, {4:beautiful-}{5:faced},",
     "words": [
       {
         "roman": "kaḷa",
@@ -1217,15 +1217,15 @@ window.SONG_LINES = {
   "l022": {
     "source": "कळभकोमलं स्वामि गात्रमोहनम्",
     "roman": "kaḷabhakomalaṃ svāmi gātramohanam",
-    "english": "{1:Soft }{0:like fragrant sandal paste}, {2:O Lord}, {4:enchanting }{3:in body},",
+    "english": "{1:Tender }{0:as a young elephant}, {2:O Lord}, {4:enchanting }{3:in body},",
     "words": [
       {
         "roman": "kaḷabha",
-        "gloss": "fragrant sandal paste"
+        "gloss": "young elephant, a calf"
       },
       {
         "roman": "komalaṃ",
-        "gloss": "soft, tender: accusative"
+        "gloss": "tender, soft: accusative"
       },
       {
         "roman": "svāmi",
@@ -1277,11 +1277,11 @@ window.SONG_LINES = {
   "l023": {
     "source": "कळभकेसरी स्वामि वाजिवाहनम्",
     "roman": "kaḷabhakesarī svāmi vājivāhanam",
-    "english": "{1:O Lord}, {0,2:whose mounts are elephant, lion and horse},",
+    "english": "{1:O Lord}, {2:whose mounts are }{0:young elephant, lion }{2:and horse},",
     "words": [
       {
         "roman": "kaḷabhakesarī",
-        "gloss": "elephant and lion; with vājivāhanam, the named mounts"
+        "gloss": "young elephant and lion; with vājivāhanam, the named mounts"
       },
       {
         "roman": "svāmi",
@@ -1387,7 +1387,7 @@ window.SONG_LINES = {
   "l025": {
     "source": "श्रुतिविभूषणं स्वामि साधुजीवनम्",
     "roman": "śrutivibhūṣaṇaṃ svāmi sādhujīvanam",
-    "english": "{2:O Lord}, {1:Ornament }{0:of sacred revelation}, {4:life }{3:of the good},",
+    "english": "{2:O Lord}, {1:ornament }{0:of sacred revelation}, {4:life }{3:of the good},",
     "words": [
       {
         "roman": "śruti",
@@ -1447,7 +1447,7 @@ window.SONG_LINES = {
   "l026": {
     "source": "श्रुतिमनोहरं स्वामि गीतलालसम्",
     "roman": "śrutimanoharaṃ svāmi gītalālasam",
-    "english": "{2:O Lord}, {1:Delightful }{0:to the ear}, {4:eager }{3:for song},",
+    "english": "{2:O Lord}, {1:delightful }{0:to the ear}, {4:eager }{3:for song},",
     "words": [
       {
         "roman": "śruti",
@@ -1890,10 +1890,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 275.4,
-    "end": 300.0
+    "end": 300
   },
   {
-    "start": 300.0,
+    "start": 300,
     "end": 306.68
   }
 ];

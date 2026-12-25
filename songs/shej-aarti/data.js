@@ -5323,28 +5323,28 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī gurudeva datta",
-    "english": "{0:Śrī }{1:Gurudeva }{2:Datta.}",
+    "english": "{0:Śrī }{1:Gurudeva }{2:Datta!}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "venerable; holy; auspicious",
+        "gloss": "holy, revered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gurudeva",
-        "gloss": "divine spiritual teacher",
+        "gloss": "the teacher who is God",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "datta",
-        "gloss": "given one; revered teacher-deity; Dattātreya",
+        "gloss": "given one; Atri and Anasūyā’s son; Dattātreya",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Auspicious triadic vocative/mantic formula in nominal form."
+    "grammarNote": ""
   },
   "line-069": {
     "source": "पाहे प्रसादाची वाट द्यावे धुवोनिया ताट",

@@ -199,7 +199,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sanatkumāra",
-        "gloss": "Sanatkumāra, the ever-youthful sage",
+        "gloss": "Ever-Youthful One; mind-born son of Brahmā; Sanatkumāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -418,7 +418,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śrīskanda",
-        "gloss": "glorious attacker; Divine Commander; Skanda",
+        "gloss": "glorious Leaping One; Divine Commander; Skanda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -479,11 +479,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yogīśvaro mahāsenaḥ kārtikeyo'gninandanaḥ |",
-    "english": "{1:Lord }{0:of those who practice spiritual discipline, }{3:leader of the }{2:great }{3:army, }{4:Kārtikeya, }{6:the delight }{5:of Agni,}",
+    "english": "{1:Lord }{0:of Yogins, }{3:whose army }{2:is great, }{4:Kārtikeya, }{6:the delight }{5:of Agni,}",
     "words": [
       {
         "roman": "yog",
-        "gloss": "practitioners of spiritual discipline; yogins, from yogin joined to īśvara",
+        "gloss": "practitioners of yoga, spiritual discipline; yogins, from yogin joined to īśvara",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -501,7 +501,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "senaḥ",
-        "gloss": "whose army is; commander of the army (senā)",
+        "gloss": "whose army is",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -572,7 +572,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "skandaḥ",
-        "gloss": "Skanda (the leaping / emanated one)",
+        "gloss": "Leaping One; Divine Commander; Skanda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -651,7 +651,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāṅgeyastāmracūḍaśca brahmacārī śikhidhvajaḥ |",
-    "english": "{0:Son of Gaṅgā, }{1:rooster-crested, }{2:and }{3:Brahmacārī, }{4:peacock-}{5:bannered;}",
+    "english": "{0:Son of Gaṅgā, }{1:bearer of the red-crested rooster, }{2:and }{3:celibate student, }{4:peacock-}{5:bannered;}",
     "words": [
       {
         "roman": "gāṅgeyas",
@@ -661,7 +661,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāmracūḍaś",
-        "gloss": "rooster-crested; tāmracūḍa, “copper-crested”, the rooster",
+        "gloss": "having the copper-crested one, the rooster held in his arm; Kārttikeya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -940,7 +940,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sanatkumāro",
-        "gloss": "Sanatkumāra, the ever-youthful one",
+        "gloss": "Ever-Youthful One; mind-born son of Brahmā; Sanatkumāra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1298,7 +1298,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pratyūṣaṁ śraddhayā yukto mūko vācaspatirbhavet ||",
-    "english": "{0:at dawn, }{2:endowed }{1:with faith, }{3:even a mute person }{6:would become }{5:a master }{4:of speech.}",
+    "english": "{0:at dawn, }{2:endowed }{1:with faith, }{3:though mute, }{6:would become }{5:a master }{4:of speech.}",
     "words": [
       {
         "roman": "pratyūṣaṁ",
@@ -1320,7 +1320,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūko",
-        "gloss": "a mute person",
+        "gloss": "mute, a mute person: nominative with whoever recites",
         "concept_key": "",
         "preserve_in_english": false
       },

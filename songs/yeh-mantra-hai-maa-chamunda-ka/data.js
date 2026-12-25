@@ -686,22 +686,22 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "oṃ",
-        "gloss": "sacred syllable Oṃ; invocation opening the mantra",
+        "gloss": "sacred syllable that opens the mantra",
         "sourceTokenIndex": 0
       },
       {
         "roman": "aiṃ",
-        "gloss": "a mantric seed syllable; preserve its sound",
+        "gloss": "seed syllable of the Goddess as creation",
         "sourceTokenIndex": 1
       },
       {
         "roman": "hrīṃ",
-        "gloss": "a mantric seed syllable; preserve its sound",
+        "gloss": "seed syllable of the Goddess as protector",
         "sourceTokenIndex": 2
       },
       {
         "roman": "klīṃ",
-        "gloss": "a mantric seed syllable; preserve its sound",
+        "gloss": "seed syllable of the Goddess as desire",
         "sourceTokenIndex": 3
       },
       {
@@ -711,12 +711,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "vicce",
-        "gloss": "the mantra’s concluding formula; no ordinary lexical meaning asserted",
+        "gloss": "closing word of the mantra; the Goddess as ever giving fearlessness",
         "sourceTokenIndex": 5
       }
     ],
     "nameTable": false,
-    "grammarNote": "Seed syllables retain their sounds. Cāmuṇḍāyai is the dative of the Goddess’s name; vicce is preserved as a mantric ending without inventing ordinary etymology."
+    "grammarNote": "The seed syllables are kept as sounds. Cāmuṇḍāyai is dative: to Cāmuṇḍā."
   }
 };
 

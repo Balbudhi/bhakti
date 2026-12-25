@@ -292,7 +292,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "abhīpsitārthasiddhyarthaṁ pūjito yaḥ surāsuraiḥ",
-    "english": "{3:For }{2:the fulfillment }{0:of desired }{1:goals, }{5:who }{4:is worshipped }{6:by gods }{7:and demons,}",
+    "english": "{5:He who }{4:is worshipped }{6:by gods }{7:and demons }{3:for }{2:the fulfillment }{0:of desired }{1:goals,}",
     "words": [
       {
         "roman": "abhīpsit",

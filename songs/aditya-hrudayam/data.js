@@ -103,7 +103,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tato yuddhapariśrāntaṃ samare cintayā sthitam",
-    "english": "{0:Then, }{3:on the battlefield, }{5:Rāma stood }{2:worn out }{1:by the fighting }{4:and lost in anxious thought.}",
+    "english": "{0:Then, }{3:on the battlefield, }{2:worn out }{1:by the fighting, }{5:he stood }{4:lost in anxious thought.}",
     "words": [
       {
         "roman": "tato",
@@ -137,7 +137,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sthitam",
-        "gloss": "standing",
+        "gloss": "standing: accusative; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -181,7 +181,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāvaṇaṃ cāgrato dṛṣṭvā yuddhāya samupasthitam",
-    "english": "{1:Before him }{0:stood Rāvaṇa, }{4:ready }{3:for battle. }{2:Seeing them both,}",
+    "english": "{2:Seeing }{0:Rāvaṇa }{1:before him, }{4:come forward ready }{3:for battle,}",
     "words": [
       {
         "roman": "rāvaṇaṃ",
@@ -209,7 +209,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "samupasthitam",
-        "gloss": "come forward, standing ready",
+        "gloss": "come forward, standing ready: accusative with Rāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -667,7 +667,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayāvahaṃ japennityam akṣayyaṃ paramaṃ śivam",
-    "english": "{1:One should recite it }{2:daily. }{0:It brings victory, }{3:is imperishable }{4:and supremely }{5:auspicious.}",
+    "english": "{1:One should recite it }{2:daily. }{0:It brings victory, }{3:is imperishable, }{4:supreme }{5:and auspicious.}",
     "words": [
       {
         "roman": "jayāvahaṃ",
@@ -695,7 +695,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paramaṃ",
-        "gloss": "supremely",
+        "gloss": "supreme, highest",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -751,7 +751,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvamaṅgalamāṅgalyaṃ sarvapāpapraṇāśanam",
-    "english": "{2:Most auspicious }{0:of all }{1:auspicious things, }{5:it wipes away }{3:all }{4:sin,}",
+    "english": "{2:The auspiciousness }{0:in all }{1:that is auspicious, }{5:it wipes away }{3:all }{4:sin,}",
     "words": [
       {
         "roman": "sarva",
@@ -767,7 +767,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṅgalyaṃ",
-        "gloss": "most auspicious",
+        "gloss": "auspiciousness; what makes them auspicious",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1039,7 +1039,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvadevātmako hyeṣaḥ tejasvī raśmibhāvanaḥ",
-    "english": "{2:For he }{0,1:has all the gods as his very self. }{3:Radiant, }{5:he brings forth }{4:the rays.}",
+    "english": "{2:For he }{0,1:has all the gods as his very self. }{3:Radiant, }{5:he brings all to life }{4:with his rays.}",
     "words": [
       {
         "roman": "sarva",
@@ -1067,13 +1067,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "raśmi",
-        "gloss": "rays",
+        "gloss": "with rays",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhāvanaḥ",
-        "gloss": "one who brings forth",
+        "gloss": "one who brings into being, sustains",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1607,7 +1607,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sūryaḥ",
-        "gloss": "Sun God; Sūrya",
+        "gloss": "One Who Sets the World to Work; Sun God; Sūrya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1847,7 +1847,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mārtaṇḍa",
-        "gloss": "Sun God, son of Aditi; Mārtaṇḍa",
+        "gloss": "Born of the Lifeless Egg; Sun God, son of Aditi; Mārtaṇḍa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1925,7 +1925,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raviḥ",
-        "gloss": "Sun God; Ravi",
+        "gloss": "One Praised by All; Sun God; Ravi",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1975,7 +1975,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "agnigarbho’diteḥ putraḥ śaṅkhaḥ śiśiranāśanaḥ",
-    "english": "{0:He holds fire in his womb. }{2:He is the son }{1:of Aditi, }{3:Śaṅkha, }{5:destroyer }{4:of cold.}",
+    "english": "{0:He holds fire in his womb. }{2:He is the son }{1:of Aditi, }{3:calming himself at evening, }{5:destroyer }{4:of cold.}",
     "words": [
       {
         "roman": "agnigarbho",
@@ -1997,7 +1997,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaṅkhaḥ",
-        "gloss": "Sun God; Śaṅkha",
+        "gloss": "One Who Grows Calm at Evening; Sūrya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2143,11 +2143,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghanavṛṣṭir apāṃ mitro vindhyavīthīplavaṅgamaḥ",
-    "english": "{0:He is the downpour from the clouds, }{2:friend }{1:of the waters. }{5:He leaps across }{4:the path }{3:of the Vindhyas.}",
+    "english": "{0:From him come heavy rains. }{2:Friend }{1:of the waters, }{5:he leaps along }{4:the path }{3:of the Vindhyas.}",
     "words": [
       {
         "roman": "ghanavṛṣṭir",
-        "gloss": "heavy rain from the clouds",
+        "gloss": "he from whom heavy rain comes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2171,13 +2171,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vīthī",
-        "gloss": "path",
+        "gloss": "path; with Vindhya, the Sun's road through the sky",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "plavaṅgamaḥ",
-        "gloss": "one who leaps across",
+        "gloss": "one who goes by leaps, swift traveller",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2725,7 +2725,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayāya jayabhadrāya haryaśvāya namo namaḥ",
-    "english": "{0:To the Victorious One, }{1:giver of victory and good fortune, }{2:whose horses are green-gold, }{3:I bow, }{4:I bow.}",
+    "english": "{0:To the Victorious One, }{1:the blessing that victory brings, }{2:whose horses are green-gold, }{3:I bow, }{4:I bow.}",
     "words": [
       {
         "roman": "jayāya",
@@ -2735,7 +2735,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jayabhadrāya",
-        "gloss": "to the Giver of Victory and Good Fortune; Sūrya",
+        "gloss": "to him who is the good fortune won by victory; Sūrya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2993,7 +2993,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mārtaṇḍāya",
-        "gloss": "to the Sun, son of Aditi; Mārtaṇḍa",
+        "gloss": "to the One Born of the Lifeless Egg; Sun God, son of Aditi; Mārtaṇḍa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3018,30 +3018,90 @@ window.SONG_LINES = {
     "sourceLanguage": "sa",
     "sourceWords": [
       {
-        "text": "ब्रह्मेशानाच्युतेशाय",
+        "text": "ब्रह्मे",
         "wordIndices": [
           0
         ]
       },
       {
-        "text": "सूर्यायादित्यवर्चसे",
+        "text": "शाना",
         "wordIndices": [
           1
+        ]
+      },
+      {
+        "text": "च्युते",
+        "wordIndices": [
+          2
+        ]
+      },
+      {
+        "text": "शाय",
+        "wordIndices": [
+          3
+        ]
+      },
+      {
+        "text": "सूर्याया",
+        "wordIndices": [
+          4
+        ]
+      },
+      {
+        "text": "दित्य",
+        "wordIndices": [
+          5
+        ]
+      },
+      {
+        "text": "वर्चसे",
+        "wordIndices": [
+          6
         ]
       }
     ],
     "roman": "brahmeśānācyuteśāya sūryāyādityavarcase",
-    "english": "{0:To the Lord of Brahmā, Īśāna and Acyuta, }{1:to Sūrya, bright with the splendour of Āditya,}",
+    "english": "{3:To the Lord of }{0:Brahmā, }{1:Īśāna }{2:and Acyuta, }{4:to Sūrya, }{6:bright with the splendour }{5:of Āditya,}",
     "words": [
       {
-        "roman": "brahmeśānācyuteśāya",
-        "gloss": "to the Lord of Brahmā the Creator, Īśāna the Ruler (Śiva) and Acyuta the Unfailing One (Viṣṇu); Sūrya",
+        "roman": "brahme",
+        "gloss": "Creator; Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
-        "roman": "sūryāyādityavarcase",
-        "gloss": "to the Sun God blazing with the splendour of Āditya; Sūrya",
+        "roman": "śānā",
+        "gloss": "Ruler; Śiva",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "cyute",
+        "gloss": "Unfailing One; Viṣṇu",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "śāya",
+        "gloss": "to the Lord of these three",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "sūryāyā",
+        "gloss": "to the One Who Sets the World to Work; Sun God; Sūrya",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "ditya",
+        "gloss": "Āditya, son of Aditi; the Sun",
+        "concept_key": "",
+        "preserve_in_english": false
+      },
+      {
+        "roman": "varcase",
+        "gloss": "to him whose splendour is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3535,17 +3595,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāyatyeṣa tapatyeṣa varṣatyeṣa gabhastibhiḥ",
-    "english": "{3:With his rays }{0:he dries up the waters, }{1:he gives heat, }{2:he sends down rain.}",
+    "english": "{3:With his rays }{0:he parches, }{1:he burns, }{2:he pours down rain.}",
     "words": [
       {
         "roman": "pāyatyeṣa",
-        "gloss": "he dries up the waters",
+        "gloss": "he dries up, parches",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tapatyeṣa",
-        "gloss": "he gives heat",
+        "gloss": "he burns, gives heat",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3911,7 +3971,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raviḥ",
-        "gloss": "Sun God; Ravi",
+        "gloss": "One Praised by All; Sun God; Ravi",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3967,11 +4027,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "enam āpatsu kṛcchreṣu kāntāreṣu bhayeṣu ca",
-    "english": "{1:In calamity, }{2:in hardship, }{3:in the pathless wilds }{5:and }{4:in danger, }{0:with the Sun}",
+    "english": "{0:To him, }{1:in calamity, }{2:in hardship, }{3:in the pathless wilds }{5:and }{4:in danger,}",
     "words": [
       {
         "roman": "enam",
-        "gloss": "him, the Sun",
+        "gloss": "him, the Sun: object of praising",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4045,7 +4105,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kīrtayan puruṣaḥ kaścit nāvasīdati rāghava",
-    "english": "{0:as the one he praises, }{1:a man, }{2:whoever he may be, }{3:does not lose heart, }{4:O Rāghava.}",
+    "english": "{1:a man }{0:who sings praise, }{2:whoever he may be, }{3:does not sink into despair, }{4:O Rāghava.}",
     "words": [
       {
         "roman": "kīrtayan",
@@ -4837,7 +4897,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvayatnena mahatā vadhe tasya dhṛto’bhavat",
-    "english": "{6:and }{5:resolved }{0:to devote all }{2:his great }{1:efforts }{3:to slaying }{4:him.}",
+    "english": "{0:and with all }{2:his great }{1:effort }{6:became }{5:resolved }{3:on slaying }{4:him.}",
     "words": [
       {
         "roman": "sarva",
@@ -4931,7 +4991,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ravir",
-        "gloss": "Sun God; Ravi",
+        "gloss": "One Praised by All; Sun God; Ravi",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5177,7 +5237,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mārtaṇḍa",
-        "gloss": "O Son of Aditi; Sūrya",
+        "gloss": "O One Born of the Lifeless Egg; Sun God, son of Aditi; Mārtaṇḍa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5675,10 +5735,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 65.72,
-    "end": 72.0
+    "end": 72
   },
   {
-    "start": 72.0,
+    "start": 72,
     "end": 97.04
   },
   {
@@ -5787,10 +5847,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 282.8,
-    "end": 289.0
+    "end": 289
   },
   {
-    "start": 289.0,
+    "start": 289,
     "end": 295.12
   },
   {

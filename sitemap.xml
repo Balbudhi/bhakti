@@ -55,12 +55,17 @@
   <url><loc>https://bhakti.eeshan.xyz/songs/jai-ganesh-deva/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/uttho-uttho/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/jai-mahakali-aarti/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/kali-sahasranama/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/baso-mere-nainan-me-nandalal/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/mere-to-giridhar-gopal/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/pag-ghungroo-bandh-meera-naachi-re-anuradha/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/chakar-rakho-ji/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/aye-ri-main-to-prem-diwani-anuradha/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/mhare-ghar-ao-pritam-pyara/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/govindashtakam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/krishnashtakam-anuradha-paudwal/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/achyutashtakam-anuradha-paudwal/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/bhaja-govindam/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/prabhu-ji-tuma-candana-hama-pani/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/kab-darshan-denge-ram/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/bhetilagi-jiva/</loc></url>
@@ -68,6 +73,7 @@
   <url><loc>https://bhakti.eeshan.xyz/songs/durga-amrit-bhakti/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/ambe-tu-hai-jagdambe-kali/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/om-jai-gangadhar-aarti/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/shiva-sahasranama/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/ghana-shyama-sundara/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/ghanshyam-sundara/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/sankat-sabke-door-karo-prabhu/</loc></url>
@@ -91,6 +97,7 @@
   <url><loc>https://bhakti.eeshan.xyz/songs/main-dharu-tiharo-dhyan/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/jai-jai-jai-giriraj-kishori/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/tero-chakar-kare-pukar/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/jvalatkoti-balarka/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/choti-choti-gaiya-chote-chote-gwal/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/hechi-yel-deva-naka/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/bhaktichiya-poti-baba-maharaj-satarkar/</loc></url>
@@ -179,6 +186,7 @@
   <url><loc>https://bhakti.eeshan.xyz/songs/o-bhagwan/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/zara-to-itana-bata-do-sai/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/jab-karm-ka-khata-kholegi-maa/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/supreme-chants/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/devi-dhyana/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/devi-kshama-prarthana/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/kolaru-pathigam/</loc></url>
@@ -198,9 +206,33 @@
   <url><loc>https://bhakti.eeshan.xyz/songs/shirdi-mera-pandharpur-1977/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/main-nijam-se-naina/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/ee-padame-kada/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/ganesha-shodasha-namani/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/guru-stotram/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/kurai-ondrum-illai/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/bhavani-ashtakam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/hari-sharanashtakam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/venkatesha-karavalamba-stotram/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/apaduddharashtakam-sacred-chants/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/daridrya-dahana-shiva-stotram/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/mangalam-sacred-chants/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/suvarnamala-stuti/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/shiva-shadakshara-stotram/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/shasta-ashtakam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/arya-durgashtakam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/durgadevi-dhyanam-sacred-chants/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/ganesha-bhujangam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/subrahmanya-ashtakam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/mahamunishvara-mantra/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/o-banda-sri-guru-vivekananda/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/mama-mana-mandire/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/brahmananda-mimamsa/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/madana-mohana-ashtakam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/ashtalakshmi-stotram/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/durga-devi-stuti/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/ganapati-stavah/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/mahaganesha-pancharatna-stotram/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/rajarajeshvari-ashtakam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/dakshinamurti-stotram/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/sivasankari-sivanandalahari/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/mahesa-papavinasa/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/neelakandhara-deva/</loc></url>
@@ -217,6 +249,7 @@
   <url><loc>https://bhakti.eeshan.xyz/songs/he-dukhbhanjan/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/mahavir-hanuman-gosain/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/hanuman/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/aarti-kijai-hanuman-lala-ki-hari-om-sharan/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/aarti-kijiye-hanuman-lala-ki/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/hanuman-chalisa/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/sampati-vandana/</loc></url>
@@ -248,6 +281,7 @@
   <url><loc>https://bhakti.eeshan.xyz/songs/maa-jag-janani-jai-jai/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/namo-namo-vindhyeshwari/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/sai-teri-yaad-maha-sukhdai/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/shri-krishna-govinda-hare-murare/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/shriman-narayan-hariharan/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/koi-lakh-kare-chaturai/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/sawan-gagane-ghor-ghanaghata/</loc></url>
@@ -400,17 +434,21 @@
   <url><loc>https://bhakti.eeshan.xyz/songs/kurvel-pazhitha-vizhiyale/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/raam-bhajan-ki-or/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/saso-ki-mala-par-simaru-nisdina-pi-ka-nama/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/om-namah-shiva-unknown/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/om-sai-namo-namah/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/yelli-mareyade-vittala/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/manava-dehavu/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/narayana-mantram-bhakta-prahlada/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/namo-narasimha-bhakta-prahlada/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/janani-sivakamini/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/mhane-ab-ki-bachay-de/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/signature-prayer-sanjeev-abhyankar/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/om-pandit-jasraj-extended/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/om-pandit-jasraj-mandukya/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/ram-bhajo-aaram-tajo/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/jagadamb-jagadamb/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/meri-ek-antar-abhilash/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/niranjani-narayani/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/mata-kalika-jasraj/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/hechi-dan-dega-deva/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/mago-anandamoyee/</loc></url>
@@ -469,6 +507,7 @@
   <url><loc>https://bhakti.eeshan.xyz/songs/vyartha-gavaya-is/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/shree-sai-aarti/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/shejarti/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/sada-satsvarupam-chidananda/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/kakad-aarti/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/madhyahna-aarti/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/dhoop-aarti/</loc></url>
@@ -523,7 +562,9 @@
   <url><loc>https://bhakti.eeshan.xyz/songs/antaryami-alasiti-solasiti/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/ram-siya-ram-adipurush/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/chhanan-chhan/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/jab-dil-udas-ho-to/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/mann-ke-pawan-mandir-main/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/zara-to-itna-bata-do-sai/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/utho-utho-nandalal/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/saasa-haale/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/bajrang-baanka/</loc></url>
@@ -545,9 +586,12 @@
   <url><loc>https://bhakti.eeshan.xyz/songs/anudini-anutape-ramaraya/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/ennappan-allava/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/thanu-karagadavaralli/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/achyutashtakam-sanjeev-abhyankar/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/nirankar-narayan/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/sada-sumiran-karle-pyare/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/vishnu-sahasranama/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/vishnu-sahasranama-phalashruti/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/vishnu-vandana-sanjeev-abhyankar/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/buddham-saranam-gacchami/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/madhur-madhur-sai-naam/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/patita-pavan-jai-raam/</loc></url>
@@ -561,8 +605,10 @@
   <url><loc>https://bhakti.eeshan.xyz/songs/ram-jai-jai-ram-main-to-ram-hi-ram-pukarun/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/sri-ramana-sadguru-rayane/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/sansar-hai-vishay-nagari/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/ganesh-mahamantra/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/pradnya-vivardhan-stotra/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/mati-re-mati-re/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/maha-mrityunjaya-mantra/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/sur-niragas-ho/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/siyavar-ramchandra-ki-jai/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/jaise-suraj-ki-garmi-se/</loc></url>
@@ -580,17 +626,20 @@
   <url><loc>https://bhakti.eeshan.xyz/songs/mati-re-mati-re-kete-dakuchi-re-tote/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/tumo-krupa-bina-prabhu/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/jogii-re-kian-jau-dura-deshe/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/mati-re-mati-satpathy/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/guru-charana-re-karo-dhyana/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/he-sadaguru-tume-mor-haatku-dhara/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/janena-mu-debata-ke-janena-mu-ishwara/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/jiba-dale-dale-jae-lo/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/shri-guru-prarthana/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/guru-mantra-satpathy/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/baishi-pahacha/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/e-barashe-aasi-achi/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/shri-kshetra-biharii/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/chala-patha-ra-geeta/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/he-guru-gobinda-gosain/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/he-aanadamaya-prabhu/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/geet-jaisa-hun-main-nirashit/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/jab-dil-udaas-ho-to/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/sai-ba-prakash-hai/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/mere-sar-pe-tum-haath/</loc></url>
@@ -609,14 +658,22 @@
   <url><loc>https://bhakti.eeshan.xyz/songs/thara-ku-thara-mu-adhia-paduchi/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/aasa-sai-pashe-mora/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/aatma-ra-antar-kone/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/tubhyam-namami-sai-nathaya/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/jai-jai-sai-mahantam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/shri-sainathaya-sharanam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/shri-sainathaya-namo-namah/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/mama-hridaya-kunje-nivasa-kuru/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/jai-ganesh-jai-ganesh-pyare/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/aarti-gajvadan-vinayak-ki/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/pranamya-shirasa-devam/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/sumukh-pratham-he-svanam-gayak/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/ya-devi-sarvabhuteshu-shruti-sadolikar/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/parvati-devi-mahamayavini/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/aarti-kijiye-shailsuta-ki/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/har-har-deva/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/mahadeva-vishambar/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/shankara-jeevan-varada/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/shiva-tandava-stotram-shruti-sadolikar/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/dekho-mand-mand/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/duniya-se-door/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/mera-chhotasa-sansar/</loc></url>
@@ -669,6 +726,7 @@
   <url><loc>https://bhakti.eeshan.xyz/songs/man-re-tu-chal-apne-niketan-me/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/sadguru-mujhko-alag-na-kariyo/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/duhkh-me-sumiran-sab-kare/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/ishwar-se-kuchh-mangna-ho-to/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/sadashiv-mahakaal-jyotirmaye/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/kara-charana-kritam-suresh-wadkar/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/siddha-chaupaiyan/</loc></url>
@@ -684,9 +742,39 @@
   <url><loc>https://bhakti.eeshan.xyz/songs/kiba-jaya-jaya-gauracandra/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/sai-ram-sai-shyam-1977/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/sai-ram-tera-sahara/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/saisha-partisha/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/bajrang-baan/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/rama-stuti-by-shiva/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/jai-jai-suranayak-jan-sukhadayak/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/mangalacharan-sacred-chants/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/mahishasura-mardini-stotram/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/vishnu-shodasha-namani/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/totakashtakam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/mrita-sanjivana-stotram/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/mrityunjaya-stotram/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/vaidyanathashtakam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/shiva-manasa-puja/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/mantra-pushpam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/shanti-mantram-closing/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/shanti-mantram-opening/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/annapurna-stotram/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/durga-suktam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/guru-paduka-stotram/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/krishnashtakam-sacred-chants/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/mahalakshmi-ashtakam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/shri-suktam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/aghamarshana-suktam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/medha-suktam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/gayatri-ghanapatha/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/suryashtakam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/purusha-suktam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/kalabhairavashtakam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/lingashtakam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/vishwanathashtakam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/shiva-tandava-stotram-sacred-chants/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/shivashtakam-sacred-chants/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/rudram-laghunyasam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/gurvashtakam/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/ekdant-gajvadan/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/jayati-jayati-shri-ganesh/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/ghana-ghamand-nabh-garajat-ghora/</loc></url>
@@ -698,23 +786,31 @@
   <url><loc>https://bhakti.eeshan.xyz/songs/mahakal-mahadeva/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/shankar-panchabadan/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/shiva-shiva-shiva/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/shambho-mahadeva/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/universal-chants/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/paluke-bangaramayena/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/kya-karun/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/ajam-nirvikalpam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/vande-ganapatim-isham/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/siddh-bhajo-omkar-avadho/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/rama-ho-rama/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/baithe-hain-rama-lakhan/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/kahan-ke-pathik-kahan/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/jaake-priya-na-rama/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/dev-bade-data-bade/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/bhavani-shankarau-vande/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/shiva-shiva-hoi-prasanna/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/janchiye-girijapati-kashi/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/kai-janmon-se-bula-rahi-hoon/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/maa-ne-raunkan-lagaiyan-kamaal-ho-gaya/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/mahabali-maharudra/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/madhurashtakam/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/rudrashtakam-sacred-chants/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/pavamana-jagada-prana/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/sri-mahalakumi-deviye/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/sukhkarta-dukhharta/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/hriday-mein-jinke-sitaram/</loc></url>
+  <url><loc>https://bhakti.eeshan.xyz/songs/gayatri-mantra-chants-of-india/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/ya-devi-sarvabhuteshu/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/devimahatmya-chapter-12/</loc></url>
   <url><loc>https://bhakti.eeshan.xyz/songs/narayani-stuti/</loc></url>

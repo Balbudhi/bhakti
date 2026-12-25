@@ -127,7 +127,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sītāsamāropitavāmabhāgam",
-    "english": "{3:his }{2:left }{3:side }{1:is graced }{0:by Sītā;}",
+    "english": "{2:on his left }{3:side }{0:Sītā }{1:is seated;}",
     "words": [
       {
         "roman": "Sītā",
@@ -137,7 +137,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "samāropita",
-        "gloss": "seated upon, gracing",
+        "gloss": "seated, placed upon",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1259,13 +1259,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mana",
-        "gloss": "minds [deliberative minds]",
+        "gloss": "minds",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rañjanam",
-        "gloss": "one who delights and brings joy [rañjanam]",
+        "gloss": "delighter, one who gladdens",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -1145,7 +1145,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "akhilabhuvanajanmasthemabhaṃgādilīle",
-    "english": "{6:In the One whose play is} {2:the birth,} {3:continuance} {4:and dissolution} {0:of all} {1:worlds} {5:and the rest},",
+    "english": "{6:In the One whose play is} {0:all} {1:the worlds’} {2:birth,} {3:continuance,} {4:dissolution,} {5:and the rest},",
     "words": [
       {
         "roman": "akhila",
@@ -1312,15 +1312,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "brahmaṇi śrīnivāse",
-    "english": "{0:in the supreme reality}, {1:Śrīnivāsa},",
+    "english": "{0:in Brahman}, {1:Śrīnivāsa},",
     "words": [
       {
         "roman": "brahmaṇi",
-        "gloss": "in the supreme reality; neuter locative singular"
+        "gloss": "in Brahman, the infinitely great reality: neuter locative"
       },
       {
         "roman": "śrīnivāse",
-        "gloss": "in the abode of Lakṣmī; Śrīnivāsa; masculine locative"
+        "gloss": "in the abode of Śrī, Lakṣmī; Viṣṇu: masculine locative"
       }
     ],
     "nameTable": false,
@@ -1594,10 +1594,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 94.448,
-    "end": 100.0
+    "end": 100
   },
   {
-    "start": 100.0,
+    "start": 100,
     "end": 105.3
   },
   {

@@ -200,7 +200,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śuklāmbaradharaṃ viṣṇuṃ śaśivarṇaṃ caturbhujam prasannavadanaṃ dhyāyet sarvavighnopaśāntaye",
-    "english": "{13:For the quieting} {11:of every} {12:obstacle}, {10:one should meditate on} {3:Viṣṇu}, {2:wearing} {0,1:white}, {4:moon-}{5:coloured}, {6:four-}{7:armed}, {8:serene-}{9:faced}.",
+    "english": "{13:For the quieting} {11:of every} {12:obstacle}, {10:one should meditate on} {3:Viṣṇu}, {2:wearing} {0:white} {1:garments}, {4:moon-}{5:coloured}, {6:four-}{7:armed}, {8:serene-}{9:faced}.",
     "words": [
       {
         "roman": "śukl",
@@ -844,7 +844,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīmatsaubhāgyajananīṃ staumi lakṣmīṃ sanātanīm sarvakāmaphalāvāptisādhanaikasukhāvahām",
-    "english": "{3:I praise} {5:eternal} {4:Lakṣmī}, {2:mother} {1:of} {0:splendid} {1:good fortune}, {11:the unique} {13:bringer} {12:of happiness} {10:through the means} {8,9:of fulfilling} {6:every} {7:wish}.",
+    "english": "{3:I praise} {5:eternal} {4:Lakṣmī}, {2:mother of} {0:splendid} {1:good fortune}, {10:the means} {9:of attaining} {8:the fruit} {6:of every} {7:wish}, {11:the sole} {13:bringer} {12:of happiness}.",
     "words": [
       {
         "roman": "śrīmat",
@@ -892,7 +892,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aika",
-        "gloss": "unique; eka"
+        "gloss": "sole, one and only; eka"
       },
       {
         "roman": "sukh",
@@ -2088,7 +2088,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīsatyabodho nijakāmadhenuḥ māyātamaḥkhaṇḍanacaṇḍabhānuḥ",
-    "english": "{0:Śrī} {1:Satyabodha}, {2:a true} {3:wish-fulfilling cow}, {7:a fierce} {8:sun} {6:breaking} {5:the darkness} {4:of delusion}…",
+    "english": "{0:Śrī} {1:Satyabodha}, {3:a wish-fulfilling cow} {2:to his own}, {7:a fierce} {8:sun} {6:breaking} {5:the darkness} {4:of delusion}…",
     "words": [
       {
         "roman": "śrī",
@@ -2100,7 +2100,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nija",
-        "gloss": "true"
+        "gloss": "his own; his own people"
       },
       {
         "roman": "kāmadhenuḥ",
@@ -3130,10 +3130,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 163.1,
-    "end": 179.0
+    "end": 179
   },
   {
-    "start": 179.0,
+    "start": 179,
     "end": 189.689
   },
   {
@@ -3158,10 +3158,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 301.8,
-    "end": 323.0
+    "end": 323
   },
   {
-    "start": 323.0,
+    "start": 323,
     "end": 365.7
   },
   {

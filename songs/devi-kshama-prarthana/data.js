@@ -298,11 +298,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āvāhanaṃ na jānāmi na jānāmi visarjanam |",
-    "english": "{1,2:I do not know}{0: how to invoke you,} or{3,4,5: how to conclude the worship by bidding you farewell.}",
+    "english": "{1,2:I do not know }{0:how to invoke you, }{3,4:I do not know }{5:how to bid you farewell.}",
     "words": [
       {
         "roman": "āvāhanaṃ",
-        "gloss": "ritual invocation",
+        "gloss": "calling the deity to be present: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -332,7 +332,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "visarjanam",
-        "gloss": "ritual dismissal",
+        "gloss": "letting the invoked deity depart when worship ends: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -454,23 +454,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mantrahīnaṃ kriyāhīnaṃ bhaktihīnaṃ sureśvari |",
-    "english": "My worship{0: lacks}{0: sacred recitation,}{1: ritual action}{2: and devotion,}{3: sovereign of the gods—}",
+    "english": "{0:Lacking mantra, }{1:lacking rite, }{2:lacking devotion, }{3:sovereign of the gods,}",
     "words": [
       {
         "roman": "mantrahīnaṃ",
-        "gloss": "lacking sacred recitation",
+        "gloss": "without mantra, the sacred words of worship",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kriyāhīnaṃ",
-        "gloss": "lacking ritual action",
+        "gloss": "without the ritual acts",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaktihīnaṃ",
-        "gloss": "lacking devotion",
+        "gloss": "without devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -832,7 +832,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "idānīmanukampyo'haṃ yathecchasi tathā kuru ||",
-    "english": "{0:Now}{2: I am}{1: in need of your compassion. }{6:Do }{3,5:as}{4: you wish.}",
+    "english": "{0:Now }{2:I am }{1:one to be shown compassion. }{6:Do }{3,5:as }{4:you wish.}",
     "words": [
       {
         "roman": "idānīm",

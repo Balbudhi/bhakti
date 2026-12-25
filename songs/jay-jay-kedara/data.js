@@ -194,11 +194,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṃsārasāraṃ bhujagendrahāram",
-    "english": "{1:essence of }{0:the world, }{3:wearing as a necklace }{2:the king of serpents,}",
+    "english": "{1:essence of }{0:worldly existence, }{3:garlanded with }{2:the king of serpents,}",
     "words": [
       {
         "roman": "saṃsāra",
-        "gloss": "world of birth and death",
+        "gloss": "worldly existence, the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -216,7 +216,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāram",
-        "gloss": "wearing as a garland",
+        "gloss": "garland: whose garland is, accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3142,10 +3142,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 19.38,
-    "end": 30.0
+    "end": 30
   },
   {
-    "start": 30.0,
+    "start": 30,
     "end": 36.38
   },
   {
