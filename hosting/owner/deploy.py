@@ -390,7 +390,12 @@ def verify_visits():
         status, headers, _ = request('/api/visit', 'POST', body='{}', **parameters)
         if status not in (400, 403) or 'access-control-allow-origin' in headers:
             raise ValueError('Visitor counting boundary failed')
-    for path in ('/api/visitors?days=30', '/visits/limiter.json', '/geo.mmdb'):
+    status, headers, body = request('/api/listen', 'POST', body='{}', origin=PUBLIC_ORIGIN, content_type='text/plain')
+    if status != 200 or json.loads(body) != {'counted': False} or headers.get('access-control-allow-origin') != PUBLIC_ORIGIN or 'set-cookie' in headers:
+        raise ValueError('Song counting contract failed')
+    if request('/api/listen', 'POST', body='{}', origin='https://invalid.example', content_type='text/plain')[0] != 403:
+        raise ValueError('Song counting boundary failed')
+    for path in ('/api/visitors?days=30', '/visits/limiter.json', '/visits/listens.json', '/geo.mmdb'):
         if request(path)[0] not in (401, 403, 404):
             raise ValueError('Visitor totals were not private')
     status, headers, body = request('/world.svg')

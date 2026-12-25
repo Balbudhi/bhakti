@@ -15,7 +15,8 @@ content and installed-app identity are unchanged.
 ## User flow and design
 
 - Tap the library's existing `?` button, then tap the About heading five times.
-  Taps need not be fast. The fifth completed tap opens owner sign-in directly.
+  Taps need not be fast. The fifth completed tap opens owner sign-in directly,
+  in a new tab so that the song playing on the library page continues.
   No label, link, counter, hint or button advertises login. Other clicks, Escape,
   backgrounding and page restoration clear partial taps. The owner rejected both a long
   press and any visible login link.
@@ -88,6 +89,7 @@ requests carry `challengeId` and the standard serialized `credential` object.
   never a fabricated empty library. The fetch runs outside the private state lock.
 - `POST /api/visit`: the only anonymous write and the only cross-origin endpoint.
   Requires exact Origin `https://bhakti.eeshan.xyz`. See "Visitor counts".
+- `POST /api/listen`: anonymous, same Origin rule; counts one played song.
 - `GET /api/visitors?days=7|30|90|400`: requires session; returns the bounded
   summary described in "Visitor counts". Other methods and ranges return 400.
 - `GET /api/export`: requires session; downloads all queued and completed requests
@@ -133,9 +135,21 @@ discarded. Only country code, region, city (without a parenthesised neighbourhoo
 and coordinates rounded to 0.1 degree are stored. A missing database, unknown
 address or overfull day still counts the visit, under a less specific place.
 
+**Songs played.** `POST /api/listen` with body `{}` from the public origin adds one
+to that library day's total. `assets/listen.js` sends it once a song has really played
+for 30 seconds, or for half of a shorter song. Seeking, pausing and reconnecting add no
+listening time. Finishing a song or changing to another starts a new listen, so repeats
+and the same listener count every time. It carries no song, place or identifier. A lost
+request is not retried, since a retry could count twice. The answer is `{counted}`.
+Totals live in `visits/listens.json` as one number per day and are never pruned, so the
+all-time number outlasts the 400 days kept for visitors. Counting began with this
+feature. Release-file download counts mix our own processing with listeners and cannot
+supply an earlier number.
+
 **Abuse limits.** Text/plain JSON bodies of at most 256 bytes. Declared bots are
 answered but not counted. One network (IPv4 address or IPv6 /64) may add 50 counts
 per day; one day holds at most 20,000 counts, 20,000 networks and 2,000 places.
+For songs played the limits are 1,000 per network and 100,000 per day.
 Over a limit the answer is still 200, so refusing creates no retry loop. Networks appear
 only as 16-bit buckets of an HMAC under a random salt in the current day's limiter
 file; many addresses share a bucket. The file is replaced on the next day's first
@@ -149,16 +163,18 @@ One `YYYY-MM-DD.json` per day, written atomically; days older than 400 are remov
 when a new day begins. An unreadable day returns 503 and is never overwritten.
 
 **Summary.** `{from, to, since, visitors, firstTime, daily:[{day,visitors,firstTime}],
-places:[{country,region,city,lat,lon,visitors}], unlocated}`. `since` is the
+places:[{country,region,city,lat,lon,visitors}], unlocated, listens, listensTotal,
+listensSince}`. `listens` covers the window and `listensTotal` all time; `listensSince`
+is the first day with a counted song or null. Each `daily` row also has `listens`, null
+before `listensSince` because nothing was counted then. `since` is the
 earliest retained day or null. `daily` has one entry for every day from
 max(from, since) to today, including zero days, and is empty when `since` is null.
 `places` is sorted by visitors, then country/region/city; a place without a country
 is excluded and counted in `unlocated`, so places plus `unlocated` equals `visitors`.
 
-**Owner page.** A `N visitors today` link under the heading jumps to a Visitors
-section above Library breakdown: 7/30/90/all-time choices, headline counts, a daily
-bar chart, a dotted Equal Earth map with area-scaled circles, and country and city
-lists. Map circles and bars are never the only carrier of a value. A failed load
+**Owner page.** A Listening section leads the page: 7/30/90/all-time choices, songs played
+and visitors as the two headline numbers, a daily chart of whichever is chosen, a dotted
+Equal Earth map with area-scaled circles, and country and city lists. Map circles and bars are never the only carrier of a value. A failed load
 says unavailable and never shows zero; it affects neither requests nor catalogue.
 
 Deploy order: install `geo.mmdb` (`deploy.py geo`), activate the backend, verify,

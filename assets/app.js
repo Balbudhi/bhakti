@@ -1463,6 +1463,7 @@
   window.BHAKTI_READER.setVisible(view === "song");
   import(assetPath("/assets/owner-entry.js")).catch(error => console.warn("Owner entry could not be initialized", error));
   import(assetPath("/assets/visit.js")).catch(() => {});
+  import(assetPath("/assets/listen.js")).then(({ attach }) => attach({ audio })).catch(() => {});
   if ("mediaSession" in navigator) {
     import(assetPath("/assets/media-session.js")).then(({ attach }) => {
       systemMedia = attach({

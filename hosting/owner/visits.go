@@ -80,6 +80,7 @@ type visitLimiter struct {
 	Day      string         `json:"day"`
 	Salt     []byte         `json:"salt"`
 	Networks map[string]int `json:"networks"`
+	Listens  map[string]int `json:"listens,omitempty"`
 }
 type visitPlace struct {
 	place
@@ -89,6 +90,7 @@ type visitDayCount struct {
 	Day       string `json:"day"`
 	Visitors  int    `json:"visitors"`
 	FirstTime int    `json:"firstTime"`
+	Listens   *int   `json:"listens"` // nil before songs were counted
 }
 type visitSummary struct {
 	From      string          `json:"from"`
@@ -99,6 +101,7 @@ type visitSummary struct {
 	Daily     []visitDayCount `json:"daily"`
 	Places    []visitPlace    `json:"places"`
 	Unlocated int             `json:"unlocated"`
+	listenSummary
 }
 
 func visitDay(now time.Time) string { return now.In(libraryZone).Format(dayLayout) }
@@ -228,6 +231,29 @@ func networkKey(salt []byte, address netip.Addr) string {
 	return hex.EncodeToString(mac.Sum(nil)[:2])
 }
 
+// openLimiter returns today's limiter, starting the day when none is usable. The
+// limiter is disposable: any other one is replaced by a fresh salt. The caller
+// holds the visitor lock.
+func openLimiter(dir, today string) (*visitLimiter, error) {
+	var limiter visitLimiter
+	if e := readPrivate(dir, limiterFile, maxVisitFile, &limiter); e != nil || limiter.Day != today || limiter.Networks == nil {
+		limiter = visitLimiter{Day: today, Salt: make([]byte, 32), Networks: map[string]int{}}
+		if _, e = rand.Read(limiter.Salt); e != nil {
+			return nil, e
+		}
+		if e = removeExpiredDays(dir, today); e != nil {
+			return nil, e
+		}
+		if e = removeStranded(dir); e != nil {
+			return nil, e
+		}
+	}
+	if limiter.Listens == nil {
+		limiter.Listens = map[string]int{}
+	}
+	return &limiter, nil
+}
+
 // recordVisit reports whether it added the one count. Reaching a limit is success
 // without a count, so a refused device does not retry. The limiter is written first: a crash between
 // the writes can lose one count but cannot evade a limit.
@@ -243,19 +269,9 @@ func recordVisit(directory string, now time.Time, address netip.Addr, gap int) (
 	}
 	defer unlock()
 	today := visitDay(now)
-	var limiter visitLimiter
-	// The limiter is disposable: any unusable one is replaced by a fresh salt.
-	if e = readPrivate(dir, limiterFile, maxVisitFile, &limiter); e != nil || limiter.Day != today || limiter.Networks == nil {
-		limiter = visitLimiter{today, make([]byte, 32), map[string]int{}}
-		if _, e = rand.Read(limiter.Salt); e != nil {
-			return false, e
-		}
-		if e = removeExpiredDays(dir, today); e != nil {
-			return false, e
-		}
-		if e = removeStranded(dir); e != nil {
-			return false, e
-		}
+	limiter, e := openLimiter(dir, today)
+	if e != nil {
+		return false, e
 	}
 	day, e := readDay(dir, today)
 	if os.IsNotExist(e) {
@@ -337,6 +353,11 @@ func summarizeVisits(directory string, now time.Time, window int) (*visitSummary
 			return nil, e
 		}
 	}
+	listens, e := readListens(dir)
+	if e != nil {
+		return nil, e
+	}
+	out.listenSummary = listens.summarize(out.From, out.To)
 	days, e := storedDays(dir)
 	if e != nil {
 		return nil, e
@@ -395,6 +416,10 @@ func summarizeVisits(directory string, now time.Time, window int) (*visitSummary
 			name := date.Format(dayLayout)
 			count := counts[name]
 			count.Day = name
+			if out.ListensSince != nil && name >= *out.ListensSince {
+				number := listens.Days[name]
+				count.Listens = &number
+			}
 			out.Daily = append(out.Daily, count)
 		}
 	}
@@ -411,7 +436,20 @@ func summarizeVisits(directory string, now time.Time, window int) (*visitSummary
 	return out, nil
 }
 
-// visit is the only anonymous write. trustedRequest has already required the exact
+func automated(r *http.Request) bool {
+	agent := r.UserAgent()
+	return agent == "" || automatedAgent.MatchString(agent)
+}
+func senderAddress(r *http.Request) (netip.Addr, error) {
+	hostname, _, e := net.SplitHostPort(r.RemoteAddr)
+	if e != nil {
+		return netip.Addr{}, e
+	}
+	address, e := netip.ParseAddr(hostname)
+	return address.Unmap().WithZone(""), e
+}
+
+// visit counts one device's day; like listen, it is an anonymous write. trustedRequest has already required the exact
 // public origin; cookies are never read here.
 func (s *Service) visit(w http.ResponseWriter, r *http.Request) error {
 	if r.Method != "POST" {
@@ -445,16 +483,12 @@ func (s *Service) visit(w http.ResponseWriter, r *http.Request) error {
 	}
 	if input.Last != "" && gap <= 0 {
 		receipt = day
-	} else if agent := r.UserAgent(); agent != "" && !automatedAgent.MatchString(agent) {
-		hostname, _, e := net.SplitHostPort(r.RemoteAddr)
+	} else if !automated(r) {
+		address, e := senderAddress(r)
 		if e != nil {
 			return e
 		}
-		address, e := netip.ParseAddr(hostname)
-		if e != nil {
-			return e
-		}
-		counted, e := recordVisit(s.Directory, now, address.Unmap().WithZone(""), gap)
+		counted, e := recordVisit(s.Directory, now, address, gap)
 		if e != nil {
 			return e
 		}

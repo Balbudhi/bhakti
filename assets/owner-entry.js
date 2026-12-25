@@ -2,13 +2,12 @@
 (() => {
   let taps = 0;
   let lastHeading = null;
-  let opened = false;
   const reset = () => { taps = 0; lastHeading = null; };
+  // A new tab: leaving this page would stop the song that is playing.
   const openOwner = () => {
     reset();
-    if (opened) return;
-    opened = true;
-    window.location.assign("https://owner.bhakti.eeshan.xyz/");
+    const tab = window.open("https://owner.bhakti.eeshan.xyz/", "_blank");
+    if (tab) tab.opener = null;
   };
   document.addEventListener("click", event => {
     const heading = event.target.closest?.("#aboutHeading");
@@ -30,5 +29,5 @@
   });
   document.addEventListener("visibilitychange", reset);
   window.addEventListener("blur", reset);
-  window.addEventListener("pageshow", () => { reset(); opened = false; });
+  window.addEventListener("pageshow", reset);
 })();

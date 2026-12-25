@@ -94,6 +94,8 @@ jobs:
           node scripts/test_repeat_playback.js
           node scripts/test_view_transitions.js
           node scripts/test_visit.js
+          node scripts/test_listen.js
+          node scripts/test_owner_entry.js
           CHECKS
           export log="$RUNNER_TEMP/check"
           run='"$@" > "$log.$$" 2>&1 || { echo "FAIL $*"; cat "$log.$$"; exit 1; }'
