@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Avadhūtā Gagan Ghaṭā Gaharānī",
   "subtitle": "Nirguṇa",
-  "credit": "Kabīr · Isha Samskriti",
+  "credit": "Kabīr · Isha Samskriti · Kumar Gandharva",
   "pageCredit": "Isha Samskriti",
   "writer": "Kabīr",
   "singer": "Isha Samskriti",
-  "composer": "",
+  "composer": "Kumar Gandharva",
   "languages": [
     "Hindi"
   ],

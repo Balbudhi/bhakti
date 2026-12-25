@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Pannalal Bhattacharya",
   "writer": "Dilip Kumar Roy",
   "singer": "Pannalal Bhattacharya",
-  "composer": "",
+  "composer": "Dilip Kumar Roy",
   "languages": [
     "Bengali"
   ],
@@ -21,7 +21,7 @@ window.SONG_META = {
     "Kali",
     "Sakti"
   ],
-  "musicDirector": "Dilip Kumar Roy",
+  "musicDirector": "",
   "sourceUrl": "https://www.youtube.com/watch?v=q2GTqoKaeJI",
   "audioSources": [
     {

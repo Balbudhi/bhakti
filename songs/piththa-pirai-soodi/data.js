@@ -4,7 +4,7 @@ window.SONG_META = {
   "writer": "Cuntarar & Cēkkiḻār",
   "writerAttribution": "Poet (part)",
   "singer": "Dharmapuram P. Swaminathan",
-  "composer": "",
+  "composer": "Cuntarar",
   "languages": [
     "Tamil"
   ],
@@ -43,7 +43,8 @@ window.SONG_META = {
       "title": "Tēvāram · 7.001",
       "poet": "Cuntarar"
     }
-  ]
+  ],
+  "pageCredit": "Dharmapuram P. Swaminathan"
 };
 
 window.SONG_LINES = {

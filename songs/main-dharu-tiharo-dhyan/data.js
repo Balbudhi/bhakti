@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Ashwini Bhide",
   "writer": "Kālīrām",
   "singer": "Ashwini Bhide",
-  "composer": "",
+  "composer": "Ashwini Bhide",
   "languages": [
     "Braj",
     "Sanskrit"

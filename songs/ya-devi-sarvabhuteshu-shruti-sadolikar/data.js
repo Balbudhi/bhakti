@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Yā Devī Sarvabhūteṣu",
   "subtitle": "Śakti",
-  "credit": "Vyāsa · Shruti Sadolikar",
+  "credit": "Vyāsa · Shruti Sadolikar · Ulhas Bapat",
   "pageCredit": "Shruti Sadolikar",
   "writer": "Vyāsa",
   "singer": "Shruti Sadolikar",
-  "composer": "",
+  "composer": "Shruti Sadolikar & Ulhas Bapat",
   "languages": [
     "Sanskrit"
   ],

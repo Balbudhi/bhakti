@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Jay Ambe Gaurī",
   "subtitle": "Śakti",
-  "credit": "Balbir Nirdosh · Śivānanda Svāmī · Lata Mangeshkar · Surendra Kohli",
+  "credit": "Balbir Nirdosh · Lata Mangeshkar · Surinder Kohli",
   "pageCredit": "Lata Mangeshkar",
   "writer": "Balbir Nirdosh",
   "singer": "Lata Mangeshkar",
-  "composer": "Surendra Kohli",
+  "composer": "Surinder Kohli",
   "languages": [
     "Hindi"
   ],

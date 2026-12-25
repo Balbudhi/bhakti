@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Rudrāṣṭakam",
-  "credit": "Tulsīdās · Sharma Bandhu",
+  "credit": "Tulsīdās · Sharma Bandhu · Govind Saraswati & Dinesh",
   "writer": "Tulsīdās",
   "writerAttribution": "Poet",
   "singer": "Sharma Bandhu",
-  "composer": "",
+  "composer": "Govind Saraswati & Dinesh",
   "languages": [
     "Sanskrit"
   ],
@@ -21,7 +21,7 @@ window.SONG_META = {
     "Tulsi Das",
     "Goswami Tulsidas"
   ],
-  "musicDirector": "Govind & Dinesh",
+  "musicDirector": "",
   "songAssetVersion": "music-direction-20261115",
   "timingStatus": "start-only-reviewed",
   "translationStatus": "word-gloss-reviewed",
@@ -63,7 +63,8 @@ window.SONG_META = {
       "title": "Rudrāṣṭakam",
       "poet": "Tulsīdās"
     }
-  ]
+  ],
+  "pageCredit": "Sharma Bandhu"
 };
 
 window.SONG_LINES = {

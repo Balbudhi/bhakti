@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Mahārāja Bhavānī Brahmabhuvana Kī Rānī",
   "subtitle": "Śakti",
-  "credit": "Sūrdās · Bhimsen Joshi",
+  "credit": "Sūrdās · Bhimsen Joshi · Shrinivas Khale",
   "pageCredit": "Bhimsen Joshi",
   "writer": "Sūrdās",
   "singer": "Bhimsen Joshi",
-  "composer": "",
+  "composer": "Shrinivas Khale",
   "languages": [
     "Braj"
   ],

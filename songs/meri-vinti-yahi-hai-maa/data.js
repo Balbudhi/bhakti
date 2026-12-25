@@ -32,7 +32,8 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/meri-vinti-yahi-hai-maa-9c7c3f8029db0831476aa14d1a967cf8bfee82eb6fb2815f5f30579db5122d47.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "pageCredit": "Maninder Ji"
 };
 
 window.SONG_LINES = {

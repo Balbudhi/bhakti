@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Rāmakṛṣṇa Śaraṇam",
   "subtitle": "Rāmakṛṣṇa Paramahaṃsa",
-  "credit": "Swami Divyanathananda & Swami Rameshwarananda & Monks and Devotees of Ramakrishna Math Pune",
-  "pageCredit": "Swami Divyanathananda & Swami Rameshwarananda & Monks and Devotees of Ramakrishna Math Pune",
+  "credit": "Swami Divyanathananda & Swami Rameshwarananda",
+  "pageCredit": "Swami Divyanathananda & Swami Rameshwarananda",
   "writer": "",
-  "singer": "Swami Divyanathananda & Swami Rameshwarananda & Monks and Devotees of Ramakrishna Math Pune",
+  "singer": "Swami Divyanathananda & Swami Rameshwarananda",
   "composer": "",
   "languages": [
     "Sanskrit"

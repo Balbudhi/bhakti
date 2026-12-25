@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Javvādi Mettinadi",
   "subtitle": "Viṣṇu",
-  "credit": "Annamācārya · M. Balamuralikrishna",
+  "credit": "Annamācārya · M. Balamuralikrishna · Rallapalli Anantakrishna Sarma",
   "pageCredit": "M. Balamuralikrishna",
   "writer": "Annamācārya",
   "writerAttribution": "Poet",
@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "M. Balamuralikrishna",
   "vocalist": "",
-  "composer": "",
+  "composer": "Rallapalli Anantakrishna Sarma",
   "ensemble": "",
   "languages": [
     "Telugu"

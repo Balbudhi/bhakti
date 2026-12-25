@@ -1,12 +1,12 @@
 window.SONG_META = {
   "title": "Man Re Tū Cal Apne Niketan Meṃ",
   "subtitle": "",
-  "credit": "J. Misra · Suresh Wadkar",
+  "credit": "J. Misra · Suresh Wadkar · Nachiketa Chakraborty & Haricharan Verma",
   "pageCredit": "Suresh Wadkar",
   "writer": "J. Misra",
   "singer": "Suresh Wadkar",
   "vocalist": "",
-  "composer": "",
+  "composer": "Nachiketa Chakraborty & Haricharan Verma",
   "ensemble": "",
   "languages": [
     "Hindi"

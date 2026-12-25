@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Isha Samskriti",
   "writer": "Purandaradāsa",
   "singer": "Isha Samskriti",
-  "composer": "",
+  "composer": "Purandaradāsa",
   "languages": [
     "Kannada"
   ],

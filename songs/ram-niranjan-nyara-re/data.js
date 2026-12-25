@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Rām Nirañjan Nyārā Re",
   "subtitle": "Nirguṇa",
-  "credit": "Kabīr · Kumar Gandharva",
+  "credit": "Kabīr · Kumar Gandharva · Suresh Acharekar & Govindrao Patwardhan",
   "pageCredit": "Kumar Gandharva",
   "writer": "Kabīr",
   "singer": "Kumar Gandharva",
@@ -35,7 +35,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Suresh Acharekar & Govindrao Patwardhan"
 };
 
 window.SONG_LINES = {

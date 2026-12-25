@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Man Cala Nija Niketane",
   "subtitle": "",
-  "credit": "Ayodhyānāth Pākaṛāśī · Manomay Bhattacharya",
+  "credit": "Ayodhyānāth Pākaṛāśī · Manomay Bhattacharya · Dashorothi Roy",
   "pageCredit": "Manomay Bhattacharya",
   "writer": "Ayodhyānāth Pākaṛāśī",
   "singer": "Manomay Bhattacharya",
@@ -33,7 +33,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Dashorothi Roy"
 };
 
 window.SONG_LINES = {

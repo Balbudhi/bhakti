@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Nāga Stuti",
   "subtitle": "Nāga",
-  "credit": "Sivani Saraswatula & Srimalli & Achinta",
+  "credit": "Anugraha Lakshmanan & Rasika Balaji · Sivani Saraswatula & Srimalli & Achinta · Bharadwaj Ravi",
   "pageCredit": "Sivani Saraswatula & Srimalli & Achinta",
-  "writer": "",
+  "writer": "Anugraha Lakshmanan & Rasika Balaji",
   "singer": "Sivani Saraswatula & Srimalli & Achinta",
-  "composer": "",
+  "composer": "Bharadwaj Ravi",
   "languages": [
     "Sanskrit"
   ],

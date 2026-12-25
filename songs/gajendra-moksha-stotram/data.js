@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Gajendra Mokṣa Stotram",
   "subtitle": "Viṣṇu",
-  "credit": "Vyāsa · Bhagwat Acharya Shri Venu Gopal Goswamiji",
+  "credit": "Vyāsa · Bhagwat Acharya Shri Venu Gopal Goswamiji · Kedar Pandit & Shashank Joshi & Babu Lal Gandharva & Rakesh Chaurasia & Niladri Kumar & Madhav Pawar & Rajesh Dev",
   "pageCredit": "Bhagwat Acharya Shri Venu Gopal Goswamiji",
   "writer": "Vyāsa",
   "singer": "Bhagwat Acharya Shri Venu Gopal Goswamiji",
-  "composer": "",
+  "composer": "Bhagwat Acharya Shri Venu Gopal Goswamiji",
   "languages": [
     "Sanskrit",
     "Hindi"
@@ -45,7 +45,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Kedar Pandit & Shashank Joshi & Babu Lal Gandharva & Rakesh Chaurasia & Niladri Kumar & Madhav Pawar & Rajesh Dev"
 };
 
 window.SONG_LINES = {

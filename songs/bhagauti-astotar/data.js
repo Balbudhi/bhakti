@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Bhai Balbir Singh Ji",
   "writer": "Gurū Gobind Siṅgh",
   "singer": "Bhai Balbir Singh Ji",
-  "composer": "",
+  "composer": "Bhai Balbir Singh Ji",
   "languages": [
     "Braj",
     "Punjabi"

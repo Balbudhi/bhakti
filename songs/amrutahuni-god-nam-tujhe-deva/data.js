@@ -1,13 +1,13 @@
 window.SONG_META = {
   "title": "Amṛtāhunī Goḍ Nām Tujhe Devā",
   "subtitle": "Viṣṇu",
-  "credit": "Nāmadev · Manik Varma & Party · Bal Mate",
-  "pageCredit": "Manik Varma & Party",
+  "credit": "Nāmadev · Manik Varma · Bal Mate",
+  "pageCredit": "Manik Varma",
   "writer": "Nāmadev",
   "writerAttribution": "Poet",
   "translator": "",
   "translatorAttribution": "",
-  "singer": "Manik Varma & Party",
+  "singer": "Manik Varma",
   "vocalist": "",
   "composer": "Bal Mate",
   "ensemble": "",
@@ -51,8 +51,7 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed",
-  "singerGroup": true
+  "sourceStatus": "reviewed"
 };
 
 window.SONG_LINES = {

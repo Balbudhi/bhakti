@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Āratī Rām Tumhārī",
   "subtitle": "Rāma",
-  "credit": "Kabīr · Swami Purushottamananda & Members of Vivekananda Yuvaka Sangha",
-  "pageCredit": "Swami Purushottamananda & Members of Vivekananda Yuvaka Sangha",
+  "credit": "Kabīr · Swami Purushottamananda & Vivekananda Yuvaka Sangha",
+  "pageCredit": "Swami Purushottamananda & Vivekananda Yuvaka Sangha",
   "writer": "Kabīr",
-  "singer": "Swami Purushottamananda & Members of Vivekananda Yuvaka Sangha",
-  "composer": "",
+  "singer": "Swami Purushottamananda & Vivekananda Yuvaka Sangha",
+  "composer": "Swami Purushottamananda",
   "languages": [
     "Hindi"
   ],

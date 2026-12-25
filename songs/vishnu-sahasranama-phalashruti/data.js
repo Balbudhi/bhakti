@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Viṣṇu Sahasranāma Phalaśruti",
   "subtitle": "Viṣṇu",
-  "credit": "Vyāsa · Sanjeev Abhyankar",
+  "credit": "Vyāsa · Sanjeev Abhyankar · Shaarang Dev",
   "pageCredit": "Sanjeev Abhyankar",
   "writer": "Vyāsa",
   "singer": "Sanjeev Abhyankar",
-  "composer": "",
+  "composer": "Shaarang Dev",
   "languages": [
     "Sanskrit"
   ],

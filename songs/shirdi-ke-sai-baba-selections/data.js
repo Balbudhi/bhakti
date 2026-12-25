@@ -1,8 +1,8 @@
 window.SONG_META = {
   "title": "Shirdi Ke Sai Baba · Four Short Prayers and Verses",
   "subtitle": "Shirdi Ke Sai Baba (1977)",
-  "credit": "",
-  "pageCredit": "",
+  "credit": "Pandurang Dixit",
+  "pageCredit": "Pandurang Dixit",
   "writer": "",
   "singer": "",
   "composer": "",

@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Maṅgaḷam Jaya Maṅgaḷam",
   "subtitle": "Śakti",
-  "credit": "R. Vedavalli",
+  "credit": "Sesha Iyengar · R. Vedavalli",
   "pageCredit": "R. Vedavalli",
-  "writer": "",
+  "writer": "Sesha Iyengar",
   "singer": "R. Vedavalli",
   "composer": "",
   "languages": [

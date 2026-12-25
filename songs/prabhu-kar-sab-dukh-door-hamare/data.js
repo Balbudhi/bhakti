@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Prabhu Kara Saba Dukha Dūra Hamāre",
   "subtitle": "Rāma",
-  "credit": "Brahmānand · Bhimsen Joshi",
+  "credit": "Svāmī Brahmānand · Bhimsen Joshi",
   "pageCredit": "Bhimsen Joshi",
-  "writer": "Brahmānand",
+  "writer": "Svāmī Brahmānand",
   "singer": "Bhimsen Joshi",
   "composer": "",
   "languages": [

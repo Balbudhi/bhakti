@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Āratī Kījai Śailasutā Kī",
   "subtitle": "Śakti",
-  "credit": "Shruti Sadolikar · Ulhas Bapat",
+  "credit": "Shruti Sadolikar · Ulhas Bapat · Arvind Thatte & Partha Sarathi Mukherjee",
   "pageCredit": "Shruti Sadolikar",
   "writer": "",
   "singer": "Shruti Sadolikar",
@@ -32,7 +32,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Arvind Thatte & Partha Sarathi Mukherjee"
 };
 
 window.SONG_LINES = {

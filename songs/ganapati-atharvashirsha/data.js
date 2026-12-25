@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Gaṇapati Atharvaśīrṣa",
   "subtitle": "Gaṇeśa",
-  "credit": "Maharishi Vedic Pundits",
+  "credit": "Gaṇaka Ṛṣi · Maharishi Vedic Pundits",
   "pageCredit": "Maharishi Vedic Pundits",
-  "writer": "",
+  "writer": "Gaṇaka Ṛṣi",
   "singer": "Maharishi Vedic Pundits",
   "composer": "",
   "languages": [

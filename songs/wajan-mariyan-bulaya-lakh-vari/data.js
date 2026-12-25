@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Vājāṃ Mārīāṃ Bulāiā Lakkh Vārī",
   "subtitle": "Śakti",
-  "credit": "Aman Ji",
+  "credit": "Balbir Nirdosh · Aman Ji",
   "pageCredit": "Aman Ji",
-  "writer": "",
+  "writer": "Balbir Nirdosh",
   "singer": "Aman Ji",
   "composer": "",
   "languages": [

@@ -2,7 +2,7 @@ window.SONG_META = {
   "title": "Sāī̃ Bābā Bolo · Opening Chant",
   "subtitle": "Shirdi Ke Sai Baba (1977)",
   "credit": "Manoj Kumar · Pandurang Dixit",
-  "pageCredit": "Manoj Kumar",
+  "pageCredit": "Manoj Kumar · Pandurang Dixit",
   "writer": "Manoj Kumar",
   "singer": "",
   "composer": "Pandurang Dixit",

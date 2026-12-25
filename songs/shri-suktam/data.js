@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Śrī Sūktam",
   "subtitle": "Lakṣmī",
-  "credit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
+  "credit": "Ānanda & Kardama & Śrīda & Ciklīta · Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
   "pageCredit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
-  "writer": "",
+  "writer": "Ānanda & Kardama & Śrīda & Ciklīta",
   "singer": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
   "composer": "",
   "languages": [

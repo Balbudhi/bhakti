@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Mā Tvaṃ Hi Tārā",
   "subtitle": "Tārā",
-  "credit": "",
-  "pageCredit": "",
+  "credit": "Dhananjay Bhattacharya",
+  "pageCredit": "Dhananjay Bhattacharya",
   "writer": "",
-  "singer": "",
+  "singer": "Dhananjay Bhattacharya",
   "composer": "",
   "languages": [
     "Bengali",

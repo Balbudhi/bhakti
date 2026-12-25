@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Mṛtyuñjaya Stotram",
   "subtitle": "Śiva",
-  "credit": "Mārkaṇḍeya · Uma Mohan & G. Gayathri Devi",
-  "pageCredit": "Uma Mohan & G. Gayathri Devi",
+  "credit": "Mārkaṇḍeya · Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya · Stephen Devassy",
+  "pageCredit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
   "writer": "Mārkaṇḍeya",
-  "singer": "Uma Mohan & G. Gayathri Devi",
-  "composer": "",
+  "singer": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
+  "composer": "Stephen Devassy",
   "languages": [
     "Sanskrit"
   ],

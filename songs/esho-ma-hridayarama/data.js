@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Eso Mā Eso Mā Hṛdaẏaramā",
   "subtitle": "Pārvatī",
-  "credit": "Puṇḍarīkākṣa Mukhopādhyāẏ · Naren K. Schreiner",
+  "credit": "Puṇḍarīkākṣa Mukhopādhyāẏ · Naren K. Schreiner · Pankaj Mishra & Adi Keshava",
   "pageCredit": "Naren K. Schreiner",
   "writer": "Puṇḍarīkākṣa Mukhopādhyāẏ",
   "singer": "Naren K. Schreiner",
@@ -37,7 +37,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Pankaj Mishra & Adi Keshava"
 };
 
 window.SONG_LINES = {

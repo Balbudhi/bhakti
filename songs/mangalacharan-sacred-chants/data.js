@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Maṅgalācaraṇam",
   "subtitle": "Peace for All",
-  "credit": "Uma Mohan & G. Gayathri Devi",
-  "pageCredit": "Uma Mohan & G. Gayathri Devi",
+  "credit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
+  "pageCredit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
   "writer": "",
-  "singer": "Uma Mohan & G. Gayathri Devi",
+  "singer": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
   "composer": "",
   "languages": [
     "Sanskrit"

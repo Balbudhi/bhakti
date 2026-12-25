@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Raichur Sheshagiri Das",
   "vocalist": "",
-  "composer": "",
+  "composer": "Raichur Sheshagiri Das",
   "ensemble": "",
   "languages": [
     "Kannada"

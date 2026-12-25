@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Kumar Gandharva",
   "writer": "Kabīr",
   "singer": "Kumar Gandharva",
-  "composer": "",
+  "composer": "Kumar Gandharva",
   "languages": [
     "Hindi"
   ],

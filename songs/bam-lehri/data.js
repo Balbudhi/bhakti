@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Bam Lehrī",
   "subtitle": "Śiva",
-  "credit": "Bansi Jogi · Bansi Jogi and Party",
-  "pageCredit": "Bansi Jogi and Party",
+  "credit": "Bansi Jogi",
+  "pageCredit": "Bansi Jogi",
   "writer": "Bansi Jogi",
-  "singer": "Bansi Jogi and Party",
+  "singer": "Bansi Jogi",
   "composer": "Bansi Jogi",
   "languages": [
     "Haryanvi",
@@ -32,7 +32,6 @@ window.SONG_META = {
     "Sakti"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=dW3I3826cAQ",
-  "singerGroup": true,
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d2afed99ba352ab09c0c0c5dc7faa73562ee9f5add5eca4421690e9022f84900.webm",

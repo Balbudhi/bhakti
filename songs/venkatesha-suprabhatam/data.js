@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Śrī Veṅkaṭeśa Suprabhātam",
   "subtitle": "Viṣṇu",
-  "credit": "Prativādi Bhayaṅkaram Aṇṇan · M. S. Subbulakshmi",
-  "pageCredit": "M. S. Subbulakshmi",
+  "credit": "Prativādi Bhayaṅkaram Aṇṇan · M. S. Subbulakshmi & Radha Viswanathan",
+  "pageCredit": "M. S. Subbulakshmi & Radha Viswanathan",
   "writer": "Prativādi Bhayaṅkaram Aṇṇan",
-  "singer": "M. S. Subbulakshmi",
+  "singer": "M. S. Subbulakshmi & Radha Viswanathan",
   "composer": "",
   "languages": [
     "Sanskrit"
@@ -31,7 +31,10 @@ window.SONG_META = {
     "Sri Venkatesa Suprabhatam",
     "Prativadi Bhayankaram Annan",
     "Visnu",
-    "Venkatesa"
+    "Venkatesa",
+    "M S Subbulakshmi",
+    "M S Subbulaxmi",
+    "MS Subbulaxmi"
   ],
   "titleScript": "श्रीवेङ्कटेशसुप्रभातम्",
   "audioSources": [

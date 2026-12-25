@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Nāma Rāmāyaṇam",
   "subtitle": "Rāma",
-  "credit": "M. S. Subbulakshmi & Radha Viswanathan",
+  "credit": "Lakṣmaṇācārya · M. S. Subbulakshmi & Radha Viswanathan · D. V. Ramani",
   "pageCredit": "M. S. Subbulakshmi & Radha Viswanathan",
-  "writer": "",
+  "writer": "Lakṣmaṇācārya",
   "singer": "M. S. Subbulakshmi & Radha Viswanathan",
-  "composer": "",
+  "composer": "D. V. Ramani",
   "languages": [
     "Sanskrit"
   ],
@@ -23,7 +23,7 @@ window.SONG_META = {
     "MS Subbulakshmi",
     "Rama"
   ],
-  "musicDirector": "Sri Tulsidas",
+  "musicDirector": "",
   "titleScript": "नामरामायणम्",
   "audioSources": [
     {

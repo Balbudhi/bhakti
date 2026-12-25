@@ -289,9 +289,8 @@ for the song. The spelling comes from the slug, then the aliases, then the IAST.
   `vaisnav-jan-to` or a shortened name.
   Never put a description of the performers or an organisation in it.
 - To change a published address, rename the folder, add `"old": "new"` to
-  `data/song_moves.json`, and rename the slug in `data/media.json`,
-  `data/queue_numbers.json`, `data/subject-tag-review.json` and
-  `data/shuffle-profile-reviews.json`. The old address then redirects and shared queues keep
+  `data/song_moves.json`, rename the slug wherever `git grep` finds it in the other
+  hand-kept `data/` files, and run `python3 scripts/song.py credits`. The old address then redirects and shared queues keep
   working.
 - Put the usual spelling first in `aliases:`, then real alternatives. Do not pad the
   list with keywords.

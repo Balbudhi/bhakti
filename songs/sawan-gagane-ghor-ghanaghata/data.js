@@ -6,7 +6,7 @@ window.SONG_META = {
   "writer": "Rabindranath Tagore",
   "singer": "Hemant Kumar",
   "vocalist": "",
-  "composer": "",
+  "composer": "Rabindranath Tagore",
   "ensemble": "",
   "languages": [
     "Bengali"

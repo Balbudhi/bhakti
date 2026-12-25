@@ -6,7 +6,7 @@ window.SONG_META = {
   "writer": "Tulsīdās",
   "singer": "Hari Om Sharan",
   "vocalist": "",
-  "composer": "",
+  "composer": "Hari Om Sharan",
   "ensemble": "",
   "languages": [
     "Awadhi",

@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Kanyā Sāsuryāsī Jāye",
   "subtitle": "Viṣṇu",
-  "credit": "Tukārām · Lata Mangeshkar",
+  "credit": "Tukārām · Lata Mangeshkar · Shrinivas Khale",
   "pageCredit": "Lata Mangeshkar",
   "writer": "Tukārām",
   "writerAttribution": "Poet",
@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Lata Mangeshkar",
   "vocalist": "",
-  "composer": "",
+  "composer": "Shrinivas Khale",
   "ensemble": "",
   "languages": [
     "Marathi"

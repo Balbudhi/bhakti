@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Kākaḍ Āratī · Doī Kara Jore",
   "subtitle": "Śirḍī Sāī",
-  "credit": "Tukārām; Janābāī; Kṛṣṇa Jogīśvara Bhīṣma; Nāmadev; Sāvitrībāī Teṇḍulkar · Pramod Medhi",
+  "credit": "Tukārām & Janābāī & Kṛṣṇa Jogīśvara Bhīṣma & Nāmadev & Sāvitrībāī Teṇḍulkar · Pramod Medhi · Sudhanshu & Shank–Neel",
   "pageCredit": "Pramod Medhi",
   "writer": "Tukārām; Janābāī; Kṛṣṇa Jogīśvara Bhīṣma; Nāmadev; Sāvitrībāī Teṇḍulkar",
   "singer": "Pramod Medhi",
@@ -113,7 +113,8 @@ window.SONG_META = {
     103
   ],
   "sourceStatus": "reviewed",
-  "writerAttribution": "Poet (Marathi original)"
+  "writerAttribution": "Poet (Marathi original)",
+  "musicDirector": "Sudhanshu & Shank–Neel"
 };
 
 window.SONG_LINES = {

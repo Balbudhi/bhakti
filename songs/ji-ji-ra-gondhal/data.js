@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Jī Jī Raṃ · Gondhaḷ",
   "subtitle": "Śiva",
-  "credit": "Isha Samskriti",
+  "credit": "Maa Janani · Isha Samskriti · Bharadwaj Ravi",
   "pageCredit": "Isha Samskriti",
-  "writer": "",
+  "writer": "Maa Janani",
   "singer": "Isha Samskriti",
-  "composer": "",
+  "composer": "Bharadwaj Ravi",
   "languages": [
     "Marathi"
   ],

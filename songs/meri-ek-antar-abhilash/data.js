@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Pandit Jasraj",
   "writer": "",
   "singer": "Pandit Jasraj",
-  "composer": "",
+  "composer": "Pandit Jasraj",
   "languages": [
     "Braj"
   ],

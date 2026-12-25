@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Hari Nath",
   "writer": "Vyāsa",
   "singer": "Hari Nath",
-  "composer": "",
+  "composer": "Hari Nath",
   "languages": [
     "Sanskrit"
   ],

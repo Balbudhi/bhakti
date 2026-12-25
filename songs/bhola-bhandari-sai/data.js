@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Bholā Bhaṇḍārī",
   "subtitle": "Shirdi Ke Sai Baba (1977)",
-  "credit": "Brahmānand · Anup Jalota & Dilraj Kaur · Pandurang Dixit",
+  "credit": "Svāmī Brahmānand · Anup Jalota & Dilraj Kaur · Pandurang Dixit",
   "pageCredit": "Anup Jalota & Dilraj Kaur",
-  "writer": "Brahmānand",
+  "writer": "Svāmī Brahmānand",
   "singer": "Anup Jalota & Dilraj Kaur",
   "composer": "Pandurang Dixit",
   "languages": [

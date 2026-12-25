@@ -2,7 +2,7 @@ window.SONG_META = {
   "title": "Karmaṇy Evādhikāras Te",
   "subtitle": "Kṛṣṇa",
   "credit": "Vyāsa · Ravi Shankar",
-  "pageCredit": "Vyāsa",
+  "pageCredit": "Vyāsa · Ravi Shankar",
   "writer": "Vyāsa",
   "singer": "",
   "composer": "Ravi Shankar",

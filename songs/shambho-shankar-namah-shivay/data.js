@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Śambho Śaṅkara Namaḥ Śivāya",
   "subtitle": "Śiva",
-  "credit": "Kanchan Jadhao",
-  "pageCredit": "",
+  "credit": "Harish Sagane · Kanchan Jadhao",
+  "pageCredit": "Harish Sagane",
   "writer": "",
-  "singer": "",
+  "singer": "Harish Sagane",
   "composer": "Kanchan Jadhao",
   "languages": [
     "Hindi",

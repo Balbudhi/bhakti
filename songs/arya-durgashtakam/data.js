@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Āryādurgāṣṭakam",
   "subtitle": "Durgā",
-  "credit": "Anantakavi · G. Gayathri Devi & Saindhavi & Sruthi · Stephen Devassy",
-  "pageCredit": "G. Gayathri Devi & Saindhavi & Sruthi",
+  "credit": "Anantakavi · G. Gayathri Devi & Saindhavi & R. Shruti · Stephen Devassy",
+  "pageCredit": "G. Gayathri Devi & Saindhavi & R. Shruti",
   "writer": "Anantakavi",
-  "singer": "G. Gayathri Devi & Saindhavi & Sruthi",
+  "singer": "G. Gayathri Devi & Saindhavi & R. Shruti",
   "composer": "Stephen Devassy",
   "languages": [
     "Sanskrit"

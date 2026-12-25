@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Śiva Tāṇḍava Stotram",
   "subtitle": "Śiva",
-  "credit": "Rāvaṇa · Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
+  "credit": "Rāvaṇa · Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya · Stephen Devassy & Sangeeth & Franco Simon",
   "pageCredit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
   "writer": "Rāvaṇa",
   "singer": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
@@ -33,7 +33,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Stephen Devassy & Sangeeth & Franco Simon"
 };
 
 window.SONG_LINES = {

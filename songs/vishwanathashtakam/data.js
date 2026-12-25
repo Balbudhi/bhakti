@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Viśvanāthāṣṭakam",
   "subtitle": "Śiva",
-  "credit": "Vyāsa · Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
+  "credit": "Vyāsa · Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya · Stephen Devassy & Sangeeth",
   "pageCredit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
   "writer": "Vyāsa",
   "singer": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
-  "composer": "",
+  "composer": "Stephen Devassy & Sangeeth",
   "languages": [
     "Sanskrit"
   ],

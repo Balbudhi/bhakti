@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Kahā̃ Se Āyā Kahā̃ Jāoge",
   "subtitle": "Nirguṇa",
-  "credit": "Kabīr · Prahlad Singh Tipanya",
+  "credit": "Kabīr · Prahlad Singh Tipanya · Devnarayan Saroliya & Ajay Tipanya",
   "pageCredit": "Prahlad Singh Tipanya",
   "writer": "Kabīr",
   "singer": "Prahlad Singh Tipanya",
@@ -62,7 +62,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Devnarayan Saroliya & Ajay Tipanya"
 };
 
 window.SONG_LINES = {

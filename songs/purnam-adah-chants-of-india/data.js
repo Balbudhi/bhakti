@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Pūrṇam Adaḥ",
   "subtitle": "",
-  "credit": "Ravi Shankar",
-  "pageCredit": "",
-  "writer": "",
+  "credit": "Yājñavalkya · Ravi Shankar",
+  "pageCredit": "Yājñavalkya · Ravi Shankar",
+  "writer": "Yājñavalkya",
   "singer": "",
   "composer": "Ravi Shankar",
   "languages": [

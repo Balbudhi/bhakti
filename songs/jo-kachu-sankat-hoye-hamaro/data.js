@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Jo Kachu Saṅkaṭa Hoe Hamāro",
   "subtitle": "Hanumān",
-  "credit": "Tulsīdās · Hari Om Sharan",
+  "credit": "Tulsīdās · Hari Om Sharan · Murli Manohar Swarup",
   "pageCredit": "Hari Om Sharan",
   "writer": "Tulsīdās",
   "singer": "Hari Om Sharan",
-  "composer": "",
+  "composer": "Murli Manohar Swarup",
   "languages": [
     "Awadhi"
   ],

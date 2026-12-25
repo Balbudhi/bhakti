@@ -4,7 +4,7 @@ window.SONG_META = {
   "credit": "Swami Surendra Buddhiraja · Suresh Ji",
   "writer": "Swami Surendra Buddhiraja",
   "singer": "Suresh Ji",
-  "composer": "",
+  "composer": "Swami Surendra Buddhiraja",
   "searchAliases": [
     "Duniya De Dukhan Menu Bada Hi Sataya Maa",
     "Suresh Ji",

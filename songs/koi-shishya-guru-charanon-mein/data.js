@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Sarita Joshi",
   "writer": "",
   "singer": "Sarita Joshi",
-  "composer": "",
+  "composer": "Sarita Joshi",
   "languages": [
     "Hindi"
   ],

@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Jagjit Singh",
   "writer": "",
   "singer": "Jagjit Singh",
-  "composer": "",
+  "composer": "Jagjit Singh",
   "languages": [
     "Sanskrit"
   ],

@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Oṃ Namo Bhagavate Narasiṃhāya",
   "subtitle": "Viṣṇu",
-  "credit": "Vyāsa",
-  "pageCredit": "Vyāsa",
+  "credit": "Vyāsa · Rohith Bhat & Kirtan Holla & Nikhil Parthasarathy & Madhwesh · Praveen Rao",
+  "pageCredit": "Rohith Bhat & Kirtan Holla & Nikhil Parthasarathy & Madhwesh",
   "writer": "Vyāsa",
-  "singer": "",
-  "composer": "",
+  "singer": "Rohith Bhat & Kirtan Holla & Nikhil Parthasarathy & Madhwesh",
+  "composer": "Praveen Rao",
   "languages": [
     "Sanskrit"
   ],

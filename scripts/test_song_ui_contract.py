@@ -107,7 +107,8 @@ class SongUiContractTests(unittest.TestCase):
 
         for slug, label, names in [
             ("sai-baba-bolo", "Singers", "Mohammed Rafi, Jani Babu, Anup Jalota, and Anuradha Paudwal"),
-            ("auga-na-jauga", "Singer", "Maulvi Haider Hassan Vehranwale Qawwal and Party"),
+            ("auga-na-jauga", "Singers", "Maulvi Haider Hassan, Zameer Hassan Khan, and Saqib Hassan"),
+            ("nirvana-shatkam", "Singer", "Isha Samskriti"),
         ]:
             with self.subTest(slug=slug):
                 page = (ROOT / "songs" / slug / "index.html").read_text(encoding="utf-8")

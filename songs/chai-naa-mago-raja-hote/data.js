@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Cāi Nā Mā Go Rājā Hate",
   "subtitle": "Kālī",
-  "credit": "Rāmprasād Sen · Pannalal Bhattacharya",
+  "credit": "Rāmprasād Sen · Pannalal Bhattacharya · Sushil Banerjee",
   "pageCredit": "Pannalal Bhattacharya",
   "writer": "Rāmprasād Sen",
   "singer": "Pannalal Bhattacharya",
-  "composer": "",
+  "composer": "Sushil Banerjee",
   "languages": [
     "Bengali"
   ],
@@ -22,7 +22,7 @@ window.SONG_META = {
     "Kali",
     "Sakti"
   ],
-  "musicDirector": "Sushil Banerjee",
+  "musicDirector": "",
   "sourceUrl": "https://www.youtube.com/watch?v=glsBdw-3XHs",
   "audioSources": [
     {

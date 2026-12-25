@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "M. S. Subbulakshmi",
   "writer": "Annamācārya",
   "singer": "M. S. Subbulakshmi",
-  "composer": "",
+  "composer": "Annamācārya",
   "languages": [
     "Telugu"
   ],
@@ -20,7 +20,9 @@ window.SONG_META = {
     "Annamayya",
     "Annamacarya",
     "Visnu",
-    "Venkatesa"
+    "Venkatesa",
+    "Annamacharya",
+    "Tallapaka Annamacharya"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=LJFrXFdxP_E",
   "audioSources": [

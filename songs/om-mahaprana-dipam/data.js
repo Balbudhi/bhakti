@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Oṃ Mahāprāṇadīpaṃ",
   "subtitle": "Śiva",
-  "credit": "Sri Vedavyasa · Shankar Mahadevan · Hamsalekha",
+  "credit": "Vedavyas · Shankar Mahadevan · Hamsalekha",
   "pageCredit": "Shankar Mahadevan",
-  "writer": "Sri Vedavyasa",
+  "writer": "Vedavyas",
   "singer": "Shankar Mahadevan",
   "composer": "Hamsalekha",
   "languages": [

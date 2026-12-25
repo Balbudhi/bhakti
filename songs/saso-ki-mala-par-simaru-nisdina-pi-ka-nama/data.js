@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Sāṃsoṃ Kī Mālā",
   "subtitle": "Rāma · Kṛṣṇa",
-  "credit": "Nusrat Fateh Ali Khan",
+  "credit": "Tufail Hoshiarpuri · Nusrat Fateh Ali Khan",
   "pageCredit": "Nusrat Fateh Ali Khan",
   "writer": "Tufail Hoshiarpuri",
   "writerAttribution": "Poet (main poem)",
@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Nusrat Fateh Ali Khan",
   "vocalist": "",
-  "composer": "",
+  "composer": "Nusrat Fateh Ali Khan",
   "ensemble": "",
   "languages": [
     "Urdu",

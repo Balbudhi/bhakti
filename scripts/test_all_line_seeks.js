@@ -87,7 +87,7 @@ function setup(slug) {
     assert.deepEqual(singerRows[0], ["Singers", new Intl.ListFormat("en-US").format(singers)], slug);
   }
   if (slug === "jay-jay-kedara") {
-    assert.equal(singers.length, 13);
+    assert.equal(singers.length, 12);
     assert.deepEqual(initial[0], ["Poet · Composer", "Kailash Kher"]);
   }
   const notices = [...window.document.querySelectorAll(".source-notice")];

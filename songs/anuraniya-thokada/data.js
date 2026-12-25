@@ -1,12 +1,12 @@
 window.SONG_META = {
   "title": "Aṇureṇiyā Thokaḍā",
   "subtitle": "Gajalele Abhang",
-  "credit": "Tukārām · Bhimsen Joshi · Ram Pathak",
+  "credit": "Tukārām · Bhimsen Joshi · Ram Phatak",
   "pageCredit": "Bhimsen Joshi",
   "writer": "Tukārām",
   "singer": "Bhimsen Joshi",
   "vocalist": "",
-  "composer": "Ram Pathak",
+  "composer": "Ram Phatak",
   "ensemble": "",
   "languages": [
     "Marathi"

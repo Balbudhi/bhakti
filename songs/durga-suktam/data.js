@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Durgā Sūktam",
   "subtitle": "Durgā",
-  "credit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya · Stephen Devassy & Sangeeth",
+  "credit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya · Stephen Devassy & Sangeeth · Franco Simon",
   "pageCredit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
   "writer": "",
   "singer": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
@@ -34,7 +34,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Franco Simon"
 };
 
 window.SONG_LINES = {

@@ -32,7 +32,8 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/kanakadhara-stotram-aaa5b5799d09583b9bb47282578d396a014f8604ccecac79c312e76da5f59268.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "pageCredit": "M. S. Subbulakshmi"
 };
 
 window.SONG_LINES = {

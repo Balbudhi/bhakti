@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Guru Merī Pūjā",
   "subtitle": "Gurbāṇī",
-  "credit": "Gurū Arjan · Anil Hanslas",
+  "credit": "Gurū Arjan · Anil Hanslas · Sushil",
   "pageCredit": "Anil Hanslas",
   "writer": "Gurū Arjan",
   "singer": "Anil Hanslas",
-  "composer": "",
+  "composer": "Sushil",
   "languages": [
     "Punjabi",
     "Hindi"

@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Dāśarathī",
   "subtitle": "Rāma",
-  "credit": "Veda Vyas · S. P. Balasubrahmanyam & K. S. Chithra · M. M. Keeravani",
+  "credit": "Vedavyas · S. P. Balasubrahmanyam & K. S. Chithra · M. M. Keeravani",
   "pageCredit": "S. P. Balasubrahmanyam & K. S. Chithra",
-  "writer": "Veda Vyas",
+  "writer": "Vedavyas",
   "singer": "S. P. Balasubrahmanyam & K. S. Chithra",
   "composer": "M. M. Keeravani",
   "languages": [

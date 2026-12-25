@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "M. Balamuralikrishna",
   "vocalist": "",
-  "composer": "",
+  "composer": "M. Balamuralikrishna",
   "ensemble": "",
   "languages": [
     "Telugu"

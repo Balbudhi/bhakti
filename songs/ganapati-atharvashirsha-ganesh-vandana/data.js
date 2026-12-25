@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Gaṇapati Atharvaśīrṣa",
   "subtitle": "Gaṇeśa",
-  "credit": "",
-  "pageCredit": "",
-  "writer": "",
+  "credit": "Gaṇaka Ṛṣi",
+  "pageCredit": "Gaṇaka Ṛṣi",
+  "writer": "Gaṇaka Ṛṣi",
   "singer": "",
   "composer": "",
   "languages": [

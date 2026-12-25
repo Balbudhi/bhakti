@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Jaya Jagadīśvarī Māta Sarasvatī",
   "subtitle": "Sarasvatī",
-  "credit": "Svāmī Brahmānand · Bhimsen Joshi",
+  "credit": "Svāmī Brahmānand · Bhimsen Joshi · Shrinivas Khale",
   "pageCredit": "Bhimsen Joshi",
   "writer": "Svāmī Brahmānand",
   "singer": "Bhimsen Joshi",
-  "composer": "",
+  "composer": "Shrinivas Khale",
   "languages": [
     "Braj"
   ],

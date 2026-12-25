@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Mahāmunīśvara Mantra",
   "subtitle": "Śiva",
-  "credit": "G. Gayathri Devi & Saindhavi & Sruthi · Stephen Devassy",
-  "pageCredit": "G. Gayathri Devi & Saindhavi & Sruthi",
+  "credit": "G. Gayathri Devi & Saindhavi & R. Shruti · Stephen Devassy",
+  "pageCredit": "G. Gayathri Devi & Saindhavi & R. Shruti",
   "writer": "",
-  "singer": "G. Gayathri Devi & Saindhavi & Sruthi",
+  "singer": "G. Gayathri Devi & Saindhavi & R. Shruti",
   "composer": "Stephen Devassy",
   "languages": [
     "Sanskrit"

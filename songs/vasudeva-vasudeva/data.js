@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Vāsudēva Vāsudēva",
   "subtitle": "Kṛṣṇa",
-  "credit": "M. S. Subbulakshmi & Radha Viswanathan",
+  "credit": "Narahari Tīrtha · M. S. Subbulakshmi & Radha Viswanathan",
   "pageCredit": "M. S. Subbulakshmi & Radha Viswanathan",
-  "writer": "",
+  "writer": "Narahari Tīrtha",
   "singer": "M. S. Subbulakshmi & Radha Viswanathan",
   "composer": "",
   "languages": [

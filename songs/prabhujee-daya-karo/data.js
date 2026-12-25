@@ -4,7 +4,7 @@ window.SONG_META = {
   "credit": "Ravi Shankar",
   "pageCredit": "Ravi Shankar",
   "writer": "Ravi Shankar",
-  "singer": "Ravi Shankar",
+  "singer": "",
   "composer": "Ravi Shankar",
   "languages": [
     "Hindi"

@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Kūḍārai Vellum Sīr Gōvindā",
   "subtitle": "Kṛṣṇa",
-  "credit": "Āṇḍāḷ · M. L. Vasanthakumari",
+  "credit": "Āṇḍāḷ · M. L. Vasanthakumari · Ariyakudi Ramanuja Iyengar",
   "pageCredit": "M. L. Vasanthakumari",
   "writer": "Āṇḍāḷ",
   "writerAttribution": "",
@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "M. L. Vasanthakumari",
   "vocalist": "",
-  "composer": "",
+  "composer": "Ariyakudi Ramanuja Iyengar",
   "ensemble": "",
   "languages": [
     "Tamil"

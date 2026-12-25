@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Śrī Rāmakṛṣṇa Stotra Daśakam",
   "subtitle": "Rāmakṛṣṇa Paramahaṃsa",
-  "credit": "Svāmī Virajānanda",
-  "pageCredit": "Svāmī Virajānanda",
+  "credit": "Svāmī Virajānanda · Robin Ganguly",
+  "pageCredit": "Robin Ganguly",
   "writer": "Svāmī Virajānanda",
-  "singer": "",
+  "singer": "Robin Ganguly",
   "composer": "",
   "languages": [
     "Sanskrit"

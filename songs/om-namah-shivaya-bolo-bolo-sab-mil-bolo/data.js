@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Oṃ Namaḥ Śivāya: Bolo Bolo Sab Mil Bolo",
   "subtitle": "Śiva",
-  "credit": "",
-  "pageCredit": "",
+  "credit": "Anup Jalota",
+  "pageCredit": "Anup Jalota",
   "writer": "",
-  "singer": "",
-  "composer": "",
+  "singer": "Anup Jalota",
+  "composer": "Anup Jalota",
   "languages": [
     "Hindi",
     "Sanskrit"

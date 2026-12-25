@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Sudha Ragunathan",
   "vocalist": "",
-  "composer": "",
+  "composer": "Purandaradāsa",
   "ensemble": "",
   "languages": [
     "Kannada"

@@ -1,10 +1,10 @@
 window.SONG_META = {
   "title": "Prakṛtiṃ Paramām",
   "subtitle": "Śāradā Devī",
-  "credit": "Svāmī Abhedānanda · Swami Purushottamananda & Members of Vivekananda Yuvaka Sangha",
-  "pageCredit": "Swami Purushottamananda & Members of Vivekananda Yuvaka Sangha",
+  "credit": "Svāmī Abhedānanda · Swami Purushottamananda & Vivekananda Yuvaka Sangha",
+  "pageCredit": "Swami Purushottamananda & Vivekananda Yuvaka Sangha",
   "writer": "Svāmī Abhedānanda",
-  "singer": "Swami Purushottamananda & Members of Vivekananda Yuvaka Sangha",
+  "singer": "Swami Purushottamananda & Vivekananda Yuvaka Sangha",
   "composer": "",
   "languages": [
     "Sanskrit"

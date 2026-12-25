@@ -1,12 +1,12 @@
 window.SONG_META = {
   "title": "Dukh Mẽ Sumiran Sab Kare",
   "subtitle": "Nirguṇa",
-  "credit": "Kabīr · Gurū Nānak · Suresh Wadkar",
+  "credit": "Kabīr & Gurū Nānak · Suresh Wadkar · Nachiketa Chakraborty & Haricharan Verma",
   "pageCredit": "Suresh Wadkar",
   "writer": "Kabīr · Gurū Nānak",
   "singer": "Suresh Wadkar",
   "vocalist": "",
-  "composer": "",
+  "composer": "Nachiketa Chakraborty & Haricharan Verma",
   "ensemble": "",
   "languages": [
     "Hindi"

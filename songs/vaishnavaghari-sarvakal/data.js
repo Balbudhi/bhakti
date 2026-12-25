@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Vaiṣṇavā Gharīṃ Sarvakāḷ",
   "subtitle": "Viṣṇu",
-  "credit": "Nāmadev · Bhimsen Joshi",
+  "credit": "Nāmadev · Bhimsen Joshi · Shrinivas Khale",
   "pageCredit": "Bhimsen Joshi",
   "writer": "Nāmadev",
   "writerAttribution": "Poet",
@@ -9,7 +9,7 @@ window.SONG_META = {
   "translatorAttribution": "",
   "singer": "Bhimsen Joshi",
   "vocalist": "",
-  "composer": "",
+  "composer": "Shrinivas Khale",
   "ensemble": "",
   "languages": [
     "Marathi"

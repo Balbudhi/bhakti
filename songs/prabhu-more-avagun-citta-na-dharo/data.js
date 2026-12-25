@@ -1,12 +1,12 @@
 window.SONG_META = {
   "title": "Prabhu Jī More Avaguṇa Cita Nā Dharo",
   "subtitle": "",
-  "credit": "Sūrdās · Kavita Krishnamurthy",
+  "credit": "Sūrdās · Kavita Krishnamurthy · Nachiketa Chakraborty & Haricharan Verma",
   "pageCredit": "Kavita Krishnamurthy",
   "writer": "Sūrdās",
   "singer": "Kavita Krishnamurthy",
   "vocalist": "",
-  "composer": "",
+  "composer": "Nachiketa Chakraborty & Haricharan Verma",
   "ensemble": "",
   "languages": [
     "Hindi"

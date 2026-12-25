@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Māẏer Pāẏer Jabā Haẏe",
   "subtitle": "Śakti",
-  "credit": "Dwijen Chowdhury · Pannalal Bhattacharya",
+  "credit": "Dwijen Chowdhury · Pannalal Bhattacharya · Prafulla Bhattacharya",
   "pageCredit": "Pannalal Bhattacharya",
   "writer": "Dwijen Chowdhury",
   "singer": "Pannalal Bhattacharya",
-  "composer": "",
+  "composer": "Prafulla Bhattacharya",
   "languages": [
     "Bengali"
   ],

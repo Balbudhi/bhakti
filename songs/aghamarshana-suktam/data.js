@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Aghamarṣaṇa Sūktam",
   "subtitle": "Nirguṇa",
-  "credit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
+  "credit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya · Franco Simon & Sangeeth & Stephen Devassy",
   "pageCredit": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
   "writer": "",
   "singer": "Uma Mohan & G. Gayathri Devi & Saindhavi & R. Ramya",
@@ -31,7 +31,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy"
 };
 
 window.SONG_LINES = {

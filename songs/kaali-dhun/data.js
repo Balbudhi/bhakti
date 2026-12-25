@@ -1,7 +1,7 @@
 window.SONG_META = {
   "title": "Kālī Dhun",
   "subtitle": "Kālī",
-  "credit": "Veena Sahasrabuddhe",
+  "credit": "Veena Sahasrabuddhe · Abhinav Kumar Upadhyay & Sudeep Banerji",
   "pageCredit": "Veena Sahasrabuddhe",
   "writer": "",
   "singer": "Veena Sahasrabuddhe",
@@ -38,7 +38,8 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "musicDirector": "Abhinav Kumar Upadhyay & Sudeep Banerji"
 };
 
 window.SONG_LINES = {
