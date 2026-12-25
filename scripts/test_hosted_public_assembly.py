@@ -49,7 +49,7 @@ class HostedPublicAssembly(unittest.TestCase):
             stale=root/'_site/private-from-old-build.json';stale.parent.mkdir();stale.write_text('private')
             module.assemble_public_site(root)
             actual={str(path.relative_to(root/'_site')) for path in (root/'_site').rglob('*') if path.is_file()}
-            self.assertEqual(actual,set(allowed) | {"assets/release-map.js", "data/search-index.json"})
+            self.assertEqual(actual,set(allowed) | {"assets/release-map.js", "data/search-index.json", module.notify_search.KEY_FILE})
             for name in allowed:
                 if name != 'sw.js':
                     self.assertEqual((root/'_site'/name).read_bytes(), (root/name).read_bytes())
