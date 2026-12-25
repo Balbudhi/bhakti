@@ -33,15 +33,21 @@ Rules:
 
 There are three roles:
 
-1. `Inter`: controls, labels, metadata, counts, and utility text.
-2. `Cormorant Garamond`: devotional display text and literary English.
-3. `EB Garamond`: IAST and catalogue/song titles where complete Latin Extended coverage matters.
+1. `Inter`: controls, labels, tags, counts, and playback times. Never a sentence.
+2. `Cormorant Garamond`: anything read as English: translations, word meanings on every page,
+   source notes, hints, the About text and empty states.
+3. `EB Garamond`: IAST, titles of songs and of works within a recording, and people's names,
+   in the library, reader and playlist alike.
 
 See `assets/site.css:49-97`, `assets/site.css:328-339`, and `assets/song.css:14-18,148-190,436-461`.
 
 Rules:
 
 - Do not add another font family.
+- Text side by side in one role has one face, size and colour: the source note under the credits
+  matches the hint below it.
+- The base size and line height live on `html, body` in `assets/site.css`, so a page looks the
+  same whether it was opened directly or reached from another page.
 - Each face is one file built by `scripts/build_reader_fonts.py`. Never split a
   face by unicode-range: a letter whose mark lives in another file (or none) is
   drawn whole in a larger system font. Any new diacritic must be in the built

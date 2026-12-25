@@ -9,11 +9,18 @@
 
 * { box-sizing: border-box; }
 
+/* Every page starts from these, whichever page was opened first: the library
+   and the reader hand over to each other without reloading their stylesheets. */
+html, body {
+  font: 400 16px/1.5 Inter, sans-serif;
+  text-rendering: auto;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
 body {
   margin: 0;
   color: var(--ink);
   background: var(--paper);
-  font-family: Inter, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -137,8 +144,8 @@ main {
   border-radius: 5px;
   background: #5c0c13;
   color: var(--ink);
-  font: 13px/1.35 Inter, sans-serif;
-  padding: 7px 10px;
+  font: 400 17px/1.35 "Cormorant Garamond", "EB Garamond", Georgia, serif;
+  padding: 7px 12px;
   pointer-events: none;
   box-shadow: 0 8px 28px rgba(25, 0, 3, 0.28);
 }
@@ -167,6 +174,7 @@ main {
   z-index: 31;
   font-size: 14px;
   font-weight: 600;
+  line-height: 1;
 }
 
 .about-toggle:focus-visible,
@@ -206,10 +214,11 @@ main {
 .about-panel h2 {
   color: var(--ink);
   font: 500 20px/1.2 "Cormorant Garamond", Georgia, serif;
+  font-variant-numeric: lining-nums;
 }
 
 .about-panel p {
-  font: 13px/1.55 Inter, sans-serif;
+  font: 400 17px/1.45 "Cormorant Garamond", Georgia, serif;
   margin-top: 9px;
 }
 
@@ -290,7 +299,7 @@ main {
 .filter-toggle:focus-visible { outline: 1px solid var(--ink); outline-offset: 3px; }
 .filter-toggle svg { flex-shrink: 0; }
 #filterCount { font-variant-numeric: tabular-nums; }
-.library-empty { padding: 28px 10px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.library-empty { padding: 28px 10px; color: var(--muted); font: 400 17px/1.4 "Cormorant Garamond", Georgia, serif; }
 
 /* Four one-line scrollers. Each is its own paint boundary and only ever moves
    sideways; the buttons carry no positioned or transformed layers, so a swipe
@@ -503,12 +512,13 @@ main {
   .library-invocation { font-size: clamp(34px, 2.6vw, 48px); }
   .library-invocation-roman { font-size: clamp(30px, 2.25vw, 42px); margin-top: 18px; }
   .library-invocation-english { font-size: clamp(24px, 1.8vw, 32px); margin-top: 14px; }
-  .preface-tooltip { font-size: 18px; padding: 11px 15px; max-width: 400px; }
+  .preface-tooltip { font-size: 24px; padding: 11px 15px; max-width: 400px; }
 
   .about-toggle { width: 52px; height: 52px; font-size: 24px; top: 24px; right: 20px; }
   .about-panel { top: 80px; right: 20px; width: min(520px, calc(100% - 40px)); padding: 28px 58px 28px 28px; }
   .about-panel h2 { font-size: 30px; }
-  .about-panel p { font-size: 20px; }
+  .about-panel p { font-size: 24px; }
+  .library-empty { font-size: 24px; }
   .about-close { width: 42px; height: 42px; font-size: 30px; }
 
   .song-search { margin: 0 20px 22px; }

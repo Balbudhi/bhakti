@@ -33,7 +33,6 @@
 html, body {
   background: var(--kh-bg);
   color: var(--kh-ink);
-  font-family: var(--kh-serif);
 }
 
 .song-page {
@@ -146,16 +145,20 @@ html, body {
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
 }
 
-/* ---------- Hint inside the hero, above the divider ---------- */
-.song-hint {
+/* ---------- Hint and source note inside the hero, above the divider ---------- */
+.song-hint,
+.song-source-note {
   margin: 22px 0 0;
   text-align: center;
   font-family: var(--kh-serif);
   font-size: 15px;
+  line-height: 1.45;
   color: var(--kh-ink-soft);
   letter-spacing: 0.02em;
   font-weight: 400;
 }
+.song-source-note { max-width: 56ch; margin: 0; text-wrap: balance; }
+.song-meta:has(> .song-source-note:last-child) + .song-hint { margin-top: 6px; }
 
 /* ---------- Hero ---------- */
 .song-hero {
@@ -343,21 +346,22 @@ html, body {
 }
 .source-notice h2 {
   color: var(--kh-ink);
-  font-family: var(--kh-serif);
+  font-family: var(--kh-iast-serif);
   font-size: 25px;
   font-weight: 400;
-  letter-spacing: 0.01em;
+  letter-spacing: 0.005em;
   line-height: 1.2;
   margin: 0;
 }
 .source-notice-poet {
   color: var(--kh-ink);
-  font-family: var(--kh-serif);
+  font-family: var(--kh-iast-serif);
   font-size: 16px;
+  letter-spacing: 0.015em;
   line-height: 1.3;
   margin: 7px 0 0;
 }
-.source-notice-poet span {
+.source-notice-poet > span {
   color: var(--kh-ink-soft);
   font-family: Inter, sans-serif;
   font-size: 9px;
@@ -366,20 +370,13 @@ html, body {
   margin-right: 8px;
   text-transform: uppercase;
 }
-.song-source-note,
 .source-notice-detail {
   color: var(--kh-ink-soft);
-  font-family: Inter, sans-serif;
-  font-size: 11px;
+  font-family: var(--kh-serif);
+  font-size: 15px;
+  letter-spacing: 0.02em;
   line-height: 1.45;
   margin: 8px 0 0;
-}
-
-.song-source-note {
-  max-width: 56ch;
-  font-size: clamp(12px, 1vw, 16px);
-  text-wrap: pretty;
-  margin: 0;
 }
 .song-title, .song-meta, .song-credits, .song-credit-entry, .source-notice {
   max-width: 100%;
@@ -470,16 +467,12 @@ html, body {
   transition: width 140ms linear;
 }
 .ap-time {
-  font-family: var(--kh-serif);
-  font-size: 16px;
+  font: 400 13px/1.3 Inter, sans-serif;
   color: var(--kh-ink);
   font-variant-numeric: tabular-nums;
-  font-feature-settings: "tnum" 1;
   white-space: nowrap;
   min-width: 82px;
   text-align: center;
-  letter-spacing: 0.02em;
-  font-weight: 400;
 }
 .ap-time-sep { color: var(--kh-ink-mid); padding: 0 3px; }
 .ap-time-total { color: var(--kh-ink-soft); }
@@ -635,10 +628,8 @@ html, body {
 .rep {
   display: inline-block;
   margin-left: 14px;
-  padding: 2px 12px;
-  font-family: var(--kh-serif);
-  font-size: 16px;
-  font-weight: 400;
+  padding: 4px 10px;
+  font: 400 12px/1.3 Inter, sans-serif;
   color: var(--kh-ink);
   background: transparent;
   border: 1px solid rgba(244, 234, 208, 0.32);
@@ -646,7 +637,6 @@ html, body {
   vertical-align: 0.18em;
   white-space: nowrap;
   user-select: none;
-  letter-spacing: 0.02em;
 }
 
 .adapted-badge {
@@ -737,7 +727,7 @@ html, body {
   .name-row { grid-template-columns: minmax(0, 8fr) minmax(0, 11fr); column-gap: 8px; margin-right: -40px; padding-block: 3px; }
   .name-iast { font-size: 18px; }
   .name-meaning { font-size: 19px; line-height: 1.25; }
-  .rep { font-size: 14px; padding: 2px 11px; margin-left: 12px; }
+  .rep { font-size: 11px; padding: 3px 9px; margin-left: 12px; }
   .word-tooltip {
     max-width: 82vw;
     font-size: 17px;
@@ -763,12 +753,12 @@ html, body {
     top: calc(var(--song-control-top) + 46px);
     right: max(12px, calc(8px + env(safe-area-inset-right)));
   }
-  .ap-time { font-size: 14px; min-width: 74px; }
+  .ap-time { font-size: 12px; min-width: 74px; }
 }
 
 @media (max-width: 380px) {
   .audio-player { padding-right: 14px; padding-left: 14px; gap: 10px; }
-  .ap-time { font-size: 13px; min-width: 68px; }
+  .ap-time { font-size: 11px; min-width: 68px; }
 }
 
 @media (max-width: 720px) {
@@ -827,7 +817,8 @@ html, body {
     margin-bottom: 24px;
   }
   .song-hero { margin-bottom: 84px; padding-bottom: 46px; }
-  .song-hint { font-size: clamp(16px, 1.15vw, 20px); margin-top: 28px; }
+  .song-hint, .song-source-note { font-size: clamp(16px, 1.15vw, 20px); }
+  .song-hint { margin-top: 28px; }
   .song-credit-entry dd { font-size: clamp(19px, 1.3vw, 23px); }
   .song-tag { font-size: 10px; padding: 7px 11px; }
   .line {
@@ -840,17 +831,17 @@ html, body {
   .line-source { font-size: clamp(28px, 1.85vw, 40px); line-height: 1.32; }
   .line-roman { font-size: clamp(30px, 2vw, 43px); line-height: 1.46; margin-bottom: 12px; }
   .line-english { font-size: clamp(26px, 1.7vw, 36px); line-height: 1.5; }
-  .rep { font-size: clamp(17px, 1.15vw, 22px); }
+  .rep { font-size: clamp(13px, 0.85vw, 16px); }
   .source-notice { margin-top: 82px; }
   .source-notice h2 { font-size: clamp(27px, 1.75vw, 37px); }
   .source-notice-poet { font-size: clamp(18px, 1.2vw, 23px); }
-  .source-notice-detail { font-size: clamp(12px, 0.9vw, 15px); }
+  .source-notice-detail { font-size: clamp(16px, 1.15vw, 20px); }
   .audio-player { min-height: 72px; padding: 12px 42px max(12px, env(safe-area-inset-bottom)); }
   .ap-btn,
   .song-home,
   #songShare,
   #songSync { width: 42px; height: 42px; }
-  .ap-time { font-size: 19px; min-width: 100px; }
+  .ap-time { font-size: 15px; min-width: 100px; }
   #songSync { --song-control-left: max(30px, calc(18px + env(safe-area-inset-left))); }
   #songShare { --song-control-right: max(30px, calc(18px + env(safe-area-inset-right))); }
 }
