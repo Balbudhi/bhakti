@@ -326,7 +326,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pharā",
-        "gloss": "God; Magh name used here for the Divine",
+        "gloss": "“Lord”, the Maghs’ word for God",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -558,7 +558,7 @@ window.SONG_LINES = {
     "grammarNote": "Inverted word order: Object (`tamaku`) - Verb (`lōḍuchi` 1st person present continuous) - Subject (`mū̃`) - Particle (`yē`). `muhūrttarē` is locative of time."
   },
   "v1-sneha-prema-raaga-preeti": {
-    "source": "ସ୍ନେହ ପ୍ରେମ ରାଗ ପ୍ରୀତି ସଉରାଗଠୁ ବେଶୀ",
+    "source": "ସ୍ନେହ ପ୍ରେମ ରାଗ ପ୍ରୀତି ସରଗଠୁ ବେଶୀ",
     "sourceLanguage": "or",
     "sourceWords": [
       {
@@ -586,7 +586,7 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "ସଉରାଗଠୁ",
+        "text": "ସରଗଠୁ",
         "wordIndices": [
           4
         ]
@@ -598,8 +598,8 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "snēha prēma rāga prīti saurāgaṭhu bēśī",
-    "english": "{5:Beyond }{0:affection, }{1:love, }{2:passion }{3:and fondness, }{4:beyond all ardor,}",
+    "roman": "snēha prēma rāga prīti saragaṭhu bēśī",
+    "english": "{0:Affection, }{1:love, }{2:passion, }{3:fondness: }{5:more }{4:than heaven,}",
     "words": [
       {
         "roman": "snēha",
@@ -626,8 +626,8 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "saurāgaṭhu",
-        "gloss": "than ardent love",
+        "roman": "saragaṭhu",
+        "gloss": "than heaven",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -304,7 +304,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "āvāhanaṃ",
-        "gloss": "calling the deity to be present",
+        "gloss": "calling the deity to be present: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -334,7 +334,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "visarjanam",
-        "gloss": "letting the invoked deity depart when worship ends",
+        "gloss": "letting the invoked deity depart when worship ends: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -844,7 +844,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "anukampyo",
-        "gloss": "one to be pitied, to be shown compassion",
+        "gloss": "one to be pitied, to be shown compassion; anukampyaḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -946,7 +946,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhrāntyā",
-        "gloss": "through confusion",
+        "gloss": "through confusion; instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1114,7 +1114,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mātaḥ",
-        "gloss": "O Mother",
+        "gloss": "O Mother; vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1138,7 +1138,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vigrahe",
-        "gloss": "O you whose form is",
+        "gloss": "O you whose form is; vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1210,7 +1210,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "imāṃ",
-        "gloss": "this",
+        "gloss": "this; accusative feminine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1414,7 +1414,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavatu",
-        "gloss": "may it come, may it be",
+        "gloss": "may it come, may it be; imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1438,7 +1438,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prasādāt",
-        "gloss": "through grace",
+        "gloss": "through grace; ablative",
         "concept_key": "",
         "preserve_in_english": false
       },

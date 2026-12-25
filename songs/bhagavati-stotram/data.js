@@ -274,7 +274,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhare",
-        "gloss": "O bearer",
+        "gloss": "O bearer; vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -478,7 +478,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vare",
-        "gloss": "O splendid one",
+        "gloss": "O splendid one; vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -550,7 +550,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pare",
-        "gloss": "O supreme one",
+        "gloss": "O supreme one; vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -622,7 +622,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "O you who make",
+        "gloss": "O you who make; vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -682,7 +682,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vimardini",
-        "gloss": "O crusher",
+        "gloss": "O crusher; vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -694,7 +694,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "O you with … in hand",
+        "gloss": "O you with … in hand; vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -766,7 +766,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hare",
-        "gloss": "O remover",
+        "gloss": "O remover; vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -838,7 +838,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nute",
-        "gloss": "O praised one",
+        "gloss": "O praised one; vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -910,7 +910,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "namate",
-        "gloss": "O you to whom they bow",
+        "gloss": "O you to whom they bow; vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -982,7 +982,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nute",
-        "gloss": "O you praised by them",
+        "gloss": "O you praised by them; vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1162,7 +1162,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "O you who bring about",
+        "gloss": "O you who bring about; vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1234,7 +1234,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhare",
-        "gloss": "O bearer",
+        "gloss": "O bearer; vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1342,7 +1342,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vināśini",
-        "gloss": "O destroyer",
+        "gloss": "O destroyer; vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1354,7 +1354,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "O giver, you who bring about",
+        "gloss": "O giver, you who bring about; vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1414,7 +1414,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāyini",
-        "gloss": "O giver",
+        "gloss": "O giver; vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1426,7 +1426,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "O giver, you who bring about",
+        "gloss": "O giver, you who bring about; vocative",
         "concept_key": "",
         "preserve_in_english": false
       }

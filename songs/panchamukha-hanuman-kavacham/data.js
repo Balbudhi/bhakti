@@ -3403,7 +3403,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "tawny; also a name of Viṣṇu",
+        "gloss": "tawny",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3679,7 +3679,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "tawny; also a name of Viṣṇu",
+        "gloss": "tawny",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7765,7 +7765,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "tawny; also a name of Viṣṇu",
+        "gloss": "tawny",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7945,7 +7945,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hari",
-        "gloss": "tawny; also a name of Viṣṇu",
+        "gloss": "tawny",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8101,7 +8101,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "tawny; also a name of Viṣṇu",
+        "gloss": "tawny",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8293,7 +8293,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "tawny; also a name of Viṣṇu",
+        "gloss": "tawny",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13379,10 +13379,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 32.98,
-    "end": 38.0
+    "end": 38
   },
   {
-    "start": 38.0,
+    "start": 38,
     "end": 44.12
   },
   {
@@ -13587,10 +13587,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 311.34,
-    "end": 314.0
+    "end": 314
   },
   {
-    "start": 314.0,
+    "start": 314,
     "end": 316.7
   },
   {
@@ -13727,10 +13727,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 488.3,
-    "end": 492.0
+    "end": 492
   },
   {
-    "start": 492.0,
+    "start": 492,
     "end": 497.26
   },
   {
@@ -13879,10 +13879,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 701.94,
-    "end": 706.0
+    "end": 706
   },
   {
-    "start": 706.0,
+    "start": 706,
     "end": 712.4
   },
   {

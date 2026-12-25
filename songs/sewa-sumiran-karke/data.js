@@ -276,7 +276,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "e",
-        "gloss": "auxiliary expressing resolve with bitāṇī",
+        "gloss": "will; we mean to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -384,7 +384,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "e",
-        "gloss": "auxiliary expressing resolve with nibhāṇī",
+        "gloss": "will; we mean to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -504,7 +504,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "e",
-        "gloss": "auxiliary expressing resolve with nibhāṇī",
+        "gloss": "will; we mean to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1236,7 +1236,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "de.",
-        "gloss": "completing auxiliary; bhar de means may she fill",
+        "gloss": "may she; completes “fill”",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1390,7 +1390,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "e",
-        "gloss": "have; present-perfect auxiliary",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1510,7 +1510,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "e",
-        "gloss": "have; present-perfect auxiliary",
+        "gloss": "have",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2194,7 +2194,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāṇā,",
-        "gloss": "completing auxiliary in mar jāṇā, to die",
+        "gloss": "to go; with “die”, to give one’s life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2386,7 +2386,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "e",
-        "gloss": "auxiliary expressing resolve with nibhāṇī",
+        "gloss": "will; we mean to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2458,7 +2458,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "e",
-        "gloss": "auxiliary expressing resolve with nibhāṇī",
+        "gloss": "will; we mean to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2845,10 +2845,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 303.15,
-    "end": 309.0
+    "end": 309
   },
   {
-    "start": 309.0,
+    "start": 309,
     "end": 314.6
   },
   {
@@ -2857,10 +2857,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 337.85,
-    "end": 361.0
+    "end": 361
   },
   {
-    "start": 361.0,
+    "start": 361,
     "end": 372.52
   },
   {

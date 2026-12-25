@@ -3279,7 +3279,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Mālketu",
-        "gloss": "Mālketu, a name in the hymn whose specific referent is uncertain",
+        "gloss": "the holy place where she shines; Mālketu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3303,7 +3303,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Mālketu",
-        "gloss": "Mālketu, a name in the hymn whose specific referent is uncertain",
+        "gloss": "the holy place where she shines; Mālketu",
         "concept_key": "",
         "preserve_in_english": false
       },

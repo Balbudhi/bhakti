@@ -2172,7 +2172,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śa",
-        "gloss": "O Lord",
+        "gloss": "O Lord; īśa, vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2184,31 +2184,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "nidhe",
-        "gloss": "O treasure",
+        "gloss": "O treasure: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "'khila",
-        "gloss": "all",
+        "gloss": "all; akhila",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nṛṇāṃ",
-        "gloss": "to people",
+        "gloss": "to people: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarv",
-        "gloss": "every",
+        "gloss": "every; sarva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ārtha",
-        "gloss": "aim of life",
+        "gloss": "aim of life; artha",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2220,7 +2220,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prada",
-        "gloss": "giver",
+        "gloss": "giver: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2244,13 +2244,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhāvam",
-        "gloss": "greatness, power",
+        "gloss": "greatness, power: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "atulaṃ",
-        "gloss": "matchless",
+        "gloss": "matchless: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2262,7 +2262,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pi",
-        "gloss": "even",
+        "gloss": "even; api",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2274,7 +2274,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "'kṣamaḥ",
-        "gloss": "unable",
+        "gloss": "unable; akṣamaḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2286,25 +2286,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaktyā",
-        "gloss": "with devotion",
+        "gloss": "with devotion: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaraṇaṃ",
-        "gloss": "for refuge",
+        "gloss": "for refuge: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛt",
-        "gloss": "folded",
+        "gloss": "folded; kṛta",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āñjali",
-        "gloss": "palms joined in reverence",
+        "gloss": "palms joined in reverence; añjali",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2316,19 +2316,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "samprāpito",
-        "gloss": "come",
+        "gloss": "come; samprāpitaḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "'smi",
-        "gloss": "I have",
+        "gloss": "I have; asmi",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabho",
-        "gloss": "O Lord",
+        "gloss": "O Lord: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2346,7 +2346,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pareśa",
-        "gloss": "Supreme Lord",
+        "gloss": "Supreme Lord; para + īśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2358,7 +2358,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kamalān",
-        "gloss": "than the lotus",
+        "gloss": "than the lotus; kamalāt, ablative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2370,13 +2370,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānyac",
-        "gloss": "other",
+        "gloss": "other; anyat",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "charaṇyaṃ",
-        "gloss": "refuge",
+        "gloss": "refuge; śaraṇyam",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2567,7 +2567,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhum",
-        "gloss": "the Lord",
+        "gloss": "the Lord: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2591,7 +2591,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śuddhaye",
-        "gloss": "for the purifying",
+        "gloss": "for the purifying: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2621,7 +2621,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mudā",
-        "gloss": "with joy",
+        "gloss": "with joy: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2758,7 +2758,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛp",
-        "gloss": "grace",
+        "gloss": "grace; kṛpā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2788,19 +2788,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pād",
-        "gloss": "feet",
+        "gloss": "feet; pāda",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ābja",
-        "gloss": "lotus, “water-born”",
+        "gloss": "lotus, “water-born”; abja",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samāśritānāṃ",
-        "gloss": "of those who have taken refuge",
+        "gloss": "of those who have taken refuge: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2812,19 +2812,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "cchāyayā",
-        "gloss": "with shade",
+        "gloss": "with shade; chāyayā, instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāpam",
-        "gloss": "burning heat, affliction",
+        "gloss": "burning heat, affliction: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apākarotu",
-        "gloss": "may it take away",
+        "gloss": "may it take away: imperative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2961,7 +2961,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "daivata",
-        "gloss": "deity",
+        "gloss": "deity: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3033,7 +3033,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yugme",
-        "gloss": "in the pair",
+        "gloss": "in the pair: locative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3260,13 +3260,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṣamasva",
-        "gloss": "forgive",
+        "gloss": "forgive: imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarvān",
-        "gloss": "all",
+        "gloss": "all: accusative plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3278,13 +3278,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "puñjakān",
-        "gloss": "heaps",
+        "gloss": "heaps: accusative plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prasīda",
-        "gloss": "be gracious",
+        "gloss": "be gracious: imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3302,7 +3302,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guro",
-        "gloss": "O teacher",
+        "gloss": "O teacher: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3314,7 +3314,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nidhe",
-        "gloss": "O treasure, treasure-store",
+        "gloss": "O treasure, treasure-store: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3481,13 +3481,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "caraṇ",
-        "gloss": "feet",
+        "gloss": "feet; caraṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āmṛta",
-        "gloss": "nectar",
+        "gloss": "nectar; amṛta",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3499,7 +3499,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cittās",
-        "gloss": "whose minds are",
+        "gloss": "whose minds are; cittāḥ, plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3523,7 +3523,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ratāḥ",
-        "gloss": "delighting in",
+        "gloss": "delighting in: plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3541,7 +3541,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaktyā",
-        "gloss": "with devotion",
+        "gloss": "with devotion: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3559,7 +3559,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durit",
-        "gloss": "evils, sins",
+        "gloss": "evils, sins; durita",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3571,7 +3571,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vinirgatās",
-        "gloss": "freed",
+        "gloss": "freed; vinirgatāḥ, plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3589,13 +3589,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhāma",
-        "gloss": "abode",
+        "gloss": "abode: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paramaṃ",
-        "gloss": "supreme",
+        "gloss": "supreme: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3714,7 +3714,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "stotram",
-        "gloss": "hymn of praise",
+        "gloss": "hymn of praise: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3732,7 +3732,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaktyā",
-        "gloss": "with devotion",
+        "gloss": "with devotion: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3774,7 +3774,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guroḥ",
-        "gloss": "of the teacher",
+        "gloss": "of the teacher: genitive, with “grace”",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4109,7 +4109,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarvam",
-        "gloss": "all",
+        "gloss": "all: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4121,7 +4121,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṣamasva",
-        "gloss": "forgive",
+        "gloss": "forgive: imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4157,7 +4157,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabho",
-        "gloss": "O Lord",
+        "gloss": "O Lord: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },

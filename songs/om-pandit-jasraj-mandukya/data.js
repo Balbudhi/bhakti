@@ -269,7 +269,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmanā",
-        "gloss": "through oneself",
+        "gloss": "through oneself; instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },

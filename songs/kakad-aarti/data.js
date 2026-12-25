@@ -10344,7 +10344,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "tvameva",
-        "gloss": "you alone",
+        "gloss": "you alone; tvam + eva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10505,13 +10505,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "deva",
-        "gloss": "of the gods",
+        "gloss": "of the gods; first member of the compound",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "deva",
-        "gloss": "O God",
+        "gloss": "O God; vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -10582,13 +10582,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kāyena",
-        "gloss": "with the body",
+        "gloss": "with the body: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vācā",
-        "gloss": "with speech",
+        "gloss": "with speech: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10618,7 +10618,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmanā",
-        "gloss": "with the self",
+        "gloss": "with the self: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10731,7 +10731,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "parasmai",
-        "gloss": "to the Supreme",
+        "gloss": "to the Supreme: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11295,19 +11295,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "yajñena",
-        "gloss": "with sacrifice, by the rite",
+        "gloss": "with sacrifice, by the rite: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yajñam",
-        "gloss": "the Sacrifice, God as the one worshipped in it",
+        "gloss": "the Sacrifice, God as the one worshipped in it: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ayajanta",
-        "gloss": "sacrificed to, worshipped",
+        "gloss": "sacrificed to, worshipped: third plural, past",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11319,13 +11319,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāni",
-        "gloss": "those",
+        "gloss": "those: neuter plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharmāṇi",
-        "gloss": "ordinances, sacred laws that uphold the world",
+        "gloss": "ordinances, sacred laws that uphold the world: neuter plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11337,7 +11337,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āsan",
-        "gloss": "were",
+        "gloss": "were: third plural, past",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -11426,19 +11426,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "nākaṃ",
-        "gloss": "heaven, the realm without sorrow",
+        "gloss": "heaven, the realm without sorrow: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahimānaḥ",
-        "gloss": "great ones, mighty in glory",
+        "gloss": "great ones, mighty in glory: with “they”",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sacanta",
-        "gloss": "reached, attained",
+        "gloss": "reached, attained: third plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11450,7 +11450,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūrve",
-        "gloss": "ancient, earlier",
+        "gloss": "ancient, earlier: plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11468,7 +11468,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devāḥ",
-        "gloss": "the gods",
+        "gloss": "the gods: plural",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -11569,7 +11569,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāhine",
-        "gloss": "to the one who conquers",
+        "gloss": "to the one who conquers: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11676,7 +11676,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāmān",
-        "gloss": "desires, things desired",
+        "gloss": "desires, things desired: accusative plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11688,13 +11688,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāmāya",
-        "gloss": "to one who desires",
+        "gloss": "to one who desires: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mahyam",
-        "gloss": "for me, to me",
+        "gloss": "for me, to me: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11718,7 +11718,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dadhātu",
-        "gloss": "may he grant, bestow",
+        "gloss": "may he grant, bestow: imperative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -11813,7 +11813,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rājāya",
-        "gloss": "to the king",
+        "gloss": "to the king: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11944,13 +11944,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "paryāyī",
-        "gloss": "reaching round, encompassing",
+        "gloss": "reaching round, encompassing: with “this one”",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "syāt",
-        "gloss": "may he be",
+        "gloss": "may he be: optative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -12081,19 +12081,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "āntād",
-        "gloss": "up to the end",
+        "gloss": "up to the end; ā + antāt, ablative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āparārdhāt",
-        "gloss": "up to the farthest measure of time",
+        "gloss": "up to the farthest measure of time; ā + parārdhāt, ablative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pṛthivyai",
-        "gloss": "of the earth",
+        "gloss": "of the earth: feminine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12123,7 +12123,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "iti",
-        "gloss": "thus",
+        "gloss": "thus: closes the words of blessing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -12260,13 +12260,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āvasan",
-        "gloss": "dwelt",
+        "gloss": "dwelt: third plural, past",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gṛhe",
-        "gloss": "in the house",
+        "gloss": "in the house: locative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -12361,13 +12361,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "viśve",
-        "gloss": "all",
+        "gloss": "all: plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "devāḥ",
-        "gloss": "the gods",
+        "gloss": "the gods: plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12385,7 +12385,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "iti",
-        "gloss": "thus",
+        "gloss": "thus: closes the verse",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -15643,7 +15643,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svarūpaṃ",
-        "gloss": "whose own nature is",
+        "gloss": "whose own nature is: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15738,7 +15738,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hetum",
-        "gloss": "cause",
+        "gloss": "cause: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -15803,13 +15803,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mānuṣaṃ",
-        "gloss": "human form",
+        "gloss": "human form: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "darśayantaṃ",
-        "gloss": "showing, making visible",
+        "gloss": "showing, making visible: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -15874,7 +15874,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guruṃ",
-        "gloss": "teacher",
+        "gloss": "teacher: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15945,13 +15945,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mārtaṇḍam",
-        "gloss": "the sun",
+        "gloss": "the sun: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "īḍyaṃ",
-        "gloss": "worthy of praise",
+        "gloss": "worthy of praise: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -16010,7 +16010,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "atītaṃ",
-        "gloss": "gone beyond",
+        "gloss": "gone beyond: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16028,7 +16028,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gamyam",
-        "gloss": "to be reached, attainable",
+        "gloss": "to be reached, attainable: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -16087,25 +16087,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "vyāpakaṃ",
-        "gloss": "pervading",
+        "gloss": "pervading: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirmalaṃ",
-        "gloss": "stainless",
+        "gloss": "stainless: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nirguṇaṃ",
-        "gloss": "without the qualities of nature",
+        "gloss": "without the qualities of nature: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tvāṃ",
-        "gloss": "you",
+        "gloss": "you: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -16176,7 +16176,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "janānāṃ",
-        "gloss": "of people",
+        "gloss": "of people: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -16219,7 +16219,7 @@ window.SONG_LINES = {
     "source": "स्वपादाश्रितानां स्वभक्तिप्रियाणाम्",
     "sourceLanguage": "sa",
     "roman": "svapādāśritānāṃ svabhaktipriyāṇām",
-    "english": "{2:who take shelter }{1:at }{0:his own }{1:feet }{5:and love }{3:his }{4:worship,}",
+    "english": "{2:who take shelter }{1:at }{0:his own }{1:feet }{5:and love }{4:devotion }{3:to him,}",
     "words": [
       {
         "roman": "sva",
@@ -16235,13 +16235,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āśritānāṃ",
-        "gloss": "of those who have taken refuge",
+        "gloss": "of those who have taken refuge: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sva",
-        "gloss": "to himself, his own",
+        "gloss": "to himself",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16253,7 +16253,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "priyāṇām",
-        "gloss": "of those to whom it is dear",
+        "gloss": "of those to whom it is dear: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -16318,13 +16318,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kalau",
-        "gloss": "in the Kali age",
+        "gloss": "in the Kali age: locative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sambhavantaṃ",
-        "gloss": "taking birth, appearing",
+        "gloss": "taking birth, appearing: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -16377,7 +16377,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vṛkṣasya",
-        "gloss": "of the tree",
+        "gloss": "of the tree: genitive",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16442,13 +16442,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "srāviṇaṃ",
-        "gloss": "dripping with, flowing with",
+        "gloss": "dripping with, flowing with: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tiktam",
-        "gloss": "bitter",
+        "gloss": "bitter: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16460,13 +16460,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "apriyaṃ",
-        "gloss": "displeasing, disliked",
+        "gloss": "displeasing, disliked: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tam",
-        "gloss": "that, with “tree”",
+        "gloss": "that, with “tree”: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -16519,7 +16519,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "taruṃ",
-        "gloss": "the tree",
+        "gloss": "the tree: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16543,7 +16543,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sādhayantaṃ",
-        "gloss": "making, bringing about",
+        "gloss": "making, bringing about: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -16602,7 +16602,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vṛkṣasya",
-        "gloss": "of the tree",
+        "gloss": "of the tree: genitive",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16673,7 +16673,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "buddhyā",
-        "gloss": "in the awareness that",
+        "gloss": "in the awareness that: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16691,7 +16691,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sevām",
-        "gloss": "service",
+        "gloss": "service: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -16744,13 +16744,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nṛṇāṃ",
-        "gloss": "to people",
+        "gloss": "to people: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kurvatāṃ",
-        "gloss": "performing it",
+        "gloss": "performing it: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16768,13 +16768,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pradaṃ",
-        "gloss": "who grants",
+        "gloss": "who grants: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taṃ",
-        "gloss": "him",
+        "gloss": "him: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -16851,7 +16851,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vilāsaiḥ",
-        "gloss": "by playful displays",
+        "gloss": "by playful displays: instrumental plural",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -16916,7 +16916,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhāvam",
-        "gloss": "majesty, power",
+        "gloss": "majesty, power: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -16969,7 +16969,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hīnaṃ",
-        "gloss": "free of, without",
+        "gloss": "free of, without: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16987,7 +16987,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāvaṃ",
-        "gloss": "whose state is",
+        "gloss": "whose state is: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -17040,7 +17040,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "satāṃ",
-        "gloss": "of the good",
+        "gloss": "of the good: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17052,7 +17052,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ārāmam",
-        "gloss": "garden, place of delight",
+        "gloss": "garden, place of delight: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17123,19 +17123,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "janaiḥ",
-        "gloss": "by people",
+        "gloss": "by people: instrumental plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṃstutaṃ",
-        "gloss": "praised in hymns",
+        "gloss": "praised in hymns: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sannamadbhiḥ",
-        "gloss": "by those bowing low",
+        "gloss": "by those bowing low: instrumental plural",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -17194,7 +17194,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "daṃ",
-        "gloss": "who gives",
+        "gloss": "who gives: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17212,13 +17212,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pradaṃ",
-        "gloss": "who grants",
+        "gloss": "who grants: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taṃ",
-        "gloss": "him",
+        "gloss": "him: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -17283,13 +17283,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādyam",
-        "gloss": "first, primal",
+        "gloss": "first, primal: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ekaṃ",
-        "gloss": "one",
+        "gloss": "one: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17366,7 +17366,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sambhavaṃ",
-        "gloss": "born, come into being",
+        "gloss": "born, come into being: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17437,7 +17437,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "darśanāt",
-        "gloss": "by the sight, by beholding",
+        "gloss": "by the sight, by beholding: ablative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17449,7 +17449,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabho",
-        "gloss": "O Lord",
+        "gloss": "O Lord: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17526,7 +17526,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nidhe",
-        "gloss": "O treasure, treasure-store",
+        "gloss": "O treasure, treasure-store: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17538,7 +17538,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nṛṇāṃ",
-        "gloss": "to people",
+        "gloss": "to people: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17562,7 +17562,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prada",
-        "gloss": "O giver",
+        "gloss": "O giver: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -17663,13 +17663,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhāvam",
-        "gloss": "greatness, power",
+        "gloss": "greatness, power: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "atulaṃ",
-        "gloss": "matchless",
+        "gloss": "matchless: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17770,13 +17770,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaktyā",
-        "gloss": "with devotion",
+        "gloss": "with devotion: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śaraṇaṃ",
-        "gloss": "for refuge",
+        "gloss": "for refuge: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17812,7 +17812,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabho",
-        "gloss": "O Lord",
+        "gloss": "O Lord: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -18097,7 +18097,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhum",
-        "gloss": "the Lord",
+        "gloss": "the Lord: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -18162,7 +18162,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śuddhaye",
-        "gloss": "for the purifying",
+        "gloss": "for the purifying: dative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -18227,7 +18227,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mudā",
-        "gloss": "with joy",
+        "gloss": "with joy: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -18410,7 +18410,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "samāśritānāṃ",
-        "gloss": "of those who have taken refuge",
+        "gloss": "of those who have taken refuge: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -18463,13 +18463,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tāpam",
-        "gloss": "burning heat, affliction",
+        "gloss": "burning heat, affliction: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "apākarotu",
-        "gloss": "may it take away",
+        "gloss": "may it take away: imperative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -18516,7 +18516,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "daivata",
-        "gloss": "deity",
+        "gloss": "deity: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18658,7 +18658,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yugme",
-        "gloss": "in the pair",
+        "gloss": "in the pair: locative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -18924,13 +18924,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kṣamasva",
-        "gloss": "forgive",
+        "gloss": "forgive: imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarvān",
-        "gloss": "all",
+        "gloss": "all: accusative plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18942,7 +18942,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "puñjakān",
-        "gloss": "heaps",
+        "gloss": "heaps: accusative plural",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -18983,7 +18983,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "prasīda",
-        "gloss": "be gracious",
+        "gloss": "be gracious: imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19001,7 +19001,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guro",
-        "gloss": "O teacher",
+        "gloss": "O teacher: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19013,7 +19013,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nidhe",
-        "gloss": "O treasure, treasure-store",
+        "gloss": "O treasure, treasure-store: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -19167,7 +19167,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ratāḥ",
-        "gloss": "delighting in, given over to",
+        "gloss": "delighting in, given over to: plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19185,7 +19185,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaktyā",
-        "gloss": "with devotion",
+        "gloss": "with devotion: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -19323,23 +19323,23 @@ window.SONG_LINES = {
     "source": "कैवल्यधाम परमं समवाप्नुवन्ति",
     "sourceLanguage": "sa",
     "roman": "kaivalyadhāma paramaṃ samavāpnuvanti",
-    "english": "{3:reach in full }{2:the highest }{1:home }{0:of final freedom.}",
+    "english": "{3:reach in full }{2:the highest }{1:home }{0:of absolute freedom.}",
     "words": [
       {
         "roman": "kaivalya",
-        "gloss": "final freedom",
+        "gloss": "absolute freedom, final liberation",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhāma",
-        "gloss": "abode",
+        "gloss": "abode: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paramaṃ",
-        "gloss": "supreme",
+        "gloss": "supreme: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19386,7 +19386,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "stotram",
-        "gloss": "hymn of praise",
+        "gloss": "hymn of praise: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19404,7 +19404,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaktyā",
-        "gloss": "with devotion",
+        "gloss": "with devotion: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -19522,7 +19522,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guroḥ",
-        "gloss": "of the teacher",
+        "gloss": "of the teacher: genitive, with “grace”",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19634,7 +19634,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛtaṃ",
-        "gloss": "done with",
+        "gloss": "done with: with “offence”",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19854,7 +19854,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarvam",
-        "gloss": "all",
+        "gloss": "all: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19866,7 +19866,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṣamasva",
-        "gloss": "forgive",
+        "gloss": "forgive: imperative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -19949,7 +19949,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabho",
-        "gloss": "O Lord",
+        "gloss": "O Lord: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },

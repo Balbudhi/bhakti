@@ -1916,7 +1916,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "anantā",
-        "gloss": "the infinite one; poet’s signature; Anant Thorat",
+        "gloss": "O Infinite One; also the poet’s own name, Anant",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -57,11 +57,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "vīṇām",
-        "gloss": "the vīṇā"
+        "gloss": "the vīṇā: accusative"
       },
       {
         "roman": "upalālayantīṃ",
-        "gloss": "caressing, playing gently"
+        "gloss": "caressing, playing gently: accusative"
       }
     ],
     "sourceWords": [
@@ -104,7 +104,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ālasāṃ",
-        "gloss": "languid (alasā)"
+        "gloss": "languid; alasā, accusative"
       },
       {
         "roman": "mañjula",
@@ -116,7 +116,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vilāsām",
-        "gloss": "whose play is"
+        "gloss": "whose play is: accusative"
       }
     ],
     "sourceWords": [
@@ -186,7 +186,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āṅgīṃ",
-        "gloss": "whose limbs are (aṅgī)"
+        "gloss": "whose limbs are; aṅgī, accusative"
       }
     ],
     "sourceWords": [
@@ -279,7 +279,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āvataṃse",
-        "gloss": "you who wear it on your crest (avataṃsa)"
+        "gloss": "you who wear it on your crest; avataṃsa, vocative"
       }
     ],
     "sourceWords": [
@@ -322,7 +322,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "onnate",
-        "gloss": "high (unnata)"
+        "gloss": "high (unnata): unnatā, vocative; kuca + unnate"
       },
       {
         "roman": "kuṅkuma",
@@ -334,7 +334,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śoṇe",
-        "gloss": "you who are red"
+        "gloss": "you who are red: vocative"
       }
     ],
     "sourceWords": [
@@ -405,7 +405,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "haste",
-        "gloss": "you whose hands hold"
+        "gloss": "you whose hands hold: vocative"
       }
     ],
     "sourceWords": [
@@ -660,11 +660,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "otpala",
-        "gloss": "water-lily (utpala)"
+        "gloss": "water-lily; utpala; nīla + utpala"
       },
       {
         "roman": "dyute",
-        "gloss": "you whose lustre is"
+        "gloss": "you whose lustre is: vocative"
       }
     ],
     "sourceWords": [
@@ -837,7 +837,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "priye",
-        "gloss": "O you who love"
+        "gloss": "O you who love: vocative"
       },
       {
         "roman": "kṛttivāsaḥ",
@@ -845,7 +845,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "priye",
-        "gloss": "you who are beloved"
+        "gloss": "you who are beloved: vocative"
       },
       {
         "roman": "sarva",
@@ -857,7 +857,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "priye",
-        "gloss": "you who are beloved"
+        "gloss": "you who are beloved: vocative"
       }
     ],
     "sourceWords": [
@@ -1088,7 +1088,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "trike",
-        "gloss": "you whose back is"
+        "gloss": "you whose back is: vocative"
       },
       {
         "roman": "sānumat",
@@ -1096,7 +1096,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "putrike",
-        "gloss": "O daughter"
+        "gloss": "O daughter: vocative"
       }
     ],
     "sourceWords": [
@@ -1266,7 +1266,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śṛṅgārite",
-        "gloss": "you who are adorned"
+        "gloss": "you who are adorned: vocative"
       }
     ],
     "sourceWords": [
@@ -1370,7 +1370,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sambhāvite",
-        "gloss": "you who are honoured"
+        "gloss": "you who are honoured: vocative"
       }
     ],
     "sourceWords": [
@@ -1436,7 +1436,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "locane",
-        "gloss": "you whose eyes are"
+        "gloss": "you whose eyes are: vocative"
       }
     ],
     "sourceWords": [
@@ -1531,7 +1531,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "secane",
-        "gloss": "you who shower"
+        "gloss": "you who shower: vocative"
       }
     ],
     "sourceWords": [
@@ -1590,7 +1590,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ābhirāme",
-        "gloss": "you who are lovely (abhirāma)"
+        "gloss": "you who are lovely (abhirāma): abhirāmā, vocative"
       }
     ],
     "sourceWords": [
@@ -1765,7 +1765,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svare",
-        "gloss": "you whose note is"
+        "gloss": "you whose note is: vocative"
       }
     ],
     "sourceWords": [
@@ -2015,7 +2015,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānvite",
-        "gloss": "you who have (anvitā)"
+        "gloss": "you who have; anvitā, vocative"
       }
     ],
     "sourceWords": [
@@ -2113,7 +2113,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sammānite",
-        "gloss": "you who are honoured"
+        "gloss": "you who are honoured: vocative"
       }
     ],
     "sourceWords": [
@@ -2205,7 +2205,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aika",
-        "gloss": "one (eka)",
+        "gloss": "one; eka; karṇa + eka",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2217,7 +2217,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "otpale",
-        "gloss": "you whose water-lily is (utpala)",
+        "gloss": "you whose water-lily is; utpala, vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2345,7 +2345,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "phale",
-        "gloss": "you who fulfil it, the fruit"
+        "gloss": "you who fulfil it, the fruit; the whole compound is a vocative describing her"
       },
       {
         "roman": "śrī",
@@ -2353,7 +2353,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "phale",
-        "gloss": "you whose fruit is"
+        "gloss": "you whose fruit is: vocative"
       }
     ],
     "sourceWords": [
@@ -2431,7 +2431,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ūllasat",
-        "gloss": "shining (ullasat)"
+        "gloss": "shining; ullasat; bindu + ullasat"
       },
       {
         "roman": "phāla",
@@ -2463,7 +2463,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mauktike",
-        "gloss": "you whose pearl is"
+        "gloss": "you whose pearl is: vocative"
       }
     ],
     "sourceWords": [
@@ -2572,7 +2572,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmike",
-        "gloss": "O you whose very self is"
+        "gloss": "O you whose very self is: vocative"
       },
       {
         "roman": "kālike",
@@ -2661,7 +2661,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "otkare",
-        "gloss": "you in whom there is a mass (utkara)"
+        "gloss": "you in whom there is a mass; utkara, vocative"
       }
     ],
     "sourceWords": [
@@ -2770,7 +2770,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "you whose hand makes"
+        "gloss": "you whose hand makes: vocative"
       },
       {
         "roman": "sarva",
@@ -2782,7 +2782,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "you who make, give"
+        "gloss": "you who make, give: vocative"
       }
     ],
     "sourceWords": [
@@ -2847,7 +2847,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "O you whose hands"
+        "gloss": "O you whose hands: vocative"
       },
       {
         "roman": "śrī",
@@ -2855,7 +2855,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "you who make, give"
+        "gloss": "you who make, give: vocative"
       }
     ],
     "sourceWords": [
@@ -2954,7 +2954,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādhare",
-        "gloss": "you whose lower lip is (adhara)"
+        "gloss": "you whose lower lip is; adhara, vocative"
       }
     ],
     "sourceWords": [
@@ -3095,7 +3095,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādhare",
-        "gloss": "you whose lower lip is (adhara)"
+        "gloss": "you whose lower lip is; adhara, vocative"
       }
     ],
     "sourceWords": [
@@ -3190,7 +3190,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kandhare",
-        "gloss": "you whose neck is"
+        "gloss": "you whose neck is: vocative"
       },
       {
         "roman": "sat",
@@ -3202,7 +3202,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mandire",
-        "gloss": "you who are the home"
+        "gloss": "you who are the home: vocative"
       },
       {
         "roman": "manthare",
@@ -3434,7 +3434,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śobhe",
-        "gloss": "you whose beauty is"
+        "gloss": "you whose beauty is: vocative"
       },
       {
         "roman": "śubhe",
@@ -3583,7 +3583,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rājite",
-        "gloss": "you who are radiant"
+        "gloss": "you who are radiant: vocative"
       }
     ],
     "sourceWords": [
@@ -3659,7 +3659,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "yogibhiḥ",
-        "gloss": "by yogis"
+        "gloss": "by yogis: instrumental plural"
       },
       {
         "roman": "pūjite",
@@ -3721,7 +3721,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ālaṅkṛte",
-        "gloss": "you who are adorned"
+        "gloss": "you who are adorned: alaṅkṛtā, vocative"
       },
       {
         "roman": "vibhram",
@@ -3729,7 +3729,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ālaṅkṛte",
-        "gloss": "you who are adorned"
+        "gloss": "you who are adorned: alaṅkṛtā, vocative"
       },
       {
         "roman": "sādhubhiḥ",
@@ -3885,7 +3885,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dvaye",
-        "gloss": "you whose pair is"
+        "gloss": "you whose pair is: dvaya, vocative"
       }
     ],
     "sourceWords": [
@@ -3969,7 +3969,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "daye",
-        "gloss": "you whose compassion is (dayā)"
+        "gloss": "you whose compassion is; dayā, vocative"
       },
       {
         "roman": "advaye",
@@ -4033,7 +4033,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ormikā",
-        "gloss": "rings (ūrmikā)"
+        "gloss": "rings; ūrmikā; ratna + ūrmikā"
       },
       {
         "roman": "dīdhiti",
@@ -4065,7 +4065,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "endu",
-        "gloss": "moon (indu)"
+        "gloss": "moon; indu; nakha + indu"
       },
       {
         "roman": "prabhā",
@@ -4073,7 +4073,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maṇḍale",
-        "gloss": "you who have a circle"
+        "gloss": "you who have a circle: vocative"
       }
     ],
     "sourceWords": [
@@ -4239,7 +4239,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maṇḍale",
-        "gloss": "you who are the circle"
+        "gloss": "you who are the circle: vocative"
       }
     ],
     "sourceWords": [
@@ -4282,7 +4282,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuṇḍale",
-        "gloss": "you whose earrings are"
+        "gloss": "you whose earrings are: vocative"
       }
     ],
     "sourceWords": [
@@ -4399,7 +4399,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ratnākare",
-        "gloss": "you who are a mine of jewels, an ocean"
+        "gloss": "you who are a mine of jewels, an ocean: vocative"
       }
     ],
     "sourceWords": [
@@ -4595,7 +4595,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "you whose hand is"
+        "gloss": "you whose hand is: vocative"
       }
     ],
     "sourceWords": [
@@ -4642,7 +4642,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "you who make, bring"
+        "gloss": "you who make, bring: vocative"
       }
     ],
     "sourceWords": [
@@ -4682,7 +4682,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "opam",
-        "gloss": "like (upama)"
+        "gloss": "like; upama; kumbha + upama"
       },
       {
         "roman": "ottuṅga",
@@ -4698,7 +4698,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āvanamre",
-        "gloss": "you who are bent (avanamra)"
+        "gloss": "you who are bent (avanamra): avanamrā, vocative"
       },
       {
         "roman": "tri",
@@ -4710,7 +4710,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āvanamre",
-        "gloss": "you to whom they bow (avanamra)"
+        "gloss": "you to whom they bow; avanamra, vocative"
       }
     ],
     "sourceWords": [
@@ -4860,7 +4860,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhūṣaṇe",
-        "gloss": "you whose ornament is"
+        "gloss": "you whose ornament is: vocative"
       }
     ],
     "sourceWords": [
@@ -4977,7 +4977,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sambhāṣaṇe",
-        "gloss": "you whose speech is"
+        "gloss": "you whose speech is: vocative"
       }
     ],
     "sourceWords": [
@@ -5039,7 +5039,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍambare",
-        "gloss": "loud sound"
+        "gloss": "loud sound: ḍambara, vocative compound"
       }
     ],
     "sourceWords": [
@@ -5135,7 +5135,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āmbare",
-        "gloss": "you whose clothing is (ambara)"
+        "gloss": "you whose clothing is; ambara, vocative"
       }
     ],
     "sourceWords": [
@@ -5210,7 +5210,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tale",
-        "gloss": "slope"
+        "gloss": "slope: tala, vocative compound"
       }
     ],
     "sourceWords": [
@@ -5309,7 +5309,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śītale",
-        "gloss": "you who are cool"
+        "gloss": "you who are cool: vocative"
       }
     ],
     "sourceWords": [
@@ -5399,7 +5399,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ārgale",
-        "gloss": "a bolt, a bar (argala)"
+        "gloss": "a bolt, a bar; argala, vocative compound"
       }
     ],
     "sourceWords": [
@@ -5554,7 +5554,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānargale",
-        "gloss": "you who are without a bar (anargala)"
+        "gloss": "you who are without a bar (anargala): anargalā, vocative"
       }
     ],
     "sourceWords": [
@@ -5661,7 +5661,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "late",
-        "gloss": "you whose vines are (latā)"
+        "gloss": "you whose vines are; latā, vocative"
       }
     ],
     "sourceWords": [
@@ -5859,11 +5859,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "end",
-        "gloss": "moon (indu)"
+        "gloss": "moon; indu; nakha + indu"
       },
       {
         "roman": "ūjjvale",
-        "gloss": "you who are bright with them (ujjvala)"
+        "gloss": "you who are bright with them (ujjvala): ujjvalā, vocative; indu + ujjvale"
       }
     ],
     "sourceWords": [
@@ -6134,7 +6134,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "padme",
-        "gloss": "you whose lotus is"
+        "gloss": "you whose lotus is: vocative"
       }
     ],
     "sourceWords": [
@@ -6379,7 +6379,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sthite",
-        "gloss": "you who are seated"
+        "gloss": "you who are seated: vocative"
       },
       {
         "roman": "susthite",
@@ -6441,7 +6441,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āsane",
-        "gloss": "you whose seat is"
+        "gloss": "you whose seat is: vocative"
       },
       {
         "roman": "ratna",
@@ -6449,7 +6449,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siṃhāsane",
-        "gloss": "you on a lion-throne"
+        "gloss": "you on a lion-throne: vocative"
       }
     ],
     "sourceWords": [
@@ -6512,7 +6512,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "opāśrite",
-        "gloss": "you who are attended by (upāśrita)"
+        "gloss": "you who are attended by (upāśrita): upāśritā, vocative"
       },
       {
         "roman": "viśrute",
@@ -6660,7 +6660,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānvite",
-        "gloss": "you who are accompanied (anvita)"
+        "gloss": "you who are accompanied (anvita): anvitā, vocative"
       }
     ],
     "sourceWords": [
@@ -6727,7 +6727,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mānite",
-        "gloss": "you who are honoured"
+        "gloss": "you who are honoured: vocative"
       }
     ],
     "sourceWords": [
@@ -6859,7 +6859,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "dhātri",
-        "gloss": "O mother",
+        "gloss": "O mother; vocative",
         "preserve_in_english": false
       },
       {
@@ -6876,7 +6876,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aṣṭakaiḥ",
-        "gloss": "with groups of eight"
+        "gloss": "with groups of eight: instrumental"
       },
       {
         "roman": "saṃyute",
@@ -6948,7 +6948,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maṇḍalaiḥ",
-        "gloss": "by circles"
+        "gloss": "by circles: instrumental"
       },
       {
         "roman": "maṇḍite",
@@ -7007,7 +7007,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maṇḍalībhiḥ",
-        "gloss": "by circles"
+        "gloss": "by circles: instrumental"
       },
       {
         "roman": "arcite",
@@ -7083,7 +7083,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmike",
-        "gloss": "O you whose very self is"
+        "gloss": "O you whose very self is: vocative"
       }
     ],
     "sourceWords": [
@@ -7267,7 +7267,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "yogināṃ",
-        "gloss": "of yogis"
+        "gloss": "of yogis: genitive plural"
       },
       {
         "roman": "mānase",
@@ -7307,11 +7307,11 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "chandasām",
-        "gloss": "of the Vedic hymns"
+        "gloss": "of the Vedic hymns: genitive plural"
       },
       {
         "roman": "ojasā",
-        "gloss": "with the power"
+        "gloss": "with the power: instrumental"
       },
       {
         "roman": "bhrājase",
@@ -7370,7 +7370,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tṛṣṇena",
-        "gloss": "by one who thirsts"
+        "gloss": "by one who thirsts: instrumental"
       },
       {
         "roman": "kṛṣṇena",
@@ -7445,7 +7445,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cetasā",
-        "gloss": "with a heart"
+        "gloss": "with a heart: instrumental"
       },
       {
         "roman": "vedhasā",
@@ -7502,7 +7502,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vādyena",
-        "gloss": "with instruments"
+        "gloss": "with instruments; vādyena, instrumental"
       },
       {
         "roman": "vidyādharaiḥ",
@@ -7555,7 +7555,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kvāṇayā",
-        "gloss": "whose sound is"
+        "gloss": "whose sound is: instrumental"
       },
       {
         "roman": "vīṇayā",
@@ -7646,7 +7646,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maṇḍalaiḥ",
-        "gloss": "by circles"
+        "gloss": "by circles: instrumental"
       },
       {
         "roman": "arcyase",
@@ -7722,7 +7722,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāñchāvatībhiḥ",
-        "gloss": "by those wishing for"
+        "gloss": "by those wishing for: instrumental plural"
       },
       {
         "roman": "vadhūbhiḥ",
@@ -8178,7 +8178,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dvayena",
-        "gloss": "with a pair"
+        "gloss": "with a pair: instrumental"
       },
       {
         "roman": "akṣamālām",
@@ -8226,7 +8226,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ābibhratī",
-        "gloss": "bearing"
+        "gloss": "bearing: nominative feminine, describes you, the goddess"
       },
       {
         "roman": "yena",
@@ -8771,7 +8771,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sahasraiḥ",
-        "gloss": "with thousands"
+        "gloss": "with thousands: instrumental"
       },
       {
         "roman": "parikrīḍate",
@@ -8827,7 +8827,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siddhyed",
-        "gloss": "would be won"
+        "gloss": "would be won: siddhyet, optative"
       },
       {
         "roman": "vapuḥ",
@@ -9171,7 +9171,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmike",
-        "gloss": "you whose very self is"
+        "gloss": "you whose very self is: vocative"
       },
       {
         "roman": "sarva",
@@ -9183,7 +9183,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmike",
-        "gloss": "you whose very self is"
+        "gloss": "you whose very self is: vocative"
       }
     ],
     "sourceWords": [
@@ -9255,7 +9255,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmike",
-        "gloss": "you whose very self is"
+        "gloss": "you whose very self is: vocative"
       },
       {
         "roman": "sarva",
@@ -9267,7 +9267,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmike",
-        "gloss": "you whose very self is"
+        "gloss": "you whose very self is: vocative"
       }
     ],
     "sourceWords": [
@@ -9339,7 +9339,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmike",
-        "gloss": "you whose very self is"
+        "gloss": "you whose very self is: vocative"
       },
       {
         "roman": "sarva",
@@ -9351,7 +9351,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmike",
-        "gloss": "you whose very self is"
+        "gloss": "you whose very self is: vocative"
       }
     ],
     "sourceWords": [
@@ -9423,7 +9423,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmike",
-        "gloss": "you whose very self is"
+        "gloss": "you whose very self is: vocative"
       },
       {
         "roman": "sarva",
@@ -9435,7 +9435,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmike",
-        "gloss": "you whose very self is"
+        "gloss": "you whose very self is: vocative"
       }
     ],
     "sourceWords": [
@@ -9507,7 +9507,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmike",
-        "gloss": "you whose very self is"
+        "gloss": "you whose very self is: vocative"
       },
       {
         "roman": "sarva",
@@ -9519,7 +9519,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmike",
-        "gloss": "you whose very self is"
+        "gloss": "you whose very self is: vocative"
       }
     ],
     "sourceWords": [
@@ -9591,7 +9591,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmike",
-        "gloss": "you whose very self is"
+        "gloss": "you whose very self is: vocative"
       },
       {
         "roman": "sarva",
@@ -9603,7 +9603,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmike",
-        "gloss": "you whose very self is"
+        "gloss": "you whose very self is: vocative"
       }
     ],
     "sourceWords": [
@@ -9675,7 +9675,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmike",
-        "gloss": "you whose very self is"
+        "gloss": "you whose very self is: vocative"
       },
       {
         "roman": "sarvage",

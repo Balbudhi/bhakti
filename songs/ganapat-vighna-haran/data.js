@@ -106,19 +106,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śukl",
-        "gloss": "white",
+        "gloss": "white; śukla, joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āmbara",
-        "gloss": "garment",
+        "gloss": "garment; ambara",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharaṁ",
-        "gloss": "wearing",
+        "gloss": "wearing: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -136,7 +136,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "varṇaṁ",
-        "gloss": "having the colour",
+        "gloss": "having the colour: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -148,7 +148,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhujam",
-        "gloss": "having arms",
+        "gloss": "having arms: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -207,7 +207,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vadanaṁ",
-        "gloss": "having a face",
+        "gloss": "having a face: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -225,13 +225,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vighn",
-        "gloss": "obstacles",
+        "gloss": "obstacles; vighna, joined a + u",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "opaśāntaye",
-        "gloss": "for the stilling",
+        "gloss": "for the stilling; upaśāntaye, dative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -296,19 +296,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "abhīpsit",
-        "gloss": "longed-for",
+        "gloss": "longed-for; abhīpsita, joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ārtha",
-        "gloss": "aims",
+        "gloss": "aims; artha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siddhy",
-        "gloss": "attainment",
+        "gloss": "attainment; siddhi, i changed to y before a vowel",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -332,13 +332,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sur",
-        "gloss": "gods",
+        "gloss": "gods; sura, joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āsuraiḥ",
-        "gloss": "by demons",
+        "gloss": "by demons; asuraiḥ, instrumental plural",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -409,25 +409,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "haras",
-        "gloss": "he who takes away",
+        "gloss": "he who takes away; haraḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tasmai",
-        "gloss": "to him",
+        "gloss": "to him: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gaṇ",
-        "gloss": "gaṇas, Śiva’s troop of attendants",
+        "gloss": "gaṇas, Śiva’s troop of attendants; gaṇa, joined a + a",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādhipataye",
-        "gloss": "to the lord",
+        "gloss": "to the lord; adhipataye, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -705,7 +705,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aṣṭa siddha nava vidhā mūṣaka vāhana",
-    "english": "{0:Eight }{1:powers, }{2:nine }{3:ways of knowing, }{4:the mouse }{5:for your mount,}",
+    "english": "{0:Eight }{1:powers, }{2:nine }{3:riches, }{4:the mouse }{5:for your mount,}",
     "words": [
       {
         "roman": "aṣṭa",
@@ -727,7 +727,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vidhā",
-        "gloss": "kinds, branches of knowledge",
+        "gloss": "riches, treasures",
         "concept_key": "",
         "preserve_in_english": false
       },

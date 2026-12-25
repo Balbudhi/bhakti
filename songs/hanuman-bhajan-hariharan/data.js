@@ -9185,19 +9185,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṭakāī",
-        "gloss": "army / host",
+        "gloss": "army",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "badana",
-        "gloss": "mouths / tongues",
+        "gloss": "mouths",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "koṭi",
-        "gloss": "crore (ten million)",
+        "gloss": "ten million",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9221,19 +9221,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāī",
-        "gloss": "is possible / can be done",
+        "gloss": "can be done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nānā",
-        "gloss": "various / manifold",
+        "gloss": "of every kind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "barana",
-        "gloss": "colors / hues",
+        "gloss": "colours",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9257,19 +9257,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bikaṭānana",
-        "gloss": "fierce-faced / grim-jawed",
+        "gloss": "fierce-faced",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bisāla",
-        "gloss": "gigantic / colossal",
+        "gloss": "huge",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhayakārī",
-        "gloss": "terrifying / dreadful",
+        "gloss": "terrifying",
         "concept_key": "",
         "preserve_in_english": false
       }

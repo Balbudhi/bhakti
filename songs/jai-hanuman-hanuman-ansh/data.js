@@ -1381,7 +1381,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vajra",
-        "gloss": "thunderbolt; here an epithet of adamantine strength"
+        "gloss": "thunderbolt; hard as adamant"
       },
       {
         "roman": "Hanumān",

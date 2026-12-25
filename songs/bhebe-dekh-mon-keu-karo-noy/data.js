@@ -217,7 +217,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dakṣiṇā",
-        "gloss": "the gracious one; an epithet of Kālī",
+        "gloss": "the Gracious One; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       },

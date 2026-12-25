@@ -19065,7 +19065,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāvahi tuhno pauṇu pāṇī baisantaru gāvai rājā dharamu duāre",
-    "english": "{2:Wind, }{3:water, }{4:and fire }{0:sing }{1:unto You. }{6:King }{7:Dharma }{5:sings }{8:at the door.}",
+    "english": "{2:Wind, }{3:water, }{4:and fire }{0:sing }{1:to You. }{6:King }{7:Dharma }{5:sings }{8:at the door.}",
     "words": [
       {
         "roman": "gāvahi",
@@ -31061,10 +31061,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 1006.38,
-    "end": 1012.0
+    "end": 1012
   },
   {
-    "start": 1012.0,
+    "start": 1012,
     "end": 1017.82
   },
   {
@@ -31141,10 +31141,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 1146.26,
-    "end": 1156.0
+    "end": 1156
   },
   {
-    "start": 1156.0,
+    "start": 1156,
     "end": 1164.28
   },
   {
@@ -31273,10 +31273,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 1350.02,
-    "end": 1358.0
+    "end": 1358
   },
   {
-    "start": 1358.0,
+    "start": 1358,
     "end": 1363.52
   },
   {
@@ -31373,10 +31373,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 1495.66,
-    "end": 1501.0
+    "end": 1501
   },
   {
-    "start": 1501.0,
+    "start": 1501,
     "end": 1505.44
   },
   {
@@ -31569,10 +31569,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 1923.12,
-    "end": 1934.0
+    "end": 1934
   },
   {
-    "start": 1934.0,
+    "start": 1934,
     "end": 1939.6
   },
   {
@@ -31661,10 +31661,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 2066.62,
-    "end": 2072.0
+    "end": 2072
   },
   {
-    "start": 2072.0,
+    "start": 2072,
     "end": 2078.58
   },
   {
@@ -31765,10 +31765,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 2246.4,
-    "end": 2251.0
+    "end": 2251
   },
   {
-    "start": 2251.0,
+    "start": 2251,
     "end": 2257.3
   },
   {

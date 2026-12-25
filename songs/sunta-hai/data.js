@@ -255,7 +255,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahī",
-        "gloss": "continuing [aspectual auxiliary]",
+        "gloss": "is; goes on",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1428,7 +1428,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahī",
-        "gloss": "continuing [aspectual auxiliary]",
+        "gloss": "is; goes on",
         "concept_key": "",
         "preserve_in_english": false
       },

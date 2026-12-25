@@ -534,7 +534,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarojaṃ",
-        "gloss": "lotus"
+        "gloss": "lotus; saroja: whose feet are lotuses, accusative"
       },
       {
         "roman": "sāndra",
@@ -546,11 +546,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "āmbud",
-        "gloss": "raincloud, “water-giver”"
+        "gloss": "raincloud, “water-giver”; ambuda"
       },
       {
         "roman": "ābhaṃ",
-        "gloss": "resembling"
+        "gloss": "resembling; ābha, having the look of, accusative"
       },
       {
         "roman": "jaghana",
@@ -562,7 +562,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāṇiṃ",
-        "gloss": "hands"
+        "gloss": "hands; pāṇi: whose hands, accusative"
       }
     ],
     "nameTable": false,
@@ -646,7 +646,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kandharaṃ",
-        "gloss": "neck"
+        "gloss": "neck: accusative"
       },
       {
         "roman": "kañja",
@@ -654,7 +654,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "netraṃ",
-        "gloss": "eyes"
+        "gloss": "eyes; netra: whose eyes, accusative"
       }
     ],
     "nameTable": false,
@@ -708,7 +708,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāsaṃ",
-        "gloss": "smile"
+        "gloss": "smile: accusative"
       },
       {
         "roman": "viṭṭhalaṃ",
@@ -856,7 +856,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jananīṃ",
-        "gloss": "mother, she who gives birth"
+        "gloss": "mother, she who gives birth: accusative"
       },
       {
         "roman": "staumi",
@@ -1032,7 +1032,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavet",
-        "gloss": "may arise"
+        "gloss": "may arise; optative of bhū"
       }
     ],
     "nameTable": false,
@@ -1070,11 +1070,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "smaraṇād",
-        "gloss": "from remembering"
+        "gloss": "from remembering; smaraṇāt, ablative"
       },
       {
         "roman": "bhavet",
-        "gloss": "may arise"
+        "gloss": "may arise; optative of bhū"
       }
     ],
     "nameTable": false,
@@ -1198,7 +1198,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "akhaṇḍitaiḥ",
-        "gloss": "unrefuted"
+        "gloss": "unrefuted; instrumental with proofs"
       },
       {
         "roman": "guru",
@@ -1206,7 +1206,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāvaṃ",
-        "gloss": "intention or meaning"
+        "gloss": "intention or meaning; accusative"
       },
       {
         "roman": "vyañjayantī",
@@ -1226,7 +1226,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāk",
-        "gloss": "speech"
+        "gloss": "speech; nominative"
       }
     ],
     "nameTable": false,
@@ -1360,7 +1360,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "caraṇaṃ",
-        "gloss": "feet"
+        "gloss": "feet; accusative, object of meditating"
       },
       {
         "roman": "śrīpādarājaṃ",
@@ -1524,7 +1524,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kesarī",
-        "gloss": "lion"
+        "gloss": "lion; nominative"
       },
       {
         "roman": "vyāsatīrtha",
@@ -1552,7 +1552,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siddhaye",
-        "gloss": "for the accomplishment"
+        "gloss": "for the accomplishment; dative"
       }
     ],
     "nameTable": false,
@@ -1688,7 +1688,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gurūn",
-        "gloss": "teacher"
+        "gloss": "teacher; accusative, honorific plural"
       },
       {
         "roman": "vande",
@@ -1704,7 +1704,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āśrayān",
-        "gloss": "abodes"
+        "gloss": "abodes; accusative, honorific plural"
       }
     ],
     "nameTable": false,
@@ -1746,7 +1746,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āśrayān",
-        "gloss": "abodes"
+        "gloss": "abodes; accusative, honorific plural referring to the teacher"
       }
     ],
     "nameTable": false,
@@ -1838,7 +1838,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāmadhenuṃ",
-        "gloss": "the wish-fulfilling cow"
+        "gloss": "the wish-fulfilling cow; accusative"
       },
       {
         "roman": "ca",
@@ -1874,7 +1874,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cintāmaṇim",
-        "gloss": "the wish-fulfilling gem"
+        "gloss": "the wish-fulfilling gem; accusative"
       },
       {
         "roman": "upāsmahe",
@@ -1970,7 +1970,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ratāya",
-        "gloss": "to one devoted"
+        "gloss": "to one devoted; dative"
       },
       {
         "roman": "ca",
@@ -2124,7 +2124,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhānuḥ",
-        "gloss": "sun"
+        "gloss": "sun; nominative"
       }
     ],
     "nameTable": false,
@@ -2202,23 +2202,23 @@ window.SONG_LINES = {
       },
       {
         "roman": "pradahe",
-        "gloss": "in burning away"
+        "gloss": "in burning away; locative"
       },
       {
         "roman": "kṛśānuḥ",
-        "gloss": "fire"
+        "gloss": "fire; nominative"
       },
       {
         "roman": "deyān",
-        "gloss": "may he give"
+        "gloss": "may he give; deyāt"
       },
       {
         "roman": "mam",
-        "gloss": "my"
+        "gloss": "my; mama, joined a + i"
       },
       {
         "roman": "eṣṭaṃ",
-        "gloss": "desired"
+        "gloss": "desired; iṣṭam"
       },
       {
         "roman": "gururāja",
@@ -2226,7 +2226,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sūnuḥ",
-        "gloss": "son"
+        "gloss": "son; nominative"
       }
     ],
     "nameTable": false,
@@ -2386,7 +2386,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "daṃ",
-        "gloss": "granter"
+        "gloss": "granter; accusative"
       },
       {
         "roman": "sarv",
@@ -2402,7 +2402,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pradam",
-        "gloss": "giver"
+        "gloss": "giver; accusative"
       },
       {
         "roman": "purandara",
@@ -2410,7 +2410,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guruṃ",
-        "gloss": "teacher"
+        "gloss": "teacher; accusative"
       },
       {
         "roman": "vande",
@@ -2422,7 +2422,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śreṣṭhaṃ",
-        "gloss": "foremost"
+        "gloss": "foremost; accusative"
       },
       {
         "roman": "dayā",
@@ -2430,7 +2430,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nidhim",
-        "gloss": "treasure-house"
+        "gloss": "treasure-house; accusative"
       }
     ],
     "nameTable": false,
@@ -2544,7 +2544,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pradāyakam",
-        "gloss": "giver"
+        "gloss": "giver; accusative"
       },
       {
         "roman": "vijñāna",
@@ -2552,7 +2552,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vimalaṃ",
-        "gloss": "pure"
+        "gloss": "pure; accusative"
       },
       {
         "roman": "śāntaṃ",
@@ -2568,7 +2568,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guruṃ",
-        "gloss": "teacher"
+        "gloss": "teacher; accusative"
       },
       {
         "roman": "bhaje",
@@ -2620,7 +2620,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guruṃ",
-        "gloss": "teacher"
+        "gloss": "teacher; accusative"
       },
       {
         "roman": "bhaje",
@@ -2732,11 +2732,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṅkāśaṃ",
-        "gloss": "resembling"
+        "gloss": "resembling; accusative"
       },
       {
         "roman": "gopāl",
-        "gloss": "protector of cows; Kṛṣṇa"
+        "gloss": "protector of cows; Kṛṣṇa; gopāla joined a + a"
       },
       {
         "roman": "ārcana",
@@ -2744,7 +2744,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tatparam",
-        "gloss": "wholly devoted"
+        "gloss": "wholly devoted; accusative"
       },
       {
         "roman": "godeva",
@@ -2772,7 +2772,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guruṃ",
-        "gloss": "teacher"
+        "gloss": "teacher; accusative"
       },
       {
         "roman": "bhaje",
@@ -2898,7 +2898,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āśrayam",
-        "gloss": "one who takes refuge"
+        "gloss": "one who takes refuge; accusative"
       },
       {
         "roman": "jagatītala",
@@ -2906,7 +2906,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vikhyātaṃ",
-        "gloss": "renowned"
+        "gloss": "renowned; accusative"
       },
       {
         "roman": "jagannātha",
@@ -2914,7 +2914,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guruṃ",
-        "gloss": "teacher"
+        "gloss": "teacher; accusative"
       },
       {
         "roman": "bhaje",
@@ -2956,7 +2956,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guruṃ",
-        "gloss": "teacher"
+        "gloss": "teacher; accusative"
       },
       {
         "roman": "bhaje",

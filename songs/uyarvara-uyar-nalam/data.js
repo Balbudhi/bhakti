@@ -3380,7 +3380,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṟaṉ",
-        "gloss": "Nammāḻvār, the poet also called Māṟaṉ"
+        "gloss": "the poet Nammāḻvār; Māṟaṉ"
       },
       {
         "roman": "col",

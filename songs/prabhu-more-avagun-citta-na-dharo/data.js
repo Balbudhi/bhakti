@@ -127,7 +127,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharo",
-        "gloss": "hold; place; take (imperative)",
+        "gloss": "take to heart",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -210,7 +210,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharo",
-        "gloss": "hold; place; take (imperative)",
+        "gloss": "take to heart",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -387,7 +387,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharo",
-        "gloss": "hold; place; take (imperative)",
+        "gloss": "take to heart",
         "concept_key": "",
         "preserve_in_english": false
       }

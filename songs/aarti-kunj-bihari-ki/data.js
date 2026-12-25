@@ -100,7 +100,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sutaṁ",
-        "gloss": "son",
+        "gloss": "son; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -124,7 +124,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mardanam",
-        "gloss": "crusher",
+        "gloss": "crusher; accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -189,13 +189,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "param",
-        "gloss": "highest",
+        "gloss": "highest; parama, vowel joined to ānanda",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānandaṁ",
-        "gloss": "joy",
+        "gloss": "joy; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -213,13 +213,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagad",
-        "gloss": "of the world",
+        "gloss": "of the world; jagat before g",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gurum",
-        "gloss": "teacher",
+        "gloss": "teacher; accusative",
         "concept_key": "",
         "preserve_in_english": false
       }

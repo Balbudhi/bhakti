@@ -441,11 +441,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kammi haridāsuḍu kāvacchunā",
-    "english": "{2:but can one so become}{0: a true}{1: servant of Hari?}",
+    "english": "{2:but can one become }{0:through and through }{1:a servant of Hari?}",
     "words": [
       {
         "roman": "kammi",
-        "gloss": "true, worthy"
+        "gloss": "pervading; through and through"
       },
       {
         "roman": "haridāsuḍu",

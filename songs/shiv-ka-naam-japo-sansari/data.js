@@ -757,7 +757,7 @@ window.SONG_LINES = {
     "grammarNote": "Inverted poetic syntax; khōla kē is a conjunctive participle taking direct object nētra tīsarā; ergative subject śiva nē initiates the main clause completed in the following line."
   },
   "vahin-madan-ki": {
-    "source": "वहीं मदन की राख उझारी",
+    "source": "वहीं मदन की राख उछारी",
     "sourceLanguage": "hi",
     "sourceWords": [
       {
@@ -785,14 +785,14 @@ window.SONG_LINES = {
         ]
       },
       {
-        "text": "उझारी",
+        "text": "उछारी",
         "wordIndices": [
           4
         ]
       }
     ],
-    "roman": "vahīṁ madana kī rākha ujhārī",
-    "english": "{0:there and then }{4:scattered }{1,2:Madana’s }{3:ashes.}",
+    "roman": "vahīṁ madana kī rākha uchārī",
+    "english": "{0:there and then }{4:flung }{1,2:Madana’s }{3:ashes }{4:to the air.}",
     "words": [
       {
         "roman": "vahīṁ",
@@ -819,8 +819,8 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "ujhārī",
-        "gloss": "strewed, scattered",
+        "roman": "uchārī",
+        "gloss": "flung up, tossed to the air",
         "concept_key": "",
         "preserve_in_english": false
       }

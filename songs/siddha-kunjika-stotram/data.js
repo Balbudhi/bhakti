@@ -312,7 +312,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhāveṇa",
-        "gloss": "by the power",
+        "gloss": "by the power: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -649,7 +649,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mātreṇa",
-        "gloss": "by it alone",
+        "gloss": "by it alone: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -667,7 +667,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "phalaṁ",
-        "gloss": "the fruit",
+        "gloss": "the fruit: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -958,7 +958,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mātreṇa",
-        "gloss": "through it alone",
+        "gloss": "through it alone: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1566,7 +1566,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāriṇyai",
-        "gloss": "to her who takes away, destroys",
+        "gloss": "to her who takes away, destroys: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1682,7 +1682,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hantryai",
-        "gloss": "to the slayer",
+        "gloss": "to the slayer: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1706,7 +1706,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghātini",
-        "gloss": "O slayer",
+        "gloss": "O slayer: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1766,7 +1766,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "jāgrataṁ",
-        "gloss": "awake",
+        "gloss": "awake; masculine accusative singular of jāgrat-, describing japaṁ, the recitation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1796,7 +1796,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuruṣva",
-        "gloss": "make",
+        "gloss": "make; bring about, second-person middle imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2426,7 +2426,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rūpiṇyai",
-        "gloss": "to her whose form is",
+        "gloss": "to her whose form is: dative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3146,7 +3146,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devyā",
-        "gloss": "of the Goddess",
+        "gloss": "of the Goddess; genitive devyāḥ joined to the following mantra-",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3188,7 +3188,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuruṣva",
-        "gloss": "bring about",
+        "gloss": "bring about; make, imperative middle",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3290,7 +3290,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hetave",
-        "gloss": "for the purpose of",
+        "gloss": "for the purpose of: dative",
         "concept_key": "",
         "preserve_in_english": false
       }

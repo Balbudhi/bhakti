@@ -163,7 +163,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bipadanāśinī",
-        "gloss": "Destroyer of Danger; epithet of Kālī",
+        "gloss": "Destroyer of Danger; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1065,10 +1065,10 @@ window.SONG_TIMINGS = [
   },
   {
     "start": 78.08,
-    "end": 94.0
+    "end": 94
   },
   {
-    "start": 94.0,
+    "start": 94,
     "end": 106.92
   },
   {

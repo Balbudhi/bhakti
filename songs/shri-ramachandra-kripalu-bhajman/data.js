@@ -149,7 +149,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāgam",
-        "gloss": "one whose side",
+        "gloss": "one whose side: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -293,7 +293,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nātham",
-        "gloss": "the protector and sovereign",
+        "gloss": "the protector and sovereign: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }

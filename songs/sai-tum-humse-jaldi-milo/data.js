@@ -771,7 +771,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "diljalē",
-        "gloss": "those with scorched hearts, the jealous",
+        "gloss": "those whose hearts burn; here, with envy",
         "concept_key": "",
         "preserve_in_english": false
       }

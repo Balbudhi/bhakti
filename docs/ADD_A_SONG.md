@@ -219,7 +219,9 @@ can explain the binding effect in the popup but must not silently erase that mea
 English. Neither is a global substitution.
 
 For English craft see `docs/gita_briefs/ENGLISH_CRAFT.md` in the vedanta-timeline repository.
-Keep grammar cards and full Sanskrit analysis out of this reader.
+Keep grammar cards and full Sanskrit analysis out of this reader. In a Sanskrit line the popup does keep
+the short form the ear cannot recover: the case or mood, or the word before sandhi (“you alone; tvam +
+eva”, “with the mind; manasā, instrumental”). In other languages leave such labels out.
 
 ### The project dictionary
 
@@ -263,6 +265,10 @@ Preserve supplied human English exactly. The protected readers are `koi-hor-nahi
 `arunachala-akshara-mana-malai`, bound in
 [`data/editorial_baselines.json`](../data/editorial_baselines.json). Report a source conflict
 separately; do not bend grammar to justify that English.
+
+Before revising many songs at once, list what earlier reviews changed (`git log -p -- songs/SLUG/data.js`)
+and keep it: a general rule for new wording never removes a derivation, reading or credit that a
+separate review established.
 
 Before repeating a review, look the song up in
 [`data/translation-review-status.json`](../data/translation-review-status.json). If its file
