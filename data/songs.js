@@ -13374,49 +13374,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 417
   },
   {
-    "slug": "kaun-hain-voh",
-    "queueId": "c659473c",
-    "title": "Kaun Hai Vo",
-    "credit": "Manoj Muntashir Shukla · Kailash Kher & Mounima · M. M. Keeravani",
-    "languageTags": [
-      "Sanskrit",
-      "Hindi"
-    ],
-    "subjectTags": [
-      "Śiva"
-    ],
-    "searchAliases": [
-      "Kaun Hain Voh",
-      "Kaun Hai Woh",
-      "Baahubali",
-      "Bahubali The Beginning",
-      "Shiva Tandava Stotram",
-      "Shiv Tandav",
-      "Jatakataha Sambhrama",
-      "M. M. Kreem",
-      "Siva"
-    ],
-    "writer": "Manoj Muntashir Shukla",
-    "singer": "Kailash Kher & Mounima",
-    "composer": "M. M. Keeravani",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/213f68c8c97ed8915696fbed81fc2465a51eaf78659d4b240ab6d10a4456fccd.mp3",
-        "type": "audio/mpeg"
-      }
-    ],
-    "singers": [
-      "Kailash Kher",
-      "Mounima"
-    ],
-    "sectionPoets": [
-      "Rāvaṇa",
-      "Manoj Muntashir"
-    ],
-    "subtitle": "Śiva",
-    "queueNumber": 856
-  },
-  {
     "slug": "kachi-che-kaya-thari",
     "queueId": "b8b50b11",
     "title": "Kācī Che Kāyā Thārī",
@@ -33564,43 +33521,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 873
   },
   {
-    "slug": "ramam-raghavam",
-    "queueId": "61750f00",
-    "title": "Rāmaṃ Rāghavaṃ",
-    "credit": "K. Shiva Dutta · Vijay Prakash & Chandana Bala Kalyan & Charu Hariharan · M. M. Keeravani",
-    "languageTags": [
-      "Sanskrit"
-    ],
-    "subjectTags": [
-      "Rāma"
-    ],
-    "searchAliases": [
-      "Raamam Raaghavam",
-      "Ramam Raghavam",
-      "Ranadheeram Rajasam",
-      "RRR",
-      "Rise of Ram",
-      "Alluri Sitarama Raju",
-      "Rama"
-    ],
-    "writer": "K. Shiva Dutta",
-    "singer": "Vijay Prakash & Chandana Bala Kalyan & Charu Hariharan",
-    "composer": "M. M. Keeravani",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/20caed6f2fb2f9c87df78b2a3bd6a88b0bf40f7958008d1a8d69872840a00b8b.mp3",
-        "type": "audio/mpeg"
-      }
-    ],
-    "singers": [
-      "Vijay Prakash",
-      "Chandana Bala Kalyan",
-      "Charu Hariharan"
-    ],
-    "subtitle": "Rāma",
-    "queueNumber": 913
-  },
-  {
     "slug": "mahabali-maharudra",
     "queueId": "16a1300c",
     "title": "Mahābalī Mahārudra",
@@ -34393,4 +34313,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "4fc932421b6076eb00ed3ebeee1ff3f217fb5e99a5cc37a973ee4768f2dd4ecd";
+window.BHAKTI_SHUFFLE_REVISION = "c014df673e8a097ae3889a1bb9ec75bdb151145895cb705511eecffedf38c0b5";
