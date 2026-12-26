@@ -92,6 +92,43 @@ Run `python3 scripts/test_playback_levels.py` to exercise all three codecs.
 The assembled site uses the matched versions. Serving the source tree directly
 plays the originals. Reverting the site leaves both sets of streams usable.
 
+### Check one recording or the whole library
+
+The scanner reports one JSON line per format. It never downloads, edits or
+uploads music or calls a model.
+
+```sh
+python3 scripts/audit_listener_audio.py --song SLUG
+python3 scripts/audit_listener_audio.py --paths "$PRIVATE_AUDIO_INDEX" --workers 4
+```
+
+The optional index is a private JSON object mapping each recording's SHA-256
+to an absolute path. The scanner accepts the registered master or its playback
+copy. By default it looks for `songs/SLUG/audio.EXT`. Keep the index and reports
+private. Missing inputs, unknown readers, changed bytes or failed decodes give
+a nonzero exit status. Repeated scans verify each file hash before reusing
+measurements from the same scanner, FFmpeg and NumPy versions.
+
+- The playback estimate uses the loudness ledger and codec gain. A quieter
+  song may already be at the peak ceiling.
+- One-second measurements across each track report left minus right in dB,
+  correlation, mono fold-down loss, DC offset and the first extreme second.
+  A difference may be intentional. Listen for distinct voices and instruments.
+- The peak test compares ordinary and loud peaks at both polarities in the
+  loudest sustained minute, keeping eight frames per 96. It can miss brief
+  faults. Dense peaks can come from a bell or limiter. Flattening on one side
+  suggests checking whether the other preserves the missing peaks.
+- Compare at equal loudness in both formats. Check the affected passages,
+  quieter sections, percussion, room decay and congregational replies.
+  Leave doubtful material unchanged.
+
+`python3 scripts/render_reviewed_audio.py SOURCE DESTINATION` reproduces the
+edits to Pakaṛ Lo Bā̃h Ab Maiyā and Tum Ā Jānā Bhagavān from their specific
+originals. It refuses unknown inputs and existing destinations. The first uses
+the aligned right channel to estimate damaged left peaks. The second uses
+constant channel gains. Preserve the originals. Recheck the rendered audio,
+cue times, profile and media identity before release. Rendering publishes nothing.
+
 ## How the song pages are produced
 
 [Add or revise a song](docs/ADD_A_SONG.md) is the whole procedure. The words are heard by a
