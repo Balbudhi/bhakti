@@ -13037,92 +13037,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 724
   },
   {
-    "slug": "kabir-ke-barah-dohe",
-    "queueId": "8c895cad",
-    "title": "Kabīr Ke Bārah Dohe",
-    "credit": "Kabīr · Jubin Nautiyal · Raaj Aashoo · Anmol Daniel & Tejas Vinchurkar",
-    "languageTags": [
-      "Hindi"
-    ],
-    "subjectTags": [
-      "Nirguṇa",
-      "Guru"
-    ],
-    "searchAliases": [
-      "Kabīrā · selected dohas",
-      "Kabira",
-      "कबीरा",
-      "कबीर के दोहे",
-      "कबीर के बारह दोहे",
-      "Kabir Ke Dohe",
-      "Kabir Dohe",
-      "Kabir Ke 12 Dohe",
-      "12 Dohas of Kabir",
-      "Kabir ke Barah Dohe",
-      "Jubin Nautiyal",
-      "Raaj Aashoo",
-      "Guru Govind Dou Khade",
-      "Guru Gobind Dou Khade",
-      "Bada Hua To Kya Hua",
-      "Aisi Vani Boliye",
-      "Bura Jo Dekhan Main Chala",
-      "Mati Kahe Kumhar Se",
-      "Kaal Kare So Aaj Kar",
-      "Maya Mari Na Man Mara",
-      "Pothi Padh Padh Jag Mua",
-      "Dukh Mein Sumiran Sab Kare",
-      "Mera Mujh Mein Kuch Nahi",
-      "Jati Na Pucho Sadhu Ki",
-      "Nindak Niyare Rakhiye",
-      "गुरु गोबिंदो खड़े",
-      "Guru Gobindo khade",
-      "बड़ा हुआ तो क्या हुआ",
-      "Bada hua to kya hua",
-      "ऐसी बानी बोलिए",
-      "Aisi baani boliye",
-      "बुरा जो देखन मैं चला",
-      "Bura jo dekhan main chala",
-      "माटी कहे कुम्हार से",
-      "Maati kahe kumhaar se",
-      "काल करे सो आज कर",
-      "Kaal kare so aaj kar",
-      "माया मरी न मन मरा",
-      "Maaya mari na man mara",
-      "पोथी पढ़-पढ़ जग मुआ",
-      "Pothi padh-padh jag mua",
-      "दुख में सुमिरन सब करे",
-      "Dukh mein sumiran sab kare",
-      "मेरा मुझमें कुछ नहीं",
-      "Mera mujhmein kuchh nahin",
-      "जाति न पूछो साधु की",
-      "Jaati na poocho saadhu ki",
-      "निंदक नियरे राखिए",
-      "Nindak niyare raakhiye",
-      "Kabir Ke Barah Dohe",
-      "Kabir",
-      "Nirguna"
-    ],
-    "writer": "Kabīr",
-    "singer": "Jubin Nautiyal",
-    "composer": "Raaj Aashoo",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/476144ed6967bb22780fcb3484c06b9164c0b932bd4c300b6ebc342032c8877a.webm",
-        "type": "audio/webm; codecs=opus"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b243d0b07ab3af599b7340f72c653fd5cef840c298fd1eefeeee8a1c46d70ef1.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "sectionPoets": [
-      "Kabīr"
-    ],
-    "musicDirector": "Anmol Daniel & Tejas Vinchurkar",
-    "subtitle": "Nirguṇa",
-    "queueNumber": 727
-  },
-  {
     "slug": "mere-ghar-ram-aaye-hain",
     "queueId": "41394fd6",
     "title": "Mere Ghar Rām Āe Haiṃ",
@@ -34479,4 +34393,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "7c27ba5d0b17d3c5123b431f12d2d761bea56486368f52340110095652b2aae2";
+window.BHAKTI_SHUFFLE_REVISION = "86f7afec5ae4ad2c3e312b866ec3e570c8ebfa466419c9cd37f8a44a04efd4c7";
