@@ -9690,5 +9690,16 @@
     "lufs": -19.0,
     "peak": -10.2,
     "steps": 0
+  },
+  "c2d6af80f9d7509f52e3aaba28633e64e333a4fd8dbbc2895d27abf26e0e5a9f": {
+    "lufs": -20.7,
+    "peak": -1.5,
+    "steps": 102,
+    "sha256": "3bfe429e200b18e8da88c1c3fe14af034ce39adbe0e67e2097a53e3134e66029"
+  },
+  "7a40409ea918bccaebbbeaae9277287a86e2d351058fc49d984d67ea73ce9343": {
+    "lufs": -20.8,
+    "peak": -1.6,
+    "steps": 0
   }
 }

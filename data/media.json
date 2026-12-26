@@ -9676,16 +9676,15 @@
     ],
     "tum-aa-jana-bhagwan": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1415af6da478858f766c43851b697f25ec149dc803fd744c3969ed57d46fce76.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3bfe429e200b18e8da88c1c3fe14af034ce39adbe0e67e2097a53e3134e66029.webm",
         "type": "audio/webm; codecs=opus",
-        "sha256": "1415af6da478858f766c43851b697f25ec149dc803fd744c3969ed57d46fce76",
-        "masterSha256": "4cb9b0bc6b4c3dfdb6ce04c77682a7aef536ce0e9e951b29cf0af8085f1ca500"
+        "sha256": "3bfe429e200b18e8da88c1c3fe14af034ce39adbe0e67e2097a53e3134e66029",
+        "masterSha256": "c2d6af80f9d7509f52e3aaba28633e64e333a4fd8dbbc2895d27abf26e0e5a9f"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/5727fecbff721b0247736d48e6f35c03db19ca2f241b56e69c16adb3c252b81f.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7a40409ea918bccaebbbeaae9277287a86e2d351058fc49d984d67ea73ce9343.m4a",
         "type": "audio/mp4",
-        "sha256": "5727fecbff721b0247736d48e6f35c03db19ca2f241b56e69c16adb3c252b81f",
-        "masterSha256": "133f3df7b973c83f77dde55ce505debc93731bfe3229bf3a89c3505e48cc5bf3"
+        "sha256": "7a40409ea918bccaebbbeaae9277287a86e2d351058fc49d984d67ea73ce9343"
       }
     ],
     "tum-karo-daya-mere-sai": [
