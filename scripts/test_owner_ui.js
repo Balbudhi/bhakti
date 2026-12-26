@@ -24,7 +24,7 @@ class Element {
   click() { return this.emit('click'); }
 }
 const ids = ['heading', 'auth', 'sign-in', 'setup', 'setup-form', 'setup-code', 'create-passkey', 'inbox', 'request-form', 'request-text', 'request-file', 'import-file', 'submit-request', 'byte-count', 'requests', 'load-more', 'refresh-requests', 'sign-out', 'status', 'pending-heading', 'completed-heading', 'completed-history', 'completed-requests', 'load-completed', 'analytics', 'analytics-status', 'queue-section',
-  'visitors', 'visitors-heading', 'visitors-status', 'listens-total', 'listens-since', 'visitor-detail', 'visitor-points', 'show-listens', 'show-visitors', 'figure-listens', 'note-listens', 'figure-visitors', 'note-visitors', 'daily-max', 'daily-chart', 'daily-from', 'daily-readout', 'daily-rows', 'map-readout', 'country-list', 'city-list', 'more-countries', 'more-cities', 'range-7', 'range-30', 'range-90', 'range-400'];
+  'visitors', 'visitors-heading', 'visitors-status', 'visitor-detail', 'visitor-points', 'show-listens', 'show-visitors', 'figure-listens', 'note-listens', 'figure-visitors', 'note-visitors', 'daily-max', 'daily-chart', 'daily-from', 'daily-readout', 'daily-rows', 'map-readout', 'country-list', 'city-list', 'more-countries', 'more-cities', 'range-7', 'range-30', 'range-90', 'range-400'];
 ids.push('analytics-heading', 'refresh-catalogue', 'analytics-detail', 'library-matrix', 'matrix-selection', 'matrix-selection-title', 'matrix-selection-count', 'matrix-songs');
 const response = (body, status = 200) => ({ ok: status < 400, status, json: async () => body });
 const bytes = (...values) => Uint8Array.from(values).buffer;
@@ -404,6 +404,7 @@ function collect(element) { return [element.textContent, ...element.children.map
   {
     const html = fs.readFileSync(path.join(__dirname, '../hosting/owner/web/index.html'), 'utf8');
     for (const id of ids) assert.equal(html.split(`id="${id}"`).length, 2, `one #${id} in the owner page`);
+    assert.doesNotMatch(html, /<details[^>]+id="visitor-detail"/);
     assert.match(html, /<a href="https:\/\/db-ip\.com"[^>]*>IP Geolocation by DB-IP<\/a>/);
     assert.doesNotMatch(html + source, / style="|setAttribute\('style'/, 'inline styles are blocked by the page policy');
   }
@@ -438,18 +439,18 @@ function collect(element) { return [element.textContent, ...element.children.map
   {
     const f = await showing();
     const text = id => f.elements[id].textContent;
-    assert.deepEqual(f.requests.filter(r => r.url.startsWith('/api/visitors')).map(r => r.url), ['/api/visitors?days=30']);
-    // The lifetime total and start date stay outside the collapsed range controls.
-    assert.equal(text('listens-total'), (1040).toLocaleString());
-    assert.match(text('listens-since'), /^Counted since November 21(, 2026)?$/);
-    assert.deepEqual(['figure-listens', 'note-listens', 'figure-visitors', 'note-visitors', 'visitors-status'].map(text), ['31', '31 today', '12', '4 today, 7 new', '']);
+    assert.deepEqual(f.requests.filter(r => r.url.startsWith('/api/visitors')).map(r => r.url), ['/api/visitors?days=400']);
+    // Both figures and the daily chart appear immediately. Only the song count carries the date.
+    assert.equal(f.elements['range-400'].attributes['aria-pressed'], 'true');
+    assert.match(text('note-listens'), /^Counted since November 21(, 2026)?$/);
+    assert.deepEqual(['figure-listens', 'figure-visitors', 'note-visitors', 'visitors-status'].map(text), [(1040).toLocaleString(), '12', '4 today, 7 new', '']);
     assert.equal(f.elements['visitor-detail'].hidden, false);
     assert.equal(f.elements['visitor-detail'].attributes['aria-busy'], undefined);
     const heights = () => f.elements['daily-chart'].children.map(day => day.children[0].style.height);
     const chosen = () => ['listens', 'visitors'].map(name => f.elements[`show-${name}`].attributes['aria-pressed']);
     // Songs are charted first. A day before counting says so instead of showing zero.
     assert.deepEqual([chosen(), heights(), text('daily-max')], [['true', 'false'], ['0%', '0%', '100%'], '31']);
-    assert.match(text('daily-readout'), /Busiest day.*November 22, 31 songs\. Counted since .*November 21\.$/);
+    assert.match(text('daily-readout'), /Busiest day.*November 22(, 2026)?, 31 songs\.$/);
     await f.elements['daily-chart'].children[0].emit('click');
     assert.match(text('daily-readout'), /November 20: songs were not counted yet\.$/);
     await f.elements['daily-chart'].children[2].emit('click');
@@ -482,21 +483,16 @@ function collect(element) { return [element.textContent, ...element.children.map
     assert.deepEqual(rows('city-list'), [['Mumbai', 'Maharashtra', '6'], ['<b>Cambridge</b>', 'Massachusetts', '3'], ['Delhi', 'India', '1'], ['Singapore, city unknown', '1'], ['Unknown place', '1']]);
     assert.equal(f.elements['more-cities'].hidden, true);
     // Signing out leaves no visitor data on the page.
-    f.elements['visitor-detail'].open = true;
     await f.elements['sign-out'].emit('click');
-    assert.equal(f.elements['visitor-detail'].open, false);
     assert.equal(f.elements['visitor-detail'].hidden, true);
-    for (const id of ['listens-total', 'listens-since', 'note-listens', 'note-visitors', 'visitor-points', 'city-list', 'country-list', 'daily-chart', 'daily-rows', 'figure-listens', 'figure-visitors', 'map-readout', 'visitors-status']) assert.equal(collect(f.elements[id]).trim(), '', id);
+    for (const id of ['note-listens', 'note-visitors', 'visitor-points', 'city-list', 'country-list', 'daily-chart', 'daily-rows', 'figure-listens', 'figure-visitors', 'map-readout', 'visitors-status']) assert.equal(collect(f.elements[id]).trim(), '', id);
   }
   {
     // No history is not zero visitors; an empty recent window is.
     const none = await showing({ since: null, daily: [], places: [], visitors: 0, firstTime: 0, unlocated: 0 });
-    assert.equal(none.elements['listens-total'].textContent, (1040).toLocaleString());
-    assert.match(none.elements['listens-since'].textContent, /November 21/);
+    assert.match(none.elements['visitors-status'].textContent, /1,040 songs played.*November 21/);
     assert.equal(none.elements['visitor-detail'].hidden, true);
     const quiet = await showing({ since: '2026-01-01', daily: [{ day: '2026-11-22', visitors: 0, firstTime: 0, listens: null }], places: [], visitors: 0, firstTime: 0, unlocated: 0, listens: 0, listensTotal: 0, listensSince: null });
-    assert.equal(quiet.elements['listens-total'].textContent, '–');
-    assert.equal(quiet.elements['listens-since'].textContent, 'None counted yet');
     assert.equal(quiet.elements['figure-visitors'].textContent, '0');
     assert.equal(quiet.elements['note-listens'].textContent, 'None counted yet');
     assert.equal(quiet.elements['figure-listens'].textContent, '–');
@@ -533,7 +529,7 @@ function collect(element) { return [element.textContent, ...element.children.map
     const waiting = {};
     const f = await fixture({ authenticated: true, handler: call => {
       const days = call.url.match(/visitors\?days=(\d+)/)?.[1];
-      if (days === '30') return response(visitors);
+      if (days === '400') return response(visitors);
       if (days) return new Promise(resolve => { waiting[days] = () => resolve(response({ ...visitors, firstTime: Number(days) === 90 ? 9 : 1 })); });
     } });
     const slow = f.elements['range-90'].emit('click');
@@ -546,13 +542,14 @@ function collect(element) { return [element.textContent, ...element.children.map
   }
   {
     // All shows the all-time songs number, which outlasts the retained visitor days.
-    const f = await showing();
-    await f.elements['range-400'].emit('click');
+    const f = await showing({ listensSince: '2024-12-25' });
     assert.equal(f.elements['figure-listens'].textContent, (1040).toLocaleString());
+    assert.equal(f.elements['note-listens'].textContent, 'Counted since December 25, 2024');
     await f.elements['range-90'].emit('click');
     assert.equal(f.elements['figure-listens'].textContent, '31');
-    assert.equal(f.elements['listens-total'].textContent, (1040).toLocaleString());
-    assert.match(f.elements['listens-since'].textContent, /November 21/);
+    assert.equal(f.elements['note-listens'].textContent, '31 today');
+    await f.elements['range-400'].emit('click');
+    assert.equal(f.elements['note-listens'].textContent, 'Counted since December 25, 2024');
   }
   {
     let ok = true;
@@ -563,12 +560,15 @@ function collect(element) { return [element.textContent, ...element.children.map
         listensSince: '2026-12-25', listens: 42, listensTotal: 42,
         daily: [{ day: '2026-12-25', visitors: 12, firstTime: 7, listens: 42 }] });
     } });
-    assert.equal(f.elements['listens-total'].textContent, '42');
-    assert.match(f.elements['listens-since'].textContent, /^Counted since December 25(, 2026)?$/);
+    assert.equal(f.elements['figure-listens'].textContent, '42');
+    assert.match(f.elements['note-listens'].textContent, /^Counted since December 25(, 2026)?$/);
+    assert.doesNotMatch(f.elements['daily-readout'].textContent, /Counted since/i);
+    await f.elements['show-visitors'].emit('click');
+    assert.match(f.elements['note-listens'].textContent, /^Counted since December 25/);
     ok = false;
     await f.elements['refresh-requests'].emit('click');
-    assert.equal(f.elements['listens-total'].textContent, '');
-    assert.equal(f.elements['listens-since'].textContent, '');
+    assert.equal(f.elements['figure-listens'].textContent, '');
+    assert.equal(f.elements['note-listens'].textContent, '');
     assert.match(f.elements['visitors-status'].textContent, /unavailable/);
   }
   {

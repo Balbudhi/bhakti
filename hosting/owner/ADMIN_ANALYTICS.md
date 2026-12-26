@@ -1,15 +1,15 @@
 # Owner page design
 
-One column, at most 940px like the library, with Songs played, requests and Library in that order.
+One column, at most 940px like the library, in this order: Listening, requests, Library.
+Listening leads because the numbers are the reason to open the page.
 
 - One refresh ring in the header reloads everything. The Library section offers Try again
   only after it fails to load.
-- Songs played shows one number, the all-time total (`listensTotal`), and a
-  small “Counted since” date from `listensSince`. The total survives changes of range
-  and the expiry or absence of visitor history. Show “None counted yet” before the
-  first play. A failed load clears the number and date.
-- The “Visitors and daily numbers” row opens the date ranges, chart, map and lists. The two
-  figures here select the daily chart for that range. Songs appear first.
+- Listening opens on All with Songs played, Visitors and the daily chart visible.
+  The figures switch the chart, which shows songs first. All uses the lifetime song
+  total and shows “Counted since” with its start date under that number. Shorter
+  ranges show the date only if counting started in the range, otherwise today's plays.
+  Visitors keep their own daily and new counts.
 - Every disclosure is the same ruled row with a chevron. A row that would open nothing is not
   a disclosure. Opening a request adds only the text its row does not already show.
 - Explanations live under How this is counted. No section carries standing help text.

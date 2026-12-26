@@ -172,10 +172,9 @@ max(from, since) to today, including zero days, and is empty when `since` is nul
 `places` is sorted by visitors, then country/region/city; a place without a country
 is excluded and counted in `unlocated`, so places plus `unlocated` equals `visitors`.
 
-**Owner page.** The page opens with the total number of songs played and the date counting began.
-Expand Visitors and daily numbers for 7/30/90/all-time choices, song and visitor counts,
-a daily chart of whichever is chosen, a dotted
-Equal Earth map with area-scaled circles, and country and city lists. Map circles and bars are never the only carrier of a value. A failed load
+**Owner page.** Listening opens on All with the date counting began under the song total.
+The 7/30/90/all-time choices, songs played, visitors and daily chart are visible together.
+The chart is followed by a dotted Equal Earth map with area-scaled circles and country and city lists. Map circles and bars are never the only carrier of a value. A failed load
 says unavailable and never shows zero; it affects neither requests nor catalogue.
 
 Deploy order: install `geo.mmdb` (`deploy.py geo`), activate the backend, verify,
