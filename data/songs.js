@@ -16465,7 +16465,7 @@ window.BHAKTI_SONGS = [
     "composer": "",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f2dc84b59c318f58fb0c1546d3bdf20bc3e811442eeea7f12e8bd668feb25b9a.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4a46fc42fa935e46a7c8e6943ee1acc768c17af5acd2510188df2e3be0f6a156.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -23639,7 +23639,7 @@ window.BHAKTI_SONGS = [
     "composer": "Sadhu Charan Das",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1a6b0507640a815b667eab4f81496738295344faa8315a0e9d3357a3a1d7c9bb.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e5151dda07a7f004d785f7f47316a5c36ab4f21f4e9555297bf2f394d5a143c9.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -30282,11 +30282,11 @@ window.BHAKTI_SONGS = [
     "composer": "",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0ff2040a0383f90793c99c5d2929c7a85216bf5edf21b8c26c064d2871e3c1cf.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6d353508d4e1b0d010e8b302531c6e10f1a7e521cf56a33dc8546886c401dc58.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/801f8d8ca8d5e061d790822d453c2a3a0e45c575aa0e6cf59ee95eae70f6407d.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9af3573eaf7fddb1c92ea18c18ecaa7a377e1a85a9a7af83fe2154f1a25c2bb3.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -34313,4 +34313,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "c014df673e8a097ae3889a1bb9ec75bdb151145895cb705511eecffedf38c0b5";
+window.BHAKTI_SHUFFLE_REVISION = "e4bb7f0f6d0e2179c421836deb0c7dcaa414b30d350daef28c83aabd0a155f24";

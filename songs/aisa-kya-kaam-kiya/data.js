@@ -27,7 +27,7 @@ window.SONG_META = {
   "sourceUrl": "https://www.youtube.com/watch?v=ivo42jJ2DTY",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f2dc84b59c318f58fb0c1546d3bdf20bc3e811442eeea7f12e8bd668feb25b9a.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/4a46fc42fa935e46a7c8e6943ee1acc768c17af5acd2510188df2e3be0f6a156.m4a",
       "type": "audio/mp4"
     }
   ],

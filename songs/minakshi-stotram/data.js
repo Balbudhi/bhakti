@@ -31,11 +31,11 @@ window.SONG_META = {
   "titleScript": "मीनाक्षी पञ्चरत्नम्",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0ff2040a0383f90793c99c5d2929c7a85216bf5edf21b8c26c064d2871e3c1cf.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6d353508d4e1b0d010e8b302531c6e10f1a7e521cf56a33dc8546886c401dc58.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/801f8d8ca8d5e061d790822d453c2a3a0e45c575aa0e6cf59ee95eae70f6407d.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9af3573eaf7fddb1c92ea18c18ecaa7a377e1a85a9a7af83fe2154f1a25c2bb3.m4a",
       "type": "audio/mp4"
     }
   ],
