@@ -15,7 +15,13 @@ Pakaṛ Lo Bā̃h Ab Maiyā uses the original first 560.30 s. Restore short
 overloaded left peaks using the right as a reference. Protect the first
 700 ms and the entire right channel from restoration. Apply a fixed stereo
 balance and the existing 90 ms ending fade. Tum Ā Jānā Bhagavān takes
-constant independent channel gains only, at full length. Re-encoding and
+constant independent channel gains only, at full length.
+
+Uṭho Uṭho Nandalāl blends half the right channel into the left and retains
+half in the right, with -1.7 dB overall gain. Aisā Kyā Kām Kiyā and
+Mīnākṣī Pañcaratnam receive a narrow 50 Hz correction at their native rates.
+Only Aisā receives an additional -4 dB. Keep the original AAC presentation
+length of these three recordings, excluding decoder padding. Re-encoding and
 WebM container identifiers can change file hashes across runs.
 """
 import argparse
@@ -29,18 +35,16 @@ import tempfile
 
 import numpy as np
 
+from bhakti_hum import reduce_hum
 
-# Identify the recording before decoding, implement the two independent
+
+# Identify the recording before decoding, apply the recording-specific
 # transforms, then verify the encoded stream before linking it into place.
 @dataclass(frozen=True)
 class Recipe:
     extension: str
-    # Only Maiya has a peak repair. Tum's value is its measured extra left gain in dB.
-    tum_imbalance_db: float | None = None
-
-    @property
-    def rate(self):
-        return 48000 if self.extension == '.webm' else 44100
+    rate: int
+    recording: str
 
     @property
     def codec(self):
@@ -48,23 +52,35 @@ class Recipe:
 
 
 RECIPES = {
-    '070742810129b477c2a3d4e4031e5bab7f7c78647888697b3efd4ef5d32f14e6': Recipe('.webm'),
-    '780b55b77351dd5b7c7a9ad941615dcbc4d2b96bddf14369c10ef66ea2c7d3c5': Recipe('.m4a'),
-    '4cb9b0bc6b4c3dfdb6ce04c77682a7aef536ce0e9e951b29cf0af8085f1ca500': Recipe('.webm', 4.31),
-    '133f3df7b973c83f77dde55ce505debc93731bfe3229bf3a89c3505e48cc5bf3': Recipe('.m4a', 4.43),
+    '070742810129b477c2a3d4e4031e5bab7f7c78647888697b3efd4ef5d32f14e6': Recipe('.webm', 48000, 'maiya'),
+    '780b55b77351dd5b7c7a9ad941615dcbc4d2b96bddf14369c10ef66ea2c7d3c5': Recipe('.m4a', 44100, 'maiya'),
+    '4cb9b0bc6b4c3dfdb6ce04c77682a7aef536ce0e9e951b29cf0af8085f1ca500': Recipe('.webm', 48000, 'tum'),
+    '133f3df7b973c83f77dde55ce505debc93731bfe3229bf3a89c3505e48cc5bf3': Recipe('.m4a', 44100, 'tum'),
+    '826d102a7229397c2ef7f44a6e3a3ac9aae75cf5125f89e62c9dac7d0b1a2ac2': Recipe('.m4a', 44100, 'utho'),
+    '859799142aa0939e6e99bc3489884d5d6937f79c540683d54c33f7cbfe58667a': Recipe('.m4a', 44100, 'aisa'),
+    '801f8d8ca8d5e061d790822d453c2a3a0e45c575aa0e6cf59ee95eae70f6407d': Recipe('.m4a', 48000, 'minakshi'),
+    '0ff2040a0383f90793c99c5d2929c7a85216bf5edf21b8c26c064d2871e3c1cf': Recipe('.webm', 48000, 'minakshi'),
 }
 
 
 def _check_stream(path, recipe):
     data = subprocess.check_output([
         'ffprobe', '-v', 'error', '-show_entries',
-        'stream=codec_name,sample_rate,channels,channel_layout', '-of', 'json', path,
+        'stream=codec_name,sample_rate,channels,channel_layout,time_base,duration_ts', '-of', 'json', path,
     ])
     expected = dict(codec_name=recipe.codec, sample_rate=str(recipe.rate),
                     channels=2, channel_layout='stereo')
     streams = json.loads(data)['streams']
     if len(streams) != 1 or any(streams[0].get(k) != v for k, v in expected.items()):
         raise ValueError(f'Expected one {recipe.rate} Hz stereo {recipe.codec} stream')
+
+    if recipe.codec == 'aac' and recipe.recording in ('utho', 'aisa', 'minakshi'):
+        stream = streams[0]
+        frames = stream.get('duration_ts')
+        if stream.get('time_base') != f'1/{recipe.rate}' or not isinstance(frames, int) or frames <= 0:
+            raise ValueError('Expected the AAC presentation duration in samples')
+        return frames
+    return None
 
 
 def _fade(x):
@@ -168,17 +184,51 @@ def _maiya(source, hz):
     return y.astype('<f4', copy=False).tobytes()
 
 
-def _encode(source, destination, recipe):
+def _hum_pcm(source, recipe, frames):
+    raw = subprocess.check_output([
+        'ffmpeg', '-nostdin', '-v', 'error', '-xerror', '-i', source, '-vn', '-f', 'f32le', '-',
+    ])
+    x = np.frombuffer(raw, '<f4').reshape(-1, 2)
+    if frames is not None:
+        # AAC decoders can return a partial final frame padded to 1024 samples.
+        if not 0 <= len(x) - frames < 1024:
+            raise ValueError('Unexpected number of decoded AAC samples')
+        x = x[:frames]
+    # The Aisa reference applies its final gain before rounding the corrected
+    # float32 source samples back to float32. Preserve that one rounding step.
+    if recipe.recording == 'aisa':
+        x = x.astype(float)
+    y = reduce_hum(x, recipe.rate, 50)
+    if y.shape != x.shape or not np.isfinite(y).all():
+        raise ValueError('Unexpected hum correction output')
+    if recipe.recording == 'aisa':
+        y *= 10**(-4 / 20)
+    return y.astype('<f4', copy=False).tobytes()
+
+
+def _encode(source, destination, recipe, frames):
     command = ['ffmpeg', '-v', 'error', '-nostdin', '-xerror', '-n']
     pcm = None
-    if recipe.tum_imbalance_db is None:
-        pcm = _maiya(source, recipe.rate)
+    if recipe.recording in ('maiya', 'aisa', 'minakshi'):
+        pcm = (_maiya(source, recipe.rate) if recipe.recording == 'maiya'
+               else _hum_pcm(source, recipe, frames))
         command += ['-f', 'f32le', '-ar', str(recipe.rate), '-ac', '2', '-i', '-']
-    else:
-        left = 10 ** (-(recipe.tum_imbalance_db + 1.8) / 20)
+    elif recipe.recording == 'tum':
+        imbalance = 4.31 if recipe.extension == '.webm' else 4.43
+        left = 10 ** (-(imbalance + 1.8) / 20)
         right = 10 ** (-1.8 / 20)
         command += ['-i', source, '-vn', '-af', f'pan=stereo|c0={left:.10f}*c0|c1={right:.10f}*c1',
                     '-map_metadata', '-1']
+    elif recipe.recording == 'utho':
+        filters = f'atrim=end_sample={frames},pan=stereo|c0=c0+0.5*c1|c1=0.5*c1,volume=-1.7dB'
+        command += ['-i', source, '-vn', '-af', filters, '-map_metadata', '-1']
+    else:
+        raise ValueError('Missing recording recipe')
+    if frames is not None:
+        # Preserve the standard MP4 timescale where it round-trips exactly.
+        milliseconds = round(frames * 1000 / recipe.rate)
+        if round(milliseconds * recipe.rate / 1000) != frames:
+            command += ['-movie_timescale', str(recipe.rate)]
     encoder = 'libopus' if recipe.codec == 'opus' else 'aac'
     subprocess.run(command + ['-c:a', encoder, '-b:a', '256k', destination],
                    input=pcm, check=True)
@@ -189,7 +239,7 @@ def render(source: Path, destination: Path) -> str:
         raise FileExistsError(destination)
     if not source.is_file():
         raise ValueError('Expected a local file')
-    # The largest of the four approved originals is under 20 MB.
+    # The largest of the approved originals is under 20 MB.
     with source.open('rb') as f:
         original = f.read(20_000_001)
     if len(original) > 20_000_000:
@@ -202,10 +252,11 @@ def render(source: Path, destination: Path) -> str:
     with tempfile.TemporaryDirectory(dir=destination.parent.resolve()) as folder:
         snapshot = Path(folder) / ('original' + recipe.extension)
         snapshot.write_bytes(original)
-        _check_stream(snapshot, recipe)
+        frames = _check_stream(snapshot, recipe)
         result = Path(folder) / ('render' + recipe.extension)
-        _encode(snapshot, result, recipe)
-        _check_stream(result, recipe)
+        _encode(snapshot, result, recipe, frames)
+        if _check_stream(result, recipe) != frames:
+            raise ValueError('AAC presentation length changed')
         with result.open('rb') as f:
             digest = hashlib.file_digest(f, 'sha256').hexdigest()
         os.link(result, destination)

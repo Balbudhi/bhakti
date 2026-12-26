@@ -1,11 +1,12 @@
-"""Screen active Bhakti audio locally. Print one JSON record per format, never edit music.
+"""Screen active Bhakti audio locally. Print one JSON record per format, preserve originals.
 
 Select all active readers or named songs. --paths maps SHA-256 to local files.
 Accept the registered master or playback bytes. Hash before cache lookup. A missing,
 changed, undecodable or unsupported input leaves a visible error and nonzero exit.
 One native-rate pass computes whole-track balance, fold-down loss, persistent
 one-sided/phase warnings and DC, retaining a sparse copy of the loudest sustained
-minute for the peak screen. A finding is a listening lead, never an edit decision.
+minute for the peak screen. A second pass screens 50/60 Hz lines.
+Optional --repair-dir writes private review copies only, never a publication.
 """
 import argparse
 from collections import deque
@@ -20,6 +21,7 @@ import tempfile
 
 import numpy as np
 import bhakti_peak_screen
+import bhakti_hum
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -168,6 +170,7 @@ def measure(path, expected, cache):
         except (KeyError, ValueError, TypeError):
             pass
     result = decode(path)
+    result['hum'] = bhakti_hum.analyze_hum(path)
     after = path.stat()
     if (before.st_ino, before.st_mtime_ns, before.st_size) != (
             after.st_ino, after.st_mtime_ns, after.st_size):
@@ -186,7 +189,12 @@ def main():
     parser.add_argument('--song', action='append', help='Select a slug, repeatable')
     parser.add_argument('--workers', type=int, choices=range(1, 9), default=3)
     parser.add_argument('--cache', type=Path, default=ROOT / '.transcription/listener-audio')
+    parser.add_argument('--repair-dir', type=Path, help='Save private candidates outside the site')
     args = parser.parse_args()
+    if args.repair_dir:
+        from prepare_audio_repairs import prepare
+        if args.repair_dir.resolve().is_relative_to(ROOT):
+            parser.error('Choose a private directory outside the site')
     index = json.loads(args.paths.read_text()) if args.paths else {}
     if not isinstance(index, dict):
         parser.error('--paths requires a JSON object')
@@ -197,7 +205,7 @@ def main():
     if not selected or selected - active or any(not media.get(s) for s in selected):
         parser.error('Expected current readers with registered media')
     version = hashlib.sha256()
-    for module in (__file__, bhakti_peak_screen.__file__):
+    for module in (__file__, bhakti_peak_screen.__file__, bhakti_hum.__file__):
         version.update(Path(module).read_bytes())
     version.update(subprocess.check_output(['ffmpeg', '-version']))
     version.update(np.__version__.encode())
@@ -218,6 +226,8 @@ def main():
             result['measured'] = digest
             result['playback'] = playback(levels[master], suffix)
             result.update(measure(path, digest, cache))
+            if args.repair_dir:
+                result['candidate'] = prepare(path, result, args.repair_dir)
         except (ValueError, OSError, subprocess.SubprocessError, KeyError, TypeError) as error:
             result['error'] = str(error)
         return result

@@ -53,6 +53,7 @@ class Screen(unittest.TestCase):
             cache = Path(td) / 'cache'
             r = qc.measure(p, sha, cache)
             self.assertEqual(r['seconds'], 1)
+            self.assertEqual(r['hum']['flag'], 'insufficient')
             self.assertEqual(r, qc.measure(p, sha, cache))
             self.assertEqual(before, p.read_bytes())
             p.write_bytes(before[:-16])

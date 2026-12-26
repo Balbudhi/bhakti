@@ -43,6 +43,10 @@ class Admission(unittest.TestCase):
             '780b55b77351dd5b7c7a9ad941615dcbc4d2b96bddf14369c10ef66ea2c7d3c5',
             '4cb9b0bc6b4c3dfdb6ce04c77682a7aef536ce0e9e951b29cf0af8085f1ca500',
             '133f3df7b973c83f77dde55ce505debc93731bfe3229bf3a89c3505e48cc5bf3',
+            '859799142aa0939e6e99bc3489884d5d6937f79c540683d54c33f7cbfe58667a',
+            '0ff2040a0383f90793c99c5d2929c7a85216bf5edf21b8c26c064d2871e3c1cf',
+            '801f8d8ca8d5e061d790822d453c2a3a0e45c575aa0e6cf59ee95eae70f6407d',
+            '826d102a7229397c2ef7f44a6e3a3ac9aae75cf5125f89e62c9dac7d0b1a2ac2',
         })
 
     def approve_fixture(self):
@@ -61,7 +65,7 @@ class Admission(unittest.TestCase):
                 audio.render(renamed, self.dest)
 
     def test_failure_or_racing_writer_never_replaced(self):
-        def encode(source, destination, recipe):
+        def encode(source, destination, recipe, frames):
             self.assertNotEqual(source, self.source)
             self.assertEqual(source.read_bytes(), self.source.read_bytes())
             destination.write_bytes(b'partial')
@@ -73,7 +77,7 @@ class Admission(unittest.TestCase):
             audio.render(self.source, self.dest)
         self.assertEqual(list(self.folder.iterdir()), [self.source])
 
-        def race(source, destination, recipe):
+        def race(source, destination, recipe, frames):
             destination.write_bytes(b'ours')
             self.dest.write_bytes(b'competing')
 
@@ -106,6 +110,66 @@ class Admission(unittest.TestCase):
         np.testing.assert_allclose(gain, [-6.11, -1.80], atol=.1)
         for i in (0, 1):
             self.assertGreater(np.corrcoef(before[:, i], after[:, i])[0, 1], .995)
+
+
+@unittest.skipUnless(shutil.which('ffmpeg') and shutil.which('ffprobe'), 'needs FFmpeg')
+class AdditionalRecordings(unittest.TestCase):
+    def fixture(self, original_sha, rate, suffix='.m4a'):
+        # Unequal channels with independent tones, shared hum and partial final AAC frame.
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        src = Path(tmp.name) / ('original' + suffix)
+        dst = Path(tmp.name) / ('render' + suffix)
+        signal = ('aevalsrc=0.16*sin(2*PI*300*t)+0.06*sin(2*PI*50*t)|'
+                  f'0.24*sin(2*PI*700*t)+0.07*cos(2*PI*50*t):s={rate}:d=12.123')
+        codec = 'libopus' if suffix == '.webm' else 'aac'
+        # Preserve a non-millisecond length in AAC, which would otherwise round.
+        count = round(12.123 * rate) - 7
+        options = (['-af', f'atrim=end_sample={count}', '-movie_timescale', str(rate)]
+                   if suffix == '.m4a' else [])
+        subprocess.run(['ffmpeg', '-v', 'error', '-f', 'lavfi', '-i', signal, *options,
+                        '-c:a', codec, '-b:a', '256k', src], check=True)
+        recipe = audio.RECIPES[original_sha]
+        sha = hashlib.sha256(src.read_bytes()).hexdigest()
+        with mock.patch.dict(audio.RECIPES, {sha: recipe}):
+            audio.render(src, dst)
+
+        def measure(path):
+            if suffix == '.m4a':
+                ticks = int(subprocess.check_output([
+                    'ffprobe', '-v', 'error', '-show_entries', 'stream=duration_ts',
+                    '-of', 'csv=p=0', path]))
+            raw = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', path, '-f', 'f32le', '-'])
+            x = np.frombuffer(raw, '<f4').reshape(-1, 2)
+            if suffix == '.m4a':
+                self.assertNotEqual(ticks % 1024, 0)
+                self.assertEqual(ticks, count)
+            # The middle four seconds are clear of the analysis tapers at both ends.
+            return x[rate*4:rate*8]
+
+        return measure(src), measure(dst)
+
+    def test_utho_stereo_matrix(self):
+        x, y = self.fixture('826d102a7229397c2ef7f44a6e3a3ac9aae75cf5125f89e62c9dac7d0b1a2ac2', 44100)
+        mapping, *_ = np.linalg.lstsq(x, y, rcond=None)
+        expected = np.array([[1, 0], [.5, .5]]) * 10**(-1.7/20)
+        np.testing.assert_allclose(mapping, expected, atol=.01)
+
+    def test_hum_per_recording_rate_and_gain(self):
+        for sha, rate, suffix, db in [
+            ('859799142aa0939e6e99bc3489884d5d6937f79c540683d54c33f7cbfe58667a', 44100, '.m4a', -4),
+            ('801f8d8ca8d5e061d790822d453c2a3a0e45c575aa0e6cf59ee95eae70f6407d', 48000, '.m4a', 0),
+            ('0ff2040a0383f90793c99c5d2929c7a85216bf5edf21b8c26c064d2871e3c1cf', 48000, '.webm', 0),
+        ]:
+            with self.subTest(rate=rate, suffix=suffix):
+                x, y = self.fixture(sha, rate, suffix)
+                before = abs(np.fft.rfft(x, axis=0))
+                after = abs(np.fft.rfft(y, axis=0))
+                self.assertTrue(np.all(after[4*50] < before[4*50] * .01))
+                for channel, tone in enumerate((300, 700)):
+                    gain = after[4*tone, channel] / before[4*tone, channel]
+                    self.assertAlmostEqual(20*np.log10(gain), db, delta=.1)
+                    self.assertLess(after[4*tone, 1-channel], after[4*tone, channel] * .01)
 
 
 class PeakRepair(unittest.TestCase):
