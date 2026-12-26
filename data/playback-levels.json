@@ -9680,5 +9680,15 @@
     "lufs": -19.0,
     "peak": -5.2,
     "steps": 0
+  },
+  "04f2287c36a0816708ddcad66437bebcd653254dfa265d7b2f3d48a5e963ca2f": {
+    "lufs": -19.0,
+    "peak": -9.8,
+    "steps": 0
+  },
+  "9085b6ee9368d6d09a1f843b400cc1a1793d3ea9ed82621f55053564cae51253": {
+    "lufs": -19.0,
+    "peak": -10.2,
+    "steps": 0
   }
 }

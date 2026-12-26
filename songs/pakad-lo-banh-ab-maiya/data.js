@@ -25,11 +25,11 @@ window.SONG_META = {
   "sourceUrl": "https://www.youtube.com/watch?v=NH0IYcrkUc8",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f6dee1a7793e2548976867887c27347328d87e9d500e603b84b75acfc63997f4.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/04f2287c36a0816708ddcad66437bebcd653254dfa265d7b2f3d48a5e963ca2f.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/897c8d8b0f4dcbeb2b19d0f94a0874ab7b719fedef03113963fb41ee6aeb51df.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9085b6ee9368d6d09a1f843b400cc1a1793d3ea9ed82621f55053564cae51253.m4a",
       "type": "audio/mp4"
     }
   ],

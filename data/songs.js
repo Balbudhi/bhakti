@@ -16399,11 +16399,11 @@ window.BHAKTI_SONGS = [
     "composer": "",
     "audioSources": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f6dee1a7793e2548976867887c27347328d87e9d500e603b84b75acfc63997f4.webm",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/04f2287c36a0816708ddcad66437bebcd653254dfa265d7b2f3d48a5e963ca2f.webm",
         "type": "audio/webm; codecs=opus"
       },
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/897c8d8b0f4dcbeb2b19d0f94a0874ab7b719fedef03113963fb41ee6aeb51df.m4a",
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9085b6ee9368d6d09a1f843b400cc1a1793d3ea9ed82621f55053564cae51253.m4a",
         "type": "audio/mp4"
       }
     ],
@@ -34393,4 +34393,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "86f7afec5ae4ad2c3e312b866ec3e570c8ebfa466419c9cd37f8a44a04efd4c7";
+window.BHAKTI_SHUFFLE_REVISION = "1cdb678056b3ca0b98aeff641ebf1ea4eaf1a6dc5b9c053dfb120144a91a8f41";

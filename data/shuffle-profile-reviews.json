@@ -861360,8 +861360,8 @@
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
       },
       "audio": {
-        "inputHash": "b8cd63da971902b3f78eb664a728ddb099018893672e0459a53b2ab80055eec5",
-        "mediaSha256": "2f8c908b5323c6dd5e19b71a72fc5478a5acbfb669ea3cccf09c26253797d3de",
+        "inputHash": "c053800602bf8530f6f063877aa141794b2e1b09e604a485f1e609e8f6687596",
+        "mediaSha256": "04f2287c36a0816708ddcad66437bebcd653254dfa265d7b2f3d48a5e963ca2f",
         "assessment": "measured",
         "outcome": "known",
         "methodFingerprint": "0bd55d38d1771b16cd11db92fd11697d1b06406a58da4d749f88074a7e9eba58",
@@ -861376,32 +861376,32 @@
           "channels": 2,
           "durationSeconds": 560.308
         },
-        "receiptHash": "6c458267c248194093a0d416ebd0b0288070f6b4badc1cf6d9fc94fb43c6e0d9",
+        "receiptHash": "dd9820b7e8e35102b660fac0747cfdfeb4af666d92c56bff180b40f6137938d5",
         "physical": {
           "whole": {
-            "integratedLufs": -5.7,
-            "truePeakDbfs": 2.0,
-            "rmsDbfs": -5.8972963982192725,
-            "centroidHz": 1664.694683161592
+            "integratedLufs": -19.0,
+            "truePeakDbfs": -9.8,
+            "rmsDbfs": -18.950894526587682,
+            "centroidHz": 1654.6200428487098
           },
           "profiles": {
             "beginning": {
               "startSeconds": 0,
               "endSeconds": 30.0,
-              "rmsDbfs": -7.121960562504562,
-              "centroidHz": 1685.3365628733459
+              "rmsDbfs": -20.214013097132096,
+              "centroidHz": 1678.7479930152492
             },
             "body": {
               "startSeconds": 0,
               "endSeconds": 560.3,
-              "rmsDbfs": -5.8972963982192725,
-              "centroidHz": 1664.694683161592
+              "rmsDbfs": -18.950894526587682,
+              "centroidHz": 1654.6200428487098
             },
             "end": {
               "startSeconds": 530.3,
               "endSeconds": 560.3,
-              "rmsDbfs": -6.185685824867983,
-              "centroidHz": 1528.4467883873217
+              "rmsDbfs": -19.249862973481907,
+              "centroidHz": 1517.2455427223513
             }
           }
         },
