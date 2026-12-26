@@ -145,7 +145,8 @@ export async function mountOwner(env) {
   let matrixSelection = null;
   const RANGES = [7, 30, 90, 400];
   const LISTED_PLACES = 5;
-  let visitorRange = 30;
+  const ALL = Math.max(...RANGES);
+  let visitorRange = ALL;
   let visitorData = null;
   let charted = 'listens'; // The headline number the daily chart shows.
   let visitorLoad = 0; // Only the latest load may render; sign-out invalidates all.
@@ -405,8 +406,7 @@ export async function mountOwner(env) {
   function clearVisitors() {
     visitorData = null;
     for (const id of ['daily-chart', 'visitor-points', 'country-list', 'city-list', 'daily-rows']) element(id).replaceChildren();
-    element('visitor-detail').open = false;
-    for (const id of ['listens-total', 'listens-since', 'figure-listens', 'note-listens', 'figure-visitors', 'note-visitors', 'daily-max', 'daily-from', 'daily-readout', 'map-readout']) element(id).textContent = '';
+    for (const id of ['figure-listens', 'note-listens', 'figure-visitors', 'note-visitors', 'daily-max', 'daily-from', 'daily-readout', 'map-readout']) element(id).textContent = '';
     element('visitor-detail').hidden = true;
     element('visitor-detail').removeAttribute('aria-busy');
   }
@@ -432,15 +432,16 @@ export async function mountOwner(env) {
     show(null);
   }
   function renderChart() {
-    const { daily: days, from, to, listensSince } = visitorData, songs = charted === 'listens';
+    const { daily: days, to, listensSince } = visitorData, songs = charted === 'listens';
     for (const name of ['listens', 'visitors']) element(`show-${name}`).setAttribute('aria-pressed', String(name === charted));
     const say = (row, metric) => plural(row[metric], metric === 'listens' ? 'song' : 'visitor');
     const chart = element('daily-chart');
     // A day before songs were counted has no value, which is not zero.
     const largest = Math.max(0, ...days.map(row => row[charted] ?? 0));
     const busiest = days.find(row => row[charted] === largest);
-    const began = songs && largest && listensSince > from ? ` Counted since ${dayLabel(listensSince)}.` : '';
-    const summary = began && listensSince === to ? `Songs counted since ${dayLabel(to)}.` : largest ? `Busiest day: ${dayLabel(busiest.day)}, ${say(busiest, charted)}.${began}` : songs ? 'No songs counted in this period.' : 'No visitors in this period.';
+    const summary = songs && listensSince === to ? ''
+      : largest ? `Busiest day: ${dayLabel(busiest.day)}, ${say(busiest, charted)}.`
+      : songs ? 'No songs counted in this period.' : 'No visitors in this period.';
     const marks = days.map(row => {
       const node = doc.createElement('div');
       const bar = doc.createElement('span');
@@ -509,19 +510,22 @@ export async function mountOwner(env) {
     draw(false);
   }
   function renderVisitors(data) {
-    // Songs are retained even when no visitor days remain.
-    if (data.since === null) clearVisitors();
-    element('listens-total').textContent = data.listensSince === null ? '–' : data.listensTotal.toLocaleString();
-    element('listens-since').textContent = data.listensSince === null ? 'None counted yet' : `Counted since ${dayLabel(data.listensSince)}`;
-    element('visitors-status').textContent = '';
-    if (data.since === null) return;
+    if (data.since === null) {
+      clearVisitors();
+      element('visitors-status').textContent = data.listensSince
+        ? `${plural(data.listensTotal, 'song')} played since ${dayLabel(data.listensSince)}.`
+        : 'No visits counted yet. The first one appears after someone opens the library.';
+      return;
+    }
     visitorData = data;
     const today = data.daily[data.daily.length - 1];
     const places = visitorPlaces(data);
     // Visitor days expire; the all-time song number does not.
-    const listens = visitorRange === Math.max(...RANGES) ? data.listensTotal : data.listens;
+    const all = visitorRange === ALL;
+    const listens = all ? data.listensTotal : data.listens;
     element('figure-listens').textContent = data.listensSince === null ? '–' : listens.toLocaleString();
     element('note-listens').textContent = data.listensSince === null ? 'None counted yet'
+      : all || data.listensSince >= data.from ? `Counted since ${dayLabel(data.listensSince)}`
       : `${today.listens.toLocaleString()} today`;
     element('figure-visitors').textContent = data.visitors.toLocaleString();
     element('note-visitors').textContent = `${today.visitors.toLocaleString()} today, ${data.firstTime.toLocaleString()} new`;
@@ -530,6 +534,7 @@ export async function mountOwner(env) {
     renderMap(data);
     renderPlaceList('country-list', 'more-countries', places.countries, 'countries');
     renderPlaceList('city-list', 'more-cities', places.cities, 'cities');
+    element('visitors-status').textContent = '';
     element('visitor-detail').hidden = false;
   }
   async function refreshVisitors() {

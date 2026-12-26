@@ -93,12 +93,12 @@ input[type="password"] { max-width: 440px; margin-bottom: 12px; }
 .ranges button[aria-pressed="true"] { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 7px; }
 #visitor-detail[aria-busy="true"] { opacity: .5; }
 .figures { display: grid; grid-template-columns: 1fr 1fr; margin-top: 12px; }
-.figures button { padding: 12px 0 16px; border: 0; border-bottom: 1px solid var(--line); background: transparent; text-align: left; color: var(--muted); }
+.figures button { display: flex; flex-direction: column; padding: 12px 0 16px; border: 0; border-bottom: 1px solid var(--line); background: transparent; text-align: left; color: var(--muted); }
 .figures button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--ink); }
 .figures span { display: block; }
 .figure-name { font-size: var(--small); }
 .figure { font-size: clamp(50px, 7vw, 84px); line-height: 1.1; letter-spacing: -.025em; margin: 2px 0 4px; }
-.figure-note { color: var(--muted); font-size: var(--small); }
+.figure-note { text-wrap: balance; color: var(--muted); font-size: var(--small); }
 .axis { color: var(--muted); font-size: 12px; line-height: 1.5; font-variant-numeric: tabular-nums; }
 #daily-max { margin: 22px 0 4px; }
 .daily-chart { display: flex; height: clamp(130px, 14vw, 200px); border-top: 1px solid rgba(244, 234, 208, .12); border-bottom: 1px solid var(--line); }
