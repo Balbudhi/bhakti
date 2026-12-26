@@ -31,11 +31,11 @@ window.SONG_META = {
   "titleScript": "मीनाक्षी पञ्चरत्नम्",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f50c32a911805bcddddb64939307378a5f495b6e9f84a6b8f40e54206726eb7a.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0ff2040a0383f90793c99c5d2929c7a85216bf5edf21b8c26c064d2871e3c1cf.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/dab83c225b00aaa5022f89bb24e645c2856b57b7933b42f6d06193302c1c3261.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/801f8d8ca8d5e061d790822d453c2a3a0e45c575aa0e6cf59ee95eae70f6407d.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -1988,83 +1988,83 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 5.52,
-    "end": 17.56
+    "start": 0.72,
+    "end": 12.76
   },
   {
-    "start": 17.56,
-    "end": 29.46
+    "start": 12.76,
+    "end": 24.66
   },
   {
-    "start": 29.46,
-    "end": 40.56
+    "start": 24.66,
+    "end": 35.76
   },
   {
-    "start": 40.56,
-    "end": 53.04
+    "start": 35.76,
+    "end": 48.24
   },
   {
-    "start": 53.04,
-    "end": 64.52
+    "start": 48.24,
+    "end": 59.72
   },
   {
-    "start": 64.52,
-    "end": 75.84
+    "start": 59.72,
+    "end": 71.04
   },
   {
-    "start": 75.84,
-    "end": 87.64
+    "start": 71.04,
+    "end": 82.84
   },
   {
-    "start": 87.64,
-    "end": 100.02
+    "start": 82.84,
+    "end": 95.22
   },
   {
-    "start": 100.02,
-    "end": 111.26
+    "start": 95.22,
+    "end": 106.46
   },
   {
-    "start": 111.26,
-    "end": 122.52
+    "start": 106.46,
+    "end": 117.72
   },
   {
-    "start": 122.52,
-    "end": 133.62
+    "start": 117.72,
+    "end": 128.82
   },
   {
-    "start": 133.62,
-    "end": 146.02
+    "start": 128.82,
+    "end": 141.22
   },
   {
-    "start": 146.02,
-    "end": 157.52
+    "start": 141.22,
+    "end": 152.72
   },
   {
-    "start": 157.52,
-    "end": 168.98
+    "start": 152.72,
+    "end": 164.18
   },
   {
-    "start": 168.98,
-    "end": 180.08
+    "start": 164.18,
+    "end": 175.28
   },
   {
-    "start": 180.08,
-    "end": 192.24
+    "start": 175.28,
+    "end": 187.44
   },
   {
-    "start": 192.24,
-    "end": 203.1
+    "start": 187.44,
+    "end": 198.3
   },
   {
-    "start": 203.1,
-    "end": 214.18
+    "start": 198.3,
+    "end": 209.38
   },
   {
-    "start": 214.18,
-    "end": 225.66
+    "start": 209.38,
+    "end": 220.86
   },
   {
-    "start": 225.66,
-    "end": 249.541
+    "start": 220.86,
+    "end": 234.214
   }
 ];

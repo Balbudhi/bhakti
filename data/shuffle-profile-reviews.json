@@ -879727,8 +879727,8 @@
         "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
       },
       "audio": {
-        "inputHash": "3c975f3785f5412be34c4510e2c55e772eb331777bf5b0bffa647cab7317c3b4",
-        "mediaSha256": "9e8dbbd7d1ef4e32c10cea4f96414f2aa47741cc1b0ab280eb16e04559ffea9b",
+        "inputHash": "9b274da3276beca503d3112cdd72ccfec4dca66ab05a32d389a0aab73eacc007",
+        "mediaSha256": "0ff2040a0383f90793c99c5d2929c7a85216bf5edf21b8c26c064d2871e3c1cf",
         "assessment": "measured",
         "outcome": "known",
         "methodFingerprint": "0bd55d38d1771b16cd11db92fd11697d1b06406a58da4d749f88074a7e9eba58",
@@ -879741,34 +879741,34 @@
           "codec": "opus",
           "sampleRate": 48000,
           "channels": 2,
-          "durationSeconds": 249.541
+          "durationSeconds": 234.221
         },
-        "receiptHash": "cd352f0274a9ae31778a21917b50a01d19838f8e79b896b8ede96507a655c8e0",
+        "receiptHash": "694196455913241475b7d3105ae2b60051762f4751d063b078f61b9f88c84b08",
         "physical": {
           "whole": {
-            "integratedLufs": -11.9,
-            "truePeakDbfs": 0.3,
-            "rmsDbfs": -12.769224463703779,
-            "centroidHz": 1084.1694197927823
+            "integratedLufs": -19.0,
+            "truePeakDbfs": -6.8,
+            "rmsDbfs": -19.595824555689838,
+            "centroidHz": 1059.7658068778587
           },
           "profiles": {
             "beginning": {
               "startSeconds": 0,
               "endSeconds": 30.0,
-              "rmsDbfs": -14.422732194854579,
-              "centroidHz": 1013.5093867424738
+              "rmsDbfs": -20.2892706165567,
+              "centroidHz": 945.887640578488
             },
             "body": {
               "startSeconds": 0,
-              "endSeconds": 249.521625,
-              "rmsDbfs": -12.769224463703779,
-              "centroidHz": 1084.1694197927823
+              "endSeconds": 234.2135,
+              "rmsDbfs": -19.595824555689838,
+              "centroidHz": 1059.7658068778587
             },
             "end": {
-              "startSeconds": 219.521625,
-              "endSeconds": 249.521625,
-              "rmsDbfs": -15.551414685507055,
-              "centroidHz": 1298.3555818876719
+              "startSeconds": 204.2135,
+              "endSeconds": 234.2135,
+              "rmsDbfs": -19.37299152575801,
+              "centroidHz": 1101.0067467301517
             }
           }
         },
@@ -886888,8 +886888,8 @@
         }
       },
       "audio": {
-        "inputHash": "dca934e96a3c6691000b2ffbc5f2d1e6986e396cf6a8ca5f2f2afcde711d069d",
-        "mediaSha256": "7780def48c834658d4f0c2b6b78ac5fc6a362818e308fd2e774f43979f951257",
+        "inputHash": "d1f2814a859e5e2622c807838525fa9a6e110f315a33cd3a9c0f39393a3a8a35",
+        "mediaSha256": "ff41874d6a2c476f2c68752fca80bae8077de43d2cbdb28da9e13fb951fee0d3",
         "assessment": "measured",
         "outcome": "known",
         "methodFingerprint": "0bd55d38d1771b16cd11db92fd11697d1b06406a58da4d749f88074a7e9eba58",
@@ -886902,32 +886902,32 @@
           "codec": "opus",
           "sampleRate": 48000,
           "channels": 2,
-          "durationSeconds": 477.461
+          "durationSeconds": 470.101
         },
-        "receiptHash": "7356cefef19c75e06e064f8e5e56db32b63b1a7ec92e2b04d78d0f36443ea661",
+        "receiptHash": "a839ab26dcadbf0189b0b309507c7f007b70c8f658cfddbba8abbde6bd1a52b0",
         "physical": {
           "whole": {
             "integratedLufs": -19.0,
-            "truePeakDbfs": -4.0,
-            "rmsDbfs": -19.66470620101666,
-            "centroidHz": 1392.6226812564887
+            "truePeakDbfs": -5.1,
+            "rmsDbfs": -19.627797337401816,
+            "centroidHz": 1392.7145323130899
           },
           "profiles": {
             "beginning": {
               "startSeconds": 0,
               "endSeconds": 30.0,
-              "rmsDbfs": -20.56464438602323,
-              "centroidHz": 1473.7533914078927
+              "rmsDbfs": -20.154747234627187,
+              "centroidHz": 1464.7509469196962
             },
             "body": {
               "startSeconds": 0,
-              "endSeconds": 477.4535,
-              "rmsDbfs": -19.66470620101666,
-              "centroidHz": 1392.6226812564887
+              "endSeconds": 470.0935,
+              "rmsDbfs": -19.627797337401816,
+              "centroidHz": 1392.7145323130899
             },
             "end": {
-              "startSeconds": 447.4535,
-              "endSeconds": 477.4535,
+              "startSeconds": 440.0935,
+              "endSeconds": 470.0935,
               "rmsDbfs": -21.087065092437328,
               "centroidHz": 1318.00521840504
             }

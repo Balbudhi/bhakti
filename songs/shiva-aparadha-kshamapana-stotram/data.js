@@ -30,11 +30,11 @@ window.SONG_META = {
   "titleScript": "शिवापराधक्षमापणस्तोत्रम्",
   "audioSources": [
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7780def48c834658d4f0c2b6b78ac5fc6a362818e308fd2e774f43979f951257.webm",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ff41874d6a2c476f2c68752fca80bae8077de43d2cbdb28da9e13fb951fee0d3.webm",
       "type": "audio/webm; codecs=opus"
     },
     {
-      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3414714e88b707cc9c63ff9ebe6ee67193112979d0d6113648a5c12a4b40ae58.m4a",
+      "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ef2a85df002925601fe0f7a626e4b2a8434ff400f7df50ed47c4bfd85decd76f.m4a",
       "type": "audio/mp4"
     }
   ],
@@ -6113,235 +6113,235 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 8.08,
-    "end": 18.08
+    "start": 0.72,
+    "end": 10.72
   },
   {
-    "start": 18.08,
-    "end": 26.08
+    "start": 10.72,
+    "end": 18.72
   },
   {
-    "start": 26.08,
-    "end": 34.98
+    "start": 18.72,
+    "end": 27.62
   },
   {
-    "start": 34.98,
-    "end": 43.08
+    "start": 27.62,
+    "end": 35.72
   },
   {
-    "start": 43.08,
-    "end": 53.18
+    "start": 35.72,
+    "end": 45.82
   },
   {
-    "start": 53.18,
-    "end": 60.78
+    "start": 45.82,
+    "end": 53.42
   },
   {
-    "start": 60.78,
-    "end": 69.48
+    "start": 53.42,
+    "end": 62.12
   },
   {
-    "start": 69.48,
-    "end": 76.58
+    "start": 62.12,
+    "end": 69.22
   },
   {
-    "start": 76.58,
-    "end": 85.98
+    "start": 69.22,
+    "end": 78.62
   },
   {
-    "start": 85.98,
-    "end": 94.18
+    "start": 78.62,
+    "end": 86.82
   },
   {
-    "start": 94.18,
-    "end": 101.98
+    "start": 86.82,
+    "end": 94.62
   },
   {
-    "start": 101.98,
-    "end": 109.68
+    "start": 94.62,
+    "end": 102.32
   },
   {
-    "start": 109.68,
-    "end": 119.18
+    "start": 102.32,
+    "end": 111.82
   },
   {
-    "start": 119.18,
-    "end": 127.38
+    "start": 111.82,
+    "end": 120.02
   },
   {
-    "start": 127.38,
-    "end": 134.98
+    "start": 120.02,
+    "end": 127.62
   },
   {
-    "start": 134.98,
-    "end": 142.98
+    "start": 127.62,
+    "end": 135.62
   },
   {
-    "start": 142.98,
-    "end": 152.58
+    "start": 135.62,
+    "end": 145.22
   },
   {
-    "start": 152.58,
-    "end": 160.08
+    "start": 145.22,
+    "end": 152.72
   },
   {
-    "start": 160.08,
-    "end": 168.28
+    "start": 152.72,
+    "end": 160.92
   },
   {
-    "start": 168.28,
-    "end": 175.78
+    "start": 160.92,
+    "end": 168.42
   },
   {
-    "start": 175.78,
-    "end": 185.08
+    "start": 168.42,
+    "end": 177.72
   },
   {
-    "start": 185.08,
-    "end": 192.98
+    "start": 177.72,
+    "end": 185.62
   },
   {
-    "start": 192.98,
-    "end": 200.48
+    "start": 185.62,
+    "end": 193.12
   },
   {
-    "start": 200.48,
-    "end": 208.08
+    "start": 193.12,
+    "end": 200.72
   },
   {
-    "start": 208.08,
-    "end": 216.78
+    "start": 200.72,
+    "end": 209.42
   },
   {
-    "start": 216.78,
-    "end": 224.78
+    "start": 209.42,
+    "end": 217.42
   },
   {
-    "start": 224.78,
-    "end": 233.88
+    "start": 217.42,
+    "end": 226.52
   },
   {
-    "start": 233.88,
-    "end": 241.48
+    "start": 226.52,
+    "end": 234.12
   },
   {
-    "start": 241.48,
-    "end": 250.98
+    "start": 234.12,
+    "end": 243.62
   },
   {
-    "start": 250.98,
-    "end": 258.58
+    "start": 243.62,
+    "end": 251.22
   },
   {
-    "start": 258.58,
-    "end": 266.98
+    "start": 251.22,
+    "end": 259.62
   },
   {
-    "start": 266.98,
-    "end": 275.08
+    "start": 259.62,
+    "end": 267.72
   },
   {
-    "start": 275.08,
-    "end": 283.88
+    "start": 267.72,
+    "end": 276.52
   },
   {
-    "start": 283.88,
-    "end": 291.78
+    "start": 276.52,
+    "end": 284.42
   },
   {
-    "start": 291.78,
-    "end": 300.58
+    "start": 284.42,
+    "end": 293.22
   },
   {
-    "start": 300.58,
-    "end": 307.98
+    "start": 293.22,
+    "end": 300.62
   },
   {
-    "start": 307.98,
-    "end": 317.38
+    "start": 300.62,
+    "end": 310.02
   },
   {
-    "start": 317.38,
-    "end": 324.58
+    "start": 310.02,
+    "end": 317.22
   },
   {
-    "start": 324.58,
-    "end": 332.18
+    "start": 317.22,
+    "end": 324.82
   },
   {
-    "start": 332.18,
-    "end": 339.18
+    "start": 324.82,
+    "end": 331.82
   },
   {
-    "start": 339.18,
-    "end": 348.08
+    "start": 331.82,
+    "end": 340.72
   },
   {
-    "start": 348.08,
-    "end": 355.28
+    "start": 340.72,
+    "end": 347.92
   },
   {
-    "start": 355.28,
-    "end": 362.68
+    "start": 347.92,
+    "end": 355.32
   },
   {
-    "start": 362.68,
-    "end": 369.58
+    "start": 355.32,
+    "end": 362.22
   },
   {
-    "start": 369.58,
-    "end": 377.98
+    "start": 362.22,
+    "end": 370.62
   },
   {
-    "start": 377.98,
-    "end": 384.68
+    "start": 370.62,
+    "end": 377.32
   },
   {
-    "start": 384.68,
-    "end": 391.68
+    "start": 377.32,
+    "end": 384.32
   },
   {
-    "start": 391.68,
-    "end": 398.68
+    "start": 384.32,
+    "end": 391.32
   },
   {
-    "start": 398.68,
-    "end": 407.38
+    "start": 391.32,
+    "end": 400.02
   },
   {
-    "start": 407.38,
-    "end": 413.88
+    "start": 400.02,
+    "end": 406.52
   },
   {
-    "start": 413.88,
-    "end": 421.58
+    "start": 406.52,
+    "end": 414.22
   },
   {
-    "start": 421.58,
-    "end": 428.68
+    "start": 414.22,
+    "end": 421.32
   },
   {
-    "start": 428.68,
-    "end": 436.88
+    "start": 421.32,
+    "end": 429.52
   },
   {
-    "start": 436.88,
-    "end": 442.48
+    "start": 429.52,
+    "end": 435.12
   },
   {
-    "start": 442.48,
-    "end": 447.98
+    "start": 435.12,
+    "end": 440.62
   },
   {
-    "start": 447.98,
-    "end": 453.28
+    "start": 440.62,
+    "end": 445.92
   },
   {
-    "start": 453.28,
-    "end": 473.98
+    "start": 445.92,
+    "end": 466.62
   },
   {
-    "start": 473.98,
-    "end": 477.461
+    "start": 466.62,
+    "end": 470.094
   }
 ];
