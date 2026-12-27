@@ -86,9 +86,7 @@ html { touch-action: manipulation; }
     translate: 0 -100%;
   }
 }
-.app-stage { transition: transform 200ms cubic-bezier(.2,.8,.2,1); }
 body.queue-open { overflow: hidden; }
-body.queue-open .app-stage { transform: none; }
 
 .app-stage {
   position: relative;
@@ -453,11 +451,21 @@ body.queue-open .app-stage { transform: none; }
 }
 
 @media (min-width: 1101px) {
+  /* Share follows the divider on both the faster exit and the entrance. */
+  body { --queue-slide: 180ms cubic-bezier(.4,0,1,1); }
+  body.queue-open { --queue-slide: 200ms cubic-bezier(.2,.8,.2,1); }
   body.queue-open { overflow: visible; }
-  body.queue-open .app-stage {
+  .app-stage :is(.song-hero, .song-root) {
+    transition: transform 200ms cubic-bezier(.2,.8,.2,1);
+  }
+  body.queue-open .app-stage :is(.song-hero, .song-root) {
     transform: translateX(calc(-1 * var(--queue-panel-shift)));
   }
   body.queue-open .audio-player { transform: none; }
+  body.queue-open :is(#songShare, .song-control-status) {
+    translate: calc(-1 * var(--queue-panel-width)) 0;
+  }
+  .queue-sheet-tools { padding-bottom: 8px; }
   .queue-sheet {
     top: calc(var(--app-viewport-top) + var(--app-safe-top));
     right: 0;
@@ -466,10 +474,10 @@ body.queue-open .app-stage { transform: none; }
     width: var(--queue-panel-width);
     height: var(--queue-available-height);
     border-left: 1px solid rgba(244, 234, 208, 0.16);
-    animation: queue-sheet-in-right 200ms cubic-bezier(.2,.8,.2,1);
+    animation: queue-sheet-in-right var(--queue-slide);
   }
   .queue-sheet.is-closing {
-    animation: queue-sheet-out-right 180ms cubic-bezier(.4,0,1,1) both;
+    animation: queue-sheet-out-right var(--queue-slide) both;
   }
   .queue-list { width: 100%; }
   @keyframes queue-sheet-in-right {
@@ -502,7 +510,8 @@ body.queue-open .app-stage { transform: none; }
   .app-view-out-right,
   .app-view-in-right,
   .app-view-out-left { animation: none; }
-  .app-stage,
+  .app-stage :is(.song-hero, .song-root),
+  .song-control-status,
   .audio-player { transition: none; }
   .line-source,
   .line-roman,

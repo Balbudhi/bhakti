@@ -1081,6 +1081,11 @@ function shouldUseNativeShare() {
 }
 
 function setupTopControls() {
+  // The playlist pans the header and lyrics. Keep the fixed controls in
+  // the song view for navigation, outside both transformed regions.
+  const controls = document.querySelector(".song-hero > .song-top-controls");
+  if (controls) controls.parentElement.before(controls);
+
   // Support both the stable ids and class hooks so markup can be rendered by
   // older generated pages while the catalogue updates.
   const shareButton = document.getElementById("songShare") || document.querySelector(".song-share");

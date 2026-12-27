@@ -178,6 +178,11 @@ Keep the established devotional typography, dedication, reading column and playe
 geometry as the baseline. A filter changes the catalogue and belongs beside
 search; its choices may reveal compactly below it. An action on one song belongs
 next to that song and floats temporarily without changing the list's geometry.
+With the playlist on the right, keep the lock fixed in the upper left while
+the lyrics pan. Measure Share and its confirmation from the playlist divider
+with the same insets they use at the window edge. Leave as much red below the
+playlist controls as above them, even when a row scrolls underneath.
+
 The full playlist is a listening view and keeps its existing responsive sheet /
 right-panel behavior. Do not apply one disclosure pattern to all three simply
 because it is easy to implement. Check both the closed and open compositions,

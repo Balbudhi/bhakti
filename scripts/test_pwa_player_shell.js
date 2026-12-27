@@ -187,6 +187,32 @@ test('word meanings are available before activation and follow keyboard focus',a
   } finally {app.dom.window.close();}
 });
 
+test('desktop playlist pans the reader without capturing the fixed controls', async () => {
+  const {dom, w, d} = await boot({ios:false});
+  try {
+    w.matchMedia = query => ({matches: query === '(min-width: 1101px)'});
+    d.dispatchEvent(new w.CustomEvent('bhakti:add-to-queue', {detail:{song:w.BHAKTI_SONGS[0],position:'end'}}));
+    d.querySelector('[aria-controls="queueSheet"]').click();
+    const css = d.createElement('style');
+    css.textContent = read('assets/app.css');
+    d.head.append(css);
+    const desktop = [...css.sheet.cssRules].find(r => r.conditionText === '(min-width: 1101px)');
+    const rules = [...desktop.cssRules].filter(r => r.selectorText);
+    const pan = rules.find(r => r.style.transform.includes('--queue-panel-shift'));
+    for (const selector of ['.song-title', '.song-root'])
+      assert.ok(d.querySelector(selector).closest(pan.selectorText), selector);
+    for (const id of ['songSync', 'songShare'])
+      assert.equal(d.getElementById(id).closest(pan.selectorText), null, id + ' must stay viewport-fixed');
+    const inset = rules.find(r => r.style.translate?.includes('--queue-panel-width'));
+    assert.ok(d.getElementById('songShare').matches(inset.selectorText));
+    assert.ok(!d.getElementById('songSync').matches(inset.selectorText));
+    const tools = d.querySelector('.queue-sheet-tools');
+    assert.ok(rules.some(r => tools.matches(r.selectorText) && r.style.paddingBottom === '8px'));
+    d.querySelector('[aria-controls="queueSheet"]').click();
+    assert.ok(!d.getElementById('songShare').matches(inset.selectorText));
+  } finally { dom.window.close(); }
+});
+
 test('playlist keyboard access follows the panel across mobile and desktop widths',async()=>{
   for(const ios of [true,false]) {
     const app=await boot({ios});const {w,d,player}=app;

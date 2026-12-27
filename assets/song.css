@@ -91,7 +91,8 @@ html, body {
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
   touch-action: manipulation;
-  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease, transform 120ms ease;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease, transform 120ms ease,
+    translate var(--queue-slide, 0s);
   z-index: 45;
 }
 /* Named for the same reason as --song-control-top: app.css subtracts the
@@ -127,6 +128,7 @@ html, body {
    screen-wide banner. It exists only after a desktop copy attempt. */
 .song-control-status {
   position: fixed;
+  transition: translate var(--queue-slide, 0s);
   top: calc(var(--song-control-top) + 52px);
   right: max(16px, calc(10px + env(safe-area-inset-right)));
   z-index: 46;
