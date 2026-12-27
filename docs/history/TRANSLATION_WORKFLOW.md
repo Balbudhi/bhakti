@@ -2,6 +2,9 @@
 
 > Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
 
+In the historical examples, `$PRIVATE_DIR` refers to a private working directory
+outside the repository.
+
 Reference for the older model pipeline. [ADD_A_SONG.md](../ADD_A_SONG.md) is the
 maintained editorial authority and ordinary song procedure. Its current translation,
 popup, language-evidence and subject-tag rules govern this pipeline too. The dated
@@ -421,7 +424,7 @@ identity stays separate from the protected song: source-only generation never
 receives the owner reference English as an answer. Preparation is free:
 
 ```sh
-python3 scripts/benchmark_translation_prompt.py --output-dir /private/path/benchmark
+python3 scripts/benchmark_translation_prompt.py --output-dir $PRIVATE_DIR/benchmark
 ```
 
 Paid execution requires an explicit dollar limit, call limit and original run
@@ -579,13 +582,13 @@ queries:
 
 ```sh
 python3 scripts/dictionary_corpus.py acquire \
-  --queries /private/path/native-queries.json --cache /private/path/platts-cache
-python3 scripts/dictionary_corpus.py platts-cache /private/path/platts-cache \
-  --output /private/path/platts-candidates.json
-python3 scripts/dictionary_corpus.py csl /private/path/mw.json \
-  --code mw --edition 1899 --output /private/path/mw-candidates.json
+  --queries $PRIVATE_DIR/native-queries.json --cache $PRIVATE_DIR/platts-cache
+python3 scripts/dictionary_corpus.py platts-cache $PRIVATE_DIR/platts-cache \
+  --output $PRIVATE_DIR/platts-candidates.json
+python3 scripts/dictionary_corpus.py csl $PRIVATE_DIR/mw.json \
+  --code mw --edition 1899 --output $PRIVATE_DIR/mw-candidates.json
 python3 scripts/bhakti_lexical_retrieval.py build \
-  --lexicon /private/path/reviewed-corpus.json --index /private/path/lexical.sqlite
+  --lexicon $PRIVATE_DIR/reviewed-corpus.json --index $PRIVATE_DIR/lexical.sqlite
 ```
 
 Acquisition makes dictionary HTTP requests, not model calls. Inspect its error/gap
@@ -678,7 +681,7 @@ order. Dry preparation makes no model calls:
 
 ```sh
 python3 scripts/bhakti_library_pass.py --root /path/to/bhakti \
-  --catalogue-ref COMMIT_SHA --state-dir /private/path/library-run
+  --catalogue-ref COMMIT_SHA --state-dir $PRIVATE_DIR/library-run
 ```
 
 To activate the reviewed index and bounded lazy embeddings, set these variables
@@ -686,9 +689,9 @@ before building the run inventory. Replace the numeric placeholders with the
 approved allowances; the deadline is an absolute Unix timestamp.
 
 ```sh
-export BHAKTI_LEXICON_PATH=/private/path/reviewed-corpus.json
-export BHAKTI_LEXICAL_INDEX=/private/path/lexical.sqlite
-export BHAKTI_EMBEDDING_LEDGER=/private/path/embedding-ledger.json
+export BHAKTI_LEXICON_PATH=$PRIVATE_DIR/reviewed-corpus.json
+export BHAKTI_LEXICAL_INDEX=$PRIVATE_DIR/lexical.sqlite
+export BHAKTI_EMBEDDING_LEDGER=$PRIVATE_DIR/embedding-ledger.json
 export BHAKTI_EMBEDDING_BUDGET_USD=APPROVED_EMBEDDING_USD
 export BHAKTI_EMBEDDING_MAX_CALLS=APPROVED_EMBEDDING_CALLS
 export BHAKTI_EMBEDDING_DEADLINE_AT=ABSOLUTE_UNIX_DEADLINE
@@ -699,7 +702,7 @@ bounded execution flags:
 
 ```sh
 python3 scripts/bhakti_library_pass.py --root /path/to/bhakti \
-  --catalogue-ref COMMIT_SHA --state-dir /private/path/library-run \
+  --catalogue-ref COMMIT_SHA --state-dir $PRIVATE_DIR/library-run \
   --execute --all --budget-usd APPROVED_CHAT_USD --max-calls APPROVED_CHAT_CALLS \
   --deadline-seconds 1800 --timeout 600
 ```
@@ -708,7 +711,7 @@ Use `--slugs patta-bola-vrksha-se rehna-nahi-isa-desa` instead of `--all` for th
 subset. Model flags are `--model` and `--pro-model`; use only a route the bounded
 client supports. `--flags` accepts a JSON object keyed by published slug; an
 explicit `audio` flag requests the supported source route, not a promise that
-missing source evidence can be repaired. `--source-reuse-maps /private/path/maps.json`
+missing source evidence can be repaired. `--source-reuse-maps $PRIVATE_DIR/maps.json`
 accepts a JSON object mapping a published slug to its reviewed source-reuse map
 path; those exact file hashes are frozen into the run identity. The source adapter and reviewed
 source-equivalence map integration must be ready for the selected case; unsupported

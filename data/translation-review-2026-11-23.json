@@ -2424,7 +2424,7 @@
       "lineId": "line-038",
       "reason": "Local Sundarakāṇḍa5.49 confirms reflexive nija; commentarial renderings vary in explicit possessor. Preserve current his own rather than impose an unverified name.",
       "evidence": [
-        "~/.config/bhakti/ramayana-library/raw/ramcharitmanas-github/sundarkanda.json",
+        "Rāmacaritamānasa, Sundarakāṇḍa (ramcharitmanas-github, sundarkanda.json)",
         "https://hi.wikisource.org/wiki/पृष्ठ:रामचरितमानस.pdf/९१०"
       ]
     },
@@ -2673,7 +2673,7 @@
       "sourceEvidence": "ಫುಲ್ಲನಾಭನಲ್ಲಿ ಎನ್ನ",
       "certainty": "high_cross_line_english_defect",
       "status": "repaired",
-      "followup": "Applied in local-evidence/applied-a-h.json; exact source/local links retained."
+      "followup": "Applied in the A–H review batch. The original private record retains the source references."
     },
     {
       "slug": "biduvenenayya-hanuma",
@@ -2684,7 +2684,7 @@
       "sourceEvidence": "ಮನಸ ನೀ ನಿಲ್ಲಿಸೊ ತನಕ",
       "certainty": "high_cross_line_english_defect",
       "status": "repaired",
-      "followup": "Applied in local-evidence/applied-a-h.json; exact source/local links retained."
+      "followup": "Applied in the A–H review batch. The original private record retains the source references."
     },
     {
       "slug": "chala-patha-ra-geeta",
@@ -2751,7 +2751,7 @@
       "certainty": "high",
       "category": "iast_consistency",
       "status": "repaired",
-      "followup": "Applied in local-evidence/applied-a-h.json; exact source/local links retained."
+      "followup": "Applied in the A–H review batch. The original private record retains the source references."
     },
     {
       "slug": "doi-kar-teka-hei-matha",
@@ -2760,7 +2760,7 @@
       "certainty": "high",
       "category": "iast_consistency",
       "status": "repaired",
-      "followup": "Applied in local-evidence/applied-a-h.json; exact source/local links retained."
+      "followup": "Applied in the A–H review batch. The original private record retains the source references."
     },
     {
       "slug": "durga-chalisa",
@@ -2769,7 +2769,7 @@
       "certainty": "high",
       "category": "iast_consistency",
       "status": "repaired",
-      "followup": "Applied in local-evidence/applied-a-h.json; exact source/local links retained."
+      "followup": "Applied in the A–H review batch. The original private record retains the source references."
     },
     {
       "slug": "ganapat-vighna-haran",
@@ -2918,7 +2918,7 @@
       },
       "certainty": "source_parse_uncertain",
       "status": "repaired",
-      "followup": "Applied in local-evidence/applied-a-h.json; exact source/local links retained."
+      "followup": "Applied in the A–H review batch. The original private record retains the source references."
     },
     {
       "slug": "hanuman-bahuk",
@@ -3116,7 +3116,7 @@
       },
       "certainty": "source_parse_uncertain",
       "status": "repaired",
-      "followup": "Applied in local-evidence/applied-a-h.json; exact source/local links retained."
+      "followup": "Applied in the A–H review batch. The original private record retains the source references."
     },
     {
       "slug": "hanuman-bahuk",
@@ -3209,7 +3209,7 @@
       },
       "certainty": "source_parse_uncertain",
       "status": "repaired",
-      "followup": "Applied in local-evidence/applied-a-h.json; exact source/local links retained."
+      "followup": "Applied in the A–H review batch. The original private record retains the source references."
     },
     {
       "slug": "hanuman-bahuk",
@@ -3482,7 +3482,7 @@
       },
       "certainty": "source_parse_uncertain",
       "status": "repaired",
-      "followup": "Applied in local-evidence/applied-a-h.json; exact source/local links retained."
+      "followup": "Applied in the A–H review batch. The original private record retains the source references."
     },
     {
       "slug": "hanuman-bhajan-hariharan",
@@ -3541,7 +3541,7 @@
       "status": "open_pronoun_interpretation",
       "followup": "Local Sundarakāṇḍa5.49 confirms reflexive nija; commentarial renderings vary in explicit possessor. Preserve current his own rather than impose an unverified name.",
       "sources": [
-        "~/.config/bhakti/ramayana-library/raw/ramcharitmanas-github/sundarkanda.json",
+        "Rāmacaritamānasa, Sundarakāṇḍa (ramcharitmanas-github, sundarkanda.json)",
         "https://hi.wikisource.org/wiki/पृष्ठ:रामचरितमानस.pdf/९१०"
       ]
     },
@@ -3590,7 +3590,7 @@
       "status": "closed_criticism_not_supported",
       "followup": "Local Sundarakāṇḍa5.53 and the printed Gita Press text retain karata rāja as Rāvaṇa’s speech. The premise that this must be a historical kingship claim by the narrator was mistaken. Do not overwrite the speaker’s wording with inferred royal prosperity.",
       "sources": [
-        "~/.config/bhakti/ramayana-library/raw/ramcharitmanas-github/sundarkanda.json",
+        "Rāmacaritamānasa, Sundarakāṇḍa (ramcharitmanas-github, sundarkanda.json)",
         "https://elibrary.gcecj.org/public/images/post/1714987480.sunderkand-paath-hindi%20.pdf"
       ]
     },
@@ -3719,8 +3719,8 @@
       "changed": true,
       "evidence": [
         "https://ws.alagappauniversity.ac.in/CDOE/Media/download/SLM/235112__PG_M.A._Tamil-Ara%20ilkkiyanagalum.pdf printed p111 PDF p115",
-        "local-evidence/kolaru-alagappa.pdf",
-        "local-evidence/kolaru-source-page.png"
+        "Private record: bhakti-kolaru-alagappa.pdf",
+        "Private record: bhakti-kolaru-source-page.png"
       ],
       "sourceQuote": "அடர்ந்து கருத்த வன்னி மலரையும்",
       "proposedEnglish": "{4:having adorned}{3: His crown with}{0: dark, dense}{1: Indian mesquite}{2: and golden shower blossoms,}{6: entered}{4: my}{5: heart;}{7: therefore,}",

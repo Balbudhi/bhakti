@@ -16,7 +16,7 @@ entrance and inbox retry/import behavior. Codex in-app Browser checks covered
 the former long-hold entrance. The owner subsequently reported that iPhone
 selection/callouts intercepted it; desktop held-click evidence did not establish
 phone usability. Authenticated layout used a localhost fixture; it
-is not evidence of owner enrollment. platform enrollment and physical iPhone
+is not evidence of owner enrollment. Passkey enrollment and physical iPhone
 Now Playing behavior require a physical device.
 
 The isolated release's 265-song contract audit and Python compilation passed.

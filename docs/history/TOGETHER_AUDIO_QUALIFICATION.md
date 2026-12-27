@@ -51,7 +51,7 @@ After that transport failure, six explicitly authorized requests with the named
 User-Agent all returned HTTP 200. No further audio requests were made.
 Thus 12 HTTP attempts occurred, six with returned inference output, representing
 six minutes of successfully submitted clips. Actual billing was not measured.
-The diagnostic script was kept at `/tmp/probe_together_audio.py`, outside the
+The diagnostic script was kept privately as `probe_together_audio.py`, outside the
 production code. No unused production adapter was added.
 
 | Song | Absolute window (s) | HTTP | Returned segments | Returned words |
@@ -114,8 +114,8 @@ each JSON also records SHA-256 values for its audio source and clip.
 | `songs/mera-man-lochai/.transcription/together-pilot/offset-810-named-ua.json` | `0248d67c8f8981995df9697e6bce43de27c29d2bc05b09f08cff08b34a9936e6` |
 | `songs/mera-man-lochai/.transcription/together-pilot/offset-830-named-ua.json` | `2adcea5488a13555c374a0fd5981837ebb2a2f74d18208a0c080268ec5d447e5` |
 
-The compact diagnostic summary is local at
-`local-evidence/together-whisper-pilot-summary.json`.
+The private diagnostic summary was named
+`bhakti-together-whisper-pilot-summary.json`.
 
 ## Provider documentation
 

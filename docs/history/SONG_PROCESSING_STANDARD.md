@@ -213,7 +213,7 @@ The English carries what the line says and does: its image, agency, wordplay, fe
 and argument, in natural English that reads well as it is sung. Literal means that
 nothing is lost or added, not that Sanskrit or Hindi word order and construction are
 copied. For Sanskrit, settle senses with the prakriya kit
-(`~/.config/bhakti/prakriya/docs/GITA_KIT.md`) and follow the English procedure in
+(`docs/GITA_KIT.md` in Prakriyā) and follow the English procedure in
 vedanta-timeline `docs/gita_briefs/ENGLISH_CRAFT.md`; grammatical correctness alone is
 not approval.
 
@@ -565,8 +565,7 @@ BHAKTI_GEMINI_PROVIDER=openrouter python3 scripts/bhakti_pipeline.py --publish -
 
 Direct Google uses its official OpenAI-compatible audio and structured-output
 endpoint. Supply the key through `GEMINI_API_KEY`, or store it in an owner-only
-file with mode `0600` and name that file in `GEMINI_API_KEY_FILE`
-(default: `~/.config/bhakti/gemini.key`):
+file with mode `0600` and name that file in `GEMINI_API_KEY_FILE`.
 
 ```sh
 BHAKTI_GEMINI_PROVIDER=google python3 scripts/bhakti_pipeline.py --publish --url URL

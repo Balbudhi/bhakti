@@ -263,8 +263,7 @@ The Together investigation remains recorded below as historical evidence: its
 six Whisper clips omitted/corrupted performed text, and its text candidates did
 not meet the editorial standard. No Together proposal was adopted.
 
-OpenRouter/Gemini was restored in `b1c90598` after the owner's credits were
-replenished. The bounded Gemini 3.7/3.8 comparison does not establish an overall
+OpenRouter/Gemini was restored in `b1c90598`. The bounded Gemini 3.7/3.8 comparison does not establish an overall
 winner; keep 3.7 as the production baseline and independently review outputs.
 The new candidates' semantic failures must not overwrite the already reviewed
 Gurbāṇī wording. Every-line first-syllable listening and the four new readers
@@ -431,22 +430,10 @@ returns exactly nine readers; searching the old title “Gagan Mein Thaal” fin
 the renamed reader. This verifies these visible interactions, not every lyric
 seek or a renewed comparison with the audio.
 
-At that earlier checkpoint, the service declined further requests. All 13
-prepared song directories have both original listener audio formats, and all
-fresh stage directories remain empty: there is no running pipeline to wait on.
-The previous goal turn made progress by publishing the editorial slice; this
-continuation completed the previously unavailable visual checks.
-
-## Historical dependency audit (before the Together instruction)
-
-The original goal turn and both subsequent continuations confirmed the same
-unavailable service. The intervening turns completed editorial
-publication and browser verification; no authorized independent work remains
-that can establish audio accuracy or produce the four new readers. The latest
-check confirms 13 prepared jobs, zero fresh pipeline artifacts, and zero new
-public readers. There is no running pipeline to wait for. Resume after credits
-are restored; do not mark the full objective complete or substitute a different
-transcription provider.
+OpenRouter processing was unavailable during the earlier review and two follow-ups.
+All 13 jobs had both original listener formats, but no new processing artifacts
+or readers. The editorial changes and browser verification were complete.
+Audio accuracy and the four proposed readers remained unverified.
 
 ## Reviewed subject tags
 
@@ -504,7 +491,7 @@ with HTTP 400 `model_not_available`. Its
 [official model page](https://www.together.ai/models/qwen3-next-80b-a3b-instruct)
 requires a dedicated deployment. No endpoint was deployed, no retries were
 made, and no default was changed. Earlier Qwen3.6-Plus access was blocked by the
-account's third-party data-sharing policy; that policy was left unchanged.
+existing data-sharing policy, which was left unchanged.
 
 Private raw audio trials remain under song-local `.transcription/together-pilot/`.
 The isolated workspace preserves text qualification and Qwen response packets;

@@ -6,7 +6,7 @@ Research date: 2026-11-15. This is an assistant annotation exercise, not indepen
 
 ## Input integrity and boundaries
 
-Six files in `local-evidence/notice-20261115/songs/<slug>/data.js` were fetched from `https://bhakti.eeshan.xyz/songs/<slug>/data.js` and compared byte-for-byte with the local file: all six matched. Their public status fields are reviewed/audio-reviewed and reviewed/gloss-derived literal/word-gloss-reviewed. These fields establish the public editorial baseline, not an independent guarantee of correctness. Accepted English below is copied after removing display-token markup; it has not been revised.
+Six readers fetched from `https://bhakti.eeshan.xyz/songs/<slug>/data.js` matched their local `songs/<slug>/data.js` files byte for byte. Their public status fields are reviewed/audio-reviewed and reviewed/gloss-derived literal/word-gloss-reviewed. These fields establish the public editorial baseline, not an independent guarantee of correctness. Accepted English below is copied after removing display-token markup; it has not been revised.
 
 | Song | Language label | Unique line records / sequence entries | Public data SHA256 |
 |---|---|---|---|

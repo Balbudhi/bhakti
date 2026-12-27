@@ -2,7 +2,8 @@
 
 > Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../AGENTS.md#documents).
 
-Dated entries record historical decisions. Current tag selection follows
+Dated entries record historical decisions. Evidence labels beginning with `bhakti-`
+identify private review runs and are not repository paths. Current tag selection follows
 [the devotional discovery procedure](../ADD_A_SONG.md#subject-tags-are-a-separate-review)
 and the [7 December review](#devotional-discovery-tag-review--7-december-2026);
 earlier assembly/manifestation eligibility examples are superseded.
@@ -465,7 +466,7 @@ needs, 243 needing review, and 9 held because their working readers differ from
 the committed versions. These are routing states, not judgments that 243 songs
 have bad translations. All 11 detected repair states concern missing/changed
 saved segment occurrences; their source merge precedes semantic review. The
-private records are `local-evidence/library-inventory-c39757e9/{inventory,queue}.json`.
+private records are `bhakti-library-inventory-c39757e9/{inventory,queue}.json`.
 Unpublished folders and the nine existing working changes remain preserved.
 
 Current step: finish the connected pipeline before further content releases.
@@ -495,7 +496,7 @@ before writing at `source entry not bound to exact language/token` after citing
 real discovered dictionary IDs. Tamil stopped at invalid source-discovery
 decision IDs in its first glossary. The Hindi glossary still adds an unsupported
 qualifier; the new writer/reviewer checks were not reached. Preserve the terminal
-run at `local-evidence/source-first-qualification/actual-task4-run` and diagnose from
+run at `bhakti-source-first-qualification/actual-task4-run` and diagnose from
 its saved responses before any continuation. Confirmed tracked spending is
 $3.812688375, with the two earlier unknown reservations unchanged. These results
 do not qualify translation quality or complete the library repair.
@@ -524,7 +525,7 @@ unbuilt readers. Next: qualify the complete writer and reviewer on actual
 output. No full-library repair or further public content change is claimed.
 
 The new task-5 saved-draft reviewer diagnostic completed one call at
-`local-evidence/task5-review-qualification/actual-run`: $0.1121805, settled, no
+`bhakti-task5-review-qualification/actual-run`: $0.1121805, settled, no
 generation/audio/embedding/source requests or publication. Confirmed tracked
 spending is $3.924868875; the earlier $0.139404 and $0.1625655 unknown reservations
 remain separate. It correctly distinguishes the supported first “True” from the
@@ -542,7 +543,7 @@ then demonstrate the full generation/review/repair path before the library pass.
 
 The reviewer now retains the failed excerpt's original neighboring lines. One
 bounded review of the unchanged paid draft has finished at
-`local-evidence/saved-writer-review/actual-run/`: one parsed call, $0.070053,
+`bhakti-saved-writer-review/actual-run/`: one parsed call, $0.070053,
 no glossary/writer/embedding/source-HTTP calls. It identifies the unsupported
 `true` separately in the popup and English. It also demands repetition of Kabīr's
 name in an already explanatory popup and treats a list of alternative English
@@ -581,7 +582,7 @@ decisions earlier. Compile and whitespace checks pass. The public contract audit
 remains 268 ready, one catalogue/tag mismatch and six unbuilt legacy readers.
 
 The shared changes are committed as `ef7a2bd4`. The authentic historical Rehnā
-trial has now run in `local-evidence/library-real-qualification/actual-run/` and
+trial has now run in `bhakti-library-real-qualification/actual-run/` and
 stopped before its first audit response. The unchanged source has 11 definitions
 and 24 performance events. Under the $0.70 text/10-call, $0.01 embedding/8-call
 and 600-second run bounds, the first request reached its 180-second hard timeout
@@ -601,10 +602,10 @@ under the same model, reasoning setting and provider route. The timeout's cause
 remains unknown; neither size nor high reasoning alone explains those observations.
 The failed prompt's repeated literal/token fields total only 1,369 characters.
 No production batching or reasoning change follows from this one timeout.
-Evidence: `local-evidence/audit-timeout-diagnosis/REPORT.md`.
+Evidence: `bhakti-audit-timeout-diagnosis/REPORT.md`.
 
 The fresh two-row trial through the actual source-only benchmark caller has now
-finished in `local-evidence/audit-timeout-diagnosis/next-experiment/actual-run/`.
+finished in `bhakti-audit-timeout-diagnosis/next-experiment/actual-run/`.
 All source-only neighbors and scoped Kabīr naming reached the models; the old
 English and glosses did not. Three text calls cost $0.203946 and one embedding
 call $0.00015705, all settled, under the $0.50/$0.01 caps. The writer and reviewer
@@ -654,7 +655,7 @@ but still endorsed `true dwelling`, marked all second-line components supported,
 and did not account for frame-level `only`. It also requested human review while
 returning no unresolved-evidence issue and marking the writer reservation resolved.
 The review contract rejected that contradiction. The private terminal run is
-`local-evidence/pro-review-qualification/actual-run/`; its raw response is retained,
+`bhakti-pro-review-qualification/actual-run/`; its raw response is retained,
 with no accepted translation, retry, new glossary/writer or embedding calls.
 This does not qualify Pro as a remedy for the semantic false pass. Confirmed
 tracked qualification spending is now $3.570344625; the two earlier unknown
@@ -678,7 +679,7 @@ frames, pass the frozen matching criteria, and have clock brackets below 30 ms.
 Rehna native Opus/AAC and both canonical files have zero-compatible clock
 intervals. Aao native AAC is 43.904–53.754 ms ahead of its canonical decoded axis;
 zero is excluded. Evidence is retained in
-`local-evidence/audio-origin-review/BROWSER_RESULTS.md` and the hash-bound raw capture
+`bhakti-audio-origin-review/BROWSER_RESULTS.md` and the hash-bound raw capture
 and `browser-analysis.json`. This is file-specific playback evidence, not model
 timestamp or sung-onset certification. Do not shift existing times without their
 original axis; the remaining nonzero-AAC files have not been empirically played.
@@ -711,11 +712,11 @@ $0.01/one-call cap; the provider returned HTTP 200 but exhausted its 512-token
 completion limit (498 reported completion tokens, including 487 reasoning tokens),
 leaving truncated JSON. The ledger records `invalid-response` and $0.00215925;
 no retry ran and no timestamp is accepted from the partial response. The terminal
-evidence is `local-evidence/canonical-model-clock/run/`. This demonstrates an
+evidence is `bhakti-canonical-model-clock/run/`. This demonstrates an
 insufficient completion allowance for that response, not acoustic success or
 failure. The original native experiment and all listener/timing files are unchanged.
 
-The single follow-up in `local-evidence/canonical-model-clock-2048/run/` preserves
+The single follow-up in `bhakti-canonical-model-clock-2048/run/` preserves
 that exact attachment, prompt and schema and raises only the payload's completion
 allowance to 2,048 tokens, under a $0.02/one-call/180-second cap. It returned a
 complete answer after 7.295 seconds at $0.002598: markers at 4.92 and 8.16 seconds,
@@ -728,7 +729,7 @@ reservations above. Actual sung-onset qualification remains open; this synthetic
 marker result neither certifies nor disproves lyric-specific onset performance.
 
 The subsequent real Rehnā two-occurrence timing trial finished in
-`local-evidence/rehna-timing-qualification/capped/run/`. The actual production timing
+`bhakti-rehna-timing-qualification/capped/run/`. The actual production timing
 unit received independent 110–155 and 100–155 second canonical clips, exact
 ordered source targets and neighboring source context, without previous timing
 answers. Both Flash responses parsed within the two-call, $0.05, 180-second bounds
@@ -747,10 +748,9 @@ session's Codex computer-use state has no browsers and creating `iab` returns
 This blocks that visual/playback check, not ongoing translation implementation.
 
 The bounded connected text comparison finished privately in
-`local-evidence/connected-qualification/real-run-preparation/`, under the unchanged
+`bhakti-connected-qualification/real-run-preparation/`, under the unchanged
 $1 text/eight-call and $0.05 embedding/twelve-call ceilings. Provider access was
-rechecked successfully; the account reported an undisclosed balance before this
-run. That account-wide balance is not a task spending attribution. The previous
+rechecked successfully. The previous
 uncertain diagnostic reservation remains untouched. Six parsed calls cost
 $0.41264775; no dictionary HTTP or embedding calls ran. All original reader,
 source, timing and owner references remain unchanged. Task-accounted confirmed
@@ -807,7 +807,7 @@ validator's aggregate four-word limit. This contract mismatch now needs a bounde
 local solution; replaying the same model call is not that solution. The provisional
 popup says `resting place`, but the frame still adds `only genuine` and `sole true`.
 No writer or independent model review ran, and no public content changed.
-The run is terminal at `local-evidence/rehna-clause-qualification/live-comparison/`.
+The run is terminal at `bhakti-rehna-clause-qualification/live-comparison/`.
 Confirmed task spending after it is $3.053686475, with the earlier unknown
 reservation still separate. Actual dictionary/embedding quality remains unproven.
 
@@ -820,7 +820,7 @@ the actual failed glossary and an authentic all-POS WordNet subset; the joined
 Platts entry for ṭhikānā from two queries with no gaps. That is adapter evidence,
 not evidence consumed by the earlier stopped run. The new two-row comparison
 under the corrected policy is terminal at
-`local-evidence/rehna-clause-qualification/query-budget-comparison/`. It consumed
+`bhakti-rehna-clause-qualification/query-budget-comparison/`. It consumed
 source-dictionary and English evidence plus four embedding requests, but did not
 qualify. Two parsed text calls cost $0.12955725 and embeddings $0.00122535.
 The writer still rendered `true resting place` and requested human review.
@@ -858,7 +858,7 @@ from the canonical copies' playback origins. The remaining native AAC fixture
 clamps a requested late seek and misses the second landmark; it is unresolved.
 This is local browser evidence, not a model-timestamp certificate or a song
 listening audit. Raw traces and analysis are retained privately under
-`local-evidence/browser-clock-qualification/`. Historical timing reuse remains held.
+`bhakti-browser-clock-qualification/`. Historical timing reuse remains held.
 The subsequent model-origin diagnostic stopped after its first AAC response,
 costing $0.001713. Returned clicks at 3.98/8.88 seconds fit neither the measured
 decoded landmarks (2.021396/9.021396) nor native presentation landmarks
@@ -867,7 +867,7 @@ also confused the provider display name with its request routing slug; the raw
 response was independently reconciled without replay or editing paid history.
 The other three planned calls did not run. This fixture did not qualify the
 model clock, and no song timestamps may be shifted on its authority. Evidence is
-in `local-evidence/model-clock-qualification/OBSERVED_RESULT.json`. Confirmed task
+in `bhakti-model-clock-qualification/OBSERVED_RESULT.json`. Confirmed task
 spending before the subsequent query-budget comparison was $3.055399475; the earlier unknown
 reservation is unchanged.
 The optional historical transform consumer is integrated with 65 relevant local
@@ -1006,9 +1006,7 @@ whole-library quality claim.
 The remaining Rehnā diagnostic was isolated with a $0.30/two-call allowance,
 keeping the original experiment's eight-call limit. Its first HTTP worker exited
 without a saved response; the $0.139404 reservation remains unresolved and was
-not replayed. Account usage increased only by the six confirmed calls at the
-latest check: an undisclosed balance; task-accounted confirmed spending is
-$2.619542225. Treat the unknown reservation separately from confirmed spending.
+not replayed. Six confirmed calls brought recorded task spending to $2.619542225. Treat the unknown reservation separately from confirmed spending.
 
 Boundary, source-adoption and lexical-support changes are still private review
 work. New boundary activation needs the ordinary CLI's bounded-run setup and a
@@ -1210,8 +1208,7 @@ The latest published editorial batch changed 72 definitions across 12 readers
 (`c043b7f6`); it did not freshly validate their audio.
 
 Broad paid processing remains stopped while the semantic reviewer is qualified.
-Account rechecked 23 October 2026 at 03:27 UTC: an undisclosed balance;
-recorded task spending $2.148176225. No new paid calls in this continuation.
+As of 23 October 2026 at 03:27 UTC, recorded task spending was $2.148176225. No new paid calls in this continuation.
 The earlier $4 figure was a run cap, not the price of a song. Do not resume
 Pattā's prepared timing continuation as a side effect of text work.
 
@@ -1314,7 +1311,7 @@ the goal; a passing pilot alone does not complete it.
 - Keep the measured Gemini 3.7 baseline and focus on the harness; use a more
   capable model for typed unresolved cases when justified, without continuing
   broad model comparisons. The owner permits higher model cost when needed.
-  Restore the usable OpenRouter route; service is available. Any batch must have an explicit
+  Restore the OpenRouter route. Any batch must have an explicit
   bounded reservation and retained response evidence.
 - Review corrections autonomously and publish verified batches; keep uncertain
   readings and unfinished work explicit. Do not require routine user approvals.
@@ -1638,10 +1635,10 @@ Public data and HTML match the committed hashes. This is adoption of retained
 acoustic evidence, not a new complete listening audit.
 
 Private execution/evidence locations:
-- `local-evidence/priority-integrated-20261022/`: frozen plan, code hashes, dictionary,
+- `bhakti-priority-integrated-20261022/`: frozen plan, code hashes, dictionary,
   durable request ledgers, per-stage artifacts and candidate readers.
-- `local-evidence/rehna-release/`: exact diff/release/deployment evidence.
-- `local-evidence/remaining-backlog/`: recording-level backlog manifest, excluding
+- `bhakti-rehna-release/`: exact diff/release/deployment evidence.
+- `bhakti-remaining-backlog/`: recording-level backlog manifest, excluding
   published duplicates and retaining ambiguous collection matches.
 
 Remaining work includes the live priority run, publication of accepted semantic

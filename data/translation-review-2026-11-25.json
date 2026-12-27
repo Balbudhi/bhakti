@@ -33138,7 +33138,7 @@
       "lineId": "line-038",
       "reason": "Local Sundarakāṇḍa5.49 confirms reflexive nija; commentarial renderings vary in explicit possessor. Preserve current his own rather than impose an unverified name.",
       "evidence": [
-        "~/.config/bhakti/ramayana-library/raw/ramcharitmanas-github/sundarkanda.json",
+        "Rāmacaritamānasa, Sundarakāṇḍa (ramcharitmanas-github, sundarkanda.json)",
         "https://hi.wikisource.org/wiki/पृष्ठ:रामचरितमानस.pdf/९१०"
       ]
     },
@@ -36260,7 +36260,7 @@
         "id": 45971328910,
         "result": "All CI checks passed; deploy action failed while reading artifact metadata. Fresh run of unchanged commit succeeded."
       },
-      "ownerAuthorization": "Ok publish; accepted unavailable browser checks and unchanged historical trim failures.",
+      "ownerAuthorization": "Publication authorized with unavailable browser checks and unchanged historical trim failures.",
       "limits": "No fresh visual/device/acoustic verification or guarantee of search-engine inclusion; ten explicitly recorded source definitions remain uncertain."
     }
   },
@@ -36462,7 +36462,7 @@
     },
     "sourceWitnesses": [
       {
-        "path": "~/.config/bhakti/prakriya/sources/raw/panini/lexica/dhatupatha.json",
+        "path": "Prakriyā/sources/raw/panini/lexica/dhatupatha.json",
         "loci": [
           "01.0308",
           "01.0369",
@@ -36471,14 +36471,14 @@
         ]
       },
       {
-        "path": "~/.config/bhakti/prakriya/sources/raw/etymology/dhatu_commentaries/dhatupradipa.xml",
+        "path": "Prakriyā/sources/raw/etymology/dhatu_commentaries/dhatupradipa.xml",
         "loci": [
           "entry173/§272",
           "entry214/§326"
         ]
       },
       {
-        "path": "~/.config/bhakti/prakriya/sources/primary/lexica/amarakosha/amarakosha_collated_vs_sanskrit_kosha_clean.txt",
+        "path": "Prakriyā/sources/primary/lexica/amarakosha/amarakosha_collated_vs_sanskrit_kosha_clean.txt",
         "lines": [
           623,
           769

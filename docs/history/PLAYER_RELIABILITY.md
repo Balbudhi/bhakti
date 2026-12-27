@@ -210,15 +210,12 @@ media controls, or Safari's occasional stale viewport measurements.
 
 ## Unresolved observations
 
-- The owner reconfirmed on 2026-10-28 that Now Playing title taps still open
-  the other project. WebKit reports 267810, 318944 and 321673 remain open; the last
+- On 2026-10-28, Now Playing title taps still opened another installed web app. WebKit reports 267810, 318944 and 321673 remain open; the last
   reproduces across unrelated domains, so moving to another domain is not an
   evidenced cure. The [Media Session specification](https://www.w3.org/TR/mediasession/#user-interface-guidelines)
   exposes no action or target for title taps. The browser owns that routing.
   No additional JavaScript, manifest or service-worker fix is established.
-- Both apps already have distinct origin-qualified manifest identities. the other project'
-  inspected local installation code does not register a service worker. Its live site
-  returned HTTP 406 during inspection. There is no evidence of a shared web storage or
+- Both apps already have distinct origin-qualified manifest identities. There is no evidence of a shared web storage or
   service-worker scope causing the reported cross-launch. The user confirmed the
   wrong-app launch happens through the Lock Screen / Control
   Center title, matching the reported platform failure rather than a direct Home

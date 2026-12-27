@@ -30120,7 +30120,7 @@
         "endpoint": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=gEPnvTCAmzA&format=json",
         "title": "|| Bhajan || कई जन्मों से बुला रही हो || Kai Janamo Se Bula Rahi Hi || Vaishno Devi Aarti Bhajan||",
         "author_name": "Shraddha MH ONE",
-        "receipt": "local-evidence/name-review/kai-official-oembed-1.json"
+        "receipt": "Private record: kai-official-oembed-1.json"
       },
       "archivedSourceWitness": {
         "path": "songs/kai-janmon-se-bula-rahi-hoon/.transcription/source.json",

@@ -305,7 +305,7 @@ changes are part of this patch.
 Published as `2aae8777`; Pages deployment `40064228676` succeeded. The live
 page loads `app.css?v=dock-20261023`. Live portrait → landscape → portrait
 checks again measured zero player-bottom gap with uninterrupted playback.
-Mobile screenshot: `local-evidence/ui-evidence/player-dock-live.png` (local evidence).
+Mobile screenshot: `bhakti-ui-evidence/player-dock-live.png` (local evidence).
 Remaining acceptance: confirm the intermittent symptom on the affected iPhone
 after rotation; this desktop browser cannot reproduce that OS-level condition.
 
@@ -342,7 +342,7 @@ it settled. Playback continued, playlist scrolling reached 2532px without moving
 the player/tools, Escape and the playlist trigger worked, and Home/search/song
 navigation preserved the dock. All 23 Rāma Rasa line seeks landed within one
 second of their rendered first-syllable start, with the player fixed at 844px.
-Local screenshot: `local-evidence/ui-evidence/viewport-repair-local.png`.
+Local screenshot: `bhakti-ui-evidence/viewport-repair-local.png`.
 
 The exact release snapshot (HEAD plus these UI files) passes the contract audit:
 265 songs, zero problems; public-site assembly succeeds. The shared checkout has

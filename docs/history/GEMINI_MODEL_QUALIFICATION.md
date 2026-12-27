@@ -9,8 +9,7 @@ Carbon, with Neon as its explicit candidate default. Model-specific reservation
 and provider caps are implemented and tested. This is transport support, not a
 claim of universal transcription or first-syllable accuracy. The historical
 comparison below does not evaluate these models; legacy pipeline/shuffle defaults
-remain separate. Fluent English in the new tool is authored and reviewed through
-a local subscription.
+remain separate. Codex handled English drafting and review in this evaluation.
 
 | OpenRouter model | Input/audio per million tokens | Output per million tokens |
 | --- | ---: | ---: |
@@ -27,7 +26,7 @@ Reservations include output allowances; the ledger retains unknown charges.
 
 Status: **retain `google/gemini-3.7-flash` through OpenRouter as the production baseline.** This bounded comparison did not establish a consistently better replacement. Do not adopt its draft lyrics, glosses, or English automatically.
 
-The calls ran on 22 October 2026 UTC. The private evidence directory is named `local-evidence/model-comparison20261023`; its date label is not the execution date. It contains the frozen oracle, prompts, requests, raw responses, parsed packets, usage journal, and final summary. No public reader was changed by this comparison.
+The calls ran on 22 October 2026 UTC. The private comparison record contains the frozen oracle, prompts, requests, raw responses, parsed packets, usage journal, and final summary. No public reader was changed by this comparison.
 
 ## Method and limits
 

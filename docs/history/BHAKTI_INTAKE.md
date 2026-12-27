@@ -343,10 +343,8 @@ command after resolving the reported write failure; partial promotion is idempot
 Changed reader, decision, review or selection requires renewed contextual judgment.
 Legacy intake remains usable but cannot acquire decisions it never recorded.
 
-Codex uses the existing local managed engine and a ChatGPT
-subscription, following the the other project research-worker pattern. It requires
-ordinary subscription usage and disabled paid-credit spending; it never falls
-back to an OpenAI API key. Its workers can research in read-only sessions but
+The reviewed Codex workflow used subscription access with paid credits disabled.
+It had no fallback to an OpenAI API key. Its workers can research in read-only sessions but
 cannot edit or publish the repository. The coordinator saves returned candidates
 and checks them with the actual song compiler in a private workspace.
 

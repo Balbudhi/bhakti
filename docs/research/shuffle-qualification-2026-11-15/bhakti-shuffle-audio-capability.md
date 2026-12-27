@@ -2,11 +2,11 @@
 
 > Record, not instructions: evidence of past work. Its statuses, commands and next steps are not current. Current documents are listed in [AGENTS.md](../../../AGENTS.md#documents).
 
-Only three existing local listener-source Opus files were analyzed. No originals, repository files, models, packages or credentials were changed. No paid calls, model inference, model downloads or human listening occurred. Inventory/hash/probe work preceded an interruption; the resumed window analysis took 3.03 seconds wall time, about one second per file. This is one warm/local capability measurement, not an all-library performance benchmark.
+Only three existing local listener-source Opus files were analyzed. The accompanying JSON uses checkout-relative media paths and omits host installation prefixes. No originals, repository files, models, packages or credentials were changed. No paid calls, model inference, model downloads or human listening occurred. Inventory/hash/probe work preceded an interruption; the resumed window analysis took 3.03 seconds wall time, about one second per file. This is one warm/local capability measurement, not an all-library performance benchmark.
 
 ## Actual tool environment
 
-Default `/opt/homebrew/opt/python@3.14/bin/python3.14`: Python3.14.7, NumPy2.4.6. FFmpeg8.1 and ffprobe available. scipy, librosa, soundfile, essentia, torch, torchaudio, transformers, laion-clap and beat-this absent from this default Python environment. Other environments were not qualified. Full FFmpeg build/version and per-window command are in the JSON.
+Default `python3.14`: Python3.14.7, NumPy2.4.6. FFmpeg8.1 and ffprobe available. scipy, librosa, soundfile, essentia, torch, torchaudio, transformers, laion-clap and beat-this absent from this default Python environment. Other environments were not qualified. Full FFmpeg build/version and per-window command are in the JSON.
 
 ## Protocol and results
 
