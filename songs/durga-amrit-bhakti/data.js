@@ -41,7 +41,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "offering": "In the story, Kālī brings the two demons’ heads to Caṇḍikā and calls the battle a sacrifice. Caṇḍikā gives her the name Cāmuṇḍā after Caṇḍa and Muṇḍa."
+  }
 };
 
 window.SONG_LINES = {

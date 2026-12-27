@@ -35,7 +35,11 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "l001": "In the Mahābhārata, the Moon and Lakṣmī both rise from the ocean as it is churned. She is the Moon’s sister here and later the daughter of the ocean.",
+    "l011": "In the Bhāgavata, when Mount Mandara sinks as the gods and their rivals churn the ocean, Viṣṇu takes the form of a great tortoise and holds the mountain up on his back."
+  }
 };
 
 window.SONG_LINES = {

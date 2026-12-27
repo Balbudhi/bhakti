@@ -34,7 +34,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v8-b": "Earlier Bhairava loosens the noose of karma. In a parallel passage of the Muṇḍaka Upaniṣad, Śaṅkara explains that both merit and sin can bind us."
+  }
 };
 
 window.SONG_LINES = {

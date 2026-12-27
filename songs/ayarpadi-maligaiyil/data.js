@@ -28,7 +28,11 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ayarpadi-maligaiyil-684633eb9e25b0036023e00c7f325ed58ff7845438b42679f0724e06adc15a8c.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "imageNotes": {
+    "l002": "In the Bhāgavata, Yaśodā looks into Kṛṣṇa’s mouth to see if he has eaten earth. Inside she sees the whole world, including her own village and herself.",
+    "l007": "The serpent Kāliya has poisoned the Yamunā. As Kṛṣṇa dances, he presses down with his feet each hood that rises against him."
+  }
 };
 
 window.SONG_LINES = {

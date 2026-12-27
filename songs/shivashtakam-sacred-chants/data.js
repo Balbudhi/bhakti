@@ -32,7 +32,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v2-c": "These are Gaṅgā’s waves. In the Rāmāyaṇa Śiva catches the river in his hair because the earth cannot bear the force of her fall."
+  }
 };
 
 window.SONG_LINES = {

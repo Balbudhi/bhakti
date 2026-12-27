@@ -58,7 +58,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "mountain": "Hanumān was sent to fetch a healing herb for the wounded Lakṣmaṇa. Unable to tell which plant it was, he brought the whole mountain."
+  }
 };
 
 window.SONG_LINES = {

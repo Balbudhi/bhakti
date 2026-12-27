@@ -32,7 +32,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "antar-2-sub-2": "Rāma and Sītā rise together as the moon and its light. Like cakora birds drinking moonbeams, the sages drink in the sight."
+  }
 };
 
 window.SONG_LINES = {

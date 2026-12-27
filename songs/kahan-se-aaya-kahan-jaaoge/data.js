@@ -63,7 +63,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Devnarayan Saroliya & Ajay Tipanya"
+  "musicDirector": "Devnarayan Saroliya & Ajay Tipanya",
+  "imageNotes": {
+    "inv-7": "Where can anyone draw water if there is no landing? In another couplet Kabīr finds this hidden landing inside the body, when the Guru shows him the way."
+  }
 };
 
 window.SONG_LINES = {

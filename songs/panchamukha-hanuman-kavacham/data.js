@@ -35,7 +35,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "k1-a": "In the ritual called nyāsa, the worshipper places the mantras on the body. The same six names of Hanumān are invoked first on the hands and then in a sequence beginning at the heart."
+  }
 };
 
 window.SONG_LINES = {

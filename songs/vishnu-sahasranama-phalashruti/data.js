@@ -31,7 +31,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "p16-b": "In the Bhagavad Gītā, Kṛṣṇa calls the body a field and the one who knows the body the knower of the field."
+  }
 };
 
 window.SONG_LINES = {

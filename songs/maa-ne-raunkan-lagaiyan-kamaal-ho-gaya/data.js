@@ -37,7 +37,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "kanjak-roop-ch-aa-ke-maa-ne-sabh-nu-darsh-dikhaya": "In kumārī pūjā, worshippers honour the Goddess in the person of a young girl and offer her a meal. Here the Mother appears as a girl just before the food is brought."
+  }
 };
 
 window.SONG_LINES = {

@@ -34,7 +34,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v2-l4": "The wood speaks of the carpenter’s funeral pyre. One day the wood he cuts will burn his body."
+  }
 };
 
 window.SONG_LINES = {

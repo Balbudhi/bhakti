@@ -37,7 +37,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "sweet": "Kabīr can taste the jaggery even though he cannot put its sweetness into words. The Guru has given him a taste of what he now recognizes in everyone."
+  }
 };
 
 window.SONG_LINES = {

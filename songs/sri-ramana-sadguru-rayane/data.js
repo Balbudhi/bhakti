@@ -36,7 +36,11 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "line-17": "The Taittirīya Upaniṣad leads the student inwards through five layers, each within the last. They are made of food, breath, mind, understanding and bliss.",
+    "line-31": "In the Chāndogya Upaniṣad, Śvetaketu cannot find the salt his father had him dissolve, yet he tastes it everywhere in the water. His father then tells him, “You are That.”"
+  }
 };
 
 window.SONG_LINES = {

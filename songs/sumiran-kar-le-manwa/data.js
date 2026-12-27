@@ -51,7 +51,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "raghu": "In the Rāmcaritmānas, Daśaratha says this to Kaikeyī just before she claims her two promised gifts, the throne for Bharata and exile for Rāma."
+  }
 };
 
 window.SONG_LINES = {

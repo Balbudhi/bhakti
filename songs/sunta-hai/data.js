@@ -38,7 +38,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "ensemble": "Sounds of Isha"
+  "ensemble": "Sounds of Isha",
+  "imageNotes": {
+    "gagan-mein-aawaz": "A longer version of this song pairs the sound in the sky with music within the body, the sound of breath flowing in and out."
+  }
 };
 
 window.SONG_LINES = {

@@ -40,7 +40,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "ensemble": "Sounds of Isha"
+  "ensemble": "Sounds of Isha",
+  "imageNotes": {
+    "v3-c": "Why set aside even liberation? In Gauḍapāda’s account, from the standpoint of the one Self there was never anyone bound who could later be set free."
+  }
 };
 
 window.SONG_LINES = {

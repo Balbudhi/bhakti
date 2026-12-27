@@ -36,7 +36,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "c": "The Kaṭha Upaniṣad speaks of the Self hidden within each being as smaller than the small and greater than the great. Here that is the child Yaśodā plays with."
+  }
 };
 
 window.SONG_LINES = {

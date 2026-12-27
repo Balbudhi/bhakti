@@ -35,7 +35,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "l016": "In the Bhāgavata story Bāṇa delighted Śiva by playing music for his dance. Offered a boon, the king asked Śiva himself to guard his city."
+  }
 };
 
 window.SONG_LINES = {

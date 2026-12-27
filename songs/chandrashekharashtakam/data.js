@@ -39,7 +39,11 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v1-a": "In the story the demons win a boon that makes their cities almost impossible to destroy. Śiva must strike all three with one arrow at the moment they come together after a thousand years.",
+    "v4-a": "Bhaga signalled with his eyes as Dakṣa cursed Śiva. In the story he loses those very eyes when Śiva’s followers break up the sacrifice."
+  }
 };
 
 window.SONG_LINES = {

@@ -32,7 +32,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "l006": "In the Bhāgavata, Yaśodā catches the little thief perched on a mortar, sharing stolen butter with a monkey."
+  }
 };
 
 window.SONG_LINES = {

@@ -47,7 +47,11 @@ window.SONG_META = {
       "sequenceIndex": 56,
       "title": "Āḻvār Tiruvaṭikaḷē Caraṇam"
     }
-  ]
+  ],
+  "imageNotes": {
+    "l028": "Śrīvaiṣṇava commentators read the swallowing of the worlds as their dissolution. The same Lord who brings them into being takes them back into himself.",
+    "l031": "Śiva burns the three cities. In the Śrīvaiṣṇava reading of this verse, the Lord acts from within Śiva, just as he creates from within Brahmā."
+  }
 };
 
 window.SONG_LINES = {

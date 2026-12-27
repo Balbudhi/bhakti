@@ -38,7 +38,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "l010": "In the Bhāgavata, Viṣṇu sleeps on the coils of the serpent Śeṣa, whose hoods form a canopy over him. Here the singer asks for the mosquito curtain to be raised."
+  }
 };
 
 window.SONG_LINES = {

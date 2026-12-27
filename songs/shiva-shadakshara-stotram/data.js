@@ -31,7 +31,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v1-a": "Each verse opens with the sound it honours at the end. The six openings give the mantra Oṃ namaḥ śivāya."
+  }
 };
 
 window.SONG_LINES = {

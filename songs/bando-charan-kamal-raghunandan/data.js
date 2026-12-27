@@ -32,7 +32,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": ""
+  "musicDirector": "",
+  "imageNotes": {
+    "l9": "Tradition distinguishes three sources of suffering. A fever comes from within oneself, a tiger’s attack from another creature and a lightning strike from the heavens."
+  }
 };
 
 window.SONG_LINES = {

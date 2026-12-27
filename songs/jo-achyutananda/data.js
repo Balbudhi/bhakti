@@ -44,7 +44,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v2-1": "When Indra sent the storm, Kṛṣṇa held Govardhana up with one hand for seven days. The cowherds and their cattle took shelter beneath the hill."
+  }
 };
 
 window.SONG_LINES = {

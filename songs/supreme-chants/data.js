@@ -42,7 +42,11 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "shanta-a": "As Viṣṇu rests on the serpent Śeṣa, a lotus grows from his navel. On that lotus appears Brahmā, the creator.",
+    "purna-b": "Śaṅkara reads “that” and “this” as the same Brahman, whole even as the world comes forth. What falls away is the appearance that the two are separate."
+  }
 };
 
 window.SONG_LINES = {

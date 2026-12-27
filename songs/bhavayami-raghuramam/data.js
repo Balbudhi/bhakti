@@ -41,7 +41,11 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Dhyan Rangarajan"
+  "musicDirector": "Dhyan Rangarajan",
+  "imageNotes": {
+    "c2-d": "Bharata places Rāma’s sandals on the throne. While Rāma lives in the forest, Bharata governs in his name.",
+    "c5-b": "Hanumān brings Sītā Rāma’s ring as proof that Rāma sent him. She sends back the jewel from her hair."
+  }
 };
 
 window.SONG_LINES = {

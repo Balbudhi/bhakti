@@ -33,7 +33,11 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "l4b": "Each time Hanumān grows, Surasā opens her jaws wider. He suddenly shrinks, slips into her mouth and comes out again, fulfilling her demand without being eaten.",
+    "l8b": "Rāvaṇa orders Hanumān’s tail wrapped in oil-soaked cloth and set alight. Hanumān turns the punishment against Laṅkā."
+  }
 };
 
 window.SONG_LINES = {

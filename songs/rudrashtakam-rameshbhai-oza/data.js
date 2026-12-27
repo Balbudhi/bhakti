@@ -35,7 +35,11 @@ window.SONG_META = {
     }
   ],
   "sourceNote": "Rāmcaritmānas · Uttarakāṇḍa.",
-  "pageCredit": "Rameshbhai Oza"
+  "pageCredit": "Rameshbhai Oza",
+  "imageNotes": {
+    "l011": "The same word, śūla, means a piercing pain and the spear Śiva carries. The one who bears the three-pronged weapon pulls the three pains out by the roots.",
+    "l019": "In Tulasīdāsa’s story Śiva curses a proud pupil to become a snake for failing to rise and greet his teacher. The Brahmin who sings this prayer for the pupil is the very teacher he slighted."
+  }
 };
 
 window.SONG_LINES = {

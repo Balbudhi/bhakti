@@ -41,7 +41,11 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v1-l3": "In the Periyapurāṇam, Tirujñānasambandar is about to travel when Appar warns him that the planets are unfavourable. The poet answers with this hymn, declaring that even these planets will do devotees good.",
+    "v10-l1": "In another hymn Tirujñānasambandar tells what the hunter gave. Śiva tested Arjuna’s endurance in combat and bestowed the Pāśupata weapon on him."
+  }
 };
 
 window.SONG_LINES = {

@@ -34,7 +34,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "l008": "Brahmā is born from the lotus that grows from Viṣṇu’s navel. That makes Brahmā’s wife Sarasvatī the daughter-in-law of Viṣṇu, here called Viṭṭhala."
+  }
 };
 
 window.SONG_LINES = {

@@ -36,7 +36,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "bloom": "At Dakṣiṇeśvar, worshippers lay hibiscus flowers and bilva leaves at Kālī’s feet. Here the singer wants the mind itself to be that offering."
+  }
 };
 
 window.SONG_LINES = {

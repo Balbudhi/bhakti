@@ -33,7 +33,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "girl": "The girl is Yaśodā’s daughter. In the Bhāgavata, when Kaṃsa tries to kill her, she slips from his hands and appears in the sky as the eight-armed Goddess."
+  }
 };
 
 window.SONG_LINES = {

@@ -30,7 +30,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "writerAttribution": "Poet (joint)"
+  "writerAttribution": "Poet (joint)",
+  "imageNotes": {
+    "babhooti-ka-do-ghoont": "In stories of Śirḍī, devotees sometimes drank water in which udī, ash from Sāī’s sacred fire, had been stirred."
+  }
 };
 
 window.SONG_LINES = {

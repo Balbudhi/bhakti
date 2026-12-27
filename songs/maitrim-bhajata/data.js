@@ -35,7 +35,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v2-c": "In the Bṛhadāraṇyaka Upaniṣad, the gods, human beings and asuras each hear a different command in the syllable da. The thunder repeats it three times, calling for restraint, giving and compassion."
+  }
 };
 
 window.SONG_LINES = {

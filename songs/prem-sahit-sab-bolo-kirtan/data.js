@@ -83,7 +83,10 @@ window.SONG_META = {
       "title": "Raghupati Rāghava Rājā Rāma"
     }
   ],
-  "writerAttribution": "Poet (part)"
+  "writerAttribution": "Poet (part)",
+  "imageNotes": {
+    "ab-to-bel-phail": "In another singing of Mīrā’s “Mere To Giridhar Gopāl”, she sows a vine of love and waters it with her tears. Here the vine has borne fruit."
+  }
 };
 
 window.SONG_LINES = {

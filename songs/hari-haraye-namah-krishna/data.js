@@ -57,7 +57,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "ta-sabara-pada-renu": "A Vaiṣṇava rule for meals prescribes five mouthfuls taken in silence to nourish the vital breaths. For Narottama, the very dust of the devotees’ feet is that nourishment."
+  }
 };
 
 window.SONG_LINES = {

@@ -66,7 +66,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "l3": "Tulsīdās tells how the Vedas themselves come to Rāma’s coronation disguised as court singers. Rāma recognises his guests, though no one else knows who they are."
+  }
 };
 
 window.SONG_LINES = {

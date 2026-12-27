@@ -33,7 +33,10 @@ window.SONG_META = {
       "type": "audio/mp4"
     }
   ],
-  "pageCredit": "M. S. Subbulakshmi"
+  "pageCredit": "M. S. Subbulakshmi",
+  "imageNotes": {
+    "l071": "In the story of the churning of the ocean, the elephants of the quarters bathe Lakṣmī when she emerges from the waters. It is her consecration."
+  }
 };
 
 window.SONG_LINES = {

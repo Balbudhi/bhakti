@@ -48,7 +48,10 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "sourceNote": "Gurū Granth Sāhib · Aṅg 6 · Japu Jī Sāhib · Pauṛī 27.",
-  "musicDirector": "Bhai Nirmal Singh Khalsa"
+  "musicDirector": "Bhai Nirmal Singh Khalsa",
+  "imageNotes": {
+    "kete-raag-1": "An old way of grouping melodies imagines them as families. The wives of a rāga are rāgiṇīs, melodies in their own right."
+  }
 };
 
 window.SONG_LINES = {

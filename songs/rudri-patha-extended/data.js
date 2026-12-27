@@ -41,7 +41,17 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "k1": "The worshipper now assigns each sacrifice to a place on the hands. The same sequence returns as the worshipper places them on the body, beginning at the heart.",
+    "m16": "Sāyaṇa says Rudra takes the form of the sun so that everyone can see him, even those tending the herds or fetching water as they go about their day.",
+    "t2": "Sāyaṇa says this part of the hymn praises Rudra even in the forms of thieves. The next part finds him among people of many trades, from carpenters to hunters.",
+    "h13": "Sāyaṇa pairs each group of Rudras with its arrows. On earth they can strike through unwholesome food, in mid-air through fierce winds, and in heaven through too much rain or none at all.",
+    "m-b": "A ripe cucumber comes free of the vine without a struggle. The prayer asks to slip free of death’s hold just as easily.",
+    "c6a": "Why does Indra keep returning? The Taittirīya Saṃhitā explains that by taking the second place in every pair, Indra receives the largest share of the offering.",
+    "n1a": "The Taittirīya Saṃhitā explains where the counting stops. The odd numbers reach 33, the number of the gods, and the multiples of four reach 48, the number of syllables in a verse in the Jagatī metre.",
+    "j1": "Sāyaṇa also reads these twelve names, from Food to Overlord, as the twelve months beginning with Caitra. Together they make up the year."
+  }
 };
 
 window.SONG_LINES = {

@@ -39,7 +39,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "brow": "In one traditional image of the three-eyed Goddess, the sun and moon are her two eyes and the fire in her brow is her third."
+  }
 };
 
 window.SONG_LINES = {

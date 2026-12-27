@@ -36,7 +36,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "drown": "Rāmakṛṣṇa quoted this image of drowning in a well one has dug oneself to explain how our own deeds bear fruit."
+  }
 };
 
 window.SONG_LINES = {

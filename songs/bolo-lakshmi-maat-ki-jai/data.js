@@ -46,7 +46,10 @@ window.SONG_META = {
       "poet": "",
       "note": ""
     }
-  ]
+  ],
+  "imageNotes": {
+    "ratna-chaturdash-toko": "In the story of the churning of the Ocean of Milk, the treasures that rise with Lakṣmī include a heavenly elephant and a wish-granting tree. The song calls them all jewels."
+  }
 };
 
 window.SONG_LINES = {

@@ -32,7 +32,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "line-9": "Vivekānanda wrote that on the last rock of India at Kanyākumārī he conceived a plan for monks to go from village to village bringing education to the poor."
+  }
 };
 
 window.SONG_LINES = {

@@ -46,7 +46,11 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Kedar Pandit & Shashank Joshi & Babu Lal Gandharva & Rakesh Chaurasia & Niladri Kumar & Madhav Pawar & Rajesh Dev"
+  "musicDirector": "Kedar Pandit & Shashank Joshi & Babu Lal Gandharva & Rakesh Chaurasia & Niladri Kumar & Madhav Pawar & Rajesh Dev",
+  "imageNotes": {
+    "v1b": "Before his birth as an elephant, Gajendra was King Indradyumna. His worship of Hari in that life enables him to remember this prayer as the crocodile holds him.",
+    "v17a": "The crocodile has caught Gajendra, but later he says that simply staying alive is no use to him. He asks to be freed from what hides the light of the Self."
+  }
 };
 
 window.SONG_LINES = {

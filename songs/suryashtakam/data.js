@@ -31,7 +31,11 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy"
+  "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy",
+  "imageNotes": {
+    "v2-a": "In the Bhāgavata, Aruṇa harnesses seven horses to the Sun’s chariot. They bear the names of Vedic metres, beginning with Gāyatrī.",
+    "v6-b": "In the Bhāgavata the single wheel is the year. Śrīdhara explains that its twelve spokes are the months and the six sections of its rim are the seasons."
+  }
 };
 
 window.SONG_LINES = {

@@ -35,7 +35,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "mountain": "The gods and asuras used Mount Mandara as their churning rod in the ocean of milk. Here the gods call the Lord himself Mandara and the ocean is the round of birth and death."
+  }
 };
 
 window.SONG_LINES = {

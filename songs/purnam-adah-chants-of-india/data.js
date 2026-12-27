@@ -35,7 +35,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "pu2": "Śaṅkara reads “that” and “this” as the same Brahman, whole even as the world comes forth. What falls away is the appearance that the two are separate."
+  }
 };
 
 window.SONG_LINES = {

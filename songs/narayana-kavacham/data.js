@@ -38,7 +38,12 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v2c": "Vāmana on the ground and Trivikrama in the sky are the same Lord. The dwarf who asked Bali for three steps of land grew until his stride reached heaven.",
+    "v4a": "The sages in the Bhāgavata see the sacrifice in the Boar’s very body. His hair is the sacred grass spread for the rite, and his eyes hold the ghee.",
+    "v18a": "Śrīdhara explains that Garuḍa embodies the Veda. The hymns that praise him and the metres that make up his form belong to that same Veda."
+  }
 };
 
 window.SONG_LINES = {

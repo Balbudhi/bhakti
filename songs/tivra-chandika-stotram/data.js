@@ -42,7 +42,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v10-a": "In the Devīmāhātmya, the gods’ powers come to battle as goddesses with the same mounts and weapons as the gods. When Śumbha taunts the Goddess for relying on others, they all merge back into her."
+  }
 };
 
 window.SONG_LINES = {

@@ -37,7 +37,10 @@ window.SONG_META = {
       "title": "Ḍamarū Har Kar Bāje",
       "poet": ""
     }
-  ]
+  ],
+  "imageNotes": {
+    "shloka-1": "Śiva catches Gaṅgā in his hair to soften her fall to earth. The poison in his throat rose from the ocean when the gods and demons churned it, and he drank it to save living beings."
+  }
 };
 
 window.SONG_LINES = {

@@ -40,7 +40,8 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "musk": "The deer searches the forest for the scent it carries in its own body. In the same way, we fail to recognise Rāma in our own hearts."
+    "musk": "The deer searches the forest for the scent it carries in its own body. In the same way, we fail to recognise Rāma in our own hearts.",
+    "arjuna": "In the Mahābhārata, after Kṛṣṇa’s departure, Arjuna can no longer protect the women in his care from raiders. His bow will scarcely obey him and his arrows run out."
   }
 };
 

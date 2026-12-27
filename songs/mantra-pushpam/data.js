@@ -30,7 +30,11 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy"
+  "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy",
+  "imageNotes": {
+    "p3": "Sāyaṇa describes the moon as filled with nectar and sprung from water. That is why he calls it the flower of the waters.",
+    "agni1": "How can fire and water each support the other? Sāyaṇa distinguishes the fire from which the waters arose at creation from the fire we see in a world that arose from water."
+  }
 };
 
 window.SONG_LINES = {

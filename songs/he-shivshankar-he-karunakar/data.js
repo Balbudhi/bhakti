@@ -32,7 +32,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "verse4-6": "In the Rāmāyaṇa the earth cannot bear the force of Gaṅgā’s fall from heaven. Śiva catches her in his matted hair and lets her out in seven streams."
+  }
 };
 
 window.SONG_LINES = {

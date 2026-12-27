@@ -42,7 +42,10 @@ window.SONG_META = {
       "sequenceIndex": 19,
       "title": "Oṃ"
     }
-  ]
+  ],
+  "imageNotes": {
+    "line-001": "The Māṇḍūkya Upaniṣad links the sounds a, u and m in Oṃ with waking, dreaming and deep sleep. It calls the fourth the Self beyond these divisions."
+  }
 };
 
 window.SONG_LINES = {

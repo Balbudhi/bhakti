@@ -43,7 +43,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v2-b": "In the battle story, streams of light from the gods meet and take the shape of a woman. Śiva’s light becomes her face, Viṣṇu’s her arms and Brahmā’s her feet."
+  }
 };
 
 window.SONG_LINES = {

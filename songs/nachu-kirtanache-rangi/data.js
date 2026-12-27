@@ -34,7 +34,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "verse-2-line-1": "In another song Nāmā names four stages of speech, from parā, its first stirring, to words spoken aloud. With the names of Viṭṭhala and Rakhumāī on his lips, he asks to dwell beyond even parā."
+  }
 };
 
 window.SONG_LINES = {

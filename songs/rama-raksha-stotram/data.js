@@ -39,7 +39,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Kamlesh Bhadkamkar"
+  "musicDirector": "Kamlesh Bhadkamkar",
+  "imageNotes": {
+    "v4-b": "As the prayer moves from head to feet, Rāma’s titles tell his story, from his birth in Daśaratha’s house to his victory over Rāvaṇa and the gift of Laṅkā to Vibhīṣaṇa."
+  }
 };
 
 window.SONG_LINES = {

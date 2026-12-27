@@ -31,7 +31,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v2-7": "In a story of Purī, the Śabara devotee Viśvāvasu leads Vidyāpati by the hand along a narrow forest path. In a grove beside a sacred pool he shows him Jagannātha as Nīlamādhava."
+  }
 };
 
 window.SONG_LINES = {

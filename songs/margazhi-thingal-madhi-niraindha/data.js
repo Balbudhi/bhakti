@@ -44,7 +44,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "narayanane-namakke-parai": "Later in the Tiruppāvai the girls tell Govinda that their wish goes beyond the drum. They ask to be with him and serve him alone, birth after birth."
+  }
 };
 
 window.SONG_LINES = {

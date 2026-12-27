@@ -57,7 +57,14 @@ window.SONG_META = {
       "title": "Jay Hanumān",
       "poet": ""
     }
-  ]
+  ],
+  "imageNotes": {
+    "line-029": "Hanumān was sent to fetch a healing herb for the wounded Lakṣmaṇa. Unable to tell which plant it was, he brought the whole mountain.",
+    "line-099": "Tradition distinguishes three sources of suffering. A fever comes from within oneself, a tiger’s attack from another creature and a lightning strike from the heavens.",
+    "line-111": "On the way to fetch medicine for Lakṣmaṇa, Hanumān stepped into a pond and a crocodile seized his foot. Tulsī asks him to break the grip of pain just as he broke free then.",
+    "line-113": "When the monkeys despaired of crossing the sea to find Sītā, Jāmbavān reminded Hanumān of his strength. Tulsī now calls on him to make that leap across his illness.",
+    "line-176": "Mārīca and Subāhu attacked the sage Viśvāmitra’s sacrifice, which Rāma and Lakṣmaṇa guarded. Now the sacrifice is Tulsī’s chanting, and the attackers are his pains."
+  }
 };
 
 window.SONG_LINES = {

@@ -58,7 +58,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Pappe Khan & Bhugde Khan"
+  "musicDirector": "Pappe Khan & Bhugde Khan",
+  "imageNotes": {
+    "v14": "In another version of this wedding song, the chambers and doors belong to the body. The bride who must leave her family for her marital home is the soul."
+  }
 };
 
 window.SONG_LINES = {

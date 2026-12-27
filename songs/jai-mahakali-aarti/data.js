@@ -33,7 +33,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "verse-2-2": "In the image of Kālī, Śiva lies still beneath her feet. Rāmakṛṣṇa saw in the pair the union of the motionless Spirit and the Power that creates, sustains and dissolves the world."
+  }
 };
 
 window.SONG_LINES = {

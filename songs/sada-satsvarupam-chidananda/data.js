@@ -33,7 +33,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v4-a": "With Sāī at its roots the bitter neem surpasses even the tree that grants wishes. The next verse says that Sāī gives those who worship there both worldly joys and liberation."
+  }
 };
 
 window.SONG_LINES = {

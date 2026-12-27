@@ -32,7 +32,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v4": "The full hymn strings the letters of the Sanskrit alphabet into a garland. This selection begins with the successive vowels ī, u, ū and ṛ in Īśa, Umayā, Ūrīkuru and Ṛṣivara."
+  }
 };
 
 window.SONG_LINES = {

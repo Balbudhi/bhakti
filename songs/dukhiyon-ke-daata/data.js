@@ -48,7 +48,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "ash": "At Śirḍī, Sāī gave devotees udī, ash from the fire he kept in the mosque. The wife prays that this ash may do for her husband what the herb did for Lakṣmaṇa."
+  }
 };
 
 window.SONG_LINES = {

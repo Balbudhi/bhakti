@@ -34,7 +34,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "line-10": "Tradition counts the two eyes, two ears, two nostrils and the mouth, then the two lower openings of the body. The Gītā calls the body a city with nine gates."
+  }
 };
 
 window.SONG_LINES = {

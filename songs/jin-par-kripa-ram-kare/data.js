@@ -34,7 +34,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "stones": "The stones recall the bridge to Laṅkā. In Tulsīdās’s telling, stones that would ordinarily sink become like ships by Rāma’s grace."
+  }
 };
 
 window.SONG_LINES = {

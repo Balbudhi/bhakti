@@ -42,7 +42,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "fourteen": "Nine and five make fourteen. Grammarians tell how each beat of Śiva’s drum gave one of the fourteen groups of speech sounds used in Pāṇini’s grammar."
+  }
 };
 
 window.SONG_LINES = {

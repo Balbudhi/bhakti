@@ -67,7 +67,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "grooms": "The two lists run in different orders. Māṇḍavī marries Bharata, Śrutakīrti marries Śatrughna and Urmilā marries Lakṣmaṇa."
+  }
 };
 
 window.SONG_LINES = {

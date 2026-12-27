@@ -34,7 +34,12 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "sun": "In the Rāmāyaṇa, Hanumān’s mother has gone to gather fruit. The hungry child sees the red sun rising and leaps up to eat it, thinking it a fruit.",
+    "bonfire": "In Tulasīdāsa’s telling, Hanumān’s captors set fire to his tail. He leaps from house to house, setting the city itself ablaze.",
+    "mountain": "In the Rāmāyaṇa, Hanumān cannot tell which herb he must bring for the wounded Lakṣmaṇa. So he tears off the whole mountaintop and carries it back."
+  }
 };
 
 window.SONG_LINES = {

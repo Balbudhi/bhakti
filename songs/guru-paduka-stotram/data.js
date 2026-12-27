@@ -34,7 +34,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Stephen Devassy & Sangeeth & Franco Simon"
+  "musicDirector": "Stephen Devassy & Sangeeth & Franco Simon",
+  "imageNotes": {
+    "v5-a": "The jewels in the kings’ crowns shine together like a river of light. In that river the guru’s two sandals gleam like a pair of fish."
+  }
 };
 
 window.SONG_LINES = {

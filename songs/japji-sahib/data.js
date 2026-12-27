@@ -41,7 +41,14 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "p61": "Later Gurū Nānak asks what could bear the weight of all the worlds. He calls the bull that holds them up righteousness, born of compassion.",
+    "s2690": "An old way of grouping melodies imagines them as families. The wives of a rāga are rāgiṇīs, melodies in their own right.",
+    "s2790": "The four kinds include everything thought to spring from an egg, a womb, sweat or the earth. Even the plants join in the singing.",
+    "p289": "Earrings, a begging bowl and a bag belong to a wandering yogi’s dress. Gurū Nānak asks him to make contentment and honest work the marks of his calling.",
+    "p299": "Sahib Singh recalls a story in which Māyā gives birth to Brahmā, Viṣṇu and Śiva. Even these three take their orders from the One they cannot see."
+  }
 };
 
 window.SONG_LINES = {

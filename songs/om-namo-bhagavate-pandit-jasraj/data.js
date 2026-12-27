@@ -43,7 +43,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v6-ab": "Each time Yaśodā tried to bind Kṛṣṇa, the rope fell short by two fingers’ breadth, however much she added. Seeing her grow weary, he let her tie him."
+  }
 };
 
 window.SONG_LINES = {

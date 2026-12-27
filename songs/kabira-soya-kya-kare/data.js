@@ -33,7 +33,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "l22": "The child is still in the womb. In another hymn Kabīr pictures the child hanging head down in contemplation, only to forget the Lord at birth."
+  }
 };
 
 window.SONG_LINES = {

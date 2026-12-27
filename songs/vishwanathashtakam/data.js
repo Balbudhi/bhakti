@@ -32,7 +32,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v8-c": "The Bhāgavata calls the blue stain an ornament. It shows what Śiva did out of compassion when he drank the poison to save living beings."
+  }
 };
 
 window.SONG_LINES = {

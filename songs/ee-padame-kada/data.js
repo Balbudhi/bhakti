@@ -44,7 +44,11 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "l001": "Viṣṇu came to King Bali as the dwarf Vāmana and asked for land measured by three of his own steps. With the first he covered the earth and with the second he reached heaven.",
+    "l005": "The Bhāgavata tells how Brahmā washed Viṣṇu’s upraised foot with water from his vessel. That water became the heavenly Gaṅgā."
+  }
 };
 
 window.SONG_LINES = {

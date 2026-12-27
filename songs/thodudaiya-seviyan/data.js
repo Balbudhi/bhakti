@@ -40,7 +40,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "peedudaiya-piramapuram": "In the Periyapurāṇam, Umā gives the child Tirujñānasambandar milk. When his father asks who fed him, he points to Śiva and Umā on the bull and sings this verse."
+  }
 };
 
 window.SONG_LINES = {

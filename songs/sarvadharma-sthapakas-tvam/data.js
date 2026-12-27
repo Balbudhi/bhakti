@@ -41,7 +41,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "fire": "Rāmakṛṣṇa himself used this image to explain how Brahman and Śakti are one. You cannot think of fire apart from its power to burn, or of that power apart from fire."
+  }
 };
 
 window.SONG_LINES = {

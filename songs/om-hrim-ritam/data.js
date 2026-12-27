@@ -37,7 +37,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "name": "Take the first syllable of the first three lines in each of the four stanzas. Together they spell “Oṃ namo bhagavate Rāmakṛṣṇāya,” with this line supplying ṣṇā."
+  }
 };
 
 window.SONG_LINES = {

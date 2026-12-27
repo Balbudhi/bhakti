@@ -34,7 +34,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "pride": "After Rāma broke Śiva’s bow, Paraśurāma challenged him to draw Viṣṇu’s. In Tulsīdās’s telling, the bow itself went to Rāma and Paraśurāma folded his hands in reverence."
+  }
 };
 
 window.SONG_LINES = {

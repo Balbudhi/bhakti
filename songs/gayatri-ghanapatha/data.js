@@ -34,7 +34,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy"
+  "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy",
+  "imageNotes": {
+    "g1a": "Listen to how the first two words change places and return. In this ghanapāṭha the singers then take three words forward, backward and forward again before moving on one word."
+  }
 };
 
 window.SONG_LINES = {

@@ -37,7 +37,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "line-iravuga": "In the story of the bridge to Laṅkā, the monkeys carry mountains. The little squirrel helps too, bathing in the sea and rolling in the sand to bring its tiny share."
+  }
 };
 
 window.SONG_LINES = {

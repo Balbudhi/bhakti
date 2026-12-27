@@ -33,7 +33,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "sh6": "Raṅgarāmānuja explains why a student would salute the wind here. It is the breath that makes the sounds of the Veda audible."
+  }
 };
 
 window.SONG_LINES = {

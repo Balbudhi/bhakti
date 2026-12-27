@@ -82,7 +82,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "mattavedandamunekki-ne-pogadu-ni-abhayavratamedira": "In the Rāmāyaṇa, when Rāvaṇa’s brother seeks shelter, Rāma declares his vow. Anyone who comes to him even once saying “I am yours” has his promise of safety."
+  }
 };
 
 window.SONG_LINES = {

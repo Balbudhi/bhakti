@@ -29,7 +29,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "forest": "On the eve of Rāma’s coronation, Kaikeyī claimed two boons. She asked for Bharata to be crowned and for Rāma to spend fourteen years in the forest."
+  }
 };
 
 window.SONG_LINES = {

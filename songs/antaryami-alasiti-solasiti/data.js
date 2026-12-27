@@ -38,7 +38,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "reins": "Even merit is a rein that holds the singer fast. The Muṇḍaka Upaniṣad says that one who sees the Lord shakes off both merit and sin."
+  }
 };
 
 window.SONG_LINES = {

@@ -30,7 +30,11 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v4-l3": "Sītā longs for fire to end the pain of separation. In the Rāmcaritmānas, when Hanumān drops Rāma’s ring from the tree, she thinks the tree has given her a glowing coal.",
+    "v5-l2": "Hanumān could not tell which plant on the mountain was the medicine Lakṣmaṇa needed. He brought the whole mountain to the physician."
+  }
 };
 
 window.SONG_LINES = {

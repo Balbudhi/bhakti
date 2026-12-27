@@ -37,7 +37,12 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v11-a": "After Rāma broke Śiva’s bow, Paraśurāma challenged him to draw Viṣṇu’s. In Tulsīdās’s telling, the bow itself went to Rāma and Paraśurāma folded his hands in reverence.",
+    "v17-b": "Bharata places Rāma’s sandals on the throne. While Rāma lives in the forest, Bharata governs in his name.",
+    "v30-b": "Sītā gives Hanumān a story Rāma will recognise. When a crow wounded her, Rāma sent a blade of grass after it as a weapon, then spared the bird when it sought his protection."
+  }
 };
 
 window.SONG_LINES = {

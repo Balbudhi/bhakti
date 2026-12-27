@@ -35,7 +35,11 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Franco Simon & Sangeeth"
+  "musicDirector": "Franco Simon & Sangeeth",
+  "imageNotes": {
+    "sh6": "Raṅgarāmānuja explains why a student would salute the wind here. It is the breath that makes the sounds of the Veda audible.",
+    "pu2": "Śaṅkara reads “that” and “this” as the same Brahman, whole even as the world comes forth. What falls away is the appearance that the two are separate."
+  }
 };
 
 window.SONG_LINES = {

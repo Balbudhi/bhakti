@@ -44,7 +44,10 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "dataAssetVersion": "gurbani-editorial-20261025",
-  "sourceNote": "Dasam Granth · Caritropākhyān 404 · Bentī Caupaī, stanzas 377–401."
+  "sourceNote": "Dasam Granth · Caritropākhyān 404 · Bentī Caupaī, stanzas 377–401.",
+  "imageNotes": {
+    "line-71": "These two lines take in all living things through four traditional ways of being born. Even tiny creatures such as lice were once thought to arise from sweat."
+  }
 };
 
 window.SONG_LINES = {

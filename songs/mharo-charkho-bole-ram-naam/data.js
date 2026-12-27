@@ -59,7 +59,11 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Parbat Jogi & Dana Bharmal & Shukriya Naru & Sukhdev"
+  "musicDirector": "Parbat Jogi & Dana Bharmal & Shukriya Naru & Sukhdev",
+  "imageNotes": {
+    "v31": "This kind of riddle in Kabīr’s songs is called ulaṭbā̃sī, “upside-down speech.” Here a daughter gives birth to her father and then asks him to find her a husband who was never born.",
+    "v25": "In one reading of the song, the spinning wheel is the body and its carpenter is God. Each turn of the wheel repeats Rāma’s Name."
+  }
 };
 
 window.SONG_LINES = {

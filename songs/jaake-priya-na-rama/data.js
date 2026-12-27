@@ -32,7 +32,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "verse-2-line-1": "Bali’s teacher warned that giving Viṣṇu the three steps of land he asked for would cost Bali everything. Bali chose to keep his promise to Viṣṇu."
+  }
 };
 
 window.SONG_LINES = {

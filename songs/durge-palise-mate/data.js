@@ -35,7 +35,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "l010": "In the Bhāgavata, the girl born to Nanda and Yaśodā slips from Kaṃsa’s hands and appears in the sky with a weapon in each of her eight hands. Durgā is one of her names."
+  }
 };
 
 window.SONG_LINES = {

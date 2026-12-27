@@ -41,7 +41,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "l003": "The song closes by calling Hari the husband of Śrī. In the Bhāgavata, when Śrī chooses him as her bridegroom, he makes his breast her dwelling place."
+  }
 };
 
 window.SONG_LINES = {

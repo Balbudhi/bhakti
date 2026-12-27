@@ -36,7 +36,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "places": "In the Bhāgavata story, Vasudeva carries the newborn Kṛṣṇa across the Yamunā to save him from Kaṃsa. He lays his son on Yaśodā’s bed and takes her daughter home."
+  }
 };
 
 window.SONG_LINES = {

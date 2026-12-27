@@ -157,7 +157,11 @@ window.SONG_META = {
       "sequenceIndex": 120,
       "title": "Aruṇācalam Vāḻi"
     }
-  ]
+  ],
+  "imageNotes": {
+    "line-000": "For much of the poem the verses begin in the order of the Tamil alphabet. At the end Ramaṇa asks the bridegroom who gave him a garland to wear this one in return.",
+    "line-030": "The first verse says that Aruṇācala uproots the ego. Here the separate “I” becomes his food, and later the poet pictures himself caught and eaten in a spider’s web of grace."
+  }
 };
 
 window.SONG_LINES = {

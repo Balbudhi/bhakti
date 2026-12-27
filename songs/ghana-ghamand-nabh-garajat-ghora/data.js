@@ -32,7 +32,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "sthayi-2": "Rāma is speaking to Lakṣmaṇa. The rains have come and Rāma still has no news of Sītā, whom Rāvaṇa has carried away."
+  }
 };
 
 window.SONG_LINES = {

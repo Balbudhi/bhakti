@@ -34,7 +34,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v3-d": "In the dark a rope can look like a snake. Gauḍapāda says that when we recognise the rope the imagined snake disappears, and compares this recognition to knowing the Self."
+  }
 };
 
 window.SONG_LINES = {

@@ -37,7 +37,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "bhranti": "Why bow to the Goddess even as error? The sage who tells her story says the very power that draws even the wise into delusion is also the knowledge that sets them free."
+  }
 };
 
 window.SONG_LINES = {

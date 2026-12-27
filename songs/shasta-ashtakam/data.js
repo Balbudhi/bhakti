@@ -33,7 +33,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "refrain": "In the story told at Sabarimala, Viṣṇu takes the female form of Mohinī. Ayyappā is the child of Śiva and Mohinī."
+  }
 };
 
 window.SONG_LINES = {

@@ -33,7 +33,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v10-c": "In the story of Dakṣa’s sacrifice, his daughter Satī gives up her life after he dishonours Śiva. Remembering her, Dakṣa is so choked with tears that he can hardly speak."
+  }
 };
 
 window.SONG_LINES = {

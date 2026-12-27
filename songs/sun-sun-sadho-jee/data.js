@@ -32,7 +32,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "verse2-4": "In the story, Sudāmā is ashamed to offer Kṛṣṇa a little flattened rice. Kṛṣṇa accepts a handful with delight, for even a tiny gift offered with love is great to him."
+  }
 };
 
 window.SONG_LINES = {

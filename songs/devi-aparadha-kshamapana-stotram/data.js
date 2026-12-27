@@ -47,7 +47,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v7-a": "When poison rose from the ocean as the gods and demons churned it, Śiva swallowed it to save living beings. It turned his throat blue."
+  }
 };
 
 window.SONG_LINES = {

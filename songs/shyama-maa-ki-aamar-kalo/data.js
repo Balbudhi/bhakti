@@ -37,7 +37,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "ask": "Asked why Śyāmā looks this way, Rāmakṛṣṇa compared her to the water of a pond. From far away it looks black, but scoop some up in your hand and it has no colour."
+  }
 };
 
 window.SONG_LINES = {

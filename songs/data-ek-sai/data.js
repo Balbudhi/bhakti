@@ -59,7 +59,10 @@ window.SONG_META = {
       "title": "Dātā Ek Sāī",
       "poet": "Hari Om Sharan"
     }
-  ]
+  ],
+  "imageNotes": {
+    "sa-se-sai-ka-sur": "Sa and Ni are the first and last of the seven notes. The singer finds Sa in Sāī’s name and hears Ni in nikaṭ, the Hindi word for “near”."
+  }
 };
 
 window.SONG_LINES = {

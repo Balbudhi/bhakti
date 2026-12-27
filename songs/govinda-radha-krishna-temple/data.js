@@ -40,7 +40,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "John Barham & Mukunda Das Adhikary & George Harrison"
+  "musicDirector": "John Barham & Mukunda Das Adhikary & George Harrison",
+  "imageNotes": {
+    "v2-a": "Jīva Gosvāmī gives a striking example. Even Govinda’s hand can see, and his eye can protect, because every limb has the powers of all the senses."
+  }
 };
 
 window.SONG_LINES = {

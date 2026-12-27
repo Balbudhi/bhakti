@@ -35,7 +35,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "l001": "The lotus that grows from Viṣṇu’s navel is the birthplace of Brahmā, the creator. This is why the song calls the lotus-navelled Lord the father of the lotus-born."
+  }
 };
 
 window.SONG_LINES = {

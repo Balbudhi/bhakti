@@ -37,7 +37,11 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "fire": "Rāmakṛṣṇa himself used this image to explain how Brahman and Śakti are one. You cannot think of fire apart from its power to burn, or of that power apart from fire.",
+    "lotus": "In a vision, Rāmakṛṣṇa saw a boy dancing with Kṛṣṇa on a lotus and later recognised him as Rākhāl, the future Svāmī Brahmānanda. The account places the lotus on the Gaṅgā, the hymn on the Yamunā."
+  }
 };
 
 window.SONG_LINES = {

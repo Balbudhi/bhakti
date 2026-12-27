@@ -32,7 +32,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "l001": "In the Rāmcaritmānas, Hanumān goes to fetch a healing herb for the wounded Lakṣmaṇa. Unable to tell which plant it is, he brings the whole mountain."
+  }
 };
 
 window.SONG_LINES = {

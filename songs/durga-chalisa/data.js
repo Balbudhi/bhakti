@@ -32,7 +32,11 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "verse-3": "Prahlāda’s father demands to know why, if the Lord is everywhere, he cannot see him in the pillar. The father strikes it and out comes the Man-Lion, here a form of the Mother.",
+    "verse-6": "Every drop of Raktabīja’s blood that hits the ground gives rise to another demon like him. In the story, Kālī catches the falling blood in her mouth while Caṇḍikā strikes him."
+  }
 };
 
 window.SONG_LINES = {

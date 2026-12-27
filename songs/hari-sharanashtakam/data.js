@@ -33,7 +33,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v7-b": "In the Rāmāyaṇa, Rāma vows to protect anyone who comes to him even once saying “I am yours.” Here the singer invokes the same words and speaks of the gift of Hari’s own abode."
+  }
 };
 
 window.SONG_LINES = {

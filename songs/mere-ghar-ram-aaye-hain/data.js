@@ -58,7 +58,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "story": "When Rāma finally came to Śabarī’s hermitage, she washed his feet with water. The singer has tears ready for the same welcome."
+  }
 };
 
 window.SONG_LINES = {

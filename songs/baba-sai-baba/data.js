@@ -34,7 +34,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "line-19": "In a Mahābhārata story the sage Aurva casts the fire of his anger into the ocean to spare the worlds. There it takes the shape of a horse’s head and drinks the sea."
+  }
 };
 
 window.SONG_LINES = {

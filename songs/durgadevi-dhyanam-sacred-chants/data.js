@@ -37,7 +37,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v5-a": "The buffalo and the swordsman are the same enemy. The image catches Mahiṣāsura in the act of changing shape as the Goddess strikes."
+  }
 };
 
 window.SONG_LINES = {

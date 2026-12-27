@@ -37,7 +37,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "treasure": "The Bhāgavata gives a similar image. For those who take the Lord’s feet as their boat, the ocean of worldly life shrinks to a puddle they can step across."
+  }
 };
 
 window.SONG_LINES = {

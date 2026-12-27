@@ -35,7 +35,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "poison": "When the gods and asuras churned the ocean, a deadly poison rose from it. Śiva drank it to protect living beings, and it left a blue mark on his throat."
+  }
 };
 
 window.SONG_LINES = {

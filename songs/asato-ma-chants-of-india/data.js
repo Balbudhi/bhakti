@@ -37,7 +37,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v1-a": "The Upaniṣad itself explains that “what is not” and darkness both stand for death here. The third prayer says openly what the first two ask for, a passage from death to immortality."
+  }
 };
 
 window.SONG_LINES = {

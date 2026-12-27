@@ -32,7 +32,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "refrain-1": "The deer is Mārīca in disguise. With his dying cry he imitates Rāma calling for Lakṣmaṇa, drawing the second brother away from Sītā too."
+  }
 };
 
 window.SONG_LINES = {

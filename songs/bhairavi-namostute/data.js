@@ -42,7 +42,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "ensemble": "Sounds of Isha"
+  "ensemble": "Sounds of Isha",
+  "imageNotes": {
+    "ref-a": "In the story, the Goddess sends Śiva to tell Śumbha and Niśumbha to give the gods back their kingdom and return to the netherworld if they want to live."
+  }
 };
 
 window.SONG_LINES = {

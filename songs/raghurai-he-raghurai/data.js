@@ -51,7 +51,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v8": "The boatman means Ahalyā, whom a curse had turned to stone. In Tulsīdās’s telling, the touch of Rāma’s foot restored her human form."
+  }
 };
 
 window.SONG_LINES = {

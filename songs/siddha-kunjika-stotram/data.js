@@ -57,7 +57,10 @@ window.SONG_META = {
       "title": "Idaṃ Tu Kuñjikāstotram"
     }
   ],
-  "singerGroup": true
+  "singerGroup": true,
+  "imageNotes": {
+    "om-aim-hrim-klim-camundayai-vicce": "The nine syllables after Oṃ form the mantra of Cāmuṇḍā. Later, in the sound yai at the end of Cāmuṇḍāyai, the hymn hears the Goddess granting boons."
+  }
 };
 
 window.SONG_LINES = {

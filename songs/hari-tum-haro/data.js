@@ -38,7 +38,11 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "cloth": "In the Mahābhārata, Duḥśāsana tries to strip Draupadī before the assembly. Each time he pulls away her garment, another appears in its place.",
+    "elephant": "A crocodile seized the elephant Gajendra in a lake. Hari drew them both out and freed the elephant with his discus."
+  }
 };
 
 window.SONG_LINES = {

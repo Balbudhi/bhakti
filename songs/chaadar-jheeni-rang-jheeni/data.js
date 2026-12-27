@@ -73,7 +73,8 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "imageNotes": {
     "wheel": "The cloth is the human body, woven from earth, water, fire, air and space. The weaver takes nine or ten months to finish it.",
-    "washer": "A washerman beats wet cloth against a stone to clean it. Here the Word is the pool, and awareness is the stone on which he beats the cloth."
+    "washer": "A washerman beats wet cloth against a stone to clean it. Here the Word is the pool, and awareness is the stone on which he beats the cloth.",
+    "cage": "The cage is the body. In another version of this couplet, the tenth door is a temple where the singer asks us to recognize the light."
   }
 };
 

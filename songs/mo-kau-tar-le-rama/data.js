@@ -59,7 +59,10 @@ window.SONG_META = {
       "sequenceIndex": 3,
       "title": "Mo Kau Tār Le Rāmā"
     }
-  ]
+  ],
+  "imageNotes": {
+    "g004": "In another hymn Nāmadev asks Viṭṭhala for his arm in almost the same words. There he names the water he cannot swim across as the ocean of this world."
+  }
 };
 
 window.SONG_LINES = {

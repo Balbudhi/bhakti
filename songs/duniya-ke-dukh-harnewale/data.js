@@ -32,7 +32,11 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "line-3": "When Vasudeva carries the newborn Kṛṣṇa out of prison, the guards are asleep. The Bhāgavata says the bolted doors open of themselves, like darkness parting before the sun.",
+    "line-11": "When Indra sent the storm, Kṛṣṇa held Govardhana up with one hand for seven days. The cowherds and their cattle took shelter beneath the hill."
+  }
 };
 
 window.SONG_LINES = {

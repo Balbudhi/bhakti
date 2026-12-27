@@ -37,7 +37,11 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "mouth": "In the Devīmāhātmya, Kālī springs from the Goddess’s brow and devours the demons’ army, elephants and riders together. Here we hear the terror of someone watching his own troops disappear.",
+    "desire": "In the image of Kālī, Śiva lies still beneath her feet. Rāmakṛṣṇa saw in the pair the union of the motionless Spirit and the Power that creates, sustains and dissolves the world."
+  }
 };
 
 window.SONG_LINES = {

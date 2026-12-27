@@ -32,7 +32,11 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "l003": "In the Bhāgavata, Prahlāda names nine ways of loving Viṣṇu. Listen to his stories, sing his praise, remember him, serve his feet, worship him, bow to him, be his servant, be his friend and give yourself to him.",
+    "l008": "In Madhva’s tradition the Wind takes birth as Hanumān, Rāma’s messenger. In the Mahābhārata, Hanumān promises Bhīma that he will roar from Arjuna’s banner in battle."
+  }
 };
 
 window.SONG_LINES = {

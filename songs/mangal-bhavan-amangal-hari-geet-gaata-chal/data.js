@@ -42,7 +42,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "feeling": "In Tulsīdās’s account of the bow contest, the same Rāma appears to the warriors as valour itself, to the demons as Death and to King Janaka and his queen as a beloved child."
+  }
 };
 
 window.SONG_LINES = {

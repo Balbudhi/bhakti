@@ -41,7 +41,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "l007": "The woman recalls Śrī, whom Viṣṇu gives a home on his breast in the Bhāgavata. Here even the Lord who binds everyone has someone bound to him."
+  }
 };
 
 window.SONG_LINES = {

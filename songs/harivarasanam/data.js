@@ -30,7 +30,10 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/harivarasanam-236d31274b8e893ce5a5945a0414372ff61c446eb946524554304360854207a8.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "imageNotes": {
+    "l005": "In the story told at Sabarimala, Viṣṇu takes the female form of Mohinī. Ayyappā is the child of Śiva and Mohinī."
+  }
 };
 
 window.SONG_LINES = {

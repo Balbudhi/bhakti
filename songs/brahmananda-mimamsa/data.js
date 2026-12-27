@@ -33,7 +33,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "k1": "Earlier the Upaniṣad describes each self as lying within the one just named. Within the body made of food it finds the self made of breath, then mind, understanding and bliss."
+  }
 };
 
 window.SONG_LINES = {

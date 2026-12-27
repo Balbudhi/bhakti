@@ -39,7 +39,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v1-d": "The opening consonants of the five verses, n, m, ś, v and y, follow those of namaḥ śivāya in order. Each verse closes by honouring its own letter."
+  }
 };
 
 window.SONG_LINES = {

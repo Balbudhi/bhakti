@@ -44,7 +44,10 @@ window.SONG_META = {
       "title": "Āratī Kuñjabihārī Kī",
       "poet": ""
     }
-  ]
+  ],
+  "imageNotes": {
+    "verse3-1": "The song has turned to Kṛṣṇa’s feet. In the story, Gaṅgā washes Viṣṇu’s foot as he strides across the heavens, and Śiva catches the force of her descent to earth."
+  }
 };
 
 window.SONG_LINES = {

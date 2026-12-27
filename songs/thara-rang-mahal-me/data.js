@@ -86,7 +86,10 @@ window.SONG_META = {
     }
   ],
   "writerAttribution": "Poet (verses)",
-  "musicDirector": "Ashok Tipanya & Ajay Tipanya & Devnarayan Saroliya"
+  "musicDirector": "Ashok Tipanya & Ajay Tipanya & Devnarayan Saroliya",
+  "imageNotes": {
+    "l26a": "The wondrous city is the body. Inside it, the King who has no form can rest on a bed that does."
+  }
 };
 
 window.SONG_LINES = {

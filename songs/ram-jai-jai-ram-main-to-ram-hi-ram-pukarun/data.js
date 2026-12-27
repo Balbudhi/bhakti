@@ -34,7 +34,11 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "baba": "The holy man is the demon Kālanemi in disguise. Rāvaṇa has sent him to delay Hanumān while Lakṣmaṇa lies wounded.",
+    "trap": "In Tulsīdās’s telling, when Hanumān kills the crocodile, she is freed from a curse. Restored to her celestial form, she warns him that the holy man is a demon."
+  }
 };
 
 window.SONG_LINES = {

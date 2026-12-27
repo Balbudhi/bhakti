@@ -42,7 +42,10 @@ window.SONG_META = {
       "title": "Jaya Janani"
     }
   ],
-  "pageCredit": "D. K. Pattammal"
+  "pageCredit": "D. K. Pattammal",
+  "imageNotes": {
+    "l007": "The Tantrarāja pictures the mind as the sugarcane bow, attraction as the noose and aversion as the goad. The five flower arrows are sound, touch, form, taste and smell."
+  }
 };
 
 window.SONG_LINES = {

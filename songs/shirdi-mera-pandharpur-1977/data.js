@@ -65,7 +65,11 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "shirdi": "In a story of Śirḍī, Sāī tells Dās Gaṇū that he need go no farther to find Viṭṭhala’s Paṇḍharpur. After a week of singing the Name, Gaṇū sees Viṭṭhala in Śirḍī itself.",
+    "rivers": "In a story of Śirḍī, Dās Gaṇū wants to bathe at Prayāga, where the Gaṅgā and Yamunā meet. When he bows to Sāī, the two rivers flow from Bābā’s toes."
+  }
 };
 
 window.SONG_LINES = {

@@ -44,7 +44,10 @@ window.SONG_META = {
       "poet": "Cuntarar"
     }
   ],
-  "pageCredit": "Dharmapuram P. Swaminathan"
+  "pageCredit": "Dharmapuram P. Swaminathan",
+  "imageNotes": {
+    "l005": "In the Periyapurāṇam, Cuntarar calls an old man mad for interrupting his wedding with a deed binding him to service. The old man reveals himself as Śiva and asks Cuntarar to sing that very word as his name."
+  }
 };
 
 window.SONG_LINES = {

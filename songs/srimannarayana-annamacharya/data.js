@@ -33,7 +33,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "line-5": "The lotus on which Brahmā sits grows from Viṣṇu’s navel. That is how the Lotus-Seated One and the Lotus-Navelled One are linked."
+  }
 };
 
 window.SONG_LINES = {

@@ -39,7 +39,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Sahana Sreeram & Ashwinn Balachandran"
+  "musicDirector": "Sahana Sreeram & Ashwinn Balachandran",
+  "imageNotes": {
+    "teacher": "In the temple story of Svāmimalai, Śiva becomes his own son’s pupil. Murukaṉ teaches him the meaning of the sacred syllable Oṃ."
+  }
 };
 
 window.SONG_LINES = {

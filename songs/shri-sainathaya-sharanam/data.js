@@ -33,7 +33,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "i7": "The speaker singles out three practices. The Śirḍī account also names listening to the Lord’s stories, serving his feet, bowing to him, being his servant, being his friend and offering oneself to him."
+  }
 };
 
 window.SONG_LINES = {

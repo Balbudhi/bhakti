@@ -34,7 +34,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy"
+  "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy",
+  "imageNotes": {
+    "i2-a": "As Viṣṇu rests on the serpent Śeṣa, a lotus grows from his navel. On that lotus appears Brahmā, the creator."
+  }
 };
 
 window.SONG_LINES = {

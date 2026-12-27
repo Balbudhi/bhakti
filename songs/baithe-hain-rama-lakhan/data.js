@@ -30,7 +30,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v3-muni-makha-rakhavare": "The deer is Mārīca in disguise. He recognises Rāma because Rāma once drove him away with an arrow when he attacked a sage’s sacrifice."
+  }
 };
 
 window.SONG_LINES = {

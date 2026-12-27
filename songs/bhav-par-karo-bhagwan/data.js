@@ -48,7 +48,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "line-5": "In Tulsīdās’s verse Rāma has to muster an army and build a bridge to cross the sea. For his devotee, saying his name dries up the whole sea of rebirth."
+  }
 };
 
 window.SONG_LINES = {

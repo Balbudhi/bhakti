@@ -34,7 +34,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "line-7": "In the Bhāgavata, the sage Mārkaṇḍeya sees this child on a banyan leaf amid the waters of dissolution. Drawn in with the baby’s breath, he sees the whole world inside him, even his own hermitage."
+  }
 };
 
 window.SONG_LINES = {

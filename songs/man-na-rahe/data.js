@@ -53,7 +53,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "enemies": "The bride’s enemies are within her. Another hymn in the Gurū Granth Sāhib names all five as lust, anger, greed, attachment and pride."
+  }
 };
 
 window.SONG_LINES = {

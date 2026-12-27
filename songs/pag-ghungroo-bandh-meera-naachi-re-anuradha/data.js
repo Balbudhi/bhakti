@@ -36,7 +36,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "poison": "In a story of Mīrā, the cup of poison came to her as water from the Lord’s feet. The Bhaktamāl says she drank it like nectar and came to no harm."
+  }
 };
 
 window.SONG_LINES = {

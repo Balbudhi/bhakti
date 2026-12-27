@@ -30,7 +30,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "sudha-sinchi": "In the Rāmcaritmānas, Rāma asks Indra to revive the monkeys and bears who fell fighting for him. Indra rains down nectar and they spring to their feet."
+  }
 };
 
 window.SONG_LINES = {

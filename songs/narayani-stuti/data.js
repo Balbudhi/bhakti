@@ -67,7 +67,12 @@ window.SONG_META = {
       "poet": "Vyāsa"
     }
   ],
-  "singerGroup": true
+  "singerGroup": true,
+  "imageNotes": {
+    "hamsayuktavimanasthe": "The sprinkling is a weapon. In the battle, water flung from Brahmāṇī’s pot drains the demons of their strength.",
+    "shivadutisvarupena": "In the story, the Goddess sends Śiva to tell Śumbha and Niśumbha to give the gods back their kingdom and return to the netherworld if they want to live.",
+    "vidyasu-shastreshu": "The Devīmāhātmya opens with a king still worried about his lost realm and a merchant about the family that cast him out. Both remain caught in the feeling of “mine”."
+  }
 };
 
 window.SONG_LINES = {

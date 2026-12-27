@@ -42,7 +42,10 @@ window.SONG_META = {
       "sequenceIndex": 22,
       "title": "Phalaśrutiḥ"
     }
-  ]
+  ],
+  "imageNotes": {
+    "verse-2b": "In the Rāmāyaṇa the six Kṛttikās nurse the infant Kārttikeya. He takes six faces so that he can drink milk from all six mothers."
+  }
 };
 
 window.SONG_LINES = {

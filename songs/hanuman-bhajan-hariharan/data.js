@@ -64,7 +64,11 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "dataAssetVersion": "contract-20260831-1",
-  "writerAttribution": "Poet (Sundarakāṇḍa)"
+  "writerAttribution": "Poet (Sundarakāṇḍa)",
+  "imageNotes": {
+    "line-018": "Rāvaṇa still rules Laṅkā, but Rāma already addresses his brother Vibhīṣaṇa as its king. Soon he will call for seawater to consecrate him.",
+    "line-058": "In the Rāmāyaṇa, Rāma’s ancestor King Sagara had his sons dig out the ocean basin. Vibhīṣaṇa counts the sea among Rāma’s own kin and expects it to help him."
+  }
 };
 
 window.SONG_LINES = {

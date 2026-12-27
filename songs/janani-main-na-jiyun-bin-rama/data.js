@@ -30,7 +30,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "janani-solo": "Bharata is speaking to his mother Kaikeyī. She secured the throne for him by having Rāma sent into exile, and Bharata is heartbroken."
+  }
 };
 
 window.SONG_LINES = {

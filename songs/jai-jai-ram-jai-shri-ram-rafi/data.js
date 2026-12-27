@@ -56,7 +56,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v2-bali-ke-sir-pe": "With two steps Viṣṇu covered all Bali had to give. To keep his promise of a third, Bali offered his own head."
+  }
 };
 
 window.SONG_LINES = {

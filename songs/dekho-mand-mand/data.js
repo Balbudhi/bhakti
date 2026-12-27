@@ -37,7 +37,10 @@ window.SONG_META = {
       "sequenceIndex": 15,
       "title": "Sadguru Sāīnāth Mahārāj Kī Jay"
     }
-  ]
+  ],
+  "imageNotes": {
+    "line-006": "In a story of Śirḍī, the shopkeepers refuse Bābā oil for his lamps. He fills them with water and they burn all night."
+  }
 };
 
 window.SONG_LINES = {

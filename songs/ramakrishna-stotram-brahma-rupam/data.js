@@ -37,7 +37,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v5a": "Rāmakṛṣṇa recalled throwing money into the Gaṅgā as he repeated, “Gold is earth, earth is gold.” He told the Mother that he wanted her alone."
+  }
 };
 
 window.SONG_LINES = {

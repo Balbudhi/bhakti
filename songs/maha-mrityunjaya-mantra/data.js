@@ -32,7 +32,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "m-b": "A ripe cucumber comes free of the vine without a struggle. The prayer asks to slip free of death’s hold just as easily."
+  }
 };
 
 window.SONG_LINES = {

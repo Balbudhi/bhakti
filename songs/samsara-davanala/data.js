@@ -38,7 +38,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v2-b": "In the Gauḍīya tradition, trembling, tears and hair standing on end are three of the eight involuntary signs of intense devotional feeling."
+  }
 };
 
 window.SONG_LINES = {

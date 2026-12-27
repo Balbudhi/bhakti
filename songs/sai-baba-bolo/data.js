@@ -99,7 +99,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "light": "Kabīr’s next line in the Gurū Granth Sāhib asks, “The whole world sprang from one light. Who, then, is good and who is bad?”"
+  }
 };
 
 window.SONG_LINES = {

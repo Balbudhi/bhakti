@@ -51,7 +51,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v2-1": "In Tulsīdās’s telling, a curse has turned Ahalyā to stone. The touch of Rāma’s foot restores her human form."
+  }
 };
 
 window.SONG_LINES = {

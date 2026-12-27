@@ -55,7 +55,10 @@ window.SONG_META = {
       "poet": ""
     }
   ],
-  "singerGroup": true
+  "singerGroup": true,
+  "imageNotes": {
+    "line_02": "The Goddess is the very sleep that holds Viṣṇu. When Brahmā praises her, she leaves Viṣṇu’s eyes and body, and he wakes to fight the two demons."
+  }
 };
 
 window.SONG_LINES = {

@@ -37,7 +37,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "ensemble": "Sounds of Isha"
+  "ensemble": "Sounds of Isha",
+  "imageNotes": {
+    "line-4": "Kabīr speaks elsewhere of dying while still alive, when the claims of “I” and “mine” fall away. The one who dies like this has no death left to die."
+  }
 };
 
 window.SONG_LINES = {

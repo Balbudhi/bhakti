@@ -34,7 +34,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v2-b1": "The poet is trying to tell Pārvatī and Lakṣmī apart by looking at the image. The golden colour and the nearness of the ocean, Lakṣmī’s father, seem to settle it until the other clues refuse to fit."
+  }
 };
 
 window.SONG_LINES = {

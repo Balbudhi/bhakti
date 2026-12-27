@@ -33,7 +33,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "five": "The five syllables are na, ma, śi, vā, ya. The singer places Oṃ before them."
+  }
 };
 
 window.SONG_LINES = {

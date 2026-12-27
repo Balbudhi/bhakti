@@ -36,7 +36,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "kou-kahe-manigana": "To keep his promises to Queen Kaikeyī, Daśaratha must give the throne to her son Bharata and send Rāma to the forest for fourteen years."
+  }
 };
 
 window.SONG_LINES = {

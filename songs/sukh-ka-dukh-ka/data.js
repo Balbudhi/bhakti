@@ -34,7 +34,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "writerAttribution": "Poet (joint)"
+  "writerAttribution": "Poet (joint)",
+  "imageNotes": {
+    "verse-2-line-3": "In a story of Śirḍī, the shopkeepers refuse Bābā oil for his lamps. He fills them with water and they burn all night."
+  }
 };
 
 window.SONG_LINES = {

@@ -50,7 +50,10 @@ window.SONG_META = {
       "poet": ""
     }
   ],
-  "sourceNote": "Gurū Granth Sāhib · Aṅg 968 · Rāmakalī kī Vār · Pauṛī 7."
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 968 · Rāmakalī kī Vār · Pauṛī 7.",
+  "imageNotes": {
+    "nanak-tu-lehna-tuhai": "Earlier in the full hymn, when Lehṇā succeeds Gurū Nānak, the body changes but the light remains the same. Here the singers recognize all three earlier Gurus in Gurū Rām Dās."
+  }
 };
 
 window.SONG_LINES = {

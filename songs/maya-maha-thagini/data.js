@@ -36,7 +36,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "ensemble": "Sounds of Isha"
+  "ensemble": "Sounds of Isha",
+  "imageNotes": {
+    "v5": "Kabīr pictures Māyā binding everyone with a noose that takes many forms. Even the water where pilgrims go to be purified can become one of her snares."
+  }
 };
 
 window.SONG_LINES = {

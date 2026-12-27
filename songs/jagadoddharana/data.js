@@ -35,7 +35,10 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/jagadoddharana-9daf4ab4a8128b458e971f3b4c81414c9a42c0f8fdbbafb8d7f84030355e2087.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "imageNotes": {
+    "l005": "The Kaṭha Upaniṣad speaks of the Self hidden within each being as smaller than the small and greater than the great. Here that is the child Yaśodā plays with."
+  }
 };
 
 window.SONG_LINES = {

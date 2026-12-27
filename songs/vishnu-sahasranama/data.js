@@ -179,7 +179,12 @@ window.SONG_META = {
     "stanza-106": "Names 985–992",
     "stanza-107": "Names 993–1000"
   },
-  "sourceNote": "Meanings adapted from Swami Chinmayananda’s commentary."
+  "sourceNote": "Meanings adapted from Swami Chinmayananda’s commentary.",
+  "imageNotes": {
+    "dialogue-21": "The prayer takes three names from the thousand that follow and calls them the seed, the power and the heart of the recitation. Listen for them again in the litany.",
+    "assignment-10": "In the Bhāgavata, Bhīṣma remembers Kṛṣṇa leaping from the chariot and rushing at him, a chariot wheel in his hand.",
+    "meditation-3": "As Viṣṇu rests on the serpent Śeṣa, a lotus grows from his navel. On that lotus appears Brahmā, the creator."
+  }
 };
 
 window.SONG_LINES = {

@@ -63,7 +63,10 @@ window.SONG_META = {
       "title": "Jaya Jaya Rāma Siyārāma",
       "poet": ""
     }
-  ]
+  ],
+  "imageNotes": {
+    "birth": "Tulsīdās is describing Rāma’s birthday festival in Ayodhyā. As the holy places themselves gather there, devotees bathe in the Sarayū and sing of Rāma."
+  }
 };
 
 window.SONG_LINES = {

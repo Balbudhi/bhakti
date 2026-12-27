@@ -42,7 +42,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Sumadhur Anooru & Manjari Chandrashekar"
+  "musicDirector": "Sumadhur Anooru & Manjari Chandrashekar",
+  "imageNotes": {
+    "t1-a": "The Bhāgavata tells how Viṣṇu made his breast the dwelling of Śrī. Here the saffron on his dark skin is the trace of her closeness."
+  }
 };
 
 window.SONG_LINES = {

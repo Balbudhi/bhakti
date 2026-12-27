@@ -33,7 +33,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "line-28": "In Tulasīdāsa’s telling, the stones of the bridge to Laṅkā float like boats by Rāma’s power. Here the singer gives that power to the very name of the Lord."
+  }
 };
 
 window.SONG_LINES = {

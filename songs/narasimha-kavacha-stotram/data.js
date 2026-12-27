@@ -41,7 +41,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v8a": "Prahlāda’s father challenged him to show that Hari was even in a pillar. When he struck it, the Lord appeared there as the Man-Lion."
+  }
 };
 
 window.SONG_LINES = {

@@ -41,7 +41,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "mooda-ney-peydhu": "Early in Āṇḍāḷ’s Tiruppāvai the girls vow to forgo ghee and milk. Now they look forward to sharing rice cooked in milk with so much ghee that it runs down their arms."
+  }
 };
 
 window.SONG_LINES = {

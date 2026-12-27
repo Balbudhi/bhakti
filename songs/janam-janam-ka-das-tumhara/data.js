@@ -40,7 +40,10 @@ window.SONG_META = {
       "title": "He Śiv Śaṅkar Naṭarājā"
     }
   ],
-  "writerAttribution": "Poet (song)"
+  "writerAttribution": "Poet (song)",
+  "imageNotes": {
+    "v2-1": "The stream of purity recalls Gaṅgā. In the Rāmāyaṇa Śiva catches the river in his hair because the earth cannot bear the force of her fall."
+  }
 };
 
 window.SONG_LINES = {

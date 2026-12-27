@@ -51,7 +51,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "g011": "The holy basil growing at the door appears again at the meal. Devotees place a leaf of it on food offered to Viṣṇu."
+  }
 };
 
 window.SONG_LINES = {

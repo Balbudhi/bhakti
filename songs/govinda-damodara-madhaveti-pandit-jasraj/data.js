@@ -39,7 +39,11 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "i-c": "In the Bhāgavata, the sage Mārkaṇḍeya sees this child on a banyan leaf amid the waters of dissolution. Drawn in with the baby’s breath, he sees the whole world inside him, even his own hermitage.",
+    "v2-c": "The cowherd girl means to call out the names of her wares. So absorbed is she in Kṛṣṇa that what comes out is “Govinda! Dāmodara! Mādhava!”"
+  }
 };
 
 window.SONG_LINES = {

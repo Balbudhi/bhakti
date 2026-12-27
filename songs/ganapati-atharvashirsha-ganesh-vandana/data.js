@@ -43,7 +43,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "u43": "These instructions build the single syllable Gaṃ, which the prayer will soon address to Gaṇapati. Take the g of gaṇa, add a, then sound the nasal ṃ."
+  }
 };
 
 window.SONG_LINES = {

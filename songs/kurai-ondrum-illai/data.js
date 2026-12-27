@@ -35,7 +35,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Stephen Devassy & Sangeeth"
+  "musicDirector": "Stephen Devassy & Sangeeth",
+  "imageNotes": {
+    "edhum-thara-nirkum": "The Mother is Śrī, or Lakṣmī. The Bhāgavata tells how Viṣṇu made his breast her dwelling, from which she looks with compassion on the three worlds."
+  }
 };
 
 window.SONG_LINES = {

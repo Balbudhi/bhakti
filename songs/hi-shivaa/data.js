@@ -46,7 +46,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Vijay Tambe"
+  "musicDirector": "Vijay Tambe",
+  "imageNotes": {
+    "l008": "The widow and the crow on the chariot banner belong to the image of Dhūmāvatī. The song sees the same Goddess in the widow and in the queen who embodies the blessings of marriage."
+  }
 };
 
 window.SONG_LINES = {

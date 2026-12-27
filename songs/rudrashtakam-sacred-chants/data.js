@@ -33,7 +33,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v5-c": "The same word, śūla, means a piercing pain and the spear Śiva carries. The one who bears the three-pronged weapon pulls the three pains out by the roots."
+  }
 };
 
 window.SONG_LINES = {

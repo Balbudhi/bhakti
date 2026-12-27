@@ -34,7 +34,12 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v1-c": "In the Bhāgavata, the sage Mārkaṇḍeya sees this child on a banyan leaf amid the waters of dissolution. Drawn in with the baby’s breath, he sees the whole world inside him, even his own hermitage.",
+    "v6-b": "Kāliya has poisoned the Yamunā. As Kṛṣṇa dances, he presses down with his feet each hood that rises against him.",
+    "v7-a": "Kṛṣṇa slips between two trees, but the mortar catches and his pull brings them down. Two sons of Kubera, cursed to live as trees, are set free."
+  }
 };
 
 window.SONG_LINES = {

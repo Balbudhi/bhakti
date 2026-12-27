@@ -35,7 +35,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "moon": "The bird looking up at the moon recalls the cakora, said in poetry to feed on moonbeams. Both birds look to the sky for what sustains them, as Rāmdās looks to Rāma."
+  }
 };
 
 window.SONG_LINES = {

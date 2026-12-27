@@ -37,7 +37,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "l008": "The elephant is Gajendra, seized by a crocodile in a lake. Hari drew them both out and freed the elephant with his discus."
+  }
 };
 
 window.SONG_LINES = {

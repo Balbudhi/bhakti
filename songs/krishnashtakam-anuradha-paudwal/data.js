@@ -33,7 +33,11 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v2-c": "When Indra sent the storm, Kṛṣṇa held Govardhana up with one hand for seven days. The cowherds and their cattle took shelter beneath the hill.",
+    "v8-b": "In one Bhāgavata account, Kṛṣṇa tells the cowherd boys to close their eyes and swallows the forest fire. When they open their eyes, they and their cows are safe."
+  }
 };
 
 window.SONG_LINES = {

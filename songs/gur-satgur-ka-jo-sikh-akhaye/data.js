@@ -47,7 +47,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "Gurū Granth Sāhib · Aṅg 305–306 · Gauṛī kī Vār · Salok, Mahallā 4."
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 305–306 · Gauṛī kī Vār · Salok, Mahallā 4.",
+  "imageNotes": {
+    "verse-1b": "In Sahib Singh’s reading, the morning bath is followed by another kind of immersion. As the disciple repeats Hari’s Name, the Name itself becomes the pool of nectar."
+  }
 };
 
 window.SONG_LINES = {

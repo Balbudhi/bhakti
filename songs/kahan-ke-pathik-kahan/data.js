@@ -30,7 +30,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v1-matu-vachan": "In the story Queen Kaikeyī asks that her son Bharata receive the throne and Rāma go into exile. Lakṣmaṇa goes with Rāma."
+  }
 };
 
 window.SONG_LINES = {

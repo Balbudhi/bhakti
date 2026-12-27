@@ -39,7 +39,17 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "n1": "This is nyāsa. As the syllables are spoken over the fingers and then the body, the worshipper imagines the deity present in each part.",
+    "v10-a": "Bhāskararāya sees the sixteen syllables of the Goddess’s mantra as sixteen sprouts. Each puts out two leaves, making thirty-two teeth.",
+    "v22-b": "Four gods form the legs of her throne and Sadāśiva its cushion. The hymn later calls them five corpses because without their divine powers they cannot act.",
+    "v31-a": "Viśukra hurled a stone slab engraved with a magic diagram into the Goddess’s army to prevent its victory. Gaṇeśa broke the spell by smashing the slab.",
+    "v32-a": "Bhaṇḍa’s weapon has brought forth a whole host of demons. To fight them Lalitā brings forth Viṣṇu’s ten incarnations, one from each fingernail.",
+    "v68-a": "Bhāskararāya pictures the Vedas as a woman with the Upaniṣads at the parting of her hair. Even they can convey only a speck of the Goddess’s greatness.",
+    "v98-a": "Here the worshipper pictures the Goddess as seven Yoginīs, one in each centre of the body. The hymn moves down from the throat to the root, then up to the brow and crown.",
+    "v120-b": "Dakṣa insulted Śiva and his daughter Satī gave up her life. Bhāskararāya explains that her death brought about the destruction of the sacrifice, so the hymn credits her with it."
+  }
 };
 
 window.SONG_LINES = {

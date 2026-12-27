@@ -64,7 +64,11 @@ window.SONG_META = {
       "poet": "Tulsīdās"
     }
   ],
-  "pageCredit": "Sharma Bandhu"
+  "pageCredit": "Sharma Bandhu",
+  "imageNotes": {
+    "l011": "The same word, śūla, means a piercing pain and the spear Śiva carries. The one who bears the three-pronged weapon pulls the three pains out by the roots.",
+    "l018": "In Tulasīdāsa’s story Śiva curses a proud pupil to become a snake for failing to rise and greet his teacher. The Brahmin who sings this prayer for the pupil is the very teacher he slighted."
+  }
 };
 
 window.SONG_LINES = {

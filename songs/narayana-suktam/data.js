@@ -37,7 +37,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v12-b": "Sāyaṇa explains that the tiny space within the flame is a place for meditation. The Supreme Self is present there in the form of all the gods named in the next line."
+  }
 };
 
 window.SONG_LINES = {

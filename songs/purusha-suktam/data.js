@@ -34,7 +34,11 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Stephen Devassy & Sangeeth & Franco Simon"
+  "musicDirector": "Stephen Devassy & Sangeeth & Franco Simon",
+  "imageNotes": {
+    "s7-a": "Raṅganātha reads the seven sticks around the fire as the seven Vedic metres. He counts the twenty-one kindling sticks as twelve months, five seasons, three worlds and the sun.",
+    "s18-a": "Earlier the gods make Puruṣa their offering. Sāyaṇa explains that they worship the Lord of creatures, who is himself the sacrifice, through a sacrifice performed in thought."
+  }
 };
 
 window.SONG_LINES = {

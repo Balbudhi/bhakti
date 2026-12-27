@@ -33,7 +33,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy"
+  "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy",
+  "imageNotes": {
+    "n1": "In this rite of nyāsa each deity receives a place in the worshipper’s body. The prayer then extends the protection to the space all around."
+  }
 };
 
 window.SONG_LINES = {

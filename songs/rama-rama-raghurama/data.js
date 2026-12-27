@@ -31,7 +31,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "line-19": "In Madhva’s tradition Hanumān is an incarnation of Vāyu, the wind god. One day he will take up the work of Brahmā, the four-faced creator."
+  }
 };
 
 window.SONG_LINES = {

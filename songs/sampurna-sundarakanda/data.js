@@ -116,7 +116,17 @@ window.SONG_META = {
     }
   ],
   "imageNotes": {
-    "line-072": "Hanumān has already crossed the sea and stands at the gate of Laṅkā. For one on whom Rāma looks with favour, an ocean is as easy to cross as the water in a cow’s hoofprint."
+    "line-072": "Hanumān has already crossed the sea and stands at the gate of Laṅkā. For one on whom Rāma looks with favour, an ocean is as easy to cross as the water in a cow’s hoofprint.",
+    "line-012a": "When the others doubted they could cross the sea, Jāmbavān reminded Hanumān of his strength. He asked him only to find Sītā and bring back word, leaving her rescue to Rāma.",
+    "line-019": "In Vālmīki’s Rāmāyaṇa, Maināka tells Hanumān that his father, the Wind, once saved the mountain’s wings from Indra’s thunderbolt. Now the mountain offers the son a resting place.",
+    "line-098": "Hanumān means that even saying “monkey” in the morning is thought unlucky. He is making little of his own birth to show Vibhīṣaṇa how freely Rāma gives his love.",
+    "line-258": "Hanumān is teasing Rāvaṇa about two humiliations. Sahasrabāhu took him home as a captive, and Vāli carried him tucked under one arm.",
+    "line-316": "Indra’s son took the form of a crow and wounded Sītā’s foot. Rāma sent a blade of grass after him as an arrow that pursued him until he came back to Rāma for protection.",
+    "line-336": "Sugrīva gave the searchers a month. He threatened to put to death anyone who came back late without news of Sītā.",
+    "line-359": "Sītā’s eyes want to see Rāma again. For their own sake they keep her alive, shedding tears that put out the fire of separation.",
+    "line-454": "Tradition distinguishes three sources of suffering. A fever comes from within oneself, a tiger’s attack from another creature and a lightning strike from the heavens.",
+    "line-487": "Bharata placed Rāma’s sandals on the throne and rules in his name. Vibhīṣaṇa is about to see the very feet those sandals stood for.",
+    "line-523": "Rāvaṇa still rules Laṅkā, but Rāma already addresses his brother Vibhīṣaṇa as its king. Soon he will call for seawater to consecrate him."
   }
 };
 

@@ -32,7 +32,10 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/aane-banditamma-6c8b316e8f44ed889ae7fdfc99017a9738dd823f7cf697e1beaf20f182f59177.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "imageNotes": {
+    "l004": "The little elephant is Kṛṣṇa. In the Bhāgavata, the hungry baby lying under a cart kicks up his feet and overturns it while his mother is busy welcoming guests."
+  }
 };
 
 window.SONG_LINES = {

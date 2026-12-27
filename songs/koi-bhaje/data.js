@@ -37,7 +37,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "verse-ram-dhanurdhar-krishna-bhi-giridhar": "Kṛṣṇa lifted Mount Govardhana with one hand so that the cowherds and their cattle could shelter beneath it from the storm."
+  }
 };
 
 window.SONG_LINES = {

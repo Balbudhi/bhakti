@@ -37,7 +37,11 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v6-b": "The sprinkling is a weapon. In the battle, water flung from Brahmāṇī’s pot drains the demons of their strength.",
+    "v13-a": "In the story, the Goddess sends Śiva to tell Śumbha and Niśumbha to give the gods back their kingdom and return to the netherworld if they want to live."
+  }
 };
 
 window.SONG_LINES = {

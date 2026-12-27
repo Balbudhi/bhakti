@@ -36,7 +36,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "both": "Rāmakṛṣṇa spoke of giving the Mother both his misdeeds and the good works prescribed by religion. Asked what remained, he answered that it was pure devotion, wanting nothing in return."
+  }
 };
 
 window.SONG_LINES = {

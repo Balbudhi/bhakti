@@ -32,7 +32,10 @@ window.SONG_META = {
       "type": "audio/mp4"
     }
   ],
-  "pageCredit": "Bhikari Bal"
+  "pageCredit": "Bhikari Bal",
+  "imageNotes": {
+    "l008": "In the Mahābhārata, Duḥśāsana tries to strip Draupadī before the assembly. Each time he pulls away her garment, another appears in its place."
+  }
 };
 
 window.SONG_LINES = {

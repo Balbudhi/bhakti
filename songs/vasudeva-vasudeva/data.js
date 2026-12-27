@@ -31,7 +31,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "line-4": "The gods and asuras use Mount Mandara as their churning rod. Viṣṇu takes the form of a tortoise and bears the turning mountain on his back."
+  }
 };
 
 window.SONG_LINES = {

@@ -43,7 +43,10 @@ window.SONG_META = {
       "title": "Aisā Deva Kahā̃ Hai"
     }
   ],
-  "writerAttribution": "Poet (song)"
+  "writerAttribution": "Poet (song)",
+  "imageNotes": {
+    "spoken-intro": "In Tulasīdāsa’s telling, as the bridge to Laṅkā takes shape, Rāma sets up a liṅga on the shore and worships Śiva there as Rāmeśvara."
+  }
 };
 
 window.SONG_LINES = {

@@ -34,7 +34,12 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "o2-a": "In the Śiva Purāṇa, Viṣṇu offers a lotus with each of the thousand names. Śiva hides one flower to test him, and Viṣṇu offers one of his own eyes in its place.",
+    "v11-b": "Bhaga signalled with his eyes as Dakṣa cursed Śiva. In the story he loses those very eyes when Śiva’s followers break up the sacrifice.",
+    "v99-b": "Pūṣan laughed when Dakṣa cursed Śiva, showing his teeth. In the story those are the teeth struck out when the sacrifice is broken up."
+  }
 };
 
 window.SONG_LINES = {

@@ -33,7 +33,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "hand": "Sudāmā brings his old friend Kṛṣṇa a little flattened rice. In the Bhāgavata, Kṛṣṇa tells him that even a tiny gift means much to him when offered with love."
+  }
 };
 
 window.SONG_LINES = {
