@@ -15,7 +15,7 @@ const path = require("node:path");
   const setNavigator = value => Object.defineProperty(globalThis, "navigator", { configurable: true, value });
   globalThis.MediaMetadata = class { constructor(value) { Object.assign(this, value); } };
 
-  function setup({ unsupported = [], sessionMissing = false, positionMissing = false } = {}) {
+  function setup({ standalone = false, unsupported = [], sessionMissing = false, positionMissing = false } = {}) {
     const audio = new EventTarget();
     Object.assign(audio, { readyState: 1, duration: 90, currentTime: 25, playbackRate: 1, paused: true, ended: false });
     const calls = { play: 0, playArgs: [], pause: 0, previous: 0, next: 0, fastSeek: [] };
@@ -42,7 +42,7 @@ const path = require("node:path");
       setPositionState(value) { positions.push(value); },
     };
     if (positionMissing) delete session.setPositionState;
-    setNavigator(sessionMissing ? {} : { mediaSession: session });
+    setNavigator(sessionMissing ? {} : { standalone, mediaSession: session });
     const controller = attach({ audio, playback, getSong: () => song,
       canPrevious: () => hasPrevious, canNext: () => hasNext,
       previous: () => { calls.previous++; }, next: () => { calls.next++; } });
@@ -74,6 +74,27 @@ const path = require("node:path");
     app.setSong({slug: "replacement", title: "Replacement"});
     app.handlers.previoustrack();
     assert.equal(app.calls.previous, 1, "Optional setters cannot break queue navigation");
+    app.controller.destroy();
+
+    // Home Screen WebKit supplies native Play/Pause for the active element.
+    // Leave both commands and its clock alone even across queue restoration.
+    app = setup({ standalone: true });
+    app.setQueue(true, true);
+    app.setSong({ slug: "after", title: "New track", credit: "Singer" });
+    app.playing();
+    assert.equal(app.session.metadata.title, "New track");
+    assert.equal(app.handlers.play, null);
+    assert.equal(app.handlers.pause, null);
+    assert.equal(app.session.playbackState, "none");
+    assert.deepEqual(app.positions, []);
+    app.handlers.nexttrack();
+    app.handlers.previoustrack();
+    app.handlers.seekto({seekTime: 37});
+    assert.equal(app.calls.next, 1);
+    assert.equal(app.calls.previous, 1);
+    assert.equal(app.audio.currentTime, 37);
+    assert.equal(app.handlers.seekforward, null);
+    assert.equal(app.handlers.seekbackward, null);
     app.controller.destroy();
 
     // Metadata uses evidenced credit; source/queue updates replace prior title.

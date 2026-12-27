@@ -4,6 +4,10 @@ export function attach({ audio, playback, getSong, canPrevious, canNext, previou
   const session = globalThis.navigator?.mediaSession;
   if (!session) return Object.freeze({ refresh() {}, destroy() {} });
 
+  // A Home Screen web app can have its script callbacks deferred after a
+  // pause. WebKit routes unhandled Play/Pause directly to the active element.
+  // Its native clock and state must not be overwritten by delayed JS events.
+  const nativeTransport = navigator.standalone === true;
   let destroyed = false;
   let metadataKey = null;
   const registered = new Map();
@@ -16,7 +20,7 @@ export function attach({ audio, playback, getSong, canPrevious, canNext, previou
   };
   const ready = () => audio.readyState >= 1 && Number.isFinite(audio.duration) && audio.duration > 0;
   const syncPosition = () => {
-    if (typeof session.setPositionState !== "function") return;
+    if (nativeTransport || typeof session.setPositionState !== "function") return;
     try {
       if (!getSong() || !ready() || !Number.isFinite(audio.currentTime)
         || !Number.isFinite(audio.playbackRate) || audio.playbackRate === 0) {
@@ -31,6 +35,7 @@ export function attach({ audio, playback, getSong, canPrevious, canNext, previou
     } catch (_) { /* A partially implemented platform must not stop playback. */ }
   };
   const syncPlayback = () => {
+    if (nativeTransport) return;
     const state = !getSong() ? "none" : playback.isPlaying() ? "playing" : "paused";
     try { session.playbackState = state; } catch (_) { /* Optional native state. */ }
     syncPosition();
@@ -42,8 +47,8 @@ export function attach({ audio, playback, getSong, canPrevious, canNext, previou
     syncPosition();
   };
   const handlers = {
-    play: () => { if (getSong()) playback.play(null, { retry: true, fromSystem: true }); },
-    pause: () => playback.pause(),
+    play: nativeTransport ? null : () => { if (getSong()) playback.play(null, { retry: true, fromSystem: true }); },
+    pause: nativeTransport ? null : () => playback.pause(),
     stop: () => { playback.pause(); seek(0); },
     previoustrack: () => { if (getSong() && canPrevious()) previous(); },
     nexttrack: () => { if (getSong() && canNext()) next(); },
@@ -83,8 +88,8 @@ export function attach({ audio, playback, getSong, canPrevious, canNext, previou
     }
     syncPlayback();
   };
-  const stateEvents = ["bhakti:playback-state", "playing", "pause", "ended", "emptied"];
-  const positionEvents = ["loadedmetadata", "durationchange", "timeupdate", "seeked", "ratechange"];
+  const stateEvents = nativeTransport ? [] : ["bhakti:playback-state", "playing", "pause", "ended", "emptied"];
+  const positionEvents = nativeTransport ? [] : ["loadedmetadata", "durationchange", "timeupdate", "seeked", "ratechange"];
   for (const event of stateEvents) audio.addEventListener(event, syncPlayback);
   for (const event of positionEvents) audio.addEventListener(event, syncPosition);
   refresh();
@@ -98,8 +103,10 @@ export function attach({ audio, playback, getSong, canPrevious, canNext, previou
       for (const event of positionEvents) audio.removeEventListener(event, syncPosition);
       for (const action of registered.keys()) listen(action, null);
       try { session.metadata = null; } catch (_) {}
-      try { session.playbackState = "none"; } catch (_) {}
-      try { session.setPositionState?.(); } catch (_) {}
+      if (!nativeTransport) {
+        try { session.playbackState = "none"; } catch (_) {}
+        try { session.setPositionState?.(); } catch (_) {}
+      }
     },
   });
 }

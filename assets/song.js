@@ -1246,6 +1246,8 @@ function getPlaybackController(audio) {
     disarm(); // Explicit rewinds must never count as a native loop.
     if (fast && typeof audio.fastSeek === "function") audio.fastSeek(position);
     else audio.currentTime = position;
+    // A scrub can be followed by eviction before seeked arrives.
+    if (!intent && audio.paused) pausedAt = position;
   };
   const canContinue = () => continuous && activeRequest() && audio.readyState >= 1
     && !audio.error && audioSession?.state !== "interrupted"
@@ -1299,9 +1301,9 @@ function getPlaybackController(audio) {
   const seekWhenReady = () => {
     if (audio.readyState < 1) return;
     if (!intent) {
-      // A paused reload may finish before the next Play. Keep its position
-      // without resurrecting a cancelled request or starting playback.
-      if (audio.paused && !failed && pausedAt > 0 && audio.currentTime === 0) seek(pausedAt);
+      // WebKit can resume natively before the play event reaches the page.
+      // Restore an evicted checkpoint without issuing a second play command.
+      if (!failed && !audio.ended && !audio.seeking && pausedAt > 0 && audio.currentTime === 0) seek(pausedAt);
       return;
     }
     if (pendingSeek === null) return;
@@ -1478,6 +1480,7 @@ function getPlaybackController(audio) {
       checkingResume = true;
       networkRetryAt = null;
       if (!audio.readyState) pendingSeek = pausedAt;
+      pausedAt = null;
     }
     intent = true;
     startMonitoring();

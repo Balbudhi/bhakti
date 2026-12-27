@@ -384,6 +384,46 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
   // delivered in the background without a foreground visibility transition.
   const adapter = fs.readFileSync(require("node:path").join(__dirname, "../assets/media-session.js"), "utf8");
   const { attach } = await import("data:text/javascript;base64," + Buffer.from(adapter).toString("base64"));
+  // Reproduce the reported burst. Delay script work, but allow native media
+  // commands to change the element immediately. Only custom handlers queue
+  // commands. Native DOM events may arrive later and in a group.
+  for (const finishPaused of [true, false]) {
+    app = setup();
+    const actions = {};
+    const session = {setActionHandler(name, handler) { actions[name] = handler; }};
+    Object.defineProperty(globalThis, "navigator", { configurable: true,
+      value: { standalone: true, mediaSession: session } });
+    attach({ audio: app.audio, playback: app.playback, getSong: () => ({slug: "first"}),
+      canNext: () => true, canPrevious: () => false });
+    app.start();
+    app.audio.currentTime = 83.25;
+    app.visible(false);
+    const delayed = [];
+    function command(action) {
+      if (actions[action]) delayed.push(actions[action]);
+      else {
+        app.audio.paused = action === "pause";
+        delayed.push(() => app.audio.emit(action));
+        if (action === "play") delayed.push(() => app.audio.emit("playing"));
+      }
+    }
+    command("pause");
+    assert.ok(app.audio.paused, "Pause must not depend on the JS action queue");
+    command("play");
+    assert.equal(app.audio.paused, false, "Resume before the page wakes");
+    command("pause");
+    if (!finishPaused) command("play");
+    for (const task of delayed) task();
+    assert.equal(app.playback.isPlaying(), !finishPaused);
+    assert.equal(app.audio.currentTime, 83.25);
+    assert.equal(app.requests.length, 1, "No extra scripted Play after the page wakes");
+    if (!finishPaused) app.audio.currentTime += 1;
+    app.tick(60000);
+    assert.equal(app.audio.loads, 0);
+    assert.equal(app.requests.length, 1);
+    app.playback.pause();
+  }
+
   function pausedInBackground() {
     const app = setup();
     const actions = {};
@@ -482,6 +522,24 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
   app.audio.readyState = 1; app.audio.emit("loadedmetadata");
   assert.equal(app.audio.currentTime, 0, "A different song never inherits the paused position");
   app.playback.pause();
+
+  // If metadata returns before the queued play event, the element can be
+  // unpaused at zero even though the controller still sees a paused song.
+  for (const action of ["resume", "scrub", "replace"]) {
+    app = pausedInBackground();
+    if (action === "scrub") app.actions.seekto({seekTime: 0});
+    if (action === "replace") app.playback.reset({replacing: true});
+    app.audio.readyState = 0;
+    app.audio.currentTime = 0;
+    app.audio.emit("emptied");
+    app.audio.paused = false;
+    app.audio.readyState = 1;
+    app.audio.emit("loadedmetadata");
+    app.audio.emit("play");
+    assert.equal(app.audio.currentTime, action === "resume" ? 83.25 : 0, action);
+    assert.equal(app.requests.length, 1, "No second play call on a native start");
+    app.playback.pause();
+  }
 
   // Browser-initiated Play can bypass the adapter. It already owns the
   // gesture, so restore the seek without making another play request.

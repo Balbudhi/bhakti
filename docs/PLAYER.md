@@ -42,8 +42,17 @@ rules are in [DESIGN_STANDARD.md](DESIGN_STANDARD.md).
 - **Stalls.** Allow 32 seconds for incoming data. Progress events alone cannot
   indefinitely postpone recovery. Bound the number of reloads without real
   playback progress. Never poll healthy background playback.
-- **After an app switch.** An explicit Play seeks the paused recording to its own position
-  inside the gesture. Issue `play()` synchronously from the media-session handler.
+- **Lock Screen and Control Center.** In an installed Apple web app
+  (`navigator.standalone === true`), let WebKit deliver Play and Pause directly
+  to the persistent audio element. Leave the native playback state and clock
+  to that element. Keep the metadata, track commands and scrubber. A queue
+  refresh must preserve this routing. Reconcile native events with the current
+  element state. A delayed event must never replay a command.
+- **After an app switch.** An ordinary native resume reuses the buffer without
+  a scripted seek or a second Play. If the stream was evicted, preserve the
+  last paused position through metadata loading and a bounded reconnect.
+  Elsewhere, route explicit Play synchronously from the Media Session handler.
+  No application code can run while the OS suspends the entire web process.
 - **Failed media.** Try the next source, then move forward; never loop on an unavailable list.
   An idle preload never starts playback.
 - **Seeking** keeps the paused state and any later scrub, and works by pointer and keyboard.
@@ -61,6 +70,13 @@ Run the queue, controller, media-session and service-worker tests (`song.py chec
 all), then test the assembled site at 390 px and desktop. Simulated events and muted playback
 do not prove sound on a phone, delivery of media keys or background playback; say which of
 those were not tested.
+
+For a Home Screen regression check, start a playlist, lock the phone and
+pause from Now Playing. Wait ten seconds, then resume without opening Bhakti.
+Verify sound and elapsed time, repeat after two minutes, then try a quick
+Pause → Play → Pause. Reopening the app must leave it paused. Test Previous,
+Next and scrubbing on the same playlist. Record whether the controls disappear,
+wait until the app opens or show an advancing clock without sound.
 
 ## Still open
 
