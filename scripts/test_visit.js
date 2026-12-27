@@ -11,13 +11,13 @@ const vm = require("node:vm");
 const source = fs.readFileSync(path.join(__dirname, "../assets/visit.js"), "utf8");
 const settle = () => new Promise(resolve => setImmediate(resolve));
 
-async function fixture({ stored, host = "bhakti.eeshan.xyz", webdriver = false, visible = true, now = 1000, answer, storage } = {}) {
+async function fixture({ stored, host = "bhakti.eeshan.xyz", webdriver = false, privacy = {}, visible = true, now = 1000, answer, storage } = {}) {
   const saved = new Map(stored === undefined ? [] : [["bhakti-visit", stored]]);
   const calls = [], handlers = {};
   const state = { now, answer: answer || (() => ({ ok: true, json: async () => ({ day: "2026-11-22", until: 5000 }) })) };
   const document = { visibilityState: visible ? "visible" : "hidden", addEventListener: (type, fn) => { handlers[type] = fn; } };
   vm.runInNewContext(source, {
-    document, location: { hostname: host }, navigator: { webdriver },
+    document, location: { hostname: host }, navigator: { webdriver, ...privacy },
     Date: class extends Date { static now() { return state.now; } },
     localStorage: storage || { getItem: key => saved.get(key) ?? null, setItem: (key, value) => saved.set(key, value) },
     fetch: async (url, options) => { calls.push({ url, ...options }); return state.answer(); },
@@ -30,6 +30,11 @@ async function fixture({ stored, host = "bhakti.eeshan.xyz", webdriver = false, 
 (async () => {
   const first = await fixture();
   assert.equal(first.calls.length, 1);
+  assert.equal(first.calls[0].referrerPolicy, "no-referrer");
+  for (const privacy of [{globalPrivacyControl: true}, {doNotTrack: "1"}]) {
+    const blocked = await fixture({privacy});
+    assert.equal(blocked.calls.length, 0);
+  }
   const { url, method, mode, credentials, body, headers } = first.calls[0];
   assert.deepEqual({ url, method, mode, credentials, body }, { url: "https://owner.bhakti.eeshan.xyz/api/visit", method: "POST", mode: "cors", credentials: "omit", body: "{}" });
   // A preflight would fail: only safelisted headers may be sent.

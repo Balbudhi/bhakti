@@ -11,12 +11,12 @@ const vm = require("node:vm");
 const read = name => fs.readFileSync(path.join(__dirname, "..", name), "utf8");
 const source = read("assets/listen.js").replace("export function attach", "globalThis.attach = function attach");
 
-function fixture({ host = "bhakti.eeshan.xyz", webdriver = false, duration = 300, answer = async () => ({}) } = {}) {
+function fixture({ host = "bhakti.eeshan.xyz", webdriver = false, privacy = {}, duration = 300, answer = async () => ({}) } = {}) {
   const calls = [], handlers = {};
   const audio = { currentTime: 0, duration, seeking: false, dataset: { songSlug: "a" },
     addEventListener: (type, fn) => { (handlers[type] ||= []).push(fn); } };
   const emit = type => { for (const fn of handlers[type] || []) fn(); };
-  const context = { location: { hostname: host }, navigator: { webdriver },
+  const context = { location: { hostname: host }, navigator: { webdriver, ...privacy },
     fetch: (url, options) => { calls.push({ url, ...options }); return answer(); } };
   vm.runInNewContext(source, context);
   context.attach({ audio });
@@ -37,6 +37,11 @@ function fixture({ host = "bhakti.eeshan.xyz", webdriver = false, duration = 300
   assert.equal(f.calls.length, 0);
   f.play(0.25);
   assert.equal(f.calls.length, 1);
+  assert.equal(f.calls[0].referrerPolicy, "no-referrer");
+  for (const privacy of [{globalPrivacyControl: true}, {doNotTrack: "1"}]) {
+    const blocked = fixture({privacy}); blocked.play(31);
+    assert.equal(blocked.calls.length, 0);
+  }
   const { url, method, mode, credentials, body, headers, keepalive } = f.calls[0];
   assert.deepEqual({ url, method, mode, credentials, body, keepalive }, { url: "https://owner.bhakti.eeshan.xyz/api/listen", method: "POST", mode: "cors", credentials: "omit", body: "{}", keepalive: true });
   // A preflight would fail: only safelisted headers may be sent.

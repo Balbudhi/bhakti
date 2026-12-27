@@ -5,7 +5,6 @@ go 1.27.0
 require (
 	github.com/fxamacker/cbor/v2 v2.9.4
 	github.com/go-webauthn/webauthn v0.18.2
-	github.com/oschwald/maxminddb-golang/v2 v2.9.1
 )
 
 require (

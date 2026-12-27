@@ -9,7 +9,8 @@ Listening leads because the numbers are the reason to open the page.
   The figures switch the chart, which shows songs first. All uses the lifetime song
   total and shows “Counted since” with its start date under that number. Shorter
   ranges show the date only if counting started in the range, otherwise today's plays.
-  Visitors keep their own daily and new counts.
+  Visitor totals cover at most the last 400 days. The map and place lists show only
+  historical estimates. All new visits count in the unlocated group.
 - Every disclosure is the same ruled row with a chevron. A row that would open nothing is not
   a disclosure. Opening a request adds only the text its row does not already show.
 - Explanations live under How this is counted. No section carries standing help text.
@@ -19,7 +20,7 @@ Listening leads because the numbers are the reason to open the page.
 - The display font has no letters such as Ś or ḍ. Names from the catalogue use Inter.
 
 Check it at the real sizes: a 402 by 760 viewport at 3x for the phone and the full 1728px
-window for the desktop, with the live catalogue, on day one of counting and with every
+desktop window, with the live catalogue, on day one of counting and with every
 disclosure open. The notes below record earlier versions; where they differ, this section
 governs.
 
@@ -101,4 +102,4 @@ axes. Physical phone input and the owner's passkey session were not exercised.
 
 Days before songs were counted show no bar and a dash, never zero.
 
-Contract, privacy limits and storage: `docs/OWNER_INTAKE.md`, "Visitor counts". The section uses one ink and hairlines; it adds no card, color or dependency. Daily counts are columns (at most 24px wide) on one labelled scale, dense above 100 days. The map answers "roughly where" only; circle area is proportional to visitors, and the country and city lists carry every value. Pointing at or tapping a mark writes its value below the figure; the Daily numbers table and the lists give the same values without a pointer. Refetching keeps the previous figures dimmed; failure removes them instead of showing zero.
+Contract, privacy limits and storage: `docs/OWNER_INTAKE.md`, "Visitor counts". The section uses one ink and hairlines; it adds no card, color or dependency. Daily counts are columns (at most 24px wide) on one labelled scale, dense above 100 days. The map shows historical estimates only. circle area is proportional to visitors, and the country and city lists carry every value. Pointing at or tapping a mark writes its value below the figure; the Daily numbers table and the lists give the same values without a pointer. Refetching keeps the previous figures dimmed; failure removes them instead of showing zero.

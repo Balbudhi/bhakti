@@ -3,7 +3,8 @@
 (() => {
   const KEY = "bhakti-visit";
   const RETRY_AFTER = 10 * 60 * 1000;
-  if (location.hostname !== "bhakti.eeshan.xyz" || navigator.webdriver) return;
+  if (location.hostname !== "bhakti.eeshan.xyz" || navigator.webdriver
+      || navigator.globalPrivacyControl === true || navigator.doNotTrack === "1") return;
   let sending = false;
 
   const receipt = () => {
@@ -22,7 +23,7 @@
       // waits before another attempt, and a device that cannot remember sends nothing.
       localStorage.setItem(KEY, JSON.stringify({ day, until: Date.now() + RETRY_AFTER }));
       const response = await fetch("https://owner.bhakti.eeshan.xyz/api/visit", {
-        method: "POST", mode: "cors", credentials: "omit", cache: "no-store", keepalive: true,
+        method: "POST", mode: "cors", credentials: "omit", referrerPolicy: "no-referrer", cache: "no-store", keepalive: true,
         headers: { "Content-Type": "text/plain" },
         body: JSON.stringify(day ? { last: day } : {}),
       });

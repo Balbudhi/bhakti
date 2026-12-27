@@ -3,7 +3,8 @@
 const LISTENED_SECONDS = 30;
 
 export function attach({ audio }) {
-  if (location.hostname !== "bhakti.eeshan.xyz" || navigator.webdriver) return;
+  if (location.hostname !== "bhakti.eeshan.xyz" || navigator.webdriver
+      || navigator.globalPrivacyControl === true || navigator.doNotTrack === "1") return;
   let song, heard, counted, last;
   const restart = () => { heard = 0; counted = false; last = null; };
   restart();
@@ -25,7 +26,7 @@ export function attach({ audio }) {
     counted = true;
     // Counting must never affect listening. A retry could count one song twice.
     fetch("https://owner.bhakti.eeshan.xyz/api/listen", {
-      method: "POST", mode: "cors", credentials: "omit", cache: "no-store", keepalive: true,
+      method: "POST", mode: "cors", credentials: "omit", referrerPolicy: "no-referrer", cache: "no-store", keepalive: true,
       headers: { "Content-Type": "text/plain" }, body: "{}",
     }).catch(() => {});
   });

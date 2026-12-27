@@ -14,7 +14,7 @@ import (
 )
 
 // Partitions: origin/method/type/body bounds; first, returning, replayed and future
-// last days; located, country-only, unknown and missing database; per-network, total
+// last days; legacy places, mixed days, leftover database; per-network, total
 // and place limits; day rollover, retention and corrupt storage; window boundaries.
 // Expected counts are worked out by hand from who visited when, not from gaps.
 const testPublicOrigin = "https://bhakti.eeshan.xyz"
@@ -59,12 +59,12 @@ func visitorFixture(t *testing.T) (*browser, *time.Time) {
 	b.enroll(code)
 	return b, now
 }
-func (b *browser) installGeo() {
+func (b *browser) leaveLegacyDatabase() {
 	data, e := os.ReadFile("testdata/GeoIP2-City-Test.mmdb")
 	if e != nil {
 		b.t.Fatal(e)
 	}
-	if e = os.WriteFile(filepath.Join(b.service.Directory, geoFile), data, 0600); e != nil {
+	if e = os.WriteFile(filepath.Join(b.service.Directory, "geo.mmdb"), data, 0600); e != nil {
 		b.t.Fatal(e)
 	}
 }
@@ -203,32 +203,21 @@ func TestDistinctVisitorsForEveryWindow(t *testing.T) {
 	}
 }
 
-func TestPlacesAreRoughAndAccountForEveryVisitor(t *testing.T) {
+func TestNewVisitsNeverAcquirePlaces(t *testing.T) {
 	b, now := visitorFixture(t)
-	b.installGeo()
-	// The fixture's own source data places these networks in Melbourne, Singapore and Japan.
-	for _, address := range []string{"214.0.1.1", "214.0.1.2", "214.0.1.3", "214.0.0.9", "[2001:218::1]", "127.0.0.1", "[::1]"} {
+	b.leaveLegacyDatabase()
+	// The old reader resolves these addresses to Melbourne, Singapore and Japan.
+	for _, address := range []string{"214.0.1.1", "214.0.0.9", "[2001:218::1]", "127.0.0.1"} {
 		decode(t, b.visit(address, "{}", nil), 200)
 	}
-	s := b.summary(7)
-	want := []visitPlace{
-		{place{"AU", "Victoria", "Melbourne", -37.8, 145}, 3},
-		{place{"JP", "", "", 35.7, 139.8}, 1},
-		{place{"SG", "", "Singapore", 1.3, 103.8}, 1},
+	decode(t, b.visit("192.0.2.5", `{"last":"2026-09-27"}`, nil), 200)
+	summary := b.summary(7)
+	if summary.Visitors != 5 || summary.Unlocated != 5 || summary.FirstTime != 4 || len(summary.Places) != 0 {
+		t.Fatalf("unexpected location in new counts: %+v", summary)
 	}
-	if len(s.Places) != len(want) || s.Unlocated != 2 || s.Visitors != 7 {
-		t.Fatalf("places %+v", s)
-	}
-	for i := range want {
-		if s.Places[i] != want[i] {
-			t.Fatalf("place %d: %+v wanted %+v", i, s.Places[i], want[i])
-		}
-	}
-	// A returning device already counted in this window does not move or duplicate.
-	*now = now.AddDate(0, 0, 1)
-	decode(t, b.visit("214.0.0.9", `{"last":"2026-10-27"}`, nil), 200)
-	if s = b.summary(7); s.Visitors != 7 || s.Places[2].Visitors != 1 {
-		t.Fatalf("returning %+v", s)
+	stored, e := readDay(filepath.Join(b.service.Directory, visitsDirectory), visitDay(*now))
+	if e != nil || len(stored.Places) != 1 || stored.Places[0].place != (place{}) || stored.Places[0].Gaps[0] != 4 || stored.Places[0].Gaps[30] != 1 {
+		t.Fatalf("unexpected visitor storage: %+v, %v", stored, e)
 	}
 	// No address, agent or previous-day value reaches storage.
 	filepath.Walk(filepath.Join(b.service.Directory, visitsDirectory), func(path string, info os.FileInfo, e error) error {
@@ -239,8 +228,11 @@ func TestPlacesAreRoughAndAccountForEveryVisitor(t *testing.T) {
 			t.Fatalf("%s is not private", path)
 		}
 		if !info.IsDir() {
-			data, _ := os.ReadFile(path)
-			for _, secret := range []string{"214.0", "2001:218", "127.0.0", "iPhone", "Mozilla"} {
+			data, err := os.ReadFile(path)
+			if err != nil {
+				t.Fatal(err)
+			}
+			for _, secret := range []string{"214.0", "2001:218", "127.0.0", "192.0.2.5", "iPhone", "Mozilla", "2026-09-27"} {
 				if bytes.Contains(data, []byte(secret)) {
 					t.Fatalf("%s retains %s", path, secret)
 				}
@@ -248,19 +240,49 @@ func TestPlacesAreRoughAndAccountForEveryVisitor(t *testing.T) {
 		}
 		return nil
 	})
-	if got := cleanCity("Mumbai (Andheri East)"); got != "Mumbai" {
-		t.Fatal(got)
+}
+
+// The previous service could already have written part of today's file before
+// activation. Use the old JSON directly so changes to the writer cannot mask
+// incompatibility. The counts below describe three earlier devices and one new one.
+func TestLegacyPlacesSurviveOnlyTheirRetentionWindow(t *testing.T) {
+	b, now := visitorFixture(t)
+	*now = now.AddDate(0, 0, -400)
+	day := visitDay(*now)
+	b.leaveLegacyDatabase()
+	dir := filepath.Join(b.service.Directory, visitsDirectory)
+	if e := os.Mkdir(dir, 0700); e != nil {
+		t.Fatal(e)
 	}
-	if got := cleanCity("(Unnamed)"); got != "" {
-		t.Fatal(got)
-	}
-	// A damaged database must not lose the visit.
-	if e := os.WriteFile(filepath.Join(b.service.Directory, geoFile), []byte("damaged"), 0600); e != nil {
+	path := filepath.Join(dir, day+".json")
+	legacy := `{"version":1,"day":"` + day + `","places":[
+ {"country":"AU","region":"Victoria","city":"Melbourne","lat":-37.8,"lon":145,"gaps":{"0":2}},
+ {"country":"JP","region":"","city":"","lat":35.7,"lon":139.8,"gaps":{"0":1}}]}`
+	if e := os.WriteFile(path, []byte(legacy), 0600); e != nil {
 		t.Fatal(e)
 	}
 	decode(t, b.visit("214.0.1.1", "{}", nil), 200)
-	if s = b.summary(7); s.Visitors != 8 || s.Unlocated != 3 {
-		t.Fatalf("damaged database %+v", s)
+	*now = now.AddDate(0, 0, 1)
+	decode(t, b.visit("214.0.0.9", `{"last":"`+day+`"}`, nil), 200)
+	summary := b.summary(7)
+	if summary.Visitors != 4 || summary.FirstTime != 4 || summary.Unlocated != 1 || len(summary.Places) != 2 ||
+		summary.Places[0] != (visitPlace{place{"AU", "Victoria", "Melbourne", -37.8, 145}, 2}) ||
+		summary.Places[1] != (visitPlace{place{"JP", "", "", 35.7, 139.8}, 1}) {
+		t.Fatalf("mixed history: %+v", summary)
+	}
+	*now = now.AddDate(0, 0, 398)
+	decode(t, b.visit("214.0.1.2", "{}", nil), 200)
+	if s := b.summary(400); s.Visitors != 5 || s.Unlocated != 2 || len(s.Places) != 2 {
+		t.Fatalf("day 400: %+v", s.Places)
+	}
+	*now = now.AddDate(0, 0, 1)
+	decode(t, b.visit("214.0.1.3", "{}", nil), 200)
+	// The day-two visitor is now the first appearance inside the window.
+	if s := b.summary(400); s.Visitors != 3 || s.Unlocated != 3 || len(s.Places) != 0 {
+		t.Fatalf("day 401: %+v", s.Places)
+	}
+	if _, e := os.Stat(path); !os.IsNotExist(e) {
+		t.Fatal("expired location file remains")
 	}
 }
 
@@ -309,15 +331,16 @@ func TestVisitLimitsAcknowledgeWithoutCounting(t *testing.T) {
 	if s := b.summary(7); s.Daily[1].Visitors != maxDayVisits {
 		t.Fatalf("daily limit exceeded: %d", s.Daily[1].Visitors)
 	}
-	// With the place table full, a new city degrades to its country and stays counted.
+	// A full legacy place table still accepts counts in one unlocated row.
 	crowded := dayVisits{Version: 1, Day: today}
-	for i := 0; i < maxDayPlaces; i++ {
+	const fullLegacyTable = 2300
+	for i := 0; i < fullLegacyTable; i++ {
 		crowded.Places = append(crowded.Places, placeVisits{place: place{Country: "US", City: fmt.Sprint(i), Lat: 1, Lon: 1}, Gaps: map[int]int{0: 1}})
 	}
 	if e := writePrivate(dir, today+".json", crowded, nil); e != nil {
 		t.Fatal(e)
 	}
-	b.installGeo()
+	b.leaveLegacyDatabase()
 	decode(t, b.visit("214.0.1.1", "{}", nil), 200)
 	decode(t, b.visit("214.0.1.2", "{}", nil), 200)
 	var stored dayVisits
@@ -325,7 +348,7 @@ func TestVisitLimitsAcknowledgeWithoutCounting(t *testing.T) {
 		t.Fatal(e)
 	}
 	last := stored.Places[len(stored.Places)-1]
-	if len(stored.Places) != maxDayPlaces+1 || last.place != (place{Country: "AU"}) || last.Gaps[0] != 2 {
+	if len(stored.Places) != fullLegacyTable+1 || last.place != (place{}) || last.Gaps[0] != 2 {
 		t.Fatalf("overfull place %+v", last)
 	}
 }

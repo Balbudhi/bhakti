@@ -23,8 +23,6 @@ DOMAIN = 'owner.bhakti.eeshan.xyz'
 PUBLIC_NAME = 'bhakti-owner-public'
 PRIVATE_NAME = '.bhakti-owner'
 MAX_EXPORT = 100 * 1024 * 1024
-MAX_GEO = 400 * 1024 * 1024
-GEO_MARKER = b'\xab\xcd\xefMaxMind.com'
 PUBLIC_ORIGIN = 'https://bhakti.eeshan.xyz'
 DENY = r'''# bhakti-owner denied pending HTTPS activation
 Options -Indexes -ExecCGI -Includes
@@ -205,30 +203,6 @@ def install_release(public, private, binary, expected):
     atomic_file(public / '.htaccess', APACHE.encode(), 0o644)
 
 
-def install_geo(private, source, expected):
-    """Stream a location database into place; a partial or altered upload changes nothing."""
-    fd, name = tempfile.mkstemp(prefix='.owner-', dir=private)
-    try:
-        digest, size, tail = hashlib.sha256(), 0, b''
-        with os.fdopen(fd, 'wb') as target:
-            while chunk := source.read(1 << 20):
-                size += len(chunk)
-                if size > MAX_GEO:
-                    raise ValueError('Location database is too large')
-                digest.update(chunk)
-                tail = (tail + chunk)[-(128 << 10):]  # The format's metadata is at the end.
-                target.write(chunk)
-            target.flush()
-            os.fchmod(target.fileno(), 0o600)
-            os.fsync(target.fileno())
-        if digest.hexdigest() != expected or GEO_MARKER not in tail:
-            raise ValueError('Location database verification failed')
-        os.replace(name, private / 'geo.mmdb')
-    finally:
-        if os.path.exists(name):
-            os.unlink(name)
-
-
 def is_active(public):
     return (public / 'owner.cgi').is_file() and (public / '.htaccess').is_file() and (public / '.htaccess').read_text() == APACHE
 
@@ -286,9 +260,6 @@ def remote_main(action, expected=None):
         elif action == 'rollback':
             rollback_release(public, private, expected)
             print('{"rolledBack":true}')
-        elif action == 'geo':
-            install_geo(private, sys.stdin.buffer, expected)
-            print(json.dumps({'installed': True, 'sha256': expected}))
         elif action == 'complete':
             data = json.loads(sys.stdin.buffer.read(1025))
             if not isinstance(data, dict) or set(data) != {'requestId', 'expectedTextSha256'}:
@@ -410,8 +381,7 @@ def local_forbidden_roots():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action', choices=['inspect', 'provision', 'activate', 'verify', 'rollback', 'bootstrap', 'complete', 'geo'])
-    parser.add_argument('--database', type=Path)
+    parser.add_argument('action', choices=['inspect', 'provision', 'activate', 'verify', 'rollback', 'bootstrap', 'complete'])
     parser.add_argument('--go', default=os.environ.get('GO', 'go'))
     parser.add_argument('--output', type=Path)
     parser.add_argument('--request-id')
@@ -449,11 +419,6 @@ def main():
     elif args.action == 'rollback':
         info = json.loads(ssh('inspect'))
         print(ssh('rollback', expected=info['sha256']).decode().strip())
-    elif args.action == 'geo':
-        if not args.database or not args.database.is_file() or args.database.stat().st_size > MAX_GEO:
-            raise ValueError('geo requires --database with an uncompressed MMDB file')
-        data = args.database.read_bytes()
-        print(ssh('geo', data, hashlib.sha256(data).hexdigest()).decode().strip())
     elif args.action == 'complete':
         print(json.dumps(complete_request(args.request_id, args.expected_text_sha256)))
     elif args.action == 'bootstrap':

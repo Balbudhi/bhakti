@@ -6,7 +6,6 @@ import (
 	"crypto/sha256"
 	"encoding/hex"
 	"errors"
-	"math"
 	"net"
 	"net/http"
 	"net/netip"
@@ -18,8 +17,6 @@ import (
 	"strings"
 	"time"
 	_ "time/tzdata" // the host's time zone database is not ours to depend on
-
-	"github.com/oschwald/maxminddb-golang/v2"
 )
 
 // Anonymous visitor counting. The contract and its privacy limits are in
@@ -30,13 +27,12 @@ const (
 	visitPath        = "/api/visit"
 	visitsDirectory  = "visits"
 	limiterFile      = "limiter.json"
-	geoFile          = "geo.mmdb"
 	retainedDays     = 400
 	maxVisitBody     = 256
 	maxNetworkVisits = 50
 	maxDayVisits     = 20000
 	maxDayNetworks   = 20000
-	maxDayPlaces     = 2000
+	maxLegacyPlaces  = 2300 // Earlier writers allowed 2,000 cities plus up to 300 fallback rows.
 	maxVisitFile     = 8 << 20
 	dayLayout        = "2006-01-02"
 )
@@ -54,7 +50,7 @@ func mustZone(name string) *time.Location {
 	return zone
 }
 
-// place is a rough location. Empty strings mean unknown; 0,0 means no coordinates.
+// place is a historical estimate. New counts use only the empty value.
 type place struct {
 	Country string  `json:"country"`
 	Region  string  `json:"region"`
@@ -115,8 +111,9 @@ func nextVisitDay(now time.Time) time.Time {
 func daysBetween(from, to time.Time) int { return int(to.Sub(from) / (24 * time.Hour)) }
 
 func (d *dayVisits) validate(day string) error {
-	// Besides maxDayPlaces, a full day may add one row per country and one unknown.
-	if d.Version != 1 || d.Day != day || len(d.Places) > maxDayPlaces+300 {
+	// A full legacy day may need one additional row for unlocated visits.
+	if d.Version != 1 || d.Day != day || len(d.Places) > maxLegacyPlaces+1 ||
+		(len(d.Places) == maxLegacyPlaces+1 && d.Places[maxLegacyPlaces].place != (place{})) {
 		return errVisitState
 	}
 	for _, p := range d.Places {
@@ -141,21 +138,18 @@ func (d *dayVisits) total() int {
 	return total
 }
 
-// add counts one visit, falling back to less specific places on a full day.
-func (d *dayVisits) add(p place, gap int) {
-	for _, candidate := range []place{p, {Country: p.Country}, {}} {
-		for i := range d.Places {
-			if d.Places[i].name() == candidate.name() {
-				d.Places[i].Gaps[gap]++
-				return
-			}
-		}
-		if len(d.Places) < maxDayPlaces || candidate.City == "" && candidate.Region == "" && len(d.Places) < maxDayPlaces+300 {
-			d.Places = append(d.Places, placeVisits{candidate, map[int]int{gap: 1}})
+// add records only a gap. Ignore any place estimates that an earlier release
+// saved today, even when a returning device visits from the same network.
+func (d *dayVisits) add(gap int) {
+	for i := range d.Places {
+		if d.Places[i].place == (place{}) {
+			d.Places[i].Gaps[gap]++
 			return
 		}
 	}
+	d.Places = append(d.Places, placeVisits{Gaps: map[int]int{gap: 1}})
 }
+
 func readDay(dir, day string) (*dayVisits, error) {
 	var d dayVisits
 	if e := readPrivate(dir, day+".json", maxVisitFile, &d); e != nil {
@@ -177,45 +171,6 @@ func storedDays(dir string) ([]string, error) {
 		}
 	}
 	return days, nil // os.ReadDir sorts by name, which is date order.
-}
-
-func cleanCity(name string) string {
-	if i := strings.IndexByte(name, '('); i >= 0 {
-		name = name[:i]
-	}
-	return strings.TrimSpace(name)
-}
-
-// locate never fails: an unknown address or unusable database is an empty place.
-func locate(directory string, address netip.Addr) place {
-	reader, e := maxminddb.Open(filepath.Join(directory, geoFile))
-	if e != nil {
-		return place{}
-	}
-	defer reader.Close()
-	var record struct {
-		Country struct {
-			Code string `maxminddb:"iso_code"`
-		} `maxminddb:"country"`
-		Subdivisions []struct {
-			Names map[string]string `maxminddb:"names"`
-		} `maxminddb:"subdivisions"`
-		City struct {
-			Names map[string]string `maxminddb:"names"`
-		} `maxminddb:"city"`
-		Location struct {
-			Lat float64 `maxminddb:"latitude"`
-			Lon float64 `maxminddb:"longitude"`
-		} `maxminddb:"location"`
-	}
-	if e = reader.Lookup(address).Decode(&record); e != nil || len(record.Country.Code) != 2 {
-		return place{}
-	}
-	p := place{Country: record.Country.Code, City: cleanCity(record.City.Names["en"]), Lat: math.Round(record.Location.Lat*10) / 10, Lon: math.Round(record.Location.Lon*10) / 10}
-	if len(record.Subdivisions) > 0 {
-		p.Region = record.Subdivisions[0].Names["en"]
-	}
-	return p
 }
 
 // networkKey is a daily-salted 16-bit bucket. Thousands of addresses share each
@@ -262,7 +217,6 @@ func recordVisit(directory string, now time.Time, address netip.Addr, gap int) (
 	if e := os.Mkdir(dir, 0700); e != nil && !os.IsExist(e) {
 		return false, e
 	}
-	where := locate(directory, address)
 	unlock, e := lockDirectory(dir)
 	if e != nil {
 		return false, e
@@ -288,7 +242,7 @@ func recordVisit(directory string, now time.Time, address netip.Addr, gap int) (
 	if e = writePrivate(dir, limiterFile, limiter, nil); e != nil {
 		return false, e
 	}
-	day.add(where, gap)
+	day.add(gap)
 	return true, writePrivate(dir, today+".json", day, nil)
 }
 

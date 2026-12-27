@@ -1,16 +1,15 @@
 # Private owner intake
 
-This is the live contract for the owner’s private page and the visitor counter. It has nothing to
-do with transcribing or translating: a request stored here starts no work.
+This is the contract for the private request queue and listener counts. Saving a
+request never starts transcription, translation or publication.
 
 ## What it provides
 
-A discreet entrance from the public library to a separate passkey-only
-owner service at `https://owner.bhakti.eeshan.xyz`, where the owner can paste song links
-and notes or load a UTF-8 text file, submit once, and see the durable private queue, explicitly mark delivered requests completed, and
-view the current public library’s language and subject breakdowns and approximate visitor counts and places.
-The public library stays on GitHub Pages. the other project authentication, credentials,
-content and installed-app identity are unchanged.
+The library on GitHub Pages opens a separate [owner service](https://owner.bhakti.eeshan.xyz)
+protected by a passkey. Owners can paste song links and notes or import a UTF-8
+text file, submit a request, and mark it complete after delivery. The page also
+shows catalogue breakdowns by language and subject, estimated visitor counts and
+songs played.
 
 ## User flow and design
 
@@ -18,8 +17,7 @@ content and installed-app identity are unchanged.
   Taps need not be fast. The fifth completed tap opens owner sign-in directly,
   in a new tab so that the song playing on the library page continues.
   No label, link, counter, hint or button advertises login. Other clicks, Escape,
-  backgrounding and page restoration clear partial taps. The owner rejected both a long
-  press and any visible login link.
+  backgrounding and page restoration clear partial taps.
   `Alt/Option+Shift+O` remains the hidden desktop alternative outside editable fields.
 - This entrance is discreet, not an authorization boundary. Knowing the URL or
   reading public source must never allow queue access or enrollment.
@@ -36,12 +34,11 @@ content and installed-app identity are unchanged.
 
 ## Service boundary
 
-Use a small Go CGI service with the maintained `go-webauthn` library and the
-security patterns already exercised by the other project; do not copy its research
-gateway. Embed the public owner HTML/CSS/JS in the binary. Keep all mutable state
+The Go CGI service uses `go-webauthn` and embeds the owner HTML, CSS and JavaScript
+in the binary. Keep all mutable state
 outside every document root, with owner-only permissions and process-safe locking.
 Never put actual hosting IPs, account names, absolute remote home paths, secrets,
-requests or credentials in this public repository. Deployment uses `hostgator`.
+requests or credentials in this public repository. Deployment uses a locally configured SSH alias.
 
 The exact HTTPS origin and RP ID are `owner.bhakti.eeshan.xyz`. No parent-domain
 RP, credentialed CORS access, shared cookies, password fallback or alternate public registration.
@@ -106,9 +103,11 @@ up to 1,000 requests and 16 MiB total text. No deletion or automatic processing.
 
 ## Visitor counts
 
-Outcome: the owner page shows how many people use the public library and roughly
-where they are. Nothing was counted before this feature, so there is no earlier
-history to show. Public pages gain no visible control, cookie or identifier.
+The two public scripts estimate visitors and plays. Neither sends a song title,
+page path, cookie or persistent visitor ID in its payload. Each skips counting when
+`navigator.globalPrivacyControl === true` or `navigator.doNotTrack === "1"`.
+The application uses the network address for daily abuse limits only. It does
+not look up a location, even if an old location database remains installed.
 
 **One count per device per day.** `assets/visit.js` runs on the public origin when
 a page is visible. It sends `{}` on a first visit, or `{"last":"YYYY-MM-DD"}` with
@@ -120,7 +119,7 @@ then. It saves a ten-minute wait before sending, so a lost answer, a second wind
 or a failing server cannot cause an immediate repeat. Failure is silent. It never delays or breaks a page. Automated
 browsers, other hosts, and browsers without storage send nothing.
 
-**Distinct visitors without identifiers.** The server stores, per day and place,
+**Distinct visitors without identifiers.** The server stores, per day,
 how many visits had each gap in days since that device's previous counted day.
 Gap `0` means first visit; gaps are capped at 400. A device's first visit inside a
 window starting on day A is exactly a visit whose previous day precedes A, so the
@@ -129,11 +128,12 @@ A replay (`last` equal to today) or a future `last` returns today and counts
 nothing. Cleared storage, private windows and Safari's storage expiry make one
 person look new; different devices count separately. The UI says "approximate".
 
-**Place.** The address is looked up at request time in a local database file
-(`geo.mmdb`, DB-IP City Lite, CC BY 4.0, attributed on the owner page) and then
-discarded. Only country code, region, city (without a parenthesised neighbourhood)
-and coordinates rounded to 0.1 degree are stored. A missing database, unknown
-address or overfull day still counts the visit, under a less specific place.
+**Existing data.** Keep the version-1 daily format. New counts go only into
+the unlocated row (empty country, region and city, zero coordinates). On a day
+with earlier location estimates, append or increment that row without assigning
+any new visit to an earlier place. This also applies when the old place table
+is full. The authenticated dashboard can still read the earlier DB-IP estimates
+until their daily files expire. No migration or location database is required.
 
 **Songs played.** `POST /api/listen` with body `{}` from the public origin adds one
 to that library day's total. `assets/listen.js` sends it once a song has really played
@@ -148,7 +148,7 @@ supply an earlier number.
 
 **Abuse limits.** Text/plain JSON bodies of at most 256 bytes. Declared bots are
 answered but not counted. One network (IPv4 address or IPv6 /64) may add 50 counts
-per day; one day holds at most 20,000 counts, 20,000 networks and 2,000 places.
+per day; one day holds at most 20,000 visits and 20,000 network buckets.
 For songs played the limits are 1,000 per network and 100,000 per day.
 Over a limit the answer is still 200, so refusing creates no retry loop. Networks appear
 only as 16-bit buckets of an HMAC under a random salt in the current day's limiter
@@ -160,7 +160,7 @@ outside it and rotates under the hosting account's settings. Counts remain forge
 **Storage.** `visits/` inside the private directory, mode 0700, with its own lock,
 so public traffic never holds or rewrites credential, session or request state.
 One `YYYY-MM-DD.json` per day, written atomically; days older than 400 are removed
-when a new day begins. An unreadable day returns 503 and is never overwritten.
+on the next visit or play that initializes a new day. An unreadable day returns 503 and is never overwritten.
 
 **Summary.** `{from, to, since, visitors, firstTime, daily:[{day,visitors,firstTime}],
 places:[{country,region,city,lat,lon,visitors}], unlocated, listens, listensTotal,
@@ -173,16 +173,13 @@ max(from, since) to today, including zero days, and is empty when `since` is nul
 is excluded and counted in `unlocated`, so places plus `unlocated` equals `visitors`.
 
 **Owner page.** Listening opens on All with the date counting began under the song total.
-The 7/30/90/all-time choices, songs played, visitors and daily chart are visible together.
-The chart is followed by a dotted Equal Earth map with area-scaled circles and country and city lists. Map circles and bars are never the only carrier of a value. A failed load
+All uses lifetime plays and up to 400 days of visitors. The shorter ranges are 7, 30
+and 90 days. The chart, map and country and city lists preserve historical readings. Map circles and bars are never the only carrier of a value. A failed load
 says unavailable and never shows zero; it affects neither requests nor catalogue.
 
-Deploy order: install `geo.mmdb` (`deploy.py geo`), activate the backend, verify,
-then release the public script. An older backend ignores `visits/` and `geo.mmdb`,
-so rollback is safe; the public script stays silent on errors. The database comes from
-https://db-ip.com/db/download/ip-to-city-lite (unzip it first); refresh it with the
-same command when places look stale. The map is `web/world.svg`, drawn by
-`build_world.py` from Natural Earth 1:110m land (public domain).
+The historical map uses `web/world.svg`, drawn by `build_world.py` from Natural Earth
+1:110m land (public domain). DB-IP City Lite attribution remains with its historical
+estimates on the owner page.
 
 ## Local bridge and deployment
 
@@ -197,27 +194,46 @@ Deploy backend before adding the public gesture. Provision the new vhost behind 
 deny-by-default document root; obtain and verify its own HTTPS certificate before
 authentication or enrollment. Activate a hash-verified binary atomically. Keep
 private state across releases and retain the previous binary for rollback.
-Do not alter Bhakti DNS or any the other project state. No test credential remains live.
+Keep established DNS records intact. Never enroll test credentials on the live service.
 
 ## Operation
 
-Run `python3 hosting/owner/deploy.py inspect` before changing an existing deployment.
-Provisioning creates a denied public root and requests HTTPS; activation refuses
-to proceed without a trusted certificate for the exact hostname.
+Deploy the owner service before publishing a notice that location collection
+has stopped. A Pages deployment alone cannot update this service. Use the
+authorized SSH configuration for the existing host. For an existing installation,
+run these commands from the repository root.
 
 ```sh
-python3 hosting/owner/deploy.py activate --go /absolute/path/to/go
+python3 hosting/owner/deploy.py inspect
+python3 hosting/owner/deploy.py activate --go "$(command -v go)"
 python3 hosting/owner/deploy.py verify
-python3 hosting/owner/deploy.py geo --database /path/to/dbip-city-lite-YYYY-MM.mmdb
-python3 hosting/owner/deploy.py bootstrap --output ~/.config/bhakti/owner-private/setup-code
-python3 hosting/owner/pull.py --output ~/.config/bhakti/owner-private/requests.json
+python3 hosting/owner/deploy.py inspect
 ```
 
-The private parent directory must be owner-only. The setup code is written with
-mode `0600` and is never printed. Open the owner site's `/setup` page, enter that
-code, and complete the normal platform passkey prompt. Enrollment consumes the
-code; later visits use ordinary passkey sign-in. Never commit either local file.
-The pull command reads the queue without changing it or starting translation.
+Check that the first inspection identifies the expected installation. Check the
+final active SHA-256 against the activation receipt. Verification checks the public
+counter boundaries without registering a visit. It does not establish the running
+version on its own. A failed verification can restore the previous binary. Inspect
+again after failure and assume the old behavior until the new release is confirmed.
+An older release could resume location collection if its database is still present.
+This release ignores that file. Activation never deletes it or historical counts.
+
+For a new host only, `provision` creates a denied public root and requests HTTPS.
+Activation requires a trusted certificate for the exact hostname. For initial
+enrollment choose a private directory outside any repository or public root with
+mode `0700`. Set `PRIVATE_DIR` to that directory.
+
+```sh
+python3 hosting/owner/deploy.py bootstrap --output "$PRIVATE_DIR/setup-code"
+```
+
+The command writes the setup code with mode `0600` and never prints it.
+Open the owner site's `/setup` page, enter that code and complete the passkey
+prompt. Enrollment consumes the code. Later visits use normal passkey sign-in.
+
+To export the queue without modifying it or starting translation, run
+`python3 hosting/owner/pull.py --output "$PRIVATE_DIR/requests.json"`.
+Keep both files private.
 
 After independently verifying every item in a submission, the owner may use the
 browser’s explicit action or the SSH administration bridge:
@@ -241,6 +257,11 @@ See `hosting/owner/ADMIN_ANALYTICS.md` for the existing owner-page presentation.
 
 ## Tests
 
+From `hosting/owner`, run `go test -race ./...`, `go vet ./...` and
+`python3 -m unittest test_deploy test_completion`. From the repository root run
+`node scripts/test_owner_ui.js`. The visitor tests must check a valid legacy database
+left in place, a mixed day, retention through day 400 and expiry on day 401.
+
 Tests must cover valid cryptographic enrollment/login; rejected wrong code,
 origin, RP, challenge, UV, signature, credential and replay; enrollment races;
 session expiry/logout; CSRF/Origin/Host enforcement; unauthenticated reads/writes;
@@ -248,7 +269,7 @@ exact Unicode text, empty/oversize payloads, duplicate/conflicting retries,
 concurrent submissions, capacity and storage failure/restart. Use real filesystem
 transactions and real WebAuthn signatures for those claims. Browser checks cover
 sign-in/cancel/error states, draft retention, text import, safe rendering and
-responsive layout. Actual platform enrollment requires owner confirmation;
+responsive layout. Actual passkey enrollment requires owner confirmation;
 automated authenticators are tests, not owner credentials.
 
 Earlier release evidence: [history](history/OWNER_INTAKE_RELEASES.md).
