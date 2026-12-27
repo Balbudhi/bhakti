@@ -65,6 +65,26 @@ test('a real typo word beats an accidental interior substring',()=>{
  assert.deepEqual(find(songs,'take my hnad',{fragment:['take my krshnadamodaram'],hand:['take hold of my hand']}),['hand','fragment']);
 });
 
+test('several typo corrections require one matching title, line or other field', () => {
+  const rows = [
+    song('scattered'),
+    song('combined', {title: 'Kabīr Ke', searchAliases: ['person narah', 'having done']}),
+    song('line'),
+    song('title', {title: 'Kabīr Ke Bārah Dohe'}),
+  ];
+  const index = {scattered: ['kabir ke', 'person narah', 'having done'], line: ['kabir ke barah dohe']};
+  assert.deepEqual(find(rows, 'kabir ke braah doeh', index), ['title', 'line']);
+  assert.deepEqual(find(rows.slice(0, 2), 'kabir ke barah dohe', index), []);
+  assert.deepEqual(find([song('spoken', {writer: 'Kabīr'})], 'kabir ke baaraah doeh',
+    {spoken: ['ke barah', 'dohe']}), ['spoken'], 'vowel lengths and one typo can span fields');
+});
+
+test('single-word ranking favors a later whole word over an earlier prefix, and a prefix over a fragment', () => {
+  const songs = [song('fragment', {title: 'Gaurav'}), song('prefix', {title: 'Rama'}),
+    song('whole', {title: 'Rama Ra'}), song('start', {title: 'Ra Rama'})];
+  assert.deepEqual(find(songs, 'ra'), ['start', 'whole', 'prefix', 'fragment']);
+});
+
 test('equally relevant results use deterministic title/credit/slug ties and empty input preserves browse order',()=>{
  const songs=[song('z',{title:'Z Parvati'}),song('a',{title:'A Parvati'})];
  assert.deepEqual(find(songs,'Parvati'),['a','z']);
@@ -79,6 +99,13 @@ const built=spawnSync('python3',[path.join(root,'scripts/build_search_index.py')
 assert.equal(built.status,0,built.stderr);
 const lyrics=JSON.parse(fs.readFileSync(path.join(temp,'index.json'),'utf8')).songs;
 const catalogue=context.window.BHAKTI_SONGS;
+
+test('a remembered Kabir title does not match scattered words in other devotions', () => {
+  const found = find(catalogue, 'Kabir ke barah dohe', lyrics);
+  for (const slug of ['kakad-aarti', 'shri-ramanjaneya']) {
+    assert.ok(!found.includes(slug), 'unrelated result: ' + slug);
+  }
+});
 
 test('actual catalogue ranks the song named Parvati first, then Parvati Devi, before and after lyrics',()=>{
  for(const index of [null,lyrics])for(const q of ['Parvati','Pārvatī','parvati']) {

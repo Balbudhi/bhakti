@@ -118,7 +118,8 @@
     if (index) return index;
     const vocabulary = new Map();
     const add = (forms, songIndex, field) => {
-      const tokens = new Set(forms.flatMap(form => form.split(" ")));
+      const tokens = new Set();
+      for (const form of forms) for (const token of form.split(" ")) tokens.add(token);
       for (const token of tokens) {
         if (!/^[a-z0-9]+$/.test(token)) continue;
         let entry = vocabulary.get(token);
@@ -141,7 +142,11 @@
     const index = fallbackIndex(songs, lyrics);
     const hitsFor = term => {
       if (index.hits.has(term)) return index.hits.get(term);
-      const hits = { all: new Uint8Array(songs.length).fill(255), metadata: new Uint8Array(songs.length).fill(255) };
+      const hits = {
+        term, corrections: new Map(),
+        all: new Uint8Array(songs.length).fill(255),
+        metadata: new Uint8Array(songs.length).fill(255),
+      };
       const key = /^[a-z]+$/.test(term) ? phoneticKey(term) : null;
       // Native/diacritic terms in a mixed query remain exact. They need no
       // duplicate token index alongside the already-normalized field strings.
@@ -163,6 +168,7 @@
           }
         }
         if (cost === 255) continue;
+        if (cost) hits.corrections.set(entry.token, cost);
         for (const i of entry.metadata) { hits.metadata[i] = Math.min(hits.metadata[i], cost); hits.all[i] = Math.min(hits.all[i], cost); }
         for (const i of entry.lyrics) hits.all[i] = Math.min(hits.all[i], cost);
       }
@@ -174,13 +180,28 @@
     for (const terms of queryTerms) {
       const hits = terms.map(hitsFor);
       songs.forEach((song, i) => {
-        if (hits.some(hit => hit.all[i] === 255)) return;
-        const rank = { song, metadata: hits.every(hit => hit.metadata[i] !== 255), cost: hits.reduce((sum, hit) => sum + hit.all[i], 0) };
+        const metadataCost = fallbackCost(hits, i, "metadata", formsForSong(song));
+        const metadata = Number.isFinite(metadataCost);
+        const cost = metadata ? metadataCost : fallbackCost(hits, i, "all", lyrics?.[song.slug] || []);
+        if (!Number.isFinite(cost)) return;
+        const rank = { song, metadata, hits, cost };
         const previous = ranked.get(i);
         if (!previous || rank.metadata > previous.metadata || (rank.metadata === previous.metadata && rank.cost < previous.cost)) ranked.set(i, rank);
       });
     }
     return [...ranked.values()];
+  };
+  const fallbackCost = (hits, index, field, forms) => {
+    let cost = 0, corrected = 0;
+    for (const hit of hits) {
+      const value = hit[field][index];
+      if (value === 255) return Infinity;
+      cost += value;
+      if (value > 1) corrected++; // 1 is a vowel or nasal spelling variant.
+    }
+    // Several guesses must occur together. If no single field supports
+    // them, adding the best costs from unrelated passages is misleading.
+    return corrected < 2 ? cost : (approximateQuality(forms, hits)?.[1] ?? Infinity);
   };
   const hasWordPrefixMatch = (song, queryTerms, lyrics) => {
     const forms = formsForSong(song).concat(lyrics?.[song.slug] || []);
@@ -248,12 +269,21 @@
   const formQuality = (form, query, terms) => {
     if (form === query) return [0, 0, 0, 0, form.length];
     let position = form.indexOf(query);
+    let firstPrefix = -1;
     while (position !== -1) {
-      const end = position + query.length;
-      if ((position === 0 || form[position - 1] === " ") && (end === form.length || form[end] === " ")) {
-        return [position === 0 ? 1 : 2, 0, 0, form.slice(0, position).split(" ").length - 1, form.length];
+      if (position === 0 || form[position - 1] === " ") {
+        const end = position + query.length;
+        if (end === form.length || form[end] === " ") {
+          return [position === 0 ? 1 : 2, 0, 0, form.slice(0, position).split(" ").length - 1, form.length];
+        }
+        if (firstPrefix === -1) firstPrefix = position;
       }
       position = form.indexOf(query, position + 1);
+    }
+    // For one word the earliest prefix is final once we ruled out a whole
+    // word. Only multiword queries need the more expensive covering window.
+    if (terms.length === 1) {
+      return firstPrefix === -1 ? null : [4, 0, 0, form.slice(0, firstPrefix).split(" ").length - 1, form.length];
     }
     if (!terms.every(term => form.includes(term))) return null;
     const tokens = form.split(" ");
@@ -276,24 +306,19 @@
       form.startsWith(term) || form.includes(" " + term)))) return [4, 0, 0, 0, 0];
     return null;
   };
-  const approximateQuality = (forms, variants) => {
+  // The vocabulary pass already priced every corrected token. Reuse
+  // those costs for field ranking, rather than recomputing edit distances.
+  const approximateQuality = (forms, hits) => {
     let best = null;
-    for (const { terms } of variants) for (const form of forms) {
+    for (const form of forms) {
       const tokens = form.split(" ");
       let cost = 0;
-      for (const term of terms) {
-        const key = /^[a-z]+$/.test(term) ? phoneticKey(term) : null;
+      for (const { term, corrections } of hits) {
         let minimum = Infinity;
         for (const token of tokens) {
           if (term.length < 3 ? token === term : token.startsWith(term)) { minimum = 0; break; }
-          if (!key || term.length < 3 || !/^[a-z]+$/.test(token)) continue;
-          const other = phoneticKey(token);
-          if (key === other) minimum = Math.min(minimum, 1);
-          else if (key.length >= 4 && other.length >= 4 && key.length <= 48 && other.length <= 48) {
-            const limit = Math.min(key.length, other.length) >= 8 ? 2 : 1;
-            const distance = editDistance(key, other, limit);
-            if (distance <= limit) minimum = Math.min(minimum, distance + 1);
-          }
+          const correction = corrections.get(token);
+          if (correction !== undefined && correction < minimum) minimum = correction;
         }
         cost += minimum;
         if (!Number.isFinite(cost)) break;
@@ -306,19 +331,21 @@
     const { fields, all } = fieldsForSong(song);
     // Reliability, field, match kind, edit cost, gap, position, field length.
     // No amount of lyric repetition can cross a stronger field's tier.
+    // Fallback runs only after ruling out every complete word-prefix
+    // match. Its lyric and mixed matches share a tier, with no extra scan.
+    if (approximate && !approximate.metadata) return [0, 6, 5, approximate.cost, 0, 0, 0];
     for (let field = 0; field < fields.length; field++) {
-      let quality = qualityForForms(fields[field], variants);
-      if (!quality && approximate) quality = approximateQuality(fields[field], variants);
+      const quality = approximate ? approximateQuality(fields[field], approximate.hits)
+        : qualityForForms(fields[field], variants);
       if (quality) return [0, field, ...quality];
     }
+    if (approximate) return [0, 4, 5, approximate.cost, 0, 0, 0];
     const metadata = combinedQuality(all, variants);
     if (metadata) return [0, 4, ...metadata];
-    if (approximate?.metadata) return [0, 4, 5, approximate.cost, 0, 0, 0];
     const lyricForms = lyrics?.[song.slug] || [];
     const lyric = qualityForForms(lyricForms, variants);
     if (lyric) return [0, 5, ...lyric];
     if (combinedQuality(all.concat(lyricForms), variants)) return [0, 6, 4, 0, 0, 0, 0];
-    if (approximate) return [0, 6, 5, approximate.cost, 0, 0, 0];
     return [1, 7, 6, 0, 0, 0, 0]; // Existing interior-substring recall, last.
   };
   const rankSongs = (songs, queryForms, lyrics, approximations) => {
@@ -419,7 +446,7 @@
     const phraseSlugs = new Set(phraseMatches.map(song => song.slug));
     // Exact title/name phrases retain priority. Lyrics can add genuine phrase
     // matches, but cannot manufacture a person's name from scattered words.
-    const lyricMatches = queryForms.length ? songs.filter(song => !phraseSlugs.has(song.slug)
+    const lyricMatches = queryForms.length && phraseMatches.length ? songs.filter(song => !phraseSlugs.has(song.slug)
       && queryForms.some(queryForm => (lyricIndex?.[song.slug] || []).some(form => form.includes(queryForm)))) : [];
     let searchMatches = phraseMatches.length ? phraseMatches.concat(lyricMatches)
       : songs.filter(song => matchesTerms(song, queryTerms, lyricIndex));

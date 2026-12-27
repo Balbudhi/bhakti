@@ -16,6 +16,11 @@ objects in relevance order and changes nothing else. An empty query keeps the br
   field. Ties use title, credit and slug, never how often a word is repeated.
 - Filters remove results; they never reinterpret a name. Full fuzzy search runs only when
   nothing reliable matches. There are no guessed synonyms.
+- One mistyped word can be combined with a credit, another line or a gloss.
+  If two or more words need spelling edits, one title, credit, alias, tag, lyric
+  line or gloss must support the whole query. Scattered near matches can otherwise
+  turn a remembered song into an unrelated one. Ordinary spelling folds and
+  alternate vowel lengths do not use up the spelling allowance.
 - When the lyric index arrives late, keep title priority, the newest query, filters, focus,
   existing rows and playing audio. If it fails to load, search still works on titles and names.
 
