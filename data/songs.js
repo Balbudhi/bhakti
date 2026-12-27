@@ -15542,6 +15542,51 @@ window.BHAKTI_SONGS = [
     "queueNumber": 491
   },
   {
+    "slug": "bhavayami-gopalabalam",
+    "queueId": "fa79e609",
+    "title": "Bhāvayāmi Gopālabālam",
+    "credit": "Annamācārya · M. S. Subbulakshmi & Radha Viswanathan",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa",
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "searchAliases": [
+      "Bhavayami Gopalabalam",
+      "Bhavayami Gopala Balam",
+      "Annamayya",
+      "Annamacharya",
+      "Bala Krishna",
+      "Tirumala",
+      "Annamacarya",
+      "Krsna",
+      "Visnu",
+      "Venkatesa"
+    ],
+    "writer": "Annamācārya",
+    "singer": "M. S. Subbulakshmi & Radha Viswanathan",
+    "composer": "Annamācārya",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6ca065ea6387f966741f65d75873f0f74fec329138b1bbef01ec018e9f1a88e9.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d3b5952e633a2e85c38a59d98f954c5f867354aecb21b3f0e20125888a840710.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "M. S. Subbulakshmi",
+      "Radha Viswanathan"
+    ],
+    "subtitle": "Kṛṣṇa",
+    "queueNumber": 927
+  },
+  {
     "slug": "nama-ramayanam",
     "queueId": "a34f037a",
     "title": "Nāma Rāmāyaṇam",
@@ -28578,6 +28623,155 @@ window.BHAKTI_SONGS = [
     "queueNumber": 911
   },
   {
+    "slug": "pahi-rama-duta",
+    "queueId": "009932de",
+    "title": "Pāhi Rāma Dūta",
+    "credit": "Tyāgarāja · Sivasri Skandaprasad",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Hanumān"
+    ],
+    "searchAliases": [
+      "Paahi Rama Doota",
+      "Pahi Ramaduta",
+      "Thyagaraja",
+      "Hanuman",
+      "Anjaneya",
+      "Pahi Rama Duta",
+      "Tyagaraja"
+    ],
+    "writer": "Tyāgarāja",
+    "singer": "Sivasri Skandaprasad",
+    "composer": "Tyāgarāja",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1a53315c24326861bee73ac83756c1e6b895d2b66fd0eaccf97dc6d813f1b314.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/886a553c34cde000941b4be2cee005b9ba51209f0cf2691d0994e9e38c638231.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Hanumān",
+    "queueNumber": 930
+  },
+  {
+    "slug": "jagadoddharana-sivasri",
+    "queueId": "de17be29",
+    "title": "Jagadōddhārana",
+    "credit": "Purandaradāsa · Sivasri Skandaprasad",
+    "languageTags": [
+      "Kannada"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa"
+    ],
+    "searchAliases": [
+      "Jagadoddharana",
+      "Jagadodharana Adisidale Yasode",
+      "Purandara Dasa",
+      "Sri Purandaradasar",
+      "Sivasri Skandaprasada",
+      "Purandaradasa",
+      "Krsna"
+    ],
+    "writer": "Purandaradāsa",
+    "singer": "Sivasri Skandaprasad",
+    "composer": "Purandaradāsa",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/9fcf8a5075fe9cb03f0e6611519daea22e7b0ec2a27d54baa7ce31982fe81d1f.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/856f78ed3d6a0838fa6d08ace9f33196e1847bac2030de859e063049dc2546ce.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kṛṣṇa",
+    "queueNumber": 928
+  },
+  {
+    "slug": "bega-baro-bega-baro",
+    "queueId": "4ad235a5",
+    "title": "Bēga Bārō Bēga Bārō",
+    "credit": "Vādirāja · Sivasri Skandaprasad",
+    "languageTags": [
+      "Kannada"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa",
+      "Viṣṇu"
+    ],
+    "searchAliases": [
+      "Bega Baro Bega Baro",
+      "Bega Baaro Bega Baaro",
+      "Sri Vadiraja Swami",
+      "Sivasri Skandaprasada",
+      "Belur Chennakeshava",
+      "Vadiraja",
+      "Krsna",
+      "Visnu"
+    ],
+    "writer": "Vādirāja",
+    "singer": "Sivasri Skandaprasad",
+    "composer": "Vādirāja",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1f5f004ecebfd95f8b1bcf36fc23c1b15eb60feb3a00308202199799211860e7.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/baffaee50e66c2fdf6888645a955de8238a9c172409d5e41dba62f8c789316f7.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kṛṣṇa",
+    "queueNumber": 926
+  },
+  {
+    "slug": "antaryami-sivasri",
+    "queueId": "b645ea30",
+    "title": "Antaryāmi Alasiti Solasiti",
+    "credit": "Annamācārya · Sivasri Skandaprasad",
+    "languageTags": [
+      "Telugu"
+    ],
+    "subjectTags": [
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "searchAliases": [
+      "Antaryami Alasiti Solasiti",
+      "Antharyami Alasithi Solasithi",
+      "Antharyami",
+      "Annamacharya",
+      "Annamayya",
+      "Sivasri Skandaprasada",
+      "Annamacarya",
+      "Visnu",
+      "Venkatesa"
+    ],
+    "writer": "Annamācārya",
+    "singer": "Sivasri Skandaprasad",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b6d80b2d511e03ec5ddd1fdd847e23a05713815bcf472a8066b95f49ace3c506.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/2a96a3c1161ba4a215d840f32d58ee26dcf26ac9d73c9d7bb9a6b7b27d3bd57e.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṣṇu",
+    "queueNumber": 925
+  },
+  {
     "slug": "maze-maher-pandhari",
     "queueId": "9fbdf824",
     "title": "Mājhe Māher Paṇḍharī",
@@ -32909,6 +33103,44 @@ window.BHAKTI_SONGS = [
     "queueNumber": 901
   },
   {
+    "slug": "jo-tum-todo-piya",
+    "queueId": "c3b7e86d",
+    "title": "Jo Tum Toṛo Piyā",
+    "credit": "Mīrābāī · Vani Jairam · Ravi Shankar",
+    "languageTags": [
+      "Braj"
+    ],
+    "subjectTags": [
+      "Kṛṣṇa"
+    ],
+    "searchAliases": [
+      "Jo Tum Todo Piya",
+      "Jo Tum Todo Piya Main Nahi Todu",
+      "Meera",
+      "Meera 1979",
+      "Hema Malini",
+      "Vani Jayaram",
+      "Jo Tum Toro Piya",
+      "Mirabai",
+      "Krsna"
+    ],
+    "writer": "Mīrābāī",
+    "singer": "Vani Jairam",
+    "composer": "Ravi Shankar",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/91e4eec71beb4438c14bbbca4e9bed434db5bf21173ca3d1a85c1c3fc0c7c9a3.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/31cb3848b979ef6bc320a8d7640b9ff2199a9ae418fd7e0918691aaa5b577363.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Kṛṣṇa",
+    "queueNumber": 929
+  },
+  {
     "slug": "ajam-nirvikalpam",
     "queueId": "2dbb8683",
     "title": "Ajaṃ Nirvikalpam",
@@ -33855,6 +34087,44 @@ window.BHAKTI_SONGS = [
     "queueNumber": 328
   },
   {
+    "slug": "veera-hanumana-ati-balavana",
+    "queueId": "f51d3e1d",
+    "title": "Vīra Hanumānā Ati Balavānā",
+    "credit": "",
+    "languageTags": [
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Hanumān",
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Veera Hanumana Ati Balavana",
+      "Veera Hanumana Ati Balawana Ram Naam Rasiyarey",
+      "Sai Roma Sai Bhajans",
+      "Sathya Sai Bhajan",
+      "Sita Ram Jai Sita Ram Radhey Shyam Jai Radhey Shyam",
+      "Vira Hanumana Ati Balavana",
+      "Hanuman",
+      "Rama"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ff71e7d6f5cf8edaa67f9e034147a8ab7e9865a97de10149daae4566473bf6b0.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/f0ba5b5961b3a25518911ea73e20c5086c8d867de8bf57842645ab08e6891c76.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Hanumān",
+    "queueNumber": 931
+  },
+  {
     "slug": "govinda-radha-krishna-temple",
     "queueId": "645ce933",
     "title": "Govindam Ādipuruṣam",
@@ -34233,4 +34503,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "b20c6444d2f6d62aad8092c0f018bd985fd14293c13803c1cbfa5878ed1d3913";
+window.BHAKTI_SHUFFLE_REVISION = "7341c843d261f9f5102513486c26b464de6d8fde2ea6dec8abb4491cdda1b7a0";

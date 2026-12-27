@@ -10341,6 +10341,51 @@
         "inputHash": "6916213ab378470fb5dfffe69463b7d426bd589e3bbaa7abc5b23dfca73a9e64",
         "reason": "The singers praise Viṭṭhala in kīrtan and seek the home beyond speech. Kṛṣṇa appears only as an identification in the Viṭṭhala gloss."
       }
+    },
+    "jagadoddharana-sivasri": {
+      "Viṭṭhala": {
+        "decision": "dismiss",
+        "inputHash": "a377634f4550fad09aa20bb49f2ebf2befb5a0a262d9e60fc88beab0a7e34240",
+        "reason": "Purandara Viṭṭhala is the poet’s signature for the same little Kṛṣṇa whom Yaśodā draws into play. The ending continues that scene without turning to a separate Viṭṭhala devotion."
+      }
+    },
+    "jo-tum-todo-piya": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "9828b5c1de7375a0410b1a7ba44105fe7931bbad260370bb770af869892a58ef",
+        "reason": "Mīrā addresses her beloved Kṛṣṇa of Braj throughout. Viṣṇu in the gloss identifies him. The poem develops no separate devotion to Viṣṇu."
+      }
+    },
+    "pahi-rama-duta": {
+      "Rāma": {
+        "decision": "dismiss",
+        "inputHash": "59bb60b59a40053663a3da406fb7456890741a2cbe6f56282a258e5287b32255",
+        "reason": "The prayer asks Hanumān for protection. Rāma is named as the master whose messenger Hanumān is, including each return of the refrain."
+      }
+    },
+    "veera-hanumana-ati-balavana": {
+      "Sītā": {
+        "decision": "dismiss",
+        "inputHash": "a202e4b90192bfc9fc51cfa396262112082abb1c894be3367dd72014dbb94368",
+        "reason": "Jānakī appears with Rāma and Lakṣmaṇa in the call for victory to Hanumān. The paired response chants Sītā with Rāma without developing a prayer to her."
+      },
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "e184bb66b9a61b57866462ee973e217300008782ae64c54c28f19a998fb1923b",
+        "reason": "Śyāma and Rādhe form a pair in the congregational response to Hanumān’s praise. The brief echo continues the response without opening a Kṛṣṇa hymn."
+      },
+      "Rādhā": {
+        "decision": "dismiss",
+        "inputHash": "cccb2897b80bc048b5e31e985fa5ce46b38851031f022ef236fc01a13a320b41",
+        "reason": "Rādhe and Śyāma answer the Sītā and Rāma chant within this Hanumān bhajan. The shortened echo gives no separate Rādhā devotion."
+      }
+    },
+    "bega-baro-bega-baro": {
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "fccb3cc87cad3bf228a8513e16a0dbd32b2a239482077827475030f234e24367",
+        "reason": "Indirā identifies Govinda as her beloved. The poet calls Govinda, Mukunda and Hayavadana to come quickly, with no independent prayer to Lakṣmī."
+      }
     }
   }
 }
