@@ -3,109 +3,93 @@ name: Deploy Bhakti to GitHub Pages
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 
 permissions:
-  actions: read
   contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: bhakti-pages
-  cancel-in-progress: true
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22"
+      - uses: denoland/setup-deno@22d081ff2d3a40755e97629de92e3bcbfa7cf2ed # v2
+        with:
+          deno-version: v2.x
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install 'PyYAML>=6,<7' 'numpy>=1.26,<3'
+          npm ci --ignore-scripts --no-audit --no-fund
+      - run: python3 scripts/song.py check
+      - run: git diff --exit-code --stat HEAD
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        with:
+          name: checked-site
+          path: _site/
+          retention-days: 1
+          if-no-files-found: error
+
+  owner:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6
+        with:
+          go-version-file: hosting/owner/go.mod
+          cache-dependency-path: hosting/owner/go.sum
+      - working-directory: hosting/owner
+        run: |
+          go mod download
+          go mod verify
+          go test -mod=readonly ./...
+          go vet ./...
+          git diff --exit-code --stat HEAD
+
   deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: [check, owner]
+    concurrency:
+      group: bhakti-pages
+      cancel-in-progress: false
+    permissions:
+      actions: read
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
-          python-version: "3.12"
-      - run: python -m pip install 'PyYAML>=6,<7' 'numpy>=1.26,<3'
-      - uses: actions/setup-node@v4
+          persist-credentials: false
+      - uses: actions/download-artifact@634f93cb2916e3fdff6788551b99b062d0335ce0 # v5
         with:
-          node-version: 22
-      - run: npm ci --ignore-scripts --no-audit --no-fund
-      - name: Assemble the published site
-        run: python3 scripts/assemble_public_site.py
-      - name: Check player and PWA contracts
-        run: |
-          python3 -m py_compile scripts/*.py
-          # Independent checks run four at a time; speed measurements then run alone.
-          cat > "$RUNNER_TEMP/checks" <<'CHECKS'
-          node scripts/test_library_filters.js
-          node scripts/test_library_search.js
-          node scripts/test_lyric_search.js
-          node scripts/test_search_titles.js
-          node scripts/test_static_search_html.js
-          node scripts/test_search_ranking.js
-          node scripts/test_queue.js
-          node scripts/test_playlist_recipes.js
-          node scripts/test_playlist_scaling.js
-          node scripts/test_playlist_worker.js
-          node scripts/test_playlist_bootstrap.js
-          node scripts/test_shuffle_portability.js
-          python3 scripts/test_shuffle_editions.py
-          node scripts/test_queue_render.js
-          node scripts/test_queue_drag_performance.js
-          node scripts/test_reader_performance.js
-          node scripts/test_reader_romanization.js
-          node scripts/test_shuffle_worker.js
-          node scripts/test_app_loading.js
-          node scripts/test_all_line_seeks.js
-          python3 scripts/test_naming.py
-          python3 scripts/test_notify_search.py
-          python3 scripts/test_tag_taxonomy.py
-          python3 scripts/test_reviewed_subject_tags.py
-          python3 scripts/test_search_song_subjects.py
-          python3 scripts/test_subject_metadata_refresh.py
-          python3 scripts/test_editorial_text_revision.py
-          python3 scripts/test_shuffle_profile_integration.py
-          python3 scripts/test_hosted_public_assembly.py
-          python3 scripts/test_song.py
-          python3 scripts/test_song_moves.py
-          python3 scripts/test_song_check.py
-          python3 scripts/test_kosha.py
-          python3 scripts/test_lexicon.py
-          python3 scripts/lexicon.py check
-          python3 scripts/test_song_ui_contract.py
-          python3 scripts/test_automatic_semantic_repair.py
-          python3 scripts/audit_bhakti_contract.py
-          python3 scripts/search_song_subjects.py --check
-          node scripts/test_player_progress.js
-          node scripts/test_player_keyboard.js
-          node scripts/test_player_viewport.js
-          node scripts/test_pwa_player_shell.js
-          node scripts/test_media_session.js
-          node scripts/test_mobile_zoom.js
-          node scripts/test_pwa_lifecycle.js
-          node scripts/test_queue_controls.js
-          node scripts/test_smart_shuffle.js
-          node scripts/test_shuffle_queue_integration.js
-          node scripts/test_shuffle_app_integration.js
-          node scripts/test_shuffle_assets.js
-          python3 scripts/test_playback_levels.py
-          node scripts/test_release_integrity.js
-          python3 scripts/audit_shuffle_profiles.py
-          node scripts/test_playback.js
-          node scripts/test_playback_recovery.js
-          node scripts/test_repeat_playback.js
-          node scripts/test_view_transitions.js
-          node scripts/test_visit.js
-          node scripts/test_listen.js
-          node scripts/test_owner_entry.js
-          CHECKS
-          export log="$RUNNER_TEMP/check"
-          run='"$@" > "$log.$$" 2>&1 || { echo "FAIL $*"; cat "$log.$$"; exit 1; }'
-          grep -vE 'performance|scaling' "$RUNNER_TEMP/checks" | xargs -P 4 -L 1 bash -c "$run" check
-          grep -E 'performance|scaling' "$RUNNER_TEMP/checks" | xargs -L 1 bash -c "$run" check
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
+          name: checked-site
+          path: _site
+      - name: Install search verification
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: python3 scripts/notify_search.py --install-key
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:
           path: _site
       - name: Wait for the Pages artifact to become visible
@@ -127,8 +111,14 @@ jobs:
           exit 1
       - name: Remember which songs are live
         run: curl -fsS --retry 2 https://bhakti.eeshan.xyz/sw.js -o "$RUNNER_TEMP/live-sw.js" || true
+      - name: Require the current main revision
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
       - id: deployment
         uses: actions/deploy-pages@f33f41b675f0ab2dc5a6863c9a170fe83af3571e # v4.0.0: REST artifact lookup; see docs/history/LIBRARY_REPAIR_TASKS.md
       - name: Tell search engines which songs changed
         continue-on-error: true
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
         run: python3 scripts/notify_search.py --before "$RUNNER_TEMP/live-sw.js"

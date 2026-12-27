@@ -38,7 +38,7 @@ with a model.
 | `data/` | Catalogue, audio list, tags and review receipts, written by `release` |
 
 ```sh
-git fetch origin && git worktree add .claude/worktrees/NAME -b work/NAME origin/main && cd .claude/worktrees/NAME
+git fetch origin && git worktree add -b work/NAME ../bhakti-NAME origin/main && cd ../bhakti-NAME
 python3 scripts/song.py todo                       # scans ~/Music: bhajans still not on the site
 python3 scripts/song.py new SLUG /path/audio.m4a   # audio, duplicates, credit evidence, song.txt
 python3 scripts/song.py draft SLUG [SLUG …]        # OpenRouter transcription, in parallel
@@ -192,8 +192,8 @@ Rajasthani; Molesworth, Dāte and Tulpule's Old Marathi; Biśvās and Dās for B
 Punjabi; Praharāj for Odia; Bhagavadgomaṇḍal for Gujarati; Kittel and Alar; Brown; the Madras Tamil
 Lexicon. With no language it uses the Sanskrit dictionaries (Śabdakalpadruma, Vācaspatya, Apte).
 Use the language of the line, not the word's Sanskrit cousin: Marathi has two words *māyā*, and in
-“tujabhavatī vaibhava, māyā” it is the Persian one, “wealth”. For texts and acquisition start at `~/.config/bhakti/library/INDEX.md` and
-`~/.config/bhakti/RESEARCH-SOURCES.md`. Read the actual entry or text; generated definitions,
+“tujabhavatī vaibhava, māyā” it is the Persian one, “wealth”. For texts and acquisition, consult the original edition. Maintainers with the local reference library
+can use its `INDEX.md`, `search` command and `DATABASES.md`. Read the actual entry or text. Generated definitions,
 lookup rankings and parser output are not evidence, and never claim a source you did not read.
 Senses are candidates; grammar and the whole passage choose. A missing dictionary entry is not a
 missing meaning: make the best supported judgment, use a broader meaning when a narrower one
@@ -241,9 +241,9 @@ two names apart (*brahma*: Brahman or Brahmā), the popup says which.
 
 ### Sanskrit: how a meaning is derived
 
-Every Sanskrit line, new or already published, is settled in this order. The sources are in the
-Prakriyā project, `~/.config/bhakti/prakriya`; its interpreter is unfinished, but its texts
-and `python3 scripts/lookup/lookup.py` commands work now.
+Every Sanskrit line, new or already published, is settled in this order. Maintainers with the private
+Vidyā library can consult the Prakriyā sources under `projects/prakriya`. Run
+`python3 scripts/lookup/lookup.py` from that project. Its interpreter remains unfinished.
 
 1. **Grammar.** Undo sandhi. Fix each word's stem, case, number and gender, or its root and
    ending. Construe the whole verse as one sentence before rendering any part of it. State
@@ -631,9 +631,14 @@ reconcile the evidence; a registered song is never charged again.
 - One agent per album, at most four at once. No reviews of reviews, no rerunning passing
   checks, no library-wide audits, no new documents. Fix what `build` names and go on.
 - `draft` costs about $0.01 a minute of audio and needs no separate approval. `assess` costs
-  about $0.03 a song, capped at $0.50 and four calls.
-- Keys: only the owner-only key file named by `OPENROUTER_API_KEY_FILE` (`draft` and `assess`
-  know its usual place). Never print, copy or commit it. Never use browser cookies to get past a sign-in page; try later.
+  about $0.03 a song, capped at $0.50 and four calls for the same input across retries.
+- A completed draft receipt under `heard/` belongs to one recording digest, passage,
+  prompt and model. Older unbound receipts stay available for review. A `.pending`
+  marker without a receipt means a charge is possible. Reconcile it before retrying.
+  A changed recording or sung text also needs a new alignment. Keep manual timing edits.
+- Both `draft` and `assess` require `OPENROUTER_API_KEY_FILE` to name a file readable only
+  by its owner. Neither command looks for a default key file. Never print, copy or commit the key.
+  Never use browser cookies to get past a sign-in page. Try again later.
 - Stop and consult the owner for a recording that is a different song from its name, a text you
   cannot establish, a boundary you cannot settle, or anything that deletes published work.
 - Tell the owner, per song: poet, singer, what is uncertain. Nothing else.

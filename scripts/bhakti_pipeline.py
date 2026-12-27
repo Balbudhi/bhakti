@@ -6126,14 +6126,13 @@ def assign_queue_numbers(slugs: list[str]) -> dict[str, int]:
 
 
 def write_catalogue() -> None:
-    catalogue: list[dict[str, Any]] = []
-    for song_dir in sorted((ROOT / "songs").glob("*")):
-        if not song_dir.is_dir():
-            continue
-        meta = load_song_meta(song_dir)
-        if not meta:
-            continue
-        catalogue.append(catalogue_entry(song_dir, meta))
+    # Keep the same JS parsing semantics as the shuffle validator. One process
+    # can read the full catalogue, including legacy readers with computed fields.
+    sources = {path.parent.name: path.read_text(encoding="utf-8")
+               for path in sorted((ROOT / "songs").glob("*/data.js"))}
+    readers = bhakti_shuffle_profiles.parse_javascript_sources(sources)
+    catalogue = [catalogue_entry(ROOT / "songs" / slug, reader["SONG_META"])
+                 for slug, reader in readers.items() if reader.get("SONG_META")]
     queue_ids = [entry["queueId"] for entry in catalogue]
     if len(queue_ids) != len(set(queue_ids)):
         raise RuntimeError("catalogue queueId collision")

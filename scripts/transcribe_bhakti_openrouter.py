@@ -13,7 +13,6 @@ import argparse
 import base64
 import hashlib
 import json
-import os
 import re
 import subprocess
 import sys
@@ -27,7 +26,6 @@ from typing import Any
 
 
 DEFAULT_MODEL = "google/gemini-3.7-flash"
-DEFAULT_KEY_FILE = Path(os.environ.get("BHAKTI_KEY_DIR") or (Path.home() / ".config" / "bhakti")).expanduser() / "openrouter.key"
 CHAT_URL = "https://openrouter.ai/api/v1/chat/completions"
 
 
@@ -50,27 +48,13 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--chunk-seconds", type=float, default=42.0, help="Core chunk duration (default: 42)")
     parser.add_argument("--overlap-seconds", type=float, default=2.0, help="Context overlap on both sides (default: 2)")
     parser.add_argument("--timeout", type=float, default=180.0, help="Per-request timeout in seconds (default: 180)")
-    parser.add_argument("--key-file", type=Path, help="Read the key from this owner-only file instead of the default")
+    parser.add_argument("--key-file", type=Path, help="Read this owner-only file instead of OPENROUTER_API_KEY_FILE")
     return parser.parse_args()
 
 
 def read_api_key(key_file: Path | None) -> str:
-    """Read a key without emitting it or placing it in a shell environment."""
-    direct = os.environ.get("OPENROUTER_API_KEY", "").strip()
-    if direct:
-        return direct
-    requested_path = os.environ.get("OPENROUTER_API_KEY_FILE", "").strip()
-    path = key_file or (Path(requested_path).expanduser() if requested_path else DEFAULT_KEY_FILE)
-    try:
-        mode = path.stat().st_mode & 0o777
-        if mode & 0o077:
-            raise RuntimeError(f"refusing insecure key file permissions {mode:03o}: {path}")
-        value = path.read_text(encoding="utf-8").strip()
-    except OSError as exc:
-        raise RuntimeError(f"OpenRouter credential unavailable at {path}; set OPENROUTER_API_KEY or OPENROUTER_API_KEY_FILE") from exc
-    if not value:
-        raise RuntimeError(f"OpenRouter credential file is empty: {path}")
-    return value
+    from process_song_gemini import openrouter_key
+    return openrouter_key(key_file)
 
 
 def probe_duration(audio: Path) -> float:

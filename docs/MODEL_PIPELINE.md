@@ -100,3 +100,28 @@ Run any command with `--help` for its options. Test translation prompts against
 `data/translation-quality-cases.json` (`scripts/compare_translation_models.py`), change one
 thing at a time and keep failed trials. The full former manual and the experiments are in
 [history](history/BHAKTI_INTAKE.md); use them to understand the code, not as procedure.
+
+## Publication and recovery
+
+Only the owner can start hosted intake on main. Run the root release-path
+preflight before paid work. A changed candidate must pass the release checks in
+a fresh worktree before a normal fast-forward push. An unchanged candidate does
+nothing. Never deploy from the intake workspace.
+
+Both pushes and explicit dispatches go through the Pages workflow. The runner
+assembles once, then runs the commands in `scripts/release-checks.txt`. Pull
+requests may check the project but cannot publish it. Only a checked revision
+still at the tip of main may enter deployment. Search notification is optional,
+uses the deployment's IndexNow configuration and follows successful publication.
+
+If a push fails, compare the candidate and upstream commits, then check the media
+digests before deciding what remains to publish. Upload, commit, deployment and
+notification are separate operations. A timeout leaves an unknown outcome.
+If main already contains the readers, dispatch Pages on main, without rerunning
+intake. Hosted runners are ephemeral. A fresh intake run has a fresh budget and
+can repeat a charge. Never retry paid work to repair deployment.
+
+Hosted media publication selects only newly generated readers in the clean
+runner. Existing readers must remain unchanged. No new readers means no media
+upload. Require the same digest-checked, listener-only `media-v2` path used by
+local releases and refresh only the selected readers.

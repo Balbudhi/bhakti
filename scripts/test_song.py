@@ -4,6 +4,7 @@ import tempfile
 import unittest
 import contextlib
 import io
+import os
 import json
 import subprocess
 from unittest.mock import patch
@@ -160,11 +161,35 @@ order: a
     def test_a_wordless_passage_starts_where_the_last_sung_line_ends(self):
         self.compile(GOOD.replace("order: r-1*2", "[talk instrumental]\n\norder: talk r-1*2 talk r-1"))
         heard = [[3.0, 5.0, .9], [5.5, 7.0, .9], [60.0, 62.0, .9]]
-        with patch.object(song, "wav"), patch.object(song, "isolated", return_value=json.dumps(heard)) as aligner, \
+        audio = song.WORK / "test-audio"
+        audio.write_bytes(b"original")
+        with patch.object(song, "listener", return_value=audio), patch.object(song, "wav"), \
+                patch.object(song, "isolated", return_value=json.dumps(heard)) as aligner, \
                 contextlib.redirect_stdout(io.StringIO()):
             song.align("x")
         self.assertEqual(len(json.loads(Path(aligner.call_args.args[3]).read_text())), 3)
         self.assertEqual(json.loads((song.WORK / "x" / "align.json").read_text())["starts"], [0.0, 3.0, 7.0, 60.0])
+
+    def test_alignment_refuses_changed_recording_or_sung_words_with_same_order(self):
+        self.compile(GOOD)
+        (song.WORK / "data").mkdir()
+        (song.WORK / "data/song_tag_overrides.json").write_text('{"version":1,"songs":{}}')
+        (song.WORK / "data/media.json").write_text('{"songs":{"x":[]}}')
+        audio = song.WORK / "test-audio"
+        audio.write_bytes(b"original")
+        with patch.object(song, "listener", return_value=audio), patch.object(song, "wav"), \
+             patch.object(song, "isolated", return_value="[[1,2,1],[3,4,1]]"), \
+             patch.object(song, "probe", return_value=(8, {})), patch.object(song, "ROOT", song.WORK), \
+             patch.object(song, "unrecorded_reviews", return_value=[]), \
+             contextlib.redirect_stdout(io.StringIO()):
+            song.align("x")
+            audio.write_bytes(b"different")
+            with self.assertRaisesRegex(SystemExit, "align"):
+                song.build("x")
+            audio.write_bytes(b"original")
+            self.compile(GOOD.replace("japa |", "jāpa |").replace("जप", "जाप"))
+            with self.assertRaisesRegex(SystemExit, "align"):
+                song.build("x")
 
     def test_duplicates(self):
         songs = [("a", {song.fold("Yeh Garv Bhara")}, {288.0}), ("b", {song.fold("Rudrashtakam")}, {600.0})]
@@ -252,10 +277,45 @@ class ReleaseReviewStatus(unittest.TestCase):
 
     def test_assess_ahead_gives_each_song_its_own_process_and_survives_failure(self):
         with patch.object(song.subprocess, "run", return_value=song.subprocess.CompletedProcess([], 1)) as run, \
-             contextlib.redirect_stdout(io.StringIO()):
+             contextlib.redirect_stdout(io.StringIO()) as output:
             song.assess_ahead(["a", "b", "c"])
+        self.assertNotIn("prepared", output.getvalue())
         self.assertEqual(sorted(call.args[0][2:] for call in run.call_args_list),
                          [["assess-ahead", slug] for slug in "abc"])
+
+    def test_attempts_share_one_persisted_limit_for_each_song_and_input(self):
+        import process_song_gemini as provider
+        with tempfile.TemporaryDirectory() as folder, patch.dict(os.environ, {}, clear=True):
+            here = Path(folder)
+            for attempt in range(2):
+                with song.assessment_budget(here, "a" * 64):
+                    ledger = Path(os.environ["BHAKTI_API_RUN_LEDGER"])
+                    self.assertEqual(float(os.environ["BHAKTI_API_RUN_BUDGET_USD"]), .50)
+                    with provider._locked_run_ledger(ledger, .50) as saved:
+                        self.assertEqual(saved["max_calls"], 4)
+                        self.assertEqual(len(saved["requests"]), attempt)
+                        saved["requests"].append({"reservation_usd": .04})
+                self.assertNotIn("BHAKTI_API_RUN_LEDGER", os.environ)
+            with song.assessment_budget(here, "b" * 64):
+                self.assertNotEqual(ledger, Path(os.environ["BHAKTI_API_RUN_LEDGER"]))
+
+    def test_catalogue_uses_a_bounded_number_of_reader_processes(self):
+        import bhakti_pipeline as pipeline
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / "data").mkdir()
+            slugs = ["one", "two", "three", "four"]
+            for slug in slugs:
+                directory = root / "songs" / slug
+                directory.mkdir(parents=True)
+                (directory / "data.js").write_text("window.SONG_META = " + json.dumps({"title":slug}) + ";")
+            with patch.object(pipeline, "ROOT", root), \
+                 patch.object(pipeline, "QUEUE_NUMBERS_PATH", root / "data/queue_numbers.json"), \
+                 patch.object(subprocess, "run", wraps=subprocess.run) as run:
+                pipeline.write_catalogue()
+            self.assertLess(sum(c.args[0][0] == "node" for c in run.call_args_list), len(slugs))
+            catalogue = pipeline.bhakti_shuffle_profiles.load_catalogue(root)["BHAKTI_SONGS"]
+            self.assertEqual({r["slug"]:r["title"] for r in catalogue}, {s:s for s in slugs})
 
     def test_release_builds_only_unpublished_songs_from_their_private_draft(self):
         import bhakti_pipeline

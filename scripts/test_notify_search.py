@@ -1,5 +1,8 @@
 """Search notices list exactly the pages whose songs changed, and never run as a check."""
 import json
+import os
+import tempfile
+from unittest.mock import patch
 from pathlib import Path
 import sys
 import unittest
@@ -32,24 +35,33 @@ class NotifySearch(unittest.TestCase):
         self.assertEqual(self.pages(worker({"a": 1, "old": 1}), worker({"a": 1, "new": 1})),
                          [f"https://bhakti.eeshan.xyz/{p}" for p in ("", "songs/new/", "songs/old/")])
 
-    def test_key_format_is_accepted_by_indexnow(self):
-        self.assertRegex(notify.KEY, r"^[A-Za-z0-9-]{8,128}$")
+    def test_verification_is_deploy_only_and_cannot_escape_site(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(notify, "ROOT", Path(tmp)), patch.dict(os.environ, {}, clear=True):
+            site = Path(tmp, "_site")
+            site.mkdir()
+            notify.main(["--install-key"])
+            self.assertFalse(list(site.iterdir()))
+            for invalid in ("short", "../outside", "x" * 129, "spaces here"):
+                os.environ["INDEXNOW_KEY"] = invalid
+                with self.assertRaises(SystemExit):
+                    notify.main(["--install-key"])
+            self.assertFalse(list(site.iterdir()))
+            os.environ["INDEXNOW_KEY"] = "test-key-only"
+            notify.main(["--install-key"])
+            self.assertEqual((site / "test-key-only.txt").read_text(), "test-key-only")
 
-    def test_every_deployment_notifies_after_it_is_live_and_cannot_fail_because_of_it(self):
-        for name in ("deploy-pages.yml", "run-bhakti-intake.yml"):
-            with self.subTest(workflow=name):
-                jobs = yaml.safe_load((ROOT / ".github/workflows" / name).read_text())["jobs"].values()
-                steps = [step for job in jobs for step in job["steps"]]
-                at = lambda match: [i for i, step in enumerate(steps) if match(step)]
-                deploy, = at(lambda s: str(s.get("uses", "")).startswith("actions/deploy-pages@"))
-                remember, = at(lambda s: "live-sw.js" in s.get("run", "") and "curl" in s["run"])
-                tell, = at(lambda s: "notify_search.py" in s.get("run", "") and "--before" in s["run"])
-                self.assertLess(remember, deploy)
-                self.assertLess(deploy, tell)
-                self.assertTrue(steps[tell]["continue-on-error"])
+    def test_notify_only_after_deployment(self):
+        jobs = yaml.safe_load((ROOT / ".github/workflows/deploy-pages.yml").read_text())["jobs"]
+        steps = jobs["deploy"]["steps"]
+        deploy, = [i for i, s in enumerate(steps) if s.get("uses", "").startswith("actions/deploy-pages@")]
+        before, = [i for i, s in enumerate(steps) if "curl" in s.get("run", "")]
+        after, = [i for i, s in enumerate(steps) if "--before" in s.get("run", "")]
+        self.assertLess(before, deploy)
+        self.assertLess(deploy, after)
+        self.assertTrue(steps[after]["continue-on-error"])
 
     def test_local_release_checks_never_send_a_notice(self):
-        commands = song.check_commands((ROOT / ".github/workflows/deploy-pages.yml").read_text())
+        commands = song.check_commands()
         self.assertFalse([c for c in commands if c[1] == "scripts/notify_search.py"])
         self.assertIn(("python3", "scripts/test_notify_search.py"), commands)
 

@@ -1,0 +1,77 @@
+# Run after assembly via song.py check. One argv per line, no shell expansion.
+# Tests named performance or scaling run alone after the parallel checks.
+node scripts/test_library_filters.js
+node scripts/test_library_search.js
+node scripts/test_lyric_search.js
+node scripts/test_search_titles.js
+node scripts/test_static_search_html.js
+node scripts/test_search_ranking.js
+node scripts/test_queue.js
+node scripts/test_playlist_recipes.js
+node scripts/test_playlist_scaling.js
+node scripts/test_playlist_worker.js
+node scripts/test_playlist_bootstrap.js
+node scripts/test_shuffle_portability.js
+python3 scripts/test_shuffle_editions.py
+node scripts/test_queue_render.js
+node scripts/test_queue_drag_performance.js
+node scripts/test_reader_performance.js
+node scripts/test_reader_romanization.js
+node scripts/test_shuffle_worker.js
+node scripts/test_app_loading.js
+node scripts/test_all_line_seeks.js
+python3 scripts/test_naming.py
+python3 scripts/test_notify_search.py
+python3 scripts/test_tag_taxonomy.py
+python3 scripts/test_reviewed_subject_tags.py
+python3 scripts/test_search_song_subjects.py
+python3 scripts/test_subject_metadata_refresh.py
+python3 scripts/test_editorial_text_revision.py
+python3 scripts/test_shuffle_profile_integration.py
+python3 scripts/test_hosted_public_assembly.py
+python3 scripts/test_song.py
+python3 scripts/test_song_moves.py
+python3 scripts/test_song_check.py
+python3 scripts/test_kosha.py
+python3 scripts/test_lexicon.py
+python3 scripts/lexicon.py check
+python3 scripts/test_song_ui_contract.py
+python3 scripts/test_automatic_semantic_repair.py
+python3 scripts/audit_bhakti_contract.py
+python3 scripts/search_song_subjects.py --check
+node scripts/test_player_progress.js
+node scripts/test_player_keyboard.js
+node scripts/test_player_viewport.js
+node scripts/test_pwa_player_shell.js
+node scripts/test_media_session.js
+node scripts/test_mobile_zoom.js
+node scripts/test_pwa_lifecycle.js
+node scripts/test_queue_controls.js
+node scripts/test_smart_shuffle.js
+node scripts/test_shuffle_queue_integration.js
+node scripts/test_shuffle_app_integration.js
+node scripts/test_shuffle_assets.js
+python3 scripts/test_playback_levels.py
+node scripts/test_release_integrity.js
+python3 scripts/audit_shuffle_profiles.py
+node scripts/test_playback.js
+node scripts/test_playback_recovery.js
+node scripts/test_repeat_playback.js
+node scripts/test_view_transitions.js
+node scripts/test_visit.js
+node scripts/test_listen.js
+node scripts/test_owner_entry.js
+node scripts/test_reader_identity.js
+deno run --allow-read=./_site --allow-net=127.0.0.1 scripts/test_service_worker_cache.mjs
+node scripts/test_owner_ui.js
+python3 -m unittest discover -s hosting/owner -p 'test_*.py'
+python3 scripts/test_song_draft.py
+python3 scripts/test_song_audio_sources.py
+python3 scripts/test_publish_media_release.py
+python3 -m unittest discover -s scripts -p test_boundary_media_publication.py
+python3 -m unittest discover -s scripts -p test_boundary_release_entrypoints.py
+python3 scripts/test_process_song_gemini.py
+python3 scripts/test_public_privacy.py
+python3 scripts/audit_public_privacy.py
+python3 scripts/audit_youtube_trims.py
+git diff --check

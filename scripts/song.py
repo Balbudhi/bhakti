@@ -8,8 +8,8 @@
                            language (Hindi, Awadhi, Braj, Marathi, Bengali, Odia, Tamil ...); Sanskrit if none
   align SLUG               line starts from the recording, with a score per line
   build SLUG               check song.txt and write songs/SLUG
-  assess SLUG              shuffle assessment (about $0.03, capped at $0.25)
-  prepare-language SLUG    cache a new language case for private review (capped at $0.25)
+  assess SLUG              shuffle assessment (about $0.03, capped at $0.50 and four calls per input)
+  prepare-language SLUG    cache a new language case for private review (capped at $0.50 and four calls per input)
   credits                  refresh public titles and credits from existing readers
   retag SLUG [SLUG ...]     apply reviewed subject tags without paid assessment
   release SLUG [SLUG ...]  publish audio, rebuild catalogue, run all checks
@@ -21,15 +21,17 @@ Working files live in .transcription/songs/SLUG, which is never published.
 
 from __future__ import annotations
 
+from contextlib import contextmanager, nullcontext
 import difflib
 import hashlib
-import song_moves
 import json
+import math
 import os
 import re
 import shutil
 import subprocess
 import sys
+import tempfile
 import time
 import unicodedata
 import urllib.parse
@@ -39,6 +41,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+import song_moves
 from reader_languages import CODES
 
 MAIN = Path(subprocess.run(["git", "-C", str(ROOT), "rev-parse", "--path-format=absolute", "--git-common-dir"],
@@ -383,10 +386,24 @@ def listener(slug):
     media = json.loads((ROOT / "data" / "media.json").read_text())["songs"].get(slug)
     if not media:
         fail(f"no audio for {slug}; run song.py new first")
-    saved = WORK / slug / ("audio" + Path(media[0]["src"]).suffix)
-    if not saved.is_file():
-        saved.parent.mkdir(parents=True, exist_ok=True)
-        urllib.request.urlretrieve(media[0]["src"], saved)
+    from bhakti_shuffle_profiles import file_hash, require_hash
+    source = media[0]
+    digest = source.get("sha256")
+    require_hash(digest, "published listener")
+    suffix = Path(urllib.parse.urlsplit(source["src"]).path).suffix
+    legacy = WORK / slug / ("audio" + suffix)
+    saved = WORK / slug / "media" / (digest + suffix)
+    for path in (saved, legacy):
+        if path.is_file() and file_hash(path) == digest:
+            return path
+    # A failed download must not become an input to alignment or transcription.
+    saved.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=saved.parent) as temporary:
+        candidate = Path(temporary) / saved.name
+        urllib.request.urlretrieve(source["src"], candidate)
+        if file_hash(candidate) != digest:
+            fail(f"{slug}: downloaded listener digest differs from the media manifest")
+        candidate.replace(saved)
     return saved
 
 
@@ -441,68 +458,123 @@ def spoken(roman):
 DRAFT_MODEL = "google/gemini-3.7-flash"
 
 
-def draft(slugs):
-    """Transcribe recordings through OpenRouter, several songs and passages at once, into WORK/SLUG/draft.txt.
+def read_passage(path, request):
+    """Validate a completed receipt. Damaged evidence must not trigger a second charge."""
+    try:
+        answer = json.loads(path.read_text())
+        events = answer["report"]["events"]
+        if answer["request"] != request or not isinstance(events, list):
+            raise ValueError
+        for event in events:
+            if not isinstance(event, dict) or not math.isfinite(float(event["vocal_start"])):
+                raise ValueError
+        return events
+    except (KeyError, TypeError, ValueError, OverflowError) as exc:
+        fail(f"review invalid draft receipt {path}: {type(exc).__name__}")
 
-    Each 42-second passage is saved in WORK/SLUG/heard as it returns, so running this again pays only for
-    passages that are missing. A draft is written only when every passage of that song has returned.
+
+def draft(slugs):
+    """Reuse only receipts for the same listener bytes, model, prompt and passage.
+
+    Keep old receipts separately. A pending marker without a completed receipt
+    means the provider may have charged us. Resolve that outcome before retry.
     """
-    import tempfile
+    import bhakti_shuffle_profiles as profiles
     import transcribe_bhakti_openrouter as hearing
-    key = hearing.read_api_key(None)
+    from bhakti_model_routes import atomic_json
+
+    slugs = list(dict.fromkeys(slugs))
+    if any(not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", slug) for slug in slugs):
+        fail("draft expects song slugs")
 
     def cut(slug, folder):
-        audio, whole, heard = listener(slug), Path(folder) / f"{slug}.wav", WORK / slug / "heard"
-        heard.mkdir(parents=True, exist_ok=True)
-        length, passages = probe(audio)[0], []
+        audio = listener(slug)
+        recording = profiles.file_hash(audio)
+        length = probe(audio)[0]
+        if not math.isfinite(length) or length <= 0:
+            fail(f"{slug}: cannot determine recording length")
+        passages, missing = [], []
         for index in range(max(1, -int(-(length - .01) // 42))):
             start, end = max(0.0, index * 42 - 2), min(length, index * 42 + 44)
-            passages.append(hearing.Chunk(index, start, end, Path(folder) / f"{slug}-{index}.m4a"))
-        missing = [p for p in passages if not (heard / f"{p.index:03d}.json").exists()]
+            chunk = hearing.Chunk(index, start, end, folder / f"{slug}-{index}.m4a")
+            prompt = hearing.prompt_for(chunk, {}, [])
+            request = {"version": 1, "recording": recording, "model": DRAFT_MODEL,
+                       "prompt": hashlib.sha256(prompt.encode()).hexdigest(),
+                       "chunk": {"index": index, "start": start, "end": end}}
+            path = WORK / slug / "heard" / profiles.digest(request) / f"{index:03d}.json"
+            passages.append((path, request))
+            if path.exists():
+                read_passage(path, request)
+            elif path.with_suffix(".pending").exists():
+                fail(f"{slug} passage {index}: review pending dispatch {path.with_suffix('.pending')}")
+            else:
+                missing.append((chunk, prompt, path, request))
         if missing:
+            whole = folder / f"{slug}.wav"
             subprocess.run(["ffmpeg", "-v", "error", "-i", str(audio), "-ac", "1", "-ar", "24000", str(whole)], check=True)
-        for p in missing:
-            subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{p.start:.3f}", "-t", f"{p.end - p.start:.3f}", "-i", str(whole),
-                            "-c:a", "aac", "-b:a", "96k", str(p.path)], check=True)
-        whole.unlink(missing_ok=True)
+            if profiles.file_hash(audio) != recording:
+                fail(f"{slug}: recording changed while preparing passages")
+            for chunk, *_ in missing:
+                subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{chunk.start:.3f}",
+                                "-t", f"{chunk.end - chunk.start:.3f}", "-i", str(whole),
+                                "-c:a", "aac", "-b:a", "96k", str(chunk.path)], check=True)
+            whole.unlink()
         return passages, missing
 
-    def hear(slug, p):
+    def hear(slug, chunk, prompt, path, request):
+        pending = path.with_suffix(".pending")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        # Exclusive creation also covers overlapping runs in different worktrees.
+        try:
+            with pending.open("x") as marker:
+                json.dump(request, marker)
+        except FileExistsError:
+            return 0.0, f"{slug} passage {chunk.index}: review pending dispatch {pending}"
+        if path.exists():  # another worker finished since cut()
+            pending.unlink()
+            return 0.0, None
         for attempt in range(12):
             try:
-                answer = hearing.send_request(key, DRAFT_MODEL, p.path, hearing.prompt_for(p, {}, []), 180)
+                answer = hearing.send_request(key, DRAFT_MODEL, chunk.path, prompt, 180)
                 break
-            except (RuntimeError, OSError) as problem:
-                busy = "HTTP 402" in str(problem) and "in-flight" in str(problem)
-                if attempt == 11 or not busy and ("HTTP 40" in str(problem) or attempt > 2):
-                    return 0.0, f"{slug} passage {p.index}: {str(problem)[:200]}"
+            except (RuntimeError, OSError, ValueError) as problem:
+                status = re.match(r"OpenRouter returned HTTP (4\d\d):", str(problem))
+                if not status:
+                    return 0.0, f"{slug} passage {chunk.index}: review uncertain dispatch {pending}"
+                if status[1] != "402" or "in-flight" not in str(problem) or attempt == 11:
+                    pending.unlink()
+                    return 0.0, f"{slug} passage {chunk.index}: HTTP {status[1]} rejected"
                 time.sleep(4 + 2 * attempt)
-        answer["chunk"] = {"index": p.index, "start": p.start, "end": p.end}
-        (WORK / slug / "heard" / f"{p.index:03d}.json").write_text(json.dumps(answer, ensure_ascii=False))
+        atomic_json(path, {**answer, "request": request, "chunk": request["chunk"]})
+        pending.unlink()
         return float(answer["usage"].get("cost") or 0), None
 
     with tempfile.TemporaryDirectory(prefix="bhakti-draft-") as folder:
         with ThreadPoolExecutor(4) as pool:
-            songs = dict(zip(slugs, pool.map(lambda slug: cut(slug, folder), slugs)))
+            songs = dict(zip(slugs, pool.map(lambda slug: cut(slug, Path(folder)), slugs)))
+        jobs = [(slug, *job) for slug in slugs for job in songs[slug][1]]
+        key = hearing.read_api_key(None) if jobs else None
         with ThreadPoolExecutor(10) as pool:
-            results = list(pool.map(lambda job: hear(*job), [(slug, p) for slug in slugs for p in songs[slug][1]]))
+            results = list(pool.map(lambda job: hear(*job), jobs))
     problems = [problem for _, problem in results if problem]
     for slug in slugs:
-        saved = [WORK / slug / "heard" / f"{p.index:03d}.json" for p in songs[slug][0]]
-        if not all(path.exists() for path in saved):
+        saved = songs[slug][0]
+        if not all(path.exists() for path, _ in saved):
             continue
+        if profiles.file_hash(listener(slug)) != saved[0][1]["recording"]:
+            fail(f"{slug}: recording changed before draft completion")
         rows = []
-        for answer in (json.loads(path.read_text()) for path in saved):
-            for event in answer["report"]["events"]:
-                if isinstance(event, dict):
-                    start = answer["chunk"]["start"] + float(event.get("vocal_start") or 0)
-                    text = str(event.get("heard_text") or "").replace("\n", " / ")
-                    rows.append(f"[{answer['chunk']['index']}] {start:.1f} {event.get('kind')}: {text}")
-        (WORK / slug / "draft.txt").write_text("\n".join(rows) + "\n")
+        for path, request in saved:
+            chunk = request["chunk"]
+            for event in read_passage(path, request):
+                start = chunk["start"] + float(event["vocal_start"])
+                text = str(event.get("heard_text") or "").replace("\n", " / ")
+                rows.append(f"[{chunk['index']}] {start:.1f} {event.get('kind')}: {text}")
+        profiles.atomic_text(WORK / slug / "draft.txt", "\n".join(rows) + "\n")
         print(f"{WORK / slug / 'draft.txt'}: {len(rows)} lines")
-    print(f"cost ${sum(cost for cost, _ in results):.3f}")
+    print(f"cost from returned reports ${sum(cost for cost, _ in results):.3f}")
     if problems:
-        fail("some passages failed; run draft again to retry only those\n  " + "\n  ".join(problems[:10]))
+        fail("some passages failed. Review uncertain outcomes before retrying.\n  " + "\n  ".join(problems[:10]))
 
 
 PRAKRIYA = Path.home() / ".config" / "bhakti" / "prakriya"
@@ -546,21 +618,35 @@ def meaning(words):
                 print(f"  {entry['dict']:7}  {entry['headword_iast']}: {' '.join(entry['text'].split())[:420]}")
 
 
+def alignment_input(slug, lines, order):
+    """Bind starts to the audio and spoken input while allowing English-only edits."""
+    from bhakti_shuffle_profiles import file_hash, digest
+    flat = [(row["ref"], spoken(lines[row["ref"]]["roman"])) for row in order
+            if lines[row["ref"]].get("roman") for _ in range(row["repeats"])]
+    # The aligner folds distinctions such as short and long vowels. Retain
+    # the reviewed spelling as well, so correcting it calls for another listen.
+    return flat, digest([file_hash(listener(slug)), flat, [lines[ref]["roman"] for ref, _ in flat]])
+
+
 def align(slug):
+    from bhakti_model_routes import atomic_json
     _, lines, order = compile_song(slug)
     rows = WORK / slug / "lines.json"
-    sung = [row for row in order if lines[row["ref"]].get("roman")]
-    flat = [(row["ref"], spoken(lines[row["ref"]]["roman"])) for row in sung for _ in range(row["repeats"])]
-    rows.write_text(json.dumps([text for _, text in flat]))
+    flat, input_hash = alignment_input(slug, lines, order)
+    atomic_json(rows, [text for _, text in flat])
     result = json.loads(isolated(["torch==2.5.1", "torchaudio==2.5.1", "numpy"], ALIGN, wav(slug), rows))
+    if alignment_input(slug, lines, order)[1] != input_hash:
+        fail("recording changed during alignment")
     starts, i = [], 0
     for row in order:
-        if row not in sung:  # an instrumental or untranscribed passage begins where the last sung line ends
+        if not lines[row["ref"]].get("roman"):  # an instrumental or untranscribed passage begins where the last sung line ends
             starts.append(result[i - 1][1] if i else 0.0)
             continue
         starts.append(result[i][0])
         i += row["repeats"]
-    (WORK / slug / "align.json").write_text(json.dumps({"order": [r["ref"] + f"*{r['repeats']}" for r in order], "starts": starts}))
+    atomic_json(WORK / slug / "align.json", {
+        "inputHash": input_hash, "order": [r["ref"] + f"*{r['repeats']}" for r in order], "starts": starts,
+    })
     for (key, _), (start, end, score) in zip(flat, result):
         print(f"{start:8.2f} {end:8.2f} {score:.2f} {key}{'   << listen: wrong words, wrong order or a missing repeat?' if score < .25 or end - start < .6 else ''}")
     print("To fix a start by ear, edit align.json; keep the order unchanged.")
@@ -579,10 +665,17 @@ def build(slug):
     timing = json.loads(stored.read_text())
     if timing["order"] != [r["ref"] + f"*{r['repeats']}" for r in sequence]:
         fail("the order changed since align; run align again")
+    # Manually reviewed and legacy timing files predate input hashes.
+    if "inputHash" in timing and timing["inputHash"] != alignment_input(slug, lines, sequence)[1]:
+        fail("recording or sung words changed since align. Review the starts and run align again")
+    if len(timing["starts"]) != len(sequence) or not all(math.isfinite(s) for s in timing["starts"]):
+        fail("align.json needs one finite start per occurrence")
     starts = [max(0.0, round(s - 0.02, 2)) for s in timing["starts"]]
     if any(b <= a for a, b in zip(starts, starts[1:])):
         fail("starts are not increasing; fix align.json")
     end = round(probe(listener(slug))[0], 3)
+    if not starts or not math.isfinite(end) or starts[-1] >= end:
+        fail("the final start must precede the end of the recording. Check align.json")
     times = [{"start": a, "end": b} for a, b in zip(starts, starts[1:] + [end])]
     media = json.loads((ROOT / "data" / "media.json").read_text())["songs"].get(slug)
     meta["audioSources"] = ([{"src": m["src"], "type": m["type"]} for m in media] if media
@@ -638,14 +731,38 @@ def assess_ahead(slugs, workers=8):
     """
     from concurrent.futures import ThreadPoolExecutor
     def run(slug):
-        subprocess.run([sys.executable, __file__, "assess-ahead", slug], capture_output=True)
-        print("prepared", slug, flush=True)
+        result = subprocess.run([sys.executable, __file__, "assess-ahead", slug], capture_output=True)
+        print("prepared" if result.returncode == 0 else "preparation failed", slug, flush=True)
     with ThreadPoolExecutor(workers) as pool:
         list(pool.map(run, slugs))
 
 
 def prepare_language(slug):
     _assess(slug, prepare=True)
+
+
+@contextmanager
+def assessment_budget(here: Path, input_hash: str):
+    """Preparation, adoption and retries share the same per-input transport ledger.
+
+    The transport locks and validates this file across processes. Each assessment
+    runs alone in its own process or sequentially during release.
+    """
+    settings = {
+        "BHAKTI_GEMINI_PROVIDER": "openrouter", "BHAKTI_API_MAX_CONCURRENCY": "1",
+        "BHAKTI_API_RUN_LEDGER": str(here / f"assess-{input_hash}.json"),
+        "BHAKTI_API_RUN_BUDGET_USD": "0.50", "BHAKTI_API_RUN_MAX_CALLS": "4",
+    }
+    previous = {k: os.environ.get(k) for k in settings}
+    try:
+        os.environ.update(settings)
+        yield
+    finally:
+        for name, value in previous.items():
+            if value is None:
+                os.environ.pop(name, None)
+            else:
+                os.environ[name] = value
 
 
 def _assess(slug, *, prepare, store=True):
@@ -702,12 +819,9 @@ def _assess(slug, *, prepare, store=True):
             heard = profiles.stamp_qualification(audio.audio_summary(receipt), "audio", policy)
         profiles._qualified(heard, "audio", reader, policy)
         profiles._audio(heard, digest)
-        if not cached_only:
-            os.environ.update(BHAKTI_GEMINI_PROVIDER="openrouter", BHAKTI_API_MAX_CONCURRENCY="1",
-                              BHAKTI_API_RUN_LEDGER=str(here / f"assess-{int(time.time())}.json"),
-                              BHAKTI_API_RUN_BUDGET_USD="0.50", BHAKTI_API_RUN_MAX_CALLS="4")
-        raw = semantics.assess_semantics(reader, taxonomy, options=semantics.SemanticOptions(
-            allow_paid=not cached_only, deadline_at=time.time() + 900), cache_dir=here / "semantic")
+        with nullcontext() if cached_only else assessment_budget(here, key):
+            raw = semantics.assess_semantics(reader, taxonomy, options=semantics.SemanticOptions(
+                allow_paid=not cached_only, deadline_at=time.time() + 900), cache_dir=here / "semantic")
         part = profiles.stamp_qualification(semantics.semantic_summary(reader, taxonomy, raw), "semantic", policy)
         if prepare:
             profiles._method_domain(part, "semantic", reader, policy)
@@ -725,7 +839,6 @@ def _assess(slug, *, prepare, store=True):
 def retag(slugs):
     """Apply source-reviewed public tags as one prepared batch, without intake."""
     import copy
-    import tempfile
     import bhakti_pipeline as pipeline
     import bhakti_shuffle_profiles as profiles
     import playback_levels
@@ -921,10 +1034,7 @@ def release_paths(root, slugs=None):
     return paths
 
 
-def release(slugs):
-    import bhakti_pipeline as pipeline
-    known = json.loads((ROOT / "data" / "media.json").read_text())["songs"]
-    fresh = [s for s in slugs if s not in known]
+def upload_listeners(fresh):
     if fresh:
         if not shutil.which("mp3rgain"):
             fail("release needs mp3rgain on PATH: cargo install mp3rgain --version 3.20.0 --locked")
@@ -932,6 +1042,31 @@ def release(slugs):
         # readers keep their stable URLs, including legacy media releases.
         command = [sys.executable, "scripts/publish_media_release.py", "--tag", "media-v2"]
         subprocess.run(command + [x for s in fresh for x in ("--song", s)], cwd=ROOT, check=True)
+
+
+def hosted_media():
+    """After generation on a clean runner, publish only newly added recordings."""
+    import rebuild_public_readers as readers
+
+    paths = [path for path in release_paths(ROOT) if path.startswith("songs/")]
+    if not paths:
+        return
+    tracked = subprocess.check_output(["git", "ls-files", "-z", "--", "songs"], cwd=ROOT)
+    existing = {Path(os.fsdecode(name)).parts[1] for name in tracked.split(b"\0") if name}
+    slugs = sorted({Path(path).parts[1] for path in paths})
+    if existing.intersection(slugs) or any(f"songs/{slug}/data.js" not in paths for slug in slugs):
+        fail("Hosted intake requires new readers and cannot replace an existing song")
+    upload_listeners(slugs)
+    for slug in slugs:
+        readers.rebuild(ROOT / "songs" / slug)
+    readers.pipeline.write_catalogue()
+
+
+def release(slugs):
+    import bhakti_pipeline as pipeline
+    known = json.loads((ROOT / "data" / "media.json").read_text())["songs"]
+    fresh = [s for s in slugs if s not in known]
+    upload_listeners(fresh)
     for slug in slugs:
         published = subprocess.run(["git", "cat-file", "-e", f"HEAD:songs/{slug}/data.js"],
                                    cwd=ROOT, capture_output=True).returncode == 0
@@ -975,50 +1110,36 @@ def release(slugs):
             print("No release files changed.")
 
 
-def check_commands(workflow):
-    """Read explicit workflow checks as argv, preserving flags and quoted args."""
+def check_commands():
+    """The assembled tree is a prerequisite. Each subsequent argv runs without a shell."""
     import shlex
-    commands = [('python3', 'scripts/assemble_public_site.py')]
-    for line in workflow.splitlines():
-        command = re.sub(r'^\s*(?:-\s*)?run:\s*', '', line).strip()
-        if not re.match(r'^(?:node|python3)\s', command):
-            continue
-        arguments = shlex.split(command, comments=True)
-        if arguments[1:2] == ['scripts/notify_search.py']:
-            continue  # tells search engines about a live deployment; never a check
-        if (len(arguments) > 1 and re.fullmatch(r'scripts/[\w-]+\.(?:js|py)', arguments[1])):
+    scripts = sorted(str(path.relative_to(ROOT)) for path in (ROOT / "scripts").glob("*.py"))
+    commands = [("python3", "scripts/assemble_public_site.py"),
+                ("python3", "-m", "py_compile", *scripts)]
+    for line in (ROOT / "scripts/release-checks.txt").read_text().splitlines():
+        arguments = shlex.split(line, comments=True)
+        if arguments:
             commands.append(tuple(arguments))
-        elif arguments[:3] == ['python3', '-m', 'py_compile']:
-            # subprocess does not invoke a shell: explicitly expand the one
-            # compile glob used by this repository's workflow.
-            expanded = []
-            for argument in arguments[3:]:
-                if '*' in argument:
-                    expanded.extend(str(path.relative_to(ROOT)) for path in sorted(ROOT.glob(argument)))
-                else:
-                    expanded.append(argument)
-            commands.append(tuple(arguments[:3] + expanded))
-    commands.extend([
-        ('python3', 'scripts/audit_bhakti_contract.py'),
-        ('python3', 'scripts/audit_shuffle_profiles.py'),
-        ('python3', 'scripts/search_song_subjects.py', '--check'),
-        ('python3', 'scripts/audit_youtube_trims.py'), ('git', 'diff', '--check')])
-    return list(dict.fromkeys(commands))
+    return commands
 
 
 def check():
     import shlex
     if not (ROOT / "node_modules").is_dir():
-        subprocess.run(["npm", "ci", "--silent", "--no-audit", "--no-fund"], cwd=ROOT, check=True)
-    workflow = (ROOT / ".github/workflows/deploy-pages.yml").read_text()
-    commands = check_commands(workflow)
+        subprocess.run(["npm", "ci", "--ignore-scripts", "--no-audit", "--no-fund"], cwd=ROOT, check=True)
+    commands = check_commands()
     def run(arguments):
-        return subprocess.run(arguments, cwd=ROOT, capture_output=True, text=True, stdin=subprocess.DEVNULL)
+        try:
+            return subprocess.run(arguments, cwd=ROOT, capture_output=True, text=True,
+                                  stdin=subprocess.DEVNULL, timeout=900)
+        except (OSError, subprocess.TimeoutExpired) as error:
+            return subprocess.CompletedProcess(arguments, 1, "", str(error))
     # The first command assembles the site that later ones read. Speed measurements need a quiet
     # machine, so they follow the rest one at a time. The others are independent.
-    from concurrent.futures import ThreadPoolExecutor
     timed = [c for c in commands[1:] if re.search("performance|scaling", " ".join(c))]
     results = {commands[0]: run(commands[0])}
+    if results[commands[0]].returncode:
+        fail("assembly failed\n" + results[commands[0]].stdout + results[commands[0]].stderr)
     others = [c for c in commands[1:] if c not in timed]
     with ThreadPoolExecutor(4) as pool:
         results.update(zip(others, pool.map(run, others)))
@@ -1026,10 +1147,10 @@ def check():
     failed = []
     for arguments in commands:
         if results[arguments].returncode:
-            command = shlex.join(arguments)
+            command = shlex.join(arguments)[:200]
             failed.append(command)
             output = results[arguments].stdout + results[arguments].stderr
-            print("FAIL", command, "\n   ", "\n    ".join(output.strip().splitlines()[-8:]))
+            print("FAIL", command, "\n", output[:4000], output[4000:][-4000:])
     if failed:
         fail(f"{len(failed)} checks failed")
     print(f"{len(commands)} checks passed")
@@ -1039,6 +1160,8 @@ def main(arguments):
     one = {"align": align, "build": build, "assess": assess, "prepare-language": prepare_language}
     if arguments[:1] == ["todo"]:
         todo()
+    elif arguments == ["hosted-media"]:
+        hosted_media()
     elif arguments == ["credits"]:
         credits()
     elif arguments[:1] == ["check"]:

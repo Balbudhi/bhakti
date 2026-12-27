@@ -2,7 +2,6 @@
 """Assemble the shared public Pages allowlist; never copy pipeline/review state."""
 from __future__ import annotations
 
-from contextlib import ExitStack
 import base64
 import hashlib
 import json
@@ -16,17 +15,29 @@ import playback_levels
 import bhakti_shuffle_profiles as shuffle_profiles
 import build_shuffle_editions as shuffle_editions
 from build_search_index import build_search_index
-import notify_search
 import song_moves
 
 from bhakti_boundary_timebase import (boundary_transaction, boundary_snapshot,
-    require_boundary_snapshot, require_completed_boundary_transaction)
+    require_boundary_snapshot)
 
 ROOT = Path(__file__).resolve().parents[1]
 READING_FONTS = tuple(f'/assets/fonts/{name}.woff2' for name in
                       ('eb-garamond-normal', 'cormorant-garamond-normal', 'inter-normal'))
 PUBLIC_ROOT_FILES = ('index.html', 'manifest.webmanifest', 'sw.js', 'robots.txt', 'sitemap.xml', 'CNAME')
 
+# Only these source paths and the numbered archives checked against the
+# immutable edition registry are public. A backup beside a script stays local.
+PUBLIC_ASSETS = (
+    'app.css', 'fonts.css', 'site.css', 'song.css', 'style.css',
+    'app.js', 'library.js', 'listen.js', 'media-session.js', 'owner-entry.js',
+    'pwa.js', 'queue.js', 'shuffle-client.js', 'shuffle-edition.js',
+    'shuffle-worker.js', 'shuffle.js', 'song.js', 'visit.js',
+    'favicon-32.png', 'favicon.png', 'favicon.svg', 'icon-192.png',
+    'icon-maskable-512.png', 'player-icons.svg',
+    'fonts/cormorant-garamond-italic.woff2', 'fonts/cormorant-garamond-normal.woff2',
+    'fonts/eb-garamond-normal.woff2', 'fonts/inter-normal.woff2',
+    'fonts/cormorantgaramond-OFL.txt', 'fonts/ebgaramond-OFL.txt', 'fonts/inter-OFL.txt',
+)
 
 
 def revision_url(path: str, content: bytes) -> str:
@@ -156,21 +167,51 @@ def prepare_release(staged: Path) -> None:
     worker = staged / 'sw.js'
     worker.write_text('const BHAKTI_RELEASE = ' + json.dumps(config, separators=(',', ':')) + ';\n' + worker.read_text())
 
+
+def _song_directories(root: Path) -> list[Path]:
+    return sorted(path for path in (root / 'songs').iterdir() if path.is_dir())
+
+
+def _check_public_path(root: Path, path: Path) -> None:
+    relative = path.relative_to(root)
+    if (any((root / Path(*relative.parts[:i])).is_symlink() for i in range(1, len(relative.parts) + 1))
+            or {'docs', 'scripts'} & set(relative.parts)):
+        raise RuntimeError(f'internal or linked file in public allowlist: {relative}')
+
+
 def assemble_public_site(root: Path) -> None:
+    """Build one coherent release using a bounded number of open files.
+
+    Publish only declared assets and checked shuffle editions. Capture each
+    reader and its boundary generation under its own lock. A pending operation
+    or changed snapshot during validation, copy or rendering must leave the
+    previous site in place. Assemblers targeting one root run serially.
+    """
     root = Path(root)
-    songs = sorted((path for path in (root / 'songs').iterdir() if path.is_dir()), key=lambda path: str(path.resolve()))
-    with ExitStack() as locks:
-        for song in songs:
-            locks.enter_context(boundary_transaction(song))
-        _assemble_locked(root, songs)
+    with boundary_transaction(root):
+        _assemble_locked(root)
 
 
-def _assemble_locked(root: Path, songs: list[Path]) -> None:
+def _assemble_locked(root: Path) -> None:
+    songs = _song_directories(root)
+    snapshots = {}
+    reader_hashes = {}
     for song in songs:
-        require_completed_boundary_transaction(song)
+        paths = (song / 'index.html', song / 'data.js')
+        with boundary_transaction(song):
+            for path in paths:
+                _check_public_path(root, path)
+            snapshot = boundary_snapshot(song, paths)
+            snapshots[song] = snapshot
+            for path in paths:
+                digest = snapshot[str(path.resolve())]
+                if digest is not None:
+                    reader_hashes[path] = digest
+
     profile_paths = [root / path for path in (shuffle_profiles.POLICY, shuffle_profiles.REVIEWS,
         shuffle_profiles.TAXONOMY, playback_levels.MANIFEST, 'data/media.json', 'data/song_tag_overrides.json',
-        shuffle_profiles.TEXT_REPAIRS, shuffle_profiles.LANGUAGE_REVISIONS) if (root / path).is_file()]
+        shuffle_profiles.TEXT_REPAIRS, shuffle_profiles.LANGUAGE_REVISIONS, shuffle_editions.REGISTRY)
+        if (root / path).is_file()]
     profile_fingerprints = {path: hashlib.sha256(path.read_bytes()).hexdigest() for path in profile_paths}
     playback_inputs = None
     if root / playback_levels.MANIFEST in profile_fingerprints:
@@ -189,42 +230,29 @@ def _assemble_locked(root: Path, songs: list[Path]) -> None:
     if has_profiles:
         files.append(root / shuffle_profiles.PUBLIC)
     files.append(root / 'data/songs.js')
-    files.extend(path for path in (root / 'assets').rglob('*') if path.is_file())
-    files.extend(song / name for song in songs for name in ('index.html', 'data.js') if (song / name).is_file())
-    # Retain the deployment's internal-file check and reject symlinks rather
-    # than following an apparently public path into private source material.
+    files.extend(root / 'assets' / name for name in PUBLIC_ASSETS if (root / 'assets' / name).is_file())
+    if edition_snapshot is not None:
+        files.extend(path for path in (root / shuffle_editions.ARCHIVES).glob('*.js')
+                     if re.fullmatch(r'[1-9][0-9]*[.]js', path.name))
     for path in files:
-        relative = path.relative_to(root)
-        if (any((root / Path(*relative.parts[:index])).is_symlink() for index in range(1, len(relative.parts) + 1))
-                or path.name in {'AGENTS.md', 'README.md', '.gitignore'}
-                or path.suffix == '.py' or {'docs', 'scripts'} & set(relative.parts)):
-            raise RuntimeError(f'internal or linked file in public allowlist: {relative}')
-    snapshots = {song: boundary_snapshot(song, [song / 'index.html', song / 'data.js']) for song in songs}
+        _check_public_path(root, path)
     fingerprints = {path: hashlib.sha256(path.read_bytes()).hexdigest() for path in files}
+    fingerprints.update(reader_hashes)
     # Bind the public bytes BEFORE validation; a direct writer may ignore locks.
     shuffle_profiles.validate_public_profiles(root, required=False)
     with tempfile.TemporaryDirectory(prefix='.public-site-', dir=root) as temporary:
         staged = Path(temporary) / 'site'
         staged.mkdir()
-        for source in files:
+        for source in fingerprints:
             destination = staged / source.relative_to(root)
             destination.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(source, destination)
-        # Validate the copied snapshot as well as current inputs. A completed
-        # old→new transition can evade a pending-only check but not this binding.
-        current = sorted((path for path in (root / 'songs').iterdir() if path.is_dir()), key=lambda path: str(path.resolve()))
-        if current != songs:
-            raise RuntimeError('public assembly song population changed')
-        for song, snapshot in snapshots.items():
-            require_boundary_snapshot(song, snapshot)
-        for path, fingerprint in profile_fingerprints.items():
-            if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != fingerprint:
-                raise RuntimeError('shuffle assessment inputs changed during public assembly')
-        for path, fingerprint in fingerprints.items():
-            copied = staged / path.relative_to(root)
-            if (hashlib.sha256(path.read_bytes()).hexdigest() != fingerprint
-                    or hashlib.sha256(copied.read_bytes()).hexdigest() != fingerprint):
-                raise RuntimeError('public assembly snapshot changed: ' + str(path.relative_to(root)))
+        # Validate the complete copy before executing any staged JS. A writer
+        # may have committed another version after a short reader lock ended.
+        for source, fingerprint in fingerprints.items():
+            copied = staged / source.relative_to(root)
+            if hashlib.sha256(copied.read_bytes()).hexdigest() != fingerprint:
+                raise RuntimeError('public assembly snapshot changed: ' + str(source.relative_to(root)))
         # Bind the edition to the same catalogue/engine bytes as this copy. A
         # completed publication before the fingerprint capture can otherwise
         # pass every ordinary source/copy check with an obsolete manifest.
@@ -239,8 +267,22 @@ def _assemble_locked(root: Path, songs: list[Path]) -> None:
         # response; use the live renderers before binding document integrity.
         subprocess.run(['node', str(Path(__file__).with_name('prerender_public_site.js')),
                         str(staged)], check=True, text=True)
-        (staged / notify_search.KEY_FILE).write_text(notify_search.KEY)
         prepare_release(staged)
+
+        # Build only from the isolated copy. Check the live inputs again at
+        # handoff, including completed transactions with identical lyric bytes.
+        for path, fingerprint in profile_fingerprints.items():
+            if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != fingerprint:
+                raise RuntimeError('shuffle assessment inputs changed during public assembly')
+        for path in files:
+            _check_public_path(root, path)
+            if hashlib.sha256(path.read_bytes()).hexdigest() != fingerprints[path]:
+                raise RuntimeError('public assembly snapshot changed: ' + str(path.relative_to(root)))
+        for song, snapshot in snapshots.items():
+            with boundary_transaction(song):
+                require_boundary_snapshot(song, snapshot)
+        if _song_directories(root) != songs:
+            raise RuntimeError('public assembly song population changed')
         destination = root / '_site'
         if destination.is_symlink():
             raise RuntimeError('public artifact destination must not be a symlink')

@@ -21,6 +21,7 @@ import json
 import math
 import os
 import re
+import stat
 import sys
 import threading
 import time
@@ -43,8 +44,7 @@ TOGETHER_API_URL = "https://api.together.ai/v1/chat/completions"
 BATCH_API_URL = "https://openrouter.ai/api/beta/batches"
 AUTH_KEY_URL = "https://openrouter.ai/api/v1/auth/key"
 CREDITS_URL = "https://openrouter.ai/api/v1/credits"
-# Keys are never stored in the repository. Set the selected provider's
-# API_KEY variable or API_KEY_FILE reference to an owner-only file.
+# Use only owner-readable files. The OpenRouter file must be selected explicitly.
 KEY_DIR = Path(os.environ.get("BHAKTI_KEY_DIR") or (Path.home() / ".config" / "bhakti")).expanduser()
 DEFAULT_KEY = KEY_DIR / "openrouter.key"
 DEFAULT_GOOGLE_KEY = KEY_DIR / "gemini.key"
@@ -438,20 +438,31 @@ def default_model() -> str:
     return os.environ.get("BHAKTI_MODEL") or (TOGETHER_MODEL if provider_name() == "together" else GEMINI_MODEL)
 
 
-def _secure_key(environment: str, file_environment: str, default_path: Path, label: str) -> str:
-    value = os.environ.get(environment, "").strip()
-    if value:
-        return value
-    path = Path(os.environ.get(file_environment, default_path)).expanduser()
-    if not path.is_file():
-        raise RuntimeError(f"{label} credential is missing; set {environment} or {file_environment} to an owner-only key file")
-    mode = path.stat().st_mode & 0o777
-    if mode & 0o077:
-        raise RuntimeError(f"refusing insecure key file: {path}")
-    value = path.read_text(encoding="utf-8").strip()
+def _secure_key(environment: str, file_environment: str, default_path: Path, label: str,
+                *, key_file: Path | None = None) -> str:
+    """Reject inherited raw credentials. Check the opened descriptor before reading."""
+    if os.environ.get(environment, "").strip():
+        raise RuntimeError(f"Unset {environment} and select an owner-only file with {file_environment}")
+    configured = os.environ.get(file_environment, "").strip()
+    if not key_file and not configured and file_environment == "OPENROUTER_API_KEY_FILE":
+        raise RuntimeError(f"Set {file_environment} to an owner-only key file")
+    path = Path(key_file or configured or default_path).expanduser()
+    try:
+        with open(path, encoding="utf-8", opener=lambda name, flags: os.open(name, flags | os.O_NONBLOCK)) as stream:
+            info = os.fstat(stream.fileno())
+            if not stat.S_ISREG(info.st_mode) or info.st_uid != os.getuid() or info.st_mode & 0o077:
+                raise RuntimeError(f"refusing insecure key file for {label}")
+            value = stream.read().strip()
+    except (OSError, UnicodeError) as exc:
+        raise RuntimeError(f"Cannot read {label} credential. Check {file_environment}") from exc
     if not value:
         raise RuntimeError(f"{label} key is empty")
     return value
+
+
+def openrouter_key(key_file: Path | None = None) -> str:
+    return _secure_key("OPENROUTER_API_KEY", "OPENROUTER_API_KEY_FILE", DEFAULT_KEY, "OpenRouter",
+                       key_file=key_file)
 
 
 def key() -> str:
@@ -459,7 +470,7 @@ def key() -> str:
         return _secure_key("TOGETHER_API_KEY", "TOGETHER_API_KEY_FILE", DEFAULT_TOGETHER_KEY, "Together")
     if provider_name() == "google":
         return _secure_key("GEMINI_API_KEY", "GEMINI_API_KEY_FILE", DEFAULT_GOOGLE_KEY, "Gemini")
-    return _secure_key("OPENROUTER_API_KEY", "OPENROUTER_API_KEY_FILE", DEFAULT_KEY, "OpenRouter")
+    return openrouter_key()
 
 
 def provider_model(model: str, provider: str) -> str:

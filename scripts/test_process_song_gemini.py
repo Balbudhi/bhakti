@@ -71,6 +71,29 @@ class ProviderTests(unittest.TestCase):
         encode.assert_not_called()
         opened.assert_not_called()
 
+    def test_both_openrouter_clients_require_an_owner_only_file(self):
+        import transcribe_bhakti_openrouter as hearing
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.dict(os.environ, {}, clear=True):
+            path = Path(tmp) / "fixture.key"
+            path.write_text("from-file")
+            path.chmod(0o600)
+            for read in (gemini.key, lambda: hearing.read_api_key(None)):
+                with self.subTest(client=read.__name__):
+                    os.environ["OPENROUTER_API_KEY"] = "from-environment"
+                    with self.assertRaisesRegex(RuntimeError, "OPENROUTER_API_KEY_FILE"):
+                        read()
+                    os.environ["OPENROUTER_API_KEY_FILE"] = str(path)
+                    with self.assertRaisesRegex(RuntimeError, "OPENROUTER_API_KEY_FILE"):
+                        read()
+                    del os.environ["OPENROUTER_API_KEY"]
+                    self.assertEqual(read(), "from-file")
+                    path.chmod(0o640)
+                    with self.assertRaisesRegex(RuntimeError, "insecure key file"):
+                        read()
+                    path.chmod(0o600)
+                    del os.environ["OPENROUTER_API_KEY_FILE"]
+            self.assertEqual(hearing.read_api_key(path), "from-file")
+
     def test_together_secure_key_file_and_missing_configuration(self) -> None:
         with tempfile.TemporaryDirectory() as temporary:
             path = Path(temporary) / "together.key"
