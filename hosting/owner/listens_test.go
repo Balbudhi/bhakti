@@ -122,7 +122,7 @@ func TestListenLimitsAndCorruptStorage(t *testing.T) {
 		t.Fatal("network limit")
 	}
 	// Songs and visits have separate allowances.
-	if got := decode(t, b.visit("192.0.2.7", "{}", nil), 200); got["day"] != today {
+	if got := decode(t, b.visit("192.0.2.7", "{}", nil), 200); got["counted"] != true {
 		t.Fatalf("songs used up the visit allowance: %v", got)
 	}
 	if e = writePrivate(dir, listensFile, listenHistory{1, map[string]int{today: maxDayListens}}, nil); e != nil {

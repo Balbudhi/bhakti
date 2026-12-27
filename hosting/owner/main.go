@@ -37,7 +37,7 @@ func serveWeb(w http.ResponseWriter, r *http.Request) {
 	case "/assets/favicon-32.png", "/assets/favicon.png", "/assets/icon-192.png", "/assets/icon-maskable-512.png":
 		name = r.URL.Path[1:]
 		mime = "image/png"
-	case "/world.svg", "/assets/favicon.svg":
+	case "/assets/favicon.svg":
 		name = r.URL.Path[1:]
 		mime = "image/svg+xml"
 	case "/fonts/cormorant-garamond-latin.woff2", "/fonts/inter-normal.woff2":

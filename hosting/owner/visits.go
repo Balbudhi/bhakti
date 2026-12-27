@@ -12,16 +12,14 @@ import (
 	"os"
 	"path/filepath"
 	"regexp"
-	"sort"
 	"strconv"
 	"strings"
 	"time"
 	_ "time/tzdata" // the host's time zone database is not ours to depend on
 )
 
-// Anonymous visitor counting. The contract and its privacy limits are in
-// docs/OWNER_INTAKE.md, "Visitor counts". No address, agent or device identifier
-// is stored; a device reports only the day it was last counted.
+// Count visible page loads. No previous-visit date or identifier is accepted.
+// Retain the daily file format so previous totals keep their original expiry.
 const (
 	publicOrigin     = "https://bhakti.eeshan.xyz"
 	visitPath        = "/api/visit"
@@ -59,10 +57,8 @@ type place struct {
 	Lon     float64 `json:"lon"`
 }
 
-func (p place) name() [3]string { return [3]string{p.Country, p.Region, p.City} }
-
-// Gaps maps days since the device's previous counted day to a number of visits:
-// 0 is a first visit, retainedDays means that many days or more.
+// Historical rows group visits by place and days since the preceding visit.
+// New counts only increment the anonymous bucket, with no date or location.
 type placeVisits struct {
 	place
 	Gaps map[int]int `json:"gaps"`
@@ -78,25 +74,17 @@ type visitLimiter struct {
 	Networks map[string]int `json:"networks"`
 	Listens  map[string]int `json:"listens,omitempty"`
 }
-type visitPlace struct {
-	place
-	Visitors int `json:"visitors"`
-}
 type visitDayCount struct {
-	Day       string `json:"day"`
-	Visitors  int    `json:"visitors"`
-	FirstTime int    `json:"firstTime"`
-	Listens   *int   `json:"listens"` // nil before songs were counted
+	Day      string `json:"day"`
+	Visitors int    `json:"visitors"`
+	Listens  *int   `json:"listens"` // nil before songs were counted
 }
 type visitSummary struct {
-	From      string          `json:"from"`
-	To        string          `json:"to"`
-	Since     *string         `json:"since"`
-	Visitors  int             `json:"visitors"`
-	FirstTime int             `json:"firstTime"`
-	Daily     []visitDayCount `json:"daily"`
-	Places    []visitPlace    `json:"places"`
-	Unlocated int             `json:"unlocated"`
+	From     string          `json:"from"`
+	To       string          `json:"to"`
+	Since    *string         `json:"since"`
+	Visitors int             `json:"visitors"`
+	Daily    []visitDayCount `json:"daily"`
 	listenSummary
 }
 
@@ -104,12 +92,6 @@ func visitDay(now time.Time) string { return now.In(libraryZone).Format(dayLayou
 
 // parseDay reads a calendar date as UTC midnight, so day arithmetic has no clock changes.
 func parseDay(day string) (time.Time, error) { return time.Parse(dayLayout, day) }
-func nextVisitDay(now time.Time) time.Time {
-	y, m, d := now.In(libraryZone).Date()
-	return time.Date(y, m, d+1, 0, 0, 0, 0, libraryZone)
-}
-func daysBetween(from, to time.Time) int { return int(to.Sub(from) / (24 * time.Hour)) }
-
 func (d *dayVisits) validate(day string) error {
 	// A full legacy day may need one additional row for unlocated visits.
 	if d.Version != 1 || d.Day != day || len(d.Places) > maxLegacyPlaces+1 ||
@@ -138,16 +120,14 @@ func (d *dayVisits) total() int {
 	return total
 }
 
-// add records only a gap. Ignore any place estimates that an earlier release
-// saved today, even when a returning device visits from the same network.
-func (d *dayVisits) add(gap int) {
+func (d *dayVisits) add() {
 	for i := range d.Places {
 		if d.Places[i].place == (place{}) {
-			d.Places[i].Gaps[gap]++
+			d.Places[i].Gaps[0]++
 			return
 		}
 	}
-	d.Places = append(d.Places, placeVisits{Gaps: map[int]int{gap: 1}})
+	d.Places = append(d.Places, placeVisits{Gaps: map[int]int{0: 1}})
 }
 
 func readDay(dir, day string) (*dayVisits, error) {
@@ -212,7 +192,7 @@ func openLimiter(dir, today string) (*visitLimiter, error) {
 // recordVisit reports whether it added the one count. Reaching a limit is success
 // without a count, so a refused device does not retry. The limiter is written first: a crash between
 // the writes can lose one count but cannot evade a limit.
-func recordVisit(directory string, now time.Time, address netip.Addr, gap int) (bool, error) {
+func recordVisit(directory string, now time.Time, address netip.Addr) (bool, error) {
 	dir := filepath.Join(directory, visitsDirectory)
 	if e := os.Mkdir(dir, 0700); e != nil && !os.IsExist(e) {
 		return false, e
@@ -242,7 +222,7 @@ func recordVisit(directory string, now time.Time, address netip.Addr, gap int) (
 	if e = writePrivate(dir, limiterFile, limiter, nil); e != nil {
 		return false, e
 	}
-	day.add(gap)
+	day.add()
 	return true, writePrivate(dir, today+".json", day, nil)
 }
 
@@ -280,15 +260,15 @@ func removeExpiredDays(dir, today string) error {
 	return nil
 }
 
-// summarizeVisits counts a device on its first visit inside the window. A missing
-// visitor directory is a truthful empty summary; unreadable data is an error.
+// Sum every day's visits, including old daily estimates. Never return the old
+// breakdown by location or attempt to identify repeat visitors across days.
 func summarizeVisits(directory string, now time.Time, window int) (*visitSummary, error) {
 	today, e := parseDay(visitDay(now))
 	if e != nil {
 		return nil, e
 	}
 	from := today.AddDate(0, 0, 1-window)
-	out := &visitSummary{From: from.Format(dayLayout), To: today.Format(dayLayout), Daily: []visitDayCount{}, Places: []visitPlace{}}
+	out := &visitSummary{From: from.Format(dayLayout), To: today.Format(dayLayout), Daily: []visitDayCount{}}
 	dir := filepath.Join(directory, visitsDirectory)
 	if _, e = os.Stat(dir); os.IsNotExist(e) {
 		return out, nil
@@ -317,7 +297,6 @@ func summarizeVisits(directory string, now time.Time, window int) (*visitSummary
 		return nil, e
 	}
 	counts := map[string]visitDayCount{}
-	places := map[[3]string]*visitPlace{}
 	for _, name := range days {
 		if name < out.From || name > out.To {
 			continue
@@ -326,35 +305,9 @@ func summarizeVisits(directory string, now time.Time, window int) (*visitSummary
 		if e != nil {
 			return nil, e
 		}
-		date, e := parseDay(name)
-		if e != nil {
-			return nil, e
-		}
-		elapsed := daysBetween(from, date)
-		count := visitDayCount{Day: name}
-		for _, row := range day.Places {
-			entered := 0
-			for gap, number := range row.Gaps {
-				count.Visitors += number
-				if gap == 0 {
-					count.FirstTime += number
-				}
-				if gap == 0 || gap > elapsed {
-					entered += number
-				}
-			}
-			out.Visitors += entered
-			if row.Country == "" {
-				out.Unlocated += entered
-			} else if entered > 0 {
-				if places[row.name()] == nil {
-					places[row.name()] = &visitPlace{place: row.place}
-				}
-				places[row.name()].Visitors += entered
-			}
-		}
-		out.FirstTime += count.FirstTime
-		counts[name] = count
+		count := day.total()
+		out.Visitors += count
+		counts[name] = visitDayCount{Day: name, Visitors: count}
 	}
 	if len(days) > 0 && days[0] <= out.To {
 		since := days[0]
@@ -377,16 +330,6 @@ func summarizeVisits(directory string, now time.Time, window int) (*visitSummary
 			out.Daily = append(out.Daily, count)
 		}
 	}
-	for _, p := range places {
-		out.Places = append(out.Places, *p)
-	}
-	sort.Slice(out.Places, func(i, j int) bool {
-		a, b := out.Places[i], out.Places[j]
-		if a.Visitors != b.Visitors {
-			return a.Visitors > b.Visitors
-		}
-		return strings.Join([]string{a.Country, a.Region, a.City}, "\x00") < strings.Join([]string{b.Country, b.Region, b.City}, "\x00")
-	})
 	return out, nil
 }
 
@@ -401,58 +344,6 @@ func senderAddress(r *http.Request) (netip.Addr, error) {
 	}
 	address, e := netip.ParseAddr(hostname)
 	return address.Unmap().WithZone(""), e
-}
-
-// visit counts one device's day; like listen, it is an anonymous write. trustedRequest has already required the exact
-// public origin; cookies are never read here.
-func (s *Service) visit(w http.ResponseWriter, r *http.Request) error {
-	if r.Method != "POST" {
-		return errInvalid
-	}
-	var input struct {
-		Last string `json:"last"`
-	}
-	if e := decodeLimited(r, "text/plain", maxVisitBody, &input); e != nil {
-		return e
-	}
-	now := s.now()
-	day := visitDay(now)
-	today, e := parseDay(day)
-	if e != nil {
-		return e
-	}
-	gap := 0
-	if input.Last != "" {
-		last, e := parseDay(input.Last)
-		if e != nil {
-			return errInvalid
-		}
-		gap = min(daysBetween(last, today), retainedDays)
-	}
-	// The receipt names the device's last counted day: today once counted (or on a
-	// replay), otherwise the day it already had.
-	receipt := any(nil)
-	if input.Last != "" {
-		receipt = input.Last
-	}
-	if input.Last != "" && gap <= 0 {
-		receipt = day
-	} else if !automated(r) {
-		address, e := senderAddress(r)
-		if e != nil {
-			return e
-		}
-		counted, e := recordVisit(s.Directory, now, address, gap)
-		if e != nil {
-			return e
-		}
-		if counted {
-			receipt = day
-		}
-	}
-	w.Header().Set("Access-Control-Allow-Origin", publicOrigin)
-	jsonResponse(w, http.StatusOK, map[string]any{"day": receipt, "until": nextVisitDay(now).UnixMilli()})
-	return nil
 }
 
 func (s *Service) visitors(w http.ResponseWriter, r *http.Request) error {

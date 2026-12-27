@@ -8,7 +8,7 @@ request never starts transcription, translation or publication.
 The library on GitHub Pages opens a separate [owner service](https://owner.bhakti.eeshan.xyz)
 protected by a passkey. Owners can paste song links and notes or import a UTF-8
 text file, submit a request, and mark it complete after delivery. The page also
-shows catalogue breakdowns by language and subject, estimated visitor counts and
+shows catalogue breakdowns by language and subject, visits and
 songs played.
 
 ## User flow and design
@@ -84,7 +84,7 @@ requests carry `challengeId` and the standard serialized `credential` object.
   no redirects and exact wrapper/JSON parsing (no JavaScript evaluation). Returns
   `{songs:[{slug,title,languageTags,subjectTags}],fetchedAt}`; failures return 503,
   never a fabricated empty library. The fetch runs outside the private state lock.
-- `POST /api/visit`: the only anonymous write and the only cross-origin endpoint.
+- `POST /api/visit`: anonymous, counts a visible page load.
   Requires exact Origin `https://bhakti.eeshan.xyz`. See "Visitor counts".
 - `POST /api/listen`: anonymous, same Origin rule; counts one played song.
 - `GET /api/visitors?days=7|30|90|400`: requires session; returns the bounded
@@ -103,37 +103,24 @@ up to 1,000 requests and 16 MiB total text. No deletion or automatic processing.
 
 ## Visitor counts
 
-The two public scripts estimate visitors and plays. Neither sends a song title,
-page path, cookie or persistent visitor ID in its payload. Each skips counting when
-`navigator.globalPrivacyControl === true` or `navigator.doNotTrack === "1"`.
-The application uses the network address for daily abuse limits only. It does
-not look up a location, even if an old location database remains installed.
+The two public counters accept only an empty JSON object from the public origin.
+Both omit credentials and the referrer and skip automation, Global Privacy
+Control and Do Not Track. No song, page, date or listener identifier goes
+in either payload. The response contains only a counted flag. Do not use
+an address, rate limit bucket or browser fingerprint to estimate unique listeners.
 
-**One count per device per day.** `assets/visit.js` runs on the public origin when
-a page is visible. It sends `{}` on a first visit, or `{"last":"YYYY-MM-DD"}` with
-the day it was last counted. The server answers `{day, until}`: `day` is
-the device's last counted day (its earlier day, or null, when this visit was not
-counted) and `until` is epoch milliseconds, the next midnight in the library's
-`America/New_York` day. The device stores only that receipt and stays quiet until
-then. It saves a ten-minute wait before sending, so a lost answer, a second window
-or a failing server cannot cause an immediate repeat. Failure is silent. It never delays or breaks a page. Automated
-browsers, other hosts, and browsers without storage send nothing.
+**Visits.** `assets/visit.js` sends one request to `/api/visit` when the page
+first becomes visible. A full reload is a new visit. Changing songs, opening
+the playlist and returning to the same tab do not add visits. The script
+deletes the obsolete `bhakti-visit` key without reading it. Refused storage
+does not affect counting. A failed request is never retried.
 
-**Distinct visitors without identifiers.** The server stores, per day,
-how many visits had each gap in days since that device's previous counted day.
-Gap `0` means first visit; gaps are capped at 400. A device's first visit inside a
-window starting on day A is exactly a visit whose previous day precedes A, so the
-distinct devices in any retained window are `gap = 0 or gap > day - A`, summed.
-A replay (`last` equal to today) or a future `last` returns today and counts
-nothing. Cleared storage, private windows and Safari's storage expiry make one
-person look new; different devices count separately. The UI says "approximate".
-
-**Existing data.** Keep the version-1 daily format. New counts go only into
-the unlocated row (empty country, region and city, zero coordinates). On a day
-with earlier location estimates, append or increment that row without assigning
-any new visit to an earlier place. This also applies when the old place table
-is full. The authenticated dashboard can still read the earlier DB-IP estimates
-until their daily files expire. No migration or location database is required.
+**Continuity.** Earlier daily figures counted browsers once a day. Keep those
+totals and their original expiry. The service sums daily counts in the chosen
+window, including repeats. The existing `visitors` wire field now means visits.
+Only the empty place and zero gap bucket receive new counts in the version 1
+files. Never look up a location or return the old locations or gaps. They
+expire with their daily files. A cached client sending a date receives 400.
 
 **Songs played.** `POST /api/listen` with body `{}` from the public origin adds one
 to that library day's total. `assets/listen.js` sends it once a song has really played
@@ -162,24 +149,12 @@ so public traffic never holds or rewrites credential, session or request state.
 One `YYYY-MM-DD.json` per day, written atomically; days older than 400 are removed
 on the next visit or play that initializes a new day. An unreadable day returns 503 and is never overwritten.
 
-**Summary.** `{from, to, since, visitors, firstTime, daily:[{day,visitors,firstTime}],
-places:[{country,region,city,lat,lon,visitors}], unlocated, listens, listensTotal,
-listensSince}`. `listens` covers the window and `listensTotal` all time; `listensSince`
-is the first day with a counted song or null. Each `daily` row also has `listens`, null
-before `listensSince` because nothing was counted then. `since` is the
-earliest retained day or null. `daily` has one entry for every day from
-max(from, since) to today, including zero days, and is empty when `since` is null.
-`places` is sorted by visitors, then country/region/city; a place without a country
-is excluded and counted in `unlocated`, so places plus `unlocated` equals `visitors`.
-
-**Owner page.** Listening opens on All with the date counting began under the song total.
-All uses lifetime plays and up to 400 days of visitors. The shorter ranges are 7, 30
-and 90 days. The chart, map and country and city lists preserve historical readings. Map circles and bars are never the only carrier of a value. A failed load
-says unavailable and never shows zero; it affects neither requests nor catalogue.
-
-The historical map uses `web/world.svg`, drawn by `build_world.py` from Natural Earth
-1:110m land (public domain). DB-IP City Lite attribution remains with its historical
-estimates on the owner page.
+**Owner page.** The signed-in summary contains `from`, `to`, `since`, `visitors`,
+`daily`, `listens`, `listensTotal` and `listensSince`. Each daily row gives
+the day, visits and plays. A null play count predates counting. The chart
+and daily table use the same totals. All shows the lifetime play total
+with its start date and up to 400 days of visits. The other windows span
+7, 30 or 90 days. A failed load shows an error and clears both figures.
 
 ## Local bridge and deployment
 
@@ -198,8 +173,7 @@ Keep established DNS records intact. Never enroll test credentials on the live s
 
 ## Operation
 
-Deploy the owner service before publishing a notice that location collection
-has stopped. A Pages deployment alone cannot update this service. Use the
+Deploy the empty-payload service before publishing the new client. A Pages deployment alone cannot update this service. Use the
 authorized SSH configuration for the existing host. For an existing installation,
 run these commands from the repository root.
 

@@ -147,9 +147,9 @@ func (s *Service) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 	case "/api/catalogue":
 		e = s.catalogue(w, r)
 	case visitPath:
-		e = s.visit(w, r)
+		e = s.count(w, r, recordVisit)
 	case listenPath:
-		e = s.listen(w, r)
+		e = s.count(w, r, recordListen)
 	case "/api/visitors":
 		e = s.visitors(w, r)
 	case "/api/session", "/api/logout", "/api/requests", "/api/requests/complete", "/api/export":

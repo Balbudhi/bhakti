@@ -13,10 +13,6 @@ import (
 	"time"
 )
 
-// Partitions: origin/method/type/body bounds; first, returning, replayed and future
-// last days; legacy places, mixed days, leftover database; per-network, total
-// and place limits; day rollover, retention and corrupt storage; window boundaries.
-// Expected counts are worked out by hand from who visited when, not from gaps.
 const testPublicOrigin = "https://bhakti.eeshan.xyz"
 const phoneAgent = "Mozilla/5.0 (iPhone; CPU iPhone OS 26_1 like Mac OS X) AppleWebKit/605.1.15 Version/26.1 Mobile Safari/604.1"
 
@@ -85,7 +81,7 @@ func TestVisitBoundariesNeverCountRejectedRequests(t *testing.T) {
 			t.Fatalf("%s: HTTP %d %v", name, w.Code, w.Header())
 		}
 	}
-	for _, body := range []string{"", "null{}", `{"last":"2026-13-01"}`, `{"last":"yesterday"}`, `{"last":1}`, `{"id":"tracker"}`, `{} {}`, `{"last":"` + strings.Repeat("2", 300) + `"}`} {
+	for _, body := range []string{"", `{"last":"2026-10-20"}`, "null{}", `{"last":"2026-13-01"}`, `{"last":"yesterday"}`, `{"last":1}`, `{"id":"tracker"}`, `{} {}`, `{"last":"` + strings.Repeat("2", 300) + `"}`} {
 		if w := b.visit("214.0.1.1", body, nil); w.Code != 400 {
 			t.Fatalf("body %.30q: HTTP %d", body, w.Code)
 		}
@@ -108,98 +104,25 @@ func TestVisitBoundariesNeverCountRejectedRequests(t *testing.T) {
 	}
 }
 
-func TestVisitReceiptAndLibraryDay(t *testing.T) {
+func TestVisibleLoadsCountSeparatelyAcrossLibraryMidnight(t *testing.T) {
 	b, now := visitorFixture(t)
 	// 03:30 UTC on 1 November is still 31 October in New York, whose clocks go
 	// back during 1 November, making that day 25 hours long.
 	*now = time.Date(2026, 11, 1, 3, 30, 0, 0, time.UTC)
 	w := b.visit("192.0.2.1", "{}", nil)
 	got := decode(t, w, 200)
-	if got["day"] != "2026-10-31" || int64(got["until"].(float64)) != time.Date(2026, 11, 1, 4, 0, 0, 0, time.UTC).UnixMilli() {
+	if len(got) != 1 || got["counted"] != true {
 		t.Fatalf("receipt %v", got)
 	}
 	if w.Header().Get("Access-Control-Allow-Origin") != testPublicOrigin || w.Header().Get("Access-Control-Allow-Credentials") != "" || w.Header().Get("Set-Cookie") != "" {
 		t.Fatalf("headers %v", w.Header())
 	}
 	*now = time.Date(2026, 11, 1, 4, 0, 0, 0, time.UTC)
-	got = decode(t, b.visit("192.0.2.1", `{"last":"2026-10-31"}`, nil), 200)
-	if got["day"] != "2026-11-01" || int64(got["until"].(float64)) != time.Date(2026, 11, 2, 5, 0, 0, 0, time.UTC).UnixMilli() {
-		t.Fatalf("receipt across clock change %v", got)
+	for i := 0; i < 2; i++ {
+		decode(t, b.visit("192.0.2.1", "{}", nil), 200)
 	}
-	// Replayed and future days are acknowledged but add nothing.
-	for _, last := range []string{"2026-11-01", "2026-11-02", "2099-01-01"} {
-		if got = decode(t, b.visit("192.0.2.1", `{"last":"`+last+`"}`, nil), 200); got["day"] != "2026-11-01" {
-			t.Fatal(got)
-		}
-	}
-	// Declared automation is acknowledged but adds nothing.
-	for _, agent := range []string{"", "Mozilla/5.0 (compatible; Googlebot/2.1)", "bot", "HeadlessChrome/140", "curl/8", "Bhakti-owner-deployment/1"} {
-		if got := decode(t, b.visit("192.0.2.1", "{}", func(_ *httptest.ResponseRecorder, h map[string]string) { h["User-Agent"] = agent }), 200); got["day"] != nil {
-			t.Fatal(agent, got)
-		}
-	}
-	// CUBOT is a phone maker, not automation.
-	if got := decode(t, b.visit("192.0.2.1", `{"last":"2026-10-31"}`, func(_ *httptest.ResponseRecorder, h map[string]string) {
-		h["User-Agent"] = "Mozilla/5.0 (Linux; Android 14; CUBOT KINGKONG 9) Mobile"
-	}), 200); got["day"] != "2026-11-01" {
-		t.Fatal(got)
-	}
-	if s := b.summary(7); s.Visitors != 1 || len(s.Daily) != 2 || s.Daily[0].Visitors != 1 || s.Daily[0].FirstTime != 1 || s.Daily[1].Visitors != 2 || s.Daily[1].FirstTime != 0 {
-		t.Fatalf("summary %+v", s)
-	}
-}
-
-func TestDistinctVisitorsForEveryWindow(t *testing.T) {
-	b, now := visitorFixture(t)
-	day := func(n int) { *now = time.Date(2026, 6, 1, 16, 0, 0, 0, time.UTC).AddDate(0, 0, n) }
-	// Device schedules, by day number. The wanted counts are distinct devices per window.
-	schedules := map[string][]int{
-		"regular": {0, 1, 2, 3, 4, 5, 6, 60, 93, 94, 95, 96, 97, 98, 99},
-		"monthly": {0, 40, 80}, "edge7in": {93}, "edge7out": {92}, "edge30in": {70}, "edge30out": {69},
-		"lapsed": {1, 95}, "fresh": {99},
-	}
-	for n := 0; n < 100; n++ {
-		day(n)
-		for _, visits := range schedules {
-			for i, visited := range visits {
-				if visited != n {
-					continue
-				}
-				body := "{}"
-				if i > 0 {
-					body = `{"last":"` + time.Date(2026, 6, 1, 16, 0, 0, 0, time.UTC).AddDate(0, 0, visits[i-1]).Format("2006-01-02") + `"}`
-				}
-				decode(t, b.visit("192.0.2.1", body, nil), 200)
-			}
-		}
-	}
-	// Window of k days ending on day 99 starts on day 100-k.
-	for _, want := range []struct{ days, visitors, first, length int }{
-		{7, 4, 2, 7},     // regular, edge7in, lapsed, fresh; first ever: edge7in, fresh
-		{30, 7, 4, 30},   // adds monthly, edge7out, edge30in; first: both edge7, edge30in, fresh
-		{90, 8, 5, 90},   // everyone; regular, monthly and lapsed began before day 10
-		{400, 8, 8, 100}, // counting began on day 0
-	} {
-		s := b.summary(want.days)
-		if s.Visitors != want.visitors || s.FirstTime != want.first || len(s.Daily) != want.length || *s.Since != "2026-06-01" || s.To != "2026-09-08" {
-			t.Fatalf("%d days: %d visitors %d first %d long since %v to %s", want.days, s.Visitors, s.FirstTime, len(s.Daily), *s.Since, s.To)
-		}
-		if s.Unlocated != want.visitors || len(s.Places) != 0 {
-			t.Fatalf("no database must mean unlocated: %+v", s)
-		}
-	}
-	if s := b.summary(30); s.From != "2026-08-10" || s.Daily[0].Day != "2026-08-10" || s.Daily[0].Visitors != 1 || s.Daily[1].Visitors != 0 || s.Daily[29].Day != "2026-09-08" || s.Daily[29].Visitors != 2 {
-		t.Fatalf("daily series %+v", s.Daily)
-	}
-	// A quiet week still reports real zero days through today.
-	day(106)
-	if s := b.summary(7); s.Visitors != 0 || len(s.Daily) != 7 || s.Daily[6].Day != "2026-09-15" {
-		t.Fatalf("quiet week %+v", s)
-	}
-	// An extremely old previous visit is neither an error nor a first visit.
-	decode(t, b.visit("192.0.2.1", `{"last":"2001-01-01"}`, nil), 200)
-	if s := b.summary(400); s.Visitors != 9 || s.FirstTime != 8 {
-		t.Fatalf("lapsed %+v", s)
+	if s := b.summary(7); s.Visitors != 3 || len(s.Daily) != 2 || s.Daily[0].Day != "2026-10-31" || s.Daily[0].Visitors != 1 || s.Daily[1].Visitors != 2 {
+		t.Fatalf("counts across midnight: %+v", s)
 	}
 }
 
@@ -210,13 +133,13 @@ func TestNewVisitsNeverAcquirePlaces(t *testing.T) {
 	for _, address := range []string{"214.0.1.1", "214.0.0.9", "[2001:218::1]", "127.0.0.1"} {
 		decode(t, b.visit(address, "{}", nil), 200)
 	}
-	decode(t, b.visit("192.0.2.5", `{"last":"2026-09-27"}`, nil), 200)
+	decode(t, b.visit("192.0.2.5", "{}", nil), 200)
 	summary := b.summary(7)
-	if summary.Visitors != 5 || summary.Unlocated != 5 || summary.FirstTime != 4 || len(summary.Places) != 0 {
+	if summary.Visitors != 5 {
 		t.Fatalf("unexpected location in new counts: %+v", summary)
 	}
 	stored, e := readDay(filepath.Join(b.service.Directory, visitsDirectory), visitDay(*now))
-	if e != nil || len(stored.Places) != 1 || stored.Places[0].place != (place{}) || stored.Places[0].Gaps[0] != 4 || stored.Places[0].Gaps[30] != 1 {
+	if e != nil || len(stored.Places) != 1 || stored.Places[0].place != (place{}) || stored.Places[0].Gaps[0] != 5 || len(stored.Places[0].Gaps) != 1 {
 		t.Fatalf("unexpected visitor storage: %+v, %v", stored, e)
 	}
 	// No address, agent or previous-day value reaches storage.
@@ -263,23 +186,22 @@ func TestLegacyPlacesSurviveOnlyTheirRetentionWindow(t *testing.T) {
 	}
 	decode(t, b.visit("214.0.1.1", "{}", nil), 200)
 	*now = now.AddDate(0, 0, 1)
-	decode(t, b.visit("214.0.0.9", `{"last":"`+day+`"}`, nil), 200)
+	decode(t, b.visit("214.0.0.9", "{}", nil), 200)
 	summary := b.summary(7)
-	if summary.Visitors != 4 || summary.FirstTime != 4 || summary.Unlocated != 1 || len(summary.Places) != 2 ||
-		summary.Places[0] != (visitPlace{place{"AU", "Victoria", "Melbourne", -37.8, 145}, 2}) ||
-		summary.Places[1] != (visitPlace{place{"JP", "", "", 35.7, 139.8}, 1}) {
+	raw := b.request("GET", "/api/visitors?days=400", nil).Body.String()
+	if summary.Visitors != 5 || strings.Contains(raw, "Melbourne") || strings.Contains(raw, "places") || strings.Contains(raw, "firstTime") {
 		t.Fatalf("mixed history: %+v", summary)
 	}
 	*now = now.AddDate(0, 0, 398)
 	decode(t, b.visit("214.0.1.2", "{}", nil), 200)
-	if s := b.summary(400); s.Visitors != 5 || s.Unlocated != 2 || len(s.Places) != 2 {
-		t.Fatalf("day 400: %+v", s.Places)
+	if s := b.summary(400); s.Visitors != 6 {
+		t.Fatalf("day 400: %+v", s)
 	}
 	*now = now.AddDate(0, 0, 1)
 	decode(t, b.visit("214.0.1.3", "{}", nil), 200)
-	// The day-two visitor is now the first appearance inside the window.
-	if s := b.summary(400); s.Visitors != 3 || s.Unlocated != 3 || len(s.Places) != 0 {
-		t.Fatalf("day 401: %+v", s.Places)
+	// Only the three newer visits remain.
+	if s := b.summary(400); s.Visitors != 3 {
+		t.Fatalf("day 401: %+v", s)
 	}
 	if _, e := os.Stat(path); !os.IsNotExist(e) {
 		t.Fatal("expired location file remains")
@@ -299,13 +221,8 @@ func TestVisitLimitsAcknowledgeWithoutCounting(t *testing.T) {
 	if s := b.summary(7); s.Visitors != 2*maxNetworkVisits+1 {
 		t.Fatalf("network limit counted %d", s.Visitors)
 	}
-	// A refused device keeps its earlier day, so its next accepted visit still
-	// enters the window; it must not claim to have been counted today.
-	if got := decode(t, b.visit("192.0.2.7", "{}", nil), 200); got["day"] != nil || got["until"] == nil {
-		t.Fatalf("refused new device: %v", got)
-	}
-	if got := decode(t, b.visit("192.0.2.7", `{"last":"2026-10-20"}`, nil), 200); got["day"] != "2026-10-20" {
-		t.Fatalf("refused returning device: %v", got)
+	if got := decode(t, b.visit("192.0.2.7", "{}", nil), 200); len(got) != 1 || got["counted"] != false {
+		t.Fatalf("refused visit: %v", got)
 	}
 	var limiter visitLimiter
 	if e := readPrivate(filepath.Join(b.service.Directory, visitsDirectory), limiterFile, maxVisitFile, &limiter); e != nil {
@@ -393,7 +310,7 @@ func TestVisitRetentionAndCorruptStorage(t *testing.T) {
 	}
 	os.WriteFile(stranded, []byte("salt"), 0600)
 	*now = now.AddDate(0, 0, 1)
-	decode(t, b.visit("192.0.2.1", `{"last":"2001-01-01"}`, nil), 200)
+	decode(t, b.visit("192.0.2.1", `{}`, nil), 200)
 	if _, e := os.Stat(stranded); !os.IsNotExist(e) {
 		t.Fatal("stranded write survived a new day")
 	}
@@ -434,7 +351,7 @@ func TestVisitorSummaryRequiresOwner(t *testing.T) {
 	if s := b.summary(7); s.Since != nil || s.Visitors != 0 {
 		t.Fatalf("%+v", s)
 	}
-	if w := b.request("GET", "/api/visitors?days=7", nil); !strings.Contains(w.Body.String(), `"daily":[]`) || !strings.Contains(w.Body.String(), `"places":[]`) || !strings.Contains(w.Body.String(), `"since":null`) {
+	if w := b.request("GET", "/api/visitors?days=7", nil); !strings.Contains(w.Body.String(), `"daily":[]`) || strings.Contains(w.Body.String(), `"places"`) || !strings.Contains(w.Body.String(), `"since":null`) {
 		t.Fatal(w.Body.String())
 	}
 	if _, e := os.Stat(filepath.Join(b.service.Directory, visitsDirectory)); !os.IsNotExist(e) {

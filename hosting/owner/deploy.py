@@ -354,9 +354,10 @@ def verify_https(active=False):
 def verify_visits():
     """Exercise the anonymous boundary; this declared automation is never counted."""
     status, headers, body = request('/api/visit', 'POST', body='{}', origin=PUBLIC_ORIGIN, content_type='text/plain')
-    receipt = json.loads(body)
-    if status != 200 or set(receipt) != {'day', 'until'} or headers.get('access-control-allow-origin') != PUBLIC_ORIGIN or 'set-cookie' in headers or 'access-control-allow-credentials' in headers:
-        raise ValueError('Visitor counting contract failed')
+    if status != 200 or json.loads(body) != {'counted': False} or headers.get('access-control-allow-origin') != PUBLIC_ORIGIN or 'set-cookie' in headers or 'access-control-allow-credentials' in headers:
+        raise ValueError('Visit counting contract failed')
+    if request('/api/visit', 'POST', body='{"last":"2026-01-01"}', origin=PUBLIC_ORIGIN, content_type='text/plain')[0] != 400:
+        raise ValueError('Visit endpoint accepted a date')
     for parameters in ({'origin': 'https://' + DOMAIN, 'content_type': 'text/plain'}, {'origin': 'https://invalid.example', 'content_type': 'text/plain'}, {'origin': PUBLIC_ORIGIN}):
         status, headers, _ = request('/api/visit', 'POST', body='{}', **parameters)
         if status not in (400, 403) or 'access-control-allow-origin' in headers:
@@ -369,9 +370,6 @@ def verify_visits():
     for path in ('/api/visitors?days=30', '/visits/limiter.json', '/visits/listens.json', '/geo.mmdb'):
         if request(path)[0] not in (401, 403, 404):
             raise ValueError('Visitor totals were not private')
-    status, headers, body = request('/world.svg')
-    if status != 200 or 'image/svg+xml' not in headers.get('content-type', '') or not body.startswith(b'<svg'):
-        raise ValueError('Visitor map asset failed')
 
 
 def local_forbidden_roots():

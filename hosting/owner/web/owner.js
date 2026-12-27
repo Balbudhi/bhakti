@@ -34,49 +34,17 @@ export function catalogueMatrix(songs) {
   return { languages, subjects, counts };
 }
 
-// Equal Earth, with the constants and viewBox of web/world.svg (build_world.py).
-const EARTH = { scale: 184.73156767339816, top: 1.2882111962202532, a1: 1.340264, a2: -0.081106, a3: 0.000893, a4: 0.003796, m: Math.sqrt(3) / 2 };
-export function projectPlace(latitude, longitude) {
-  const { scale, top, a1, a2, a3, a4, m } = EARTH;
-  const theta = Math.asin(m * Math.sin(latitude * Math.PI / 180));
-  const square = theta * theta;
-  const sixth = square * square * square;
-  const x = longitude * Math.PI / 180 * Math.cos(theta) / (m * (a1 + 3 * a2 * square + sixth * (7 * a3 + 9 * a4 * square)));
-  return { x: 500 + x * scale, y: (top - theta * (a1 + a2 * square + sixth * (a3 + a4 * square))) * scale };
-}
 const isCount = value => Number.isSafeInteger(value) && value >= 0;
 const isDay = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && Number.isFinite(Date.parse(value));
 export function validVisitors(data) {
   return Boolean(data) && isDay(data.from) && isDay(data.to) && (data.since === null || isDay(data.since)) &&
-    [data.visitors, data.firstTime, data.unlocated].every(isCount) && Array.isArray(data.daily) && Array.isArray(data.places) &&
+    isCount(data.visitors) && Array.isArray(data.daily) &&
     (data.since === null) === !data.daily.length &&
     isCount(data.listens) && isCount(data.listensTotal) && data.listens <= data.listensTotal &&
     (data.listensSince === null ? data.listensTotal === 0 : isDay(data.listensSince) && data.listensTotal > 0) &&
-    data.daily.every(row => row && isDay(row.day) && isCount(row.visitors) && isCount(row.firstTime) && row.firstTime <= row.visitors &&
+    data.daily.every(row => row && isDay(row.day) && isCount(row.visitors) &&
       (row.listens === null || isCount(row.listens))) &&
-    data.places.every(row => row && [row.country, row.region, row.city].every(value => typeof value === 'string') && row.country &&
-      isCount(row.visitors) && Math.abs(row.lat) <= 90 && Math.abs(row.lon) <= 180) &&
-    data.places.reduce((sum, row) => sum + row.visitors, data.unlocated) === data.visitors;
-}
-function countryName(code) {
-  try { return new Intl.DisplayNames(undefined, { type: 'region' }).of(code) || code; } catch { return code; }
-}
-// Every visitor appears in exactly one row, so each list adds up to all visitors.
-// A city carries its region, or its country where the two share a name.
-export function visitorPlaces(data) {
-  const row = (label, count, region = '') => ({ label, count, region });
-  const countries = new Map();
-  for (const item of data.places) countries.set(item.country, (countries.get(item.country) || 0) + item.visitors);
-  const unknown = data.unlocated ? [row('Unknown place', data.unlocated)] : [];
-  const region = item => [item.region, countryName(item.country)].find(name => name && name !== item.city) || '';
-  return {
-    countries: [...[...countries].sort((a, b) => b[1] - a[1]).map(([code, count]) => row(countryName(code), count)), ...unknown],
-    cities: [...data.places.map(item => item.city ? row(item.city, item.visitors, region(item)) : row(placeName(item), item.visitors)), ...unknown],
-  };
-}
-function placeName(item) {
-  const country = countryName(item.country);
-  return item.city ? [item.city, item.region !== item.city && item.region, country].filter(Boolean).join(', ') : `${item.region || country}, city unknown`;
+    data.daily.reduce((sum, row) => sum + row.visitors, 0) === data.visitors;
 }
 function plural(count, noun) { return `${count.toLocaleString()} ${noun}${count === 1 ? '' : 's'}`; }
 function dayLabel(day) {
@@ -144,7 +112,6 @@ export async function mountOwner(env) {
   let catalogue = [], matrixModel = null, matrixButtons = [];
   let matrixSelection = null;
   const RANGES = [7, 30, 90, 400];
-  const LISTED_PLACES = 5;
   const ALL = Math.max(...RANGES);
   let visitorRange = ALL;
   let visitorData = null;
@@ -405,15 +372,10 @@ export async function mountOwner(env) {
   }
   function clearVisitors() {
     visitorData = null;
-    for (const id of ['daily-chart', 'visitor-points', 'country-list', 'city-list', 'daily-rows']) element(id).replaceChildren();
-    for (const id of ['figure-listens', 'note-listens', 'figure-visitors', 'note-visitors', 'daily-max', 'daily-from', 'daily-readout', 'map-readout']) element(id).textContent = '';
+    for (const id of ['daily-chart', 'daily-rows']) element(id).replaceChildren();
+    for (const id of ['figure-listens', 'note-listens', 'figure-visitors', 'note-visitors', 'daily-max', 'daily-from', 'daily-readout']) element(id).textContent = '';
     element('visitor-detail').hidden = true;
     element('visitor-detail').removeAttribute('aria-busy');
-  }
-  function svgElement(tag, attributes) {
-    const result = doc.createElementNS('http://www.w3.org/2000/svg', tag);
-    for (const [name, value] of Object.entries(attributes)) result.setAttribute(name, String(value));
-    return result;
   }
   // Pointing at or tapping a mark shows its value; leaving restores the summary.
   function describeMarks(container, readout, summary, marks) {
@@ -434,27 +396,27 @@ export async function mountOwner(env) {
   function renderChart() {
     const { daily: days, to, listensSince } = visitorData, songs = charted === 'listens';
     for (const name of ['listens', 'visitors']) element(`show-${name}`).setAttribute('aria-pressed', String(name === charted));
-    const say = (row, metric) => plural(row[metric], metric === 'listens' ? 'song' : 'visitor');
+    const say = (row, metric) => plural(row[metric], metric === 'listens' ? 'song' : 'visit');
     const chart = element('daily-chart');
     // A day before songs were counted has no value, which is not zero.
     const largest = Math.max(0, ...days.map(row => row[charted] ?? 0));
     const busiest = days.find(row => row[charted] === largest);
     const summary = songs && listensSince === to ? ''
       : largest ? `Busiest day: ${dayLabel(busiest.day)}, ${say(busiest, charted)}.`
-      : songs ? 'No songs counted in this period.' : 'No visitors in this period.';
+      : songs ? 'No songs counted in this period.' : 'No visits in this period.';
     const marks = days.map(row => {
       const node = doc.createElement('div');
       const bar = doc.createElement('span');
       // CSSOM assignment is permitted by the strict style policy.
       bar.style.height = `${largest ? (row[charted] ?? 0) / largest * 100 : 0}%`;
       node.append(bar);
-      const detail = !songs ? `${say(row, 'visitors')}, ${row.firstTime.toLocaleString()} new`
+      const detail = !songs ? say(row, 'visitors')
         : row.listens === null ? 'songs were not counted yet' : `${say(row, 'listens')}, ${say(row, 'visitors')}`;
       return { node, name: 'day', text: `${dayLabel(row.day)}: ${detail}.` };
     });
     chart.className = days.length > 100 ? 'daily-chart dense' : 'daily-chart';
     chart.replaceChildren(...marks.map(mark => mark.node));
-    chart.setAttribute('aria-label', `${songs ? 'Songs played' : 'Visitors'} each day. ${summary} Every day is listed under Daily numbers.`);
+    chart.setAttribute('aria-label', `${songs ? 'Songs played' : 'Visits'} each day. ${summary} Every day is listed under Daily numbers.`);
     element('daily-max').textContent = largest ? largest.toLocaleString() : '';
     element('daily-from').textContent = days.length > 1 ? dayLabel(days[0].day) : '';
     describeMarks(chart, 'daily-readout', summary, marks);
@@ -462,52 +424,11 @@ export async function mountOwner(env) {
   function renderDailyTable(days) {
     element('daily-rows').replaceChildren(...[...days].reverse().map(row => {
       const line = doc.createElement('tr');
-      for (const text of [dayLabel(row.day), row.listens === null ? '–' : row.listens.toLocaleString(), row.visitors.toLocaleString(), row.firstTime.toLocaleString()]) {
+      for (const text of [dayLabel(row.day), row.listens === null ? '–' : row.listens.toLocaleString(), row.visitors.toLocaleString()]) {
         const cell = doc.createElement('td'); cell.textContent = text; line.append(cell);
       }
       return line;
     }));
-  }
-  function renderMap(data) {
-    const located = data.places.filter(item => item.lat || item.lon).sort((a, b) => b.visitors - a.visitors);
-    const largest = Math.max(1, ...located.map(item => item.visitors));
-    const mapped = located.reduce((sum, item) => sum + item.visitors, 0);
-    const marks = located.map(item => {
-      const { x, y } = projectPlace(item.lat, item.lon);
-      // Area, not radius, is proportional to visitors.
-      const radius = Math.max(5, 30 * Math.sqrt(item.visitors / largest));
-      const at = { cx: x.toFixed(1), cy: y.toFixed(1) };
-      const node = svgElement('g', {});
-      const title = svgElement('title', {});
-      const text = `${placeName(item)}: ${plural(item.visitors, 'visitor')}`;
-      title.textContent = text;
-      node.append(title, svgElement('circle', { ...at, r: radius.toFixed(1), class: 'halo' }),
-        svgElement('circle', { ...at, r: 4.5, class: 'core' }), svgElement('circle', { ...at, r: Math.max(16, radius).toFixed(1), class: 'hit' }));
-      return { node, name: 'place', text: `${text}.` };
-    });
-    element('visitor-points').replaceChildren(...marks.map(mark => mark.node));
-    const missing = data.visitors - mapped;
-    describeMarks(element('visitor-points'), 'map-readout', missing ? `${plural(missing, 'visitor')} could not be placed on the map.` : '', marks);
-  }
-  function renderPlaceList(list, more, rows, noun) {
-    const button = element(more);
-    const draw = all => {
-      const target = doc.createElement('ul'); target.className = 'place-list';
-      target.append(...(all ? rows : rows.slice(0, LISTED_PLACES)).map(row => {
-        const item = doc.createElement('li');
-        const label = doc.createElement('span'); label.textContent = row.label;
-        if (row.region) {
-          const region = doc.createElement('span'); region.className = 'place-region'; region.textContent = row.region; label.append(region);
-        }
-        const count = doc.createElement('span'); count.textContent = row.count.toLocaleString();
-        item.append(label, count); return item;
-      }));
-      element(list).replaceChildren(target);
-      button.hidden = all || rows.length <= LISTED_PLACES;
-      button.textContent = `Show all ${rows.length} ${noun}`;
-    };
-    button.onclick = () => draw(true);
-    draw(false);
   }
   function renderVisitors(data) {
     if (data.since === null) {
@@ -519,7 +440,6 @@ export async function mountOwner(env) {
     }
     visitorData = data;
     const today = data.daily[data.daily.length - 1];
-    const places = visitorPlaces(data);
     // Visitor days expire; the all-time song number does not.
     const all = visitorRange === ALL;
     const listens = all ? data.listensTotal : data.listens;
@@ -528,12 +448,9 @@ export async function mountOwner(env) {
       : all || data.listensSince >= data.from ? `Counted since ${dayLabel(data.listensSince)}`
       : `${today.listens.toLocaleString()} today`;
     element('figure-visitors').textContent = data.visitors.toLocaleString();
-    element('note-visitors').textContent = `${today.visitors.toLocaleString()} today, ${data.firstTime.toLocaleString()} new`;
+    element('note-visitors').textContent = `${today.visitors.toLocaleString()} today`;
     renderChart();
     renderDailyTable(data.daily);
-    renderMap(data);
-    renderPlaceList('country-list', 'more-countries', places.countries, 'countries');
-    renderPlaceList('city-list', 'more-cities', places.cities, 'cities');
     element('visitors-status').textContent = '';
     element('visitor-detail').hidden = false;
   }

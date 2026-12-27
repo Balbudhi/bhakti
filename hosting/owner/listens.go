@@ -97,7 +97,8 @@ func recordListen(directory string, now time.Time, address netip.Addr) (bool, er
 	return true, writePrivate(dir, listensFile, history, nil)
 }
 
-func (s *Service) listen(w http.ResponseWriter, r *http.Request) error {
+// Both counters accept only an empty object and return no client state.
+func (s *Service) count(w http.ResponseWriter, r *http.Request, record func(string, time.Time, netip.Addr) (bool, error)) error {
 	if r.Method != "POST" {
 		return errInvalid
 	}
@@ -110,7 +111,7 @@ func (s *Service) listen(w http.ResponseWriter, r *http.Request) error {
 		if e != nil {
 			return e
 		}
-		if counted, e = recordListen(s.Directory, s.now(), address); e != nil {
+		if counted, e = record(s.Directory, s.now(), address); e != nil {
 			return e
 		}
 	}

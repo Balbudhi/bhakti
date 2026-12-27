@@ -52,31 +52,22 @@
         <div id="visitor-detail" hidden>
           <div class="figures" role="group" aria-label="Shown in the chart">
             <button id="show-listens" type="button" aria-pressed="true"><span class="figure-name">Songs played</span><span id="figure-listens" class="figure"></span><span id="note-listens" class="figure-note"></span></button>
-            <button id="show-visitors" type="button" aria-pressed="false"><span class="figure-name">Visitors</span><span id="figure-visitors" class="figure"></span><span id="note-visitors" class="figure-note"></span></button>
+            <button id="show-visitors" type="button" aria-pressed="false"><span class="figure-name">Visits</span><span id="figure-visitors" class="figure"></span><span id="note-visitors" class="figure-note"></span></button>
           </div>
           <p id="daily-max" class="axis" aria-hidden="true"></p>
           <div id="daily-chart" class="daily-chart" role="img"></div>
           <div class="daily-dates axis" aria-hidden="true"><span id="daily-from"></span><span>Today</span></div>
           <p id="daily-readout" class="hint readout"></p>
-          <div class="visitor-map">
-            <img src="/world.svg" alt="" width="920" height="429">
-            <svg id="visitor-points" viewBox="40 0 920 429" role="img" aria-label="World map of visitors; the same numbers are listed below"></svg>
-          </div>
-          <p id="map-readout" class="hint readout"></p>
-          <div class="places">
-            <section aria-labelledby="country-heading"><h3 id="country-heading">Countries</h3><div id="country-list"></div><button id="more-countries" type="button" class="text-action" hidden></button></section>
-            <section aria-labelledby="city-heading"><h3 id="city-heading">Cities</h3><div id="city-list"></div><button id="more-cities" type="button" class="text-action" hidden></button></section>
-          </div>
           <details>
             <summary>Daily numbers</summary>
             <table class="daily-table">
-              <thead><tr><th scope="col">Day</th><th scope="col">Songs</th><th scope="col">Visitors</th><th scope="col">New</th></tr></thead>
+              <thead><tr><th scope="col">Day</th><th scope="col">Songs</th><th scope="col">Visits</th></tr></thead>
               <tbody id="daily-rows"></tbody>
             </table>
           </details>
           <details>
             <summary>How this is counted</summary>
-            <p class="hint">A song counts after 30 seconds of listening, or half of a shorter song, every time anyone plays it. A device counts as one visitor a day and once in the total. Clearing the browser makes it look new. Days follow New York time. Places are estimates and can be off by a city or more. Nothing recorded identifies a listener or says which song was played. <a href="https://db-ip.com" rel="noreferrer">IP Geolocation by DB-IP</a>.</p>
+            <p class="hint">A song counts after 30 seconds of listening, or half of a shorter song, every time anyone plays it. Each page load counts once when visible. Reloading adds a visit. Earlier totals counted a browser once per day. Visits cover up to 400 days. Days follow New York time. The counts contain no listener IDs, locations or song titles.</p>
           </details>
         </div>
       </section>

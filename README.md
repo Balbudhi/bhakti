@@ -86,15 +86,15 @@ changes to saved data or publication.
 
 ## Privacy
 
-The public site estimates daily visitors and counts plays. A browser stores
-the last counted day and the next time it may try again. It sends the previous
-day when available. A play sends an empty record after 30 seconds or half a
-shorter song. Neither counter uses a tracking cookie or persistent visitor ID.
-The client skips both when Global Privacy Control or Do Not Track is enabled.
+The site counts visits and plays. A visible page load counts once. Reloading
+counts again. Each counter sends an empty JSON object without credentials
+or a referrer. Neither saves anything in the browser. The updated site
+removes the old visit date. Global Privacy Control or Do Not Track disables
+both counters. Playlists and player settings are separate.
 
 The service uses the network address for daily rate limiting. New visits
-record no location. Visit totals, return intervals and earlier approximate
-place counts expire after 400 days. Daily play totals are kept indefinitely.
+record no location. Daily visits and older aggregate estimates
+expire after 400 days. Daily play totals are kept indefinitely.
 Hosting access logs and GitHub media requests are separate. A shared playlist
 URL can reveal the selection and order of songs. See the
 [counter and retention details](docs/OWNER_INTAKE.md#visitor-counts).
