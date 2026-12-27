@@ -365,7 +365,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "chaupai-19": "The ring is Rāma’s token for Sītā. When Hanumān reaches Laṅkā he can show it to her as proof that he comes from Rāma."
+    "chaupai-19": "In the Rāmcaritmānas, Sītā recognises the ring engraved with Rāma’s name. Hanumān tells her that Rāma gave it to him as a token for her."
   }
 };
 

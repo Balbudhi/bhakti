@@ -37,8 +37,8 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "ensemble": "Sounds of Isha",
   "imageNotes": {
-    "garden": "The vessel is the human body. Each new thing the singer finds inside it, from a garden to seven oceans, makes the contrast between the small vessel and its contents more startling.",
-    "sound": "Ordinary sound needs something to strike, pluck or blow. The “unstruck” sound is heard inwardly in meditation, with no instrument playing."
+    "garden": "The vessel is the human body. Within it are the gardens and their Maker, the jewels and the one who knows their worth, and finally the guru himself.",
+    "sound": "A commentary on Kabīr’s Bījak also reads anhad as “boundless.” Here the unstruck music sounds within the body, where a fountain springs up."
   }
 };
 

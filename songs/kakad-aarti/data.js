@@ -170,10 +170,10 @@ window.SONG_META = {
     311
   ],
   "imageNotes": {
-    "line-094": "In poetry the cātaka waits for rain to fall straight into its beak. Mādhava gives his own longing that shape. Only a gift from Bābā can quench it.",
-    "line-119": "The Candrabhāgā flows past Viṭṭhala’s temple at Paṇḍharpur. Puṇḍalīka is the devotee for whom he waited there. In the singer’s Śirḍī, devotion becomes the river and love takes Puṇḍalīka’s place.",
-    "line-175": "The singer has just called Bābā the son of Atri and Anasūyā, Dattātreya. His bath, meal and rest span distant shrines in a single day. Each place can know his presence.",
-    "line-201": "Neem leaves are famously bitter. The hymn imagines that Sāī’s presence beneath the tree made its bitter sap taste like nectar. The change measures the sweetness of his company."
+    "line-094": "In devotional poetry the cātaka thirsts for rain even when surrounded by water. Mādhava, the poet of the original prayer, asks Bābā to give him the joy he longs for as a drink.",
+    "line-119": "At Paṇḍharpur the pilgrim finds the river Candrabhāgā and the shrine of Viṭṭhala, who waited for Puṇḍalīka. Here Śirḍī is Paṇḍharpur, pure devotion is the river, and love is Puṇḍalīka, wide awake.",
+    "line-175": "The singer addresses Bābā as Dattātreya, son of Atri and Anasūyā, who is everywhere. Every day he bathes and prays at Kāśī, seeks alms at Kolhāpura, drinks from the Tuṅgā and sleeps at Māhura.",
+    "line-201": "With Sāī at its roots the bitter neem surpasses even the tree that grants wishes. The next verse says that Sāī gives those who worship there both worldly joys and liberation."
   }
 };
 

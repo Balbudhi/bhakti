@@ -45,7 +45,7 @@ window.SONG_META = {
   ],
   "singerGroup": true,
   "imageNotes": {
-    "ida-pingala-tvam-sushumna-ca-nadi": "In the yogic picture of the body, Iḍā and Piṅgalā run to either side of a central channel, Suṣumnā. The prayer finds the Goddess in all three paths of the vital breath."
+    "ida-pingala-tvam-sushumna-ca-nadi": "In Haṭha yoga, Iḍā is the channel of the breath on the left, Piṅgalā on the right, and Suṣumnā lies between them. The hymn addresses Durgā as all three."
   }
 };
 

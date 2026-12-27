@@ -42,12 +42,12 @@ window.SONG_META = {
   ],
   "musicDirector": "Sadhu Tiwari",
   "imageNotes": {
-    "l01": "The swan is the soul, moving with the breath. The cord suggests how closely a life hangs on that movement. Later the singer calls breath both the lock and the key.",
-    "l03": "The riddle asks how to kindle a fire without striking a spark. The next verse calls it waking the yoga. Its fire burns within the practitioner.",
-    "l07": "The well lies within the body. The woman whom the yogi seeks in its depths reappears as a sleeping serpent. When she wakes, the well yields the nectar of immortality.",
-    "l10": "The song gives the answer to its own riddle a few verses later. Breath fastens the door of this inner chamber, and breath can open it.",
-    "l13": "In Nāth yoga the coiled serpent, Kuṇḍalinī, pictures a power asleep in the body. Her awakening explains why the yogi can find the nectar without going anywhere.",
-    "l22": "A lion rides the very animal it would hunt. By the end it is the lion that flees. Gorakh turns the familiar order upside down to show the force of the Nāth’s sound."
+    "l01": "Haṃsa means “swan” and is also a mantra. The Gorakṣaśataka says that the soul repeats it with every breath, ha going out and sa coming in.",
+    "l03": "Gorakh speaks elsewhere of burning without fire and of water catching fire. In Haṭha yoga the breath can fan a flame within the body.",
+    "l07": "In another Gorakh verse, those with a guru drink nectar from an upside-down well in the sky. Here the Ḍom woman steps forward at the well, and the song returns to the nectar when the serpent wakes.",
+    "l10": "Later the singer names the breath as both the lock and the key. The one who wakes can open the door.",
+    "l13": "In the Gorakṣaśataka, Kuṇḍalinī is a power that sleeps coiled like a snake. When she wakes, the yogi can open the gate of liberation as with a key.",
+    "l22": "In another of Gorakh’s songs cows chase away tigers and deer kill cheetahs. Here the lion roars from atop a hare, then flees when the Nāth’s sound rings out."
   }
 };
 

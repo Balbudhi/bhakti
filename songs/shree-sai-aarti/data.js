@@ -66,7 +66,7 @@ window.SONG_META = {
   ],
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "line-verse-7a": "In poetry the cātaka waits for rain to fall straight into its beak. Mādhava gives his own longing that shape. Only a gift from Bābā can quench it."
+    "line-verse-7a": "In devotional poetry the cātaka thirsts for rain even when surrounded by water. Mādhava, the poet of the original prayer, asks Bābā to give him the joy he longs for as a drink."
   }
 };
 

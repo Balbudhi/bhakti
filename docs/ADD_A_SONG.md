@@ -429,19 +429,31 @@ using ordinary credit or work notes, without a Sāī badge.
 
 ### When an image needs a question mark
 
-Read the whole stanza, including its answer or returning refrain. After
-checking the word meanings, ask what a reader would still need to understand
-the image. A ritual gesture, an unspoken episode or an inversion in a yogic
-riddle may supply the missing connection. Give it in one or two short sentences
-at the first line where it helps. For example, the five flames of an āratī
-become the five breaths of the worshipper. The reader needs to see how the
-gesture offers a whole life.
+Read the whole sung stanza, including its answer or returning refrain.
+Keep the literal image in the English and explain a name in its word popup.
+Use a question mark only when the reader still needs a link to a ritual,
+a story or another teaching to understand the image. Give that link in
+one or two short sentences at the first line where it helps.
 
-Keep the literal image in the English. Explain a name in its word popup.
-Leave ordinary metaphors and images the stanza already explains alone.
-Check the interpretation against the words and tradition, and keep evidence
-in the editorial record. Identify a story as a story. Leave an open riddle
-open rather than assigning every object a hidden meaning.
+Ground each claim in the words of the performance or in the tradition
+that explains them. Consult the closest original in the local library and read its
+context and relevant commentary. Check the edition against the version
+actually sung, especially in an adaptation or a medley. For a newer song,
+the singer’s own explanation can settle the image. For a story, identify
+it as a story. Name a parallel verse as a parallel. If the tradition
+offers several readings, give only what the passage supports or say
+whose reading it is. Leave an open riddle open.
+
+For example, one āratī calls understanding the flame and offers the five
+breaths of life. Another explicitly makes the breaths the light. Neither
+line by itself tells us how many wicks the worshipper holds.
+
+Keep a private record for each line with the witness and location, the
+decisive words, their literal sense, and any relevant difference between
+versions. The same evidence can support several performances after
+checking each one. Omit an unsupported explanation, even if it sounds
+plausible. Leave ordinary metaphors and images the stanza fully explains
+alone. Keep research details and citations off the reader.
 
 Use `image:` under the line in song.txt. On a published reader, use
 `SONG_META.imageNotes` keyed by line reference. Keep the text plain, within

@@ -51,8 +51,8 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "sourceNote": "Gurū Granth Sāhib · Aṅg 13 and 663 · Rāga Dhanāsarī.",
   "imageNotes": {
-    "gagan-mai-thaal": "In āratī a worshipper circles a tray of lights before the Lord. Here the tray stretches across the sky. Even the breeze and the forests take part in the offering.",
-    "kirpa-jal-dehi": "The rainbird of poetry waits with its beak open for a drop from the sky. Nānak imagines himself waiting just as intently for grace."
+    "gagan-mai-thaal": "In Gurū Nānak’s āratī the sky holds the lamps, the wind waves the whisk and all the plants offer flowers. Later he says that whatever pleases the Lord is āratī.",
+    "kirpa-jal-dehi": "Nānak calls himself the thirsty rainbird. He asks for the water of grace so that he may dwell in the Lord’s Name."
   }
 };
 

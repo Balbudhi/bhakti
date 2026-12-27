@@ -33,7 +33,7 @@ window.SONG_META = {
     }
   ],
   "imageNotes": {
-    "l059": "The hut is the body. Its nine openings are the eyes, ears, nostrils, mouth and two lower outlets. The image makes a frail dwelling of the body we call our own."
+    "l059": "The hut is the body, with skin for its covering and nine openings for doors. The rope that binds the speaker is made of both virtue and sin."
   }
 };
 

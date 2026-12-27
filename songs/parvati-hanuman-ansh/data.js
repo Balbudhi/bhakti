@@ -44,7 +44,7 @@ window.SONG_META = {
   "musicDirector": "Sadhu Tiwari",
   "imageNotes": {
     "l06": "Pārvatī is doing penance to win Śiva as her husband. The sages test her resolve by describing the marks of a great ascetic as faults in a prospective groom.",
-    "l23": "When Kāma, the god of desire, disturbed Śiva’s meditation, Śiva burned him with his third eye. The sages tease Pārvatī about marrying the very man who destroyed desire."
+    "l23": "When Kāma disturbed Śiva’s meditation, Śiva burnt him to ashes with his third eye. In the Rāmcaritmānas, Śiva tells Kāma’s wife Rati that her husband will pervade everyone without a body."
   }
 };
 

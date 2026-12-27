@@ -99,10 +99,10 @@ window.SONG_META = {
     }
   ],
   "imageNotes": {
-    "line-002": "Earth, water, fire, air and space make up the world. Together they become one lamp, so the worshipper can offer the whole creation in a single gesture.",
-    "line-004": "A vessel can hold only so much. Each living body is such a vessel, yet even all of them together cannot contain the presence that fills them.",
-    "line-031": "In a story told of Tukārām, the pages of his songs were thrown into the Indrāyaṇī River and returned unharmed. The hymn pairs those pages with the stones that floated when Rāma’s bridge was built.",
-    "line-044": "The five flames of the ritual lamp become the five vital breaths that sustain the body. The worshipper offers the very life with which the prayer is sung."
+    "line-002": "Earth, water, fire, air and space are the five elements that make up the body and the world. Together they form a single lamp for Sāī.",
+    "line-004": "The hymn asks how the One without qualities took form. Every living being is a vessel that Mother Sāī fills, yet she still overflows.",
+    "line-031": "In a story about Tukārām, the notebooks of his songs were cast into the Indrāyaṇī and floated back unharmed. The singer recalls how Rāma made even the stones of his bridge float.",
+    "line-044": "The worshipper offers the five breaths of life as light for Bābā. In the next line the devotees’ love becomes the perfume offered to him."
   }
 };
 

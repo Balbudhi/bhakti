@@ -54,7 +54,7 @@ window.SONG_META = {
   ],
   "musicDirector": "Shreyas Dharmadhikari",
   "imageNotes": {
-    "l20": "Hanumān leapt across the sea to Laṅkā in search of Sītā. The next crossing belongs to the devotee. Hanumān now carries others through their troubles."
+    "l20": "Hanumān crossed the sea to find Sītā in Laṅkā. Now the singer praises him for carrying across all who remember Hanumān’s name."
   }
 };
 

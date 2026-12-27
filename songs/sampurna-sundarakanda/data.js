@@ -116,7 +116,7 @@ window.SONG_META = {
     }
   ],
   "imageNotes": {
-    "line-072": "A hoofprint holds barely a step’s worth of water. With Rāma’s favour, even the ocean Hanumān has to cross can shrink to that scale."
+    "line-072": "Hanumān has already crossed the sea and stands at the gate of Laṅkā. For one on whom Rāma looks with favour, an ocean is as easy to cross as the water in a cow’s hoofprint."
   }
 };
 

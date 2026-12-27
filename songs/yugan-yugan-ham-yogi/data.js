@@ -35,7 +35,7 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "ensemble": "Sounds of Isha",
   "imageNotes": {
-    "sound": "Ordinary sound needs something to strike, pluck or blow. The “unstruck” sound is heard inwardly in meditation, with no instrument playing."
+    "sound": "The yogī calls himself a bhogī, one who delights in the unstruck sound. Later he says he has no desire, yet plays freely of his own will."
   }
 };
 

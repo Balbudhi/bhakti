@@ -37,7 +37,7 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "ensemble": "Sounds of Isha",
   "imageNotes": {
-    "v1": "A bride leaves her parents’ house to join her husband. The speaker borrows her voice to ask how to reach a Beloved whose city lies beyond the sun and moon."
+    "v1": "A married woman calls her parents’ home her naihar. In a bride’s voice the singer asks who can carry a message to her Beloved in a city where no one comes or goes."
   }
 };
 

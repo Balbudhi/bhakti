@@ -38,7 +38,7 @@ window.SONG_META = {
   ],
   "musicDirector": "Sadhu Tiwari",
   "imageNotes": {
-    "l06": "Tripurāri is Śiva. The singer asks whom even Śiva worships, then answers by naming three foes that Rāma defeated."
+    "l06": "Tripurāri, foe of the three cities, is Śiva. The singer bids us worship the one Śiva worships, then names Rāma as the foe of Khara, Dūṣaṇa and Rāvaṇa."
   }
 };
 

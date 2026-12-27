@@ -113,9 +113,9 @@ window.SONG_META = {
     96
   ],
   "imageNotes": {
-    "line-55-kama-krodha-mada": "Cotton is combed into fibres and twisted into a wick. Here anger and desire supply the fibres. As the lamp burns, it consumes the very faults that fed it.",
-    "line-71-pancha-prana-jiva": "The five vital breaths take the place of the five flames of a lamp. The singer offers a whole living self in the gesture of waving the light.",
-    "line-83-uthkar-bhor-me": "In the story of Paṇḍharpur, Viṭṭhala waits on a brick while Puṇḍalīka tends his parents. The singer puts Bābā on that brick, then calls him Rukmiṇī’s husband and Keśava."
+    "line-55-kama-krodha-mada": "Desire, anger, pride and envy make up the wick, renunciation supplies the ghee and devotion lights it. The Guru burns away those very faults to dispel the darkness of duality.",
+    "line-71-pancha-prana-jiva": "Understanding is the flame born of devotion. In waving the five vital breaths before the Lord, the worshipper offers up life itself.",
+    "line-83-uthkar-bhor-me": "In a Paṇḍharpur story, Viṭṭhala waits on a brick while Puṇḍalīka tends his parents. Here Bābā stands on that brick, and the singer calls him Rukmiṇī’s husband."
   }
 };
 

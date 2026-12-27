@@ -39,7 +39,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "v6-c": "In the story of the churning of the ocean, Mount Mandara serves as the churning rod that brings up nectar. The prayer asks Viṣṇu to play that part in the troubled sea of a human life."
+    "v6-c": "The gods and asuras used Mount Mandara as a churning rod to obtain the nectar of immortality. Here the singer calls Viṣṇu the Mandara that churns the ocean of becoming and asks him to take away his greatest fear."
   }
 };
 

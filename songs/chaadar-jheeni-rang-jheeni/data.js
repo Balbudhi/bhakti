@@ -72,8 +72,8 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "wheel": "The cloth is the body. Earth, water, fire, air and space supply its substance. The three qualities of nature give each life its particular weave.",
-    "washer": "The washerman dips the cloth in a pool of sacred sound. Listening to the Word cleanses the person who wears this cloth of a body."
+    "wheel": "The cloth is the human body, woven from earth, water, fire, air and space. The weaver takes nine or ten months to finish it.",
+    "washer": "A washerman beats wet cloth against a stone to clean it. Here the Word is the pool, and awareness is the stone on which he beats the cloth."
   }
 };
 

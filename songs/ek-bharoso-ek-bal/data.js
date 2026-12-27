@@ -40,7 +40,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "musk": "The deer searches the forest for a fragrance that comes from its own body. The singer asks whether we too are searching far away for what is already within."
+    "musk": "The deer searches the forest for the scent it carries in its own body. In the same way, we fail to recognise Rāma in our own hearts."
   }
 };
 

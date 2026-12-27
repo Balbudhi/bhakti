@@ -39,7 +39,7 @@ window.SONG_META = {
   ],
   "musicDirector": "Dhirendra Mulkalwar",
   "imageNotes": {
-    "l02": "In the story of the bridge to Laṅkā, even heavy stones float by Rāma’s grace. If his name can bear stones across the sea, the singer asks, how much more easily can it carry a person?"
+    "l02": "The line recalls the bridge to Laṅkā, where even stones floated by Rāma’s power. The same verb means both to float across the water and to be saved."
   }
 };
 

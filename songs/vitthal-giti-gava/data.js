@@ -48,7 +48,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "g002": "In the story of Paṇḍharpur, Puṇḍalīka was caring for his parents when the Lord came. He offered a brick for the Lord to stand on while he waited. Viṭṭhala is still worshipped in that waiting pose."
+    "g002": "In a story from Paṇḍharpur, Puṇḍalīka was tending his parents when the Lord arrived. He set down a brick and asked him to wait, and Viṭṭhala stood on it."
   }
 };
 

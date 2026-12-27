@@ -44,10 +44,10 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "fort": "Who could live in a city built in emptiness? The next riddle gives a clue. The body is the sleeping city, yet Brahman is awake within it.",
-    "gates": "The city is the body. Two eyes, two ears, two nostrils, the mouth and the two lower openings make nine gates. Yogic poetry speaks of a tenth at the crown of the head.",
-    "pestle": "A mortar holds what the pestle grinds. Here the body holds steady while the mind works on knowledge until it becomes something one can drink.",
-    "born": "The song has just insisted that the man is unmarried. A son born before the wedding is another of Gorakh’s riddles, a birth outside the usual order of family life."
+    "fort": "In another song Gorakh calls the body a city and awareness its watchman. Here the body sleeps while Brahman stays awake.",
+    "gates": "The body’s nine visible gates are the eyes, ears, nostrils, mouth and two lower openings. In another song Gorakh says the tenth gate cannot be seen.",
+    "pestle": "A mortar and pestle serve to grind the ingredients of a drink. With the body and mind as his tools, the yogi grinds knowledge and gives it to the “five and twenty-five” within.",
+    "born": "The song leaves the son unnamed, then mentions Machindar. In other songs Gorakh calls himself the son of his guru Machindar."
   }
 };
 

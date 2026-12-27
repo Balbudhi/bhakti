@@ -41,7 +41,7 @@ window.SONG_META = {
   ],
   "musicDirector": "Suneel Lodhi",
   "imageNotes": {
-    "l14": "The song gives Rāma and Hanumān different parts in the same rescue. Rāma brings the traveller safely across, and Hanumān is the one at the oar."
+    "l14": "The boat is Rāma’s name, its oar is devotion and its chain is knowledge. Sītā sits in the boat, Rāma brings it across and Hanumān steers."
   }
 };
 

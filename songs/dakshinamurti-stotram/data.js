@@ -35,7 +35,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "v6-a": "An eclipse hides the sun or moon from view while it remains in the sky. The verse uses that distinction to ask what remains of us in deep sleep."
+    "v6-a": "The sun or moon still exists when Rāhu eclipses it. So too the Self remains in deep sleep, and on waking one recognises, “I who slept am now awake.”"
   }
 };
 

@@ -41,7 +41,7 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "ensemble": "Sounds of Isha",
   "imageNotes": {
-    "bathe": "A pilgrim travels to bathe where the sacred rivers meet. Gorakh brings both rivers and their meeting place inside the body. The seeker can make the pilgrimage within."
+    "bathe": "In another verse Gorakh asks why anyone wanders when all sixty-eight places of pilgrimage are within the body. Here even the Gaṅgā and Yamunā flow within."
   }
 };
 
