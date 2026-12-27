@@ -37,6 +37,9 @@ python3 scripts/test_lexicon.py
 python3 scripts/lexicon.py check
 python3 scripts/test_song_ui_contract.py
 python3 scripts/test_automatic_semantic_repair.py
+python3 -m unittest discover -s scripts -p test_acquisition_first.py
+python3 -m unittest discover -s scripts -p test_source_discovery_callers.py
+python3 -m unittest discover -s scripts -p test_automatic_semantic_lexical.py
 python3 scripts/audit_bhakti_contract.py
 python3 scripts/search_song_subjects.py --check
 node scripts/test_player_progress.js

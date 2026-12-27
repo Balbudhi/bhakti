@@ -10,7 +10,7 @@ from song import AUDIO, ROOT
 
 PRIVATE = {".transcription", ".ssh", ".aws", ".env", "id_rsa", "id_ed25519", "credentials.json"}
 SENSITIVE = re.compile(
-    rb"(?<![a-zA-Z0-9.-])/(?:Users|home)/[\w.-]+/|/private/tmp/|[A-Za-z]:\\Users\\"
+    rb"/(?<![a-zA-Z0-9.-]/)(?:Users|home)/[\w.-]+/|/private/(?:tmp|var/folders)/|[A-Za-z]:\\Users\\"
     rb"|-----BEGIN (?:[A-Z]+ )*PRIVATE KEY-----"
     rb"|sk-or-v1-[a-fA-F0-9]{48,}|(?:gh[pousr]_|github_pat_)[A-Za-z0-9_]{32,}"
     rb"|[?&](?:X-Amz-Signature|X-Goog-Signature)=[a-fA-F0-9]{32,}"
