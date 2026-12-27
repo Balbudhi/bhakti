@@ -12,12 +12,14 @@ const index = await Deno.readTextFile(new URL("index.html", root));
 const prefix = `bhakti-cache-test-${crypto.randomUUID()}-`;
 const cacheNames = new Set();
 const overrides = new Map();
+const statuses = new Map();
 const network = [];
 let offline = false;
 let refuseWrites = false;
 let refuseReads = false;
 const server = Deno.serve({ hostname: "127.0.0.1", port: 0, onListen() {} }, async request => {
   const path = new URL(request.url).pathname;
+  if (statuses.has(path)) return new Response("Unavailable", { status: statuses.get(path) });
   if (overrides.has(path)) return new Response(overrides.get(path));
   try { return new Response(await Deno.readFile(new URL(path === "/" ? "index.html" : path.slice(1), root))); }
   catch { return new Response("Missing", { status: 404 }); }
@@ -29,6 +31,7 @@ const cacheStorage = {
     cacheNames.add(name);
     const cache = await caches.open(prefix + name);
     return {
+      delete: request => cache.delete(absolute(request)),
       put: (request, response) => refuseWrites ? Promise.reject(new DOMException("Storage full", "QuotaExceededError")) : cache.put(absolute(request), response),
       match: (request, options) => refuseReads ? Promise.reject(new Error("Cache unavailable")) : cache.match(absolute(request), options),
     };
@@ -117,6 +120,30 @@ try {
   const falseRevision = '/assets/app.js?v=' + '0'.repeat(64);
   await assert.rejects(first.request(falseRevision), /revision changed/);
   offline = true; await assert.rejects(first.request(falseRevision), /Offline/); offline = false;
+
+  // A queue selects a position, never a different HTML document. Recover
+  // during outages, but do not turn a real withdrawal into cached success.
+  const reader = song.slice(0, -"data.js".length);
+  const html = await Deno.readTextFile(new URL(reader.slice(1) + "index.html", root));
+  overrides.set(reader, html);
+  const navigate = suffix => first.request(reader + suffix, { navigation: true });
+  assert.equal(await (await navigate("?queue=one")).text(), html);
+  offline = true;
+  assert.equal(await (await navigate("?queue=two")).text(), html, "shared URLs reuse the same reader offline");
+  offline = false;
+  statuses.set(reader, 503);
+  assert.equal(await (await navigate("")).text(), html);
+  for (const status of [404, 410]) {
+    statuses.delete(reader);
+    assert.equal(await (await navigate("?queue=one")).text(), html);
+    statuses.set(reader, status);
+    assert.equal((await navigate("?queue=one")).status, status, "an old worker must honor withdrawal");
+    offline = true;
+    assert.equal(await (await navigate("?queue=one")).text(), index, "withdrawn HTML was evicted");
+    offline = false;
+  }
+  statuses.delete(reader);
+  overrides.delete(reader);
 
   // A newer HTML document may arrive before its worker. Return it online, keep
   // the coherent previous offline document, and preserve the listener's assets.

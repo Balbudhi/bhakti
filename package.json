@@ -3,6 +3,6 @@
   "private": true,
   "description": "DOM regression tests for the static Bhakti app; no runtime dependencies",
   "devDependencies": {
-    "jsdom": "26.1.0"
+    "jsdom": "31.3.0"
   }
 }

@@ -171,7 +171,7 @@
     return baseline;
   };
   const pathSlug = () => {
-    const match = location.pathname.match(/^\/songs\/([^/]+)\/?$/);
+    const match = location.pathname.match(/^\/songs\/([^/]+)(?:\/(?:index\.html)?)?$/);
     return match ? decodeURIComponent(match[1]) : "";
   };
   const songPath = slug => `/songs/${encodeURIComponent(slug)}/`;
@@ -224,7 +224,7 @@
   }
   const contentScrollY = () => contentScroller ? contentScroller.scrollTop : window.scrollY;
   const scrollContentTo = top => (contentScroller || window).scrollTo({ top, behavior: "auto" });
-  let visibleSongSlug = view === "song" ? pathSlug() : "";
+  let visibleSongSlug = "";
   let readerScrollY = view === "song" ? contentScrollY() : 0;
   let queueState = null;
   let currentSong = null;
@@ -261,9 +261,10 @@
     try { navigator.vibrate(duration); } catch (_) {}
   };
 
-  const initialData = window.BHAKTI_READER?.snapshotGlobals?.();
   const initialPageSlug = pathSlug();
-  if (initialData?.meta?.title && initialPageSlug && bySlug.has(initialPageSlug)) {
+  const initialData = window.BHAKTI_READER.snapshotGlobals(initialPageSlug);
+  if (initialData && initialPageSlug && bySlug.has(initialPageSlug)) {
+    visibleSongSlug = initialPageSlug;
     initialData.meta = {...initialData.meta, slug: initialPageSlug};
     songDataCache.set(initialPageSlug, initialData);
   }
@@ -451,7 +452,7 @@
     const changed = force || audio.dataset.songSlug !== item.slug;
     if (changed) {
       if (visibleSongSlug && visibleSongSlug !== item.slug) window.BHAKTI_READER.setVisible(false);
-      playback.reset();
+      playback.reset({ replacing: true });
       audio.replaceChildren(...resolvedSources(item).map(source => {
         const element = document.createElement("source");
         element.src = source.src;
@@ -469,7 +470,7 @@
     document.body.classList.add("session-player-visible");
     requestAnimationFrame(setPlayerHeight);
     systemMedia?.refresh();
-    if (autoplay) playback.play();
+    if (autoplay) playback.play(null, { handoff: true });
   };
 
   const hidePlayer = () => {
@@ -478,7 +479,7 @@
     setPlayerHeight();
   };
 
-  const snapshotCurrentGlobals = () => window.BHAKTI_READER.snapshotGlobals();
+  const snapshotCurrentGlobals = slug => window.BHAKTI_READER.snapshotGlobals(slug);
   const cacheSongData = (slug, data) => {
     songDataCache.delete(slug);
     songDataCache.set(slug, data);
@@ -505,7 +506,7 @@
       script.async = true;
       script.addEventListener("load", () => {
         try {
-          const data = snapshotCurrentGlobals();
+          const data = snapshotCurrentGlobals(slug);
           if (!data?.meta?.title) throw new Error(`song data metadata missing for ${slug}`);
           data.meta = {...data.meta, slug};
           cacheSongData(slug, data);
@@ -520,6 +521,9 @@
         script.remove();
         reject(new Error(`could not load song data for ${slug}`));
       }, { once: true });
+      // Loads run serially. The mounted reader owns its own snapshot, and a
+      // partial script must not inherit any fields from the previous song.
+      window.SONG_META = window.SONG_LINES = window.SONG_SEQUENCE = window.SONG_TIMINGS = null;
       document.head.append(script);
     });
     const result = dataLoadChain.then(load).finally(() => pendingSongData.delete(slug));
@@ -1468,6 +1472,9 @@
   });
   window.addEventListener("resize", setPlayerHeight, { passive: true });
 
+  if (view === "song" && !initialData) {
+    showStatus("Lyrics could not load completely.", { label: "Reload song", href: location.href });
+  }
   initializeState();
   window.BHAKTI_READER.setVisible(view === "song");
   import(assetPath("/assets/owner-entry.js")).catch(error => console.warn("Owner entry could not be initialized", error));

@@ -238,7 +238,7 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
   app.audio.error = { code: 2 };
   app.audio.emit("error");
   assert.equal(app.audio.loads, 1, "No retry loop");
-  assert.equal(app.problems[0].advance, true);
+  assert.equal(app.problems[0].advance, false, "A network failure cannot skip the current song");
   app = setup(1, { readyState: 4 });
   app.playback.play(); app.playback.pause();
   app.audio.error = { code: 2 };

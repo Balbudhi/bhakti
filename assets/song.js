@@ -1,336 +1,4 @@
 /* =============================================================
-   Koi Hor Nahi Hai Mera — song data + render
-   -------------------------------------------------------------
-   Roman transliteration: macrons (ā ī ū) for long vowels,
-   ṛ for the Punjabi retroflex flap (ੜ), ṭ/ḍ/ḍh for retroflex
-   stops where they meaningfully differ. Terminal vowel
-   nasalization is dropped (no anusvāra); medial nasal-before-
-   consonant is written as plain n. ch = ਚ, chh = ਛ, sh = ਸ਼.
-   ============================================================= */
-
-const LINES = {
-  invocation: {
-    roman: "Mā merī sachīyā jotā wālī mātā, terī sadā hī jai",
-    english: "{1:My} {0,5:mother} — the {2:true} {3:sacred flames} — {6:You} are {7:eternally} {8:victorious}.",
-    words: [
-      { roman: "Mā",         gloss: "Mother" },
-      { roman: "merī",       gloss: "my" },
-      { roman: "sachīyā",    gloss: "true, genuine, eternal" },
-      { roman: "jotā",       gloss: "flames, sacred lamp-flames" },
-      { roman: "wālī",       gloss: "bearer of, associated with" },
-      { roman: "mātā",       gloss: "mother" },
-      { roman: "terī",       gloss: "Your" },
-      { roman: "sadā hī",    gloss: "always, forever" },
-      { roman: "jai",        gloss: "victory, glory, praise" }
-    ]
-  },
-
-  refrain: {
-    roman: "Main laṛ phaṛyā ae terā, koī hor nahī ae merā",
-    english: "{0:I} {3:have} {2:grabbed onto} the {1:hem} of {4:Your} {1:garment}; {6,7:I have no} {5:one else}.",
-    words: [
-      { roman: "Main",     gloss: "I" },
-      { roman: "laṛ",      gloss: "hem, edge of a garment" },
-      { roman: "phaṛyā",   gloss: "have grasped, have held" },
-      { roman: "ae",       gloss: "is" },
-      { roman: "terā",     gloss: "Yours" },
-      { roman: "koī hor",  gloss: "anyone else" },
-      { roman: "nahī ae",  gloss: "there is not" },
-      { roman: "merā",     gloss: "mine" }
-    ]
-  },
-
-  v1a: {
-    roman: "Asī sāh chhaḍ jāvānge",
-    english: "{0:My} {1:breath} {3:is going to} {2:abandon} {0:me}.",
-    words: [
-      { roman: "Asī",        gloss: "we" },
-      { roman: "sāh",        gloss: "breath" },
-      { roman: "chhaḍ",      gloss: "leave, let go" },
-      { roman: "jāvānge",    gloss: "we will go" }
-    ]
-  },
-
-  v1b: {
-    roman: "Pher bājā māroge, asī muṛ nahīyo āvānge",
-    english: "{0:Then} {2:You will} {1:cry out} — and {3:I} {5,6:will not} {4:turn back}.",
-    words: [
-      { roman: "Pher",       gloss: "then, afterwards" },
-      { roman: "bājā",       gloss: "horn, instrument (in idiom 'bājā mārnā' = to call out, to summon)" },
-      { roman: "māroge",     gloss: "you will strike, you will sound" },
-      { roman: "asī",        gloss: "we" },
-      { roman: "muṛ",        gloss: "back, again" },
-      { roman: "nahīyo",     gloss: "not (emphatic)" },
-      { roman: "āvānge",     gloss: "we will come" }
-    ]
-  },
-
-  v2a: {
-    roman: "Is zindagī ton kī lainā, mā",
-    english: "{3:What} {4:is there to get} {2:from} {0:this} {1:life} anyway, {5:Mother}?",
-    words: [
-      { roman: "Is",         gloss: "this" },
-      { roman: "zindagī",    gloss: "life" },
-      { roman: "ton",        gloss: "from" },
-      { roman: "kī",         gloss: "what" },
-      { roman: "lainā",      gloss: "to take, to get" },
-      { roman: "mā",         gloss: "Mother" }
-    ]
-  },
-
-  v2b: {
-    roman: "Darshan nā hoyā, pher jī ke kī lainā",
-    english: "If {1:I do not get} to {0:see You}, {4:what will I gain} {3:from living}?",
-    words: [
-      { roman: "Darshan",    gloss: "sacred sight, seeing" },
-      { roman: "nā hoyā",    gloss: "did not happen, has not occurred" },
-      { roman: "pher",       gloss: "then" },
-      { roman: "jī ke",      gloss: "by living, having lived" },
-      { roman: "kī lainā",   gloss: "what to take, what to get" }
-    ]
-  },
-
-  v3a: {
-    roman: "Asī dar tere āvānge",
-    english: "{0:I} {3:will come} to {2:Your} {1:door} just like this.",
-    words: [
-      { roman: "Asī",        gloss: "we" },
-      { roman: "dar",        gloss: "door, threshold" },
-      { roman: "tere",       gloss: "Your" },
-      { roman: "āvānge",     gloss: "we will come" }
-    ]
-  },
-
-  v3b: {
-    roman: "Saun apnī pāvengī, tainū chhaḍ ke nā jāvānge",
-    english: "Even if {2:You have me swear by} {1:Your own} {0:oath}, {5:I will never} {4:leave} {3:You}.",
-    words: [
-      { roman: "Saun",          gloss: "oath" },
-      { roman: "apnī",          gloss: "one's own, your own" },
-      { roman: "pāvengī",       gloss: "you will place, you will put (in idiom 'saun pāuṇā' = to impose an oath)" },
-      { roman: "tainū",         gloss: "You" },
-      { roman: "chhaḍ ke",      gloss: "having left, leaving" },
-      { roman: "nā jāvānge",    gloss: "we will not go" }
-    ]
-  },
-
-  v4a: {
-    roman: "Eh zindagī terī ae, mā",
-    english: "{0:This} {1:life} {3:is} already {2:Yours}, {4:Mother}.",
-    words: [
-      { roman: "Eh",         gloss: "this" },
-      { roman: "zindagī",    gloss: "life" },
-      { roman: "terī",       gloss: "Yours" },
-      { roman: "ae",         gloss: "is" },
-      { roman: "mā",         gloss: "Mother" }
-    ]
-  },
-
-  v4b: {
-    roman: "Kado pherā ā jāve, is miṭṭī dī ḍherī ae",
-    english: "{0:Who knows when} {1:the final turn} {2:will come}? {3:This} body {7:is} a {6:heap} {5:of} {4:earth}.",
-    words: [
-      { roman: "Kado",       gloss: "when" },
-      { roman: "pherā",      gloss: "a turn, a round, a visit" },
-      { roman: "ā jāve",     gloss: "may come" },
-      { roman: "is",         gloss: "this" },
-      { roman: "miṭṭī",      gloss: "earth, dust, clay" },
-      { roman: "dī",         gloss: "of" },
-      { roman: "ḍherī",      gloss: "heap, pile" },
-      { roman: "ae",         gloss: "is" }
-    ]
-  },
-
-  v5a: {
-    roman: "Tere charnā ’ch reh lānge",
-    english: "{3:I will just stay} {2:at} {0:Your} {1:feet}.",
-    words: [
-      { roman: "Tere",       gloss: "Your" },
-      { roman: "charnā",     gloss: "feet" },
-      { roman: "’ch",        gloss: "in, at (contraction of vicc)" },
-      { roman: "reh lānge",  gloss: "we will stay, we will remain" }
-    ]
-  },
-
-  v5b: {
-    roman: "Tū sānū māf kar deyī, asī hass ke seh lānge",
-    english: "{0:You} {2:forgive} {1:me}, and {3:I} {5:will do everything} {4:laughingly}.",
-    words: [
-      { roman: "Tū",             gloss: "You" },
-      { roman: "sānū",           gloss: "us" },
-      { roman: "māf kar deyī",   gloss: "please forgive (gentle imperative)" },
-      { roman: "asī",            gloss: "we" },
-      { roman: "hass ke",        gloss: "laughing, smiling" },
-      { roman: "seh lānge",      gloss: "we will bear, we will endure" }
-    ]
-  },
-
-  v6a: {
-    roman: "Terā ho ke main āvāngā, mā",
-    english: "{2:I} {3:will only come back} {1:belonging} {0:to You}, {4:Mother}.",
-    words: [
-      { roman: "Terā",       gloss: "Yours" },
-      { roman: "ho ke",      gloss: "having become" },
-      { roman: "main",       gloss: "I" },
-      { roman: "āvāngā",     gloss: "I will come" },
-      { roman: "mā",         gloss: "Mother" }
-    ]
-  },
-
-  v6b: {
-    roman: "Tū vī pher rovengī, je chhaḍ tainū jāvāngā",
-    english: "{0:Even You} {2:will cry} {1:then}, {3:if} {6:I} ever {4:left} {5:You}.",
-    words: [
-      { roman: "Tū vī",      gloss: "You too" },
-      { roman: "pher",       gloss: "then" },
-      { roman: "rovengī",    gloss: "You will weep" },
-      { roman: "je",         gloss: "if" },
-      { roman: "chhaḍ",      gloss: "leaving" },
-      { roman: "tainū",      gloss: "You" },
-      { roman: "jāvāngā",    gloss: "I will go" }
-    ]
-  },
-
-  v7a: {
-    roman: "Tere reham bathere ne, mā",
-    english: "{0:Your} {1:grace} {3:is} {2:infinite}, {4:Mother}.",
-    words: [
-      { roman: "Tere",       gloss: "Your" },
-      { roman: "reham",      gloss: "mercy, grace" },
-      { roman: "bathere",    gloss: "many, plentiful" },
-      { roman: "ne",         gloss: "are" },
-      { roman: "mā",         gloss: "Mother" }
-    ]
-  },
-
-  v7b: {
-    roman: "Khushīyā dikhā de vī mā, nahī te hanjū bathere ne",
-    english: "{1:Show me} {0:happiness}, {3:Mother}. {4:Otherwise}, {5:tears} {6:are plentiful}.",
-    words: [
-      { roman: "Khushīyā",   gloss: "joys, happinesses" },
-      { roman: "dikhā de",   gloss: "show, let see" },
-      { roman: "vī",         gloss: "also, even" },
-      { roman: "mā",         gloss: "Mother" },
-      { roman: "nahī te",    gloss: "otherwise" },
-      { roman: "hanjū",      gloss: "tears" },
-      { roman: "bathere ne", gloss: "are many, are plentiful" }
-    ]
-  },
-
-  v8a: {
-    roman: "Asī pher vī nahī bolānge, mā",
-    english: "{1:Even then}, {0:I} {2:will not say a word of complaint}, {3:Mother}.",
-    words: [
-      { roman: "Asī",            gloss: "we" },
-      { roman: "pher vī",        gloss: "even then, still" },
-      { roman: "nahī bolānge",   gloss: "we will not speak" },
-      { roman: "mā",             gloss: "Mother" }
-    ]
-  },
-
-  v8b: {
-    roman: "Ikk vārī dass te jā, dukh kihde agge pholānge",
-    english: "{2:Just} {1:tell} me {0:once}, {4:before who else} can I let {3:my sorrows} {5:blossom}?",
-    words: [
-      { roman: "Ikk vārī",   gloss: "just once" },
-      { roman: "dass",       gloss: "tell" },
-      { roman: "te jā",      gloss: "and go" },
-      { roman: "dukh",       gloss: "sorrow, pain" },
-      { roman: "kihde agge", gloss: "before whom" },
-      { roman: "pholānge",   gloss: "(we) will blossom, will spread open" }
-    ]
-  },
-
-  outro1: {
-    roman: "Eh likh ke main jāvāngā, mā",
-    english: "{1:Writing} {0:this}, {2:I} {3:will leave}, {4:Mother}:",
-    words: [
-      { roman: "Eh",         gloss: "this" },
-      { roman: "likh ke",    gloss: "having written" },
-      { roman: "main",       gloss: "I" },
-      { roman: "jāvāngā",    gloss: "I will go" },
-      { roman: "mā",         gloss: "Mother" }
-    ]
-  },
-
-  outro2: {
-    roman: "Agle janam vī mā, terā putt kahāvāngā",
-    english: "{1:Even} {0:in the next life}, {2:Mother}, {5:I will be called} {3:Your} {4:son}.",
-    words: [
-      { roman: "Agle janam", gloss: "next birth, next life" },
-      { roman: "vī",         gloss: "also, even" },
-      { roman: "mā",         gloss: "Mother" },
-      { roman: "terā",       gloss: "Your" },
-      { roman: "putt",       gloss: "son" },
-      { roman: "kahāvāngā",  gloss: "I will be called" }
-    ]
-  },
-
-  closing: {
-    roman: "Koī hor nahī ae merā",
-    english: "{1,2:I have no} {0:one else}.",
-    words: [
-      { roman: "Koī hor",    gloss: "anyone else" },
-      { roman: "nahī ae",    gloss: "there is not" },
-      { roman: "merā",       gloss: "mine" }
-    ]
-  }
-};
-
-/* SEQUENCE — the song's structure, in order.
-   Each entry references a line id and an optional repetition count. */
-const SEQUENCE = [
-  { ref: "invocation" },
-
-  { ref: "refrain", repeats: 4 },
-
-  { ref: "v1a", repeats: 4 },
-  { ref: "v1b", repeats: 4 },
-
-  { ref: "refrain", repeats: 2 },
-
-  { ref: "v2a", repeats: 4 },
-  { ref: "v2b", repeats: 4 },
-
-  { ref: "refrain", repeats: 4 },
-
-  { ref: "v3a", repeats: 4 },
-  { ref: "v3b", repeats: 2 },
-
-  { ref: "refrain", repeats: 4 },
-
-  { ref: "v4a", repeats: 4 },
-  { ref: "v4b", repeats: 2 },
-
-  { ref: "refrain", repeats: 4 },
-
-  { ref: "v5a", repeats: 4 },
-  { ref: "v5b", repeats: 4 },
-
-  { ref: "refrain", repeats: 2 },
-
-  { ref: "v6a", repeats: 4 },
-  { ref: "v6b", repeats: 2 },
-
-  { ref: "refrain", repeats: 2 },
-
-  { ref: "v7a", repeats: 4 },
-  { ref: "v7b", repeats: 2 },
-
-  { ref: "refrain", repeats: 4 },
-
-  { ref: "v8a", repeats: 4 },
-  { ref: "v8b", repeats: 4 },
-
-  { ref: "outro1", repeats: 4 },
-  { ref: "outro2", repeats: 4 },
-
-  { ref: "refrain", repeats: 6 },
-
-  { ref: "closing" }
-];
-
-/* =============================================================
    RENDER
    ============================================================= */
 
@@ -460,9 +128,11 @@ function renderLine(line, repeats, instanceId, defaultSourceLanguage, startSecon
     : "";
   const startAttr = Number.isFinite(startSeconds) ? ` data-start="${startSeconds}"` : "";
   const nameVerse = isNameVerse(line);
+  const opening = String(line.roman || line.source || "").trim().split(/\s+/u, 6).join(" ");
+  const seekLabel = Number.isFinite(startSeconds) ? "Play from " + fmtTime(startSeconds) : "Play from this line";
   return `
     <article class="line${nameVerse ? " name-verse" : ""}${adapted ? " is-adapted" : ""}" id="${instanceId}"${startAttr}>
-      <button class="line-seek" type="button" aria-label="Play from this line" title="Play from this line">
+      <button class="line-seek" type="button" aria-label="${escapeHtml(opening ? seekLabel + ", " + opening : seekLabel)}" title="Play from this line">
         <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M7 5l12 7-12 7V5z" fill="currentColor"/></svg>
       </button>
       ${label ? `<div class="line-label">${escapeHtml(label)}</div>` : ""}
@@ -638,8 +308,8 @@ function renderSongMeta() {
 }
 
 function lineRenderContext() {
-  const seq = PAGE_SEQUENCE || SEQUENCE;
-  const lines = PAGE_LINES || LINES;
+  const seq = PAGE_SEQUENCE;
+  const lines = PAGE_LINES;
   const timings = PAGE_TIMINGS || [];
   const notices = new Map((PAGE_META?.sectionNotices || []).map(notice => [Number(notice.sequenceIndex), notice]));
   const adapted = new Set((PAGE_META?.adaptedSequenceIndices || []).map(Number));
@@ -717,8 +387,8 @@ function enhanceReaderChunk(chunk) {
 // every occurrence and its text already exists, including all preceding lines.
 function ensureRenderedThrough(index) {
   enhanceReaderChunk(lineChunks[index]);
-  const seq = PAGE_SEQUENCE || SEQUENCE;
-  return index >= 0 && seq[index] ? document.getElementById(`ln-${index}-${seq[index].ref}`) : null;
+  const entry = PAGE_SEQUENCE?.[index];
+  return entry ? document.getElementById(`ln-${index}-${entry.ref}`) : null;
 }
 
 function observeReaderChunks() {
@@ -1305,7 +975,9 @@ function setupKaraoke() {
   // reader is replaced during a persistent listening session.
   document.addEventListener("click", event => {
     const seekButton = event.target.closest?.(".line-seek");
-    if (!seekButton) return;
+    // During a failed or pending navigation the player may already own the
+    // next recording. The old reader's times never belong to that audio.
+    if (!seekButton || !readerVisible || !readerRoot?.contains(seekButton)) return;
     const article = seekButton.closest(".line");
     const start = Number(article?.dataset.start);
     if (!Number.isFinite(start)) return;
@@ -1452,9 +1124,17 @@ function getPlaybackController(audio) {
   let checkingResume = false;
   let backgrounded = false;
   let needsReload = false;
-  // Position of the single reconnect for this stall. A metadata seek or
-  // resolved play promise alone does not replenish the retry budget.
+  // Only clock movement replenishes this occurrence's reconnect budget.
+  // A "playing" event or an initial metadata seek alone is insufficient.
+  const retryDelays = [0, 3000, 10000, 30000, 60000];
+  let networkAttempts = 0;
   let networkRetryAt = null;
+  let retryTimer = null;
+  let loadBeganAt = 0;
+  const stopRetry = () => {
+    if (retryTimer !== null) host.clearTimeout(retryTimer);
+    retryTimer = null;
+  };
   const doc = audio.ownerDocument;
   const host = doc?.defaultView;
   let audioSession;
@@ -1482,7 +1162,11 @@ function getPlaybackController(audio) {
   // Background verification does not turn a cancellable lyric seek into
   // a paused checkpoint. Only a real resume restores that checkpoint.
   const checkingStart = () => checkingResume || (awaitingMotion && backgrounded);
-  const canMonitor = () => host && activeRequest() && !waitingForNetwork
+  // Some embedded players leave a requested start paused without delivering
+  // any event. A native pause event, policy rejection or cancel clears intent.
+  const canMonitor = () => host && intent && !audio.ended && !failed
+    && (!audio.paused || (checkingResume && awaitingMotion && !playing))
+    && !waitingForNetwork && retryTimer === null
     && audioSession?.state !== "interrupted"
     && (doc.visibilityState === "visible" || buffering() || checkingStart());
   const monitorProgress = () => {
@@ -1492,12 +1176,13 @@ function getPlaybackController(audio) {
     const loading = buffering() || (!checkingStart() && !playing && !recoveryAttempted);
     if (!audio.seeking && audio.currentTime > observedTime) {
       observedTime = audio.currentTime;
-      progressAt = now;
+      loadBeganAt = progressAt = now;
       recoveryAttempted = false;
       awaitingMotion = false;
       checkingResume = false;
       if (!canMonitor()) return;
-    } else if (now - progressAt >= (loading ? LOAD_STALL_MS : 4000)) {
+    } else if (now - progressAt >= (loading ? LOAD_STALL_MS : 4000)
+        || (loading && now - loadBeganAt >= 3 * LOAD_STALL_MS)) {
       const position = pendingSeek ?? audio.currentTime;
       if ((buffering() || checkingStart()) && (offline() || networkRetryAt === null)) {
         reconnect();
@@ -1561,6 +1246,7 @@ function getPlaybackController(audio) {
     awaitingMotion = false;
     checkingResume = false;
     waitingForNetwork = false;
+    stopRetry();
     playing = false;
     pendingSeek = null;
     stopMonitoring();
@@ -1601,10 +1287,14 @@ function getPlaybackController(audio) {
     observedTime = audio.currentTime;
     pendingSeek = null;
   };
-  const play = (start = null, { retry = false, fromSystem = false } = {}) => {
+  const play = (start = null, { retry = false, fromSystem = false, handoff = false } = {}) => {
+    stopRetry();
     // A second system Play during loading must keep a pending lyric seek.
     if (start === null && intent) start = pendingSeek;
-    if (!intent && retry) networkRetryAt = null;
+    if (!intent && retry) {
+      networkRetryAt = null;
+      networkAttempts = 0;
+    }
     // After returning from another app, wake the decoder in the same
     // gesture as Play. Use the exact live position, including a paused scrub.
     const resume = retry && start === null && audio.paused && !audio.ended && backgrounded;
@@ -1617,17 +1307,17 @@ function getPlaybackController(audio) {
       start = retryPosition ?? pausedAt;
       if (audio.networkState !== 2) needsReload = true;
     }
-    // Terminal failures require an explicit retry. A dropped active connection
-    // has its own single retry budget below.
+    // Explicit retries and automatic reconnects reselect the same sources.
     if (retry && (failed || audio.error || needsReload) && (audio.querySelectorAll("source").length || audio.src)) {
       const resumeAt = Number.isFinite(start) ? start : retryPosition ?? audio.currentTime;
-      reset();
+      reset({ replacing: true });
       audio.load();
       start = Number.isFinite(resumeAt) ? resumeAt : 0;
     }
     const token = ++request;
     awaitingMotion = true;
-    checkingResume = fromSystem || resume;
+    checkingResume = fromSystem || resume || handoff;
+    loadBeganAt = host?.performance.now() || 0;
     backgrounded = doc?.visibilityState === "hidden";
     waitingForNetwork = false;
     intent = true;
@@ -1657,8 +1347,8 @@ function getPlaybackController(audio) {
         report("Press Play to continue");
         return;
       }
-      if (audio.error || error?.name === "NotSupportedError") {
-        handleMediaError();
+      if (audio.error || error?.name === "NotSupportedError" || error?.name === "NetworkError") {
+        handleMediaError(false, error?.name === "NetworkError");
         return;
       }
       if (error?.name === "AbortError" && activeRequest()) {
@@ -1671,19 +1361,23 @@ function getPlaybackController(audio) {
       if (error?.name !== "AbortError") report("This recording could not start");
     });
   };
-  const reset = () => {
-    pause();
+  const reset = ({ replacing = false } = {}) => {
+    // load() itself stops the old resource. Pausing first can relinquish the
+    // active session in the middle of a queue handoff on WebKit and TVs.
+    if (replacing) cancelRequest();
+    else pause();
+    retryPosition = null;
     pausedAt = null;
     backgrounded = false;
     failed = false;
     needsReload = false;
     networkRetryAt = null;
+    networkAttempts = 0;
     failedSources.clear();
   };
   const reconnect = () => {
-    if (!activeRequest()) return;
-    // A failed <source> can be followed by a rejection of the old play().
-    // Invalidate it without pausing or consuming the retry while disconnected.
+    stopRetry();
+    if (!intent || failed || audio.ended) return;
     if (offline() || audioSession?.state === "interrupted") {
       if (waitingForNetwork) return;
       request++;
@@ -1695,20 +1389,40 @@ function getPlaybackController(audio) {
       if (offline()) report("Waiting for connection");
       return;
     }
-    needsReload = true;
     const position = pendingSeek ?? audio.currentTime;
+    const count = networkAttempts + 1;
+    needsReload = true;
     play(position, { retry: true, fromSystem: checkingResume });
     networkRetryAt = position;
+    networkAttempts = count;
   };
-  const handleMediaError = (sourcesExhausted = false) => {
-    // A transient HTTP failure during source selection may surface only
-    // through <source> errors, even though the device still reports online.
-    const retryable = audio.error?.code === 2 || (sourcesExhausted && !audio.error);
-    if (activeRequest() && (offline() || (networkRetryAt === null && retryable))) {
-      reconnect();
+  const handleMediaError = (sourcesExhausted = false, networkError = false) => {
+    if (!intent || failed || audio.ended) return fail();
+    if (retryTimer !== null || waitingForNetwork) return;
+    // Browsers can leave navigator.onLine true on a failing mobile link.
+    // A failed source selection is ambiguous (e.g. a permanent 404). Give
+    // native fallback a chance, then bound retries before moving on.
+    const dropped = networkError || audio.error?.code === 2;
+    if (offline()) return reconnect();
+    if (!dropped && !sourcesExhausted) return fail();
+    if (!networkAttempts) return reconnect();
+    if (!host || networkAttempts >= (dropped ? retryDelays.length : 3)) {
+      if (!dropped) return fail();
+      const position = pendingSeek ?? audio.currentTime;
+      pause();
+      needsReload = true;
+      retryPosition = position;
+      report("Connection lost. Press Play to continue");
       return;
     }
-    fail();
+    // Invalidate late promise rejections and coalesce multiple error events.
+    request++;
+    stopMonitoring();
+    playing = false;
+    needsReload = true;
+    pendingSeek ??= audio.currentTime;
+    retryTimer = host.setTimeout(reconnect, retryDelays[networkAttempts]);
+    notify();
   };
   audio.addEventListener("error", event => {
     if (event.target === audio) {
@@ -1728,6 +1442,7 @@ function getPlaybackController(audio) {
   audio.addEventListener("timeupdate", () => {
     if (networkRetryAt !== null && playing && !audio.seeking && audio.currentTime > networkRetryAt + 1) {
       networkRetryAt = null;
+      networkAttempts = 0;
     }
   });
   audio.addEventListener("progress", () => {
@@ -1748,6 +1463,7 @@ function getPlaybackController(audio) {
   });
   audio.addEventListener("playing", () => {
     if (!intent || audio.paused || failed) return;
+    stopRetry();
     playing = true;
     waitingForNetwork = false;
     needsReload = false;
@@ -1761,7 +1477,9 @@ function getPlaybackController(audio) {
     const wasPlaying = playing;
     awaitingMotion = true;
     playing = false;
+    if (wasPlaying) loadBeganAt = host?.performance.now() || 0;
     if (wasPlaying || progressTimer === null) startMonitoring();
+    if (offline()) reconnect();
     notify();
   });
   const complete = () => {
@@ -1821,7 +1539,10 @@ function getPlaybackController(audio) {
     if (doc.visibilityState === "hidden") backgrounded = true;
     refreshMonitoring();
   });
-  host?.addEventListener("online", refreshMonitoring);
+  host?.addEventListener("online", () => {
+    if (retryTimer !== null) reconnect();
+    else refreshMonitoring();
+  });
   host?.addEventListener("pageshow", refreshMonitoring);
   host?.addEventListener("pagehide", stopMonitoring);
   audioSession?.addEventListener?.("statechange", () => {
@@ -1963,17 +1684,28 @@ function setupAudioPlayer() {
   updateTime();
 }
 
-function snapshotGlobals() {
-  return {
-    meta: {...(window.SONG_META || {}), ...(window.BHAKTI_EDITION_META || {})},
-    lines: window.SONG_LINES || null,
-    sequence: window.SONG_SEQUENCE || null,
-    timings: window.SONG_TIMINGS || null,
+function snapshotGlobals(expectedSlug) {
+  const data = {
+    meta: {...window.SONG_META, ...window.BHAKTI_EDITION_META},
+    lines: window.SONG_LINES,
+    sequence: window.SONG_SEQUENCE,
+    timings: window.SONG_TIMINGS,
   };
+  // Source fixtures have no release map. Every deployed script must finish
+  // with its own identity, even if another performance has the same title.
+  if (expectedSlug && (window.BHAKTI_ASSETS || data.meta.slug) && data.meta.slug !== expectedSlug) return null;
+  return completeSong(data) ? data : null;
+}
+
+function completeSong(data) {
+  return Boolean(data?.meta?.title && data.lines && Array.isArray(data.sequence) && data.sequence.length
+    && Array.isArray(data.timings) && data.sequence.length === data.timings.length
+    && data.sequence.every((entry, index) => entry && Object.hasOwn(data.lines, entry.ref)
+      && data.lines[entry.ref] && Number.isFinite(data.timings[index]?.start)));
 }
 
 function setSong(data) {
-  if (!data?.meta || !data?.lines || !data?.sequence || !data?.timings) {
+  if (!completeSong(data)) {
     throw new TypeError("complete song data is required");
   }
   if (data === mountedSongData && readerRoot === document.getElementById("songRoot")) return;
@@ -1991,10 +1723,18 @@ function setSong(data) {
 }
 
 function mount() {
-  render();
-  setupTopControls();
   setupAudioPlayer();
-  setupKaraoke();
+  const root = document.getElementById("songRoot");
+  if (!root || mountedSongData) return;
+  const slug = location.pathname.split("/")[2];
+  const data = snapshotGlobals(slug);
+  if (data) {
+    setSong(data);
+    return;
+  }
+  // Retain the prerendered heading, credits and text when data is missing.
+  // The existing player can still play its matching catalogue recording.
+  root.querySelectorAll(".line-seek").forEach(button => { button.disabled = true; });
 }
 
 window.BHAKTI_READER = Object.freeze({ mount, setSong, setVisible, snapshotGlobals, playback: getPlaybackController });

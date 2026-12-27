@@ -24,11 +24,15 @@ async function setup({ controlled = true, paused = true, currentTime = 0, pendin
     addEventListener: listen("document:") };
   const window = { addEventListener: listen("window:"), location: { reload: () => reloads++ },
     BHAKTI_READER: { playback: () => playback } };
+  let now = 1000000, updates = 0;
   const serviceWorker = { controller: controlled ? {} : null,
-    addEventListener: listen("worker:"), register: async () => ({ update: async () => {} }) };
-  vm.runInNewContext(source, { window, document, navigator: { serviceWorker }, Date });
+    addEventListener: listen("worker:"), register: async (url, options) => {
+      assert.equal(options.updateViaCache, "none");
+      return { update: async () => { updates++; } };
+    } };
+  vm.runInNewContext(source, { window, document, navigator: { serviceWorker }, Date: { now: () => now } });
   await emit("window:", "load");
-  return { audio, document, emit, reloads: () => reloads,
+  return { audio, document, emit, updates: () => updates, tick: ms => { now += ms; }, reloads: () => reloads,
     setPending: value => { pending = value; } };
 }
 
@@ -68,6 +72,13 @@ async function setup({ controlled = true, paused = true, currentTime = 0, pendin
   assert.equal(paused.reloads(), 0, "Previously paused audio is protected at script startup");
 
   const idle = await setup();
+  assert.equal(idle.updates(), 1);
+  idle.tick(299999);
+  await idle.emit("document:", "visibilitychange");
+  assert.equal(idle.updates(), 1);
+  idle.tick(1);
+  await idle.emit("window:", "pageshow", {persisted: true});
+  assert.equal(idle.updates(), 2);
   await idle.emit("worker:", "controllerchange");
   await idle.emit("worker:", "controllerchange");
   assert.equal(idle.reloads(), 1, "Unused documents still adopt updates once");

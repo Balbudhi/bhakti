@@ -56,6 +56,120 @@ function setup({ unsupported = false, throws = false } = {}) {
 const flush = () => new Promise(resolve => setImmediate(resolve));
 (async () => {
   let app = setup();
+  // A phone can stay nominally online through multiple failed connections.
+  // Preserve the checkpoint through several metadata-less loads and cancel
+  // every outstanding retry if the user or the system takes control.
+  for (const action of ["resume", "pause", "reset", "native", "interrupt", "deny", "online"]) {
+    app = setup(); app.start(); app.visible(false);
+    app.audio.currentTime = 93.5;
+    const drop = () => { app.audio.error = {code:2}; app.audio.emit("error"); };
+    drop(); drop();
+    assert.equal(app.audio.loads, 1);
+    assert.equal(app.playback.isPending(), true, "keep intent after the second network error");
+    assert.ok(!app.problems.some(p => p.advance), "do not drain a queue on transient failures");
+    app.tick(2999);
+    if (action === "native") app.audio.pause();
+    if (action === "pause" || action === "reset") app.playback[action]();
+    if (action === "interrupt") { app.session.state = "interrupted"; app.session.emit("statechange"); }
+    if (action === "online") { app.win.emit("online"); app.win.emit("online"); }
+    app.tick(1);
+    if (["pause","reset","native","interrupt"].includes(action)) {
+      app.tick(120000);
+      assert.equal(app.audio.loads,1,action);
+      if (action !== "interrupt") continue;
+      app.session.state = "active"; app.session.emit("statechange");
+    }
+    assert.equal(app.audio.loads, 2, action);
+    if (action === "deny") {
+      app.requests.at(-1).reject({name:"NotAllowedError"}); await flush();
+      app.win.emit("online"); app.tick(120000);
+      assert.equal(app.audio.loads, 2);
+      assert.ok(!app.playback.isPending());
+      continue;
+    }
+    drop(); app.tick(10000);
+    assert.equal(app.audio.loads, 3);
+    app.audio.readyState = 4; app.audio.emit("loadedmetadata");
+    assert.equal(app.audio.currentTime, 93.5, "retry preserves the first checkpoint");
+    app.audio.emit("playing");app.audio.currentTime=102;app.audio.emit("timeupdate");
+    app.tick(60000); assert.equal(app.audio.loads,3);
+    assert.equal(app.timers.size,0);
+    app.playback.pause();
+  }
+  app = setup(); app.start();
+  for (const delay of [0,3000,10000,30000,60000,120000]) {
+    app.audio.error={code:2};app.audio.emit("error");app.tick(delay);
+  }
+  assert.equal(app.audio.loads,5,"bounded retries");
+  assert.equal(app.playback.isPending(),false);
+  assert.ok(!app.problems.some(p=>p.advance));
+  app.win.emit("online");app.tick(120000);assert.equal(app.audio.loads,5);
+
+  app = setup(); app.audio.readyState=0;app.playback.play(18);app.visible(false);
+  for (let i=0;i<10;i++) {app.tick(12000);app.audio.emit("progress");}
+  assert.ok(app.audio.loads>0,"empty progress events cannot hold a load forever");
+  app.playback.pause();
+
+  // A TV may leave play() pending without even sending a play event. An
+  // explicit Pause or policy denial still takes precedence over recovery.
+  for (const action of ["pending", "legacy", "pause", "deny"]) {
+    app = setup();
+    const nativePlay = app.audio.play;
+    app.audio.play = function () {
+      this.play = nativePlay;
+      if (action === "legacy") return;
+      return new Promise((resolve, reject) => app.requests.push({ resolve, reject }));
+    };
+    app.playback.play(null, { handoff: true });
+    if (action === "pause") app.audio.emit("pause");
+    if (action === "deny") app.requests[0].reject({name: "NotAllowedError"});
+    await flush();
+    app.tick(4000);
+    assert.equal(app.audio.loads, ["pending", "legacy"].includes(action) ? 1 : 0, action);
+    app.playback.pause();
+  }
+
+  // A pair of 503s before metadata may surface only as source events.
+  // Do not skip the successor, and stop trying a genuinely missing file.
+  for (const recovers of [true, false]) {
+    app = setup();
+    const candidates = [1, 2].map(() => ({tagName: "SOURCE", parentElement: app.audio}));
+    app.audio.querySelectorAll = () => candidates;
+    app.audio.readyState = 0;
+    app.playback.play(12, { handoff: true });
+    app.visible(false);
+    for (const delay of [0, 3000, 10000]) {
+      for (const target of candidates) app.audio.dispatchEvent({type: "error", target});
+      app.requests.at(-2)?.reject({name: "NotSupportedError"});
+      await flush();
+      app.tick(delay);
+      assert.equal(app.problems.length, 0);
+    }
+    assert.equal(app.audio.loads, 3);
+    if (recovers) {
+      app.audio.readyState = 4;
+      app.audio.emit("loadedmetadata");
+      assert.equal(app.audio.currentTime, 12);
+      app.audio.emit("playing");
+      app.audio.currentTime++;
+      app.tick(4000);
+      assert.ok(app.playback.isPlaying());
+    } else {
+      for (const target of candidates) app.audio.dispatchEvent({type: "error", target});
+      assert.deepEqual(app.problems.map(p => p.advance), [true]);
+    }
+    app.playback.pause();
+  }
+
+  // A TV can report ready data but neither settle the promise nor move.
+  app=setup();app.playback.play(null,{handoff:true});app.tick(4000);
+  assert.equal(app.audio.loads,1,"watch a ready successor in a visible player");
+  app.audio.readyState=4;app.audio.emit("loadedmetadata");app.audio.emit("playing");
+  app.audio.currentTime++; app.tick(4000);
+  assert.equal(app.playback.isPlaying(),true);
+  app.playback.pause();
+
+  app=setup();
   assert.equal(app.session.type, "playback", "Music declares a playback audio session before starting");
   for (const options of [{ unsupported: true }, { throws: true }]) {
     const other = setup(options); other.start(); assert.equal(other.requests.length, 1); other.playback.pause();

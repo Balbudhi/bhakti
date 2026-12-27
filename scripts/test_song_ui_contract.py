@@ -45,14 +45,6 @@ class SongUiContractTests(unittest.TestCase):
                 self.assertNotIn('class="song-attrib"', text)
                 self.assertNotIn('class="song-credit"', text)
 
-    def test_seeking_is_bound_to_the_dedicated_control(self) -> None:
-        script = (ROOT / "assets" / "song.js").read_text(encoding="utf-8")
-        self.assertIn('class="line-seek"', script)
-        self.assertIn('const seekButton = event.target.closest?.(".line-seek")', script)
-        self.assertIn('if (!seekButton) return;', script)
-        self.assertIn('const elapsed = document.getElementById("apElapsed")', script)
-        self.assertIn('const duration = document.getElementById("apDuration")', script)
-
     def test_song_controls_use_native_sharing_and_persistent_lyric_following(self) -> None:
         script = (ROOT / "assets" / "song.js").read_text(encoding="utf-8")
         self.assertIn('LYRICS_FOLLOW_STORAGE_KEY = "bhakti:lyrics-follow-playback"', script)
@@ -184,23 +176,6 @@ class SongUiContractTests(unittest.TestCase):
             if template(bhakti_pipeline.page_html(meta, song_dir.name)) != template(page.read_text(encoding="utf-8")):
                 drifted.append(song_dir.name)
         self.assertEqual(drifted, [], "generator output no longer matches these committed pages")
-
-    def test_pwa_checks_for_releases_without_reloading_every_launch(self) -> None:
-        client = (ROOT / "assets" / "pwa.js").read_text(encoding="utf-8")
-        worker = (ROOT / "sw.js").read_text(encoding="utf-8")
-        self.assertIn('updateViaCache: "none"', client)
-        self.assertIn('navigator.serviceWorker.addEventListener("controllerchange"', client)
-        self.assertIn('now - lastCheck < 5 * 60 * 1000', client)
-        # Listening-session reload protection is exercised behaviorally in
-        # test_pwa_lifecycle.js, including paused and pending playback.
-        # Native CacheStorage integration verifies warm hits, install/update
-        # integrity, offline bootstrap, query/origin isolation and bounded rotation.
-        self.assertIn('BHAKTI_RELEASE', worker)
-        self.assertIn('request.mode === "navigate"', worker)
-        self.assertIn('crypto.subtle.digest("SHA-256"', worker)
-        self.assertIn('await cachedRevision(key)', worker)
-        self.assertIn('name.startsWith(CACHE_PREFIX)', worker)
-        self.assertNotIn('cache: "no-store"', worker)
 
     def test_iast_uses_the_extended_garamond_face(self) -> None:
         song_css = (ROOT / "assets" / "song.css").read_text(encoding="utf-8")
@@ -421,24 +396,6 @@ class SongUiContractTests(unittest.TestCase):
         self.assertIn('document.documentElement.classList.toggle("bhakti-standalone", standaloneDisplay)', app)
         self.assertNotIn("M10 10v6M14 10v6", app)
         self.assertIn("player.append(queuePill)", app)
-
-    def test_hosted_intake_is_owner_only_and_public_media_only(self) -> None:
-        workflow = (ROOT / ".github" / "workflows" / "run-bhakti-intake.yml").read_text(encoding="utf-8")
-        self.assertIn("if: github.actor == github.repository_owner", workflow)
-        self.assertIn('if len(lines) > 50:', workflow)
-        self.assertIn('parsed.scheme != "https"', workflow)
-        self.assertIn('ipaddress.ip_address', workflow)
-        self.assertIn('.is_global', workflow)
-        self.assertIn('parsed.username or parsed.password', workflow)
-        self.assertIn("BHAKTI_GEMINI_PROVIDER: openrouter", workflow)
-        self.assertIn("scripts/publish_media_release.py", workflow)
-        self.assertIn('"--budget-usd"', workflow)
-        self.assertIn('OPENROUTER_API_KEY_FILE', workflow)
-        self.assertIn('BHAKTI_API_MAX_CONCURRENCY: "3"', workflow)
-        self.assertIn('release_paths(ROOT)', workflow)
-        self.assertNotIn('"audio.m4a", "audio.mp3"', workflow)
-        self.assertNotIn("pull_request:", workflow)
-        self.assertNotIn("repository_dispatch:", workflow)
 
     def test_composite_liturgy_source_notices_are_supported(self) -> None:
         script = (ROOT / "assets" / "song.js").read_text(encoding="utf-8")

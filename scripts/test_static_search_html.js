@@ -43,6 +43,8 @@ try {
   assert.equal(home.window.document.querySelector('[data-song-slug="example"] .credit').textContent, "Kabīr · Singer");
   const html=fs.readFileSync(path.join(fixture,'_site/songs/example/index.html'),'utf8');
   song=new JSDOM(html,{runScripts:'outside-only',url:'https://bhakti.eeshan.xyz/songs/example/'});
+  const labels = [...song.window.document.querySelectorAll(".line-seek")].map(b => b.getAttribute("aria-label"));
+  assert.deepEqual(labels, ["Play from 0:01, hamārā ghara", "Play from 0:04, hamārā ghara"]);
   // Hydrate the actual prerendered catalogue, then drive real filters, search
   // and the app's delegated song navigation. Network/media are controlled at
   // their boundaries; the library, queue, app and reader implementations run.

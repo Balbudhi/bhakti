@@ -92,7 +92,8 @@ for (const file of pages) {
         assert.deepEqual(JSON.parse(local).map(s => s.src), media.songs[slug].map(s => s.src));
         input = input.replace(local, JSON.stringify([{src: url, type}], null, 2));
       }
-      assert.equal(fs.readFileSync(path.join(site, data), 'utf8'), input, data);
+      const identity = `\nwindow.SONG_META.slug = ${JSON.stringify(slug)};\n`;
+      assert.equal(fs.readFileSync(path.join(site, data), 'utf8'), input + identity, data);
     }
   } finally { original.window.close(); deployed.window.close(); }
 }

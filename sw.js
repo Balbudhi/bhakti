@@ -73,24 +73,31 @@ self.addEventListener("fetch", event => {
       || /\.(?:m4a|m4b|aac|mp4|webm|ogg|oga|opus|mp3|wav|flac|aiff?)$/i.test(url.pathname)) return;
   const owns = (object, key) => Object.prototype.hasOwnProperty.call(object, key);
   if (request.mode === "navigate") {
-    if (!owns(RELEASE.documents, documentPath(url.pathname))) return;
+    const path = documentPath(url.pathname);
+    if (!owns(RELEASE.documents, path)) return;
+    // Only the application reads the queue. Cache one copy of each static
+    // document, regardless of query or explicit index.html spelling.
+    const key = path.slice(0, -"index.html".length);
     event.respondWith((async () => {
       try {
         // HTML is the small freshness boundary. New release documents carry new
         // resource identities even before their worker has installed.
         const response = await fetch(request, { cache: "no-cache" });
+        if (response.status === 404 || response.status === 410) {
+          event.waitUntil(caches.open(CACHE).then(cache => cache.delete(key)).catch(() => {}));
+          return response;
+        }
         if (!response.ok) throw new TypeError("Document unavailable");
         // Keep the accepted offline shell coherent if a newer deploy is seen
         // before its worker installs (or while that installation fails).
-        if (await matchesDigest(response, RELEASE.documents[documentPath(url.pathname)])) {
+        if (await matchesDigest(response, RELEASE.documents[path])) {
           const copy = response.clone();
-          event.waitUntil(caches.open(CACHE).then(cache => cache.put(request, copy)).catch(() => {}));
+          event.waitUntil(caches.open(CACHE).then(cache => cache.put(key, copy)).catch(() => {}));
         }
         return response;
       } catch (_) {
-        return await (await caches.open(CACHE)).match(request)
-          || await (await caches.open(CACHE)).match(url.pathname)
-          || await (await caches.open(CACHE)).match("/") || Response.error();
+        const cache = await caches.open(CACHE);
+        return await cache.match(key) || await cache.match("/") || Response.error();
       }
     })());
     return;

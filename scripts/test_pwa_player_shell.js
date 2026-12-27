@@ -63,9 +63,10 @@ for (const mode of [{ios:true},{ios:false,touchApp:true},{ios:false},{ios:false,
       assert.equal(rest.style.height,'100dvh','rest shell ignores stale VisualViewport dimensions');
       const row=rules.find(rule=>rule.selectorText==='.app-shell .audio-player');
       assert.equal(row.style['grid-row'],'2');
-      assert.equal(rules.find(rule=>rule.selectorText==='.app-scroll').style.overflow,'auto');
+      assert.equal(w.getComputedStyle(scroll).overflowY, 'auto', 'the content pane scrolls vertically');
+      assert.equal(w.getComputedStyle(scroll).overflowX, 'hidden');
       assert.equal(rules.find(rule=>rule.selectorText==='.app-scroll').style.getPropertyValue('isolation'),'isolate','nested tag rows stay inside the content scroller');
-      assert.equal(rest.style['grid-template-rows'],'minmax(0, 1fr) auto');
+      assert.match(rest.style.gridTemplateRows, /^minmax\(0(?:px)?, 1fr\) auto$/);
       scroll.scrollTop=500;
       const input=d.createElement('input');scroll.append(input);input.focus();
       assert.ok(shell.classList.contains('has-keyboard-focus'));
@@ -453,6 +454,7 @@ test('installed playlist keeps the session alive across two hidden changes and s
     const songs=w.BHAKTI_SONGS.slice(0,2);
     const starts=[];
     let session=true;
+    audio.pause=()=>{if(!audio.paused) session=false;audio.paused=true;};
     const emit=name=>audio.dispatchEvent(new w.Event(name));
     audio.load=()=>{audio.ended=false;audio.currentTime=0;};
     audio.play=()=>{

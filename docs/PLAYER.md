@@ -28,9 +28,20 @@ rules are in [DESIGN_STANDARD.md](DESIGN_STANDARD.md).
   every explicit seek, cancellation, replacement or removal of the successor.
   A final track with repeat off must end normally. Preserve ordinary browser
   playback and never run a second or silent player.
-- **Stalls.** Allow 32 seconds without data or progress, then reconnect once at the same
-  position. A second stall waits for the listener. Offline, wait; do not skip. A ready but
-  frozen clock gets one reconnect. Never poll healthy background playback.
+- **Track changes.** Call `play()` on the existing element before reader loading.
+  Replacing a source invalidates its timers, promises and pending seek. Avoid an
+  extra native pause before loading the successor. A denied start requires a
+  gesture. A ready successor whose clock never moves gets one reload.
+- **Interrupted transfers.** Recovery belongs to the active request. Preserve the
+  current occurrence and latest seek. On a network error reconnect immediately,
+  then back off 3, 10, 30 and 60 seconds before offering manual retry. If every
+  source fails before metadata, let native fallback finish and retry selection
+  before treating the recording as unavailable. Wait offline without spending a
+  retry. A real online transition may wake a delayed retry. Cancel on Pause,
+  replacement or denial and suspend during a system interruption.
+- **Stalls.** Allow 32 seconds for incoming data. Progress events alone cannot
+  indefinitely postpone recovery. Bound the number of reloads without real
+  playback progress. Never poll healthy background playback.
 - **After an app switch.** An explicit Play seeks the paused recording to its own position
   inside the gesture. Issue `play()` synchronously from the media-session handler.
 - **Failed media.** Try the next source, then move forward; never loop on an unavailable list.
@@ -53,7 +64,7 @@ those were not tested.
 
 ## Still open
 
-- On an iPhone tapping the Lock Screen title opens the other project instead
+- On iOS, tapping the Lock Screen title can open another installed web app instead
   of Bhakti. The system chooses that destination, and WebKit bugs 267810, 318944 and 321673
   describe it. A fresh install, a new name and manifest changes all failed; do not repeat them.
 - The player drifting upward after rotation or restoration on an installed iPhone was rebuilt
@@ -61,3 +72,10 @@ those were not tested.
   viewport and player bounds together before changing anything.
 
 Earlier investigations: [player](history/PLAYER_RELIABILITY.md), [interface](history/UI_REPAIR_TASKS.md).
+
+## Accessible line controls
+
+Each line button names its start on the recording and the opening words in
+romanization. Keep the label short and include the time so that a returning
+refrain is distinguishable in a list of controls. Selecting ordinary words
+must never seek.

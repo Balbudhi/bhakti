@@ -9,7 +9,7 @@ const vm = require("node:vm");
 const path = require("node:path");
 const source = fs.readFileSync(path.join(__dirname, "../assets/song.js"), "utf8");
 const start = source.indexOf("function fmtTime(");
-const end = source.indexOf("function snapshotGlobals()", start);
+const end = source.indexOf("function snapshotGlobals(", start);
 function element() {
   const handlers = new Map();
   return {

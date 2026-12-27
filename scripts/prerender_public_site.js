@@ -39,7 +39,8 @@ function prerenderPublicSite(root) {
     // The pure render functions need no live DOM. Never invoke mount/playback.
     const context = vm.createContext({window: {}, document: {addEventListener() {}},
       location: {pathname: `/songs/${slug}/`}, localStorage: {getItem() {return null;}}});
-    vm.runInContext(fs.readFileSync(path.join(root, 'songs', slug, 'data.js'), 'utf8'), context, {timeout: 1000});
+    const dataPath = path.join(root, 'songs', slug, 'data.js');
+    vm.runInContext(fs.readFileSync(dataPath, 'utf8'), context, {timeout: 1000});
     const data = context.window;
     if (!data.SONG_META || !data.SONG_LINES || !Array.isArray(data.SONG_SEQUENCE) || !Array.isArray(data.SONG_TIMINGS)) {
       throw Error(`Incomplete static reader: ${slug}`);
@@ -54,6 +55,9 @@ function prerenderPublicSite(root) {
       .replace(/(<meta name="description" content=")[^"]*/, (_match, open) => open + escapeHtml(head.description));
     html = html.replace(songSlot, (_match, open, _empty, close) => open + content + close);
     fs.writeFileSync(page, html);
+    // Different recordings may share a title and artist. Bind the directory
+    // identity to the checked public copy only, before release hashes are made.
+    fs.appendFileSync(dataPath, `\nwindow.SONG_META.slug = ${JSON.stringify(slug)};\n`);
   }
 }
 
