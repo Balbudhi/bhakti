@@ -277,6 +277,20 @@
         "masterSha256": "fb736ef097cdb45f85e14d24671e21984c84c8bd105e393836dc0ccf3d20cf59"
       }
     ],
+    "aguner-parashmoni-chhonwao-prane": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/755bbc18d175e0c482818f2ac1b02d60fa8dd10d4c62bc0404f42d7a37746c38.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "755bbc18d175e0c482818f2ac1b02d60fa8dd10d4c62bc0404f42d7a37746c38",
+        "masterSha256": "e98c2c0091b7b5a47d56682def5d8ed35a0e0be942f5bb3d613705886a76ccd2"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/533ad9e2049d5485c4189cc32b61436e9eec1f4ccc9c8cb4029cf9708d56ad13.m4a",
+        "type": "audio/mp4",
+        "sha256": "533ad9e2049d5485c4189cc32b61436e9eec1f4ccc9c8cb4029cf9708d56ad13",
+        "masterSha256": "0ae86312ab2c144ad167e7fd52ee75e67f4a5ba5793a9c9c93658befd60ac83f"
+      }
+    ],
     "ahe-nila-saila": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ahe-nila-saila-2738dd3e5f05782513345ef2bf0e84f08f55e2f42a611ce82656fb25754be7ec.webm",
@@ -380,6 +394,48 @@
         "type": "audio/mp4",
         "sha256": "f7ca17e59d05862d2f5c734b3100d20cbcb3572d369597e131175e1051d1529d",
         "masterSha256": "d790cf0d5e77bb0ac6fb831491bd519b5d42209df39ec9f418127e9939ca22f0"
+      }
+    ],
+    "amar-hiyar-majhe-lukiyechhile": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c52fd920d41b4b01ee97602cc9068487866ec90256ca2c80b784870748fa75d2.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "c52fd920d41b4b01ee97602cc9068487866ec90256ca2c80b784870748fa75d2",
+        "masterSha256": "3387c8618851c3dcc8300f9b43e1f2160b1e313a04d65e4cbba1fe299bd959f1"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/45d5860013e921a8c3d61fe836481785ed9c91d32b803461c1e0d73704fc6eeb.m4a",
+        "type": "audio/mp4",
+        "sha256": "45d5860013e921a8c3d61fe836481785ed9c91d32b803461c1e0d73704fc6eeb",
+        "masterSha256": "f19117c178d30c77d4ca3890b674fb5289f62e474b8c26163f2478cd63b5bace"
+      }
+    ],
+    "amar-matha-nata-kare-dao-he": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7e827cd2fddf0cf3719c5115e58d66db06537a1cbd67a7cacc18b4b94e928da5.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "7e827cd2fddf0cf3719c5115e58d66db06537a1cbd67a7cacc18b4b94e928da5",
+        "masterSha256": "71801b668be9c7072da87a65cec74025e9ba7a33fc4df2e2a70fa47c9f869648"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1d774bbd98ff713aace0e134e3832aaa7f757f0b9552c5c4d3f188bf42fd0ae1.m4a",
+        "type": "audio/mp4",
+        "sha256": "1d774bbd98ff713aace0e134e3832aaa7f757f0b9552c5c4d3f188bf42fd0ae1",
+        "masterSha256": "d1bb969aba72be973f673d477fa334aabcdf4cb5700e94fb25964f1e5f7b76c2"
+      }
+    ],
+    "amar-praner-manush-achhe-prane": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8b66caca07e838eeccb5ec9cf9647a4e2c072918d362275ea04ebf9864d1657c.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "8b66caca07e838eeccb5ec9cf9647a4e2c072918d362275ea04ebf9864d1657c",
+        "masterSha256": "3399aefc4af1150d70c0cdaa2961a952fb4f2c6988e4019af3238c4f2e56507f"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b4bb4ffb299733c81ec03691243376d3f82c3760b2631cd186edafcd3aa53762.m4a",
+        "type": "audio/mp4",
+        "sha256": "b4bb4ffb299733c81ec03691243376d3f82c3760b2631cd186edafcd3aa53762",
+        "masterSha256": "d38a92c8222f3bcfd9e67787e6684e2c717f186241de0a438f20d7ffd5d36c8b"
       }
     ],
     "amar-sadh-na-mitilo": [
@@ -512,6 +568,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/anandache-dohi.m4a",
         "type": "audio/mp4",
         "sha256": "06f55d8a74fdaa81ebac2c257d3e02ddcdc9d35193fda6127900182eeb0e412b"
+      }
+    ],
+    "anandaloke-mangalaloke": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/436882ab3f29025878dcccc794dde27b6eb09b020cfbd494d410c637855a78a7.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "436882ab3f29025878dcccc794dde27b6eb09b020cfbd494d410c637855a78a7",
+        "masterSha256": "757ad973c0bbf102f278d78f20b8d91f44210a11561a332b75de177a179c0c36"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/77cda99f271a3e32186a2539871caffa6484065bee167d545c7f224bcfe4e26c.m4a",
+        "type": "audio/mp4",
+        "sha256": "77cda99f271a3e32186a2539871caffa6484065bee167d545c7f224bcfe4e26c",
+        "masterSha256": "ec5b21d667bf8c2ed8e33aef0fd8ed6db222afb2ef63dfcc039e5508b7ecf469"
       }
     ],
     "annapurna-stotram": [
@@ -2275,6 +2345,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ekdant-gajvadan-6111b0934db59bf980e93717d82f9828718f32b2d16c87b80c4e078914b92529.m4a",
         "type": "audio/mp4",
         "sha256": "6111b0934db59bf980e93717d82f9828718f32b2d16c87b80c4e078914b92529"
+      }
+    ],
+    "eki-labonye-purna-pran": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/60a1783451c06aec18a68b8c01dba3d782d80d596ced2a60b116810fc3f6d10f.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "60a1783451c06aec18a68b8c01dba3d782d80d596ced2a60b116810fc3f6d10f",
+        "masterSha256": "3ac54ecfd59c92127f7319423862fa6dc891c8068a97c33e66be54a9602a274c"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/99e2a1af7f0d5945aab1c1a0b0928c3a0178a4e305f0b746644707940837d99b.m4a",
+        "type": "audio/mp4",
+        "sha256": "99e2a1af7f0d5945aab1c1a0b0928c3a0178a4e305f0b746644707940837d99b",
+        "masterSha256": "3e0f25204dc35b94e1cfad7f928a8de03a6bd238890515ea05eab939b357e1c3"
       }
     ],
     "endaro-mahanubhavulu": [
@@ -6502,6 +6586,20 @@
         "type": "audio/mp4",
         "sha256": "f2cbb9d80fb4c9ce0dcfaa025edc0c28d08d9af1e007a5e7aa96f9f2eed81f0e",
         "masterSha256": "008661ca38a383a195084f890875cad6c4bdc56afdda0ffe3045d2360159dbb9"
+      }
+    ],
+    "nayan-tomare-pay-na-dekhite": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/abce1dc60d738edca2c19e9aae7a3c484c404fc3f59a86733b302758cb9e2b22.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "abce1dc60d738edca2c19e9aae7a3c484c404fc3f59a86733b302758cb9e2b22",
+        "masterSha256": "95f36a4516f92f5e736a042cb9459a506ef746ca03bc1d485420cbffa9c82b34"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/47345a6d206ff213f21188797be71e67c59e784909640479d870eb799bb1fbd5.m4a",
+        "type": "audio/mp4",
+        "sha256": "47345a6d206ff213f21188797be71e67c59e784909640479d870eb799bb1fbd5",
+        "masterSha256": "d7afa91a56804870fa409d674898a01736ed7a05bdc6720ca18e912d1541789b"
       }
     ],
     "neelakandhara-deva": [

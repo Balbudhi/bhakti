@@ -11515,6 +11515,75 @@ window.BHAKTI_SONGS = [
     "queueNumber": 498
   },
   {
+    "slug": "aguner-parashmoni-chhonwao-prane",
+    "queueId": "44f8d308",
+    "title": "Āguner Paraśamaṇi Chõẏāo Prāṇe",
+    "credit": "Rabindranath Tagore · Hemant Kumar",
+    "languageTags": [
+      "Bengali"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Aguner Parashmoni Chhonwao Prane",
+      "Aguner Poroshmoni Chhowao Prane",
+      "Aguner Parashmani Chhowao Prane",
+      "Aguner Parashmoni Chhoao Prane",
+      "Hemanta Mukherjee",
+      "Hemanta Mukhopadhyay",
+      "Rabindrasangeet",
+      "Gitabitan Puja 212",
+      "Aguner Parasamani Choyao Prane"
+    ],
+    "writer": "Rabindranath Tagore",
+    "singer": "Hemant Kumar",
+    "composer": "Rabindranath Tagore",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/755bbc18d175e0c482818f2ac1b02d60fa8dd10d4c62bc0404f42d7a37746c38.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/533ad9e2049d5485c4189cc32b61436e9eec1f4ccc9c8cb4029cf9708d56ad13.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 936
+  },
+  {
+    "slug": "amar-hiyar-majhe-lukiyechhile",
+    "queueId": "6681f16a",
+    "title": "Āmār Hiẏār Mājhe Lukiẏe Chile",
+    "credit": "Rabindranath Tagore · Hemant Kumar",
+    "languageTags": [
+      "Bengali"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Amar Hiyar Majhe Lukiyechhile",
+      "Amar Hiyar Majhe Lukiye Chile",
+      "Amar Hiyar Majhe Lukiye Chhile",
+      "Aamar Hiyar Majhe",
+      "Hemanta Mukherjee",
+      "Hemanta Mukhopadhyay",
+      "Rabindrasangeet",
+      "Gitabitan Puja 50"
+    ],
+    "writer": "Rabindranath Tagore",
+    "singer": "Hemant Kumar",
+    "composer": "Rabindranath Tagore",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c52fd920d41b4b01ee97602cc9068487866ec90256ca2c80b784870748fa75d2.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/45d5860013e921a8c3d61fe836481785ed9c91d32b803461c1e0d73704fc6eeb.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 937
+  },
+  {
     "slug": "sawan-gagane-ghor-ghanaghata",
     "queueId": "f16954e4",
     "title": "Śāona Gagane Ghora Ghanaghaṭā",
@@ -13298,6 +13367,40 @@ window.BHAKTI_SONGS = [
     "queueNumber": 625
   },
   {
+    "slug": "amar-matha-nata-kare-dao-he",
+    "queueId": "5b7a1df2",
+    "title": "Āmār Māthā Nata Kare Dāo He",
+    "credit": "Rabindranath Tagore · K. Mullick",
+    "languageTags": [
+      "Bengali"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Amar Matha Nata Kare Dao He",
+      "Amar Matha Noto Kore Dao He",
+      "Amar Matha Nata Kare Dao Hey",
+      "K Mullick",
+      "K Mallik",
+      "Gitanjali 1",
+      "Gitabitan Puja 492",
+      "Rabindrasangeet"
+    ],
+    "writer": "Rabindranath Tagore",
+    "singer": "K. Mullick",
+    "composer": "Rabindranath Tagore",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7e827cd2fddf0cf3719c5115e58d66db06537a1cbd67a7cacc18b4b94e928da5.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1d774bbd98ff713aace0e134e3832aaa7f757f0b9552c5c4d3f188bf42fd0ae1.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 938
+  },
+  {
     "slug": "shri-anjaneyam-shlokam",
     "queueId": "a72ef5d4",
     "title": "Śrī Āñjaneyaṃ",
@@ -13410,6 +13513,39 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śiva",
     "queueNumber": 417
+  },
+  {
+    "slug": "nayan-tomare-pay-na-dekhite",
+    "queueId": "a74230ec",
+    "title": "Naẏan Tomāre Pāẏ Nā Dekhite",
+    "credit": "Rabindranath Tagore · Kallol Ghoshal",
+    "languageTags": [
+      "Bengali"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Nayan Tomare Pay Na Dekhite",
+      "Noyon Tomare Pay Na Dekhite",
+      "Nayono Tomare Paay Na Dekhite",
+      "Royecho Noyone Noyone",
+      "Gitabitan Puja 487",
+      "Rabindrasangeet",
+      "Brahmasangeet"
+    ],
+    "writer": "Rabindranath Tagore",
+    "singer": "Kallol Ghoshal",
+    "composer": "Rabindranath Tagore",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/abce1dc60d738edca2c19e9aae7a3c484c404fc3f59a86733b302758cb9e2b22.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/47345a6d206ff213f21188797be71e67c59e784909640479d870eb799bb1fbd5.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 942
   },
   {
     "slug": "kachi-che-kaya-thari",
@@ -17314,6 +17450,38 @@ window.BHAKTI_SONGS = [
     "musicDirector": "Sumadhur Anooru & Manjari Chandrashekar",
     "subtitle": "Viṣṇu",
     "queueNumber": 902
+  },
+  {
+    "slug": "eki-labonye-purna-pran",
+    "queueId": "423fad7c",
+    "title": "Eki Lābaṇye Pūrṇa Prāṇa",
+    "credit": "Rabindranath Tagore · Manomay Bhattacharya",
+    "languageTags": [
+      "Bengali"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Eki Labonye Purna Pran",
+      "Eki Labanye Punno Prano",
+      "Rabīndranāth Ṭhākur",
+      "Rabindrasangeet",
+      "Gitabitan Puja 539",
+      "Eki Labanye Purna Prana"
+    ],
+    "writer": "Rabindranath Tagore",
+    "singer": "Manomay Bhattacharya",
+    "composer": "Rabindranath Tagore",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/60a1783451c06aec18a68b8c01dba3d782d80d596ced2a60b116810fc3f6d10f.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/99e2a1af7f0d5945aab1c1a0b0928c3a0178a4e305f0b746644707940837d99b.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 941
   },
   {
     "slug": "mana-calo-nija-niketane",
@@ -21975,6 +22143,39 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śakti",
     "queueNumber": 638
+  },
+  {
+    "slug": "anandaloke-mangalaloke",
+    "queueId": "70e82c59",
+    "title": "Ānandaloke Maṅgalāloke",
+    "credit": "Rabindranath Tagore",
+    "languageTags": [
+      "Bengali"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Anandaloke Mangalaloke",
+      "Anandaloke Mangaloke",
+      "Anandaloke Mongolaloke",
+      "Anondoloke Mongolaloke",
+      "Rabindra Sangeet",
+      "Inreco Bangla",
+      "আনন্দলোকে মঙ্গললোকে"
+    ],
+    "writer": "Rabindranath Tagore",
+    "singer": "",
+    "composer": "Rabindranath Tagore",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/436882ab3f29025878dcccc794dde27b6eb09b020cfbd494d410c637855a78a7.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/77cda99f271a3e32186a2539871caffa6484065bee167d545c7f224bcfe4e26c.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 940
   },
   {
     "slug": "venkatachala-nilayam",
@@ -29256,6 +29457,40 @@ window.BHAKTI_SONGS = [
     "queueNumber": 289
   },
   {
+    "slug": "amar-praner-manush-achhe-prane",
+    "queueId": "0a9a1762",
+    "title": "Āmār Prāṇer Mānuṣ Āche Prāṇe",
+    "credit": "Rabindranath Tagore · Suchitra Mitra",
+    "languageTags": [
+      "Bengali"
+    ],
+    "subjectTags": [],
+    "searchAliases": [
+      "Amar Praner Manush Achhe Prane",
+      "Amar Praner Manush Ache Prane",
+      "Aamar Praner Manush",
+      "Amar Praner Manush",
+      "Rabindrasangeet",
+      "Gitabitan Puja 549",
+      "Baul",
+      "Amar Praner Manus Ache Prane"
+    ],
+    "writer": "Rabindranath Tagore",
+    "singer": "Suchitra Mitra",
+    "composer": "Rabindranath Tagore",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/8b66caca07e838eeccb5ec9cf9647a4e2c072918d362275ea04ebf9864d1657c.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b4bb4ffb299733c81ec03691243376d3f82c3760b2631cd186edafcd3aa53762.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "queueNumber": 939
+  },
+  {
     "slug": "dake-aahe-jagannath",
     "queueId": "5809bc7f",
     "title": "Ḍāke Āhe Jagannātha",
@@ -34676,4 +34911,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "5958774311d3f883285df6471b6156c21f52b60202b44bb89db932761dd3fcf1";
+window.BHAKTI_SHUFFLE_REVISION = "c4d8b662387c7a271a4ba29d2b5207e8f7a855d99da2c58e2e3be13a11a51f97";
