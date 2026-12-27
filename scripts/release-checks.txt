@@ -1,6 +1,9 @@
 # Run after assembly via song.py check. One argv per line, no shell expansion.
 # Tests named performance or scaling run alone after the parallel checks.
 node scripts/test_library_filters.js
+node scripts/test_preface_interactions.js
+node scripts/test_tooltip_interactions.js
+node scripts/test_popup_placement.js
 node scripts/test_library_search.js
 node scripts/test_lyric_search.js
 node scripts/test_search_titles.js
@@ -70,6 +73,8 @@ node scripts/test_reader_identity.js
 deno run --allow-read=./_site --allow-net=127.0.0.1 scripts/test_service_worker_cache.mjs
 node scripts/test_owner_ui.js
 python3 -m unittest discover -s hosting/owner -p 'test_*.py'
+python3 scripts/test_source_before_gloss.py
+python3 scripts/test_trim_reconciliation.py
 python3 scripts/test_song_draft.py
 python3 scripts/test_song_audio_sources.py
 python3 scripts/test_publish_media_release.py

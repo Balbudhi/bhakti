@@ -425,6 +425,13 @@ class HistoricalSourceGate(unittest.TestCase):
         self.fixture = DiscoveredBeforeWriter()
         self.fixture.setUp(); self.addCleanup(self.fixture.doCleanups)
         self.case = self.fixture.case
+        # Exercise the original request. A new lexical policy intentionally
+        # selects another route, so it cannot test the saved attempt below.
+        policy = pipeline.bhakti_translation_policy
+        rules = (HERE/'fixtures/source_before_gloss/translation-v8.txt').read_text()
+        frozen_policy = patch.multiple(policy, POLICY_VERSION=8, RULES=rules)
+        frozen_policy.start()
+        self.addCleanup(frozen_policy.stop)
         import bhakti_model_routes as routes
         self.case.options.model = routes.FLASH_MODEL
         self.case.options.pro_model = routes.FLASH_MODEL

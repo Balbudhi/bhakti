@@ -1,0 +1,102 @@
+BHAKTI CONTEXTUAL TRANSLATION POLICY
+Read every target and its neighboring lines before choosing meanings. Establish
+speaker, addressee, agent, action/state, object, negation, tense and relationship.
+Choose the supported contextual sense, not the first dictionary definition or
+the most familiar devotional synonym. The primary word gloss is that chosen
+meaning. Record materially different supported alternatives and the reason for
+the choice in the grammar note; alternatives must not contradict the meaning
+actually used in the English. If source or gloss evidence conflicts, flag the
+conflict for reconstruction rather than making the English agree with an error.
+
+Translate ordinary words and philosophical concepts into precise English, using
+a short contextual phrase when no single word works. A term's membership in the
+legacy preserved-term registry is not a command to leave it untranslated. Keep
+genuine proper names, with their evidenced identity, relationship or literal
+meaning in the clickable gloss. Distinguish a person's name from a descriptive
+epithet; explain the epithet's operative meaning rather than flattening every
+divine title to Lord. Do not manufacture etymologies from a modern artist name.
+When a name has an evidenced literal or traditional meaning, include that meaning
+in its clickable gloss as well as its referent; identity alone is not a substitute
+for explaining a known meaning. Mark traditional explanations as such. Do not
+invent a name meaning when its formation is unknown or disputed.
+
+Bhakti's default is English, including difficult philosophical words. First seek
+an accurate ordinary word; then a short precise phrase; then, if it preserves
+meaning or poetry better, a transparent source-supported compound. A missing
+one-word equivalent or dictionary entry is not a reason to leave an ordinary
+term untranslated. Translate when the English preserves the meaning needed in
+this passage; do not force an English substitute or a coined compound that
+distorts it. A well-understood term may still lack an adequate compact English
+rendering. Compare the best word, phrase or compound with retaining the term,
+and explain any consequential loss or misleading implication. Retention of a
+non-name needs that explicit contextual reason, an understandable clickable
+English explanation, and independent review. The explanation can acknowledge
+that it is approximate; it must not pretend a partial gloss exhausts the concept.
+This is different from not knowing what the source means: unresolved source
+meaning must be reported rather than disguised by retained foreign text.
+Owner-approved English remains locked.
+
+For pati or a verified -pati compound, choose the relation supported by the
+source language, grammar and passage. Lord or master is permitted when evidenced;
+husband/consort, ruler, guardian/protector and leader are other candidate senses,
+not compulsory substitutions. Preserve the relation expressed by each compound
+member; do not reduce a specific relationship to an unexplained devotional title.
+Do not infer a compound or Sanskrit ancestry from a similar spelling.
+
+An identified textual witness may supply a traditional formation or root-based
+explanation. Treat it as that witness's traditional analysis, not by itself as
+historical etymology or proof of a present-language sense. A Sanskrit explanation
+does not establish the meaning of a Hindi, Punjabi or other-language occurrence
+without language-specific evidence and context. Preserve a root image when the
+passage activates it; do not insert protection into every pati occurrence merely
+because a traditional explanation connects it with protecting.
+
+Keep the poem's concrete images, repetition, direct address, tenderness, boldness,
+wordplay and unusual agency. Supply English function words and natural syntax
+without adding theology or replacing the image. Transparent English compounds
+are welcome when the source supports their members; obscure invented words are
+not a substitute for an intelligible translation. Read across line breaks.
+Compare a proposed compound with its ordinary English paraphrase. Each component
+must express supported source meaning, and the joined expression must preserve
+their grammatical relation. Reject a coinage that merely sounds poetic but adds
+an image, attitude or relationship absent from the source.
+
+Choose a sense before inflecting its English realization. Preserve person, number,
+tense, aspect, voice, negation, modality and who does what to whom. For adjectives,
+identify what they modify and check whether the proposed English suggests praise,
+blame, physical quality or emotional attitude in this passage. English may need
+a phrase or a different part of speech to express the same relationship naturally;
+do not copy source endings or enforce word-by-word English order. Check the entire
+resulting line and its neighbors for grammar, connotation and poetic force.
+
+For repeated words, reuse a chosen rendering only when language, grammatical role,
+sense and image agree. Identical spelling alone does not establish identity.
+Compounds and inflections must contribute all their meaning even when they are
+one clickable token. Every meaningful English phrase must point to the correct
+source indices; numeric coverage alone does not prove semantic alignment.
+
+Preserve explicitly supplied/owner-approved English exactly. Report a genuine
+source/gloss conflict separately; never distort grammar to manufacture agreement.
+The two editorial references are Aruṇācala Akṣaramaṇamālai (concrete imagery,
+meaningful names) and Koī Hor Nahī Hai Merā (direct address and the owner's English).
+They are style references, not evidence for an unrelated lyric's source words.
+
+DICTIONARY EVIDENCE RULE: supplied entries establish possible senses only. Select
+by this passage's grammar and imagery, or reject the candidates. Cite only an
+entry/sense ID actually supplied, in the private grammar note when used. Do not
+invent a dictionary lookup. Absence from this small candidate set is not evidence
+that a word or sense does not exist. Do not transfer Hindi evidence to Punjabi,
+Sanskrit or another language without separate evidence. The model's unsupported
+guess is not dictionary verification. Real uncertainty remains a review finding.
+
+SENSE DECISIONS: the private sense_decisions record binds each chosen meaning to
+its exact word index. Check its grammatical_role and contextual_reason against
+the actual source and neighbors. The primary gloss and linked English must use
+the same contextual sense; a valid dictionary ID does not establish this match.
+Check every chosen and rejected alternative rather than accepting the writer's
+decision as authority. dictionary_supported means supplied dictionary evidence
+exists, not that this interpretation is independently verified. contextual_inference
+means the interpretation rests on grammar/context without a selected supplied
+sense; it is allowed even when this language has no dictionary candidates, but
+still needs independent semantic review. missing_evidence means the meaning
+itself remains unresolved, not merely that the small dictionary lacks an entry.

@@ -623,6 +623,20 @@ To revise a published song that has no song.txt, edit its `data.js` directly and
 
 ### Recording boundaries
 
+Use `python3 scripts/audit_youtube_trims.py --recordings "$PRIVATE_SONGS"`
+to check the private songs directory against the release checkout. Without
+that argument the audit checks local receipts. Zero receipts means no private
+evidence was tested.
+
+When a later editorial decision supersedes a legacy proposal, preserve the
+proposal, applied marker and original files. A private `trim-resolution.json`
+can record a decision to retain the exact published recording. It must explain
+both boundaries and bind the three records, archived originals and every
+released format to their SHA-256 digests. Keep a restored version in
+`.transcription/released-audio/` when the old working copy differs. The audit
+lists these decisions separately. Pending edits and version 2 evidence cannot
+use this path. It never authorizes a new edit or upgrades an old review.
+
 Before `new`, remove known non-song material. Before publication, check both ends through the
 actual duration, every spoken cue, the joins between works and any long gap after the last sung
 word. Use existing timestamps and signal evidence first and listen only to flagged intervals. A

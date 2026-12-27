@@ -50,8 +50,8 @@ to it, and a finished plan or dated review moves to `docs/history/`.
 ## Before release
 
 - `python3 scripts/song.py check` runs the [public release checks](scripts/release-checks.txt). It
-  publishes nothing and calls no paid model. `release` runs it for you. In the main checkout six
-  old trim records are known to fail ([list](docs/OPEN_ITEMS.md)); anything else is new.
+  publishes nothing and calls no paid model. `release` runs it for you. Run the [private trim audit](docs/ADD_A_SONG.md#recording-boundaries)
+  against retained evidence when available. A clean checkout has no private receipts.
 - Test the changed behavior through its caller, including failure and recovery. Add durable
   release checks to the manifest. The separate Go tests and tool requirements are in
   [the README](README.md#tests-and-corrections). Review staged paths for [sensitive data](SECURITY.md).
