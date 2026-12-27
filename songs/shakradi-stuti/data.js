@@ -45,7 +45,8 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "v2-b": "In the battle story, streams of light from the gods meet and take the shape of a woman. Śiva’s light becomes her face, Viṣṇu’s her arms and Brahmā’s her feet."
+    "v2-b": "In the battle story, streams of light from the gods meet and take the shape of a woman. Śiva’s light becomes her face, Viṣṇu’s her arms and Brahmā’s her feet.",
+    "v35-a": "In the next episode, Pārvatī asks the gods whom they are praising. A goddess emerges from Pārvatī’s own body and answers, “They are praising me.”"
   }
 };
 

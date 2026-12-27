@@ -31,7 +31,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v2-c": "In the Śiva Purāṇa the elephant demon Gajāsura asks a boon of the very god who has pierced him. He asks Śiva to wear his hide, now made holy by the fire of Śiva’s trident."
+  }
 };
 
 window.SONG_LINES = {

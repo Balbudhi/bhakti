@@ -36,7 +36,8 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "imageNotes": {
     "v6-b": "In the story the gods send Kāma to disturb Śiva’s meditation with his flower arrows. The fire of Śiva’s third eye burns him to ashes, and the poet makes Kāma himself the offering to that fire.",
-    "v8-b": "The clouded night and the blue lotuses in the next verse both picture Śiva’s dark throat. In the story it turned blue when he drank the poison that rose from the churning ocean."
+    "v8-b": "The clouded night and the blue lotuses in the next verse both picture Śiva’s dark throat. In the story it turned blue when he drank the poison that rose from the churning ocean.",
+    "v4-c": "In the Śiva Purāṇa the elephant demon Gajāsura asks a boon of the very god who has pierced him. He asks Śiva to wear his hide, now made holy by the fire of Śiva’s trident."
   }
 };
 

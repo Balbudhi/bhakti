@@ -93,7 +93,9 @@ window.SONG_META = {
     "c19": "In the Rāmcaritmānas, Sītā recognises the ring engraved with Rāma’s name. Hanumān tells her that Rāma gave it to him as a token for her.",
     "n11a": "After Rāma broke Śiva’s bow, Paraśurāma challenged him to draw Viṣṇu’s. In Tulsīdās’s telling, the bow itself went to Rāma and Paraśurāma folded his hands in reverence.",
     "n17b": "Bharata places Rāma’s sandals on the throne. While Rāma lives in the forest, Bharata governs in his name.",
-    "n30b": "Sītā gives Hanumān a story Rāma will recognise. When a crow wounded her, Rāma sent a blade of grass after it as a weapon, then spared the bird when it sought his protection."
+    "n30b": "Sītā gives Hanumān a story Rāma will recognise. When a crow wounded her, Rāma sent a blade of grass after it as a weapon, then spared the bird when it sought his protection.",
+    "n5b": "Mārīca survives this encounter. In Tulsīdās’s telling, Rāma’s arrow hurls him across the sea, and he returns later disguised as the golden deer.",
+    "n47a": "In the Rāmāyaṇa, Rāma tells his brothers he knows that Sītā is innocent. Yet, fearing the slander that has spread about her captivity, he orders Lakṣmaṇa to leave her near Vālmīki’s hermitage."
   }
 };
 

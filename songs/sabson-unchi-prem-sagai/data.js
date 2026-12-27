@@ -38,7 +38,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "barber": "In the Bhaktamāl, the barber Sen is so absorbed in the company of saints that he forgets his duty to the king. The Lord takes Sen’s form and goes to serve the king in his place."
+    "barber": "The Bhaktamāl tells how the Lord took the barber Sen’s place and anointed the king with oil. Rāmabhadrācārya explains that Sen lost track of time in the company of saints."
   }
 };
 

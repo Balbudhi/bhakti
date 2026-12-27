@@ -50,7 +50,8 @@ window.SONG_META = {
     "m-b": "A ripe cucumber comes free of the vine without a struggle. The prayer asks to slip free of death’s hold just as easily.",
     "c6a": "Why does Indra keep returning? The Taittirīya Saṃhitā explains that by taking the second place in every pair, Indra receives the largest share of the offering.",
     "n1a": "The Taittirīya Saṃhitā explains where the counting stops. The odd numbers reach 33, the number of the gods, and the multiples of four reach 48, the number of syllables in a verse in the Jagatī metre.",
-    "j1": "Sāyaṇa also reads these twelve names, from Food to Overlord, as the twelve months beginning with Caitra. Together they make up the year."
+    "j1": "Sāyaṇa also reads these twelve names, from Food to Overlord, as the twelve months beginning with Caitra. Together they make up the year.",
+    "y1j": "Sāyaṇa distinguishes two sacrifices. The worshipper asks that the rite being performed now give a future sacrifice the power to achieve its purpose."
   }
 };
 

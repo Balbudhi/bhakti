@@ -51,7 +51,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v2-c": "Śiva catches Gaṅgā in his hair to soften her fall to earth. The poison in his throat rose from the ocean when the gods and demons churned it, and he drank it to save living beings."
+  }
 };
 
 window.SONG_LINES = {

@@ -50,7 +50,8 @@ window.SONG_META = {
   "sourceNote": "Gurū Granth Sāhib · Aṅg 6 · Japu Jī Sāhib · Pauṛī 27.",
   "musicDirector": "Bhai Nirmal Singh Khalsa",
   "imageNotes": {
-    "kete-raag-1": "An old way of grouping melodies imagines them as families. The wives of a rāga are rāgiṇīs, melodies in their own right."
+    "kete-raag-1": "An old way of grouping melodies imagines them as families. The wives of a rāga are rāgiṇīs, melodies in their own right.",
+    "gaveh-tuhno-pawan": "How can wind, water and fire sing? Sahib Singh explains that the elements praise their Maker by moving in accord with his will."
   }
 };
 

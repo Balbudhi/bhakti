@@ -38,7 +38,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "q1": "The song echoes the Śiva Purāṇa’s list of twelve jyotirliṅgas, Śiva’s forms as liṅgas of light. Both begin with Somanātha, Mallikārjuna and Mahākāla."
+  }
 };
 
 window.SONG_LINES = {

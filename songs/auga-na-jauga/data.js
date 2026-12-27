@@ -121,7 +121,10 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "writerAttribution": "Poet (main song)",
-  "musicDirector": "Nasir Hasan"
+  "musicDirector": "Nasir Hasan",
+  "imageNotes": {
+    "girah-maut-aake": "Rūmī explains dying before death as the end of the separate “I”. When a child grows up, childhood dies, yet the person lives on."
+  }
 };
 
 window.SONG_LINES = {

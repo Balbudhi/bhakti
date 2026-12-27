@@ -32,7 +32,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v1-c": "In the Bhāgavata, Śiva swallows the poison from the churning of the ocean to save living beings. The blue it leaves on his throat is the mark of that mercy."
+  }
 };
 
 window.SONG_LINES = {

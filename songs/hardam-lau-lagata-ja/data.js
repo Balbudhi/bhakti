@@ -35,7 +35,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "truth": "Rūmī hears the utmost humility in Manṣūr’s cry “I am the Truth.” In his account, Manṣūr’s sense of a separate self has vanished and only God remains."
+  }
 };
 
 window.SONG_LINES = {

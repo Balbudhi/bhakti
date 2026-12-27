@@ -42,7 +42,8 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "imageNotes": {
     "v1-a": "In the story the demons win a boon that makes their cities almost impossible to destroy. Śiva must strike all three with one arrow at the moment they come together after a thousand years.",
-    "v4-a": "Bhaga signalled with his eyes as Dakṣa cursed Śiva. In the story he loses those very eyes when Śiva’s followers break up the sacrifice."
+    "v4-a": "Bhaga signalled with his eyes as Dakṣa cursed Śiva. In the story he loses those very eyes when Śiva’s followers break up the sacrifice.",
+    "v3-a": "In the Śiva Purāṇa the elephant demon Gajāsura asks a boon of the very god who has pierced him. He asks Śiva to wear his hide, now made holy by the fire of Śiva’s trident."
   }
 };
 

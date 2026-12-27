@@ -33,7 +33,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "l15": "In two couplets of Kabīr, the true Guru draws his bow and shoots with love. The arrow that stays lodged within the disciple is the Guru’s Word."
+  }
 };
 
 window.SONG_LINES = {

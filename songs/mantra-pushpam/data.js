@@ -33,7 +33,8 @@ window.SONG_META = {
   "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy",
   "imageNotes": {
     "p3": "Sāyaṇa describes the moon as filled with nectar and sprung from water. That is why he calls it the flower of the waters.",
-    "agni1": "How can fire and water each support the other? Sāyaṇa distinguishes the fire from which the waters arose at creation from the fire we see in a world that arose from water."
+    "agni1": "How can fire and water each support the other? Sāyaṇa distinguishes the fire from which the waters arose at creation from the fire we see in a world that arose from water.",
+    "nau1": "Sāyaṇa asks how a boat can stand firm when it must travel back and forth across a river. He reads this boat as all the worlds together, resting motionless on the waters that sustain them."
   }
 };
 

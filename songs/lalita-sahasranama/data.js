@@ -43,12 +43,14 @@ window.SONG_META = {
   "imageNotes": {
     "n1": "This is nyāsa. As the syllables are spoken over the fingers and then the body, the worshipper imagines the deity present in each part.",
     "v10-a": "Bhāskararāya sees the sixteen syllables of the Goddess’s mantra as sixteen sprouts. Each puts out two leaves, making thirty-two teeth.",
-    "v22-b": "Four gods form the legs of her throne and Sadāśiva its cushion. The hymn later calls them five corpses because without their divine powers they cannot act.",
+    "v22-b": "Bhāskararāya says four gods form the legs of the throne and Sadāśiva its cushion. Without their divine powers all five lie as still as corpses.",
     "v31-a": "Viśukra hurled a stone slab engraved with a magic diagram into the Goddess’s army to prevent its victory. Gaṇeśa broke the spell by smashing the slab.",
     "v32-a": "Bhaṇḍa’s weapon has brought forth a whole host of demons. To fight them Lalitā brings forth Viṣṇu’s ten incarnations, one from each fingernail.",
-    "v68-a": "Bhāskararāya pictures the Vedas as a woman with the Upaniṣads at the parting of her hair. Even they can convey only a speck of the Goddess’s greatness.",
+    "v68-a": "Bhāskararāya pictures the Vedas as a woman whose hair parting is the Upaniṣads. The speck of dust suggests how little even the Vedas can say directly about the Goddess.",
     "v98-a": "Here the worshipper pictures the Goddess as seven Yoginīs, one in each centre of the body. The hymn moves down from the throat to the root, then up to the brow and crown.",
-    "v120-b": "Dakṣa insulted Śiva and his daughter Satī gave up her life. Bhāskararāya explains that her death brought about the destruction of the sacrifice, so the hymn credits her with it."
+    "v120-b": "When Dakṣa insulted Śiva, Dakṣa’s daughter Satī gave up her life. Bhāskararāya says the hymn credits her with destroying the sacrifice because her death prompted Śiva to act.",
+    "v34-a": "In the story Bhāskararāya tells, Bhaṇḍa was fashioned from the ashes of Kāma, the god of love. Once Lalitā has destroyed Bhaṇḍa, she brings Kāma back to life at the gods’ request.",
+    "v88-b": "In the story, the Goddess sends Śiva to tell Śumbha and Niśumbha to give the gods back their kingdom and return to the netherworld if they want to live."
   }
 };
 

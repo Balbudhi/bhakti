@@ -32,7 +32,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "eye": "The Bṛhadāraṇyaka Upaniṣad poses the same puzzle. The one who dwells within the eye is unknown to the eye, for how could you see the very one who sees?"
+  }
 };
 
 window.SONG_LINES = {

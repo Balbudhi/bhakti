@@ -34,7 +34,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "verse-4-1": "In a story of Śirḍī, a woman gives a hungry dog a piece of her bread. Later Bābā thanks her for feeding him and tells her that he and the dog are one."
+    "verse-4-1": "In a story of Śirḍī, a woman gives a hungry dog a piece of her bread. Later Bābā tells her she has fed him, for he and the dog are one."
   }
 };
 

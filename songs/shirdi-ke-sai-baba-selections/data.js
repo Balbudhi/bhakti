@@ -86,7 +86,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "bank": "In Rāmabhadrācārya’s account, Rāma comes to Citrakūṭ as a boy and marks Tulsīdās’s forehead with sandal paste. Hanumān, disguised as a parrot, recites the couplet to help Tulsīdās recognise him."
+  }
 };
 
 window.SONG_LINES = {

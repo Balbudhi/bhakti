@@ -38,10 +38,11 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "v66-a": "Dakṣa left Śiva out of his sacrifice. In the Bhāgavata story, when Satī gives up her life over the insult to her husband, Śiva sends a warrior to destroy the sacrifice.",
-    "v101-a": "In traditional gem lore, certain elephants of Airāvata’s line were said to bear luminous pearls in the rounded temples of their heads. One such pearl is her nose jewel.",
+    "v66-a": "In the Bhāgavata, Dakṣa insults Śiva by excluding him from the sacrifice. When Dakṣa’s daughter Satī gives up her life in protest, Śiva sends a warrior to destroy the rite.",
+    "v101-a": "Ancient gem lore tells of elephants in Airāvata’s line that bore luminous pearls in the rounded bulges of their foreheads. One such pearl adorns her nose.",
     "v108-b": "In this image of yoga the Goddess rises as Kuṇḍalinī through six centres of the subtle body to meet Śiva in the thousand-petalled lotus at the crown of the head.",
-    "v149-a": "In one form of mantra recitation, the letters themselves serve as beads. The worshipper goes through them in order and then in reverse, repeating the mantra with each one."
+    "v149-a": "In one form of mantra recitation, the letters themselves serve as beads. The worshipper goes through them in order and then in reverse, repeating the mantra with each one.",
+    "v54-a": "In the story, the Goddess sends Śiva to tell Śumbha and Niśumbha to give the gods back their kingdom and return to the netherworld if they want to live."
   }
 };
 

@@ -30,7 +30,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "nandighosa-rathe-rahi": "In the Skanda Purāṇa the very sight of Jagannātha, his brother and his sister riding their chariots can set devotees free, both on the way to Guṇḍicā and on the way back."
+  }
 };
 
 window.SONG_LINES = {

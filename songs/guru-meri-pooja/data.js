@@ -89,7 +89,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "l9": "Sahib Singh reads the water the disciple drinks as the life-giving Name. In the next verse of the full hymn, the dust of the Guru’s feet washes away the grime of pride."
+  }
 };
 
 window.SONG_LINES = {

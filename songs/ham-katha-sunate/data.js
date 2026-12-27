@@ -55,7 +55,10 @@ window.SONG_META = {
       "poet": "Ravindra Jain",
       "note": ""
     }
-  ]
+  ],
+  "imageNotes": {
+    "v4-nishkalank-sita": "In the Rāmāyaṇa, people question Sītā’s faithfulness because Rāvaṇa held her captive. Rāma tells his brothers that he knows in his heart she is innocent."
+  }
 };
 
 window.SONG_LINES = {

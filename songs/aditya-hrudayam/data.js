@@ -60,7 +60,7 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "imageNotes": {
     "v11a": "In the Bhāgavata, Aruṇa harnesses seven horses to the Sun’s chariot. They bear the names of Vedic metres, beginning with Gāyatrī.",
-    "v15b": "The hymn calls the Sun Āditya. The Bṛhadāraṇyaka Upaniṣad speaks of twelve Ādityas and identifies them with the months of the year."
+    "v15b": "The Tilaka commentary reads the Sun’s twelve forms as the twelve months of the year. The Bṛhadāraṇyaka Upaniṣad calls the months the twelve Ādityas."
   }
 };
 

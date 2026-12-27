@@ -41,7 +41,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "neem": "In a story of Śirḍī the villagers first see the young Sāī seated under a neem tree. A hymn to him pictures the bitter tree dripping with nectar because he dwells there."
+  }
 };
 
 window.SONG_LINES = {

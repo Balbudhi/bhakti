@@ -49,7 +49,8 @@ window.SONG_META = {
     "v3-a": "Indra sent a storm against the cowherds, but Kṛṣṇa lifted Mount Govardhana with one hand to shelter them and their cattle. Humbled, Indra touched his crown to Kṛṣṇa’s feet.",
     "v3-b": "Brahmā hid the calves and the cowherd boys, only to find them all still playing with Kṛṣṇa. Kṛṣṇa himself had become each boy and each calf.",
     "v7-a": "In the Bhāgavata, Kṛṣṇa sees that the power of his own clan still weighs on the earth. He lets the sages’ curse take effect, and the Yadus turn on one another.",
-    "v8-b": "Jarā mistakes Kṛṣṇa’s foot for a deer and shoots. When the hunter falls at his feet in terror, Kṛṣṇa reassures him that the shot fulfilled Kṛṣṇa’s own wish."
+    "v8-b": "Jarā mistakes Kṛṣṇa’s foot for a deer and shoots. When the hunter falls at his feet in terror, Kṛṣṇa reassures him that the shot fulfilled Kṛṣṇa’s own wish.",
+    "v6-c": "In the Mahābhārata, Bhīṣma says the arrows cause him too much pain to teach. Kṛṣṇa relieves him, and Bhīṣma invites Yudhiṣṭhira to ask him about dharma."
   }
 };
 

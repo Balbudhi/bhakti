@@ -40,7 +40,7 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "ensemble": "Sounds of Isha",
   "imageNotes": {
-    "gagan-mein-aawaz": "A longer version of this song pairs the sound in the sky with music within the body, the sound of breath flowing in and out."
+    "gagan-mein-aawaz": "In another song, Kabīr asks why we roam the forest when we miss what happens within. There too the sky resounds, and the string that plays is Suṣumnā, the central channel of the body."
   }
 };
 

@@ -57,7 +57,8 @@ window.SONG_META = {
   ],
   "singerGroup": true,
   "imageNotes": {
-    "line_02": "The Goddess is the very sleep that holds Viṣṇu. When Brahmā praises her, she leaves Viṣṇu’s eyes and body, and he wakes to fight the two demons."
+    "line_02": "The Goddess is the very sleep that holds Viṣṇu. When Brahmā praises her, she leaves Viṣṇu’s eyes and body, and he wakes to fight the two demons.",
+    "line_06": "In the Devīmāhātmya, Pārvatī asks the gods whom they are praising. A goddess emerges from Pārvatī’s own body and answers, “They are praising me.”"
   }
 };
 

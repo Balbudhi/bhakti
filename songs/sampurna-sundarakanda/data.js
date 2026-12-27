@@ -126,7 +126,10 @@ window.SONG_META = {
     "line-359": "Sītā’s eyes want to see Rāma again. For their own sake they keep her alive, shedding tears that put out the fire of separation.",
     "line-454": "Tradition distinguishes three sources of suffering. A fever comes from within oneself, a tiger’s attack from another creature and a lightning strike from the heavens.",
     "line-487": "Bharata placed Rāma’s sandals on the throne and rules in his name. Vibhīṣaṇa is about to see the very feet those sandals stood for.",
-    "line-523": "Rāvaṇa still rules Laṅkā, but Rāma already addresses his brother Vibhīṣaṇa as its king. Soon he will call for seawater to consecrate him."
+    "line-523": "Rāvaṇa still rules Laṅkā, but Rāma already addresses his brother Vibhīṣaṇa as its king. Soon he will call for seawater to consecrate him.",
+    "line-293": "Hanumān credits the goddess of speech with putting the idea into Rāvaṇa’s head. By ordering Hanumān’s tail set alight, Rāvaṇa himself gives him the means to burn Laṅkā.",
+    "line-399": "Sītā’s left side quivered like this when Gaurī promised her the husband she longed for. For Bharata, the happy sign of Rāma’s return will be a tremor in his right eye and arm.",
+    "line-484": "In Tulsīdās’s telling, a curse has turned Ahalyā to stone. The touch of Rāma’s foot restores her human form."
   }
 };
 

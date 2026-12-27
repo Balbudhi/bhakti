@@ -65,7 +65,8 @@ window.SONG_META = {
     }
   ],
   "imageNotes": {
-    "birth": "Tulsīdās is describing Rāma’s birthday festival in Ayodhyā. As the holy places themselves gather there, devotees bathe in the Sarayū and sing of Rāma."
+    "birth": "Tulsīdās is describing Rāma’s birthday festival in Ayodhyā. As the holy places themselves gather there, devotees bathe in the Sarayū and sing of Rāma.",
+    "turn": "In the Rāmcaritmānas, Rāma says this when Sugrīva suspects that Rāvaṇa’s brother Vibhīṣaṇa has come to spy on them. Rāma has vowed to protect anyone who seeks refuge with him."
   }
 };
 

@@ -35,7 +35,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy"
+  "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy",
+  "imageNotes": {
+    "i2-d": "Śaṅkara hears this as a prayer to Oṃ. Through that syllable one can know Brahman, yet the very intelligence that serves us in everyday life can hide what Oṃ means."
+  }
 };
 
 window.SONG_LINES = {

@@ -42,7 +42,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "g016": "At Paṇḍharpur, Viṭṭhala stands with both feet together on a brick. In one telling, Puṇḍalīka tossed the brick behind him for the Lord without turning away from his sleeping father."
+  }
 };
 
 window.SONG_LINES = {

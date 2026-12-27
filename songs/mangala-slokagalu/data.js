@@ -105,7 +105,10 @@ window.SONG_META = {
       "sequenceIndex": 26,
       "title": "Jalajeṣṭhanibhākāram"
     }
-  ]
+  ],
+  "imageNotes": {
+    "l004": "At Paṇḍharpur, Viṭṭhala stands with both feet together on a brick. In one telling, Puṇḍalīka tossed the brick behind him for the Lord without turning away from his sleeping father."
+  }
 };
 
 window.SONG_LINES = {

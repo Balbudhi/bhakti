@@ -35,7 +35,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "blood": "The swing and the red powder recall Bengal’s Dol festival. At Dakṣiṇeśvar, Rāmakṛṣṇa once offered the festival powder to Kālī herself."
+  }
 };
 
 window.SONG_LINES = {

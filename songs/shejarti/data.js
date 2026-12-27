@@ -36,7 +36,7 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "writerAttribution": "Poet (original litany)",
   "imageNotes": {
-    "line-050": "In the Bhāgavata these three things happen together when one sees the Lord within. The knot in the heart breaks, doubts fall away and karma wears out."
+    "line-050": "The Bhāgavata says that on seeing the Lord the knot breaks, doubts fall away and karma wears out. Vīrarāghava reads the knot as our tight grip on “I” and “mine”."
   }
 };
 

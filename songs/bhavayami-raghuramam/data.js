@@ -44,7 +44,8 @@ window.SONG_META = {
   "musicDirector": "Dhyan Rangarajan",
   "imageNotes": {
     "c2-d": "Bharata places Rāma’s sandals on the throne. While Rāma lives in the forest, Bharata governs in his name.",
-    "c5-b": "Hanumān brings Sītā Rāma’s ring as proof that Rāma sent him. She sends back the jewel from her hair."
+    "c5-b": "Hanumān brings Sītā Rāma’s ring as proof that Rāma sent him. She sends back the jewel from her hair.",
+    "c1-d": "After Rāma broke Śiva’s bow, Paraśurāma challenged him to draw Viṣṇu’s. In Tulsīdās’s telling, the bow itself went to Rāma and Paraśurāma folded his hands in reverence."
   }
 };
 

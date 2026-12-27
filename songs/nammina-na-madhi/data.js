@@ -32,7 +32,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "line-6": "The Viṣṇu Purāṇa distinguishes suffering in one’s own body or mind, harm from other beings, and troubles brought by forces such as cold, heat and lightning."
+  }
 };
 
 window.SONG_LINES = {

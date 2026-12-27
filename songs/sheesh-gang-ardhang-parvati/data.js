@@ -40,7 +40,10 @@ window.SONG_META = {
       "title": "Śīśa Gaṅga Aradhaṅga Pārvatī",
       "poet": ""
     }
-  ]
+  ],
+  "imageNotes": {
+    "sheesh-gang-1": "In the Rāmāyaṇa the earth cannot bear the force of Gaṅgā’s fall from heaven. Śiva catches her in his matted hair and lets her out in seven streams."
+  }
 };
 
 window.SONG_LINES = {

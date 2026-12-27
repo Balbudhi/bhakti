@@ -32,7 +32,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "v15-a": "The water that has washed the guru’s feet is itself held sacred. The Candrajñānāgama compares receiving it on the head to bathing at every place of pilgrimage."
+    "v15-a": "The Candrajñānāgama says that receiving on one’s head the water that washed the guru’s feet purifies the mind as fully as bathing at every place of pilgrimage."
   }
 };
 

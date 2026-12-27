@@ -35,7 +35,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v22-b": "Why leave even merit behind? In his commentary on the Muṇḍaka Upaniṣad, Śaṅkara explains that both good and bad deeds can bind a person to rebirth."
+  }
 };
 
 window.SONG_LINES = {

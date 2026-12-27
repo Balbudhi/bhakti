@@ -33,7 +33,8 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "p16-b": "In the Bhagavad Gītā, Kṛṣṇa calls the body a field and the one who knows the body the knower of the field."
+    "p16-b": "In the Bhagavad Gītā, Kṛṣṇa calls the body a field and the one who knows the body its knower. He then tells Arjuna to recognise him as the knower in every field.",
+    "p30-a": "The recitation moves from Sañjaya’s closing words in the Bhagavad Gītā back to two earlier verses. Kṛṣṇa promises to care for his devotees and to return in every age."
   }
 };
 

@@ -27,7 +27,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "shira-ganga": "In the story, Gaṅgā fears her fall from heaven will pierce the earth. At Bhagīratha’s request Śiva receives the river on his head to break the force of her descent."
+  }
 };
 
 window.SONG_LINES = {

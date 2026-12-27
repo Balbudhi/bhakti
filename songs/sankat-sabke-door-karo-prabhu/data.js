@@ -37,7 +37,8 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "poison": "When the gods and asuras churned the ocean, a deadly poison rose from it. Śiva drank it to protect living beings, and it left a blue mark on his throat."
+    "poison": "When the gods and asuras churned the ocean, a deadly poison rose from it. Śiva drank it to protect living beings, and it left a blue mark on his throat.",
+    "hill": "Indra sent a storm against the cowherds. Kṛṣṇa held up Mount Govardhana with one hand for seven days, sheltering them and their cattle beneath it."
   }
 };
 

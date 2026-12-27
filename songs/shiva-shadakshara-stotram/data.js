@@ -33,7 +33,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "v1-a": "Each verse opens with the sound it honours at the end. The six openings give the mantra Oṃ namaḥ śivāya."
+    "v1-a": "The first verse honours Oṃ. The next five begin with n, m, ś, v and y, the opening consonants of the five syllables of namaḥ śivāya, and each closes by honouring its own letter."
   }
 };
 

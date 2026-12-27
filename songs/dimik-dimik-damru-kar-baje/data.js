@@ -44,7 +44,8 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "fourteen": "Nine and five make fourteen. Grammarians tell how each beat of Śiva’s drum gave one of the fourteen groups of speech sounds used in Pāṇini’s grammar."
+    "fourteen": "Nine and five make fourteen. Grammarians tell how each beat of Śiva’s drum gave one of the fourteen groups of speech sounds used in Pāṇini’s grammar.",
+    "ganga": "In the Rāmāyaṇa the earth cannot bear the force of Gaṅgā’s fall from heaven. Śiva catches her in his matted hair and lets her out in seven streams."
   }
 };
 

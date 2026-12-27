@@ -47,7 +47,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "g006": "In another song Nāmā says the anklet proclaims Viṭhobā’s pledge in all three worlds. Elsewhere he invokes that pledge when he begs the protector of the helpless to stand by him."
+  }
 };
 
 window.SONG_LINES = {

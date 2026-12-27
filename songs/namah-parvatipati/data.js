@@ -37,7 +37,9 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "l016": "In the Bhāgavata story Bāṇa delighted Śiva by playing music for his dance. Offered a boon, the king asked Śiva himself to guard his city."
+    "l016": "In the Bhāgavata story Bāṇa delighted Śiva by playing music for his dance. Offered a boon, the king asked Śiva himself to guard his city.",
+    "l004": "In the Bhāgavata, Śiva swallows the poison from the churning of the ocean to save living beings. The blue it leaves on his throat is the mark of that mercy.",
+    "l017": "In Madhva’s telling, Śiva calls himself the grandson of Rāma, who like Kṛṣṇa is a form of Viṣṇu. Brahmā is born on the lotus from Viṣṇu’s navel, and Śiva appears from Brahmā’s brow."
   }
 };
 

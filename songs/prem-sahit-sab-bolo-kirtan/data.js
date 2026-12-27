@@ -85,7 +85,8 @@ window.SONG_META = {
   ],
   "writerAttribution": "Poet (part)",
   "imageNotes": {
-    "ab-to-bel-phail": "In another singing of Mīrā’s “Mere To Giridhar Gopāl”, she sows a vine of love and waters it with her tears. Here the vine has borne fruit."
+    "ab-to-bel-phail": "In another singing of Mīrā’s “Mere To Giridhar Gopāl”, she sows a vine of love and waters it with her tears. Here the vine has borne fruit.",
+    "kausales-dasrath": "Rāma is introducing himself and Lakṣmaṇa to Hanumān. Sugrīva has sent Hanumān in disguise to find out whether the strangers are Vāli’s men."
   }
 };
 

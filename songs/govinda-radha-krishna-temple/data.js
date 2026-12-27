@@ -42,7 +42,7 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "musicDirector": "John Barham & Mukunda Das Adhikary & George Harrison",
   "imageNotes": {
-    "v2-a": "Jīva Gosvāmī gives a striking example. Even Govinda’s hand can see, and his eye can protect, because every limb has the powers of all the senses."
+    "v2-a": "Jīva Gosvāmī explains that even Govinda’s hand can see and his eye can protect. Each limb can do the work of the others."
   }
 };
 

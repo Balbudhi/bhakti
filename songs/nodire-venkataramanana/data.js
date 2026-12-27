@@ -39,7 +39,8 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "l008": "The elephant is Gajendra, seized by a crocodile in a lake. Hari drew them both out and freed the elephant with his discus."
+    "l008": "The elephant is Gajendra, seized by a crocodile in a lake. Hari drew them both out and freed the elephant with his discus.",
+    "l011": "In the Skanda Purāṇa, King Toṇḍamān asks Veṅkaṭeśa to let him live in his world, free from age and death. He receives a form like the Lord’s and enters that world."
   }
 };
 

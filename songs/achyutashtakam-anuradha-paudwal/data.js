@@ -35,7 +35,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v3-b": "The hymn addresses Viṣṇu in two forms in the same breath. As Kṛṣṇa he loves Rukmiṇī, and as Rāma he is Jānakī’s husband."
+  }
 };
 
 window.SONG_LINES = {

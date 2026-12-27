@@ -48,7 +48,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "Gurū Granth Sāhib · Aṅg 603–604 · Rāga Soraṭhi · Mahallā 3."
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 603–604 · Rāga Soraṭhi · Mahallā 3.",
+  "imageNotes": {
+    "v3-1": "Sahib Singh reads this as dying to the vices that hold us in their grip. Through the Guru’s Word the disciple comes alive in spirit."
+  }
 };
 
 window.SONG_LINES = {

@@ -48,7 +48,8 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "musicDirector": "Vijay Tambe",
   "imageNotes": {
-    "l008": "The widow and the crow on the chariot banner belong to the image of Dhūmāvatī. The song sees the same Goddess in the widow and in the queen who embodies the blessings of marriage."
+    "l008": "The widow and the crow on the chariot banner belong to the image of Dhūmāvatī. The song sees the same Goddess in the widow and in the queen who embodies the blessings of marriage.",
+    "l029": "For Rāmakṛṣṇa, Śiva lying like a corpse beneath Kālī represents the still Spirit. In union with him, she is the Power that creates, sustains and dissolves the world."
   }
 };
 

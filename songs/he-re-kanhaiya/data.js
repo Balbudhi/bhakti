@@ -32,7 +32,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "fear": "In the Bhāgavata, Kaṃsa hears that Devakī’s eighth child will kill him. To keep the newborn Kṛṣṇa safe, Vasudeva carries him to Gokul and exchanges him for Yaśodā’s daughter."
+  }
 };
 
 window.SONG_LINES = {

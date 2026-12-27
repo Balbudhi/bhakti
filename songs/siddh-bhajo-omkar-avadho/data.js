@@ -27,7 +27,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "piyo-re-paani-triveni": "In a yogic reading the three rivers meet within the body. A commentary on the Yogaśikhā Upaniṣad identifies them as Iḍā and Piṅgalā, the left and right channels of breath, and Suṣumnā, the central channel."
+  }
 };
 
 window.SONG_LINES = {

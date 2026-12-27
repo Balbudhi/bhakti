@@ -43,7 +43,8 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "offering": "In the story, Kālī brings the two demons’ heads to Caṇḍikā and calls the battle a sacrifice. Caṇḍikā gives her the name Cāmuṇḍā after Caṇḍa and Muṇḍa."
+    "offering": "In the story, Kālī brings the two demons’ heads to Caṇḍikā and calls the battle a sacrifice. Caṇḍikā gives her the name Cāmuṇḍā after Caṇḍa and Muṇḍa.",
+    "girls": "The Devī Bhāgavata describes a Navarātri rite in which worshippers greet each girl by a name of the Goddess chosen for her age. A seven-year-old is Caṇḍikā, a nine-year-old Durgā."
   }
 };
 

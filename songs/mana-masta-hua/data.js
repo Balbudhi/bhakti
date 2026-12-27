@@ -51,7 +51,7 @@ window.SONG_META = {
   ],
   "ensemble": "Sounds of Isha",
   "imageNotes": {
-    "sahib-mil-gaya": "Another rendering of this song takes til, “sesame seed,” to mean the pupil of the eye. In that reading the Master is hidden behind the very thing we see with."
+    "sahib-mil-gaya": "In another version of the song, just before the line about the sesame seed, Kabīr asks why we open our eyes to look outside when the Master is within us."
   }
 };
 

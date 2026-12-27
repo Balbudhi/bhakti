@@ -34,7 +34,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "word": "Daśaratha had promised Kaikeyī two boons. She asked him to crown her son Bharata and send Rāma into exile for fourteen years."
+  }
 };
 
 window.SONG_LINES = {

@@ -38,7 +38,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "stone": "Pārvatī is the daughter of the mountain. The singer teases her for taking after her father, keeping a heart of stone even with a wish-fulfilling jewel to hand."
+    "stone": "Pārvatī is a mountain’s daughter, so the singer teases her for taking after her father. Even with a jewel that grants wishes, she keeps a heart of stone."
   }
 };
 

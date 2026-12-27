@@ -45,7 +45,8 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "v6-ab": "Each time Yaśodā tried to bind Kṛṣṇa, the rope fell short by two fingers’ breadth, however much she added. Seeing her grow weary, he let her tie him."
+    "v6-ab": "Each time Yaśodā tried to bind Kṛṣṇa, the rope fell short by two fingers’ breadth, however much she added. Seeing her grow weary, he let her tie him.",
+    "v7-c": "In the Mahābhārata, Rudra’s blazing trident strikes Nārāyaṇa in the chest. Its radiance turns his hair the colour of muñja grass."
   }
 };
 

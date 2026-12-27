@@ -42,7 +42,8 @@ window.SONG_META = {
   "imageNotes": {
     "v2c": "Vāmana on the ground and Trivikrama in the sky are the same Lord. The dwarf who asked Bali for three steps of land grew until his stride reached heaven.",
     "v4a": "The sages in the Bhāgavata see the sacrifice in the Boar’s very body. His hair is the sacred grass spread for the rite, and his eyes hold the ghee.",
-    "v18a": "Śrīdhara explains that Garuḍa embodies the Veda. The hymns that praise him and the metres that make up his form belong to that same Veda."
+    "v18a": "Śrīdhara says Garuḍa embodies the Veda. Among the chants that sing his praises he names the Bṛhat and the Rathantara, two chants of the Sāmaveda.",
+    "v15c": "Śrīdhara explains the hundred moons as the moon-shaped discs on the shield."
   }
 };
 

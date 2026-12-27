@@ -88,7 +88,8 @@ window.SONG_META = {
   "writerAttribution": "Poet (verses)",
   "musicDirector": "Ashok Tipanya & Ajay Tipanya & Devnarayan Saroliya",
   "imageNotes": {
-    "l26a": "The wondrous city is the body. Inside it, the King who has no form can rest on a bed that does."
+    "l26a": "In another song Kabīr calls the body a city. Here the singer asks us to sweep inside before inviting the swan into the palace where the formless King has a bed.",
+    "l19": "In another couplet Kabīr finds this hidden landing inside the body. The Guru shows him the way there."
   }
 };
 

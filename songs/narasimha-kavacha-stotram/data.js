@@ -43,7 +43,8 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "v8a": "Prahlāda’s father challenged him to show that Hari was even in a pillar. When he struck it, the Lord appeared there as the Man-Lion."
+    "v8a": "Prahlāda’s father asked why, if Hari was everywhere, he could not see him in the pillar. He struck it with his fist and Hari appeared there as the Man-Lion.",
+    "v13a": "This line names Hiraṇyākṣa. In the Bhāgavata, Viṣṇu as the Boar kills Hiraṇyākṣa, while as the Man-Lion he tears open Hiraṇyākṣa’s brother Hiraṇyakaśipu with his claws."
   }
 };
 

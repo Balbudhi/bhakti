@@ -36,7 +36,8 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "imageNotes": {
     "r-c": "In the Gaṇeśa Purāṇa, the Moon laughs at Gaṇeśa, who then forbids anyone to look at the Moon. When the Moon begs forgiveness, Gaṇeśa softens the curse and gives him a place as the crescent on his brow.",
-    "v2-a": "In the Gaṇeśa Purāṇa, Vyāsa trusts his learning, omits Gaṇeśa’s invocation and finds he cannot compose the Purāṇas. Proud Janaka gathers all the grain he can and still cannot satisfy Gaṇeśa, disguised as a hungry old man."
+    "v2-a": "In the Gaṇeśa Purāṇa, Vyāsa trusts his learning, omits Gaṇeśa’s invocation and finds he cannot compose the Purāṇas. Proud Janaka gathers all the grain he can and still cannot satisfy Gaṇeśa, disguised as a hungry old man.",
+    "v3-a": "The Gaṇapati Upaniṣad teaches how to sound this seed syllable. Take the g of gaṇa, add a and end with the nasal ṃ, as in its prayer Oṃ gaṃ gaṇapataye namaḥ."
   }
 };
 

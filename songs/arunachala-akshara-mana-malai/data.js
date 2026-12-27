@@ -160,7 +160,11 @@ window.SONG_META = {
   ],
   "imageNotes": {
     "line-000": "For much of the poem the verses begin in the order of the Tamil alphabet. At the end Ramaṇa asks the bridegroom who gave him a garland to wear this one in return.",
-    "line-030": "The first verse says that Aruṇācala uproots the ego. Here the separate “I” becomes his food, and later the poet pictures himself caught and eaten in a spider’s web of grace."
+    "line-030": "The first verse says that Aruṇācala uproots the ego. Here the separate “I” becomes his food, and later the poet pictures himself caught and eaten in a spider’s web of grace.",
+    "line-074": "Sadhu Om reads the first ghost as the ego. The ghost that drives it out and will never leave is Aruṇācala’s grace.",
+    "line-083": "In another poem Ramaṇa calls the thought “I am this body” a knot tying awareness to a body that cannot itself say “I”.",
+    "line-084": "A mirror can show a person what is wrong, but it cannot put it right. Sadhu Om hears a plea for Aruṇācala to take away the very faults he has shown the poet.",
+    "line-091": "In Tamil, putting dirt in someone’s mouth means depriving them of their livelihood. Sadhu Om says the mind lives on what the five senses feed it, and Aruṇācala cuts off that supply."
   }
 };
 

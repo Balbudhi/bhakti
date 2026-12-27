@@ -46,7 +46,8 @@ window.SONG_META = {
   ],
   "pageCredit": "Dharmapuram P. Swaminathan",
   "imageNotes": {
-    "l005": "In the Periyapurāṇam, Cuntarar calls an old man mad for interrupting his wedding with a deed binding him to service. The old man reveals himself as Śiva and asks Cuntarar to sing that very word as his name."
+    "l005": "In the Periyapurāṇam, Cuntarar calls an old man mad for interrupting his wedding with a deed binding him to service. The old man reveals himself as Śiva and asks Cuntarar to sing that very word as his name.",
+    "l035": "In the Śiva Purāṇa the demons’ three cities can fall only to a single arrow when all three come together. Cuntarar sings first of Śiva’s smile, then of his hand touching the bow."
   }
 };
 

@@ -44,7 +44,7 @@ window.SONG_META = {
     }
   ],
   "imageNotes": {
-    "verse-2b": "In the Rāmāyaṇa the six Kṛttikās nurse the infant Kārttikeya. He takes six faces so that he can drink milk from all six mothers."
+    "verse-2a": "In Vālmīki’s Rāmāyaṇa, Agni carries Śiva’s seed to Gaṅgā, who bears the child and lays him on the mountainside. The six Kṛttikās nurse him and he grows six faces to drink from them all."
   }
 };
 

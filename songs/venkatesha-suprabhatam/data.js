@@ -53,7 +53,8 @@ window.SONG_META = {
   "imageNotes": {
     "s1-a": "In Vālmīki’s Rāmāyaṇa the sage Viśvāmitra wakes the young Rāma with these words. The morning hymn at Veṅkaṭa opens with the very same call.",
     "s3-b": "The Bhāgavata tells how Śrī chose Viṣṇu and he made his breast her home. Later in this recitation her saffron leaves its red trace on his dark skin.",
-    "p11-b": "In the Bhagavad Gītā, Kṛṣṇa tells Arjuna, “Take refuge in me alone.” Here the hand of Veṅkaṭeśa points to his feet, showing the worshipper where to take refuge."
+    "p11-b": "In the Bhagavad Gītā, Kṛṣṇa tells Arjuna, “Take refuge in me alone.” Here the hand of Veṅkaṭeśa points to his feet, showing the worshipper where to take refuge.",
+    "p10-a": "The Ṛgveda puts the two phrases together, a spring of honey in Viṣṇu’s highest step. The prayer takes that step as the Lord’s own two feet and finds their sweetness there."
   }
 };
 

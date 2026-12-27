@@ -44,7 +44,8 @@ window.SONG_META = {
   "musicDirector": "Sadhu Tiwari",
   "imageNotes": {
     "l06": "Pārvatī is doing penance to win Śiva as her husband. The sages test her resolve by describing the marks of a great ascetic as faults in a prospective groom.",
-    "l23": "When Kāma disturbed Śiva’s meditation, Śiva burnt him to ashes with his third eye. In the Rāmcaritmānas, Śiva tells Kāma’s wife Rati that her husband will pervade everyone without a body."
+    "l23": "When Kāma disturbed Śiva’s meditation, Śiva burnt him to ashes with his third eye. In the Rāmcaritmānas, Śiva tells Kāma’s wife Rati that her husband will pervade everyone without a body.",
+    "l11": "In the Rāmāyaṇa the earth cannot bear the force of Gaṅgā’s fall from heaven. Śiva catches her in his matted hair and lets her out in seven streams."
   }
 };
 

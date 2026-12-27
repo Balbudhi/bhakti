@@ -39,7 +39,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "sweet": "Kabīr can taste the jaggery even though he cannot put its sweetness into words. The Guru has given him a taste of what he now recognizes in everyone."
+    "sweet": "Sahib Singh explains the jaggery as a taste of God’s qualities. Kabīr cannot describe its sweetness, yet he can now see the One in everyone."
   }
 };
 

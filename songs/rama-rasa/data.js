@@ -39,7 +39,7 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "ensemble": "Sounds of Isha",
   "imageNotes": {
-    "line-4": "Kabīr speaks elsewhere of dying while still alive, when the claims of “I” and “mine” fall away. The one who dies like this has no death left to die."
+    "line-4": "The corpse eating Death also appears in Kabīr’s verses on dying while alive. There it is the sense of “I” and “mine” that dies, leaving no further death."
   }
 };
 

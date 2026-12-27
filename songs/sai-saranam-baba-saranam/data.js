@@ -38,7 +38,8 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "imageNotes": {
     "line-4": "In a story of Śirḍī, Dās Gaṇū wants to bathe at Prayāga, where the Gaṅgā and Yamunā meet. When he bows to Sāī, the two rivers flow from Bābā’s toes.",
-    "line-9": "In a story of Śirḍī, Sāī has the flour from the mill scattered at the village boundary. The villagers say that what he was grinding down was the epidemic itself."
+    "line-9": "In a story of Śirḍī, Sāī has the flour from the mill scattered at the village boundary. The villagers say that what he was grinding down was the epidemic itself.",
+    "line-18": "In the Śirḍī account, Sāī begs so that families can feed a guest. This is one of the offerings made to atone for harm done unwittingly to living creatures in grinding grain, cooking and sweeping."
   }
 };
 

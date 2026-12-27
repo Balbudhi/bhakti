@@ -34,7 +34,8 @@ window.SONG_META = {
     }
   ],
   "imageNotes": {
-    "l004": "The little elephant is Kṛṣṇa. In the Bhāgavata, the hungry baby lying under a cart kicks up his feet and overturns it while his mother is busy welcoming guests."
+    "l004": "The little elephant is Kṛṣṇa. In the Bhāgavata, the hungry baby lying under a cart kicks up his feet and overturns it while his mother is busy welcoming guests.",
+    "l010": "Kāliya has poisoned the Yamunā. As Kṛṣṇa dances, he presses down with his feet each hood that rises against him."
   }
 };
 

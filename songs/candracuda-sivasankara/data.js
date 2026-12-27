@@ -43,7 +43,8 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "imageNotes": {
     "l012": "The song puts the poison in the nectar jar. In the Bhāgavata story the churning of the ocean brings up poison before the jar of nectar, and Śiva drinks it to save living beings.",
-    "l029": "In the Bhāgavata story Śiva asks to see Mohinī, the form in which Viṣṇu tricked the demons and gave the gods the nectar. Now it is Śiva himself who falls under her spell."
+    "l029": "In the Bhāgavata story Śiva asks to see Mohinī, the form in which Viṣṇu tricked the demons and gave the gods the nectar. Now it is Śiva himself who falls under her spell.",
+    "l026": "In the Śiva Purāṇa, Śiva in the form of Bhairava cuts off Brahmā’s fifth head. He wanders begging in penance until the skull falls from his hand at Kāśī."
   }
 };
 

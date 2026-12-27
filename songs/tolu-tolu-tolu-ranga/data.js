@@ -34,7 +34,9 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "l006": "In the Bhāgavata, Yaśodā catches the little thief perched on a mortar, sharing stolen butter with a monkey."
+    "l006": "In the Bhāgavata, Yaśodā catches the little thief perched on a mortar, sharing stolen butter with a monkey.",
+    "l014": "In a telling of the dice game, Duḥśāsana tries to strip Draupadī in the assembly. As he pulls her garment away, another appears in its place, again and again.",
+    "l016": "In the Bhāgavata, when Prahlāda’s father threatens to kill him, Hari appears in a pillar as the Man-Lion. He takes the king onto his lap and tears him open with his claws."
   }
 };
 

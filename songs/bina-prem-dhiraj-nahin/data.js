@@ -35,7 +35,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "wheel": "In Kabīr’s couplet the eyes are springs. Like a waterwheel that keeps drawing water from a well, they pour out tears all night as he calls for Rāma."
+  }
 };
 
 window.SONG_LINES = {

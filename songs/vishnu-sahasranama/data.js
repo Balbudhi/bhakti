@@ -181,7 +181,7 @@ window.SONG_META = {
   },
   "sourceNote": "Meanings adapted from Swami Chinmayananda’s commentary.",
   "imageNotes": {
-    "dialogue-21": "The prayer takes three names from the thousand that follow and calls them the seed, the power and the heart of the recitation. Listen for them again in the litany.",
+    "dialogue-21": "All three names recur among the thousand. Trisāmā, “he of the three Sāmans”, is the heart of this prayer, while the next invocation makes the phrase beginning with Trisāmā its armour.",
     "assignment-10": "In the Bhāgavata, Bhīṣma remembers Kṛṣṇa leaping from the chariot and rushing at him, a chariot wheel in his hand.",
     "meditation-3": "As Viṣṇu rests on the serpent Śeṣa, a lotus grows from his navel. On that lotus appears Brahmā, the creator."
   }

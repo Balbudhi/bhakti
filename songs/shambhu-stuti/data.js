@@ -41,7 +41,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v12-a": "In the Brahma Purāṇa it is Rāma who sings these words. He has just worshipped Śiva on the bank of the Gautamī with sixteen acts of honour."
+  }
 };
 
 window.SONG_LINES = {

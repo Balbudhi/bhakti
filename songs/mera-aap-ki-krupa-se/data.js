@@ -41,7 +41,10 @@ window.SONG_META = {
       "note": ""
     }
   ],
-  "writerAttribution": "Poet (this recording)"
+  "writerAttribution": "Poet (this recording)",
+  "imageNotes": {
+    "tere-saath-se-ghulaam-ab": "One sound, f, turns gulām, “slave”, into gulfām, “rose-coloured”. Even the word changes in Sāī’s company."
+  }
 };
 
 window.SONG_LINES = {

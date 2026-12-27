@@ -35,7 +35,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v5-a": "The poem plays on durgama, “hard to reach”, which is also the demon’s name. In the Devīmāhātmya the Goddess says she will be known as Durgā when she kills Durgama."
+  }
 };
 
 window.SONG_LINES = {

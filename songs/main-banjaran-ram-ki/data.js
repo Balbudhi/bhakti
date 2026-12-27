@@ -41,7 +41,11 @@ window.SONG_META = {
     }
   ],
   "sourceNote": "Gurū Granth Sāhib · Aṅg 157 · Gauṛī Bairāgaṇi · Mahallā 1.",
-  "pageCredit": "Bhai Nirmal Singh Khalsa"
+  "pageCredit": "Bhai Nirmal Singh Khalsa",
+  "imageNotes": {
+    "l003": "In Sahib Singh’s reading the bride longs for the Name as the doe longs for food and the cuckoo for the mango tree. She needs the Lord as a fish needs water.",
+    "l015": "Sahib Singh pictures a snake so absorbed in a charmer’s pipe that it forgets its enemies. So the bride loses her fear as she listens to the Guru’s Word."
+  }
 };
 
 window.SONG_LINES = {

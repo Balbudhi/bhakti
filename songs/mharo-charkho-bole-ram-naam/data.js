@@ -61,8 +61,8 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "musicDirector": "Parbat Jogi & Dana Bharmal & Shukriya Naru & Sukhdev",
   "imageNotes": {
-    "v31": "This kind of riddle in Kabīr’s songs is called ulaṭbā̃sī, “upside-down speech.” Here a daughter gives birth to her father and then asks him to find her a husband who was never born.",
-    "v25": "In one reading of the song, the spinning wheel is the body and its carpenter is God. Each turn of the wheel repeats Rāma’s Name."
+    "v31": "Kabīr’s riddles of this kind are called ulaṭbā̃sī, “upside-down speech”. A daughter gives birth to her own father, and later the cotton carder is swallowed by his sweetheart.",
+    "v25": "In a related song in Kabīr’s Bījak, the spinning wheel can burn up and its maker live on. The commentator Viśvanāth Siṃh sees the body in the wheel and the mind in the carpenter."
   }
 };
 

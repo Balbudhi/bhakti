@@ -159,9 +159,10 @@ window.SONG_META = {
     "line-024": "In devotional poetry the cātaka thirsts for rain even when surrounded by water. Mādhava, the poet of the original prayer, asks Bābā to give him the joy he longs for as a drink.",
     "line-050": "At Paṇḍharpur the pilgrim finds the river Candrabhāgā and the shrine of Viṭṭhala, who waited for Puṇḍalīka. Here Śirḍī is Paṇḍharpur, pure devotion is the river, and love is Puṇḍalīka, wide awake.",
     "line-122": "The singer addresses Bābā as Dattātreya, son of Atri and Anasūyā, who is everywhere. Every day he bathes and prays at Kāśī, seeks alms at Kolhāpūra, drinks from the Tuṅgā and sleeps at Māhura.",
-    "line-145": "With Sāī at its roots the bitter neem surpasses even the tree that grants wishes. The next verse says that Sāī gives those who worship there both worldly joys and liberation.",
-    "line-075": "This verse closes the Vedic hymn to Puruṣa, the cosmic Person. Earlier in the hymn the gods make him their offering, and here they worship him through the sacrifice.",
-    "line-112": "In a story of Śirḍī, Dās Gaṇū wants to bathe at Prayāga, where the Gaṅgā and Yamunā meet. When he bows to Sāī, the two rivers flow from Bābā’s toes."
+    "line-145": "Villagers in Śirḍī recalled first seeing the young Sāī seated under a neem tree. Here the bitter tree surpasses even the wish-granting tree, for Sāī gives those who worship there both worldly joys and liberation.",
+    "line-075": "This verse closes the Ṛgveda’s hymn to Puruṣa, the cosmic Person. The gods make him their offering and, in Sāyaṇa’s reading, worship him through that very sacrifice.",
+    "line-112": "In a story of Śirḍī, Dās Gaṇū wants to bathe at Prayāga, where the Gaṅgā and Yamunā meet. When he bows to Sāī, the two rivers flow from Bābā’s toes.",
+    "line-084": "This blessing comes from a Vedic rite for consecrating a king. In the story, Marutta receives that consecration and goes on to conquer the earth, with even the storm gods serving at his feast."
   }
 };
 
