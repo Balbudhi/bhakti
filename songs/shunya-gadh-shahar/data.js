@@ -44,10 +44,10 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "fort": "In another song Gorakh calls the body a city and awareness its watchman. Here the body sleeps while Brahman stays awake.",
-    "gates": "The body’s nine visible gates are the eyes, ears, nostrils, mouth and two lower openings. In another song Gorakh says the tenth gate cannot be seen.",
-    "pestle": "A mortar and pestle serve to grind the ingredients of a drink. With the body and mind as his tools, the yogi grinds knowledge and gives it to the “five and twenty-five” within.",
-    "born": "The song leaves the son unnamed, then mentions Machindar. In other songs Gorakh calls himself the son of his guru Machindar."
+    "fort": "In another song Gorakh calls the body a city and sets awareness to keep watch. Here the singer asks who stays awake when the body sleeps.",
+    "gates": "Count the two eyes, two ears, two nostrils, the mouth and the two lower openings. In another song Gorakh says that nine gates can be seen and the tenth lies hidden.",
+    "pestle": "The yogi grinds knowledge into a drink for the “five and twenty-five” who live inside him. His own body and mind are the tools he uses to prepare it.",
+    "born": "The song leaves the son unnamed. In another song about the body as a city, Gorakh calls himself Machindar’s son and Ādināth’s grandson, naming his teacher and his teacher’s teacher."
   }
 };
 

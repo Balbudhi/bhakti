@@ -41,7 +41,7 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "ensemble": "Sounds of Isha",
   "imageNotes": {
-    "bathe": "In another verse Gorakh asks why anyone wanders when all sixty-eight places of pilgrimage are within the body. Here even the Gaṅgā and Yamunā flow within."
+    "bathe": "Who shaped this frail body? Ghaṭ means both a pot and the body. In another verse Gorakh asks why wander on pilgrimage when all sixty-eight holy places are inside this very vessel."
   }
 };
 

@@ -42,12 +42,12 @@ window.SONG_META = {
   ],
   "musicDirector": "Sadhu Tiwari",
   "imageNotes": {
-    "l01": "Haṃsa means “swan” and is also a mantra. The Gorakṣaśataka says that the soul repeats it with every breath, ha going out and sa coming in.",
-    "l03": "Gorakh speaks elsewhere of burning without fire and of water catching fire. In Haṭha yoga the breath can fan a flame within the body.",
-    "l07": "In another Gorakh verse, those with a guru drink nectar from an upside-down well in the sky. Here the Ḍom woman steps forward at the well, and the song returns to the nectar when the serpent wakes.",
-    "l10": "Later the singer names the breath as both the lock and the key. The one who wakes can open the door.",
-    "l13": "In the Gorakṣaśataka, Kuṇḍalinī is a power that sleeps coiled like a snake. When she wakes, the yogi can open the gate of liberation as with a key.",
-    "l22": "In another of Gorakh’s songs cows chase away tigers and deer kill cheetahs. Here the lion roars from atop a hare, then flees when the Nāth’s sound rings out."
+    "l01": "The Gorakṣapaddhati compares the soul drawn by the breath to a hawk pulled back by a cord. Haṃsa, “swan”, is also the mantra the soul repeats with every breath, ha going out and sa coming in.",
+    "l03": "In Gorakh’s Bāṇī a learned man is asked to explain burning without fire. The answer has to be known by experience, much as the singer says later, “Who tastes it knows.”",
+    "l07": "In another verse Gorakh sets a well upside down in the sky. Those with a guru drink their fill of its nectar. Those without one go thirsty. Listen for the change from pyāvai, “gives to drink”, to pāvai, “finds”.",
+    "l10": "In Gorakh’s Bāṇī the word is both lock and key. Baṛathvāl explains how the guru’s teaching leads to the sound within. Here the singer gives both roles to the breath.",
+    "l13": "In the Gorakṣapaddhati the sleeping power Kuṇḍalinī covers the gate with her mouth. She rises like a serpent when she wakes. With her as his key the yogi opens the gate of liberation.",
+    "l22": "The lion roars from atop a hare, then flees when the Nāth’s sound rings out. In another of Gorakh’s songs cows drive off tigers and deer kill cheetahs."
   }
 };
 
@@ -455,7 +455,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍomin",
-        "gloss": "woman of the Ḍom caste; here the sleeping inner power"
+        "gloss": "woman of the Ḍom caste"
       },
       {
         "roman": "āge",
