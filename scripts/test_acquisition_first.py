@@ -121,7 +121,7 @@ class ProjectionContract(unittest.TestCase):
             cache=root/'cache'/'english-discovery-vectors'/support.digest(lexical.DEFAULT_SPACE);cache.mkdir(parents=True)
             for row in fixture['records']:
                 vector=row['vector_prefix']+[0.]*766
-                (cache/(row['key']+'.json')).write_text(json.dumps({'identity':row['identity'],'vector':vector,'sha256':support.digest(vector)}))
+                (cache/(row['cacheFilenameSha256']+'.json')).write_text(json.dumps({'identity':row['identity'],'vector':vector,'sha256':support.digest(vector)}))
             result=discovery.discover_english(wn,['adamantine'],edition='3.1',query=fixture['query'],cache_dir=root/'cache',encoder=encoder)
             self.assertFalse(encoder.calls)
             self.assertTrue(any(s['status']=='ranked' for c in result['candidates'] for s in c['scores']))
@@ -188,7 +188,15 @@ class ActualConsumers(unittest.TestCase):
             self.case.assert_happy_path()
         self.assertTrue(self.results)
         full=actual_query()['source_hypotheses'][0]['definition']
-        for call in self.case.case.calls[1:]:
+        # The second gloss call adjudicates the acquired entry before English
+        # retrieval. The writer and reviewer each receive the ranked evidence.
+        _, adjudication, writer, reviewer = self.case.case.calls
+        evidence = adjudication["prompt"].split("SOURCE GLOSS EVIDENCE:\n", 1)[1]
+        gloss_packet = json.JSONDecoder().raw_decode(evidence)[0]
+        self.assertEqual(gloss_packet["entries"][0]["dictionary"]["whole_entry_text"], full)
+        self.assertEqual([writer["kind"], reviewer["kind"]],
+                         ["bhakti_literal_translation", "bhakti_translation_review"])
+        for call in (writer, reviewer):
             packet=json.JSONDecoder().raw_decode(call['prompt'].split('SOURCE DISCOVERY EVIDENCE:\n',1)[1])[0]
             self.assertEqual(packet['entries'][0]['dictionary']['whole_entry_text'],full)
             targeted=json.JSONDecoder().raw_decode(call['prompt'].split('TARGETED LEXICAL SUPPORT:\n',1)[1])[0]
@@ -200,7 +208,7 @@ class ActualConsumers(unittest.TestCase):
 
     def test_changed_source_reaches_new_embeddings_then_English_review_and_free_resume(self):
         with patch.object(discovery,'discover_english',side_effect=self.capture):
-            self.case.test_changed_source_witness_renews_translation_and_review_with_unchanged_gloss()
+            self.case.assert_changed_source_refreshes_review()
         self.assertTrue(any('[changed fixture evidence]' in q['source_hypotheses'][0]['definition'] for q in self.queries))
         self.assertTrue(any('[changed fixture evidence]' in text for batch in self.encoder.calls for text in batch))
 
@@ -208,13 +216,33 @@ class ActualConsumers(unittest.TestCase):
         q=actual_query()
         # Reader line is authentic; add the exact performed context already extracted
         # by the real library reader. Each occurrence retains its own adjacent source.
-        self.case.case.lines[0]['performed_context']=[{
-            side:[{'source_text':text} for text in window[side]] for side in ('before','after')
-        } for window in q['source_context']['windows']]
+        anchor = self.case.case.lines[0]
+        self.assertEqual(anchor["source_text"], q["source_context"]["target"])
+        # The projection retains text only. Restore fixture-local IDs, including
+        # the real anchor ID wherever the refrain recurs as its own neighbor.
+        ids = {anchor["source_text"]: anchor["id"]}
+
+        def neighbor(text):
+            return {"id": ids.setdefault(text, f"neighbor-{len(ids)}"), "source_text": text}
+
+        windows = q["source_context"]["windows"]
+        anchor["performed_context"] = [
+            {side: [neighbor(text) for text in window[side]] for side in ("before", "after")}
+            for window in windows
+        ]
         with patch.object(discovery,'discover_english',side_effect=self.capture):
             self.case.assert_happy_path()
         r=self.results[0]
-        self.assertEqual(len(self.queries[0]['source_context']['windows']),8)
+        self.assertEqual(len(windows), 8)
+        self.assertEqual(self.queries[0]["source_context"]["windows"], windows)
+        prompt = self.case.case.calls[-1]["prompt"]
+        label = "ENGLISH READING CONTEXT (context only; target obligations unchanged):\n"
+        context = json.JSONDecoder().raw_decode(prompt.split(label, 1)[1])[0]["source_only_context"]
+        definitions = {row["id"]: row["source_text"] for row in context["definitions"]}
+        definitions[anchor["id"]] = anchor["source_text"]
+        reviewed = [{side: [definitions[ref] for ref in window[side]] for side in ("before", "after")}
+                    for window in context["windows"]]
+        self.assertEqual(reviewed, windows)
         self.assertTrue(r['query_coverage']['complete'])
         self.assertTrue(any(s['status']=='ranked' for c in r['candidates'] for s in c['scores']))
         self.assertLessEqual(sum(map(len,self.encoder.calls)),64)

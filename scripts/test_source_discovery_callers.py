@@ -169,6 +169,10 @@ class SourceDiscoveryCallerTests(unittest.TestCase):
         self.assertEqual(len(self.case.calls),count);self.assertEqual(len(self.http_calls),http)
 
     def test_changed_source_witness_renews_source_adjudication_before_translation_and_review(self):
+        self.assert_changed_source_refreshes_review()
+
+    def assert_changed_source_refreshes_review(self):
+        """Exercise the whole witness change and free resume, with or without embeddings."""
         original=self.assert_happy_path();count=len(self.case.calls)
         root=Path(os.environ['BHAKTI_LEXICAL_SUPPORT_CACHE'])/'source-discovery'/'platts-hi'
         manifest=root/'acquisition.json';records=json.loads(manifest.read_text())

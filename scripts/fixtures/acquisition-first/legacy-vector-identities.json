@@ -22,7 +22,7 @@
   },
   "records": [
     {
-      "key": "55d6dab64dccfba36a5609e7d84045b0706e61447dbfaf9773bd897b519e405b",
+      "cacheFilenameSha256": "55d6dab64dccfba36a5609e7d84045b0706e61447dbfaf9773bd897b519e405b",
       "identity": {
         "evidence_hash": "2a4bcce54ebf05fcd774eaab77806b2a87a46b5edbfd6f3450e36cdef17c9ffb",
         "kind": "definition",
@@ -42,7 +42,7 @@
       ]
     },
     {
-      "key": "62139b1e6abe5dd1f55ddaccd86d9fab8a4fa95d4d648d259542b850cfc05aed",
+      "cacheFilenameSha256": "62139b1e6abe5dd1f55ddaccd86d9fab8a4fa95d4d648d259542b850cfc05aed",
       "identity": {
         "evidence_hash": "",
         "kind": "query",
@@ -62,7 +62,7 @@
       ]
     },
     {
-      "key": "6a009b3603b92606c08a7b1f1bcbb26b0e7a7597290ac94ca00f5b5db02b9e35",
+      "cacheFilenameSha256": "6a009b3603b92606c08a7b1f1bcbb26b0e7a7597290ac94ca00f5b5db02b9e35",
       "identity": {
         "evidence_hash": "69ba78f242196a4216868500e3eaf01e045a9225541017f3dbc73fe852c2f8b5",
         "kind": "definition",
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "key": "7079b4de204f1217312b7115130ef5ebccbc6dca8054e68eecadd5b9cfdc29e3",
+      "cacheFilenameSha256": "7079b4de204f1217312b7115130ef5ebccbc6dca8054e68eecadd5b9cfdc29e3",
       "identity": {
         "evidence_hash": "845b243c95ecce4989ce62815174f3c95d6083f78472d99fa088731565324ca5",
         "kind": "definition",
@@ -102,7 +102,7 @@
       ]
     },
     {
-      "key": "c5a853aec33b71ce1811e5bacbfe0bf9950e2ca4937333db8f78c1d0ab66cecb",
+      "cacheFilenameSha256": "c5a853aec33b71ce1811e5bacbfe0bf9950e2ca4937333db8f78c1d0ab66cecb",
       "identity": {
         "evidence_hash": "36866adaa4e13b74f540ace7bbd9d592ed6d32e3ce322c1bd4780446eaa68522",
         "kind": "definition",
@@ -122,7 +122,7 @@
       ]
     },
     {
-      "key": "f4bed6392979e81b9153eba6c2e042dbacfd58e32d12a464af78816ce991e31a",
+      "cacheFilenameSha256": "f4bed6392979e81b9153eba6c2e042dbacfd58e32d12a464af78816ce991e31a",
       "identity": {
         "evidence_hash": "9147e021059352ab345242b448c32259ef8b97ab1e864a0539ee052f7d9fbc2a",
         "kind": "definition",
