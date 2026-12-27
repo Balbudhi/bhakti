@@ -44,13 +44,16 @@ to it, and a finished plan or dated review moves to `docs/history/`.
   task is to fix that tool.
 - Keep keys private and spending bounded. Never delete a ledger, relabel a stale assessment or
   invent a musical label to pass a gate.
-- For originals and dictionaries start at `~/.config/bhakti/library/INDEX.md`; file sources there, not here.
+- For originals and dictionaries use the local reference library’s `INDEX.md` when available. Keep source files outside this repository.
 
 ## Before release
 
-- `python3 scripts/song.py check` runs every release check, including the ones Pages runs. It
+- `python3 scripts/song.py check` runs the [public release checks](scripts/release-checks.txt). It
   publishes nothing and calls no paid model. `release` runs it for you. In the main checkout six
   old trim records are known to fail ([list](docs/OPEN_ITEMS.md)); anything else is new.
+- Test the changed behavior through its caller, including failure and recovery. Add durable
+  release checks to the manifest. The separate Go tests and tool requirements are in
+  [the README](README.md#tests-and-corrections). Review staged paths for [sensitive data](SECURITY.md).
 - Every song must be findable by its ordinary spelling. Read the webpage title that `build`
   prints ([how a song appears in search](docs/ADD_A_SONG.md#how-the-song-appears-in-google-and-other-search-engines));
   the page heading stays in reviewed IAST.

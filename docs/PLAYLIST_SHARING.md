@@ -54,3 +54,23 @@ Sanskrit took 12 at the start and 14 at song 19. The legacy 130-character link r
 Synthetic catalogues of 4,097, 10,000 and 16,384 unique numbers also replayed exactly. Full and single-filter seeds stayed at 10 and 12 characters. After advancing once and moving one song they used 19 and 20 characters. Those runs exercised the codec with empty profiles. They do not measure rendering or ranking speed.
 
 Run `python3 scripts/song.py check` before release. The workflow includes codec, history, worker, engine, facet, publication and growth tests. Catalogue publication calls the builder. After changing the engine or filter derivation, run `python3 scripts/build_shuffle_editions.py`. Commit the appended archive, manifest and private registry together. Final assembly verifies the same inputs it publishes. Keep archives lazy and the private registry outside the public site.
+
+## Withdrawing a recording
+
+1. Confirm the exact performance and save a working playlist link. Preserve
+   private recordings and evidence outside Git. In a clean worktree move
+   only the tracked `songs/SLUG/index.html` and `data.js` to `archive/SLUG/`
+   without changing their bytes. The archive remains public in Git.
+2. Remove the slug's title-script override, if any, from `data/title-scripts.json`.
+   Check for incoming redirects and other active references. Keep its permanent
+   queue number, existing editions, review evidence and media records.
+3. From the repository root regenerate the catalogue, profiles, sitemap and
+   next edition with `python3 -c 'from scripts.song import ROOT; import bhakti_pipeline as p; p.write_catalogue()'`.
+   Run `python3 scripts/song.py check`. Inspect the exact staged changes.
+4. After deployment verify the old page with and without a queue, its data
+   script and the archive URL return 404. Confirm the library, search index
+   and sitemap omit the recording. Open a surviving song with the old queue
+   and compare its order after skipping the removed recording. A client
+   offline since before withdrawal can still have an older copy.
+5. Review release assets separately. Withdrawing a page leaves those URLs
+   accessible. Never remove shared assets as a side effect of a withdrawal.

@@ -50,6 +50,66 @@ Do not edit them by hand.
 - New bytes under an old title are a new recording: its words, timings and assessments must
   be checked again.
 
+### Check one recording or the whole library
+
+The scanner reports one JSON line per format. It only reads local recordings.
+It never downloads or uploads music, changes an original or calls a model.
+
+```sh
+python3 scripts/audit_listener_audio.py --song SLUG
+python3 scripts/audit_listener_audio.py --paths "$PRIVATE_AUDIO_INDEX" --workers 4
+```
+
+The optional index is a private JSON object mapping each recording's SHA-256
+to an absolute path. The scanner accepts the registered master or its playback
+copy. By default it looks for `songs/SLUG/audio.EXT`. Keep the index and reports
+private. Missing inputs, unknown readers, changed bytes or failed decodes give
+a nonzero exit status. Repeated scans verify each file hash before reusing
+measurements from the same scanner, FFmpeg and NumPy versions.
+
+- The playback estimate uses the loudness ledger and codec gain. A quieter
+  song may already be at the peak ceiling.
+- One-second measurements across each track report left minus right in dB,
+  correlation, mono fold-down loss, DC offset and the first extreme second.
+  A difference may be intentional. Listen for distinct voices and instruments.
+- The peak test compares ordinary and loud peaks at both polarities in the
+  loudest sustained minute, keeping eight frames per 96. It can miss brief
+  faults. Dense peaks can come from a bell or limiter. Flattening on one side
+  suggests checking whether the other preserves the missing peaks.
+- The hum check compares eight-second spectra across quiet and loud passages.
+  It reports the 50 and 60 Hz fundamentals and their first few harmonics.
+  A stable pitch alone cannot distinguish a drone from electrical hum.
+
+### Prepare private listening comparisons
+
+Run the same scan with a fresh directory outside the project. Allow room for
+two temporary stereo float copies per concurrent candidate and the saved FLACs.
+
+```sh
+python3 scripts/audit_listener_audio.py --paths "$PRIVATE_AUDIO_INDEX" --repair-dir "$PRIVATE_REVIEW_DIR"
+```
+
+The optional step writes a full stereo FLAC, two 12-second WAVs matched by RMS
+and a JSON record per qualifying input hash. It refuses existing destinations.
+It proposes one change at a time, either a steady channel gain, centering a
+strongly one-sided part when the other channel carries separate bass, or
+subtracting a persistent mains-frequency component. The FLAC keeps the decoded
+sample count including any codec padding. It may use a fixed gain for headroom.
+
+Have reviewers independently compare the clips and the affected passages in
+each available format. Check voices, percussion, room decay, replies and the
+endings. Compare the encoded result with the intended signal and verify cue
+times, playback level, profile and media identity. Leave disputed cases alone.
+No scanner result authorizes publication. Peak repairs require specific evidence
+that the other channel preserved the missing waveform.
+
+`python3 scripts/render_reviewed_audio.py SOURCE DESTINATION` reproduces the
+five reviewed edits from their specific originals. It refuses unknown inputs
+and existing destinations. Pakaṛ Lo Bā̃h Ab Maiyā uses the aligned right channel
+to estimate damaged left peaks. Tum Ā Jānā Bhagavān uses constant channel
+gains. Uṭho Uṭho Nandalāl retains the separate bass. Aisā Kyā Kām Kiyā and
+Mīnākṣī use a narrow 50 Hz correction. Rendering publishes nothing.
+
 ## Shuffle records
 
 Every new song needs a semantic assessment of its text and a measurement of its audio before
