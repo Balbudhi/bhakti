@@ -424,10 +424,7 @@
     }
     return [...rows.values()].map(({ label, text }) => `${label} ${text}`).join(" · ");
   };
-  const catalogueCredit = song => {
-    const names = [...new Set(creditGroups(song).flatMap(([, group]) => group))].join(" · ");
-    return names ? `<span class="credit">${escapeHtml(names)}</span>` : "";
-  };
+  const catalogueNames = song => [...new Set(creditGroups(song).flatMap(([, group]) => group))].join(" · ");
 
   const filterSongs = (songs, { languages = [], subjects = [], poets = [], singers = [], query = "", lyricIndex = null } = {}) => {
     const selectedLanguages = new Set(languages);
@@ -543,17 +540,21 @@
         [...indicesFor(candidate)].some(index => selected.has(index))
       );
     };
+    const words = [...preface.querySelectorAll(".preface-word")];
     const glossFor = token => {
       const selected = indicesFor(token);
-      return [...new Set([...preface.querySelectorAll(".preface-word")]
+      return [...new Set(words
         .filter(word => selected.has(word.dataset.wordI))
         .map(word => word.dataset.gloss)
         .filter(Boolean))].join(" · ");
     };
+    for (const token of preface.querySelectorAll(".preface-token")) {
+      token.setAttribute("aria-description", glossFor(token));
+    }
     const show = token => {
       preface.querySelectorAll(".preface-token.is-hi").forEach(candidate => candidate.classList.remove("is-hi"));
       linkedTokens(token).forEach(candidate => candidate.classList.add("is-hi"));
-      tooltip.textContent = glossFor(token);
+      tooltip.textContent = token.getAttribute("aria-description");
       tooltip.hidden = false;
       const rect = token.getBoundingClientRect();
       const tipRect = tooltip.getBoundingClientRect();
@@ -664,22 +665,26 @@
     filters.innerHTML = facets.map(facet => `
       <div class="tag-row" role="group" aria-label="${facet.label}">${filterButton("All", facet.all, true, `All ${facet.label.toLowerCase()}`)}${facet.tags.map(tag => filterButton(tag, facet.kind, false)).join("")}</div>`).join("");
 
-    listRoot.innerHTML = orderedSongs.map(song => `
+    listRoot.innerHTML = orderedSongs.map(song => {
+      const names = catalogueNames(song);
+      const label = escapeHtml([song.title, names].filter(Boolean).join(", "));
+      return `
         <article class="song-card" data-song-slug="${escapeHtml(song.slug)}">
-          <a class="song-card-link" href="/songs/${encodeURIComponent(song.slug)}/" aria-label="Open ${escapeHtml(song.title)}">
+          <a class="song-card-link" href="/songs/${encodeURIComponent(song.slug)}/" aria-label="Open ${label}">
             <span class="song-copy">
               <span class="library-song-title">${escapeHtml(song.title)}</span>
-              ${catalogueCredit(song)}
+              ${names ? `<span class="credit">${escapeHtml(names)}</span>` : ""}
             </span>
             <span class="tags" aria-label="${escapeHtml([...(song.subjectTags || []), ...(song.languageTags || [])].join(", "))}">
               ${(song.subjectTags || []).map(tag => `<span class="subject-tag">${escapeHtml(tag)}</span>`).join("")}
               ${(song.languageTags || []).map(tag => `<span class="language-tag">${escapeHtml(tag)}</span>`).join("")}
             </span>
           </a>
-          <button class="song-actions-trigger" type="button" data-queue-choices="${escapeHtml(song.slug)}" aria-haspopup="menu" aria-expanded="false" aria-controls="library-queue-choices" aria-label="Playlist options for ${escapeHtml(song.title)}" title="Playlist options">
+          <button class="song-actions-trigger" type="button" data-queue-choices="${escapeHtml(song.slug)}" aria-haspopup="menu" aria-expanded="false" aria-controls="library-queue-choices" aria-label="Playlist options for ${label}" title="Playlist options">
             <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>
           </button>
-        </article>`).join("") + `<p class="library-empty" hidden>No songs match. Try changing your search or filters.</p>
+        </article>`;
+    }).join("") + `<p class="library-empty" hidden>No songs match. Try changing your search or filters.</p>
           <div class="song-queue-actions" role="menu" aria-label="Playlist options" id="library-queue-choices" hidden>
             <button class="song-queue-choice" role="menuitem" tabindex="-1" type="button" data-add-to-queue="" data-queue-position="next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 10 7-10 7zM19 5v14"/></svg>Play next</button>
             <button class="song-queue-choice" role="menuitem" tabindex="-1" type="button" data-add-to-queue="" data-queue-position="end"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 11h12M4 16h7M17 14v7M13.5 17.5h7"/></svg>Add to end</button>

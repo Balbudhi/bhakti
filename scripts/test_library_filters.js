@@ -151,6 +151,20 @@ test('catalogue shows distinct names, preserving groups and separate playlist ro
   assert.equal(creditLine({writer:'A', originalPoet:'B', writerAttribution:'Poet (this version)'}), 'Poets A and B');
 });
 const visible = app => Array.from(app.controller.getVisibleSongs(), s => s.slug).sort();
+test('same-title recordings have distinct accessible names on links and playlist options', () => {
+  const app = mount(songs.slice(0,2).map(song => ({...song,title:'Same title'})));
+  try {
+    for (const card of app.list.cards) {
+      const singer = songs.find(song => song.slug === card.dataset.songSlug).singer;
+      for (const control of [card.querySelector('a'), card.trigger]) {
+        const label = control.getAttribute('aria-label');
+        assert.ok(label.includes('Same title') && label.includes(singer), label);
+      }
+      card.trigger.click();
+      assert.ok(card.panel.getAttribute('aria-label').includes(singer));
+    }
+  } finally {app.root.ownerDocument.defaultView.close();}
+});
 test('compact filter toggle preserves controls and selection while closing and reopening', () => {
   const app = mount(); const rows = app.filters.rows;
   app.filterToggle.listeners.click();

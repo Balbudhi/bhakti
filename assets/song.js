@@ -43,7 +43,8 @@ function linkedWord(className, surface, indices, words, tooltip = undefined) {
   const tooltipText = tooltip === false
     ? ""
     : (typeof tooltip === "string" ? tooltip : glossFor(words, indices));
-  const tooltipAttr = tooltipText ? ` data-gloss="${escapeHtml(tooltipText)}"` : "";
+  const meaning = escapeHtml(tooltipText);
+  const tooltipAttr = meaning ? ` data-gloss="${meaning}" aria-description="${meaning}"` : "";
   return `<span class="${className} word-link" data-word-i="${value}"${tooltipAttr} role="button" tabindex="0">${escapeHtml(surface)}</span>`;
 }
 
@@ -681,7 +682,8 @@ function wireInteractions(root) {
   });
   root.addEventListener("focusout", e => {
     const w = e.target.closest(".word-link");
-    if (!w || !keyboardFocus || w === stickyWord) return;
+    if (!w || !keyboardFocus || tip.contains(e.relatedTarget)) return;
+    if (stickyWord === w) stickyWord = null;
     deactivate(w);
   });
 
@@ -1246,6 +1248,8 @@ function getPlaybackController(audio) {
     disarm(); // Explicit rewinds must never count as a native loop.
     if (fast && typeof audio.fastSeek === "function") audio.fastSeek(position);
     else audio.currentTime = position;
+    // A pending reconnect must use the latest scrub, even before metadata.
+    if (pendingSeek !== null || waitingForNetwork || retryTimer !== null) pendingSeek = position;
     // A scrub can be followed by eviction before seeked arrives.
     if (!intent && audio.paused) pausedAt = position;
   };
@@ -1276,7 +1280,7 @@ function getPlaybackController(audio) {
     stopMonitoring();
   };
   const rememberPause = () => {
-    if (checkingResume && pendingSeek !== null) {
+    if ((checkingResume || networkRetryAt !== null) && pendingSeek !== null) {
       pausedAt = pendingSeek;
     } else if (audio.readyState >= 1 && !audio.ended && Number.isFinite(audio.currentTime)) {
       pausedAt = audio.currentTime;

@@ -33,7 +33,10 @@ rules are in [DESIGN_STANDARD.md](DESIGN_STANDARD.md).
   extra native pause before loading the successor. A denied start requires a
   gesture. A ready successor whose clock never moves gets one reload.
 - **Interrupted transfers.** Recovery belongs to the active request. Preserve the
-  current occurrence and latest seek. On a network error reconnect immediately,
+  current occurrence and latest seek. A scrub supersedes any scheduled retry
+  position. Pausing a reconnect before metadata arrives preserves the position
+  for Play. Cancelling an initial unplayed lyric seek discards it.
+  On a network error reconnect immediately,
   then back off 3, 10, 30 and 60 seconds before offering manual retry. If every
   source fails before metadata, let native fallback finish and retry selection
   before treating the recording as unavailable. Wait offline without spending a

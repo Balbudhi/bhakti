@@ -17,6 +17,8 @@ function setup({hover = false} = {}) {
     const classes = new Set();
     return {dataset:{wordI:index,gloss:'Meaning'}, keyboard:false,
       classList:{add:c=>classes.add(c),remove:c=>classes.delete(c),contains:c=>classes.has(c)},
+      setAttribute(name,value) {this[name]=value;},
+      getAttribute(name) {return this[name];},
       closest(selector) {return selector === '.preface-token' ? this : null;},
       matches(selector) {return selector === ':focus-visible' && this.keyboard;},
       contains(other) {return this === other;},
@@ -25,8 +27,12 @@ function setup({hover = false} = {}) {
     };
   };
   const first=token('0'), linked=token('0'), second=token('1');
+  delete first.dataset.gloss; // The source points to its romanized word for the meaning.
   const tokens=[first,linked,second];
-  const preface={...events(), contains:node=>tokens.includes(node), querySelectorAll:selector=>selector.endsWith('.is-hi') ? tokens.filter(t=>t.classList.contains('is-hi')) : tokens};
+  const preface={...events(), contains:node=>tokens.includes(node), querySelectorAll(selector) {
+    if (selector==='.preface-word') return [linked,second];
+    return selector.endsWith('.is-hi') ? tokens.filter(t=>t.classList.contains('is-hi')) : tokens;
+  }};
   const tooltip={hidden:true,style:{},getBoundingClientRect:()=>({width:100,height:40})};
   const root={querySelector:selector=>selector === '.library-intro' ? preface : tooltip};
   vm.runInNewContext(code+'\nwirePreface(root);',{window,document,root});
@@ -35,6 +41,12 @@ function setup({hover = false} = {}) {
 const selected = app => app.preface.emit('click',{target:app.first});
 const clear = app => {assert.equal(app.tooltip.hidden,true); assert.equal(app.first.classList.contains('is-hi'),false); assert.equal(app.linked.classList.contains('is-hi'),false);};
 
+test('preface meanings are exposed before keyboard or pointer interaction',()=>{
+  const app=setup();
+  assert.equal(app.first['aria-description'],'Meaning');
+  assert.equal(app.linked['aria-description'],'Meaning');
+  assert.equal(app.tooltip.hidden,true);
+});
 test('touch contact previews nothing; an explicit tap selects and a second tap clears',()=>{
   const app=setup();
   app.preface.emit('pointerover',{target:app.first,pointerType:'touch'});

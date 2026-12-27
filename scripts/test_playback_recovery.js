@@ -56,6 +56,27 @@ function setup({ unsupported = false, throws = false } = {}) {
 const flush = () => new Promise(resolve => setImmediate(resolve));
 (async () => {
   let app = setup();
+  // A scrub while waiting for a second network retry replaces the saved
+  // checkpoint, even if the failed decoder still reports the old position.
+  app.start();
+  for (let attempt = 0; attempt < 2; attempt++) {
+    app.audio.error = { code: 2 };
+    app.audio.emit("error");
+  }
+  app.playback.seek(71.5);
+  app.tick(3000);
+  app.audio.readyState = 1;
+  app.audio.emit("loadedmetadata");
+  assert.equal(app.audio.currentTime, 71.5, "Reconnect honours the latest seek");
+  app = setup();
+  app.start();
+  app.audio.error = { code: 2 };
+  app.audio.emit("error");
+  app.playback.pause();
+  app.playback.play(null, { retry: true });
+  app.audio.readyState = 1;
+  app.audio.emit("loadedmetadata");
+  assert.equal(app.audio.currentTime, 42, "Pausing a reconnect keeps the pre-drop position");
   // A phone can stay nominally online through multiple failed connections.
   // Preserve the checkpoint through several metadata-less loads and cancel
   // every outstanding retry if the user or the system takes control.

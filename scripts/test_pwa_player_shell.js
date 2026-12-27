@@ -163,6 +163,60 @@ test('real timeupdate and follow control scroll only the content region',async()
     assert.equal(w.scrollY,0);assert.equal(line.nativeScrolls,undefined);
   } finally {app.dom.window.close();}
 });
+test('word meanings are available before activation and follow keyboard focus',async()=>{
+  const app=await boot();const {w,d}=app;
+  try {
+    const words=d.querySelectorAll('.word-link[data-gloss]:not(.image-note)');
+    assert.ok(words.length);
+    for(const word of words) assert.equal(word.getAttribute('aria-description'),word.dataset.gloss);
+    const first=words[0],tip=d.querySelector('.word-tooltip');
+    const key=key=>d.activeElement.dispatchEvent(new w.KeyboardEvent('keydown',{key,bubbles:true}));
+    key('Tab');first.focus();key('Enter');
+    assert.equal(tip.hidden,false);
+    assert.equal(tip.textContent,first.dataset.gloss);
+    key('Tab');d.getElementById('apPlayPause').focus();
+    assert.equal(tip.hidden,true,'leaving a short, pinned definition closes it');
+    assert.equal(d.querySelectorAll('.word-link.is-hi').length,0);
+    first.focus();
+    Object.defineProperty(tip,'scrollHeight',{value:400});
+    key('Enter');
+    assert.equal(d.activeElement,tip,'the long definition can still receive focus');
+    key('Escape');
+    assert.equal(d.activeElement,first);
+    assert.equal(tip.hidden,true);
+  } finally {app.dom.window.close();}
+});
+
+test('playlist keyboard access follows the panel across mobile and desktop widths',async()=>{
+  for(const ios of [true,false]) {
+    const app=await boot({ios});const {w,d,player}=app;
+    try {
+      const media=w.matchMedia;let wide=false;
+      w.matchMedia=query=>query==='(min-width: 1101px)'?{matches:wide}:media(query);
+      d.dispatchEvent(new w.CustomEvent('bhakti:add-to-queue',{detail:{song:w.BHAKTI_SONGS[0],position:'end'}}));
+      const panel=d.getElementById('queueSheet'),toggle=d.querySelector('[aria-controls="queueSheet"]');
+      const page=d.querySelector(ios?'.app-scroll':'.app-stage');
+      toggle.focus();toggle.click();
+      const play=panel.querySelector('[data-queue-action="queue-play"]');
+      assert.equal(d.activeElement,play);
+      assert.ok(page.hasAttribute('inert'),'the covered page leaves the tab order and accessibility tree');
+      assert.equal(player.closest('[inert]'),null,'transport remains available');
+      wide=true;w.dispatchEvent(new w.Event('resize'));
+      assert.equal(page.hasAttribute('inert'),false,'the desktop reader stays interactive');
+      d.querySelector('.word-link').focus();
+      wide=false;w.dispatchEvent(new w.Event('resize'));
+      assert.equal(d.activeElement,play,'focus cannot remain behind a newly covering panel');
+      play.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Escape',bubbles:true}));
+      assert.equal(d.activeElement,toggle);
+      assert.equal(page.hasAttribute('inert'),false);
+      assert.equal(toggle.getAttribute('aria-expanded'),'false');
+      toggle.click();
+      assert.equal(panel.hasAttribute('inert'),false);
+      assert.equal(d.activeElement,play);
+    } finally {app.dom.window.close();}
+  }
+});
+
 test('inner scrolling dismisses meanings but scrolling inside a meaning preserves it',async()=>{
   const app=await boot();const {w,d}=app;
   try {

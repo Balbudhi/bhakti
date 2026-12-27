@@ -918,16 +918,30 @@
     if (list && current) list.scrollTop = current.offsetTop - list.offsetTop - list.clientHeight / 3;
   };
 
+  // Below the desktop breakpoint the playlist covers the page, but the
+  // persistent player remains available beside it in the tab order.
+  const queueBesidePage = () => matchMedia("(min-width: 1101px)").matches;
+  const focusQueuePlay = () => queueSheet.querySelector('[data-queue-action="queue-play"]')?.focus({ preventScroll: true });
+  const syncQueueAccess = () => {
+    const page = contentScroller || appStage;
+    const covered = document.body.classList.contains("queue-open") && !queueBesidePage();
+    if (covered && page.contains(document.activeElement)) focusQueuePlay();
+    page.toggleAttribute("inert", covered);
+  };
+  window.addEventListener("resize", syncQueueAccess);
   const openQueue = () => {
     if (!queueIsVisible(queueState)) return;
     clearTimeout(queueCloseTimer);
     queueSheet.classList.remove("is-closing");
     renderQueueSheet();
     queueSheet.hidden = false;
+    queueSheet.removeAttribute("inert");
     document.body.classList.add("queue-open");
     queuePill.setAttribute("aria-expanded", "true");
     renderQueuePill();
     revealCurrentQueueRow();
+    focusQueuePlay();
+    syncQueueAccess();
   };
 
   const closeQueue = ({ returnFocus = false, immediate = false } = {}) => {
@@ -936,7 +950,9 @@
     document.body.classList.remove("queue-open");
     queuePill.setAttribute("aria-expanded", "false");
     renderQueuePill();
-    if (returnFocus) queuePill.focus();
+    syncQueueAccess();
+    if (returnFocus || queueSheet.contains(document.activeElement)) queuePill.focus({ preventScroll: true });
+    queueSheet.setAttribute("inert", "");
     const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (immediate || reduceMotion) {
       queueSheet.hidden = true;
@@ -1129,7 +1145,7 @@
   });
   document.addEventListener("click", event => {
     if (queueSheet.hidden || queueSheet.contains(event.target) || player.contains(event.target)) return;
-    if (matchMedia("(min-width: 1101px)").matches) return;
+    if (queueBesidePage()) return;
     event.preventDefault();
     event.stopPropagation();
     if (!queueSheet.classList.contains("is-closing")) closeQueue();
