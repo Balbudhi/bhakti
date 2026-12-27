@@ -50,7 +50,8 @@ window.SONG_META = {
     "v98-a": "Here the worshipper pictures the Goddess as seven Yoginīs, one in each centre of the body. The hymn moves down from the throat to the root, then up to the brow and crown.",
     "v120-b": "When Dakṣa insulted Śiva, Dakṣa’s daughter Satī gave up her life. Bhāskararāya says the hymn credits her with destroying the sacrifice because her death prompted Śiva to act.",
     "v34-a": "In the story Bhāskararāya tells, Bhaṇḍa was fashioned from the ashes of Kāma, the god of love. Once Lalitā has destroyed Bhaṇḍa, she brings Kāma back to life at the gods’ request.",
-    "v88-b": "In the story, the Goddess sends Śiva to tell Śumbha and Niśumbha to give the gods back their kingdom and return to the netherworld if they want to live."
+    "v88-b": "In the story, the Goddess sends Śiva to tell Śumbha and Niśumbha to give the gods back their kingdom and return to the netherworld if they want to live.",
+    "v66-b": "Bhāskararāya hears the opening of the Ṛgveda’s hymn to the cosmic Person in these names of the Goddess. He says the thousand means boundless and the verse can speak of her as readily as of him."
   }
 };
 

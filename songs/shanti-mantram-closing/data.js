@@ -36,7 +36,18 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "imageNotes": {
     "sh6": "Raṅgarāmānuja explains why a student would salute the wind here. It is the breath that makes the sounds of the Veda audible."
-  }
+  },
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Śaṃ No Mitraḥ",
+      "poet": "Gotama Rāhūgaṇa"
+    },
+    {
+      "sequenceIndex": 5,
+      "title": "Taittirīya Upaniṣad · 1.12"
+    }
+  ]
 };
 
 window.SONG_LINES = {

@@ -104,7 +104,9 @@ window.SONG_META = {
     "line-031": "In a story about Tukārām, the notebooks of his songs were cast into the Indrāyaṇī and floated back unharmed. The singer recalls how Rāma made even the stones of his bridge float.",
     "line-044": "The worshipper offers the five breaths of life as light for Bābā. In the next line the devotees’ love becomes the perfume offered to him.",
     "line-057": "The carpets are nine ways of loving the Lord. They are hearing of him, singing his praise, remembering him, serving his feet, worshipping him, bowing to him, being his servant, being his friend and offering oneself to him.",
-    "line-069": "Why ask for what is left on the Lord’s plate? In the closing song Tukā says that by sharing his own meal the Lord showed he counted the worshippers as his own."
+    "line-069": "Why ask for what is left on the Lord’s plate? In the closing song Tukā says that by sharing his own meal the Lord showed he counted the worshippers as his own.",
+    "line-033": "The Marathi word for weighing, tukitā, sounds like Tukā’s name. Only Brahman itself can balance Tukā on the other side of the scales.",
+    "line-039": "In a Śirḍī story, a mother tells Bābā that her son is ill with fever. He lifts his robe to show four swellings on his own body and tells her that he bears his devotees’ troubles."
   }
 };
 

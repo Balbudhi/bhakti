@@ -36,7 +36,9 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy",
   "imageNotes": {
-    "g1a": "Listen to how the first two words change places and return. In this ghanapāṭha the singers then take three words forward, backward and forward again before moving on one word."
+    "g1a": "Listen to how the first two words change places and return. In this ghanapāṭha the singers then take three words forward, backward and forward again before moving on one word.",
+    "vy1": "Kapāli Śāstrī links the first three worlds to body, life and mind. Beyond them lies Mahas, the vast world of light, and higher still the three eternal worlds.",
+    "si1": "Sāyaṇa calls these closing words the head of the Gāyatrī. In the waters of rivers and seas, sunlight, the tastes of food and the gods’ nectar, he sees the same Brahman that Oṃ names."
   }
 };
 

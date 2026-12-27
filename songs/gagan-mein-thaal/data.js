@@ -51,7 +51,7 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "sourceNote": "Gurū Granth Sāhib · Aṅg 13 and 663 · Rāga Dhanāsarī.",
   "imageNotes": {
-    "gagan-mai-thaal": "In Gurū Nānak’s āratī the sky holds the lamps, the wind waves the whisk and all the plants offer flowers. Later he says that whatever pleases the Lord is āratī.",
+    "gagan-mai-thaal": "With the sky for a tray of lamps, what drum accompanies the āratī? In a refrain omitted here, Sahib Singh hears the unstruck music of life flowing through every creature.",
     "kirpa-jal-dehi": "Nānak calls himself the thirsty rainbird. He asks for the water of grace so that he may dwell in the Lord’s Name."
   }
 };

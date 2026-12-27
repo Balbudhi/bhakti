@@ -38,8 +38,33 @@ window.SONG_META = {
   "musicDirector": "Franco Simon & Sangeeth",
   "imageNotes": {
     "sh6": "Raṅgarāmānuja explains why a student would salute the wind here. It is the breath that makes the sounds of the Veda audible.",
-    "pu2": "Śaṅkara reads “that” and “this” as the same Brahman, whole even as the world comes forth. What falls away is the appearance that the two are separate."
-  }
+    "pu2": "Śaṅkara reads “that” and “this” as the same Brahman, whole even as the world comes forth. What falls away is the appearance that the two are separate.",
+    "ga3": "The Ṛgvedic verse calls the Lord of Hosts Brahmaṇaspati, Lord of the Word. Sri Aurobindo hears in that Word the power that calls light and the visible world out of darkness."
+  },
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Saha Nāvavatu"
+    },
+    {
+      "sequenceIndex": 6,
+      "title": "Gaṇānāṃ Tvā",
+      "poet": "Gṛtsamada"
+    },
+    {
+      "sequenceIndex": 12,
+      "title": "Śaṃ No Mitraḥ",
+      "poet": "Gotama Rāhūgaṇa"
+    },
+    {
+      "sequenceIndex": 17,
+      "title": "Taittirīya Upaniṣad · 1.1"
+    },
+    {
+      "sequenceIndex": 24,
+      "title": "Pūrṇam Adaḥ"
+    }
+  ]
 };
 
 window.SONG_LINES = {

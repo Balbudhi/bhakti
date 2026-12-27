@@ -34,7 +34,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "m-b": "A ripe cucumber comes free of the vine without a struggle. The prayer asks to slip free of death’s hold just as easily."
+    "m-b": "A ripe cucumber comes loose from its stalk. Kapāli Śāstrī hears a prayer to be freed, even while living in this world, from the ignorance that binds us to death."
   }
 };
 

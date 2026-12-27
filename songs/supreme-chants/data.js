@@ -46,7 +46,79 @@ window.SONG_META = {
   "imageNotes": {
     "shanta-a": "As Viṣṇu rests on the serpent Śeṣa, a lotus grows from his navel. On that lotus appears Brahmā, the creator.",
     "purna-b": "Śaṅkara reads “that” and “this” as the same Brahman, whole even as the world comes forth. What falls away is the appearance that the two are separate."
-  }
+  },
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Vakratuṇḍa Mahākāya"
+    },
+    {
+      "sequenceIndex": 4,
+      "title": "Guru Gītā",
+      "poet": "Vyāsa"
+    },
+    {
+      "sequenceIndex": 12,
+      "title": "Gītā Dhyānam"
+    },
+    {
+      "sequenceIndex": 14,
+      "title": "Yā Devī Sarvabhūteṣu",
+      "poet": "Vyāsa"
+    },
+    {
+      "sequenceIndex": 16,
+      "title": "Gītā Dhyānam"
+    },
+    {
+      "sequenceIndex": 20,
+      "title": "Śivaṣaḍakṣara Stotram"
+    },
+    {
+      "sequenceIndex": 24,
+      "title": "Vakratuṇḍa Mahākāya"
+    },
+    {
+      "sequenceIndex": 26,
+      "title": "Nārāyaṇī Stuti",
+      "poet": "Vyāsa"
+    },
+    {
+      "sequenceIndex": 30,
+      "title": "Śāntākāraṃ Bhujagaśayanam"
+    },
+    {
+      "sequenceIndex": 34,
+      "title": "Nārāyaṇī Stuti",
+      "poet": "Vyāsa"
+    },
+    {
+      "sequenceIndex": 36,
+      "title": "Vakratuṇḍa Mahākāya"
+    },
+    {
+      "sequenceIndex": 40,
+      "title": "Guru Gītā",
+      "poet": "Vyāsa"
+    },
+    {
+      "sequenceIndex": 42,
+      "title": "Gītā Dhyānam"
+    },
+    {
+      "sequenceIndex": 44,
+      "title": "Śivaṣaḍakṣara Stotram"
+    },
+    {
+      "sequenceIndex": 46,
+      "title": "Nārāyaṇī Stuti",
+      "poet": "Vyāsa"
+    },
+    {
+      "sequenceIndex": 48,
+      "title": "Pūrṇam Adaḥ"
+    }
+  ]
 };
 
 window.SONG_LINES = {

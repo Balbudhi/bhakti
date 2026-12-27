@@ -35,7 +35,17 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Franco Simon"
+  "musicDirector": "Franco Simon",
+  "imageNotes": {
+    "v1-a": "Kapāli Śāstrī reads the Soma pressed for Agni as the delight of life offered to him. The same verse that calls on Agni to carry us across danger is addressed to Durgā in a Tantric prayer.",
+    "v4-c": "For Sri Aurobindo, the parallel Ṛgvedic verse asks Agni to nurture all the soul’s bodies, those of life and mind as well as the physical body."
+  },
+  "sectionNotices": [
+    {
+      "sequenceIndex": 28,
+      "title": "Durgā Gāyatrī"
+    }
+  ]
 };
 
 window.SONG_LINES = {

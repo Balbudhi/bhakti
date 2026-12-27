@@ -38,7 +38,7 @@ window.SONG_META = {
   "ensemble": "Sounds of Isha",
   "imageNotes": {
     "garden": "The vessel is the human body. Within it are the gardens and their Maker, the jewels and the one who knows their worth, and finally the guru himself.",
-    "sound": "A commentary on Kabīr’s Bījak also reads anhad as “boundless.” Here the unstruck music sounds within the body, where a fountain springs up."
+    "sound": "In another couplet Kabīr pairs the unstruck music with a waterfall as the unseen reveals itself within. Here the water springs up like a fountain."
   }
 };
 

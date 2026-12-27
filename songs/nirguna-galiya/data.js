@@ -35,7 +35,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "ensemble": "Sounds of Isha"
+  "ensemble": "Sounds of Isha",
+  "imageNotes": {
+    "line-16": "In another couplet Kabīr calls Hari the diamond and the devotee the jeweller. The trade begins when someone comes who knows the jewel’s worth."
+  }
 };
 
 window.SONG_LINES = {

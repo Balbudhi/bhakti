@@ -51,7 +51,8 @@ window.SONG_META = {
   ],
   "ensemble": "Sounds of Isha",
   "imageNotes": {
-    "sahib-mil-gaya": "In another version of the song, just before the line about the sesame seed, Kabīr asks why we open our eyes to look outside when the Master is within us."
+    "sahib-mil-gaya": "In another version of the song, just before the line about the sesame seed, Kabīr asks why we open our eyes to look outside when the Master is within us.",
+    "heera-paaya": "In the Guru Granth Sahib, Kabīr tells of trading for a diamond on the shore of Mānasarovara. In the next couplet he calls the diamond Hari himself."
   }
 };
 

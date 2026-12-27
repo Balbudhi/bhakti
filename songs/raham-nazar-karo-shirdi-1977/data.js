@@ -51,7 +51,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "apne-mashid-ka-jhaadu-ganu-hai": "Gaṇū calls himself the broom in Bābā’s mosque. In Sarath Babuji’s reading, even a broom put away in a corner can serve in Bābā’s hands."
+  }
 };
 
 window.SONG_LINES = {

@@ -47,12 +47,71 @@ window.SONG_META = {
     "m16": "Sāyaṇa says Rudra takes the form of the sun so that everyone can see him, even those tending the herds or fetching water as they go about their day.",
     "t2": "Sāyaṇa says this part of the hymn praises Rudra even in the forms of thieves. The next part finds him among people of many trades, from carpenters to hunters.",
     "h13": "Sāyaṇa pairs each group of Rudras with its arrows. On earth they can strike through unwholesome food, in mid-air through fierce winds, and in heaven through too much rain or none at all.",
-    "m-b": "A ripe cucumber comes free of the vine without a struggle. The prayer asks to slip free of death’s hold just as easily.",
+    "m-b": "A ripe cucumber comes loose from its stalk. Kapāli Śāstrī hears a prayer to be freed, even while living in this world, from the ignorance that binds us to death.",
     "c6a": "Why does Indra keep returning? The Taittirīya Saṃhitā explains that by taking the second place in every pair, Indra receives the largest share of the offering.",
     "n1a": "The Taittirīya Saṃhitā explains where the counting stops. The odd numbers reach 33, the number of the gods, and the multiples of four reach 48, the number of syllables in a verse in the Jagatī metre.",
     "j1": "Sāyaṇa also reads these twelve names, from Food to Overlord, as the twelve months beginning with Caitra. Together they make up the year.",
-    "y1j": "Sāyaṇa distinguishes two sacrifices. The worshipper asks that the rite being performed now give a future sacrifice the power to achieve its purpose."
-  }
+    "y1j": "Sāyaṇa distinguishes two sacrifices. The worshipper asks that the rite being performed now give a future sacrifice the power to achieve its purpose.",
+    "a1": "In the Aitareya Upaniṣad the gods enter a human body. Fire becomes speech, Wind becomes breath, the Sun becomes sight and the Moon becomes mind.",
+    "m1": "Why greet Rudra’s wrath when asking him to heal? Sri Aurobindo sees one power at work as Rudra breaks down what is faulty in us and heals our wounds.",
+    "ga3": "The Ṛgvedic verse calls the Lord of Hosts Brahmaṇaspati, Lord of the Word. Sri Aurobindo hears in that Word the power that calls light and the visible world out of darkness.",
+    "q9": "In the Ṛgveda the singer has brought Subandhu’s mind back from Yama, lord of death. Sāyaṇa says the hand is blessed because it touches Subandhu alive again."
+  },
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Śrī Rudram · Laghunyāsam"
+    },
+    {
+      "sequenceIndex": 93,
+      "title": "Dhyānam"
+    },
+    {
+      "sequenceIndex": 106,
+      "title": "Gaṇānāṃ Tvā",
+      "poet": "Gṛtsamada"
+    },
+    {
+      "sequenceIndex": 112,
+      "title": "Camakam · Anuvāka 3"
+    },
+    {
+      "sequenceIndex": 123,
+      "title": "Śrī Rudram · Namakam",
+      "poet": "Aghora Ṛṣi"
+    },
+    {
+      "sequenceIndex": 346,
+      "title": "Mahāmṛtyuñjaya Mantra",
+      "poet": "Vasiṣṭha"
+    },
+    {
+      "sequenceIndex": 348,
+      "title": "Yo Rudro Agnau"
+    },
+    {
+      "sequenceIndex": 350,
+      "title": "Tam U Ṣṭuhi",
+      "poet": "Atri Bhauma"
+    },
+    {
+      "sequenceIndex": 354,
+      "title": "Ayaṃ Me Hastaḥ",
+      "poet": "Bandhu & Śrutabandhu & Viprabandhu"
+    },
+    {
+      "sequenceIndex": 356,
+      "title": "Ye Te Sahasram"
+    },
+    {
+      "sequenceIndex": 363,
+      "title": "Camakam"
+    },
+    {
+      "sequenceIndex": 474,
+      "title": "Iḍā Devahūḥ"
+    }
+  ]
 };
 
 window.SONG_LINES = {

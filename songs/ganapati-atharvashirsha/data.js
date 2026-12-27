@@ -40,8 +40,21 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "u43": "These instructions build the single syllable Gaṃ, which the prayer will soon address to Gaṇapati. Take the g of gaṇa, add a, then sound the nasal ṃ."
-  }
+    "u43": "These instructions build the single syllable Gaṃ, which the prayer will soon address to Gaṇapati. Take the g of gaṇa, add a, then sound the nasal ṃ.",
+    "b7": "Kapāli Śāstrī sees in the winged Tārkṣya a ray of the rising sun. Raṅganātha reads the unbroken rim of a chariot wheel as a sign that nothing blocks his course."
+  },
+  "sectionNotices": [
+    {
+      "sequenceIndex": 2,
+      "title": "Bhadraṃ Karṇebhiḥ",
+      "poet": "Gotama Rāhūgaṇa"
+    },
+    {
+      "sequenceIndex": 11,
+      "title": "Gaṇapati Atharvaśīrṣa",
+      "poet": "Gaṇaka Ṛṣi"
+    }
+  ]
 };
 
 window.SONG_LINES = {

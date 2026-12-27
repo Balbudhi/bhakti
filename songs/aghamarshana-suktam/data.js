@@ -32,7 +32,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy"
+  "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy",
+  "imageNotes": {
+    "c": "Sāyaṇa sets these words at the moment of sipping water after bathing. The worshipper offers the water as his own self into the fire within his body."
+  }
 };
 
 window.SONG_LINES = {

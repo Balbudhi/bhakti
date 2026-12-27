@@ -36,7 +36,8 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "imageNotes": {
     "k1": "Earlier the Upaniṣad describes each self as lying within the one just named. Within the body made of food it finds the self made of breath, then mind, understanding and bliss.",
-    "sr": "Each time the measure of bliss grows a hundredfold, the verse returns to the Veda-knower. Śaṅkara says that what grows at each step is this person’s freedom from desire."
+    "sr": "Each time the measure of bliss grows a hundredfold, the verse returns to the Veda-knower. Śaṅkara says that what grows at each step is this person’s freedom from desire.",
+    "b1": "Why begin an inquiry into bliss with fear? Śaṅkara compares these powers to servants obeying a king, for the Brahman whose rule they obey is itself bliss."
   }
 };
 

@@ -34,8 +34,28 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "imageNotes": {
     "p16-b": "In the Bhagavad Gītā, Kṛṣṇa calls the body a field and the one who knows the body its knower. He then tells Arjuna to recognise him as the knower in every field.",
-    "p30-a": "The recitation moves from Sañjaya’s closing words in the Bhagavad Gītā back to two earlier verses. Kṛṣṇa promises to care for his devotees and to return in every age."
-  }
+    "p30-a": "What does Kṛṣṇa promise to gain and keep for his devotees? Abhinavagupta understands the gain as attaining Kṛṣṇa’s own nature and the safekeeping as remaining firmly established in it."
+  },
+  "sectionNotices": [
+    {
+      "sequenceIndex": 73,
+      "title": "Bhagavad Gītā · 18.78",
+      "poet": "Vyāsa"
+    },
+    {
+      "sequenceIndex": 76,
+      "title": "Bhagavad Gītā · 9.22, 4.8",
+      "poet": "Vyāsa"
+    },
+    {
+      "sequenceIndex": 81,
+      "title": "Ārtā Viṣaṇṇāḥ"
+    },
+    {
+      "sequenceIndex": 85,
+      "title": "Kāyena Vācā"
+    }
+  ]
 };
 
 window.SONG_LINES = {

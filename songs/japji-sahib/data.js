@@ -46,10 +46,10 @@ window.SONG_META = {
     "p61": "Later Gurū Nānak asks what could bear the weight of all the worlds. He calls the bull that holds them up righteousness, born of compassion.",
     "s2690": "An old way of grouping melodies imagines them as families. The wives of a rāga are rāgiṇīs, melodies in their own right.",
     "s2790": "The four kinds include everything thought to spring from an egg, a womb, sweat or the earth. Even the plants join in the singing.",
-    "p289": "Earrings, a begging bowl and a bag belong to a wandering yogi’s dress. Gurū Nānak asks him to make contentment and honest work the marks of his calling.",
+    "p289": "Earrings, a begging bowl and a bag mark a wandering yogi. In Sahib Singh’s reading, contentment becomes his earrings and hard work both his bowl and his bag.",
     "p299": "Sahib Singh recalls a story in which Māyā gives birth to Brahmā, Viṣṇu and Śiva. Even these three take their orders from the One they cannot see.",
     "p35": "What can we bring to the Giver? In Sahib Singh’s reading, even the garment of love we put on by singing God’s praises is itself a gift.",
-    "p158": "After saying “countless” again and again, the Guru calls the word a burden. Sahib Singh explains that even “countless” falls short when we try to take the measure of creation.",
+    "p158": "Sahib Singh hears a burden in the very word “countless”. Even that word falls short when we try to measure creation.",
     "s2700": "How can wind, water and fire sing? Sahib Singh explains that the elements praise their Maker by moving in accord with his will.",
     "p374": "Sahib Singh identifies the nectar poured into the crucible of love as God’s Name. In this mint it is the Guru’s Word that the goldsmith shapes."
   }

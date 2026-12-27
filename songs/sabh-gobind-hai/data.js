@@ -56,7 +56,10 @@ window.SONG_META = {
       "poet": ""
     }
   ],
-  "sourceNote": "Gurū Granth Sāhib · Aṅg 485 · Rāga Āsā · Hymn 1."
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 485 · Rāga Āsā · Hymn 1.",
+  "imageNotes": {
+    "maia-chitr-bichitr-bimohit": "If all is Gobind, how can the world deceive us? Sahib Singh explains that we take the things we see, as fleeting as objects in a dream, to be ours to keep for ever."
+  }
 };
 
 window.SONG_LINES = {

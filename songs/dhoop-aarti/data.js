@@ -64,17 +64,17 @@ window.SONG_META = {
       "sequenceIndex": 46,
       "title": "Tvameva Mātā",
       "poet": "",
-      "note": "Pāṇḍava Gītā · 28."
+      "note": "In the Pāṇḍava Gītā, Gāndhārī addresses Kṛṣṇa with these words."
     },
     {
       "sequenceIndex": 48,
       "title": "Kāyena Vācā",
       "poet": "",
-      "note": "Adapted from Bhāgavata Purāṇa 11.2.36."
+      "note": "In the Bhāgavata, the sage Kavi tells King Nimi to offer every act to Nārāyaṇa. Here the singer makes the offering."
     },
     {
       "sequenceIndex": 50,
-      "title": "Acyutāṣṭakam",
+      "title": "Acyutāṣṭakam · 1",
       "poet": "Ādi Śaṅkarācārya"
     },
     {
@@ -114,7 +114,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 184,
       "title": "Mantrapuṣpāñjali · Puruṣa Sūkta",
-      "poet": "",
+      "poet": "Nārāyaṇa Ṛṣi",
       "note": "Ṛgveda · 10.90.16."
     },
     {
@@ -136,8 +136,9 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 193,
-      "title": "Śivāparādha Kṣamāpaṇa Stotram · 18",
-      "poet": "Ādi Śaṅkarācārya"
+      "title": "Karacaraṇakṛtam",
+      "poet": "Ādi Śaṅkarācārya",
+      "note": "This prayer closes Śiva Mānasa Pūjā. Here its last words address Sāīnātha in place of Śiva."
     },
     {
       "sequenceIndex": 195,
@@ -155,8 +156,11 @@ window.SONG_META = {
     "line-072": "The singer addresses Bābā as Dattātreya, son of Atri and Anasūyā, who is everywhere. Every day he bathes and prays at Kāśī, seeks alms at Kolhāpūra, drinks from the Tuṅgā and sleeps at Māhura.",
     "line-098": "Villagers in Śirḍī recalled first seeing the young Sāī seated under a neem tree. Here the bitter tree surpasses even the wish-granting tree, for Sāī gives those who worship there both worldly joys and liberation.",
     "line-062": "In a story of Śirḍī, Dās Gaṇū wants to bathe at Prayāga, where the Gaṅgā and Yamunā meet. When he bows to Sāī, the two rivers flow from Bābā’s toes.",
-    "line-152": "This verse closes the Ṛgveda’s hymn to Puruṣa, the cosmic Person. The gods make him their offering and, in Sāyaṇa’s reading, worship him through that very sacrifice.",
-    "line-157": "This blessing comes from a Vedic rite for consecrating a king. In the story, Marutta receives that consecration and goes on to conquer the earth, with even the storm gods serving at his feast."
+    "line-152": "This verse closes the Ṛgveda’s hymn to Puruṣa, the cosmic Person whom the gods offer in sacrifice. Kapāli Śāstrī reads the hymn as Puruṣa giving his own being to make the world.",
+    "line-157": "This blessing comes from a Vedic rite for consecrating a king. In the story, Marutta receives that consecration and goes on to conquer the earth, with even the storm gods serving at his feast.",
+    "line-004": "Kāma, the god of desire, is called Anaṅga, ‘bodiless’, because fire from Śiva’s third eye burned his body away. The hymn pictures Bābā burning away desire itself.",
+    "line-046": "Śeṣa, the serpent on whom Viṣṇu rests, is also called Ananta, ‘endless.’ The poet asks how he can praise the Infinite when even Ananta grows weary singing with all his mouths.",
+    "line-109": "The poet makes his name part of the prayer. Sāī is the object of his upāsanā, worship, and Upāsanī is the worshipper."
   }
 };
 

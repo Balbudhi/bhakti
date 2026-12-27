@@ -36,7 +36,8 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "imageNotes": {
     "v4-a": "Villagers in Śirḍī recalled first seeing the young Sāī seated under a neem tree. Here the bitter tree surpasses even the wish-granting tree, for Sāī gives those who worship there both worldly joys and liberation."
-  }
+  },
+  "sourceNote": "These are the first eight stanzas of the hymn. Each ends with the same bow to Sāīnātha as Lord and true Guru."
 };
 
 window.SONG_LINES = {

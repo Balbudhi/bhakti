@@ -41,7 +41,19 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "imageNotes": {
     "q1": "The song echoes the Śiva Purāṇa’s list of twelve jyotirliṅgas, Śiva’s forms as liṅgas of light. Both begin with Somanātha, Mallikārjuna and Mahākāla."
-  }
+  },
+  "sectionNotices": [
+    {
+      "sequenceIndex": 7,
+      "title": "Śrī Rudram · Namakam",
+      "note": "The recitation adds a salutation to Śiva as Bhavahara."
+    },
+    {
+      "sequenceIndex": 9,
+      "title": "Oṃ Mahāprāṇadīpaṃ",
+      "poet": "Vedavyas"
+    }
+  ]
 };
 
 window.SONG_LINES = {

@@ -42,17 +42,19 @@ window.SONG_META = {
     {
       "sequenceIndex": 1,
       "title": "Āratī Sāī Bābā",
-      "poet": "Mādhavrao Vāmanrao Adkar"
+      "poet": "Mādhavrao Vāmanrao Adkar",
+      "note": "In Adkar’s Marathi prayer, serving the dust of Bābā’s feet is his one request. Here the Hindi singer also asks for freedom from fear."
     },
     {
       "sequenceIndex": 27,
-      "title": "Śrī Sāīnātha Mahimna Stotram",
+      "title": "Śrī Sāīnātha Mahimna Stotram · 9–15",
       "poet": "Upāsanī Bābā Mahārāj"
     },
     {
       "sequenceIndex": 34,
-      "title": "Śivāparādha Kṣamāpaṇa Stotram · 18",
-      "poet": "Ādi Śaṅkarācārya"
+      "title": "Karacaraṇakṛtam",
+      "poet": "Ādi Śaṅkarācārya",
+      "note": "This prayer closes Śiva Mānasa Pūjā. Here its last words address Sāīnātha in place of Śiva."
     },
     {
       "sequenceIndex": 35,
@@ -66,7 +68,9 @@ window.SONG_META = {
   ],
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "line-verse-7a": "In devotional poetry the cātaka thirsts for rain even when surrounded by water. Mādhava, the poet of the original prayer, asks Bābā to give him the joy he longs for as a drink."
+    "line-verse-7a": "In devotional poetry the cātaka thirsts for rain even when surrounded by water. Mādhava, the poet of the original prayer, asks Bābā to give him the joy he longs for as a drink.",
+    "line-verse-1a": "Kāma, the god of desire, is called Anaṅga, ‘bodiless’, because fire from Śiva’s third eye burned his body away. The hymn pictures Bābā burning away desire itself.",
+    "line-shloka-4": "The poet makes his name part of the prayer. Sāī is the object of his upāsanā, worship, and Upāsanī is the worshipper."
   }
 };
 

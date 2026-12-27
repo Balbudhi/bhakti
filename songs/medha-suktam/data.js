@@ -38,7 +38,21 @@ window.SONG_META = {
   "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy",
   "imageNotes": {
     "i2-d": "Śaṅkara hears this as a prayer to Oṃ. Through that syllable one can know Brahman, yet the very intelligence that serves us in everyday life can hide what Oṃ means."
-  }
+  },
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Taittirīya Upaniṣad · 1.4"
+    },
+    {
+      "sequenceIndex": 11,
+      "title": "Medhā Sūktam"
+    },
+    {
+      "sequenceIndex": 34,
+      "title": "Haṃsa Gāyatrī"
+    }
+  ]
 };
 
 window.SONG_LINES = {

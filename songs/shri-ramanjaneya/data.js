@@ -72,8 +72,12 @@ window.SONG_META = {
     {
       "sequenceIndex": 288,
       "title": "Nāma Rāmāyaṇam",
-      "poet": "",
+      "poet": "Lakṣmaṇācārya",
       "note": ""
+    },
+    {
+      "sequenceIndex": 486,
+      "title": "Bhayahara Maṅgala Daśaratha Rām"
     }
   ],
   "audioSources": [

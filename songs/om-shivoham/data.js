@@ -36,7 +36,21 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "s4": "The prayer turns from Rudra the slayer to Śiva the giver of joy. For Sri Aurobindo the same divine power breaks down what is faulty in us and brings us peace."
+  },
+  "sectionNotices": [
+    {
+      "sequenceIndex": 21,
+      "title": "Śrī Rudram · Namakam"
+    },
+    {
+      "sequenceIndex": 32,
+      "title": "Oṃ Śivohaṃ",
+      "poet": "Vaali"
+    }
+  ]
 };
 
 window.SONG_LINES = {

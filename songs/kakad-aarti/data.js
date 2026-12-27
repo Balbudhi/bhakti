@@ -43,7 +43,8 @@ window.SONG_META = {
     {
       "sequenceIndex": 77,
       "title": "Tujhe Kyā Dū̃ Sā̃vare",
-      "poet": "Janābāī"
+      "poet": "Janābāī",
+      "note": "The response addresses the Sadguru alongside Janābāī’s dark Lord."
     },
     {
       "sequenceIndex": 89,
@@ -58,7 +59,8 @@ window.SONG_META = {
     {
       "sequenceIndex": 113,
       "title": "Āratī Sāī Bābā",
-      "poet": "Mādhavrao Vāmanrao Adkar"
+      "poet": "Mādhavrao Vāmanrao Adkar",
+      "note": "In Adkar’s Marathi prayer, serving the dust of Bābā’s feet is his one request. Here the Hindi singer also asks for freedom from fear."
     },
     {
       "sequenceIndex": 140,
@@ -80,17 +82,17 @@ window.SONG_META = {
       "sequenceIndex": 176,
       "title": "Tvameva Mātā",
       "poet": "",
-      "note": "Pāṇḍava Gītā · 28."
+      "note": "In the Pāṇḍava Gītā, Gāndhārī addresses Kṛṣṇa with these words."
     },
     {
       "sequenceIndex": 178,
       "title": "Kāyena Vācā",
       "poet": "",
-      "note": "Adapted from Bhāgavata Purāṇa 11.2.36."
+      "note": "In the Bhāgavata, the sage Kavi tells King Nimi to offer every act to Nārāyaṇa. Here the singer makes the offering."
     },
     {
       "sequenceIndex": 180,
-      "title": "Acyutāṣṭakam",
+      "title": "Acyutāṣṭakam · 1",
       "poet": "Ādi Śaṅkarācārya"
     },
     {
@@ -108,7 +110,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 185,
       "title": "Mantrapuṣpāñjali · Puruṣa Sūkta",
-      "poet": "",
+      "poet": "Nārāyaṇa Ṛṣi",
       "note": "Ṛgveda · 10.90.16."
     },
     {
@@ -146,8 +148,9 @@ window.SONG_META = {
     },
     {
       "sequenceIndex": 308,
-      "title": "Śivāparādha Kṣamāpaṇa Stotram · 18",
-      "poet": "Ādi Śaṅkarācārya"
+      "title": "Karacaraṇakṛtam",
+      "poet": "Ādi Śaṅkarācārya",
+      "note": "This prayer closes Śiva Mānasa Pūjā. Here its last words address Sāīnātha in place of Śiva."
     },
     {
       "sequenceIndex": 312,
@@ -166,7 +169,6 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "adaptedSequenceIndices": [
-    78,
     311
   ],
   "imageNotes": {
@@ -174,10 +176,18 @@ window.SONG_META = {
     "line-119": "At Paṇḍharpur the pilgrim finds the river Candrabhāgā and the shrine of Viṭṭhala, who waited for Puṇḍalīka. Here Śirḍī is Paṇḍharpur, pure devotion is the river, and love is Puṇḍalīka, wide awake.",
     "line-175": "The singer addresses Bābā as Dattātreya, son of Atri and Anasūyā, who is everywhere. Every day he bathes and prays at Kāśī, seeks alms at Kolhāpura, drinks from the Tuṅgā and sleeps at Māhura.",
     "line-201": "Villagers in Śirḍī recalled first seeing the young Sāī seated under a neem tree. Here the bitter tree surpasses even the wish-granting tree, for Sāī gives those who worship there both worldly joys and liberation.",
-    "line-136": "This verse closes the Ṛgveda’s hymn to Puruṣa, the cosmic Person. The gods make him their offering and, in Sāyaṇa’s reading, worship him through that very sacrifice.",
+    "line-136": "This verse closes the Ṛgveda’s hymn to Puruṣa, the cosmic Person whom the gods offer in sacrifice. Kapāli Śāstrī reads the hymn as Puruṣa giving his own being to make the world.",
     "line-165": "In a story of Śirḍī, Dās Gaṇū wants to bathe at Prayāga, where the Gaṅgā and Yamunā meet. When he bows to Sāī, the two rivers flow from Bābā’s toes.",
-    "line-141": "This blessing comes from a Vedic rite for consecrating a king. In the story, Marutta receives that consecration and goes on to conquer the earth, with even the storm gods serving at his feast."
-  }
+    "line-141": "This blessing comes from a Vedic rite for consecrating a king. In the story, Marutta receives that consecration and goes on to conquer the earth, with even the storm gods serving at his feast.",
+    "line-076": "Kāma, the god of desire, is called Anaṅga, ‘bodiless’, because fire from Śiva’s third eye burned his body away. The hymn pictures Bābā burning away desire itself.",
+    "line-042": "Gaṇū calls himself the broom in Bābā’s mosque. In Sarath Babuji’s reading, even a broom put away in a corner can serve in Bābā’s hands.",
+    "line-108": "Sarath Babuji identifies the child born among Muslim weavers as Kabīr. In his reading, the same Lord comes again as Sāī to show that Hindu and Muslim are one at heart.",
+    "line-149": "Śeṣa, the serpent on whom Viṣṇu rests, is also called Ananta, ‘endless.’ The poet asks how he can praise the Infinite when even Ananta grows weary singing with all his mouths.",
+    "line-013": "Bābā spent alternate nights in the mosque and the Cāvaḍī, the village meeting house. Devotees gathered at the Cāvaḍī at dawn to offer him the lamp.",
+    "line-047": "As a maid in Nāmā’s household, Janābāī lives on what she is given. How can she offer the Lord a piece of bread that has already come to her as his gift?",
+    "line-228": "The poet makes his name part of the prayer. Sāī is the object of his upāsanā, worship, and Upāsanī is the worshipper."
+  },
+  "sourceNote": "Dās Gaṇū’s two prayers for mercy are in their original Hindi. The other Hindi hymns here draw on Marathi originals, whose poets are named below."
 };
 
 window.SONG_LINES = {

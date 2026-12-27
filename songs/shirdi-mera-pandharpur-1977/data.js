@@ -44,7 +44,7 @@ window.SONG_META = {
       "sequenceIndex": 2,
       "title": "Śirḍī Merā Paṇḍharpur",
       "poet": "",
-      "note": "Gaṇū recites his prayer over the singing."
+      "note": "In the film, the character of Dās Gaṇū speaks over the singing."
     },
     {
       "sequenceIndex": 12,
@@ -69,7 +69,8 @@ window.SONG_META = {
   "imageNotes": {
     "shirdi": "In a story of Śirḍī, Sāī tells Dās Gaṇū that he need go no farther to find Viṭṭhala’s Paṇḍharpur. After a week of singing the Name, Gaṇū sees Viṭṭhala in Śirḍī itself.",
     "rivers": "In a story of Śirḍī, Dās Gaṇū wants to bathe at Prayāga, where the Gaṅgā and Yamunā meet. When he bows to Sāī, the two rivers flow from Bābā’s toes."
-  }
+  },
+  "sourceNote": "The opening adapts Dās Gaṇū’s Marathi hymn. The film’s Hindi verses bring the Gaṅgā and Yamunā to Śirḍī."
 };
 
 window.SONG_LINES = {

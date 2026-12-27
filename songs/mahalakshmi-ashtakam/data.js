@@ -34,7 +34,40 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 4,
+      "title": "Lakṣmī Gāyatrī"
+    },
+    {
+      "sequenceIndex": 6,
+      "title": "Mahālakṣmī Aṣṭakam",
+      "poet": "Indra"
+    },
+    {
+      "sequenceIndex": 10,
+      "title": "Lakṣmī Gāyatrī"
+    },
+    {
+      "sequenceIndex": 12,
+      "title": "Mahālakṣmī Aṣṭakam",
+      "poet": "Indra"
+    },
+    {
+      "sequenceIndex": 16,
+      "title": "Lakṣmī Gāyatrī"
+    },
+    {
+      "sequenceIndex": 18,
+      "title": "Mahālakṣmī Aṣṭakam",
+      "poet": "Indra"
+    },
+    {
+      "sequenceIndex": 22,
+      "title": "Lakṣmī Gāyatrī"
+    }
+  ]
 };
 
 window.SONG_LINES = {

@@ -62,7 +62,7 @@ window.SONG_META = {
   "musicDirector": "Parbat Jogi & Dana Bharmal & Shukriya Naru & Sukhdev",
   "imageNotes": {
     "v31": "Kabīr’s riddles of this kind are called ulaṭbā̃sī, “upside-down speech”. A daughter gives birth to her own father, and later the cotton carder is swallowed by his sweetheart.",
-    "v25": "In a related song in Kabīr’s Bījak, the spinning wheel can burn up and its maker live on. The commentator Viśvanāth Siṃh sees the body in the wheel and the mind in the carpenter."
+    "v25": "Kabīr’s Granthāvalī also asks that the carpenter survive when everyone dies. In a related song in the Bījak, Viśvanāth Siṃh sees the body in the wheel and the mind in its maker."
   }
 };
 

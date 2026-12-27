@@ -195,6 +195,15 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Gṛtsamada",
+      "Aghora Ṛṣi",
+      "Vasiṣṭha",
+      "Atri Bhauma",
+      "Bandhu",
+      "Śrutabandhu",
+      "Viprabandhu"
+    ],
     "subtitle": "Śiva",
     "queueNumber": 914
   },
@@ -7636,6 +7645,9 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Vyāsa"
+    ],
     "subtitle": "Gaṇeśa",
     "queueNumber": 816
   },
@@ -9473,6 +9485,11 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/fe059899c1c95554a9183337c6d9fe72fee905609e0f988edab8bf1b234c0132.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "sectionPoets": [
+      "Gṛtsamada",
+      "Gotama Rāhūgaṇa",
+      "Gaṇaka Ṛṣi"
     ],
     "subtitle": "Gaṇeśa",
     "queueNumber": 844
@@ -16201,6 +16218,10 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Gotama Rāhūgaṇa",
+      "Gaṇaka Ṛṣi"
+    ],
     "subtitle": "Gaṇeśa",
     "queueNumber": 842
   },
@@ -21636,6 +21657,7 @@ window.BHAKTI_SONGS = [
       "Mādhavrao Vāmanrao Adkar",
       "Nāmadev",
       "Ādi Śaṅkarācārya",
+      "Nārāyaṇa Ṛṣi",
       "Mohanirāj Paṇḍit",
       "Upāsanī Bābā Mahārāj"
     ],
@@ -21685,6 +21707,7 @@ window.BHAKTI_SONGS = [
       "Dās Gaṇū Mahārāj",
       "Nāmadev",
       "Ādi Śaṅkarācārya",
+      "Nārāyaṇa Ṛṣi",
       "Mohanirāj Paṇḍit",
       "Upāsanī Bābā Mahārāj"
     ],
@@ -21735,7 +21758,8 @@ window.BHAKTI_SONGS = [
       "Ādi Śaṅkarācārya",
       "Mohanirāj Paṇḍit",
       "Upāsanī Bābā Mahārāj",
-      "B. V. Dev"
+      "B. V. Dev",
+      "Nārāyaṇa Ṛṣi"
     ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 42
@@ -23482,6 +23506,9 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Svāmī Vivekānanda"
+    ],
     "subtitle": "Rāmakṛṣṇa Paramahaṃsa",
     "queueNumber": 880
   },
@@ -23776,7 +23803,8 @@ window.BHAKTI_SONGS = [
     ],
     "sectionPoets": [
       "Tulsīdās",
-      "Somayajula Murty"
+      "Somayajula Murty",
+      "Lakṣmaṇācārya"
     ],
     "subtitle": "Hanumān",
     "queueNumber": 917
@@ -24760,6 +24788,9 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "sectionPoets": [
+      "Vyāsa"
+    ],
     "subtitle": "Viṣṇu",
     "queueNumber": 825
   },
@@ -25721,6 +25752,9 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/de7b11cbeee99885a500156abec65d3b135300c89d2c55b83684238dae9a47b4.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "sectionPoets": [
+      "Vedavyas"
     ],
     "subtitle": "Śiva",
     "queueNumber": 870
@@ -31137,6 +31171,9 @@ window.BHAKTI_SONGS = [
       "Swami Purushottamananda",
       "Vivekananda Yuvaka Sangha"
     ],
+    "sectionPoets": [
+      "Svāmī Vivekānanda"
+    ],
     "subtitle": "Rāmakṛṣṇa Paramahaṃsa",
     "queueNumber": 869
   },
@@ -31971,6 +32008,10 @@ window.BHAKTI_SONGS = [
       "Saindhavi",
       "R. Ramya"
     ],
+    "sectionPoets": [
+      "Gotama Rāhūgaṇa",
+      "Aruṇa Ṛṣis"
+    ],
     "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy",
     "queueNumber": 785
   },
@@ -32180,6 +32221,9 @@ window.BHAKTI_SONGS = [
       "Saindhavi",
       "R. Ramya"
     ],
+    "sectionPoets": [
+      "Indra"
+    ],
     "subtitle": "Lakṣmī",
     "queueNumber": 779
   },
@@ -32222,6 +32266,9 @@ window.BHAKTI_SONGS = [
       "G. Gayathri Devi",
       "Saindhavi",
       "R. Ramya"
+    ],
+    "sectionPoets": [
+      "Vyāsa"
     ],
     "subtitle": "Lakṣmī",
     "queueNumber": 813
@@ -32427,6 +32474,9 @@ window.BHAKTI_SONGS = [
       "G. Gayathri Devi",
       "Saindhavi",
       "R. Ramya"
+    ],
+    "sectionPoets": [
+      "Nārāyaṇa Ṛṣi"
     ],
     "musicDirector": "Stephen Devassy & Sangeeth & Franco Simon",
     "subtitle": "Viṣṇu",
@@ -32793,6 +32843,9 @@ window.BHAKTI_SONGS = [
       "Saindhavi",
       "R. Ramya"
     ],
+    "sectionPoets": [
+      "Gotama Rāhūgaṇa"
+    ],
     "queueNumber": 801
   },
   {
@@ -32832,6 +32885,10 @@ window.BHAKTI_SONGS = [
       "G. Gayathri Devi",
       "Saindhavi",
       "R. Ramya"
+    ],
+    "sectionPoets": [
+      "Gṛtsamada",
+      "Gotama Rāhūgaṇa"
     ],
     "musicDirector": "Franco Simon & Sangeeth",
     "queueNumber": 802
@@ -33389,6 +33446,13 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0a436ebacea7948916e5b08555b658bb00a794a363144b9dfc7adcf12d8a8b1f.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "sectionPoets": [
+      "Vyāsa",
+      "Tulsīdās",
+      "Madhusūdana Sarasvatī",
+      "Śyāvāśva Ātreya",
+      "Hanumān"
     ],
     "subtitle": "Śiva",
     "queueNumber": 821
@@ -34076,6 +34140,9 @@ window.BHAKTI_SONGS = [
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/61aadc425169d727febacb68bf8ebae3dc21484e7da788b212ab8afc1b6cba92.m4a",
         "type": "audio/mp4"
       }
+    ],
+    "sectionPoets": [
+      "Vaali"
     ],
     "subtitle": "Śiva",
     "queueNumber": 873
@@ -34911,4 +34978,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "8dc064cb0020858fb9b51ffa87fc1220cc63b63a4c82be88fd9e3bac6aa03f0e";
+window.BHAKTI_SHUFFLE_REVISION = "ee76f46cb13662a5987fe42242cff4751fa8425ed24fd8137467413bfee39475";

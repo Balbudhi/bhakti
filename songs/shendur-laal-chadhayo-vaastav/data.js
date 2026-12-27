@@ -40,17 +40,17 @@ window.SONG_META = {
       "sequenceIndex": 21,
       "title": "Tvameva Mātā",
       "poet": "",
-      "note": ""
+      "note": "In the Pāṇḍava Gītā, Gāndhārī addresses Kṛṣṇa with these words."
     },
     {
       "sequenceIndex": 25,
       "title": "Kāyena Vācā",
       "poet": "",
-      "note": "Adapted from Bhāgavata Purāṇa 11.2.36."
+      "note": "In the Bhāgavata, the sage Kavi tells King Nimi to offer every act to Nārāyaṇa. Here the singer makes the offering."
     },
     {
       "sequenceIndex": 29,
-      "title": "Acyutāṣṭakam",
+      "title": "Acyutāṣṭakam · 1",
       "poet": "Ādi Śaṅkarācārya",
       "note": ""
     },

@@ -41,7 +41,14 @@ window.SONG_META = {
   "imageNotes": {
     "v5a": "Rāmakṛṣṇa recalled throwing money into the Gaṅgā as he repeated, “Gold is earth, earth is gold.” He told the Mother that he wanted her alone.",
     "v9a": "Rāmakṛṣṇa said a paramahaṃsa sees everything alive with consciousness, just as a five-year-old does. He recalled a child telling the leaves to keep quiet while he caught a dragonfly."
-  }
+  },
+  "sectionNotices": [
+    {
+      "sequenceIndex": 41,
+      "title": "Śrī Rāmakṛṣṇa Praṇāmaḥ",
+      "poet": "Svāmī Vivekānanda"
+    }
+  ]
 };
 
 window.SONG_LINES = {

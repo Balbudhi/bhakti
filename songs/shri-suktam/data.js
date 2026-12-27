@@ -35,7 +35,25 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v1-b": "Why ask Fire to bring Lakṣmī? In another Ṛgvedic hymn, Kapāli Śāstrī explains that Agni kindled within the worshipper calls the gods to the sacrifice."
+  },
+  "sectionNotices": [
+    {
+      "sequenceIndex": 37,
+      "title": "Nārāyaṇī Stuti",
+      "poet": "Vyāsa"
+    },
+    {
+      "sequenceIndex": 40,
+      "title": "Lakṣmī Gāyatrī"
+    },
+    {
+      "sequenceIndex": 42,
+      "title": "Dharā Gāyatrī"
+    }
+  ]
 };
 
 window.SONG_LINES = {

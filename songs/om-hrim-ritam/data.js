@@ -40,7 +40,14 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "imageNotes": {
     "name": "Take the first syllable of the first three lines in each of the four stanzas. Together they spell “Oṃ namo bhagavate Rāmakṛṣṇāya,” with this line supplying ṣṇā."
-  }
+  },
+  "sectionNotices": [
+    {
+      "sequenceIndex": 16,
+      "title": "Śrī Rāmakṛṣṇa Praṇāmaḥ",
+      "poet": "Svāmī Vivekānanda"
+    }
+  ]
 };
 
 window.SONG_LINES = {

@@ -32,7 +32,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v1-a": "Kapāli Śāstrī reads earth, mid-air and heaven as the worlds of body, life and mind within us. The visible sun pictures the light of truth that the prayer asks to set our thoughts in motion."
+  }
 };
 
 window.SONG_LINES = {

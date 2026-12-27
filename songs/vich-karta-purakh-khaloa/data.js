@@ -72,7 +72,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "l5": "Rām Dās can also mean “servant of Rāma.” Sahib Singh reads the pool as the gathering of the Lord’s servants and its water as the Name.",
+    "l5": "The Faridkot commentary points to Gurū Rām Dās’s pool at Amritsar. Sahib Singh reads the pool as the gathering of the Lord’s servants and its water as the Name.",
     "l22a": "This line comes from a hymn that follows the days of the moon. In the verse for the moonless night, the Guru’s gift of contentment brings peace."
   }
 };

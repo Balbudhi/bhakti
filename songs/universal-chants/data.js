@@ -58,7 +58,69 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "imageNotes": {
     "yasyanke-a": "Śiva catches Gaṅgā in his hair to soften her fall to earth. The poison in his throat rose from the ocean when the gods and demons churned it, and he drank it to save living beings."
-  }
+  },
+  "sectionNotices": [
+    {
+      "sequenceIndex": 1,
+      "title": "Karpūragauraṃ Karuṇāvatāram"
+    },
+    {
+      "sequenceIndex": 5,
+      "title": "Gajānanaṃ Bhūtagaṇādisevitam"
+    },
+    {
+      "sequenceIndex": 9,
+      "title": "Śakrādi Stuti",
+      "poet": "Vyāsa"
+    },
+    {
+      "sequenceIndex": 13,
+      "title": "Rāmcaritmānas · Ayodhyākāṇḍa",
+      "poet": "Tulsīdās"
+    },
+    {
+      "sequenceIndex": 17,
+      "title": "Gūḍhārthadīpikā · Vaṃśīvibhūṣitakarāt",
+      "poet": "Madhusūdana Sarasvatī"
+    },
+    {
+      "sequenceIndex": 21,
+      "title": "Tvameva Mātā"
+    },
+    {
+      "sequenceIndex": 25,
+      "title": "Guru Gītā",
+      "poet": "Vyāsa"
+    },
+    {
+      "sequenceIndex": 43,
+      "title": "Viśvāni Deva Savitar",
+      "poet": "Śyāvāśva Ātreya"
+    },
+    {
+      "sequenceIndex": 46,
+      "title": "Hanumannāṭakam · Kalyāṇānāṃ Nidhānam",
+      "poet": "Hanumān"
+    },
+    {
+      "sequenceIndex": 50,
+      "title": "Rāmcaritmānas · Ayodhyākāṇḍa",
+      "poet": "Tulsīdās"
+    },
+    {
+      "sequenceIndex": 54,
+      "title": "Gītā Dhyānam"
+    },
+    {
+      "sequenceIndex": 58,
+      "title": "Namo Brahmaṇyadevāya"
+    },
+    {
+      "sequenceIndex": 60,
+      "title": "Mahābhārata · Nārāyaṇaṃ Namaskṛtya",
+      "poet": "Vyāsa"
+    }
+  ]
 };
 
 window.SONG_LINES = {

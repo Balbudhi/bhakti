@@ -45,8 +45,32 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "u43": "These instructions build the single syllable Gaṃ, which the prayer will soon address to Gaṇapati. Take the g of gaṇa, add a, then sound the nasal ṃ."
-  }
+    "u43": "These instructions build the single syllable Gaṃ, which the prayer will soon address to Gaṇapati. Take the g of gaṇa, add a, then sound the nasal ṃ.",
+    "ga3": "The Ṛgvedic verse calls the Lord of Hosts Brahmaṇaspati, Lord of the Word. Sri Aurobindo hears in that Word the power that calls light and the visible world out of darkness.",
+    "b7": "Kapāli Śāstrī sees in the winged Tārkṣya a ray of the rising sun. Raṅganātha reads the unbroken rim of a chariot wheel as a sign that nothing blocks his course."
+  },
+  "sectionNotices": [
+    {
+      "sequenceIndex": 0,
+      "title": "Gaṇānāṃ Tvā",
+      "poet": "Gṛtsamada"
+    },
+    {
+      "sequenceIndex": 6,
+      "title": "Bhadraṃ Karṇebhiḥ",
+      "poet": "Gotama Rāhūgaṇa"
+    },
+    {
+      "sequenceIndex": 16,
+      "title": "Gaṇapati Atharvaśīrṣa",
+      "poet": "Gaṇaka Ṛṣi"
+    },
+    {
+      "sequenceIndex": 119,
+      "title": "Bhadraṃ Karṇebhiḥ",
+      "poet": "Gotama Rāhūgaṇa"
+    }
+  ]
 };
 
 window.SONG_LINES = {

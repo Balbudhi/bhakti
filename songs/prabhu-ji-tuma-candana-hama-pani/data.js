@@ -34,7 +34,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "chorus-tum-chandan-x4": "In a fuller version Ravidās first asks how he could ever stop repeating the Name. The answer begins with sandalwood and water, as the fragrance of one fills the other."
+  }
 };
 
 window.SONG_LINES = {
