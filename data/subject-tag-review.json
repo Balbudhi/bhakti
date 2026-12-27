@@ -10327,6 +10327,20 @@
         "inputHash": "f6b21e12e891605ce5a1bb60f640f9edb10d3c41c89b47d6addb9d6529e3037d",
         "reason": "The Lion-Rider is addressed as the Mother of the shrine. The song keeps the subjects already reviewed."
       }
+    },
+    "maze-maher-pandhari": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "b69a6cd2f075ab24a8b0ad9b79fe134407292441e9e230352c4620ed191e099d",
+        "reason": "The poet comes home to Paṇḍharī and sings of Viṭṭhala and Rakhumāī as father and mother. Kṛṣṇa identifies Viṭṭhala in a popup. The performance has no separate Kṛṣṇa prayer."
+      }
+    },
+    "nachu-kirtanache-rangi": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "6916213ab378470fb5dfffe69463b7d426bd589e3bbaa7abc5b23dfca73a9e64",
+        "reason": "The singers praise Viṭṭhala in kīrtan and seek the home beyond speech. Kṛṣṇa appears only as an identification in the Viṭṭhala gloss."
+      }
     }
   }
 }

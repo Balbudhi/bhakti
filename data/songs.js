@@ -25533,6 +25533,42 @@ window.BHAKTI_SONGS = [
     "queueNumber": 667
   },
   {
+    "slug": "nachu-kirtanache-rangi",
+    "queueId": "7b03e39a",
+    "title": "Nācū Kīrtanāce Raṅgī",
+    "credit": "Nāmadev · Shekhar Kumbhojkar · Shrinivas Keskar",
+    "languageTags": [
+      "Marathi"
+    ],
+    "subjectTags": [
+      "Viṭṭhala",
+      "Viṣṇu"
+    ],
+    "searchAliases": [
+      "Nachu Kirtanache Rangi",
+      "Nachu Kirtanache Rangi Namdev",
+      "Nacu Kirtanace Rangi",
+      "Namadev",
+      "Vitthala",
+      "Visnu"
+    ],
+    "writer": "Nāmadev",
+    "singer": "Shekhar Kumbhojkar",
+    "composer": "Shrinivas Keskar",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a01abd77b10a61d850d865ebef2eb82217e104f72b792a99edb71d67dfa5675d.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c9ed50ea21d1fca62511cb7e6a3f0f3d5772a090511088b5f7648cd913cc2ca9.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṭṭhala",
+    "queueNumber": 924
+  },
+  {
     "slug": "geet-jaisa-main-hun-nirashrit",
     "queueId": "cc52b89e",
     "title": "Gīt Jaisā Maĩ Hū̃ Nirāśrit",
@@ -28540,6 +28576,48 @@ window.BHAKTI_SONGS = [
     "ensemble": "Sounds of Isha",
     "subtitle": "Nāga",
     "queueNumber": 911
+  },
+  {
+    "slug": "maze-maher-pandhari",
+    "queueId": "9fbdf824",
+    "title": "Mājhe Māher Paṇḍharī",
+    "credit": "Eknāth · Sivasri Skandaprasad",
+    "languageTags": [
+      "Marathi"
+    ],
+    "subjectTags": [
+      "Viṭṭhala",
+      "Viṣṇu",
+      "Rukmiṇī",
+      "Śakti"
+    ],
+    "searchAliases": [
+      "Maze Maher Pandhari",
+      "Majhe Maher Pandhari",
+      "Majhe Maher Pandhari Vitthala",
+      "Sant Eknath",
+      "Ekanatha",
+      "Eknath",
+      "Vitthala",
+      "Visnu",
+      "Rukmini",
+      "Sakti"
+    ],
+    "writer": "Eknāth",
+    "singer": "Sivasri Skandaprasad",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/67980d05732ab9165e74c2a6f74eb46d09bd4d35c7d65df7db324f06ff64825d.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a0b48fe5ed2ad2c09ebad77dc7135f512c2c05570d94af78d709999dc4726e06.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṭṭhala",
+    "queueNumber": 923
   },
   {
     "slug": "rama-stuti-by-shiva",
@@ -34155,4 +34233,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "6ff0bfc0253a1589329fe4c489c1f631818c797a985bdfd5c896e7931eac89e9";
+window.BHAKTI_SHUFFLE_REVISION = "b20c6444d2f6d62aad8092c0f018bd985fd14293c13803c1cbfa5878ed1d3913";

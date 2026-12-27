@@ -5589,6 +5589,20 @@
         "sha256": "415e65fd5bd2a0bb99d013d0d9d3e3f98df9e3f38dbba118e6e59108fbdaac86"
       }
     ],
+    "maze-maher-pandhari": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/67980d05732ab9165e74c2a6f74eb46d09bd4d35c7d65df7db324f06ff64825d.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "67980d05732ab9165e74c2a6f74eb46d09bd4d35c7d65df7db324f06ff64825d",
+        "masterSha256": "387c58e439e11a9874978bcbc4144596d24b1d0f05d511159969eb0e5c9fbcce"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a0b48fe5ed2ad2c09ebad77dc7135f512c2c05570d94af78d709999dc4726e06.m4a",
+        "type": "audio/mp4",
+        "sha256": "a0b48fe5ed2ad2c09ebad77dc7135f512c2c05570d94af78d709999dc4726e06",
+        "masterSha256": "61efea7a997978aac028d0226bdbd22e4e9c126d01f2bd822d0a031dac23425a"
+      }
+    ],
     "medha-suktam": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/71adfe1c2979295c5979104791b9e83a7fb517ea0199a7c813684815a8371f95.m4a",
@@ -6119,6 +6133,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/naam-japan-kyon-chhod-diya.m4a",
         "type": "audio/mp4",
         "sha256": "6002785d162f322021408a5c136fe3b4280e0b7ec66e3ae23a161000aa34fa97"
+      }
+    ],
+    "nachu-kirtanache-rangi": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a01abd77b10a61d850d865ebef2eb82217e104f72b792a99edb71d67dfa5675d.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "a01abd77b10a61d850d865ebef2eb82217e104f72b792a99edb71d67dfa5675d",
+        "masterSha256": "87d38f291ddf92ba30732c5f6b3028172bc64f2c42c547f2fb26f8f23c077418"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c9ed50ea21d1fca62511cb7e6a3f0f3d5772a090511088b5f7648cd913cc2ca9.m4a",
+        "type": "audio/mp4",
+        "sha256": "c9ed50ea21d1fca62511cb7e6a3f0f3d5772a090511088b5f7648cd913cc2ca9",
+        "masterSha256": "d7641fd26beac8acb9d7e25c0f4d94dcd4f1acd43c01273a52180c61f423875d"
       }
     ],
     "naga-stuti": [
