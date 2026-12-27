@@ -1615,7 +1615,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaṃ kaṃ kaṃ kālarātri bhramasi jagad idaṃ bhakṣayantī grasantī",
-    "english": "{0:kaṃ }{1:kaṃ }{2:kaṃ! }{4:O Night }{3:of Time, }{5:you roam }{7:this }{6:world, }{8:devouring, }{9:swallowing,}",
+    "english": "{0:kaṃ }{1:kaṃ }{2:kaṃ! }{3,4:O Kālarātri, }{5:you roam }{7:this }{6:world, }{8:devouring, }{9:swallowing,}",
     "words": [
       {
         "roman": "kaṃ",
@@ -1643,7 +1643,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rātri",
-        "gloss": "O night; Kālarātri: vocative",
+        "gloss": "night of Time or Death; the fierce Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2329,7 +2329,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaṃ kālī kālarātriḥ pradahatu duritaṃ caṇḍamuṇḍā pracaṇḍā",
-    "english": "{0:kaṃ! }{1:Kālī, }{3:the Night }{2:of Time, }{4:may she burn away }{5:evil, }{6:Caṇḍa}{7:muṇḍā }{8:the ferocious.}",
+    "english": "{0:kaṃ! }{1:Kālī, }{2,3:Kālarātri, }{4:may she burn away }{5:evil, }{6,7:Caṇḍamuṇḍā }{8:the ferocious.}",
     "words": [
       {
         "roman": "kaṃ",
@@ -2351,7 +2351,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rātriḥ",
-        "gloss": "the night; Kālarātri",
+        "gloss": "night of Time or Death; the fierce Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4111,7 +4111,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ huṃ huṃ huṃ phaṭ kālarātri ruru ruru suramathanī dhūmramārī kumārī",
-    "english": "{0:Oṃ }{1:huṃ }{2:huṃ }{3:huṃ }{4:phaṭ! }{6:O Night }{5:of Time, }{7:ruru }{8:ruru! }{10:shaker }{9:of the gods, }{11:smoke-grey }{12:slayer, }{13:maiden,}",
+    "english": "{0:Oṃ }{1:huṃ }{2:huṃ }{3:huṃ }{4:phaṭ! }{5,6:O Kālarātri, }{7:ruru }{8:ruru! }{10:shaker }{9:of the gods, }{11:smoke-grey }{12:slayer, }{13:maiden,}",
     "words": [
       {
         "roman": "oṃ",
@@ -4151,7 +4151,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rātri",
-        "gloss": "O night; Kālarātri: vocative",
+        "gloss": "night of Time or Death; the fierce Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5749,7 +5749,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tvaṃ cakre cakrahastā ghurughuritaravā tvaṃ varāhasvarūpā",
-    "english": "{0:you are }{1:in the circle, }{2:discus }{3:in hand; }{5:with a voice }{4:that growls, }{6:you are }{8:the very form }{7:of the Boar;}",
+    "english": "{0:you are }{1:in the circle, }{2:discus }{3:in hand; }{5:with a voice }{4:that growls, }{6:you are }{8:the very form }{7:of Varāha;}",
     "words": [
       {
         "roman": "tvaṃ",

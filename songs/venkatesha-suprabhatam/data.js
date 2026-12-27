@@ -54,7 +54,8 @@ window.SONG_META = {
     "s1-a": "In Vālmīki’s Rāmāyaṇa the sage Viśvāmitra wakes the young Rāma with these words. The morning hymn at Veṅkaṭa opens with the very same call.",
     "s3-b": "The Bhāgavata tells how Śrī chose Viṣṇu and he made his breast her home. Later in this recitation her saffron leaves its red trace on his dark skin.",
     "p11-b": "In the Bhagavad Gītā, Kṛṣṇa tells Arjuna, “Take refuge in me alone.” Here the hand of Veṅkaṭeśa points to his feet, showing the worshipper where to take refuge.",
-    "p10-a": "The Ṛgveda puts the two phrases together, a spring of honey in Viṣṇu’s highest step. The prayer takes that step as the Lord’s own two feet and finds their sweetness there."
+    "p10-a": "The Ṛgveda puts the two phrases together, a spring of honey in Viṣṇu’s highest step. The prayer takes that step as the Lord’s own two feet and finds their sweetness there.",
+    "m1-b": "Śrīnivāsa means “dwelling of Śrī.” He lives on Veṅkaṭa, and Śrī lives on his breast."
   }
 };
 
@@ -935,7 +936,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vidhiśaṅkarendravanitābhir arcite",
-    "english": "{4:worshipped }{3:by the wives }{0:of Brahmā, }{1:Śaṅkara }{2:and Indra,}",
+    "english": "{4:worshipped }{3:by the wives }{0:of Vidhi, }{1:Śaṅkara }{2:and Indra,}",
     "words": [
       {
         "roman": "vidhi",
@@ -3221,7 +3222,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī śrīnivāsa jagadekadayaikasindho",
-    "english": "{0:glorious }{2:dwelling }{1:of Śrī, }{3:the world’s }{4:one }{6:and only }{7:ocean }{5:of mercy,}",
+    "english": "{0:glorious }{1,2:Śrīnivāsa, }{3:the world’s }{4:one }{6:and only }{7:ocean }{5:of mercy,}",
     "words": [
       {
         "roman": "śrī",
@@ -3237,7 +3238,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nivāsa",
-        "gloss": "O dwelling; Viṣṇu at Tirumala",
+        "gloss": "dwelling of Śrī; Viṣṇu at Tirumala: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3509,7 +3510,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīsvāmipuṣkariṇikāplavanirmalāṅgāḥ",
-    "english": "{5:Their limbs }{4:spotless }{3:from bathing }{0:in the glorious }{1:Master’s }{2:Lotus Pool,}",
+    "english": "{5:Their limbs }{4:spotless }{3:from bathing }{0:in the glorious }{1,2:Svāmipuṣkariṇikā,}",
     "words": [
       {
         "roman": "śrī",
@@ -3779,7 +3780,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīśeṣaśailagaruḍācalaveṅkaṭādri",
-    "english": "{0:Glorious }{1:Śeṣa }{2:hill, }{3:Garuḍa }{4:mountain, }{5:Veṅkaṭa }{6:height,}",
+    "english": "{0:Glorious }{1,2:Śeṣaśaila, }{3,4:Garuḍācala, }{5,6:Veṅkaṭādri,}",
     "words": [
       {
         "roman": "śrī",
@@ -3875,7 +3876,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nārāyaṇādrivṛṣabhādrivṛṣādrimukhyām",
-    "english": "{0:Nārāyaṇa }{1:height, }{2:Vṛṣabha }{3:height, }{4:Vṛṣa }{5:height }{6:before all—}",
+    "english": "{0,1:Nārāyaṇādri, }{2,3:Vṛṣabhādri, }{4,5:Vṛṣādri }{6:before all—}",
     "words": [
       {
         "roman": "nārāyaṇ",
@@ -4043,7 +4044,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sevāparāḥ śivasureśakṛśānudharma",
-    "english": "{1:Intent }{0:on serving, }{2:Śiva, }{4:the lord }{3:of gods, }{5:Fire, }{6:Dharma,}",
+    "english": "{1:Intent }{0:on serving, }{2:Śiva, }{3,4:Sureśa, }{5:Kṛśānu, }{6:Dharma,}",
     "words": [
       {
         "roman": "sevā",
@@ -4133,7 +4134,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rakṣo'mbunāthapavamānadhanādhināthāḥ",
-    "english": "{0:the Rakṣas, }{2:the lord }{1:of waters, }{3:Wind }{5:and the overlord }{4:of wealth}",
+    "english": "{0:the Rakṣas, }{1,2:Ambunātha, }{3:Pavamāna }{4,5:and Dhanādhinātha}",
     "words": [
       {
         "roman": "rakṣo",
@@ -4565,7 +4566,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sūryendubhaumabudhavākpatikāvyasauri",
-    "english": "{0:Sun, }{1:Moon, }{2:Mars, }{3:Mercury, }{4:Speech’s }{5:lord, }{6:Venus, }{7:Saturn,}",
+    "english": "{0:Sūrya, }{1:Indu, }{2:Bhauma, }{3:Budha, }{4,5:Vākpati, }{6:Kāvya, }{7:Sauri,}",
     "words": [
       {
         "roman": "sūry",
@@ -4655,7 +4656,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svarbhānuketudiviṣatpariṣatpradhānāḥ",
-    "english": "{0:Rāhu }{1:and Ketu, }{4:chiefs }{3:in the assembly }{2:of heaven,}",
+    "english": "{0:Svarbhānu }{1:and Ketu, }{4:chiefs }{3:in the assembly }{2:of heaven,}",
     "words": [
       {
         "roman": "svarbhānu",
@@ -5297,7 +5298,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrībhūmināyaka dayādiguṇāmṛtābdhe",
-    "english": "{2:Lord }{0:of Śrī }{1:and of Earth, }{7:ocean }{6:whose nectar }{3:is mercy }{4:and every other }{5:virtue,}",
+    "english": "{2:Lord }{0:of Śrī }{1:and of Bhūmi, }{7:ocean }{6:whose nectar }{3:is mercy }{4:and every other }{5:virtue,}",
     "words": [
       {
         "roman": "śrī",
@@ -5573,7 +5574,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīpadmanābha puruṣottama vāsudeva",
-    "english": "{0:Glorious one }{2:from whose navel }{1:the lotus springs, }{4:Supreme }{3:Person, }{5:Vāsudeva,}",
+    "english": "{0:Glorious }{1,2:Padmanābha, }{3,4:Puruṣottama, }{5:Vāsudeva,}",
     "words": [
       {
         "roman": "śrī",
@@ -5601,7 +5602,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ottama",
-        "gloss": "O highest",
+        "gloss": "O highest Person; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5651,7 +5652,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vaikuṇṭha mādhava janārdana cakrapāṇe",
-    "english": "{0:Vaikuṇṭha, }{1:Mādhava, }{2:Janārdana, }{4:whose hand holds }{3:the discus,}",
+    "english": "{0:Vaikuṇṭha, }{1:Mādhava, }{2:Janārdana, }{3,4:Cakrapāṇi,}",
     "words": [
       {
         "roman": "vaikuṇṭha",
@@ -5679,7 +5680,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāṇe",
-        "gloss": "you in whose hand is: vocative",
+        "gloss": "O you who hold the discus in your hand; Viṣṇu: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6059,11 +6060,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mīnākṛte kamaṭhakolanṛsiṃhavarṇin",
-    "english": "{1:You in the shape }{0:of a fish, }{2:Tortoise, }{3:Boar, }{4:Man-}{5:Lion, }{6:young student,}",
+    "english": "{1:You in the shape }{0:of a fish, }{2:Tortoise, }{3:Boar, }{4,5:Nṛsiṃha, }{6:young student,}",
     "words": [
       {
         "roman": "mīn",
-        "gloss": "fish; the first descent",
+        "gloss": "fish; first descent of Viṣṇu; Matsya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6075,13 +6076,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kamaṭha",
-        "gloss": "tortoise; the second descent",
+        "gloss": "tortoise; second descent of Viṣṇu; Kūrma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kola",
-        "gloss": "boar; the third descent",
+        "gloss": "boar; third descent of Viṣṇu; Varāha",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6227,7 +6228,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śeṣāṃśarāma yadunandana kalkirūpa",
-    "english": "{2:Rāma }{1:born of a portion }{0:of Śeṣa, }{4:joy }{3:of the Yadus, }{6:you in the form }{5:of Kalki,}",
+    "english": "{2:Rāma }{1:born of a portion }{0:of Śeṣa, }{3,4:Yadunandana, }{6:you in the form }{5:of Kalki,}",
     "words": [
       {
         "roman": "śeṣ",
@@ -12797,7 +12798,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lakṣmīmahītadanurūpanijānubhāva",
-    "english": "{0:Of Lakṣmī, }{1:of Earth, }{4:and, their own }{5:majesty }{3:worthy }{2:of these,}",
+    "english": "{0:Of Lakṣmī, }{1:of Mahī, }{4:and, their own }{5:majesty }{3:worthy }{2:of these,}",
     "words": [
       {
         "roman": "lakṣmī",
@@ -13043,7 +13044,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nityānamadvidhiśivādikirīṭakoṭi",
-    "english": "{6:On the peaks }{5:of the crowns }{0:of ever-}{1:bowing }{2:Brahmā, }{3:Śiva }{4:and the rest}",
+    "english": "{6:On the peaks }{5:of the crowns }{0:of ever-}{1:bowing }{2:Vidhi, }{3:Śiva }{4:and the rest}",
     "words": [
       {
         "roman": "nity",
@@ -15257,7 +15258,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīveṅkaṭanivāsāya śrīnivāsāya maṅgalam",
-    "english": "{2:whose dwelling }{0:is glorious }{1:Veṅkaṭa, }{4:to the dwelling }{3:of Śrī, }{5:blessing!}",
+    "english": "{2:whose dwelling }{0:is glorious }{1:Veṅkaṭa, }{3,4:to Śrīnivāsa, }{5:blessing!}",
     "words": [
       {
         "roman": "śrī",
@@ -15285,7 +15286,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nivāsāya",
-        "gloss": "to the dwelling: dative; Viṣṇu at Tirumala",
+        "gloss": "to the dwelling of Śrī; Viṣṇu at Tirumala: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15623,7 +15624,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maṅgalānāṃ nivāsāya śrīnivāsāya maṅgalam",
-    "english": "{1:to the dwelling }{0:of blessings, }{3:to the dwelling }{2:of Śrī, }{4:blessing!}",
+    "english": "{1:to the dwelling }{0:of blessings, }{2,3:to Śrīnivāsa, }{4:blessing!}",
     "words": [
       {
         "roman": "maṅgalānāṃ",
@@ -15645,7 +15646,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nivāsāya",
-        "gloss": "to the dwelling: dative; Viṣṇu at Tirumala",
+        "gloss": "to the dwelling of Śrī; Viṣṇu at Tirumala: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16985,7 +16986,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīvaikuṇṭhaviraktāya svāmipuṣkariṇītaṭe",
-    "english": "{2:To him who turned from }{0:glorious }{1:Vaikuṇṭha }{5:and, on the bank }{3:of the Master’s }{4:Lotus Pool,}",
+    "english": "{2:To him who turned from }{0:glorious }{1:Vaikuṇṭha }{5:and, on the bank }{3,4:of Svāmipuṣkariṇī,}",
     "words": [
       {
         "roman": "śrī",
@@ -17213,7 +17214,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvalokanivāsāya śrīnivāsāya maṅgalam",
-    "english": "{2:to the dwelling }{0:of all }{1:the worlds, }{4:to the dwelling }{3:of Śrī, }{5:blessing!}",
+    "english": "{2:to the dwelling }{0:of all }{1:the worlds, }{3,4:to Śrīnivāsa, }{5:blessing!}",
     "words": [
       {
         "roman": "sarva",
@@ -17241,7 +17242,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nivāsāya",
-        "gloss": "to the dwelling: dative; Viṣṇu at Tirumala",
+        "gloss": "to the dwelling of Śrī; Viṣṇu at Tirumala: dative",
         "concept_key": "",
         "preserve_in_english": false
       },

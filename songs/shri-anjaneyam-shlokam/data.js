@@ -94,7 +94,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prasannāñjaneyaṃ",
-    "english": "{0:gracious }{1:son of Añjanā,}",
+    "english": "{0:gracious }{1:Āñjaneya,}",
     "words": [
       {
         "roman": "prasannā",
@@ -220,7 +220,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaje vāyuputraṃ",
-    "english": "{0:I worship }{2:the son }{1:of the Wind,}",
+    "english": "{0:I worship }{2:the son }{1:of Vāyu,}",
     "words": [
       {
         "roman": "bhaje",
@@ -230,7 +230,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vāyu",
-        "gloss": "of the Wind",
+        "gloss": "wind; Hanumān’s divine father; Vāyu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -364,7 +364,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaje sūryamitraṃ",
-    "english": "{0:I worship }{2:the friend }{1:of the Sun.}",
+    "english": "{0:I worship }{2:the friend }{1:of Sūrya.}",
     "words": [
       {
         "roman": "bhaje",
@@ -374,7 +374,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sūrya",
-        "gloss": "of the Sun, his teacher",
+        "gloss": "the Sun; Hanumān’s teacher; Sūrya",
         "concept_key": "",
         "preserve_in_english": false
       },

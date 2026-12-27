@@ -487,7 +487,7 @@ window.SONG_LINES = {
   "l009": {
     "source": "ಶ್ರೀಪತಿ ಸಲಹೆನ್ನ ಭೂಪ ನಾರಾಯಣ",
     "roman": "śrīpati salahenna bhūpa nārāyaṇa",
-    "english": "{0:Lord of Śrī,}{1: protect me,}{2: O king}{3: Nārāyaṇa.}",
+    "english": "{0:Śrīpati,}{1: protect me,}{2: O king}{3: Nārāyaṇa.}",
     "words": [
       {
         "roman": "śrīpati",

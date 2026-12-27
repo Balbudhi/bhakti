@@ -93,7 +93,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ādideva namas tubhyaṃ prasīda mama bhāskara",
-    "english": "{0:First }{1:God, }{2:homage }{3:to you; }{4:be gracious }{5:to me, }{7:Maker }{6:of light;}",
+    "english": "{0:First }{1:God, }{2:homage }{3:to you; }{4:be gracious }{5:to me, }{6,7:Bhāskara;}",
     "words": [
       {
         "roman": "ādi",
@@ -139,7 +139,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kara",
-        "gloss": "O maker",
+        "gloss": "maker of light; Sūrya",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -207,7 +207,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "divākara namas tubhyaṃ prabhākara namo 'stu te",
-    "english": "{1:Maker }{0:of day, }{2:homage }{3:to you; }{5:Maker }{4:of radiance, }{6:homage }{7:be }{8:to you.}",
+    "english": "{0,1:Divākara, }{2:homage }{3:to you; }{4,5:Prabhākara, }{6:homage }{7:be }{8:to you.}",
     "words": [
       {
         "roman": "divā",
@@ -217,7 +217,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kara",
-        "gloss": "O maker",
+        "gloss": "maker of day; Sūrya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -241,7 +241,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kara",
-        "gloss": "O maker",
+        "gloss": "maker of radiance; Sūrya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -417,7 +417,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śvetapadmadharaṃ devaṃ taṃ sūryaṃ praṇamāmy aham",
-    "english": "{3:the god }{2:who holds }{0:the white }{1:lotus: }{4:to that }{5:Sun }{7:I }{6:bow.}",
+    "english": "{3:the god }{2:who holds }{0:the white }{1:lotus: }{4:to him, }{5:Sūrya, }{7:I }{6:bow.}",
     "words": [
       {
         "roman": "śveta",
@@ -609,7 +609,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahāpāpaharaṃ devaṃ taṃ sūryaṃ praṇamāmy aham",
-    "english": "{3:the god }{2:who takes away }{0:great }{1:sin: }{4:to that }{5:Sun }{7:I }{6:bow.}",
+    "english": "{3:the god }{2:who takes away }{0:great }{1:sin: }{4:to him, }{5:Sūrya, }{7:I }{6:bow.}",
     "words": [
       {
         "roman": "mahā",
@@ -921,7 +921,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prabhuṃ ca sarvalokānāṃ taṃ sūryaṃ praṇamāmy aham",
-    "english": "{1:and }{0:the master }{2:of all }{3:the worlds: }{4:to that }{5:Sun }{7:I }{6:bow.}",
+    "english": "{1:and }{0:the master }{2:of all }{3:the worlds: }{4:to him, }{5:Sūrya, }{7:I }{6:bow.}",
     "words": [
       {
         "roman": "prabhuṃ",
@@ -1113,7 +1113,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ekacakradharaṃ devaṃ taṃ sūryaṃ praṇamāmy aham",
-    "english": "{3:the god }{2:who bears }{0:the single }{1:wheel: }{4:to that }{5:Sun }{7:I }{6:bow.}",
+    "english": "{3:the god }{2:who bears }{0:the single }{1:wheel: }{4:to him, }{5:Sūrya, }{7:I }{6:bow.}",
     "words": [
       {
         "roman": "eka",
@@ -1215,7 +1215,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "taṃ sūryaṃ jagatkartāraṃ mahātejaḥpradīpanam",
-    "english": "{0:That }{1:Sun, }{3:maker }{2:of the world, }{6:who kindles }{4:the great }{5:fire,}",
+    "english": "{0:That }{1:Sūrya, }{3:maker }{2:of the world, }{6:who kindles }{4:the great }{5:fire,}",
     "words": [
       {
         "roman": "taṃ",
@@ -1317,7 +1317,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "taṃ sūryaṃ jagatāṃ nāthaṃ jñānavijñānamokṣadam",
-    "english": "{0:That }{1:Sun, }{3:lord }{2:of the worlds, }{7:giver }{4:of knowledge, }{5:realization, }{6:and liberation,}",
+    "english": "{0:That }{1:Sūrya, }{3:lord }{2:of the worlds, }{7:giver }{4:of knowledge, }{5:realization, }{6:and liberation,}",
     "words": [
       {
         "roman": "taṃ",

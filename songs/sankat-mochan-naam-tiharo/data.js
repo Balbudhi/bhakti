@@ -586,7 +586,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṃkaṭamocana nāma tihāro ||",
-    "english": "{2:that your }{1:name }{0:is Deliverer from Trouble?}",
+    "english": "{2:that your }{1:name }{0:is Saṅkaṭamocana?}",
     "words": [
       {
         "roman": "saṃkaṭamocana",

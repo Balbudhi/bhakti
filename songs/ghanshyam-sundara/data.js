@@ -53,7 +53,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ghanaśyāma sundarā",
-    "english": "{0:Dark as a raincloud, }{1:beautiful one,}",
+    "english": "{0:Ghanaśyāma, }{1:beautiful one,}",
     "words": [
       {
         "roman": "Ghanaśyāma",
@@ -94,7 +94,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ghanaśyāma sundarā śrīdharā",
-    "english": "{0:Dark as a raincloud, }{1:beautiful one, }{2:bearer of Śrī,}",
+    "english": "{0:Ghanaśyāma, }{1:beautiful one, }{2:Śrīdhara,}",
     "words": [
       {
         "roman": "Ghanaśyāma",
@@ -110,7 +110,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīdharā",
-        "gloss": "he who holds Śrī, Lakṣmī; Viṣṇu",
+        "gloss": "bearer of Śrī, Lakṣmī; Kṛṣṇa as Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1396,7 +1396,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Uṭho he baṁsīdhara",
-    "english": "{0:“Get up, }{1:O }{2:flute-bearer!”}",
+    "english": "{0:“Get up, }{1:O }{2:Baṃsīdhara!”}",
     "words": [
       {
         "roman": "Uṭho",

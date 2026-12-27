@@ -10,6 +10,10 @@ model. The translation, the word meanings and the review are your own work; neve
 OpenRouter model. The owner's queue is `.transcription/local-bhajans.txt`, and everything on it
 is wanted now.
 
+For every song use the translation steps, including
+[names and popups](docs/ADD_A_SONG.md#names-and-popups) and
+[when an image needs a question mark](docs/ADD_A_SONG.md#when-an-image-needs-a-question-mark).
+
 ## Documents
 
 | File | Read it when |

@@ -472,7 +472,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mahābāhu he ananta he tritāpahara",
-    "english": "{1,0:O mighty-armed one, }{3:O }{2:infinite one, }{4:you who take away the three kinds of pain,}",
+    "english": "{1,0:O Mahābāhu, }{3:O }{2:infinite one, }{4:you who take away the three kinds of pain,}",
     "words": [
       {
         "roman": "Mahābāhu",

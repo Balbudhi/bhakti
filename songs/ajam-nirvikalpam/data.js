@@ -224,7 +224,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vande 'haṃ gaṇanāyakam",
-    "english": "{3:leader }{2:of the gaṇas: }{0:to him }{1:I }{0:bow.}",
+    "english": "{2,3:Gaṇanāyaka, }{0:to him }{1:I }{0:bow.}",
     "words": [
       {
         "roman": "vande",
@@ -246,7 +246,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāyakam",
-        "gloss": "leader; Gaṇeśa: accusative",
+        "gloss": "leader of the hosts; Gaṇeśa, accusative",
         "concept_key": "",
         "preserve_in_english": false
       }

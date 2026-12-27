@@ -2468,7 +2468,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiṅne to man likh diyā sāṅvariyā ke nām",
-    "english": "{0:for my part, }{1:I have }{3,4:signed }{2:my heart over }{6,7:in the name }{5:of the dark one.}",
+    "english": "{0:for my part, }{1:I have }{3,4:signed }{2:my heart over }{6,7:in the name }{5:of Sāṅvariyā.}",
     "words": [
       {
         "roman": "Maiṅne",

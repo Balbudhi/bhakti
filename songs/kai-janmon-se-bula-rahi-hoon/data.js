@@ -106,7 +106,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaikārā śeroṁvālī jī kā, bol sacce darabār kī jay",
-    "english": "{0:A cry of victory }{3:for }{2:the revered }{1:rider of the lion! }{4:Call out: }{8:victory }{5,7:to the true }{6:court!}",
+    "english": "{0:A cry of victory }{3:for }{2:revered }{1:Śeroṃvālī! }{4:Call out: }{8:victory }{5,7:to the true }{6:court!}",
     "words": [
       {
         "roman": "Jaikārā",
@@ -116,7 +116,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śeroṁvālī",
-        "gloss": "she of the lion; the Mother; Durgā",
+        "gloss": "Lion Rider; Mother Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2552,7 +2552,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumhīṁ ho merī māṁ śeroṁvālī",
-    "english": "{0:You alone }{1:are }{2:my }{3:Mother }{4:who rides the lion,}",
+    "english": "{0:You alone }{1:are }{2:my }{3:Mother }{4:Śeroṃvālī,}",
     "words": [
       {
         "roman": "Tumhīṁ",
@@ -2580,7 +2580,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śeroṁvālī",
-        "gloss": "she of the lion; the Mother; Durgā",
+        "gloss": "Lion Rider; Mother Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2623,7 +2623,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumhīṁ to merī māṁ śeroṁvālī",
-    "english": "{0,1:You alone are }{2:my }{3:Mother }{4:who rides the lion,}",
+    "english": "{0,1:You alone are }{2:my }{3:Mother }{4:Śeroṃvālī,}",
     "words": [
       {
         "roman": "Tumhīṁ",
@@ -2651,7 +2651,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śeroṁvālī",
-        "gloss": "she of the lion; the Mother; Durgā",
+        "gloss": "Lion Rider; Mother Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       }

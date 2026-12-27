@@ -104,7 +104,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sumukha prathama he svanāmagāyakapālaka sevakamaṅgalakāraka",
-    "english": "{2:O} {0:beautiful-faced one}, {1:foremost one}, {6:protector }{5:of those who sing }{3:your own }{4:name}, {9:bringer }{8:of good fortune }{7:to your servants}!",
+    "english": "{2:O} {0:Sumukha}, {1:foremost one}, {6:protector }{5:of those who sing }{3:your own }{4:name}, {9:bringer }{8:of good fortune }{7:to your servants}!",
     "words": [
       {
         "roman": "sumukha",

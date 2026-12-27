@@ -393,7 +393,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvavighnaharastasmai gaṇādhipataye namaḥ",
-    "english": "{2:who takes away }{0:every }{1:obstacle: }{3:to him, }{5:Lord }{4:of the gaṇas, }{6:homage.}",
+    "english": "{2:who takes away }{0:every }{1:obstacle, }{3:to him, }{4,5:Gaṇādhipati, }{6:homage.}",
     "words": [
       {
         "roman": "sarva",
@@ -427,7 +427,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādhipataye",
-        "gloss": "to the lord; adhipataye, dative",
+        "gloss": "to the lord of the hosts; Gaṇeśa, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -458,7 +458,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṇādhipataye namaḥ",
-    "english": "{0:To the Lord of the gaṇas, }{1:homage.}",
+    "english": "{0:To Gaṇādhipati, }{1:homage.}",
     "words": [
       {
         "roman": "gaṇādhipataye",
@@ -505,7 +505,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṇapata vighna harana gajānana",
-    "english": "{0:Lord of the gaṇas, }{2:remover }{1:of obstacles, }{3:elephant-faced one,}",
+    "english": "{0:Gaṇapat, }{2:remover }{1:of obstacles, }{3:Gajānana,}",
     "words": [
       {
         "roman": "gaṇapata",

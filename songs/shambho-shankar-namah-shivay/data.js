@@ -418,7 +418,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum ho bhole dayā ke sāgar",
-    "english": "{2:Guileless One, }{0:you }{1:are }{5:an ocean }{4:of }{3:compassion.}",
+    "english": "{2:Bhole, }{0:you }{1:are }{5:an ocean }{4:of }{3:compassion.}",
     "words": [
       {
         "roman": "tum",
@@ -568,7 +568,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nīlkaṇṭh tum bholenāth tum",
-    "english": "{2:You are }{0:the blue-}{1:throated one, }{4:you are }{3:the Guileless Lord;}",
+    "english": "{2:You are }{0,1:Nīlakaṇṭha, }{4:you are }{3:Bholenātha;}",
     "words": [
       {
         "roman": "nīl",
@@ -874,7 +874,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāc rahe naṭrāj tāl par",
-    "english": "{3:the king }{2:of dancers }{1:is }{0:dancing }{5:to }{4:the beat.}",
+    "english": "{2,3:Naṭarāja }{1:is }{0:dancing }{5:to }{4:the beat.}",
     "words": [
       {
         "roman": "nāc",

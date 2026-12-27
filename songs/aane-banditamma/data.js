@@ -738,7 +738,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "madhureli",
-        "gloss": "in Mathurā"
+        "gloss": "in Mathurā, Kṛṣṇa’s birthplace"
       },
       {
         "roman": "nintāne",

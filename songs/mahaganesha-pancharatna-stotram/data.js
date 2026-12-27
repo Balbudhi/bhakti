@@ -1889,7 +1889,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tam ekadantam eva taṃ vicintayāmi santatam",
-    "english": "{0:him, }{1:the One-}{2:tusked, }{4:him }{3:alone, }{5:I contemplate }{6:continually.}",
+    "english": "{0:him, }{1,2:Ekadanta, }{4:him }{3:alone }{5:I contemplate }{6:continually.}",
     "words": [
       {
         "roman": "tam",
@@ -1905,7 +1905,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dantam",
-        "gloss": "whose tusk (is); Gaṇeśa: accusative",
+        "gloss": "one with a single tusk; Gaṇeśa, accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2075,7 +2075,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prajalpati prabhātake hṛdi smaran gaṇeśvaram",
-    "english": "{0:recites }{1:at daybreak, }{3:remembering }{2:in the heart }{5:the lord }{4:of the hosts,}",
+    "english": "{0:recites }{1:at daybreak, }{3:remembering }{2:in the heart }{4,5:Gaṇeśvara,}",
     "words": [
       {
         "roman": "prajalpati",
@@ -2109,7 +2109,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eśvaram",
-        "gloss": "lord: accusative",
+        "gloss": "lord of the hosts; Gaṇeśa, accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2327,7 +2327,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namāmi taṃ gaṇādhipam",
-    "english": "{0:I bow }{1:to him, }{3:overlord }{2:of the hosts.}",
+    "english": "{0:I bow }{1:to him, }{2,3:Gaṇādhipa.}",
     "words": [
       {
         "roman": "namāmi",
@@ -2349,7 +2349,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādhipam",
-        "gloss": "overlord; with “hosts”: Gaṇeśa: accusative",
+        "gloss": "overlord of the hosts; Gaṇeśa, accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2699,7 +2699,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namāmi taṃ gaṇādhipaṃ kṛpāpayaḥpayonidhim",
-    "english": "{0:I bow }{1:to him, }{3:overlord }{2:of the hosts, }{6,7:ocean }{5:of the milk }{4:of compassion.}",
+    "english": "{0:I bow }{1:to him, }{2,3:Gaṇādhipa, }{6,7:ocean }{5:of the milk }{4:of compassion.}",
     "words": [
       {
         "roman": "namāmi",
@@ -2721,7 +2721,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādhipaṃ",
-        "gloss": "overlord; with “hosts”: Gaṇeśa: accusative",
+        "gloss": "overlord of the hosts; Gaṇeśa, accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3485,7 +3485,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prakāśitātmatattvakaṃ namāmy ahaṃ gaṇādhipam",
-    "english": "{2:who brings the truth }{1:of the Self }{0:to light: }{4:I }{3:bow }{6:to the overlord }{5:of the hosts.}",
+    "english": "{2:who brings the truth }{1:of the Self }{0:to light: }{4:I }{3:bow }{5,6:to Gaṇādhipa.}",
     "words": [
       {
         "roman": "prakāśit",
@@ -3525,7 +3525,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādhipam",
-        "gloss": "overlord; with “hosts”: Gaṇeśa: accusative",
+        "gloss": "overlord of the hosts; Gaṇeśa, accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4055,7 +4055,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sumādibhiḥ sadārcitaṃ kṣamānidhiṃ gaṇādhipam",
-    "english": "{2:ever }{3:worshipped }{0:with flowers }{1:and every offering, }{5:treasury }{4:of forbearance, }{7:overlord }{6:of the hosts,}",
+    "english": "{2:ever }{3:worshipped }{0:with flowers }{1:and every offering, }{5:treasury }{4:of forbearance, }{6,7:Gaṇādhipa,}",
     "words": [
       {
         "roman": "sum",
@@ -4101,7 +4101,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādhipam",
-        "gloss": "overlord; with “hosts”: Gaṇeśa: accusative",
+        "gloss": "overlord of the hosts; Gaṇeśa, accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4367,7 +4367,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṇādhipasya pañcakaṃ nṛṇām abhīṣṭadāyakam",
-    "english": "{2:These five verses }{1:of the overlord }{0:of the hosts }{5:give }{3:people }{4:what they long for:}",
+    "english": "{2:These five verses }{0,1:to Gaṇādhipa }{5:give }{3:people }{4:what they long for:}",
     "words": [
       {
         "roman": "gaṇ",
@@ -4377,7 +4377,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādhipasya",
-        "gloss": "of the overlord; with “hosts”: Gaṇeśa: genitive",
+        "gloss": "of the overlord of the hosts; Gaṇeśa, genitive",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -375,7 +375,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namo brahmaṇe namas te vāyo",
-    "english": "{0:Homage }{1:to Brahman; }{2:homage }{3:to you, }{4:O Wind.}",
+    "english": "{0:Homage }{1:to Brahman; }{2:homage }{3:to you, }{4:O Vāyu.}",
     "words": [
       {
         "roman": "namo",

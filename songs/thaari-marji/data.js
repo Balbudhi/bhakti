@@ -349,7 +349,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mhārā sā̃varā re",
-    "english": "{2:O }{0:my }{1:Dark One!}",
+    "english": "{2:O }{0:my }{1:Sā̃varā!}",
     "words": [
       {
         "roman": "mhārā",
@@ -421,7 +421,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jhāṃjharke āve to sā̃varā sāv ekalo āīje",
-    "english": "{2:If }{1:you come }{0:at dawn, }{3:Dark One, }{6:please come }{4:all }{5:alone.}",
+    "english": "{2:If }{1:you come }{0:at dawn, }{3:Sā̃varā, }{6:please come }{4:all }{5:alone.}",
     "words": [
       {
         "roman": "jhāṃjharke",
@@ -1261,7 +1261,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tū saj dhaj ne āīje re sā̃varā",
-    "english": "{4:Come }{1,3:dressed }{2:in }{0:your finery, }{5:O }{6:Dark One!}",
+    "english": "{4:Come }{1,3:dressed }{2:in }{0:your finery, }{5:O }{6:Sā̃varā!}",
     "words": [
       {
         "roman": "tū",
@@ -2269,7 +2269,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiṃ to prem su thāne bulāvā ab to ā jāo sāṃvariyā",
-    "english": "{0:I }{1:do }{5:call }{4:you }{3:with }{2:love. }{6:Now }{7:do }{8,9:come, }{10:Dark Beloved!}",
+    "english": "{0:I }{1:do }{5:call }{4:you }{3:with }{2:love. }{6:Now }{7:do }{8,9:come, }{10:Sā̃variyā!}",
     "words": [
       {
         "roman": "maiṃ",

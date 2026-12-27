@@ -64,7 +64,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaikārā śerāṃvālī dā",
-    "english": "{0:Raise a cry of victory }{2:for }{1:the Lion Rider!}",
+    "english": "{0:Raise a cry of victory }{2:for }{1:Śerāṃvālī!}",
     "words": [
       {
         "roman": "jaikārā",
@@ -74,7 +74,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śerāṃvālī",
-        "gloss": "She who rides the lion; Vaiṣṇo Devī",
+        "gloss": "Lion Rider; Vaiṣṇo Devī",
         "concept_key": "",
         "preserve_in_english": false
       },

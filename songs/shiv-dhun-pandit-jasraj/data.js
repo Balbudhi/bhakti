@@ -155,7 +155,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hara hara bhole namaḥ śivāya",
-    "english": "{0:Hara! }{1:Hara! }{2:Guileless One! }{3:Homage }{4:to Śiva}",
+    "english": "{0:Hara! }{1:Hara! }{2:Bhole! }{3:Homage }{4:to Śiva}",
     "words": [
       {
         "roman": "hara",
@@ -215,7 +215,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hara hara bhole",
-    "english": "{0:Hara! }{1:Hara! }{2:Guileless One!}",
+    "english": "{0:Hara! }{1:Hara! }{2:Bhole!}",
     "words": [
       {
         "roman": "hara",
@@ -263,7 +263,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāmeśvarāya śiva rāmeśvarāya",
-    "english": "{0:To Rāma’s Lord, }{1:O Śiva, }{2:to Rāma’s Lord}",
+    "english": "{0:To Rāmeśvara, }{1:O Śiva, }{2:to Rāmeśvara}",
     "words": [
       {
         "roman": "rāmeśvarāya",
@@ -323,7 +323,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṅgādharāya śiva gaṅgādharāya",
-    "english": "{1:To the Bearer }{0:of the Gaṅgā, }{2:O Śiva, }{4:to the Bearer }{3:of the Gaṅgā}",
+    "english": "{0,1:To Gaṅgādhara, }{2:O Śiva, }{3,4:to Gaṅgādhara}",
     "words": [
       {
         "roman": "gaṅgā",
@@ -395,7 +395,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaṭādharāya śiva jaṭādharāya",
-    "english": "{1:To the Wearer }{0:of matted locks, }{2:O Śiva, }{4:to the Wearer }{3:of matted locks}",
+    "english": "{0,1:To Jaṭādhara, }{2:O Śiva, }{3,4:to Jaṭādhara}",
     "words": [
       {
         "roman": "jaṭā",
@@ -455,11 +455,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "someśvarāya śiva someśvarāya",
-    "english": "{0:To the Moon’s Lord, }{1:O Śiva, }{2:to the Moon’s Lord}",
+    "english": "{0:To Someśvara, }{1:O Śiva, }{2:to Someśvara}",
     "words": [
       {
         "roman": "someśvarāya",
-        "gloss": "to the Lord of Soma, the Moon; Śiva of Somnāth: dative",
+        "gloss": "to the Lord of Soma, the Moon; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -471,7 +471,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "someśvarāya",
-        "gloss": "to the Lord of Soma, the Moon; Śiva of Somnāth: dative",
+        "gloss": "to the Lord of Soma, the Moon; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -503,11 +503,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viśveśvarāya śiva viśveśvarāya",
-    "english": "{0:To the Lord of All, }{1:O Śiva, }{2:to the Lord of All}",
+    "english": "{0:To Viśveśvara, }{1:O Śiva, }{2:to Viśveśvara}",
     "words": [
       {
         "roman": "viśveśvarāya",
-        "gloss": "to the Lord of all, of the universe; Śiva of Kāśī: dative",
+        "gloss": "to the Lord of the universe; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -519,7 +519,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viśveśvarāya",
-        "gloss": "to the Lord of all, of the universe; Śiva of Kāśī: dative",
+        "gloss": "to the Lord of the universe; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -551,11 +551,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koṭeśvarāya śiva koṭeśvarāya",
-    "english": "{0:To the Lord of Millions, }{1:O Śiva, }{2:to the Lord of Millions}",
+    "english": "{0:To Koṭeśvara, }{1:O Śiva, }{2:to Koṭeśvara}",
     "words": [
       {
         "roman": "koṭeśvarāya",
-        "gloss": "to Koṭeśvara, Lord of the ten million (koṭi) liṅgas; Śiva: dative",
+        "gloss": "to the Lord of millions; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -567,7 +567,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "koṭeśvarāya",
-        "gloss": "to Koṭeśvara, Lord of the ten million (koṭi) liṅgas; Śiva: dative",
+        "gloss": "to the Lord of millions; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

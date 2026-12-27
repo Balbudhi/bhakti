@@ -372,7 +372,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gale meṁ baijantī mālā, mālā",
-    "english": "{1:Round }{0:his neck, }{2:a victory-}{3:garland, }{4:a garland,}",
+    "english": "{1:Round }{0:his neck, }{2:the Vaijayantī }{3:garland, }{4:a garland,}",
     "words": [
       {
         "roman": "gale",
@@ -388,7 +388,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baijantī",
-        "gloss": "vaijayantī, Kṛṣṇa’s long garland of forest flowers",
+        "gloss": "Kṛṣṇa’s long garland of forest flowers",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -953,7 +953,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "latana meṁ ṭhāṛhe banamālī, banamālī",
-    "english": "{1:among }{0:the vines }{2:he stands, }{3:garlanded with wildflowers, }{4:with wildflowers,}",
+    "english": "{1:among }{0:the vines }{2:he stands, }{3:Banamālī, }{4:Banamālī,}",
     "words": [
       {
         "roman": "latana",

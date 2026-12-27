@@ -102,7 +102,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "candraśekhara candraśekhara candraśekhara pāhi mām",
-    "english": "{0:Moon-}{1:Crested One, }{2:Moon-}{3:Crested One, }{4:Moon-}{5:Crested One, }{6:protect }{7:me!}",
+    "english": "{0,1:Candraśekhara, }{2,3:Candraśekhara, }{4,5:Candraśekhara, }{6:protect }{7:me!}",
     "words": [
       {
         "roman": "candra",
@@ -112,7 +112,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śekhara",
-        "gloss": "whose crest bears; “moon-crested”: Śiva, addressed",
+        "gloss": "whose crest bears the moon; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -124,7 +124,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śekhara",
-        "gloss": "whose crest bears; “moon-crested”: Śiva, addressed",
+        "gloss": "whose crest bears the moon; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -136,7 +136,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śekhara",
-        "gloss": "whose crest bears; “moon-crested”: Śiva, addressed",
+        "gloss": "whose crest bears the moon; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -210,7 +210,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "candraśekhara candraśekhara candraśekhara rakṣa mām",
-    "english": "{0:Moon-}{1:Crested One, }{2:Moon-}{3:Crested One, }{4:Moon-}{5:Crested One, }{6:guard }{7:me!}",
+    "english": "{0,1:Candraśekhara, }{2,3:Candraśekhara, }{4,5:Candraśekhara, }{6:guard }{7:me!}",
     "words": [
       {
         "roman": "candra",
@@ -220,7 +220,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śekhara",
-        "gloss": "whose crest bears; “moon-crested”: Śiva, addressed",
+        "gloss": "whose crest bears the moon; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -232,7 +232,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śekhara",
-        "gloss": "whose crest bears; “moon-crested”: Śiva, addressed",
+        "gloss": "whose crest bears the moon; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -244,7 +244,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śekhara",
-        "gloss": "whose crest bears; “moon-crested”: Śiva, addressed",
+        "gloss": "whose crest bears the moon; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -606,7 +606,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "candraśekharam āśraye mama kiṃ kariṣyati vai yamaḥ",
-    "english": "{0:in the Moon-}{1:Crested One }{2:I take refuge: }{4:what, }{6:indeed, }{5:can }{7:Death }{5:do }{3:to me?}",
+    "english": "{0,1:in Candraśekhara }{2:I take refuge: }{4:what, }{6:indeed, }{5:can }{7:Yama }{5:do }{3:to me?}",
     "words": [
       {
         "roman": "candra",
@@ -616,7 +616,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śekharam",
-        "gloss": "him whose crest bears; “the moon-crested”: Śiva",
+        "gloss": "whose crest bears the moon; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -816,7 +816,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhālalocanajātapāvakadagdhamanmathavigraham",
-    "english": "{4:who burned }{5:the mind-churning Kāma’s }{6:body }{3:with fire }{2:born }{1:of the eye }{0:in his brow,}",
+    "english": "{4:who burned }{5:Manmatha’s }{6:body }{3:with fire }{2:born }{1:of the eye }{0:in his brow,}",
     "words": [
       {
         "roman": "bhāla",
@@ -3120,7 +3120,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "candraśekhara eva tasya dadāti muktim ayatnataḥ",
-    "english": "{0:the Moon-}{1:Crested One }{2:himself }{4:gives }{3:him these, }{5:and liberation }{6:without effort.}",
+    "english": "{0,1:Candraśekhara }{2:himself }{4:gives }{3:him these, }{5:and liberation }{6:without effort.}",
     "words": [
       {
         "roman": "candra",
@@ -3130,7 +3130,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śekhara",
-        "gloss": "he whose crest bears; “the moon-crested”: Śiva",
+        "gloss": "whose crest bears the moon; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },

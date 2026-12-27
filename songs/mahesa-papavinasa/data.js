@@ -364,7 +364,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ninnu namminānu rāvā nīlakandharā dēvā",
-    "english": "{1:I have put my trust }{0:in you. }{2:Won’t you come, }{3:Blue-Throated }{4:God?}",
+    "english": "{1:I have put my trust }{0:in you. }{2:Won’t you come, }{4:Lord }{3:Nīlakandhara?}",
     "words": [
       {
         "roman": "ninnu",
@@ -392,7 +392,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dēvā",
-        "gloss": "O God",
+        "gloss": "O Lord, O God",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -430,7 +430,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ninnu namminānu rāvā nīlakandharā",
-    "english": "{1:I have put my trust }{0:in you. }{2:Won’t you come, }{3:Blue-Throated One?}",
+    "english": "{1:I have put my trust }{0:in you. }{2:Won’t you come, }{3:Nīlakandhara?}",
     "words": [
       {
         "roman": "ninnu",

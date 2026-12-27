@@ -633,7 +633,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vīreśaṃ taṃ namāmyaham",
-    "english": "{1:to him, }{0:the Lord of Heroes, }{2:I bow.}",
+    "english": "{1:to him, }{0:Vīreśa, }{2:I bow.}",
     "words": [
       {
         "roman": "vīreśaṃ",

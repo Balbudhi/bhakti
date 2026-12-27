@@ -86,7 +86,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaikārā merī śerāvālī maiyā jī kā",
-    "english": "{0:A cry of victory }{5:for }{1:my }{4:dear }{3:Mother }{2:who rides the lion!}",
+    "english": "{0:A cry of victory }{5:for }{1:my }{4:dear }{3:Mother }{2:Śerāvālī!}",
     "words": [
       {
         "roman": "Jaikārā",
@@ -102,7 +102,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śerāvālī",
-        "gloss": "she of the lion; the Mother; Durgā",
+        "gloss": "Lion Rider; Mother Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },

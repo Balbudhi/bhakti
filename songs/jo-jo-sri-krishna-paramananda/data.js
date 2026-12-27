@@ -77,7 +77,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jō jō śrī kṛṣṇa paramānanda",
-    "english": "{0:Hush, }{1:hush, }{2:Śrī }{3:Kṛṣṇa, }{4:bliss beyond all bliss!}",
+    "english": "{0:Hush, }{1:hush, }{2:Śrī }{3:Kṛṣṇa, }{4:Paramānanda!}",
     "words": [
       {
         "roman": "jō",
@@ -105,7 +105,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paramānanda",
-        "gloss": "supreme bliss",
+        "gloss": "supreme bliss; Kṛṣṇa as the child in the cradle",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -659,7 +659,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "naḷinanābhanē ninna pāḍi tūguvenu jō jō",
-    "english": "{0:Lotus-Naveled One, }{2:I’ll sing of }{1:you }{3:and rock you. }{4:Hush, }{5:hush…}",
+    "english": "{0:Naḷinanābha, }{2:I’ll sing of }{1:you }{3:and rock you. }{4:Hush, }{5:hush…}",
     "words": [
       {
         "roman": "naḷinanābhanē",
@@ -1295,7 +1295,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "puṇḍarīkākṣa śrī parama pāvana",
-    "english": "{0:Lotus-Eyed One, }{1:glorious }{2:and supremely }{3:pure,}",
+    "english": "{0:Puṇḍarīkākṣa, }{1:glorious }{2:and supremely }{3:pure,}",
     "words": [
       {
         "roman": "puṇḍarīkākṣa",

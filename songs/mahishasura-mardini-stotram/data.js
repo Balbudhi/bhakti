@@ -110,7 +110,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya jaya he mahiṣāsuramardini ramyakapardini śailasute",
-    "english": "{0:Victory to you, }{1:victory, }{2:O }{5:crusher }{3:of the buffalo }{4:demon, }{6:lovely }{7:with your braided locks, }{8:the Mountain’s }{9:Daughter!}",
+    "english": "{0:Victory to you, }{1:victory, }{2:O }{5:crusher }{3,4:of Mahiṣāsura, }{6:lovely }{7:with your braided locks, }{8:the Mountain’s }{9:Daughter!}",
     "words": [
       {
         "roman": "jaya",
@@ -138,7 +138,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āsura",
-        "gloss": "demon",
+        "gloss": "demon; Mahiṣāsura, the buffalo demon slain by the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },

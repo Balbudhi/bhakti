@@ -67,7 +67,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āratī kījai śailasutā kī",
-    "english": "{0,1:Wave the lamps }{3:for }{2:the Daughter of the Mountain,}",
+    "english": "{0,1:Wave the lamps }{3:for }{2:Śailasutā,}",
     "words": [
       {
         "roman": "Āratī",
@@ -126,11 +126,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jagadambā kī āratī kījai",
-    "english": "{2,3:wave the lamps }{1:for }{0:the Mother of the World}",
+    "english": "{2,3:wave the lamps }{1:for }{0:Jagadambā}",
     "words": [
       {
         "roman": "Jagadambā",
-        "gloss": "Mother of the World",
+        "gloss": "Mother of the World; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -197,7 +197,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āratī kījai āratī kījai śailasutā kī",
-    "english": "{0,1:Wave the lamps, }{2,3:wave the lamps }{5:for }{4:the Daughter of the Mountain}",
+    "english": "{0,1:Wave the lamps, }{2,3:wave the lamps }{5:for }{4:Śailasutā}",
     "words": [
       {
         "roman": "Āratī",
@@ -1035,7 +1035,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āratī kījai āratī kījai āratī kījai śailasutā kī",
-    "english": "{0,1:Wave the lamps, }{2,3:wave the lamps, }{4,5:wave the lamps }{7:for }{6:the Daughter of the Mountain}",
+    "english": "{0,1:Wave the lamps, }{2,3:wave the lamps, }{4,5:wave the lamps }{7:for }{6:Śailasutā}",
     "words": [
       {
         "roman": "Āratī",
@@ -1153,11 +1153,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jagadambā kī",
-    "english": "{1:For }{0:the Mother of the World}",
+    "english": "{1:For }{0:Jagadambā}",
     "words": [
       {
         "roman": "Jagadambā",
-        "gloss": "Mother of the World",
+        "gloss": "Mother of the World; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -444,7 +444,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaleṣu māṃ rakṣatu matsyamūrtir",
-    "english": "{0:In the waters }{2:may he guard }{1:me, }{4:whose form }{3:is the Fish,}",
+    "english": "{0:In the waters, }{4:in the form }{3:of Matsya, }{2:may he guard }{1:me}",
     "words": [
       {
         "roman": "jaleṣu",
@@ -576,7 +576,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sthaleṣu māyāvaṭuvāmano 'vyāt",
-    "english": "{0:on dry land }{4:may he protect, }{3:the Dwarf }{2:in a student’s form }{1:by his māyā;}",
+    "english": "{0:on dry land }{4:may }{3:Vāmana }{4:protect me, }{2:in a student’s form }{1:by his māyā;}",
     "words": [
       {
         "roman": "sthaleṣu",
@@ -810,7 +810,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāyān nṛsiṃho 'surayūthapāriḥ",
-    "english": "{0:protect, }{1:the Man-Lion, }{5:enemy }{4:of the chief }{3:of the horde }{2:of demons,}",
+    "english": "{1:Nṛsiṃha }{0:protect me, }{5:enemy }{4:of the chief }{3:of the horde }{2:of demons,}",
     "words": [
       {
         "roman": "pāyān",
@@ -1116,7 +1116,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svadaṃṣṭrayonnītadharo varāhaḥ",
-    "english": "{4:the Boar, }{3:who raised the Earth }{2:aloft }{0:on his own }{1:tusk;}",
+    "english": "{4:Varāha, }{3:who raised the Earth }{2:aloft }{0:on his own }{1:tusk;}",
     "words": [
       {
         "roman": "sva",
@@ -1692,7 +1692,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sanatkumāro 'vatu kāmadevād dhayaśīrṣā māṃ pathi devahelanāt",
-    "english": "{0:May the ever}{1:-young Sanatkumāra }{2:protect }{4:from the god }{3:of desire, }{5:the Horse}{6:-Headed One }{7:keep me }{8:on the path }{10:from slighting }{9:the gods,}",
+    "english": "{0,1:May Sanatkumāra }{2:protect }{3,4:from Kāmadeva, }{5:the Horse}{6:-Headed One }{7:keep me }{8:on the path }{10:from slighting }{9:the gods,}",
     "words": [
       {
         "roman": "sanat",
@@ -1720,7 +1720,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devād",
-        "gloss": "from the god: ablative; with “desire”, Kāmadeva",
+        "gloss": "from the god of desire; Kāma, ablative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1884,7 +1884,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kūrmo harir māṃ nirayād aśeṣāt",
-    "english": "{1:Hari }{0:the Tortoise }{2:guard me }{3:from hell }{4:in every form.}",
+    "english": "{1:Hari }{0:as Kūrma }{2:guard me }{3:from hell }{4:in every form.}",
     "words": [
       {
         "roman": "kūrmo",
@@ -2982,7 +2982,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "doṣe hṛṣīkeśa utārdharātre",
-    "english": "{0:at nightfall }{2:the Lord }{1:of the senses; }{3:and }{4:at mid}{5:night,}",
+    "english": "{0:at nightfall }{1,2:Hṛṣīkeśa; }{3:and }{4,5:at midnight,}",
     "words": [
       {
         "roman": "doṣe",
@@ -3060,7 +3060,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "niśītha eko 'vatu padmanābhaḥ",
-    "english": "{0:in the dead of night, }{1:alone, }{2:may he protect }{4:whose navel }{3:bears the lotus.}",
+    "english": "{0:in the dead of night, }{2:may }{3,4:Padmanābha }{1:alone }{2:protect me.}",
     "words": [
       {
         "roman": "niśītha",
@@ -3088,7 +3088,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nābhaḥ",
-        "gloss": "in whose navel (is); Viṣṇu, from whom Brahmā’s lotus grew",
+        "gloss": "one from whose navel Brahmā’s lotus grew; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3348,7 +3348,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viśveśvaro bhagavān kālamūrtiḥ",
-    "english": "{1:the Sovereign }{0:of the universe, }{2:the Lord }{4:whose form }{3:is Time.}",
+    "english": "{0,1:Viśveśvara, }{2:the Lord }{4:whose form }{3:is Time.}",
     "words": [
       {
         "roman": "viśv",
@@ -3358,7 +3358,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eśvaro",
-        "gloss": "sovereign",
+        "gloss": "sovereign of the universe; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3780,7 +3780,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "niṣpiṇḍhi niṣpiṇḍhy ajitapriyāsi",
-    "english": "{0:crush them, }{1:crush them; }{4:you are }{3:the beloved }{2:of the Unconquered.}",
+    "english": "{0:crush them, }{1:crush them; }{4:you are }{3:the beloved }{2:of Ajita.}",
     "words": [
       {
         "roman": "niṣpiṇḍhi",
@@ -6048,7 +6048,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "antarbahir bhagavān nārasiṃhaḥ",
-    "english": "{0:within }{1:and without, }{2:may the Lord guard us, }{3:the Man-}{4:Lion,}",
+    "english": "{0:within }{1:and without, }{2:may Lord }{3,4:Nārasiṃha }{2:guard us,}",
     "words": [
       {
         "roman": "antar",
@@ -6076,7 +6076,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siṃhaḥ",
-        "gloss": "lion: with “man”, Viṣṇu’s form that saved Prahlāda; Nārasiṃha",
+        "gloss": "Man-Lion; Viṣṇu’s form that saved Prahlāda",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -61,7 +61,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaikārā śerāvālī dā",
-    "english": "{0:Raise a cry of victory }{2:for }{1:the Lion Rider!}",
+    "english": "{0:Raise a cry of victory }{2:for }{1:Śerāvālī!}",
     "words": [
       {
         "roman": "jaikārā",
@@ -2731,7 +2731,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he mā̃ śerāvālī mā̃",
-    "english": "{0:O }{1:Mother, }{3:Mother }{2:who rides the lion!}",
+    "english": "{0:O }{1:Mother, }{3:Mother }{2:Śerāvālī!}",
     "words": [
       {
         "roman": "he",
@@ -2779,7 +2779,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śerāvālī mā̃",
-    "english": "{1:Mother }{0:who rides the lion!}",
+    "english": "{1:Mother }{0:Śerāvālī!}",
     "words": [
       {
         "roman": "śerāvālī",
@@ -3343,7 +3343,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ki darbār meṃ śeroṃvālī ke dukh dard miṭāe jāte haiṃ",
-    "english": "{0:For }{2:in }{1:the court }{4:of }{3:the Lion Rider, }{5:sorrow }{6:and pain }{8,9:are }{7:wiped away.}",
+    "english": "{0:For }{2:in }{1:the court }{4:of }{3:Śeroṃvālī, }{5:sorrow }{6:and pain }{8,9:are }{7:wiped away.}",
     "words": [
       {
         "roman": "ki",

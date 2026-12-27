@@ -143,7 +143,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cāla sāṅga jibā dekhi kāḷiā sundara",
-    "english": "{0:Come, }{1:friend, }{2:let’s go }{3:and see }{5:the beautiful }{4:Dark One.}",
+    "english": "{0:Come, }{1:friend, }{2:let’s go }{3:and see }{5:beautiful }{4:Kāḷiā.}",
     "words": [
       {
         "roman": "cāla",

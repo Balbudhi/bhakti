@@ -714,7 +714,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ek din isī kismat ke kāraṇ ban ko gae the raghurāī re",
-    "english": "{0:One }{1:day, }{5:because }{4:of }{2:this very }{3:destiny, }{10:Rāma }{8,9:went }{7:to }{6:the forest, }{11:oh!}",
+    "english": "{0:One }{1:day, }{5:because }{4:of }{2:this very }{3:destiny, }{10:Raghurāī }{8,9:went }{7:to }{6:the forest, }{11:oh!}",
     "words": [
       {
         "roman": "ek",

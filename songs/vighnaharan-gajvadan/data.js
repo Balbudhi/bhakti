@@ -120,7 +120,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vighna haraṇa gajavadana gajānana",
-    "english": "{1:Remover of }{0:obstacles, }{2:elephant-faced one, }{3:Gajānana}",
+    "english": "{1:Remover of }{0:obstacles, }{2:Gajavadana, }{3:Gajānana}",
     "words": [
       {
         "roman": "vighna",
@@ -185,7 +185,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he vighna haraṇa gajavadana gajānana",
-    "english": "{0:O }{2:remover of }{1:obstacles, }{3:elephant-faced one, }{4:Gajānana}",
+    "english": "{0:O }{2:remover of }{1:obstacles, }{3:Gajavadana, }{4:Gajānana}",
     "words": [
       {
         "roman": "he",
@@ -327,7 +327,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vighna haraṇa gajavadana",
-    "english": "{1:Remover of }{0:obstacles, }{2:elephant-faced one}",
+    "english": "{1:Remover of }{0:obstacles, }{2:Gajavadana}",
     "words": [
       {
         "roman": "vighna",
@@ -554,7 +554,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pa ni re ga re ni pa dha pa dha re sā sā ga ga re ni pa sā re ga vighna haraṇa gajavadana pa ga ga re re sā vighna haraṇa gajavadana",
-    "english": "{0:Pa }{1:Ni }{2:Re }{3:Ga }{4:Re }{5:Ni }{6:Pa }{7:Dha }{8:Pa }{9:Dha }{10:Re }{11:Sā }{12:Sā }{13:Ga }{14:Ga }{15:Re }{16:Ni }{17:Pa }{18:Sā }{19:Re }{20:Ga, }{22:remover of }{21:obstacles, }{23:elephant-faced one, }{24:Pa }{25:Ga }{26:Ga }{27:Re }{28:Re }{29:Sā, }{31:remover of }{30:obstacles, }{32:elephant-faced one}",
+    "english": "{0:Pa }{1:Ni }{2:Re }{3:Ga }{4:Re }{5:Ni }{6:Pa }{7:Dha }{8:Pa }{9:Dha }{10:Re }{11:Sā }{12:Sā }{13:Ga }{14:Ga }{15:Re }{16:Ni }{17:Pa }{18:Sā }{19:Re }{20:Ga, }{22:remover of }{21:obstacles, }{23:Gajavadana, }{24:Pa }{25:Ga }{26:Ga }{27:Re }{28:Re }{29:Sā, }{31:remover of }{30:obstacles, }{32:Gajavadana}",
     "words": [
       {
         "roman": "pa",
@@ -1131,7 +1131,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ga re sā ni pa ga re sā re vighna haraṇa gajavadana",
-    "english": "{0:Ga }{1:Re }{2:Sā }{3:Ni }{4:Pa }{5:Ga }{6:Re }{7:Sā }{8:Re, }{10:remover of }{9:obstacles, }{11:elephant-faced one}",
+    "english": "{0:Ga }{1:Re }{2:Sā }{3:Ni }{4:Pa }{5:Ga }{6:Re }{7:Sā }{8:Re, }{10:remover of }{9:obstacles, }{11:Gajavadana}",
     "words": [
       {
         "roman": "ga",
@@ -1411,7 +1411,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ga re sā ga re sā pa ga re sā ni pa ga re sā re vighna haraṇa gajavadana",
-    "english": "{0:Ga }{1:Re }{2:Sā }{3:Ga }{4:Re }{5:Sā }{6:Pa }{7:Ga }{8:Re }{9:Sā }{10:Ni }{11:Pa }{12:Ga }{13:Re }{14:Sā }{15:Re, }{17:remover of }{16:obstacles, }{18:elephant-faced one}",
+    "english": "{0:Ga }{1:Re }{2:Sā }{3:Ga }{4:Re }{5:Sā }{6:Pa }{7:Ga }{8:Re }{9:Sā }{10:Ni }{11:Pa }{12:Ga }{13:Re }{14:Sā }{15:Re, }{17:remover of }{16:obstacles, }{18:Gajavadana}",
     "words": [
       {
         "roman": "ga",
@@ -1626,7 +1626,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "re ga pa ni ga re ni pa ga re sā re vighna haraṇa gajavadana",
-    "english": "{0:Re }{1:Ga }{2:Pa }{3:Ni }{4:Ga }{5:Re }{6:Ni }{7:Pa }{8:Ga }{9:Re }{10:Sā }{11:Re, }{13:remover of }{12:obstacles, }{14:elephant-faced one}",
+    "english": "{0:Re }{1:Ga }{2:Pa }{3:Ni }{4:Ga }{5:Re }{6:Ni }{7:Pa }{8:Ga }{9:Re }{10:Sā }{11:Re, }{13:remover of }{12:obstacles, }{14:Gajavadana}",
     "words": [
       {
         "roman": "re",
@@ -1769,7 +1769,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vighna haraṇa gajavadana gajānana he vighna haraṇa",
-    "english": "{1:Remover of }{0:obstacles, }{2:elephant-faced one, }{3:Gajānana, }{4:O }{6:remover of }{5:obstacles}",
+    "english": "{1:Remover of }{0:obstacles, }{2:Gajavadana, }{3:Gajānana, }{4:O }{6:remover of }{5:obstacles}",
     "words": [
       {
         "roman": "vighna",
@@ -1840,7 +1840,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vighna haraṇa gaja",
-    "english": "{1:Remover of }{0:obstacles, }{2:elephant—}",
+    "english": "{1:Remover of }{0:obstacles, }{2:Gaja…}",
     "words": [
       {
         "roman": "vighna",

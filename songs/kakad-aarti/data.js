@@ -5143,7 +5143,7 @@ window.SONG_LINES = {
     "source": "तारो हे मुझे साईंनाथा तुरंत ही",
     "sourceLanguage": "hi",
     "roman": "Tāro he mujhe Sāī̃nāthā turanta hī",
-    "english": "{0:Carry }{2:me }{0:across, }{1:O }{3:Lord Sāī, }{4,5:this very moment!}",
+    "english": "{0:Carry }{2:me }{0:across, }{1:O }{3:Sāīnātha, }{4,5:this very moment!}",
     "words": [
       {
         "roman": "Tāro",
@@ -9256,7 +9256,7 @@ window.SONG_LINES = {
     "source": "देवा साईनाथा त्वत्पद नत होते",
     "sourceLanguage": "hi",
     "roman": "devā sāīnāthā tvatpada nata hote",
-    "english": "{0:O God, }{1:Lord Sāī, }{3,4:bowing }{2:at your feet,}",
+    "english": "{0:O God, }{1:Sāīnātha, }{3,4:bowing }{2:at your feet,}",
     "words": [
       {
         "roman": "devā",
@@ -13040,7 +13040,7 @@ window.SONG_LINES = {
     "source": "नमस्कार साष्टांग श्री साईनाथा",
     "sourceLanguage": "hi",
     "roman": "namaskāra sāṣṭāṅga śrī sāīnāthā",
-    "english": "{0:I bow }{1:full length }{2:to holy }{3:Lord Sāī!}",
+    "english": "{0:I bow }{1:full length }{2:to holy }{3:Sāīnātha!}",
     "words": [
       {
         "roman": "namaskāra",
@@ -20101,7 +20101,7 @@ window.SONG_LINES = {
     "source": "राजाधिराज योगिराज परब्रह्म साईनाथ महाराज",
     "sourceLanguage": "hi",
     "roman": "rājādhirāja yōgirāja parabrahma sāyinātha mahārāja",
-    "english": "{0:King of kings, }{1:king of yogīs, }{2:supreme Absolute, }{3:Lord Sāī, }{4:Mahārāja!}",
+    "english": "{0:King of kings, }{1:king of yogīs, }{2:supreme Absolute, }{3:Sāīnātha, }{4:Mahārāja!}",
     "words": [
       {
         "roman": "rājādhirāja",

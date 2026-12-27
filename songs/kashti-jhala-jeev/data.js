@@ -765,7 +765,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rāghobāce",
-        "gloss": "of Rāghobā, an affectionate name for Rāma",
+        "gloss": "of dear Rāma, descendant of Raghu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -825,31 +825,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "prince of Ayodhyā; Rāma",
+        "gloss": "prince of Ayodhyā; Māruti’s Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma",
+        "gloss": "prince of Ayodhyā; Māruti’s Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma",
+        "gloss": "prince of Ayodhyā; Māruti’s Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma",
+        "gloss": "prince of Ayodhyā; Māruti’s Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāmā",
-        "gloss": "O Rāma",
+        "gloss": "prince of Ayodhyā; Māruti’s Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -897,13 +897,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rām",
-        "gloss": "prince of Ayodhyā; Rāma",
+        "gloss": "prince of Ayodhyā; Māruti’s Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rām",
-        "gloss": "Rāma",
+        "gloss": "prince of Ayodhyā; Māruti’s Lord; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },

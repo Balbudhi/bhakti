@@ -150,7 +150,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gaurīśvarā mahādevā namo namaḥ",
-    "english": "{0:Lord of Gaurī, }{1:Great God, }{2:homage, }{3:homage!}",
+    "english": "{0:Lord of Gaurī, }{1:Mahādeva, }{2:homage, }{3:homage!}",
     "words": [
       {
         "roman": "Gaurīśvarā",

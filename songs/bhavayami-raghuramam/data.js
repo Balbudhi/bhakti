@@ -794,7 +794,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sahita sītā saumitriṃ śāntatamaśīlam",
-    "english": "{0:with him }{1:Sītā }{2:and Sumitrā’s son, }{4:his nature }{3:all peace,}",
+    "english": "{0:with him }{1:Sītā }{2:and Saumitri, }{4:his nature }{3:all peace,}",
     "words": [
       {
         "roman": "sahita",
@@ -974,7 +974,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahita ratnamaya pādukaṃ madana sundarāṅgam",
-    "english": "{0:his honoured }{3:sandals }{2:set with }{1:jewels, }{6:his limbs }{5:as beautiful }{4:as Love’s;}",
+    "english": "{0:his honoured }{3:sandals }{2:set with }{1:jewels, }{6:his limbs }{5:as beautiful }{4:as Madana’s;}",
     "words": [
       {
         "roman": "mahita",
@@ -1670,7 +1670,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "anagha pampātīra saṅgatāñjaneya nabhomaṇi",
-    "english": "{3:who met }{4:Añjanā’s son }{2:on the shore }{0:of stainless }{1:Pampā, }{5:and with the sky-}{6:jewel’s}",
+    "english": "{3:who met }{4:Āñjaneya }{2:on the shore }{0:of stainless }{1:Pampā, }{5:and with the sky-}{6:jewel’s}",
     "words": [
       {
         "roman": "anagha",

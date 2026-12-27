@@ -79,7 +79,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ namo bhagavate narasiṃhāya",
-    "english": "{0:Oṃ, }{1:homage }{2:to the Lord, }{3:the Man-}{4:Lion!}",
+    "english": "{0:Oṃ, }{1:homage }{2:to Lord }{3,4:Narasiṃha!}",
     "words": [
       {
         "roman": "oṃ",
@@ -107,7 +107,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siṃhāya",
-        "gloss": "to the lion; with “man”, Viṣṇu’s form that saved Prahlāda; Narasiṃha: dative",
+        "gloss": "lion; the Man-Lion form Viṣṇu took to save Prahlāda",
         "concept_key": "",
         "preserve_in_english": false
       }

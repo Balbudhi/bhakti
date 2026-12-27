@@ -79,7 +79,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīśa partīśa praśānti vāsa",
-    "english": "{1:Lord }{0:Sāī, }{3:Lord }{2:of Parti, }{5:dweller }{4:in Praśānti,}",
+    "english": "{0,1:Sāīśa, }{2,3:Partīśa, }{5:dweller }{4:in Praśānti,}",
     "words": [
       {
         "roman": "sā",
@@ -89,7 +89,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśa",
-        "gloss": "O Lord: vocative",
+        "gloss": "Lord; Sathya Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -101,7 +101,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśa",
-        "gloss": "O Lord: vocative",
+        "gloss": "lord of Puttaparthi; Sathya Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },

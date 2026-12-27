@@ -98,7 +98,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ śrī mahāgaṇādhipataye namaḥ",
-    "english": "{0:Oṃ. }{4:Homage }{3:to the }{1:revered }{2:Great }{3:Lord of the Hosts.}",
+    "english": "{0:Oṃ. }{4:Homage }{3:to }{1:revered }{2,3:Mahāgaṇādhipati.}",
     "words": [
       {
         "roman": "oṃ",

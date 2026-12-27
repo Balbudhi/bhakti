@@ -367,7 +367,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rudraṃ paśupatiṃ sthāṇuṃ nīlakaṇṭham umāpatim",
-    "english": "{0:Rudra, }{2:Lord }{1:of creatures, }{3:the Unmoving, }{4:blue-}{5:throated, }{6:Umā’s }{7:Lord—}",
+    "english": "{0:Rudra, }{1,2:Paśupati, }{3:Sthāṇu, }{4,5:Nīlakaṇṭha, }{6:Umā’s }{7:Lord—}",
     "words": [
       {
         "roman": "rudraṃ",
@@ -383,7 +383,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "patiṃ",
-        "gloss": "lord, herdsman: accusative",
+        "gloss": "lord of creatures; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -401,7 +401,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṭham",
-        "gloss": "whose throat (is), stained by the poison he drank to save the worlds",
+        "gloss": "whose throat turned blue from the poison he drank; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -475,7 +475,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nīlakaṇṭhaṃ kālamūrtiṃ kālajñaṃ kālanāśanam",
-    "english": "{0:Blue-}{1:throated, }{3:whose form }{2:is Time, }{5:knower }{4:of Time, }{7:destroyer }{6:of Time—}",
+    "english": "{0,1:Nīlakaṇṭha, }{3:whose form }{2:is Time, }{5:knower }{4:of Time, }{7:destroyer }{6:of Time—}",
     "words": [
       {
         "roman": "nīla",
@@ -485,7 +485,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṭhaṃ",
-        "gloss": "whose throat (is); Śiva: accusative",
+        "gloss": "one with a blue throat; Śiva, accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -583,7 +583,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nīlakaṇṭhaṃ virūpākṣaṃ nirmalaṃ nilayapradam",
-    "english": "{0:Blue-}{1:throated, }{2:strange-}{3:eyed, }{4:free from }{5:stain, }{7:giver }{6:of a home—}",
+    "english": "{0,1:Nīlakaṇṭha, }{2,3:Virūpākṣa, }{4:free from }{5:stain, }{7:giver }{6:of a home—}",
     "words": [
       {
         "roman": "nīla",
@@ -605,7 +605,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ākṣaṃ",
-        "gloss": "whose eyes (are): accusative",
+        "gloss": "whose eyes are unlike others, for he has three; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -691,7 +691,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāmadevaṃ mahādevaṃ lokanāthaṃ jagadgurum",
-    "english": "{0:Lovely }{1:God, }{2:Great }{3:God, }{5:protector }{4:of the worlds, }{7:Guru }{6:of the universe—}",
+    "english": "{0,1:Vāmadeva, }{2,3:Mahādeva, }{5:protector }{4:of the worlds, }{7:Guru }{6:of the universe—}",
     "words": [
       {
         "roman": "vāma",
@@ -901,7 +901,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṅgādharaṃ mahādevaṃ sarvābharaṇabhūṣitam",
-    "english": "{1:Bearer }{0:of the Gaṅgā, }{2:Great }{3:God, }{6:adorned }{4:with every }{5:ornament—}",
+    "english": "{0,1:Gaṅgādhara, }{2,3:Mahādeva, }{6:adorned }{4:with every }{5:ornament—}",
     "words": [
       {
         "roman": "gaṅgā",
@@ -1675,7 +1675,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mṛtyuñjaya mahādeva trāhi māṃ śaraṇāgatam",
-    "english": "{1:Conqueror }{0:of Death, }{2:Great }{3:God, }{4:rescue }{5:me, }{7:who have come }{6:for refuge,}",
+    "english": "{0,1:Mṛtyuñjaya, }{2,3:Mahādeva, }{4:rescue }{5:me, }{7:who have come }{6:for refuge,}",
     "words": [
       {
         "roman": "mṛtyuñ",
@@ -1697,7 +1697,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "deva",
-        "gloss": "O God; Śiva",
+        "gloss": "god; Śiva, the Great God",
         "concept_key": "",
         "preserve_in_english": false
       },

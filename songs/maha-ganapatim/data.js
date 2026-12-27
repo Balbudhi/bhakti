@@ -79,7 +79,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ gaṃ gaṇapataye namaḥ",
-    "english": "{0:Oṃ, }{1:gaṃ, }{4:homage }{3:to the lord }{2:of hosts.}",
+    "english": "{0:Oṃ, }{1:gaṃ, }{4:homage }{2,3:to Gaṇapati.}",
     "words": [
       {
         "roman": "oṃ",
@@ -101,7 +101,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pataye",
-        "gloss": "to the lord: dative",
+        "gloss": "to the lord of the hosts; Gaṇeśa, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -151,7 +151,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahāgaṇapatiṃ manasā smarāmi",
-    "english": "{3:With my mind }{4:I remember }{0:the great }{2:lord }{1:of hosts,}",
+    "english": "{3:In my mind }{4:I remember }{0,1,2:Mahāgaṇapati,}",
     "words": [
       {
         "roman": "mahā",
@@ -239,7 +239,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vandita",
-        "gloss": "revered, bowed to by; runs on to “the great lord of hosts”",
+        "gloss": "revered; bowed to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -271,7 +271,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahāgaṇapatiṃ",
-    "english": "{0:the great }{2:lord }{1:of hosts.}",
+    "english": "{0,1,2:Mahāgaṇapati.}",
     "words": [
       {
         "roman": "mahā",
@@ -319,7 +319,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahādevasutaṃ",
-    "english": "{2:Son }{0:of the great }{1:God,}",
+    "english": "{2:Son }{0,1:of Mahādeva,}",
     "words": [
       {
         "roman": "mahā",
@@ -329,7 +329,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "deva",
-        "gloss": "god; with mahā, Śiva",
+        "gloss": "great God; Gaṇeśa’s father; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -379,7 +379,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahādevasutaṃ guruguhanutaṃ",
-    "english": "{2:Son }{0:of the great }{1:God, }{4:praised }{3:by Guruguha,}",
+    "english": "{2:Son }{0,1:of Mahādeva, }{4:praised }{3:by Guruguha,}",
     "words": [
       {
         "roman": "mahā",
@@ -389,7 +389,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "deva",
-        "gloss": "god; with mahā, Śiva",
+        "gloss": "great God; Gaṇeśa’s father; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -577,17 +577,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mūṣikavāhana modakapriyaṃ",
-    "english": "{1:rider }{0:of the mouse, }{3:fond }{2:of sweet dumplings.}",
+    "english": "{0,1:Mūṣikavāhana, }{3:fond }{2:of sweet dumplings.}",
     "words": [
       {
         "roman": "mūṣika",
-        "gloss": "mouse, the little thief",
+        "gloss": "mouse",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vāhana",
-        "gloss": "whose mount is",
+        "gloss": "one whose mount is a mouse; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },

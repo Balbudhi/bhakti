@@ -74,7 +74,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viśveśvarāya narakārṇavatāraṇāya",
-    "english": "{1:To the Lord }{0:of the universe, }{4:who carries across }{3:the ocean }{2:of hell,}",
+    "english": "{0,1:To Viśveśvara, }{4:who carries across }{3:the ocean }{2:of hell,}",
     "words": [
       {
         "roman": "viśv",
@@ -84,7 +84,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eśvarāya",
-        "gloss": "to the Lord of",
+        "gloss": "lord of the universe; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -218,7 +218,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karpūrakundadhavalāya jaṭādharāya",
-    "english": "{2:dazzling white }{0:as camphor }{1:and jasmine, }{4:wearer }{3:of matted locks,}",
+    "english": "{2:dazzling white }{0:as camphor }{1:and jasmine, }{3,4:Jaṭādhara,}",
     "words": [
       {
         "roman": "karpūra",
@@ -246,7 +246,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharāya",
-        "gloss": "to the bearer of",
+        "gloss": "wearer of matted locks; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -518,7 +518,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṅgādharāya gajarājavimardanāya",
-    "english": "{1:bearer }{0:of the Gaṅgā, }{4:who crushed }{3:the king }{2:of elephants,}",
+    "english": "{0,1:Gaṅgādhara, }{4:who crushed }{3:the king }{2:of elephants,}",
     "words": [
       {
         "roman": "gaṅgā",
@@ -528,7 +528,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharāya",
-        "gloss": "to the bearer of",
+        "gloss": "bearer of the Gaṅgā; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -962,7 +962,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mañjīrapādayugalāya jaṭādharāya",
-    "english": "{0:anklets }{2:on his two }{1:feet, }{4:wearer }{3:of matted locks,}",
+    "english": "{0:anklets }{2:on his two }{1:feet, }{3,4:Jaṭādhara,}",
     "words": [
       {
         "roman": "mañjīra",
@@ -990,7 +990,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharāya",
-        "gloss": "to the bearer of",
+        "gloss": "wearer of matted locks; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1472,7 +1472,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāmapriyāya raghunāthavarapradāya",
-    "english": "{1:To him who is dear }{0:to Rāma, }{5:who gave }{4:boons }{3:to the lord }{2:of the Raghus,}",
+    "english": "{1:To him who is dear }{0:to Rāma, }{5:who gave }{4:boons }{2,3:to Raghunātha,}",
     "words": [
       {
         "roman": "rāma",
@@ -1494,7 +1494,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nātha",
-        "gloss": "lord of; Rāma",
+        "gloss": "lord of the Raghus; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1850,7 +1850,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mātaṅgacarmavasanāya maheśvarāya",
-    "english": "{2:clothed }{0:in elephant }{1:hide, }{3:the Great }{4:Lord,}",
+    "english": "{2:clothed }{0:in elephant }{1:hide, }{3,4:Maheśvara,}",
     "words": [
       {
         "roman": "mātaṅga",
@@ -1878,7 +1878,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eśvarāya",
-        "gloss": "to the Lord",
+        "gloss": "great lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

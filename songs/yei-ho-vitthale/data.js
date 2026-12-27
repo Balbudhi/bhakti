@@ -131,7 +131,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṭṭhale",
-        "gloss": "the Lord of Paṇḍharpur, called here as a mother; Viṭṭhala"
+        "gloss": "Lord of Paṇḍharpur; Mother Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -175,7 +175,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pāṇḍuraṅge",
-        "gloss": "the pale-hued Lord, called here as a mother; Pāṇḍuraṅga; Viṭṭhala"
+        "gloss": "pale-hued Lord; Mother Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -283,7 +283,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "keśīrāje",
-        "gloss": "the long-haired Lord, called here as a mother; Keśirāja; Kṛṣṇa"
+        "gloss": "long-haired King; Kṛṣṇa as Mother Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -461,7 +461,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagadambe",
-        "gloss": "O mother of the world"
+        "gloss": "Mother of the world; Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -483,7 +483,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṭṭhal",
-        "gloss": "the Lord of Paṇḍharpur, called here as a mother; Viṭṭhala"
+        "gloss": "Lord of Paṇḍharpur; Mother Viṭṭhala"
       }
     ],
     "nameTable": false,
@@ -505,7 +505,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṭṭhalā",
-        "gloss": "the Lord of Paṇḍharpur, called here as a mother; Viṭṭhala"
+        "gloss": "Lord of Paṇḍharpur; Mother Viṭṭhala"
       }
     ],
     "nameTable": false,

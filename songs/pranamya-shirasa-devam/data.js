@@ -388,7 +388,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prathamaṃ vakratuṇḍaṃ ca ekadantaṃ dvitīyakam",
-    "english": "{0:First, }{1:him of the curved }{2:trunk; }{3:and }{6:second, }{4:him of the single }{5:tusk;}",
+    "english": "{0:First, }{1,2:Vakratuṇḍa, }{3:and }{6:second, }{4,5:Ekadanta,}",
     "words": [
       {
         "roman": "prathamaṃ",
@@ -404,7 +404,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tuṇḍaṃ",
-        "gloss": "whose trunk (is)",
+        "gloss": "one with a curved trunk; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -422,7 +422,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dantaṃ",
-        "gloss": "whose tusk (is)",
+        "gloss": "one with a single tusk; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -484,7 +484,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tṛtīyaṃ kṛṣṇapiṅgākṣaṃ gajavaktraṃ caturthakam",
-    "english": "{0:third, }{3:him whose eyes }{1:are dark }{2:and tawny; }{6:fourth, }{5:him with the mouth }{4:of an elephant;}",
+    "english": "{0:third, }{1,2,3:Kṛṣṇapiṅgākṣa, }{6:fourth, }{4,5:Gajavaktra,}",
     "words": [
       {
         "roman": "tṛtīyaṃ",
@@ -506,7 +506,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ākṣaṃ",
-        "gloss": "whose eyes (are)",
+        "gloss": "one with dark, tawny eyes; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -518,7 +518,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vaktraṃ",
-        "gloss": "whose mouth, whose face (is)",
+        "gloss": "one with an elephant’s face; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -586,7 +586,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lambodaraṃ pañcamaṃ ca ṣaṣṭhaṃ vikaṭam eva ca",
-    "english": "{3:and }{2:fifth, }{1:him of the }{0:pendulous }{1:belly; }{7:and }{4:sixth, }{5:the vast one }{6:too;}",
+    "english": "{3:and }{2:fifth, }{0,1:Lambodara, }{7:and }{4:sixth, }{5:Vikaṭa }{6:too,}",
     "words": [
       {
         "roman": "lamb",
@@ -596,7 +596,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "odaraṃ",
-        "gloss": "whose belly (is)",
+        "gloss": "one with a pendulous belly; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -688,7 +688,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saptamaṃ vighnarājendraṃ dhūmravarṇaṃ tathāṣṭamam",
-    "english": "{0:seventh, }{2:the sovereign }{1:of obstacles; }{5:likewise }{6:eighth, }{4:him whose colour }{3:is smoke;}",
+    "english": "{0:seventh, }{1,2:Vighnarājendra, }{5:likewise }{6:eighth, }{3,4:Dhūmravarṇa,}",
     "words": [
       {
         "roman": "saptamaṃ",
@@ -704,7 +704,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rājendraṃ",
-        "gloss": "king of kings, sovereign: accusative",
+        "gloss": "sovereign over obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -716,7 +716,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "varṇaṃ",
-        "gloss": "whose colour (is)",
+        "gloss": "one whose colour is smoke-grey; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -784,7 +784,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "navamaṃ bhālacandraṃ ca daśamaṃ tu vināyakam",
-    "english": "{3:and }{0:ninth, }{2:him with the moon }{1:on his brow; }{5:then }{4:tenth, }{6:Vināyaka;}",
+    "english": "{3:and }{0:ninth, }{1,2:Bhālacandra, }{5:then }{4:tenth, }{6:Vināyaka,}",
     "words": [
       {
         "roman": "navamaṃ",
@@ -800,7 +800,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "candraṃ",
-        "gloss": "who has the moon on",
+        "gloss": "one who wears the moon on his brow; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -874,7 +874,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ekādaśaṃ gaṇapatiṃ dvādaśaṃ tu gajānanam",
-    "english": "{0:eleventh, }{1:Gaṇapati; }{3:then }{2:twelfth, }{5:him with the face }{4:of an elephant.}",
+    "english": "{0:eleventh, }{1:Gaṇapati, }{3:then }{2:twelfth, }{4,5:Gajānana.}",
     "words": [
       {
         "roman": "ekādaśaṃ",
@@ -908,7 +908,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānanam",
-        "gloss": "whose face (is)",
+        "gloss": "one with an elephant’s face; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -93,7 +93,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ tryambakaṃ yajāmahe sugandhiṃ puṣṭivardhanam",
-    "english": "{0:Oṃ. }{3:We worship }{1:the three-}{2:eyed one, }{4:sweet }{5:in fragrance, }{7:who makes }{6:abundance }{7:grow;}",
+    "english": "{0:Oṃ. }{3:We worship }{1,2:Tryambaka, }{4:sweet }{5:in fragrance, }{7:who makes }{6:abundance }{7:grow;}",
     "words": [
       {
         "roman": "oṃ",
@@ -109,7 +109,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ambakaṃ",
-        "gloss": "him whose eyes (are); Rudra, Śiva: accusative",
+        "gloss": "the three-eyed one; Rudra, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },

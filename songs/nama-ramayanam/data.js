@@ -1206,7 +1206,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tryambakakārmukabhañjaka rām",
-    "english": "{2:breaker }{0:of the Three-Eyed One’s }{1:bow, }{3:Rāma;}",
+    "english": "{2:breaker }{0:of Tryambaka’s }{1:bow, }{3:Rāma;}",
     "words": [
       {
         "roman": "tryambaka",
@@ -4854,7 +4854,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vidhibhavamukhasurasaṃstuta rām",
-    "english": "{4:praised }{3:by the gods }{0:with Brahmā }{1:and Śiva }{2:at their head, }{5:Rāma;}",
+    "english": "{4:praised }{3:by the gods }{0:with Vidhi }{1:and Bhava }{2:at their head, }{5:Rāma;}",
     "words": [
       {
         "roman": "vidhi",
@@ -6660,7 +6660,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vidhimukhavibudhānandaka rām",
-    "english": "{3:joy }{2:of the wise gods }{0:with Brahmā }{1:at their head, }{4:Rāma;}",
+    "english": "{3:joy }{2:of the wise gods }{0:with Vidhi }{1:at their head, }{4:Rāma;}",
     "words": [
       {
         "roman": "vidhi",

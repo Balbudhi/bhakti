@@ -68,7 +68,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rā śerāvālī dā",
-    "english": "{0:…a cheer }{3:for }{1,2:the Lion Rider!}",
+    "english": "{0:…a cheer }{3:for }{1,2:Śerāvālī!}",
     "words": [
       {
         "roman": "rā",

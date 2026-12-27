@@ -231,11 +231,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bipadatāriṇī hao bipade sabār tumi ye tārā",
-    "english": "{1:Be }{3:everyone’s }{0:deliverer }{2:in danger. }{4,5:You are indeed }{6:Tārā.}",
+    "english": "{1:Be }{3:everyone’s }{0:Bipadatāriṇī }{2:in danger. }{4,5:You are indeed }{6:Tārā.}",
     "words": [
       {
         "roman": "bipadatāriṇī",
-        "gloss": "She Who Carries Across Danger; a title of the Goddess",
+        "gloss": "she who carries across danger; Mother Tārā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -463,13 +463,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "jaẏantī",
-        "gloss": "the Victorious One; title of the Mother",
+        "gloss": "victorious one; Mother Tārā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maṅgalā",
-        "gloss": "the Auspicious One; title of the Mother",
+        "gloss": "auspicious one; Mother Tārā",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -774,7 +774,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tadetat kṣantavyaṃ janani sakaloddhāriṇi śive",
-    "english": "{0,1:this }{2:you must forgive, }{3:Mother, }{6:gracious one }{5:who lifts up }{4:all:}",
+    "english": "{0,1:this }{2:you must forgive, }{3:Mother, }{6:Śivā }{5:who lifts up }{4:all:}",
     "words": [
       {
         "roman": "tad",
@@ -814,7 +814,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śive",
-        "gloss": "O gracious, auspicious one; Śivā, the Goddess",
+        "gloss": "O auspicious, gracious one; the Goddess, Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1176,7 +1176,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "madīyo'yaṃ tyāgaḥ samucitamidaṃ no tava śive",
-    "english": "{2:To cast }{0:me }{2:off }{1:like this—}{4:that }{5:is not }{3:worthy }{6:of you, }{7:gracious one:}",
+    "english": "{2:To cast }{0:me }{2:off }{1:like this—}{4:that }{5:is not }{3:worthy }{6:of you, }{7:Śivā:}",
     "words": [
       {
         "roman": "madīyo",
@@ -1222,7 +1222,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śive",
-        "gloss": "O gracious one",
+        "gloss": "O auspicious, gracious one; the Goddess, Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3666,7 +3666,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śyāme tvameva yadi kiñcana mayyanāthe",
-    "english": "{0:Dark one, }{3:if }{1:you }{2:yourself, }{5:for me, }{6:an orphan, }{4:even in the slightest measure}",
+    "english": "{0:Śyāmā, }{3:if }{1:you }{2:yourself, }{5:for me, }{6:an orphan, }{4:even in the slightest measure}",
     "words": [
       {
         "roman": "śyāme",
@@ -4122,7 +4122,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jagadamba vicitramatra kiṃ",
-    "english": "{1:Mother }{0:of the world, }{4:what }{2:wonder is there }{3:in this,}",
+    "english": "{0,1:Jagadambā, }{4:what }{2:wonder is there }{3:in this,}",
     "words": [
       {
         "roman": "jagad",
@@ -4132,7 +4132,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "amba",
-        "gloss": "O Mother",
+        "gloss": "Mother of the world; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },

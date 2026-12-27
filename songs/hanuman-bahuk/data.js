@@ -6531,7 +6531,7 @@ window.SONG_LINES = {
     "source": "सीय सुखदायक दुलारो रघुनायक को सेवक सहायक है साहसी समीर को",
     "sourceLanguage": "bra",
     "roman": "sīya sukhadāyaka dulāro raghunāyaka ko sevaka sahāyaka hai sāhasī samīra ko",
-    "english": "{1:Giver of joy }{0:to Sītā, }{2:darling }{3,4:of the Raghus’ lord, }{6:helper }{5:of his servants }{7:is }{9,10:the Wind’s }{8:daring son.}",
+    "english": "{1:Giver of joy }{0:to Sītā, }{2:darling }{3,4:of Raghunāyaka, }{6:helper }{5:of his servants }{7:is }{9,10:the Wind’s }{8:daring son.}",
     "words": [
       {
         "roman": "sīya",
@@ -11392,7 +11392,7 @@ window.SONG_LINES = {
     "source": "तैं रन केहरि केहरि के बिदले अरिकुंजर छैल छवासे",
     "sourceLanguage": "bra",
     "roman": "taiṁ rana kehari kehari ke bidale arikuñjara chaila chavāse",
-    "english": "{2:Lion }{1:of battle, }{4:child of }{3:the lion, }{0:you }{5:tore apart }{6:the elephants of the enemy }{8:as if they were }{7:frisky }{8:calves.}",
+    "english": "{2:Lion }{1:of battle, }{4:child of }{3:Kesarī, }{0:you }{5:tore apart }{6:the elephants of the enemy }{8:as if they were }{7:frisky }{8:calves.}",
     "words": [
       {
         "roman": "taiṁ",
@@ -11414,7 +11414,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kehari",
-        "gloss": "lion; Hanumān’s father Kesarī",
+        "gloss": "lion, the maned one; Hanumān’s father; Kesarī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12714,7 +12714,7 @@ window.SONG_LINES = {
     "source": "साहसी समीर के दुलारे रघुबीर जू के बांह पीर महाबीर बेगी ही निवारिये",
     "sourceLanguage": "bra",
     "roman": "sāhasī samīra ke dulāre raghubīra jū ke bāṁha pīra mahābīra begī hī nivāriye",
-    "english": "{0:Daring }{3:darling }{1,2:of the Wind, }{5:dear }{4,6:to Raghuvīra, }{9:great hero, }{10,11:quickly }{12:drive out }{8:the pain }{7:in my arm.}",
+    "english": "{0:Daring }{3:darling }{1,2:of the Wind, }{5:dear }{4,6:to Raghuvīra, }{9:Mahāvīra, }{10,11:quickly }{12:drive out }{8:the pain }{7:in my arm.}",
     "words": [
       {
         "roman": "sāhasī",
@@ -14574,7 +14574,7 @@ window.SONG_LINES = {
     "source": "महाबीर बांकुरे बराकी बाहु पीर क्यों न लंकिनी ज्युं लात घात ही मरोरि मारिये",
     "sourceLanguage": "bra",
     "roman": "mahābīra bāṅkure barākī bāhu pīra kyoṁ na laṅkinī jyuṁ lāta ghāta hī marori māriye",
-    "english": "{0:Great hero, }{1:dashing one, }{5:why }{6:not take }{2:this wretched }{4:pain }{3:in my arm }{8:and, like }{7:Laṅkinī, }{12:twist }{13:and kill it }{11:with a single }{9:kick’s }{10:blow?}",
+    "english": "{0:Mahāvīra, }{1:dashing one, }{5:why }{6:not take }{2:this wretched }{4:pain }{3:in my arm }{8:and, like }{7:Laṅkinī, }{12:twist }{13:and kill it }{11:with a single }{9:kick’s }{10:blow?}",
     "words": [
       {
         "roman": "mahābīra",
@@ -15850,7 +15850,7 @@ window.SONG_LINES = {
     "source": "पूतना पिसाचिनी ज्यों कपिकान्ह तुलसी की बाँहपीर महाबीर तेरे मारे मरैगी॥",
     "sourceLanguage": "bra",
     "roman": "pūtanā pisācinī jyoṁ kapikānha tulasī kī bām̐hapīra mahābīra tere māre maraigī.",
-    "english": "{2:Like }{1:the ghoul }{0:Pūtanā, }{3:O monkey Kṛṣṇa, }{4,5:Tulsī’s }{6:arm-pain, }{7:great hero, }{10:will die }{8:at your }{9:blow.}",
+    "english": "{2:Like }{1:the ghoul }{0:Pūtanā, }{3:O monkey Kṛṣṇa, }{4,5:Tulsī’s }{6:arm-pain, }{7:Mahāvīra, }{10:will die }{8:at your }{9:blow.}",
     "words": [
       {
         "roman": "pūtanā",
@@ -16578,7 +16578,7 @@ window.SONG_LINES = {
     "source": "आन हनुमान की दुहाई बलवान की सपथ महाबीर की जो रहै पीर बाँह की॥",
     "sourceLanguage": "bra",
     "roman": "āna hanumāna kī duhāī balavāna kī sapatha mahābīra kī jo rahai pīra bām̐ha kī.",
-    "english": "{0,2:The command }{1:of Hanumān, }{3,5:the justice }{4:of the Mighty One, }{6,8:the oath }{7:of the great hero }{9:be on you if you }{10:stay, }{11:pain }{12,13:in this arm!}",
+    "english": "{0,2:The command }{1:of Hanumān, }{3,5:the justice }{4:of the Mighty One, }{6,8:the oath }{7:of Mahāvīra }{9:be on you if you }{10:stay, }{11:pain }{12,13:in this arm!}",
     "words": [
       {
         "roman": "āna",
@@ -17198,7 +17198,7 @@ window.SONG_LINES = {
     "source": "भीर बाँहपीर की निपट राखी महाबीर कौन की सकोच तुलसी की सोच भारी है॥",
     "sourceLanguage": "bra",
     "roman": "bhīra bām̐hapīra kī nipaṭa rākhī mahābīra kauna kī sakoca tulasī kī soca bhārī hai.",
-    "english": "{0:But the grip }{1,2:of this arm-pain, }{5:great hero, }{3:you have left }{4:quite alone: }{8:out of regard }{6,7:for whom? }{9,10:Tulsī’s }{11:grief }{13:is }{12:heavy.}",
+    "english": "{0:But the grip }{1,2:of this arm-pain, }{5:Mahāvīra, }{3:you have left }{4:quite alone: }{8:out of regard }{6,7:for whom? }{9,10:Tulsī’s }{11:grief }{13:is }{12:heavy.}",
     "words": [
       {
         "roman": "bhīra",
@@ -21780,11 +21780,11 @@ window.SONG_LINES = {
     "source": "भोरानाथ भोर ही सरोष होत थोरे दोष पोषि तोषि थापी आपनो न अवडेरिये।",
     "sourceLanguage": "bra",
     "roman": "bhorānāth bhore hī saroṣ hot thore doṣ poṣi toṣi thāpī āpano na avḍeriye.",
-    "english": "{0:Simple-hearted lord, }{4:you turn }{3:angry }{1,2:so easily }{5:over a small }{6:fault; }{7:having fed, }{8:pleased }{9:and settled }{10:your own, }{11,12:do not turn him out.}",
+    "english": "{0:Bhorānāth, }{4:you turn }{3:angry }{1,2:so easily }{5:over a small }{6:fault; }{7:having fed, }{8:pleased }{9:and settled }{10:your own, }{11,12:do not turn him out.}",
     "words": [
       {
         "roman": "bhorānāth",
-        "gloss": "simple-hearted lord, a name of Śiva; Hanumān",
+        "gloss": "simple-hearted lord; Hanumān addressed in Śiva’s terms",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -27922,7 +27922,7 @@ window.SONG_LINES = {
     "source": "कपिनाथ रघुनाथ भोलानाथ भूतनाथ रोगसिंधु क्यों न डारियत गायखुर कै",
     "sourceLanguage": "bra",
     "roman": "kapinātha raghunātha bholānātha bhūtanātha rogasindhu kyoṃ na ḍāriyata gāyakhura kai",
-    "english": "{0:Lord of monkeys, }{1:Lord of the Raghus, }{2:simple-hearted Lord, }{3:Lord of spirits, }{6:why }{7:not }{8,11:turn }{5:this ocean }{4:of sickness into }{9:a cow’s }{10:hoofprint?}",
+    "english": "{0:Kapinātha, }{1:Raghunātha, }{2:Bholānātha, }{3:Bhūtanātha, }{6:why }{7:not }{8,11:turn }{5:this ocean }{4:of sickness into }{9:a cow’s }{10:hoofprint?}",
     "words": [
       {
         "roman": "kapinātha",

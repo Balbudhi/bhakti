@@ -260,7 +260,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrūyatāṃ bho ṛṣiśreṣṭhā yena tuṣṭo maheśvaraḥ",
-    "english": "{0:Let it be heard, }{1:O }{3:best }{2:of seers, }{4:by what }{6:the Great Lord }{5:was pleased;}",
+    "english": "{0:Let it be heard, }{1:O }{3:best }{2:of seers, }{4:by what }{6:Maheśvara }{5:was pleased;}",
     "words": [
       {
         "roman": "śrūyatāṃ",
@@ -584,7 +584,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "arthigamyaḥ sadācāraḥ śarvaḥ śambhur maheśvaraḥ",
-    "english": "{1:within reach }{0:of all who ask, }{3:whose ways }{2:are good, }{4:Śarva, }{5:Śambhu, }{6:the Great Lord;}",
+    "english": "{1:within reach }{0:of all who ask, }{3:whose ways }{2:are good, }{4:Śarva, }{5:Śambhu, }{6:Maheśvara;}",
     "words": [
       {
         "roman": "arthi",
@@ -1160,7 +1160,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāmadevo mahādevaḥ paṭuḥ parivṛḍho dṛḍhaḥ",
-    "english": "{0:the lovely }{1:God, }{2:the great }{3:God, }{4:the keen, }{5:the chieftain, }{6:the unshakable;}",
+    "english": "{0,1:Vāmadeva, }{2,3:Mahādeva, }{4:the keen, }{5:the chieftain, }{6:the unshakable;}",
     "words": [
       {
         "roman": "vāma",
@@ -1182,7 +1182,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devaḥ",
-        "gloss": "God",
+        "gloss": "God; with mahā, the Great God Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2618,7 +2618,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śmaśānanilayaḥ sūkṣmaḥ śmaśānastho maheśvaraḥ",
-    "english": "{1:whose home }{0:is the burning ground, }{2:the subtle, }{4:who stands }{3:on the burning ground, }{5:the Great Lord,}",
+    "english": "{1:whose home }{0:is the burning ground, }{2:the subtle, }{4:who stands }{3:on the burning ground, }{5:Maheśvara,}",
     "words": [
       {
         "roman": "śmaśāna",
@@ -4472,7 +4472,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "samāvarto 'nivṛttātmā dharmapuñjaḥ sadāśivaḥ",
-    "english": "{0:who turns the wheel round, }{2:whose self }{1:never turns back, }{4:a great mass }{3:of dharma, }{5:ever }{6:auspicious,}",
+    "english": "{0:who turns the wheel round, }{2:whose self }{1:never turns back, }{4:a great mass }{3:of dharma, }{5,6:Sadāśiva,}",
     "words": [
       {
         "roman": "samāvarto",
@@ -12290,7 +12290,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "janmādhipo mahādevaḥ sakalāgamapāragaḥ",
-    "english": "{1:overlord }{0:of birth, }{2:the great }{3:God, }{7:who has reached }{6:the far shore }{4:of every }{5:Āgama;}",
+    "english": "{1:overlord }{0:of birth, }{2,3:Mahādeva, }{7:who has reached }{6:the far shore }{4:of every }{5:Āgama;}",
     "words": [
       {
         "roman": "janm",
@@ -12312,7 +12312,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devaḥ",
-        "gloss": "God",
+        "gloss": "God; with mahā, the Great God Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18536,7 +18536,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vajrahastaḥ siddhakhaḍgo narasiṃhanipātanaḥ",
-    "english": "{1:with }{0:the thunderbolt }{1:in his hand, }{3:whose sword }{2:is unfailing, }{6:who brought down }{4:the Man-}{5:lion;}",
+    "english": "{1:with }{0:the thunderbolt }{1:in his hand, }{3:whose sword }{2:is unfailing, }{6:who brought down }{4,5:Narasiṃha;}",
     "words": [
       {
         "roman": "vajra",

@@ -566,7 +566,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "abhayadaṃ mahāmunīśvaram",
-    "english": "{1:who gives }{0:fearlessness, }{2:the great }{4:Lord }{3:of sages.}",
+    "english": "{1:who gives }{0:fearlessness, }{2,3,4:Mahāmunīśvara.}",
     "words": [
       {
         "roman": "abhaya",
@@ -594,7 +594,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśvaram",
-        "gloss": "Lord; Munīśvara, the guardian form of Śiva: accusative",
+        "gloss": "great lord of sages; Munīśvara, guardian form of Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1574,7 +1574,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ mahāmunīśvarāya namaḥ",
-    "english": "{0:Oṃ, }{4:homage }{1:to the great }{3:Lord }{2:of sages.}",
+    "english": "{0:Oṃ, }{4:homage }{1,2,3:to Mahāmunīśvara.}",
     "words": [
       {
         "roman": "oṃ",
@@ -1596,7 +1596,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśvarāya",
-        "gloss": "to the Lord; Munīśvara",
+        "gloss": "great lord of sages; Munīśvara, guardian form of Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -634,7 +634,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Niṣṭhur bhaī nadar kyoṃ jagadambā",
-    "english": "{3:Why }{2:have your eyes }{1:grown }{0:so cold, }{4:Mother of the universe?}",
+    "english": "{3:Why }{2:have your eyes }{1:grown }{0:so cold, }{4:Jagadambā?}",
     "words": [
       {
         "roman": "Niṣṭhur",

@@ -196,7 +196,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sā̃vare ā jaiyo",
-    "english": "{0:Dark One, }{2:please }{1:come!}",
+    "english": "{0:Sā̃vare, }{2:please }{1:come!}",
     "words": [
       {
         "roman": "sā̃vare",
@@ -868,7 +868,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sā̃vare",
-    "english": "{0:Dark One!}",
+    "english": "{0:Sā̃vare!}",
     "words": [
       {
         "roman": "sā̃vare",

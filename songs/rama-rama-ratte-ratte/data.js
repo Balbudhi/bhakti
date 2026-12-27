@@ -316,7 +316,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "He Raghunandan kab āoge",
-    "english": "{0:O }{1:joy of the Raghus, }{2:when }{3:will You come}",
+    "english": "{0:O }{1:Raghunandan, }{2:when }{3:will You come}",
     "words": [
       {
         "roman": "He",
@@ -761,7 +761,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "He Raghurāī ā bhī jāo rāh pe nain bichhāye haĩ",
-    "english": "{0:O }{1:King of the Raghus, }{3:do }{2,4:come: }{8,9:we have spread }{7:our eyes }{6:along }{5:Your path.}",
+    "english": "{0:O }{1:Raghurāī, }{3:do }{2,4:come: }{8,9:we have spread }{7:our eyes }{6:along }{5:Your path.}",
     "words": [
       {
         "roman": "He",

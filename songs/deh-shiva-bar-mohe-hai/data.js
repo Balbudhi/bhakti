@@ -633,7 +633,7 @@ window.SONG_LINES = {
   "l006": {
     "source": "ਬੋਲੇ ਸੋ ਨਿਹਾਲ ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ",
     "roman": "Bole so nihāl sat srī akāl",
-    "english": "{1,2:Blessed is the one }{0:who proclaims: “}{3:True }{4:is the revered }{5:Timeless One!”}",
+    "english": "{1,2:Blessed is the one }{0:who proclaims: “}{3:True }{4:is glorious }{5:Akāl!”}",
     "words": [
       {
         "roman": "Bole",
@@ -657,7 +657,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "akāl",
-        "gloss": "beyond time and death; Timeless One"
+        "gloss": "beyond time and death; the Timeless One"
       }
     ],
     "sourceWords": [

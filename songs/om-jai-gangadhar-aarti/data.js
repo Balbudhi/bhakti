@@ -80,7 +80,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ jaya gaṅgādhara hara jaya girijādhīśā",
-    "english": "{0:Oṃ,}{1: victory to you,}{2: Bearer of the Gaṅgā,}{3: Hara,}{4: victory to you,}{5: Lord of Girijā!}",
+    "english": "{0:Oṃ,}{1: victory to you,}{2: Gaṅgādhara,}{3: Hara,}{4: victory to you,}{5: Girijādhīśa!}",
     "words": [
       {
         "roman": "oṃ",
@@ -145,7 +145,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī jaya girijādhīśā",
-    "english": "{0:O Lord,}{1: victory to you,}{2: Lord of Girijā!}",
+    "english": "{0:O Lord,}{1: victory to you,}{2: Girijādhīśa!}",
     "words": [
       {
         "roman": "svāmī",
@@ -245,7 +245,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kṛpayā jagadīśā",
-    "english": "{0:in your mercy,}{1: Lord of the world!}",
+    "english": "{0:in your mercy,}{1: Jagadīśa!}",
     "words": [
       {
         "roman": "kṛpayā",
@@ -255,7 +255,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagadīśā",
-        "gloss": "O Lord of the Universe",
+        "gloss": "Lord of the world; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

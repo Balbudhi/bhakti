@@ -35,6 +35,22 @@ class LexiconTests(unittest.TestCase):
         self.assertEqual(lexicon.identities("vāsudeva")[0]["name"], "Vāsudeva")
         self.assertIn("wealth", "".join(lexicon.describe("māyā", "mr")))
 
+    def test_parallel_calls_keep_names_and_explain_them(self):
+        lines = lexicon.reader("saranu-siddhi-vinayaka")
+        for ref, name, sense in [("l001", "Siddhivināyaka", "success"),
+                                 ("l002", "Vidyāpradāyaka", "knowledge"),
+                                 ("l005", "Mūṣikavāhana", "mouse")]:
+            with self.subTest(name=name):
+                call = lines[ref]
+                self.assertIn(name, call["english"])
+                self.assertIn("refuge", call["english"])
+                linked = " ".join(w["gloss"] for w in call["words"][1:])
+                self.assertIn(sense, linked)
+                self.assertIn("Gaṇeśa", linked)
+                self.assertIn("Gaṇeśa", lexicon.identities(lexicon.bare(name))[0]["who"])
+        self.assertIn("Viṣṇu", lines["l008"]["words"][0]["gloss"])
+        self.assertIn("servant", lines["l010"]["english"])
+
     def test_the_register_is_sound(self):
         names = [n["name"] for n in lexicon.register()["names"]]
         self.assertEqual(len(names), len(set(names)))

@@ -2458,7 +2458,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raghubīra mahā ranadhīra aje",
-    "english": "{0:hero of Raghu’s line, }{1:great One }{2:steadfast in battle, }{3:Unborn One!}",
+    "english": "{0:Raghuvīra, }{1:great One }{2:steadfast in battle, }{3:Unborn One!}",
     "words": [
       {
         "roman": "raghubīra",
@@ -2782,7 +2782,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raghunanda nikandaya dvandvaghanaṃ",
-    "english": "{0:Joy of Raghu’s line, }{1:uproot }{3:the dense mass }{2:of opposites!}",
+    "english": "{0:Raghunanda, }{1:uproot }{3:the dense mass }{2:of opposites!}",
     "words": [
       {
         "roman": "raghunanda",
@@ -2920,7 +2920,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bāra bāra bara mā̃gaũ harasi dehu śrīraṅga",
-    "english": "{0:Time }{1:after time }{3:I ask for }{2:this boon. }{4:Gladly }{5:grant it, }{6:beloved of Śrī,}",
+    "english": "{0:Time }{1:after time }{3:I ask for }{2:this boon. }{4:Gladly }{5:grant it, }{6:Śrīraṅga,}",
     "words": [
       {
         "roman": "bāra",

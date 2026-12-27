@@ -62,7 +62,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śrīkṣetra bihārī jagatanātha",
-    "english": "{0,1:You who delight in Śrīkṣetra, }{2:Lord of the world,}",
+    "english": "{0,1:You who delight in Śrīkṣetra, }{2:Jagatanātha,}",
     "words": [
       {
         "roman": "Śrīkṣetra",
@@ -262,11 +262,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nīḷādrikeśarī he duḥkhahārī",
-    "english": "{0:lion of the Blue Mountain, }{1:O }{2:you who take away sorrow,}",
+    "english": "{0:lion of Nīḷādri, }{1:O }{2:you who take away sorrow,}",
     "words": [
       {
         "roman": "Nīḷādrikeśarī",
-        "gloss": "Lion of the Blue Mountain; Jagannātha",
+        "gloss": "Lion of the Blue Mountain at Purī; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -771,7 +771,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rakha rakha he Jagabandhu",
-    "english": "{0:save us, }{1:save us, }{2:O }{3:Friend of the World,}",
+    "english": "{0:save us, }{1:save us, }{2:O }{3:Jagabandhu,}",
     "words": [
       {
         "roman": "Rakha",
@@ -1377,7 +1377,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Cikaṇa kāḷiā jagabaḷiā",
-    "english": "{0:glossy }{1:dark one, }{2:strong man of the world,}",
+    "english": "{0:glossy }{1:Kāḷiā, }{2:Jagabaḷiā,}",
     "words": [
       {
         "roman": "Cikaṇa",
@@ -1393,7 +1393,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagabaḷiā",
-        "gloss": "strong man of the world",
+        "gloss": "mighty one of the world; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1424,7 +1424,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nīḷācaḷiā he baḍadāṇḍiā",
-    "english": "{0:you who live on the Blue Mountain, }{1:O }{2:Lord of the Grand Road,}",
+    "english": "{0:you who live on Nīḷācaḷa, }{1:O }{2:Lord of the Grand Road,}",
     "words": [
       {
         "roman": "Nīḷācaḷiā",
@@ -1725,7 +1725,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śrīguṇḍicā kautukī āhe Śrīpati",
-    "english": "{1:happy }{0:in Guṇḍicā, }{2:O }{3:Lord of Śrī,}",
+    "english": "{1:happy }{0:in Guṇḍicā, }{2:O }{3:Śrīpati,}",
     "words": [
       {
         "roman": "Śrīguṇḍicā",
@@ -1978,11 +1978,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mahābāhu āhe mahimāmaya",
-    "english": "{0:mighty-armed one, }{1:O }{2:you who are all glory,}",
+    "english": "{0:Mahābāhu, }{1:O }{2:you who are all glory,}",
     "words": [
       {
         "roman": "Mahābāhu",
-        "gloss": "mighty-armed one",
+        "gloss": "mighty-armed one; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3287,11 +3287,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Cakānayana he biśwapābana",
-    "english": "{0:round-eyed Lord, }{1:O }{2:you who make the world pure,}",
+    "english": "{0:Cakānayana, }{1:O }{2:you who make the world pure,}",
     "words": [
       {
         "roman": "Cakānayana",
-        "gloss": "round-eyed Lord",
+        "gloss": "Lord with eyes round as wheels; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       },

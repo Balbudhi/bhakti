@@ -60,7 +60,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tripurasundarī mā̃",
-    "english": "{0:Beauty of the three cities, }{1:Mother!}",
+    "english": "{0:Tripurasundarī, }{1:Mother!}",
     "words": [
       {
         "roman": "tripurasundarī",

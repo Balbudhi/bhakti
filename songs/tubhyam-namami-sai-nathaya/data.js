@@ -65,7 +65,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tubhyaṃ namāmi sāīnāthāya",
-    "english": "{0:To you }{1:I bow, }{3:to Lord }{2:Sāī.}",
+    "english": "{0:To you }{1:I bow, }{2,3:to Sāīnātha.}",
     "words": [
       {
         "roman": "tubhyaṃ",
@@ -245,7 +245,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tubhyaṃ namāmi jagadīśvarāya",
-    "english": "{0:To you }{1:I bow, }{3:to the Sovereign }{2:of the world.}",
+    "english": "{0:To you }{1:I bow, }{2,3:to Jagadīśvara.}",
     "words": [
       {
         "roman": "tubhyaṃ",
@@ -267,7 +267,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśvarāya",
-        "gloss": "to the sovereign, ruler: dative",
+        "gloss": "to the Sovereign of the world; Sāīnātha: dative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -653,7 +653,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tubhyaṃ namāmi anantāya",
-    "english": "{0:To you }{1:I bow, }{2,3:to the Endless One.}",
+    "english": "{0:To you }{1:I bow, }{2,3:to Ananta.}",
     "words": [
       {
         "roman": "tubhyaṃ",
@@ -675,7 +675,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "antāya",
-        "gloss": "to him who has (no) end; a name of Viṣṇu: dative",
+        "gloss": "end; to the endless one; Viṣṇu: dative",
         "concept_key": "",
         "preserve_in_english": false
       }

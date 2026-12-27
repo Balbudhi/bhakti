@@ -587,7 +587,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum par rījhe avadh bihārī",
-    "english": "{4:he who plays }{3:in Ayodhyā }{2:lost his heart }{1:to }{0:you.}",
+    "english": "{3:Avadh }{4:Bihārī }{2:lost his heart }{1:to }{0:you.}",
     "words": [
       {
         "roman": "tum",
@@ -615,7 +615,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bihārī",
-        "gloss": "he who plays",
+        "gloss": "one who delights in roaming; Lord of Avadh; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }

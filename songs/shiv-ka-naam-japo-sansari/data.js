@@ -514,7 +514,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nīlakaṇṭha bana gaē tripurārī",
-    "english": "{3:and the Foe of the Three Cities }{1,2:became }{0:the Blue-Throated.}",
+    "english": "{3:and Tripurāri }{1,2:became }{0:Nīlakaṇṭha.}",
     "words": [
       {
         "roman": "nīlakaṇṭha",

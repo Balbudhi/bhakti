@@ -1510,7 +1510,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī sāīnāthasya caraṇaṃ sadā smarāmi",
-    "english": "{4:Always }{5:I remember }{3:the foot }{0:of glorious }{2:Lord }{1:Sāī;}",
+    "english": "{4:Always }{5:I remember }{3:the foot }{0:of glorious }{1,2:Sāīnātha;}",
     "words": [
       {
         "roman": "śrī",
@@ -1526,7 +1526,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāthasya",
-        "gloss": "of the Lord and protector: genitive",
+        "gloss": "lord and protector; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1594,7 +1594,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī sāīnāthasya mahimāṃ sadā bhajāmi",
-    "english": "{4:always }{5:I adore }{3:the greatness }{0:of glorious }{2:Lord }{1:Sāī.}",
+    "english": "{4:always }{5:I adore }{3:the greatness }{0:of glorious }{1,2:Sāīnātha.}",
     "words": [
       {
         "roman": "śrī",
@@ -1610,7 +1610,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāthasya",
-        "gloss": "of the Lord and protector: genitive",
+        "gloss": "lord and protector; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1750,7 +1750,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī sāīnāthasya śaraṇe sadā gacchāmi",
-    "english": "{4:always }{5:I go }{3:into the refuge }{0:of glorious }{2:Lord }{1:Sāī.}",
+    "english": "{4:always }{5:I go }{3:into the refuge }{0:of glorious }{1,2:Sāīnātha.}",
     "words": [
       {
         "roman": "śrī",
@@ -1766,7 +1766,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāthasya",
-        "gloss": "of the Lord and protector: genitive",
+        "gloss": "lord and protector; Sāī Bābā of Śirḍī",
         "concept_key": "",
         "preserve_in_english": false
       },

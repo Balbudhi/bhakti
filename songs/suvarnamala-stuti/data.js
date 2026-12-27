@@ -123,11 +123,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "īśa girīśa nareśa pareśa maheśa bileśayabhūṣaṇa bho",
-    "english": "{12:O }{0:Lord, }{2:lord }{1:of the mountain, }{4:lord }{3:of men, }{5:highest }{6:Lord, }{7:great }{8:Lord, }{11:adorned with snakes }{10:that sleep }{9:in burrows!}",
+    "english": "{12:O }{0:Īśa, }{1,2:Girīśa, }{3,4:Nareśa, }{5,6:Pareśa, }{7,8:Maheśa, }{11:adorned with snakes }{10:that sleep }{9:in burrows!}",
     "words": [
       {
         "roman": "īśa",
-        "gloss": "ruler, Lord: vocative",
+        "gloss": "O Lord; Śiva: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -139,7 +139,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśa",
-        "gloss": "O lord of",
+        "gloss": "O Lord of the mountain; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -151,7 +151,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eśa",
-        "gloss": "O lord of",
+        "gloss": "O Lord of men; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -163,7 +163,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eśa",
-        "gloss": "O Lord",
+        "gloss": "O Supreme Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -175,7 +175,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eśa",
-        "gloss": "O Lord",
+        "gloss": "O Great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },

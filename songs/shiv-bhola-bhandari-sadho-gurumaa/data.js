@@ -96,7 +96,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śiv bholā bhaṇḍārī sādho Śiv bholā",
-    "english": "{0:Śiva, }{1:the Guileless }{2:Giver! }{3:O seekers, }{4:Śiva }{5:is guileless!}",
+    "english": "{0:Śiva, }{1:Bholā }{2:Bhaṇḍārī! }{3:O seekers, }{4:Śiva }{5:is guileless!}",
     "words": [
       {
         "roman": "Śiv",
@@ -672,7 +672,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pragaṭ hue bholā bhaṇḍārī he bhaṇḍārī",
-    "english": "{2:The Guileless }{3:Giver }{0,1:appeared. }{4:O }{5:Giver!}",
+    "english": "{2:Bholā }{3:Bhaṇḍārī }{0,1:appeared. }{4:O }{5:Bhaṇḍārī!}",
     "words": [
       {
         "roman": "pragaṭ",

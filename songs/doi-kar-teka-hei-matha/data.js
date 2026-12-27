@@ -359,7 +359,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Suna līje arajī hamārī Paṇḍharīnāthā",
-    "english": "{0,1:please hear }{3:our }{2:plea, }{4:Lord of Paṇḍharī.}",
+    "english": "{0,1:please hear }{3:our }{2:plea, }{4:Paṇḍharīnātha.}",
     "words": [
       {
         "roman": "Suna",
@@ -1730,7 +1730,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Uṭho uṭho Śrī Sāīnātha guru caraṇa kamala dikhalāo",
-    "english": "{0:Rise, }{1:rise, }{2:holy }{3:Lord Sāī, }{4:Guru, }{7:show us }{6:your lotus }{5:feet;}",
+    "english": "{0:Rise, }{1:rise, }{2:holy }{3:Sāīnātha, }{4:Guru, }{7:show us }{6:your lotus }{5:feet;}",
     "words": [
       {
         "roman": "Uṭho",
@@ -3370,7 +3370,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sunāo madhura vāṇī haro tāpa Sāīnāthā",
-    "english": "{0:Let us hear }{1:your sweet }{2:voice, }{3:take away }{4:our burning pain, }{5:Lord Sāī;}",
+    "english": "{0:Let us hear }{1:your sweet }{2:voice, }{3:take away }{4:our burning pain, }{5:Sāīnātha;}",
     "words": [
       {
         "roman": "Sunāo",
@@ -5109,7 +5109,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kākaḍa āratī karatā Sāīnātha devā",
-    "english": "{2:I wave }{1:the lamp }{0:of dawn, }{3:Lord Sāī, }{4:my God;}",
+    "english": "{2:I wave }{1:the lamp }{0:of dawn, }{3:Sāīnātha, }{4:my God;}",
     "words": [
       {
         "roman": "Kākaḍa",
@@ -5489,7 +5489,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāīnātha ke bhakti tāpa se usako jalāyā",
-    "english": "{4:with }{3:the heat }{2:of love }{0,1:for Lord Sāī }{6:I lit }{5:it.}",
+    "english": "{4:with }{3:the heat }{2:of love }{0,1:for Sāīnātha }{6:I lit }{5:it.}",
     "words": [
       {
         "roman": "Sāīnātha",
@@ -7016,7 +7016,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Āratī utārūṁ mere Paṇḍharīnāthā",
-    "english": "{1:I wave }{0:the lamp }{2:before my }{3:Lord of Paṇḍharī,}",
+    "english": "{1:I wave }{0:the lamp }{2:before my }{3:Paṇḍharīnātha,}",
     "words": [
       {
         "roman": "Āratī",
@@ -7063,7 +7063,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mere Sāīnāthā",
-    "english": "{0:before my }{1:Lord Sāī.}",
+    "english": "{0:before my }{1:Sāīnātha.}",
     "words": [
       {
         "roman": "Mere",
@@ -9011,7 +9011,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāīnātha guru merī māī caraṇoṁ meṁ sthāna de do Sāī",
-    "english": "{0:Lord Sāī, }{1:Guru, }{2:my }{3:mother, }{7,8:give me }{6:a place }{4,5:at your feet, }{9:Sāī;}",
+    "english": "{0:Sāīnātha, }{1:Guru, }{2:my }{3:mother, }{7,8:give me }{6:a place }{4,5:at your feet, }{9:Sāī;}",
     "words": [
       {
         "roman": "Sāīnātha",

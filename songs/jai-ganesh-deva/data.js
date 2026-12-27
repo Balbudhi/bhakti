@@ -234,7 +234,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ekadant dayāvant cār bhujādhārī",
-    "english": "{0:One-Tusked One, }{1:full of compassion, }{3:bearing }{2:four arms,}",
+    "english": "{0:Ekadant, }{1:full of compassion, }{3:bearing }{2:four arms,}",
     "words": [
       {
         "roman": "ekadant",

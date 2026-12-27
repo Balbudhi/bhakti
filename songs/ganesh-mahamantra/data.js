@@ -75,7 +75,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṃ gaṇapataye namo namaḥ",
-    "english": "{0:Gaṃ: }{2:to the lord }{1:of the gaṇas, }{3:homage, }{4:homage;}",
+    "english": "{0:Gaṃ, }{1,2:to Gaṇapati }{3:homage, }{4:homage;}",
     "words": [
       {
         "roman": "gaṃ",
@@ -91,7 +91,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pataye",
-        "gloss": "to the lord of; Gaṇeśa: dative",
+        "gloss": "to the lord of the hosts; Gaṇeśa, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -147,7 +147,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī siddhivināyaka namo namaḥ",
-    "english": "{0:glorious }{2:Vināyaka }{1:of fulfilment, }{3:homage, }{4:homage;}",
+    "english": "{0:to Śrī }{1,2:Siddhivināyaka }{3:homage, }{4:homage;}",
     "words": [
       {
         "roman": "śrī",
@@ -163,7 +163,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vināyaka",
-        "gloss": "leader, remover of obstacles; Gaṇeśa: vocative",
+        "gloss": "leader who grants success; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -213,7 +213,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aṣṭavināyaka namo namaḥ",
-    "english": "{0:eightfold }{1:Vināyaka, }{2:homage, }{3:homage.}",
+    "english": "{0,1:to Aṣṭavināyaka }{2:homage, }{3:homage.}",
     "words": [
       {
         "roman": "aṣṭa",

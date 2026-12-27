@@ -636,7 +636,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "devadeva tripurārī tripurārī tripurārī",
-    "english": "{0:God of gods, }{1:foe of the Three Cities, }{2:foe of the Three Cities, }{3:foe of the Three Cities,}",
+    "english": "{0:God of gods, }{1:Tripurārī, }{2:Tripurārī, }{3:Tripurārī,}",
     "words": [
       {
         "roman": "devadeva",

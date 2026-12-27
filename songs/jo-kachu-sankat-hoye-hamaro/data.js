@@ -817,7 +817,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mahāvīra prabhu hama dukhiyana kē tuma hō garība nivāja",
-    "english": "{0:Great hero, }{1:Lord, }{4:for }{2:us }{3:who suffer }{5:you }{6:are }{8:the friend }{7:of the poor.}",
+    "english": "{0:Mahāvīra, }{1:Lord, }{4:for }{2:us }{3:who suffer }{5:you }{6:are }{8:the friend }{7:of the poor.}",
     "words": [
       {
         "roman": "Mahāvīra",

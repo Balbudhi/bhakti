@@ -88,7 +88,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vakratuṇḍa mahākāya",
-    "english": "{0:O you of the curved }{1:trunk }{2:and mighty }{3:frame,}",
+    "english": "{0,1:O Vakratuṇḍa }{2:of mighty }{3:frame,}",
     "words": [
       {
         "roman": "vakra",
@@ -98,7 +98,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tuṇḍa",
-        "gloss": "trunk; O Curved-Trunked One; Gaṇeśa",
+        "gloss": "O one with a curved trunk; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1096,7 +1096,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lambodar pītāmbar phaṇivarbandhanā",
-    "english": "{0:O Great-Bellied One, }{1:clad in yellow, }{2:the king of serpents }{3:your girdle,}",
+    "english": "{0:O Lambodara, }{1:clad in yellow, }{2:the king of serpents }{3:your girdle,}",
     "words": [
       {
         "roman": "lambodar",

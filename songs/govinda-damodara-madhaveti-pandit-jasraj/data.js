@@ -377,7 +377,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīkṛṣṇa govinda hare murāre",
-    "english": "{0:Glorious }{1:Kṛṣṇa, }{2:Govinda, }{3:Hari, }{5:foe }{4:of Mura,}",
+    "english": "{0:Glorious }{1:Kṛṣṇa, }{2:Govinda, }{3:Hari, }{4,5:Murāri,}",
     "words": [
       {
         "roman": "śrī",
@@ -411,7 +411,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "re",
-        "gloss": "foe; Kṛṣṇa: vocative",
+        "gloss": "enemy of Mura; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -665,7 +665,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "murāripādārpitacittavṛttiḥ",
-    "english": "{4:her mind’s }{5:current }{3:offered }{2:at the feet }{0:of Mura’s }{1:foe,}",
+    "english": "{4:her mind’s }{5:current }{3:offered }{2:at the feet }{0,1:of Murāri,}",
     "words": [
       {
         "roman": "murā",
@@ -675,7 +675,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ri",
-        "gloss": "foe; Kṛṣṇa",
+        "gloss": "enemy of Mura; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1769,7 +1769,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gopāla govardhananātha viṣṇo",
-    "english": "{0:Cowherd, }{1:Govardhana’s }{2:master, }{3:Viṣṇu!}",
+    "english": "{0:Gopāla, }{1:Govardhana’s }{2:master, }{3:Viṣṇu!}",
     "words": [
       {
         "roman": "gopāla",

@@ -185,7 +185,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cintāharā",
-        "gloss": "Remover of Worries; title of the Mother",
+        "gloss": "remover of worries; Cintāharā, Mother Tārā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -275,7 +275,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cintāharā",
-        "gloss": "Remover of Worries; title of the Mother",
+        "gloss": "remover of worries; Cintāharā, Mother Tārā",
         "concept_key": "",
         "preserve_in_english": false
       },

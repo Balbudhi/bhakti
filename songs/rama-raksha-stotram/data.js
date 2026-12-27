@@ -1138,7 +1138,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caritaṃ raghunāthasya śatakoṭipravistaram",
-    "english": "{0:The story }{2:of the lord }{1:of the Raghus }{4:unfolds }{3:a billionfold;}",
+    "english": "{0:The story }{1,2:of Raghunātha }{4:unfolds }{3:a billionfold;}",
     "words": [
       {
         "roman": "caritaṃ",
@@ -1154,7 +1154,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāthasya",
-        "gloss": "lord; with raghu, Rāma: genitive",
+        "gloss": "lord of Raghu’s line; Rāma: genitive",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1912,11 +1912,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kausalyeyo dṛśau pātu viśvāmitrapriyaḥ śrutī",
-    "english": "{0:may Kausalyā’s son }{2:guard }{1:both eyes, }{3:Viśvāmitra’s }{4:beloved }{5:both ears;}",
+    "english": "{0:may Kausalyeya }{2:guard }{1:both eyes, }{3:Viśvāmitra’s }{4:beloved }{5:both ears;}",
     "words": [
       {
         "roman": "kausalyeyo",
-        "gloss": "son of Kausalyā",
+        "gloss": "son of Kausalyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5284,7 +5284,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāmo dāśarathiḥ śūro lakṣmaṇānucaro balī",
-    "english": "{0:“Rāma, }{1:Daśaratha’s son, }{2:hero, }{4:followed }{3:by Lakṣmaṇa, }{5:strong one,}",
+    "english": "{0:“Rāma, }{1:Dāśarathi, }{2:hero, }{4:followed }{3:by Lakṣmaṇa, }{5:strong one,}",
     "words": [
       {
         "roman": "rāmo",
@@ -5294,7 +5294,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dāśarathiḥ",
-        "gloss": "son of Daśaratha",
+        "gloss": "son of Daśaratha; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5368,11 +5368,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kākutsthaḥ puruṣaḥ pūrṇaḥ kausalyeyo raghūttamaḥ",
-    "english": "{0:heir of Kakutstha, }{2:perfect }{1:Person, }{3:Kausalyā’s son, }{5:best }{4:of the Raghus,}",
+    "english": "{0:Kākutstha, }{2:perfect }{1:Person, }{3:Kausalyeya, }{5:best }{4:of the Raghus,}",
     "words": [
       {
         "roman": "kākutsthaḥ",
-        "gloss": "descendant of Kakutstha, “who stood on the hump”",
+        "gloss": "descendant of Kakutstha, “who stood on the hump”; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5390,7 +5390,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kausalyeyo",
-        "gloss": "son of Kausalyā",
+        "gloss": "son of Kausalyā; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6148,11 +6148,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kākutsthaṃ karuṇārṇavaṃ guṇanidhiṃ viprapriyaṃ dhārmikam",
-    "english": "{0:heir of Kakutstha, }{2:ocean }{1:of compassion, }{4:treasury }{3:of virtues, }{6:dear }{5:to the sages, }{7:true to dharma,}",
+    "english": "{0:Kākutstha, }{2:ocean }{1:of compassion, }{4:treasury }{3:of virtues, }{6:dear }{5:to the sages, }{7:true to dharma,}",
     "words": [
       {
         "roman": "kākutsthaṃ",
-        "gloss": "descendant of Kakutstha: accusative",
+        "gloss": "descendant of Kakutstha, “who stood on the hump”; Rāma: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6568,7 +6568,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raghunāthāya nāthāya sītāyāḥ pataye namaḥ",
-    "english": "{1:to the lord }{0:of the Raghus, }{2:the lord, }{4:the husband }{3:of Sītā: }{5:salutations.}",
+    "english": "{0,1:to Raghunātha, }{2:the lord, }{4:the husband }{3:of Sītā: }{5:salutations.}",
     "words": [
       {
         "roman": "raghu",
@@ -6578,7 +6578,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāthāya",
-        "gloss": "to the lord: dative",
+        "gloss": "lord of Raghu’s line; Rāma: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6658,7 +6658,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīrāma rāma raghunandana rāma rāma",
-    "english": "{0:Glorious }{1:Rāma, }{2:Rāma, }{4:joy }{3:of the Raghus, }{5:Rāma, }{6:Rāma!}",
+    "english": "{0:Glorious }{1:Rāma, }{2:Rāma, }{3,4:Raghunandana, }{5:Rāma, }{6:Rāma!}",
     "words": [
       {
         "roman": "śrī",
@@ -6686,7 +6686,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nandana",
-        "gloss": "O gladdening son",
+        "gloss": "delight of Raghu’s line; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7822,7 +7822,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "purato mārutir yasya taṃ vande raghunandanam",
-    "english": "{2:and before whom }{0:stands }{1:the Wind’s son: }{3:to him }{4:I bow, }{6:joy }{5:of the Raghus.}",
+    "english": "{2:and before whom }{0:stands }{1:Māruti: }{3:to him }{4:I bow, }{5,6:Raghunandana.}",
     "words": [
       {
         "roman": "purato",
@@ -7862,7 +7862,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nandanam",
-        "gloss": "gladdening son: accusative",
+        "gloss": "delight of Raghu’s line; Rāma: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -405,13 +405,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "piramā",
-        "gloss": "of Brahmā",
+        "gloss": "of the creator Brahmā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "puramēviya",
-        "gloss": "who abides in the city",
+        "gloss": "who lives in the city; Cīrkāḻi",
         "concept_key": "",
         "preserve_in_english": false
       },

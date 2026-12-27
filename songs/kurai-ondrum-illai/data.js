@@ -504,7 +504,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maṇivaṇṇā malaiyappā kōvindā kōvindā",
-    "english": "{0:Jewel-dark one, }{1:Father of the Hill, }{2:Govinda, }{3:Govinda!}",
+    "english": "{0:Maṇivaṇṇā, }{1:Malaiyappā, }{2:Govinda, }{3:Govinda!}",
     "words": [
       {
         "roman": "maṇivaṇṇā",
@@ -1039,7 +1039,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yādum maṟukkāda malaiyappā",
-    "english": "{2:Father of the Hill, }{1:who never refuse }{0:anything!}",
+    "english": "{2:Malaiyappā, }{1:who never refuse }{0:anything!}",
     "words": [
       {
         "roman": "yādum",
@@ -1099,7 +1099,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yādum maṟukkāda malaiyappā uṉ mārpil",
-    "english": "{2:Father of the Hill, }{1:who never refuse }{0:anything, }{4:upon }{3:Your }{4:breast}",
+    "english": "{2:Malaiyappā, }{1:who never refuse }{0:anything, }{4:upon }{3:Your }{4:breast}",
     "words": [
       {
         "roman": "yādum",
@@ -1369,7 +1369,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maṇivaṇṇā malaiyappā",
-    "english": "{0:Jewel-dark one, }{1:Father of the Hill!}",
+    "english": "{0:Maṇivaṇṇā, }{1:Malaiyappā!}",
     "words": [
       {
         "roman": "maṇivaṇṇā",

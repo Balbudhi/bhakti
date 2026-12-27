@@ -71,7 +71,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namaste śaraṇye śive sānukampe",
-    "english": "{0:Homage to you, }{1:sure refuge, }{2:auspicious }{3:and compassionate;}",
+    "english": "{0:Homage to you, }{1:sure refuge, }{2:Śivā, }{3:compassionate one;}",
     "words": [
       {
         "roman": "namaste",
@@ -87,7 +87,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śive",
-        "gloss": "auspicious one; Śiva’s consort; Śivā: vocative",
+        "gloss": "O auspicious one; the Goddess, Śivā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1451,7 +1451,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namo devi durge śive bhīmanāde",
-    "english": "{0:Homage, }{1:Goddess }{2:Durgā, }{3:auspicious one, }{5:whose roar }{4:is fearsome,}",
+    "english": "{0:Homage, }{1:Goddess }{2:Durgā, }{3:Śivā, }{5:whose roar }{4:is fearsome,}",
     "words": [
       {
         "roman": "namo",
@@ -1473,7 +1473,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śive",
-        "gloss": "auspicious one; Śiva’s consort; Śivā: vocative",
+        "gloss": "O auspicious one; the Goddess, Śivā",
         "concept_key": "",
         "preserve_in_english": false
       },

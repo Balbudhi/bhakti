@@ -837,7 +837,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "advaitabhāskaram ardhanārīśvaraṃ",
-    "english": "{1:sun }{0:of non-duality, }{4:the Lord }{2:who is half }{3:woman,}",
+    "english": "{1:sun }{0:of non-duality, }{2,3,4:Ardhanārīśvara,}",
     "words": [
       {
         "roman": "advaita",
@@ -865,7 +865,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśvaraṃ",
-        "gloss": "Lord who is",
+        "gloss": "the Lord who is half woman; Śiva and Pārvatī in one body",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3711,7 +3711,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vaidyanātheśvaraṃ mahābhīmeśvaraṃ",
-    "english": "{2:the Lord }{0:who is the physicians’ }{1:master, }{3:the great }{5:Lord }{4:Bhīma,}",
+    "english": "{2:the Lord }{0,1:Vaidyanātha, }{3:the great }{5:Lord }{4:Bhīma,}",
     "words": [
       {
         "roman": "vaidya",
@@ -3721,7 +3721,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāth",
-        "gloss": "lord; with vaidya, Vaidyanātha, Śiva the healer",
+        "gloss": "lord of physicians; Śiva the healer",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3873,7 +3873,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāśīviśveśvaraṃ paraṃ ghṛṣmeśvaraṃ",
-    "english": "{0:Kāśī’s }{2:Lord }{1:of the universe, }{3:the supreme }{4:Ghṛṣmeśvara,}",
+    "english": "{0:Kāśī’s }{1,2:Viśveśvara, }{3:the supreme }{4:Ghṛṣmeśvara,}",
     "words": [
       {
         "roman": "kāśī",
@@ -3889,7 +3889,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eśvaraṃ",
-        "gloss": "Lord; with viśva, Viśveśvara, Śiva at Kāśī",
+        "gloss": "lord of the universe; Śiva at Kāśī",
         "concept_key": "",
         "preserve_in_english": false
       },

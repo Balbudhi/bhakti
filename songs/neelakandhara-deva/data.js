@@ -252,7 +252,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nīlakandharā dēvā dīnabāndhavā rārā nannu gāvarā",
-    "english": "{0:Blue-Throated }{1:God, }{2:friend of the helpless, }{3:come, come }{5:protect }{4:me!}",
+    "english": "{1:Lord }{0:Nīlakandhara, }{2:friend of the helpless, }{3:come, come }{5:protect }{4:me!}",
     "words": [
       {
         "roman": "nīlakandharā",
@@ -262,7 +262,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dēvā",
-        "gloss": "O God",
+        "gloss": "O Lord, O God",
         "concept_key": "",
         "preserve_in_english": false
       },

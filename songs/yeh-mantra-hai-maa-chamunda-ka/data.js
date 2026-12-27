@@ -66,7 +66,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaikārā śerāvālī dā",
-    "english": "{0:Raise a victory cry}{1,2: for the lion-riding Mother!}",
+    "english": "{0:Raise a victory cry }{2:for }{1:Śerāvālī!}",
     "words": [
       {
         "roman": "jaikārā",
@@ -75,7 +75,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śerāvālī",
-        "gloss": "lion-rider; Mother Goddess",
+        "gloss": "Lion Rider; Mother Goddess; Cāmuṇḍā",
         "sourceTokenIndex": 1
       },
       {

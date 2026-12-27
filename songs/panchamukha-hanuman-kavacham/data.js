@@ -1254,7 +1254,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "asyaiva dakṣiṇaṃ vaktraṃ nārasiṃhaṃ mahādbhutam",
-    "english": "{0:And his }{1:own }{2:southern }{3:face }{4:is the Man-Lion’s, }{5:a mighty }{6:wonder,}",
+    "english": "{0:And his }{1:own }{2:southern }{3:face }{4:is Narasiṃha’s, }{5:a mighty }{6:wonder,}",
     "words": [
       {
         "roman": "asy",
@@ -4008,7 +4008,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "narasiṃhāya sakalabhūtapramathanāya svāhā",
-    "english": "{0:to the Man-}{1:Lion, }{4:crusher }{2:of all }{3:spirits, }{5:svāhā.}",
+    "english": "{0,1:to Narasiṃha, }{4:crusher }{2:of all }{3:spirits, }{5:svāhā.}",
     "words": [
       {
         "roman": "nara",
@@ -4320,7 +4320,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "uttaramukhāyādivarāhāya",
-    "english": "{1:whose face }{0:is in the north, }{3:to the Boar }{2:of the beginning,}",
+    "english": "{1:whose face }{0:is in the north, }{2,3:to Ādivarāha,}",
     "words": [
       {
         "roman": "uttara",
@@ -4440,7 +4440,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ūrdhvamukhāya hayagrīvāya",
-    "english": "{1:whose face }{0:looks upward, }{2:to the Horse-}{3:necked,}",
+    "english": "{1:whose face }{0:looks upward, }{2,3:to Hayagrīva,}",
     "words": [
       {
         "roman": "ūrdhva",
@@ -4728,7 +4728,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāyuputra iti śaktiḥ",
-    "english": "{0:“Wind’s }{1:son,” }{2:so said, }{3:is the power;}",
+    "english": "{0,1:“Vāyuputra,” }{2:so said, }{3:is the power;}",
     "words": [
       {
         "roman": "vāyu",
@@ -4738,7 +4738,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "putra",
-        "gloss": "son",
+        "gloss": "son of the Wind god Vāyu; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4788,7 +4788,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "añjanīsuta iti kīlakam",
-    "english": "{0:“Añjanī’s }{1:son,” }{2:so said, }{3:is the pin;}",
+    "english": "{0,1:“Añjanīsuta,” }{2:so said, }{3:is the pin;}",
     "words": [
       {
         "roman": "añjanī",
@@ -4798,7 +4798,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "suta",
-        "gloss": "son",
+        "gloss": "son of Añjanī; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4944,11 +4944,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śanipīḍāparihārārthaṃ jape viniyogaḥ",
-    "english": "{3:for }{2:removal }{0:of Saturn’s }{1:affliction, }{5:its use }{4:is in recitation.}",
+    "english": "{3:for }{2:removal }{0:of Śani’s }{1:affliction, }{5:its use }{4:is in recitation.}",
     "words": [
       {
         "roman": "śani",
-        "gloss": "the slow one; the planet Saturn",
+        "gloss": "the slow one; the planet Saturn; Śani",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5082,7 +5082,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ añjanīsutāya aṅguṣṭhābhyāṃ namaḥ",
-    "english": "{0:Oṃ. }{2:To the son }{1:of Añjanī, }{3:in both thumbs, }{4:salutations.}",
+    "english": "{0:Oṃ. }{1,2:To Añjanīsuta, }{3:in both thumbs, }{4:salutations.}",
     "words": [
       {
         "roman": "oṃ",
@@ -5098,7 +5098,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sutāya",
-        "gloss": "to the son: dative",
+        "gloss": "son of Añjanī; Hanumān: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5226,7 +5226,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ vāyuputrāya madhyamābhyāṃ namaḥ",
-    "english": "{0:Oṃ. }{2:To the son }{1:of the Wind, }{3:in both middle fingers, }{4:salutations.}",
+    "english": "{0:Oṃ. }{1,2:To Vāyuputra, }{3:in both middle fingers, }{4:salutations.}",
     "words": [
       {
         "roman": "oṃ",
@@ -5242,7 +5242,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "putrāya",
-        "gloss": "to the son: dative",
+        "gloss": "son of the Wind god Vāyu; Hanumān: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5562,7 +5562,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ añjanīsutāya hṛdayāya namaḥ",
-    "english": "{0:Oṃ. }{2:To the son }{1:of Añjanī, }{3:in the heart, }{4:salutations.}",
+    "english": "{0:Oṃ. }{1,2:To Añjanīsuta, }{3:in the heart, }{4:salutations.}",
     "words": [
       {
         "roman": "oṃ",
@@ -5578,7 +5578,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sutāya",
-        "gloss": "to the son: dative",
+        "gloss": "son of Añjanī; Hanumān: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5706,7 +5706,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ vāyuputrāya śikhāyai vaṣaṭ",
-    "english": "{0:Oṃ. }{2:To the son }{1:of the Wind, }{3:in the crown-lock, }{4:vaṣaṭ.}",
+    "english": "{0:Oṃ. }{1,2:To Vāyuputra, }{3:in the crown-lock, }{4:vaṣaṭ.}",
     "words": [
       {
         "roman": "oṃ",
@@ -5722,7 +5722,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "putrāya",
-        "gloss": "to the son: dative",
+        "gloss": "son of the Wind god Vāyu; Hanumān: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6678,7 +6678,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ śrī rāmadūtāya āñjaneyāya vāyuputrāya",
-    "english": "{0:Oṃ. }{3:To the messenger }{1:of glorious }{2:Rāma, }{4:to Añjanā’s child, }{6:to the son }{5:of the Wind,}",
+    "english": "{0:Oṃ. }{3:To the messenger }{1:of glorious }{2:Rāma, }{4:to Āñjaneya, }{5,6:to Vāyuputra,}",
     "words": [
       {
         "roman": "oṃ",
@@ -6706,7 +6706,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āñjaneyāya",
-        "gloss": "to the son of Añjanā: dative",
+        "gloss": "son of Añjanā; Hanumān: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6718,7 +6718,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "putrāya",
-        "gloss": "to the son: dative",
+        "gloss": "son of the Wind god Vāyu; Hanumān: dative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -9480,7 +9480,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karālavadanāya narasiṃhāya",
-    "english": "{0:of terrible }{1:mouth, }{2:to the Man-}{3:Lion,}",
+    "english": "{0:of terrible }{1:mouth, }{2,3:to Narasiṃha,}",
     "words": [
       {
         "roman": "karāla",
@@ -9942,7 +9942,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ uttaramukhāyādivarāhāya",
-    "english": "{0:Oṃ. }{2:To him whose face }{1:is in the north, }{4:to the Boar }{3:of the beginning,}",
+    "english": "{0:Oṃ. }{2:To him whose face }{1:is in the north, }{3,4:to Ādivarāha,}",
     "words": [
       {
         "roman": "oṃ",
@@ -10026,7 +10026,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "laṃ laṃ laṃ laṃ laṃ nṛsiṃhāya",
-    "english": "{0:laṃ }{1:laṃ }{2:laṃ }{3:laṃ }{4:laṃ, }{5:to the Man-}{6:Lion,}",
+    "english": "{0:laṃ }{1:laṃ }{2:laṃ }{3:laṃ }{4:laṃ, }{5,6:to Nṛsiṃha,}",
     "words": [
       {
         "roman": "laṃ",
@@ -10066,7 +10066,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siṃhāya",
-        "gloss": "to the lion; with nṛ, form of Viṣṇu; Narasiṃha: dative",
+        "gloss": "lion; with nṛ, the Man-Lion form of Viṣṇu; Nṛsiṃha: dative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -10122,7 +10122,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nīlakaṇṭhamūrtaye pañcamukhahanumate svāhā",
-    "english": "{2:to the embodiment }{0:of the Blue-}{1:Throated, }{5:to Hanumān }{3:of five }{4:faces, }{6:svāhā.}",
+    "english": "{2:to the embodiment }{0,1:of Nīlakaṇṭha, }{5:to Hanumān }{3:of five }{4:faces, }{6:svāhā.}",
     "words": [
       {
         "roman": "nīla",
@@ -10132,7 +10132,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṭha",
-        "gloss": "throated: with nīla, Śiva who drank the poison",
+        "gloss": "of the blue-throated one; Śiva, who drank the poison",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10206,7 +10206,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ ūrdhvamukhāya hayagrīvāya",
-    "english": "{0:Oṃ. }{2:To him whose face }{1:looks upward, }{3:to the Horse-}{4:necked,}",
+    "english": "{0:Oṃ. }{2:To him whose face }{1:looks upward, }{3,4:to Hayagrīva,}",
     "words": [
       {
         "roman": "oṃ",
@@ -10434,7 +10434,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ añjanīsutāya vāyuputrāya",
-    "english": "{0:Oṃ. }{2:To the son }{1:of Añjanī, }{4:to the son }{3:of the Wind,}",
+    "english": "{0:Oṃ. }{1,2:To Añjanīsuta, }{3,4:to Vāyuputra,}",
     "words": [
       {
         "roman": "oṃ",
@@ -10450,7 +10450,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sutāya",
-        "gloss": "to the son: dative",
+        "gloss": "son of Añjanī; Hanumān: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10462,7 +10462,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "putrāya",
-        "gloss": "to the son: dative",
+        "gloss": "son of the Wind god Vāyu; Hanumān: dative",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -376,7 +376,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rām",
-        "gloss": "delight; Rāma",
+        "gloss": "delight; Rāma in the name of Gurū Rām Dās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -436,7 +436,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "rām",
-        "gloss": "delight; Rāma",
+        "gloss": "delight; Rāma in the name of Gurū Rām Dās",
         "concept_key": "",
         "preserve_in_english": false
       },

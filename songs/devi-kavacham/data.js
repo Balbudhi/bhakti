@@ -647,7 +647,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prathamaṃ śailaputrīti dvitīyaṃ brahmacāriṇī",
-    "english": "{0:First, }{3:she is called }{1:the Mountain’s }{2:Daughter; }{4:second, }{6:she who walks }{5:in Brahman;}",
+    "english": "{0:First, }{3:she is called }{1,2:Śailaputrī; }{4:second, }{5,6:Brahmacāriṇī;}",
     "words": [
       {
         "roman": "prathamaṃ",
@@ -687,7 +687,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cāriṇī",
-        "gloss": "she who walks; Brahmacāriṇī",
+        "gloss": "she who walks the path of sacred study and austerity; second form of Durgā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -749,7 +749,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tṛtīyaṃ candraghaṇṭeti kūṣmāṇḍeti caturthakam",
-    "english": "{0:third, }{3:named }{2:for the bell }{1:that bears the moon; }{7:fourth, }{6:named }{5:for the womb }{4:that holds the world’s warmth;}",
+    "english": "{0:third, }{3:called }{1,2:Candraghaṇṭā; }{7:fourth, }{6:called }{4,5:Kūṣmāṇḍā;}",
     "words": [
       {
         "roman": "tṛtīyaṃ",
@@ -765,7 +765,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghaṇṭ",
-        "gloss": "on whose bell (is); Candraghaṇṭā",
+        "gloss": "she whose bell bears the moon; third form of Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -777,13 +777,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kūṣm",
-        "gloss": "slight warmth, the fever of the world",
+        "gloss": "slight heat; the threefold suffering of the world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āṇḍ",
-        "gloss": "in whose womb, whose egg (is); Kūṣmāṇḍā",
+        "gloss": "egg, womb; she holds the troubled world in her womb; fourth form of Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -857,7 +857,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pañcamaṃ skandamāteti ṣaṣṭhaṃ kātyāyanīti ca",
-    "english": "{0:fifth, }{3:called }{1:Skanda’s }{2:Mother; }{7:and }{4:sixth, }{6:called }{5:Kātyāyana’s Daughter;}",
+    "english": "{0:fifth, }{3:called }{1,2:Skandamātā; }{7:and }{4:sixth, }{6:called }{5:Kātyāyanī;}",
     "words": [
       {
         "roman": "pañcamaṃ",
@@ -873,7 +873,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māt",
-        "gloss": "mother; Skandamātā",
+        "gloss": "mother of Skanda; fifth form of Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -891,7 +891,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kātyāyanī",
-        "gloss": "she who was born in the hermitage of Kātyāyana, as his daughter; Kātyāyanī",
+        "gloss": "daughter of the sage Kātyāyana; sixth form of Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -971,7 +971,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saptamaṃ kālarātriś ca mahāgaurīti cāṣṭamam",
-    "english": "{3:and }{0:seventh, }{2:the Night }{1:of Time; }{7:and }{8:eighth, }{6:called }{4:the Great }{5:Fair One;}",
+    "english": "{3:and }{0:seventh, }{1,2:Kālarātri; }{7:and }{8:eighth, }{6:called }{4,5:Mahāgaurī;}",
     "words": [
       {
         "roman": "saptamaṃ",
@@ -987,7 +987,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rātriś",
-        "gloss": "the night; Kālarātri",
+        "gloss": "night of Time or Death; seventh form of Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1005,7 +1005,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaurī",
-        "gloss": "the fair, luminous one; Mahāgaurī",
+        "gloss": "the fair, luminous one; eighth form of Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1079,7 +1079,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "navamaṃ siddhidātrī ca navadurgāḥ prakīrtitāḥ",
-    "english": "{3:and }{0:ninth, }{2:Giver }{1:of Fulfilment. }{4:Nine }{5:Durgās }{6:are thus proclaimed.}",
+    "english": "{3:and }{0:ninth, }{1,2:Siddhidātrī. }{4:Nine }{5:Durgās }{6:are thus proclaimed.}",
     "words": [
       {
         "roman": "navamaṃ",
@@ -1095,7 +1095,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dātrī",
-        "gloss": "giver; Siddhidātrī",
+        "gloss": "giver of fulfilment; ninth form of Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3557,7 +3557,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayā me cāgrataḥ sthātu vijayā sthātu pṛṣṭhataḥ",
-    "english": "{2:And }{4:may }{0:Victory }{4:stand }{3:before }{1:me, }{6:may }{5:Triumph }{6:stand }{7:behind,}",
+    "english": "{2:And }{4:may }{0:Jayā }{4:stand }{3:before }{1:me, }{6:may }{5:Vijayā }{6:stand }{7:behind,}",
     "words": [
       {
         "roman": "jayā",
@@ -3659,11 +3659,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ajitā vāmapārśve tu dakṣiṇe cāparājitā",
-    "english": "{0:the Unconquered }{3:too }{2:at my side }{1:on the left, }{5:and }{4:on the right }{6:the Undefeated.}",
+    "english": "{0:Ajitā }{3:too }{2:at my side }{1:on the left, }{5:and }{4:on the right }{6:Aparājitā.}",
     "words": [
       {
         "roman": "ajitā",
-        "gloss": "the unconquered; Ajitā",
+        "gloss": "unconquered; the Goddess who guards the left side",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3699,7 +3699,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āparājitā",
-        "gloss": "the never defeated; Aparājitā",
+        "gloss": "never defeated; the Goddess who guards the right side",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4541,7 +4541,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ghaṇṭikāṃ citraghaṇṭā ca mahāmāyā ca tāluke",
-    "english": "{3:and }{2:she of the Bell }{1:of Wonder, }{0:the little bell of my throat; }{6:and }{4:Great }{5:Māyā, }{7:my palate;}",
+    "english": "{3:and }{2:she of the Bell }{1:of Wonder, }{0:the little bell of my throat; }{6:and }{4,5:Mahāmāyā, }{7:my palate;}",
     "words": [
       {
         "roman": "ghaṇṭikāṃ",
@@ -4649,7 +4649,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāmākṣī cibukaṃ rakṣed vācaṃ me sarvamaṅgalā",
-    "english": "{3:may }{1:she whose eyes }{0:are Love }{3:guard }{2:my chin, }{7:and the Blessing }{6:of All, }{5:my }{4:speech;}",
+    "english": "{3:may }{0,1:Kāmākṣī }{3:guard }{2:my chin, }{6,7:and Sarvamaṅgalā, }{5:my }{4:speech;}",
     "words": [
       {
         "roman": "kām",
@@ -4659,7 +4659,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ākṣī",
-        "gloss": "she whose eyes (are); Kāmākṣī",
+        "gloss": "she whose eyes are love; a form of the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4695,7 +4695,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maṅgalā",
-        "gloss": "she who is auspicious; Sarvamaṅgalā",
+        "gloss": "she who brings blessing to all; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5063,7 +5063,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hastayor daṇḍinī rakṣed ambikā cāṅgulīs tathā",
-    "english": "{2:may }{1:the Staff-Bearer }{2:guard }{0:my two hands, }{4:and }{3:the Mother }{6:likewise }{5:my fingers;}",
+    "english": "{2:may }{1:the Staff-Bearer }{2:guard }{0:my two hands, }{4:and }{3:Ambikā }{6:likewise }{5:my fingers;}",
     "words": [
       {
         "roman": "hastayor",
@@ -6377,7 +6377,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "antrāṇi kālarātriś ca pittaṃ ca mukuṭeśvarī",
-    "english": "{3:and }{2:the Night }{1:of Time, }{0:my entrails; }{5:and }{7:the Sovereign }{6:of the Crown, }{4:my bile;}",
+    "english": "{3:and }{1,2:Kālarātri, }{0:my entrails; }{5:and }{7:the Sovereign }{6:of the Crown, }{4:my bile;}",
     "words": [
       {
         "roman": "antrāṇi",
@@ -6393,7 +6393,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rātriś",
-        "gloss": "the night; Kālarātri",
+        "gloss": "night of Time or Death; seventh form of Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7295,7 +7295,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mārgaṃ kṣemakarī rakṣed vijayā sarvataḥ sthitā",
-    "english": "{3:may }{2:the Maker }{1:of Safety }{3:guard }{0:my way, }{4:and Triumph, }{6:standing }{5:on every side.}",
+    "english": "{3:may }{2:the Maker }{1:of Safety }{3:guard }{0:my way, }{4:and Vijayā, }{6:standing }{5:on every side.}",
     "words": [
       {
         "roman": "mārgaṃ",
@@ -7323,7 +7323,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vijayā",
-        "gloss": "triumph; Vijayā",
+        "gloss": "triumph; attendant and form of the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10181,7 +10181,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prāpnoti puruṣo nityaṃ mahāmāyāprasādataḥ",
-    "english": "{1:that person }{0:attains, }{2:eternal, }{5:by the grace }{3:of the Great }{4:Māyā.”}",
+    "english": "{1:that person }{0:attains, }{2:eternal, }{5:by the grace }{3,4:of Mahāmāyā.”}",
     "words": [
       {
         "roman": "prāpnoti",

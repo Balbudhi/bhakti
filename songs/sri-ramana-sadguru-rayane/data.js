@@ -888,7 +888,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "aruṇai",
-        "gloss": "of Aruṇācala",
+        "gloss": "of the sacred hill Aruṇācala",
         "concept_key": "",
         "preserve_in_english": false
       },

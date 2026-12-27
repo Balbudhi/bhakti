@@ -2899,7 +2899,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃ śeroṃ vālī",
-    "english": "{0:Mother }{2:who rides }{1:the lion!}",
+    "english": "{0:Mother }{1,2:Śeroṃvālī!}",
     "words": [
       {
         "roman": "mā̃",

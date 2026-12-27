@@ -150,7 +150,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sura muni pūjita gaṇanāyaka kī",
-    "english": "{4:for }{3:the lord of the Gaṇas, }{2:whom }{0:gods }{1:and sages }{2:worship.}",
+    "english": "{4:for }{3:Gaṇanāyaka, }{2:whom }{0:gods }{1:and sages }{2:worship.}",
     "words": [
       {
         "roman": "Sura",
@@ -172,7 +172,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇanāyaka",
-        "gloss": "leader of Śiva’s attendants; the god of this āratī; Gaṇeśa",
+        "gloss": "leader of Śiva’s attendants; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },

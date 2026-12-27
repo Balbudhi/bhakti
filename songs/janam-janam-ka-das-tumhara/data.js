@@ -805,7 +805,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hē śiv śaṅkar naṭarājā",
-    "english": "{0:O }{1:Śiva, }{2:Śaṅkara, }{3:King of the Dance,}",
+    "english": "{0:O }{1:Śiva, }{2:Śaṅkara, }{3:Naṭarāja,}",
     "words": [
       {
         "roman": "hē",

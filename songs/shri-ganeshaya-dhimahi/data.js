@@ -631,7 +631,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ekadantāya vakratuṇḍāya gaurītanayāya dhīmahi",
-    "english": "{1:On the }{0:single-}{1:tusked, }{2:on the curve-}{3:trunked, }{5:on the son }{4:of Gaurī }{6:may we meditate;}",
+    "english": "{0,1:On Ekadanta, }{2,3:on Vakratuṇḍa, }{5:on the son }{4:of Gaurī }{6:may we meditate,}",
     "words": [
       {
         "roman": "eka",
@@ -641,7 +641,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dantāya",
-        "gloss": "on him whose tusk (is): dative",
+        "gloss": "on the one with a single tusk; Gaṇeśa, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -653,7 +653,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tuṇḍāya",
-        "gloss": "on him whose trunk (is): dative",
+        "gloss": "on the one with a curved trunk; Gaṇeśa, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -727,7 +727,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gajeśānāya bhālacandrāya śrīgaṇeśāya dhīmahi",
-    "english": "{1:on the ruler }{0:of elephants, }{2:on him whose brow }{3:bears the moon, }{4:on glorious }{5:Gaṇeśa }{6:may we meditate.}",
+    "english": "{0,1:on Gajeśāna, }{2,3:on Bhālacandra, }{4:on Śrī }{5:Gaṇeśa }{6:may we meditate.}",
     "words": [
       {
         "roman": "gaj",
@@ -737,7 +737,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eśānāya",
-        "gloss": "on the ruler; īśāna: dative",
+        "gloss": "on the lord of elephants; Gaṇeśa, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -749,7 +749,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "candrāya",
-        "gloss": "on him who (bears) the moon: dative",
+        "gloss": "on the one who bears the moon on his brow; Gaṇeśa, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1777,7 +1777,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "guṇine guṇavate gaṇapataye",
-    "english": "{0:on the virtuous, }{1:on him rich in virtues, }{3:on the lord }{2:of the hosts,}",
+    "english": "{0:on the virtuous, }{1:on him rich in virtues, }{2,3:on Gaṇapati,}",
     "words": [
       {
         "roman": "guṇine",
@@ -1799,7 +1799,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pataye",
-        "gloss": "on the lord; with gaṇa, Gaṇapati: dative",
+        "gloss": "on the lord of the hosts; Gaṇeśa, dative",
         "concept_key": "",
         "preserve_in_english": false
       }

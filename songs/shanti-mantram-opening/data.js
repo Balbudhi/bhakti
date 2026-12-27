@@ -482,7 +482,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jyeṣṭharājaṃ brahmaṇāṃ brahmaṇaspata",
-    "english": "{0:eldest }{1:king }{2:of sacred words, }{3:O Lord }{3:of the Word,}",
+    "english": "{0:eldest }{1:king }{2:of sacred words, }{3:O }{3:Brahmaṇaspati,}",
     "words": [
       {
         "roman": "jyeṣṭha",
@@ -504,7 +504,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "brahmaṇaspata",
-        "gloss": "O lord of the sacred word; Gaṇeśa; Brahmaṇaspati",
+        "gloss": "Lord of the sacred word; Brahmaṇaspati",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -632,7 +632,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ mahāgaṇapataye namaḥ",
-    "english": "{0:Oṃ, }{4:homage }{1:to the great }{3:Lord }{2:of Hosts.}",
+    "english": "{0:Oṃ, }{4:homage }{1,2,3:to Mahāgaṇapati.}",
     "words": [
       {
         "roman": "oṃ",
@@ -654,7 +654,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pataye",
-        "gloss": "to the lord of; Gaṇeśa",
+        "gloss": "lord of the hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -968,7 +968,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namo brahmaṇe namas te vāyo",
-    "english": "{0:Homage }{1:to Brahman; }{2:homage }{3:to you, }{4:O Wind.}",
+    "english": "{0:Homage }{1:to Brahman; }{2:homage }{3:to you, }{4:O Vāyu.}",
     "words": [
       {
         "roman": "namo",

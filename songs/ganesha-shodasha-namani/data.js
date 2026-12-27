@@ -282,7 +282,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sumukhaścaikadantaśca kapilo gajakarṇakaḥ",
-    "english": "{0:Fair }{1:of face, }{2:and one-}{3:tusked }{4:too, }{5:tawny, }{6:elephant-}{7:eared,}",
+    "english": "{0,1:Sumukha }{2:and }{2,3:Ekadanta }{4:too, }{5:Kapila, }{6,7:Gajakarṇaka,}",
     "words": [
       {
         "roman": "su",
@@ -292,7 +292,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mukhaś",
-        "gloss": "whose face (is); Gaṇeśa",
+        "gloss": "one with a kindly face; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -304,7 +304,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dantaś",
-        "gloss": "whose tusk (is); Gaṇeśa",
+        "gloss": "one with a single tusk; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -328,7 +328,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karṇakaḥ",
-        "gloss": "whose ears (are); Gaṇeśa",
+        "gloss": "one with elephant ears; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -390,7 +390,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lambodaraśca vikaṭo vighnarājo gaṇādhipaḥ",
-    "english": "{0:hanging-}{1:bellied }{2:and }{3:formidable, }{5:king }{4:of obstacles, }{7:overlord }{6:of the hosts,}",
+    "english": "{0,1:Lambodara }{2:and }{3:Vikaṭa, }{4,5:Vighnarāja, }{6,7:Gaṇādhipa,}",
     "words": [
       {
         "roman": "lamb",
@@ -400,7 +400,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "odaraś",
-        "gloss": "whose belly (is); Gaṇeśa",
+        "gloss": "one with a pendulous belly; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -424,7 +424,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rājo",
-        "gloss": "king, who sets and lifts them; Gaṇeśa",
+        "gloss": "king of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -436,7 +436,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādhipaḥ",
-        "gloss": "overlord; Gaṇeśa",
+        "gloss": "lord of the hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -498,7 +498,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dhūmaketur gaṇādhyakṣo bhālacandro gajānanaḥ",
-    "english": "{0:smoke-}{1:bannered, }{3:overseer }{2:of the hosts, }{5:with the moon }{4:on his brow, }{6:elephant-}{7:faced,}",
+    "english": "{0,1:Dhūmaketu, }{2,3:Gaṇādhyakṣa, }{4,5:Bhālacandra, }{6,7:Gajānana,}",
     "words": [
       {
         "roman": "dhūma",
@@ -508,7 +508,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ketur",
-        "gloss": "whose banner (is); Gaṇeśa",
+        "gloss": "one whose banner is smoke; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -520,7 +520,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādhyakṣo",
-        "gloss": "overseer; Gaṇeśa",
+        "gloss": "overseer of the hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -532,7 +532,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "candro",
-        "gloss": "on whom the moon (rests); Gaṇeśa",
+        "gloss": "one who wears the moon on his brow; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -544,7 +544,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānanaḥ",
-        "gloss": "whose face (is); Gaṇeśa",
+        "gloss": "one with an elephant’s face; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -582,7 +582,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vakratuṇḍaḥ śūrpakarṇo",
-    "english": "{0:curved }{1:of trunk, }{3:with ears }{2:like winnowing baskets,}",
+    "english": "{0,1:Vakratuṇḍa, }{2,3:Śūrpakarṇa,}",
     "words": [
       {
         "roman": "vakra",
@@ -592,7 +592,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tuṇḍaḥ",
-        "gloss": "whose trunk (is); Gaṇeśa",
+        "gloss": "one with a curved trunk; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -604,7 +604,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karṇo",
-        "gloss": "whose ears (are); Gaṇeśa",
+        "gloss": "one with ears like winnowing baskets; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -636,11 +636,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "herambaḥ skandapūrvajaḥ",
-    "english": "{0:Heramba, }{1:Skanda’s }{2:elder brother.}",
+    "english": "{0:Heramba, }{1,2:Skandapūrvaja.}",
     "words": [
       {
         "roman": "herambaḥ",
-        "gloss": "who trumpets at Śiva’s side; Gaṇeśa",
+        "gloss": "protector of the helpless; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -652,7 +652,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūrvajaḥ",
-        "gloss": "elder brother, born before; Gaṇeśa",
+        "gloss": "Skanda’s elder brother; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }

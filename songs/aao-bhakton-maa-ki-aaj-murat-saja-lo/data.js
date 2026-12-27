@@ -1270,7 +1270,7 @@ window.SONG_LINES = {
   "l015": {
     "source": "जयकारा शेरावाली का",
     "roman": "jaikārā śerāvālī kā",
-    "english": "{0:A victory cry }{2:for }{1:the One who rides the lion!}",
+    "english": "{0:A victory cry }{2:for }{1:Śerāvālī!}",
     "words": [
       {
         "roman": "jaikārā",
@@ -1278,7 +1278,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śerāvālī",
-        "gloss": "she of the lion; the Mother; Durgā"
+        "gloss": "Lion Rider; Mother Goddess; Durgā"
       },
       {
         "roman": "kā",

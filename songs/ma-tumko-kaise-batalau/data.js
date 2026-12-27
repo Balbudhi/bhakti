@@ -668,7 +668,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śāradā",
-        "gloss": "autumnal one, a name of the Goddess of learning; the Mother addressed here; Śāradā Devī",
+        "gloss": "autumnal one; name shared with Sarasvatī, Goddess of Learning; Holy Mother Śāradā Devī",
         "concept_key": "",
         "preserve_in_english": false
       },

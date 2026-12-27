@@ -492,7 +492,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gajavadanā tū sukhakartā",
-    "english": "{0:Elephant-Faced One, }{1:you }{2:bring joy.}",
+    "english": "{0:Gajavadana, }{1:you }{2:bring joy.}",
     "words": [
       {
         "roman": "gajavadanā",
@@ -540,7 +540,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gajavadanā tū duḥkhahartā",
-    "english": "{0:Elephant-Faced One, }{1:you }{2:take away sorrow.}",
+    "english": "{0:Gajavadana, }{1:you }{2:take away sorrow.}",
     "words": [
       {
         "roman": "gajavadanā",
@@ -588,7 +588,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gajavadanā moryā moryā",
-    "english": "{0:Elephant-Faced One, }{1:Moryā, }{2:Moryā!}",
+    "english": "{0:Gajavadana, }{1:Moryā, }{2:Moryā!}",
     "words": [
       {
         "roman": "gajavadanā",

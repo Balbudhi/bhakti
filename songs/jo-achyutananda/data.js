@@ -87,7 +87,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jō acyutānanda jō jō mukundā",
-    "english": "{0:Hush,}{1: imperishable Bliss,}{2: hush,}{3: hush,}{4: Mukunda!}",
+    "english": "{0:Hush,}{1: Acyutānanda,}{2: hush,}{3: hush,}{4: Mukunda!}",
     "words": [
       {
         "roman": "jō",
@@ -153,7 +153,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāve paramānanda rāma gōvindā",
-    "english": "{0:Come,}{1: supreme Bliss,}{2: Rāma,}{3: Govinda!}",
+    "english": "{0:Come,}{1: Paramānanda,}{2: Rāma,}{3: Govinda!}",
     "words": [
       {
         "roman": "rāve",
@@ -255,7 +255,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aṅgajuni ganna māyanna yiṭu rārā",
-    "english": "{1:Father}{0: of the god of love,}{2: our own darling,}{4: come}{3: this way!}",
+    "english": "{1:Father}{0: of Aṅgaja,}{2: our own darling,}{4: come}{3: this way!}",
     "words": [
       {
         "roman": "aṅgajuni",

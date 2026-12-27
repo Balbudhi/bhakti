@@ -114,7 +114,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prathamaṃ śailaputrī ca",
-    "english": "{3:And }{0:first, }{1:the Mountain’s }{2:Daughter;}",
+    "english": "{3:And }{0:first, }{1,2:Śailaputrī,}",
     "words": [
       {
         "roman": "prathamaṃ",
@@ -130,7 +130,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "putrī",
-        "gloss": "daughter: nominative; first form of Durgā",
+        "gloss": "daughter: nominative; Pārvatī, the first form of Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -168,7 +168,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dvitīyaṃ brahmacāriṇī",
-    "english": "{0:second, }{2:she who walks }{1:in Brahman;}",
+    "english": "{0:second, }{1,2:Brahmacāriṇī,}",
     "words": [
       {
         "roman": "dvitīyaṃ",
@@ -184,7 +184,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cāriṇī",
-        "gloss": "she who walks, lives in: nominative; ascetic form of Durgā",
+        "gloss": "she who walks the path of sacred study and austerity: nominative; second form of Durgā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -216,7 +216,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tṛtīyaṃ candraghaṇṭeti",
-    "english": "{0:third, }{2:she whose bell }{1:is the moon;}",
+    "english": "{0:third, }{1,2:Candraghaṇṭā,}",
     "words": [
       {
         "roman": "tṛtīyaṃ",
@@ -232,7 +232,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghaṇṭeti",
-        "gloss": "she whose bell (is), so called; third form of Durgā",
+        "gloss": "bell; ghaṇṭā + iti, so called; third form of Durgā, with the moon on her bell",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -264,17 +264,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kūṣmāṇḍeti caturthakam",
-    "english": "{2:fourth, }{0:the Warmth }{1:of the World-Egg;}",
+    "english": "{2:fourth, }{0,1:Kūṣmāṇḍā,}",
     "words": [
       {
         "roman": "kūṣm",
-        "gloss": "slight warmth: ku, a little, + ūṣman, heat",
+        "gloss": "heat, the threefold suffering of the world",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āṇḍeti",
-        "gloss": "egg: she whose womb holds the world and its heat, so called; fourth form of Durgā",
+        "gloss": "egg, womb; aṇḍā + iti, so called; fourth form of Durgā, who bears the suffering world in her womb",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -312,7 +312,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pañcamaṃ skandamāteti",
-    "english": "{0:fifth, }{1:Skanda’s }{2:Mother;}",
+    "english": "{0:fifth, }{1,2:Skandamātā,}",
     "words": [
       {
         "roman": "pañcamaṃ",
@@ -328,7 +328,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māteti",
-        "gloss": "mother, so called; fifth form of Durgā",
+        "gloss": "mother; mātā + iti, so called; fifth form of Durgā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -360,7 +360,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ṣaṣṭhaṃ kātyāyanīti ca",
-    "english": "{2:and }{0:sixth, }{1:Kātyāyana’s Daughter;}",
+    "english": "{2:and }{0:sixth, }{1:Kātyāyanī,}",
     "words": [
       {
         "roman": "ṣaṣṭhaṃ",
@@ -370,7 +370,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kātyāyanīti",
-        "gloss": "daughter of the sage Kātyāyana, so called; sixth form of Durgā",
+        "gloss": "daughter of the sage Kātyāyana; Kātyāyanī + iti, so called; sixth form of Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -408,7 +408,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saptamaṃ kālarātrīti",
-    "english": "{0:seventh, }{2:the Night }{1:of Time;}",
+    "english": "{0:seventh, }{1,2:Kālarātri,}",
     "words": [
       {
         "roman": "saptamaṃ",
@@ -418,13 +418,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāla",
-        "gloss": "time, and death that comes with it",
+        "gloss": "time; death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rātrīti",
-        "gloss": "night, so called: the night that swallows even time; seventh form of Durgā",
+        "gloss": "night; rātri + iti, so called; seventh form of Durgā, who brings even time to an end",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -462,7 +462,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahāgaurīti cāṣṭamam",
-    "english": "{2:and }{3:eighth, }{0:the Great }{1:Radiant One;}",
+    "english": "{2:and }{3:eighth, }{0,1:Mahāgaurī,}",
     "words": [
       {
         "roman": "mahā",
@@ -472,7 +472,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaurīti",
-        "gloss": "fair, radiant one, so called; eighth form of Durgā",
+        "gloss": "radiant, fair one; gaurī + iti, so called; eighth form of Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -522,7 +522,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "navamaṃ siddhidātrī ca",
-    "english": "{3:and }{0:ninth, }{2:the Giver }{1:of Attainments:}",
+    "english": "{3:and }{0:ninth, }{1,2:Siddhidātrī—}",
     "words": [
       {
         "roman": "navamaṃ",
@@ -532,7 +532,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "siddhi",
-        "gloss": "attainments, perfections",
+        "gloss": "attainment, spiritual perfection or liberation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -978,7 +978,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āī Jagadaṃbe",
-    "english": "{0:Mother, }{1:World-Mother!}",
+    "english": "{0:Mother, }{1:Jagadambe!}",
     "words": [
       {
         "roman": "āī",
@@ -1128,7 +1128,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jagadaṃbe āī Jagadaṃbe",
-    "english": "{0:World-Mother, }{1:Mother, }{2:World-Mother!}",
+    "english": "{0:Jagadambe, }{1:Mother, }{2:Jagadambe!}",
     "words": [
       {
         "roman": "Jagadaṃbe",
@@ -1278,7 +1278,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tū Māheśvarī",
-    "english": "{0:You are }{1:the Great Goddess.}",
+    "english": "{0:You are }{1:Māheśvarī.}",
     "words": [
       {
         "roman": "tū",
@@ -1350,7 +1350,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Durge Durgeśvarī",
-    "english": "{0:O Durgā, }{1:Sovereign of Fortresses!}",
+    "english": "{0:O Durgā, }{1:Durgeśvarī!}",
     "words": [
       {
         "roman": "Durge",
@@ -1566,7 +1566,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaṇākaṇāt tū manāmanāt tū jivāśivāt tū Ambe",
-    "english": "{1:You are }{0:in every particle, }{3:you }{2:in every mind, }{6:you }{4:in the soul }{5:and in Śiva, }{7:O Mother!}",
+    "english": "{1:You are }{0:in every particle, }{3:you }{2:in every mind, }{6:you }{4:in the soul }{5:and in Śiva, }{7:O Ambe!}",
     "words": [
       {
         "roman": "kaṇākaṇāt",

@@ -529,7 +529,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaṅkara suta lambodara",
-    "english": "{0:Śaṅkara’s }{1:son, }{2:the big-bellied one!}",
+    "english": "{0:Śaṅkara’s }{1:son, }{2:Lambodara!}",
     "words": [
       {
         "roman": "śaṅkara",
@@ -577,7 +577,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati jayati gaṇādhīśa",
-    "english": "{0:Victory, }{1:victory to }{2:the Lord of Śiva’s hosts,}",
+    "english": "{0:Victory, }{1:victory to }{2:Gaṇādhīśa,}",
     "words": [
       {
         "roman": "jayati",
@@ -805,7 +805,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ekadanta gajavadana kara sukha maṅgalamaya",
-    "english": "{0:One-tusked, }{1:elephant-faced, }{2:give us }{3:joy }{4:filled with blessing!}",
+    "english": "{0:Ekadanta, }{1:Gajavadana, }{2:give us }{3:joy }{4:filled with blessing!}",
     "words": [
       {
         "roman": "ekadanta",
@@ -1099,7 +1099,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati śrī gaṇeśa śaṅkara suta jaya jayati śrī gaṇeśa śaṅkara suta lambodara",
-    "english": "{0:Victory to }{1:Śrī }{2:Gaṇeśa, }{3:Śaṅkara’s }{4:son! }{5:Hail, }{6:victory to }{7:Śrī }{8:Gaṇeśa, }{9:Śaṅkara’s }{10:son, }{11:the big-bellied one!}",
+    "english": "{0:Victory to }{1:Śrī }{2:Gaṇeśa, }{3:Śaṅkara’s }{4:son! }{5:Hail, }{6:victory to }{7:Śrī }{8:Gaṇeśa, }{9:Śaṅkara’s }{10:son, }{11:Lambodara!}",
     "words": [
       {
         "roman": "jayati",
@@ -1285,7 +1285,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati jayati jaya jaya jayati śrī gaṇeśa śaṅkara suta lambodara jaya jaya jaya jaya jayati śrī gaṇeśa",
-    "english": "{0:Victory, }{1:victory, }{2:hail, }{3:hail, }{4:victory to }{5:Śrī }{6:Gaṇeśa, }{7:Śaṅkara’s }{8:son, }{9:the big-bellied one! }{10:Hail, }{11:hail, }{12:hail, }{13:hail, }{14:victory to }{15:Śrī }{16:Gaṇeśa!}",
+    "english": "{0:Victory, }{1:victory, }{2:hail, }{3:hail, }{4:victory to }{5:Śrī }{6:Gaṇeśa, }{7:Śaṅkara’s }{8:son, }{9:Lambodara! }{10:Hail, }{11:hail, }{12:hail, }{13:hail, }{14:victory to }{15:Śrī }{16:Gaṇeśa!}",
     "words": [
       {
         "roman": "jayati",
@@ -1525,7 +1525,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṇeśa śaṅkara suta lambodara lambodara lambodara jaya jayati śrī gaṇeśa śaṅkara suta lambodara lambodara lambo jayati śrī gaṇeśa śaṅkara suta lambodara",
-    "english": "{0:Gaṇeśa, }{1:Śaṅkara’s }{2:son, }{3:big-bellied, }{4:big-bellied, }{5:big-bellied! }{6:Hail, }{7:victory to }{8:Śrī }{9:Gaṇeśa, }{10:Śaṅkara’s }{11:son, }{12:big-bellied, }{13:big-bellied, }{14:big-bellied! }{15:Victory to }{16:Śrī }{17:Gaṇeśa, }{18:Śaṅkara’s }{19:son, }{20:the big-bellied one!}",
+    "english": "{0:Gaṇeśa, }{1:Śaṅkara’s }{2:son, }{3:Lambodara, }{4:Lambodara, }{5:Lambodara! }{6:Hail, }{7:victory to }{8:Śrī }{9:Gaṇeśa, }{10:Śaṅkara’s }{11:son, }{12:Lambodara, }{13:Lambodara, }{14:Lambo… }{15:Victory to }{16:Śrī }{17:Gaṇeśa, }{18:Śaṅkara’s }{19:son, }{20:Lambodara!}",
     "words": [
       {
         "roman": "gaṇeśa",

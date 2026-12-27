@@ -1495,7 +1495,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Srī asidhuj jū kariyahu racchā.",
-    "english": "{0:glorious }{1,2:Lord of the sword banner; }{3:give me }{4:Your protection.}",
+    "english": "{0:glorious }{1,2:Asidhuj Jū; }{3:give me }{4:Your protection.}",
     "words": [
       {
         "roman": "Srī",
@@ -1505,13 +1505,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "asidhuj",
-        "gloss": "the one whose banner bears the sword; the Divine as protector",
+        "gloss": "the One whose banner bears the sword; Divine Protector",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jū",
-        "gloss": "a word of honour",
+        "gloss": "honorific of respect",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1838,11 +1838,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāl pāi brahmā bapu dharā.",
-    "english": "{0,1:Through Time }{2:Brahmā }{4:took on }{3:a body;}",
+    "english": "{0,1:Through Kāl }{2:Brahmā }{4:took on }{3:a body;}",
     "words": [
       {
         "roman": "Kāl",
-        "gloss": "Time, the power behind all things",
+        "gloss": "Time; divine power that creates the worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1903,11 +1903,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāl pāi sivjū avatarā.",
-    "english": "{0,1:through Time }{2:Lord Śiva }{3:came down to earth;}",
+    "english": "{0,1:through Kāl }{2:Lord Śiva }{3:came down to earth;}",
     "words": [
       {
         "roman": "Kāl",
-        "gloss": "Time, the power behind all things",
+        "gloss": "Time; divine power that creates the worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1968,11 +1968,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāl pāi kar bisan prakāsā.",
-    "english": "{0,1,2:through Time }{3:Viṣṇu }{4:appeared.}",
+    "english": "{0,1,2:through Kāl }{3:Viṣṇu }{4:appeared.}",
     "words": [
       {
         "roman": "Kāl",
-        "gloss": "Time, the power behind all things",
+        "gloss": "Time; divine power that creates the worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2039,7 +2039,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sakal kāl kā kīyā tamāsā.",
-    "english": "{0:All this }{4:is the play }{1,2:that Time }{3:has made.}",
+    "english": "{0:All this }{4:is the play }{1,2:that Kāl }{3:has made.}",
     "words": [
       {
         "roman": "Sakal",
@@ -2049,7 +2049,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāl",
-        "gloss": "Time",
+        "gloss": "Time; divine power that creates the worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2110,7 +2110,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Javan kāl jōgī siv kīyō.",
-    "english": "{0,1:The Time that }{4:made }{3:Śiva }{2:a yogi,}",
+    "english": "{0,1:Kāl, who }{4:made }{3:Śiva }{2:a yogi,}",
     "words": [
       {
         "roman": "Javan",
@@ -2120,7 +2120,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāl",
-        "gloss": "Time",
+        "gloss": "Time; divine power that creates the worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2252,7 +2252,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Javan kāl sabh lōk savārā.",
-    "english": "{0,1:the Time that }{4:shaped }{2:all }{3:the worlds:}",
+    "english": "{0,1:Kāl, who }{4:shaped }{2:all }{3:the worlds:}",
     "words": [
       {
         "roman": "Javan",
@@ -2262,7 +2262,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāl",
-        "gloss": "Time",
+        "gloss": "Time; divine power that creates the worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2382,7 +2382,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Javan kāl sabh jagat banāyō.",
-    "english": "{0,1:The Time that }{4:made }{2:the whole }{3:world,}",
+    "english": "{0,1:Kāl, who }{4:made }{2:the whole }{3:world,}",
     "words": [
       {
         "roman": "Javan",
@@ -2392,7 +2392,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāl",
-        "gloss": "Time",
+        "gloss": "Time; divine power that creates the worlds",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2447,7 +2447,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dēv dait jicchan upjāyō.",
-    "english": "{3:that brought forth }{0:gods, }{1:demons }{2:and spirits,}",
+    "english": "{3:who brought forth }{0:gods, }{1:demons }{2:and spirits,}",
     "words": [
       {
         "roman": "Dēv",
@@ -5700,7 +5700,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jē asidhuj tav sarnī parē.",
-    "english": "{0:When people }{4:came }{2:to Your }{3:shelter, }{1:Lord of the sword banner,}",
+    "english": "{0:When people }{4:came }{2:to Your }{3:shelter, }{1:Asidhuj,}",
     "words": [
       {
         "roman": "Jē",
@@ -5710,7 +5710,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "asidhuj",
-        "gloss": "the one whose banner bears the sword; the Divine as protector",
+        "gloss": "the One whose banner bears the sword; Divine Protector",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6014,7 +6014,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jō kal kau ik bār dhiai-hai.",
-    "english": "{0:Whoever }{3,4:even once }{5:meditates }{2:on }{1:Time,}",
+    "english": "{0:Whoever }{3,4:even once }{5:meditates }{2:on }{1:Kāl,}",
     "words": [
       {
         "roman": "Jō",
@@ -6024,7 +6024,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kal",
-        "gloss": "Time, the divine power",
+        "gloss": "Time; Divine Protector beyond death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6113,7 +6113,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāl",
-        "gloss": "Death, the same word as “Time”",
+        "gloss": "death; echo of Kāl in the preceding line",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6908,7 +6908,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Khaṛag kēt mai saran tihārī.",
-    "english": "{0,1:Lord of the sword banner, }{2:I am }{4:in Your }{3:shelter;}",
+    "english": "{0,1:Khaṛag Ket, }{2:I am }{4:in Your }{3:shelter;}",
     "words": [
       {
         "roman": "Khaṛag",
@@ -6918,7 +6918,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kēt",
-        "gloss": "banner; with “sword,” the Divine as protector",
+        "gloss": "banner; Divine Protector whose emblem is the sword",
         "concept_key": "",
         "preserve_in_english": false
       },

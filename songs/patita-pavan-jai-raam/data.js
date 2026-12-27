@@ -67,7 +67,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Patita pāvana jaya rāmābhirāma",
-    "english": "{1:Purifier }{0:of the fallen, }{2:hail, }{3:lovely Rāma!}",
+    "english": "{1:Purifier }{0:of the fallen, }{2:hail, }{3:Rāmābhirāma!}",
     "words": [
       {
         "roman": "Patita",
@@ -89,7 +89,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāmābhirāma",
-        "gloss": "Rāma, lovely to behold",
+        "gloss": "Rāma, lovely to behold; Sāī addressed as Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }

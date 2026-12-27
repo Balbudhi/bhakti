@@ -88,7 +88,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Śiva Śaṅkara jaya Gaṅgādhara",
-    "english": "{0:Hail }{1:Śiva }{2:Śaṅkara, }{3:hail }{4:the bearer of the Gaṅgā,}",
+    "english": "{0:Hail }{1:Śiva }{2:Śaṅkara, }{3:hail }{4:Gaṅgādhara,}",
     "words": [
       {
         "roman": "Jaya",
@@ -200,7 +200,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Kailāśī jaya Avināśī",
-    "english": "{0:Hail }{1:him who lives on Kailāsa, }{2:hail }{3:him who never dies,}",
+    "english": "{0:Hail }{1:Kailāśī, }{2:hail }{3:Avināśī,}",
     "words": [
       {
         "roman": "Jaya",
@@ -222,7 +222,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Avināśī",
-        "gloss": "imperishable",
+        "gloss": "imperishable one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -306,7 +306,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Śaśiśēkhara jaya Ḍamarūdhara",
-    "english": "{0:Hail }{1:the moon-crowned one, }{2:hail }{3:him who holds the drum,}",
+    "english": "{0:Hail }{1:Śaśiśekhara, }{2:hail }{3:Ḍamarūdhara,}",
     "words": [
       {
         "roman": "Jaya",
@@ -424,7 +424,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Tripurārī jaya Madahārī",
-    "english": "{0:Hail }{1:the foe of the Three Cities, }{2:hail }{3:him who humbles pride,}",
+    "english": "{0:Hail }{1:Tripurārī, }{2:hail }{3:Madahārī,}",
     "words": [
       {
         "roman": "Jaya",
@@ -446,7 +446,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Madahārī",
-        "gloss": "he who takes away pride",
+        "gloss": "he who humbles pride; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -701,7 +701,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mṛtyuñjaya avikāra hare",
-    "english": "{0:Conqueror of death, }{1:never changing, }{2:Hara!}",
+    "english": "{0:Mṛtyuñjaya, }{1:never changing, }{2:Hara!}",
     "words": [
       {
         "roman": "Mṛtyuñjaya",

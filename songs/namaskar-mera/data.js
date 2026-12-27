@@ -145,7 +145,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṅkāra rūpī śrī sāīnāthā",
-    "english": "{1:whose form is }{0:Oṃ, }{2:revered }{3:Lord Sāī,}",
+    "english": "{1:whose form is }{0:Oṃ, }{2:revered }{3:Sāīnātha,}",
     "words": [
       {
         "roman": "oṅkāra",
@@ -257,7 +257,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yogeśvarā śrī sāīnāthā",
-    "english": "{0:Lord of yoga, }{1:revered }{2:Lord Sāī,}",
+    "english": "{0:Lord of yoga, }{1:revered }{2:Sāīnātha,}",
     "words": [
       {
         "roman": "yogeśvarā",
@@ -464,7 +464,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namaskāra merā śrī sāīnāthā",
-    "english": "{1:my }{0:bow to you, }{2:revered }{3:Lord Sāī.}",
+    "english": "{1:my }{0:bow to you, }{2:revered }{3:Sāīnātha.}",
     "words": [
       {
         "roman": "namaskāra",
@@ -789,7 +789,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māyā machindara gorakṣanāthā",
-    "english": "{1:Matsyendra }{0:of the Māyā tale, }{2:Lord Gorakṣa,}",
+    "english": "{1:Matsyendra }{0:of the Māyā tale, }{2:Gorakṣanātha,}",
     "words": [
       {
         "roman": "māyā",
@@ -805,7 +805,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gorakṣanāthā",
-        "gloss": "O cow-protecting Lord; Nātha teacher Gorakṣanātha",
+        "gloss": "cow-protecting lord; Nātha teacher; Gorakṣanātha",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2066,7 +2066,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mātā pitā tum he paṇḍharīnāthā",
-    "english": "{2:You are }{0:mother }{1:and father, }{3:O }{4:Lord of Paṇḍharī;}",
+    "english": "{2:You are }{0:mother }{1:and father, }{3:O }{4:Paṇḍharīnātha;}",
     "words": [
       {
         "roman": "mātā",

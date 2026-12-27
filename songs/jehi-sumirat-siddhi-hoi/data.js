@@ -125,7 +125,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gaṇanāyaka karivara badanā",
-    "english": "{0:leader of Śiva’s hosts, }{2:with the face }{1:of a noble elephant,}",
+    "english": "{0:Gaṇanāyaka, }{2:with the face }{1:of a noble elephant,}",
     "words": [
       {
         "roman": "Gaṇanāyaka",
@@ -160,7 +160,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gaṇanāyaka",
-    "english": "{0:leader of Śiva’s hosts,}",
+    "english": "{0:Gaṇanāyaka,}",
     "words": [
       {
         "roman": "Gaṇanāyaka",

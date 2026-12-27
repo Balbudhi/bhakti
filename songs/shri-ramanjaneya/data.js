@@ -404,7 +404,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raghupatipriyabhaktaṃ vātajātaṃ namāmi",
-    "english": "{2:dear }{3:devotee }{1:of the Lord }{0:of the Raghus, }{5:born }{4:of the Wind: }{6:to him I bow.}",
+    "english": "{2:dear }{3:devotee }{0,1:of Raghupati, }{5:born }{4:of the Wind: }{6:to him I bow.}",
     "words": [
       {
         "roman": "raghu",
@@ -614,7 +614,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "baranauṃ raghubara bimala jasu jo dāyaku phala cāri",
-    "english": "{0:I recite }{2:the pure }{3:glory }{1:of the chief of Raghus, }{4:which }{5:bestows }{7:the four }{6:fruits of life.}",
+    "english": "{0:I recite }{2:the pure }{3:glory }{1:of Raghubara, }{4:which }{5:bestows }{7:the four }{6:fruits of life.}",
     "words": [
       {
         "roman": "baranauṃ",
@@ -704,7 +704,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "buddhihīna tanu jānikai sumirauṃ pavanakumāra",
-    "english": "{2:Knowing }{1:myself }{0:to be devoid of wisdom, }{3:I meditate upon }{4:the Son of the Wind.}",
+    "english": "{2:Knowing }{1:myself }{0:to be devoid of wisdom, }{3:I meditate upon }{4:Pavanakumāra.}",
     "words": [
       {
         "roman": "buddhihīna",
@@ -1034,7 +1034,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāma dūta atulita bala dhāmā añjaniputra pavanasuta nāmā",
-    "english": "{1:Envoy }{0:of Rāma, }{4:abode }{2:of incomparable }{3:strength, }{5:son of Añjanā, }{7:named }{6:Son of the Wind.}",
+    "english": "{1:Envoy }{0:of Rāma, }{4:abode }{2:of incomparable }{3:strength, }{5:son of Añjanā, }{7:named }{6:Pavanasuta.}",
     "words": [
       {
         "roman": "rāma",
@@ -1074,7 +1074,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pavanasuta",
-        "gloss": "Son of the Wind",
+        "gloss": "son of the Wind; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1142,7 +1142,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahābīra bikrama bajarangī kumati nivāra sumati ke sangī",
-    "english": "{0:Great hero }{1:of mighty prowess, }{2:with thunderbolt-hard limbs, }{4:dispeller }{3:of corrupt understanding }{7:and companion }{6:of }{5:noble understanding.}",
+    "english": "{0:Mahāvīra }{1:of mighty prowess, }{2:Bajaraṅgī, }{4:dispeller }{3:of corrupt understanding }{7:and companion }{6:of }{5:noble understanding.}",
     "words": [
       {
         "roman": "mahābīra",
@@ -1158,7 +1158,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bajarangī",
-        "gloss": "one with thunderbolt-hard limbs",
+        "gloss": "one with limbs hard as the thunderbolt; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2210,7 +2210,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raghupati kīnhī bahuta baṛāī tuma mama priya bharatahi sama bhāī",
-    "english": "{0:Rāma, guardian of the Raghus, }{1,3:praised }{2:you greatly, saying, }{4:'You }{6:are as dear }{5:to me }{8:as }{9:brother }{7:Bharata.'}",
+    "english": "{0:Raghupati }{1,3:praised }{2:you greatly, saying, }{4:'You }{6:are as dear }{5:to me }{8:as }{9:brother }{7:Bharata.'}",
     "words": [
       {
         "roman": "raghupati",
@@ -5858,11 +5858,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pavanatanaya saṅkaṭa harana maṅgala mūrati rūpa",
-    "english": "{0:O Son of the Wind, }{2:remover }{1:of distress, }{4,5:the very embodiment }{3:of auspiciousness,}",
+    "english": "{0:O Pavanatanaya, }{2:remover }{1:of distress, }{4,5:the very embodiment }{3:of auspiciousness,}",
     "words": [
       {
         "roman": "pavanatanaya",
-        "gloss": "O Son of the Wind",
+        "gloss": "O son of the Wind; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -9158,7 +9158,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nityaṃ smarāmi raghunāthapadāravindam",
-    "english": "{0:always }{1:I remember }{5:the lotus }{4:feet }{3:of the lord }{2:of the Raghus;}",
+    "english": "{0:always }{1:I remember }{5:the lotus }{4:feet }{2,3:of Raghunātha;}",
     "words": [
       {
         "roman": "nityaṃ",
@@ -11144,7 +11144,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namo āñjaneyaṃ namo divyakāyaṃ",
-    "english": "{0:Homage }{1:to Añjanā’s son, }{2:homage }{4:to him whose body }{3:is divine,}",
+    "english": "{0:Homage }{1:to Āñjaneya, }{2:homage }{4:to him whose body }{3:is divine,}",
     "words": [
       {
         "roman": "namo",
@@ -11222,7 +11222,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namo vāyuputraṃ namo sūryamitram",
-    "english": "{0:Homage }{1:to the Wind’s }{2:son, }{3:homage }{4:to the Sun’s }{5:friend,}",
+    "english": "{0:Homage }{1,2:to Vāyuputra, }{3:homage }{4:to the Sun’s }{5:friend,}",
     "words": [
       {
         "roman": "namo",
@@ -11238,7 +11238,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "putraṃ",
-        "gloss": "son: accusative",
+        "gloss": "son of the Wind god Vāyu; Hanumān: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11690,7 +11690,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī āñjaneyaṃ namaste",
-    "english": "{0:Blessed }{1:Son of Añjanā, }{2:homage }{3:to you!}",
+    "english": "{0:Blessed }{1:Āñjaneya, }{2:homage }{3:to you!}",
     "words": [
       {
         "roman": "śrī",
@@ -11750,7 +11750,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prasannāñjaneyaṃ namaste",
-    "english": "{0:Gracious }{1:Son of Añjanā, }{2:homage }{3:to you!}",
+    "english": "{0:Gracious }{1:Āñjaneya, }{2:homage }{3:to you!}",
     "words": [
       {
         "roman": "prasann",
@@ -11984,7 +11984,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namo gaganasañcāritaṃ pavanatanayaṃ",
-    "english": "{0:Homage }{2:to him who roams }{1:the sky, }{3:the Wind’s }{4:son,}",
+    "english": "{0:Homage }{2:to him who roams }{1:the sky, }{3,4:Pavanatanaya,}",
     "words": [
       {
         "roman": "namo",
@@ -12012,7 +12012,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tanayaṃ",
-        "gloss": "son: accusative",
+        "gloss": "son of the Wind; Hanumān: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -13220,7 +13220,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namo śubhada śubhamaṅgalaṃ āñjaneyaṃ",
-    "english": "{0:Homage }{1:to the giver of good, }{2:the auspicious }{3:blessing, }{4:Añjanā’s son,}",
+    "english": "{0:Homage }{1:to the giver of good, }{2:the auspicious }{3:blessing, }{4:Āñjaneya,}",
     "words": [
       {
         "roman": "namo",
@@ -14990,7 +14990,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tryambakakārmukabhañjaka rām",
-    "english": "{2:breaker }{0:of the Three-Eyed One’s }{1:bow, }{3:Rāma;}",
+    "english": "{2:breaker }{0:of Tryambaka’s }{1:bow, }{3:Rāma;}",
     "words": [
       {
         "roman": "tryambaka",
@@ -18482,7 +18482,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vidhibhavamukhasurasaṃstuta rām",
-    "english": "{4:praised }{3:by the gods }{0:with Brahmā }{1:and Śiva }{2:at their head, }{5:Rāma;}",
+    "english": "{4:praised }{3:by the gods }{0:with Vidhi }{1:and Bhava }{2:at their head, }{5:Rāma;}",
     "words": [
       {
         "roman": "vidhi",
@@ -20288,7 +20288,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vidhimukhavibudhānandaka rām",
-    "english": "{3:joy }{2:of the wise gods }{0:with Brahmā }{1:at their head, }{4:Rāma;}",
+    "english": "{3:joy }{2:of the wise gods }{0:with Vidhi }{1:at their head, }{4:Rāma;}",
     "words": [
       {
         "roman": "vidhi",
@@ -21320,7 +21320,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raghupati rāghava rājā rām",
-    "english": "{1:Lord }{0:of the Raghus, }{2:Rāghava, }{3:King }{4:Rāma;}",
+    "english": "{0,1:Raghupati, }{2:Rāghava, }{3:King }{4:Rāma;}",
     "words": [
       {
         "roman": "raghu",
@@ -21330,7 +21330,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pati",
-        "gloss": "lord",
+        "gloss": "lord of Raghu’s line; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -21464,7 +21464,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paṭṭābhirāmā",
-    "english": "{0:Crowned }{1:with majesty, }{2:Rāma!}",
+    "english": "{0,1,2:Paṭṭābhirāma!}",
     "words": [
       {
         "roman": "paṭṭ",

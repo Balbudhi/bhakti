@@ -531,7 +531,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "baranauṁ raghubara bimala jasu jo dāyaku phala cāri ॥",
-    "english": "{0:and tell}{2: the pure}{3: fame}{1: of the best of the Raghus,}{4: which}{5: gives}{7: the four}{6: fruits of life.}",
+    "english": "{0:and tell}{2: the pure}{3: fame}{1: of Raghubara,}{4: which}{5: gives}{7: the four}{6: fruits of life.}",
     "words": [
       {
         "roman": "baranauṁ",
@@ -620,7 +620,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "buddhihīna tanu jānikai sumirauṁ pavana-kumāra ।",
-    "english": "{2:Knowing}{1: myself}{0: a man of no wisdom,}{3: I call to mind}{4: the Son of the Wind:}",
+    "english": "{2:Knowing}{1: myself}{0: a man of no wisdom,}{3: I call to mind}{4: Pavanakumāra:}",
     "words": [
       {
         "roman": "buddhihīna",
@@ -947,7 +947,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāma dūta atulita bala dhāmā । añjani-putra pavanasuta nāmā ॥",
-    "english": "{1:Messenger}{0: of Rāma,}{4: house}{2: of strength}{3: beyond measure,}{5: Añjanī’s son,}{7: known as}{6: the Son of the Wind,}",
+    "english": "{1:Messenger}{0: of Rāma,}{4: house}{2: of strength}{3: beyond measure,}{5: Añjanī’s son,}{7: known as}{6: Pavanasuta,}",
     "words": [
       {
         "roman": "rāma",
@@ -1054,7 +1054,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahābīra bikrama bajarangī । kumati nivāra sumati ke sangī ॥",
-    "english": "{0:great hero}{1: of daring,}{2: with limbs of thunderbolt,}{4: you drive off}{3: bad thoughts}{7: and keep company}{6: with}{5: good ones.}",
+    "english": "{0:Mahāvīra,}{1: valiant}{2: Bajaraṅgī,}{4: you drive off}{3: bad thoughts}{7: and keep company}{6: with}{5: good ones.}",
     "words": [
       {
         "roman": "mahābīra",
@@ -1064,7 +1064,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bikrama",
-        "gloss": "valour",
+        "gloss": "valour, daring",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1994,7 +1994,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lāya sajīvana lakhana jiyāye । śrīraghubīra haraṣi ura lāye ॥",
-    "english": "{0:You brought}{1: the herb of life}{3: and revived}{2: Lakṣmaṇa,}{4: and the hero of the Raghus,}{5: overjoyed,}{6,7: held you to his heart.}",
+    "english": "{0:You brought}{1: the herb of life}{3: and revived}{2: Lakṣmaṇa,}{4: and Śrī Raghuvīra,}{5: overjoyed,}{6,7: held you to his heart.}",
     "words": [
       {
         "roman": "lāya",
@@ -3607,7 +3607,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhūta pisāca nikaṭa nahiṁ āvai । mahābīra jaba nāma sunāvai ॥",
-    "english": "{0:Ghosts}{1: and goblins}{3: do not}{4: come}{2: near}{6: when}{5: the great hero’s}{7: name}{8: is spoken.}",
+    "english": "{0:Ghosts}{1: and goblins}{3: do not}{4: come}{2: near}{6: when}{5: Mahāvīra’s}{7: name}{8: is spoken.}",
     "words": [
       {
         "roman": "bhūta",
@@ -5803,7 +5803,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pavanatanaya saṅkaṭa harana maṅgala mūrati rūpa ।",
-    "english": "{0:Son of the Wind,}{2: who takes away}{1: trouble,}{4,5: whose very form}{3: is blessing,}",
+    "english": "{0:Pavanatanaya,}{2: who takes away}{1: trouble,}{4,5: whose very form}{3: is blessing,}",
     "words": [
       {
         "roman": "pavanatanaya",

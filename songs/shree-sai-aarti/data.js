@@ -123,7 +123,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī saccidānanda sadguru sāīnātha mahārāja kī jaya",
-    "english": "{5,6:Victory to }{0:the holy }{2:true Guru, }{3:Lord Sāī, }{4:the great King, }{1:existence, consciousness, and bliss embodied!}",
+    "english": "{5,6:Victory to }{0:the holy }{2:true Guru, }{3:Sāīnātha, }{4:the great King, }{1:existence, consciousness, and bliss embodied!}",
     "words": [
       {
         "roman": "śrī",
@@ -4213,7 +4213,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rājādhirāja yogirāja parabrahma sāīnātha mahārāja",
-    "english": "{0:King of kings, }{1:king of yogis, }{2:the supreme Brahman, }{3:Lord Sāī, }{4:the great King!}",
+    "english": "{0:King of kings, }{1:king of yogis, }{2:the supreme Brahman, }{3:Sāīnātha, }{4:the great King!}",
     "words": [
       {
         "roman": "rājādhirāja",

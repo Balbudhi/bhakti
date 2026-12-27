@@ -66,7 +66,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bholā bhaṇḍārī",
-    "english": "{0:Guileless }{1:Giver!}",
+    "english": "{0:Bholā }{1:Bhaṇḍārī!}",
     "words": [
       {
         "roman": "Bholā",
@@ -76,7 +76,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaṇḍārī",
-        "gloss": "Keeper of the Treasury; Giver of Boons",
+        "gloss": "Keeper of the Treasury; Giver of Boons; Sāī and Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -108,7 +108,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāī bholā bhaṇḍārī",
-    "english": "{0:Sāī, }{1:Guileless }{2:Giver!}",
+    "english": "{0:Sāī, }{1:Bholā }{2:Bhaṇḍārī!}",
     "words": [
       {
         "roman": "Sāī",
@@ -124,7 +124,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaṇḍārī",
-        "gloss": "Keeper of the Treasury; Giver of Boons",
+        "gloss": "Keeper of the Treasury; Giver of Boons; Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -150,7 +150,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śiv bholā",
-    "english": "{0:Śiva, }{1:Guileless One!}",
+    "english": "{0:Śiva, }{1:Bholā!}",
     "words": [
       {
         "roman": "Śiv",
@@ -160,7 +160,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bholā",
-        "gloss": "guileless, simple-hearted",
+        "gloss": "guileless one; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -192,7 +192,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śiv bholā bhaṇḍārī",
-    "english": "{0:Śiva, }{1:Guileless }{2:Giver!}",
+    "english": "{0:Śiva, }{1:Bholā }{2:Bhaṇḍārī!}",
     "words": [
       {
         "roman": "Śiv",
@@ -208,7 +208,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaṇḍārī",
-        "gloss": "Keeper of the Treasury; Giver of Boons",
+        "gloss": "Keeper of the Treasury; Giver of Boons; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -240,7 +240,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sādhu bholā bhaṇḍārī",
-    "english": "{0:Holy Man, }{1:Guileless }{2:Giver!}",
+    "english": "{0:Holy Man, }{1:Bholā }{2:Bhaṇḍārī!}",
     "words": [
       {
         "roman": "Sādhu",
@@ -256,7 +256,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaṇḍārī",
-        "gloss": "Keeper of the Treasury; Giver of Boons",
+        "gloss": "Keeper of the Treasury; Giver of Boons; Sāī and Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

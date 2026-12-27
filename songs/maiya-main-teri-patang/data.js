@@ -64,7 +64,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaikārā śerā̃vālī dā",
-    "english": "{0:Raise a shout of victory }{2:for }{1:the Lion-Riding Mother!}",
+    "english": "{0:Raise a shout of victory }{2:for }{1:Śerā̃vālī!}",
     "words": [
       {
         "roman": "jaikārā",

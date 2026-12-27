@@ -61,7 +61,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "candracūḍa",
-    "english": "{0:Moon-crested one!}",
+    "english": "{0:Candracūḍa!}",
     "words": [
       {
         "roman": "candracūḍa",
@@ -255,7 +255,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ā candracūḍa śivaśaṅkara pārvatīramaṇa ninage namō namō",
-    "english": "{0:Ah,}{1: moon-crested one,}{2: Śivaśaṅkara,}{3: Pārvatī’s beloved,}{4: to you}{5: I bow,}{6: I bow.}",
+    "english": "{0:Ah,}{1: Candracūḍa,}{2: Śivaśaṅkara,}{3: Pārvatī’s beloved,}{4: to you}{5: I bow,}{6: I bow.}",
     "words": [
       {
         "roman": "ā",
@@ -455,7 +455,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "candracūḍa śivaśaṅkara pārvatīramaṇa ninage namō namō",
-    "english": "{0:Moon-crested one,}{1: Śivaśaṅkara,}{2: Pārvatī’s beloved,}{3: to you}{4: I bow,}{5: I bow.}",
+    "english": "{0:Candracūḍa,}{1: Śivaśaṅkara,}{2: Pārvatī’s beloved,}{3: to you}{4: I bow,}{5: I bow.}",
     "words": [
       {
         "roman": "candracūḍa",
@@ -1363,7 +1363,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kālakūṭavanu pāna māḍida nīlakaṇṭhanu nīne",
-    "english": "{0:Kālakūṭa}{1,2: you drank,}{3: blue-throated one,}{4: you alone.}",
+    "english": "{0:Kālakūṭa}{1,2: you drank,}{3: Nīlakaṇṭha,}{4: you alone.}",
     "words": [
       {
         "roman": "kālakūṭavanu",

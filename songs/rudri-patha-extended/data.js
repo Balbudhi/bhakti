@@ -7405,7 +7405,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jyeṣṭharājaṃ brahmaṇāṃ brahmaṇaspata",
-    "english": "{0:eldest }{1:king }{2:of sacred words, }{3:O Lord }{3:of the Word,}",
+    "english": "{0:eldest }{1:king }{2:of sacred words, }{3:O Brahmaṇaspati,}",
     "words": [
       {
         "roman": "jyeṣṭha",
@@ -7427,7 +7427,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "brahmaṇaspata",
-        "gloss": "O lord of the sacred word; Gaṇeśa; Brahmaṇaspati",
+        "gloss": "Lord of the Sacred Word; Brahmaṇaspati: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7555,7 +7555,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ mahāgaṇapataye namaḥ",
-    "english": "{0:Oṃ, }{4:homage }{1:to the great }{3:Lord }{2:of Hosts.}",
+    "english": "{0:Oṃ, }{4:homage }{1,2,3:to Mahāgaṇapati.}",
     "words": [
       {
         "roman": "oṃ",
@@ -7577,7 +7577,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pataye",
-        "gloss": "to the lord of; Gaṇeśa",
+        "gloss": "to the lord of hosts; Gaṇeśa: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12289,7 +12289,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namas te astu bhagavan viśveśvarāya mahādevāya",
-    "english": "{0:Homage }{2:be }{1:to you, }{3:Blessed One, }{5:Lord }{4:of the universe, }{6:Great }{7:God,}",
+    "english": "{0:Homage }{2:be }{1:to you, }{3:Blessed One, }{4,5:Viśveśvara, }{6,7:Mahādeva,}",
     "words": [
       {
         "roman": "namas",
@@ -12323,7 +12323,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eśvarāya",
-        "gloss": "to the lord: dative",
+        "gloss": "to the Lord of the universe; Śiva: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12335,7 +12335,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devāya",
-        "gloss": "to the god: dative",
+        "gloss": "to the Great God; Śiva: dative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -12391,7 +12391,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tryambakāya tripurāntakāya trikāgnikālāya",
-    "english": "{0:three-}{1:eyed, }{3:Ender }{2:of the Three Cities, }{6:Time }{4:of the threefold }{5:fire,}",
+    "english": "{0,1:Tryambaka, }{2,3:Tripurāntaka, }{6:Time }{4:of the threefold }{5:fire,}",
     "words": [
       {
         "roman": "try",
@@ -12401,7 +12401,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ambakāya",
-        "gloss": "to him whose eyes (are): dative",
+        "gloss": "to the three-eyed one; Śiva: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12413,7 +12413,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āntakāya",
-        "gloss": "to him who ends: dative",
+        "gloss": "to the destroyer of the Three Cities; Śiva: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12487,7 +12487,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kālāgnirudrāya nīlakaṇṭhāya mṛtyuñjayāya",
-    "english": "{2:Rudra, }{1:the Fire }{0:of Time, }{3:blue-}{4:throated, }{6:Conqueror }{5:of Death,}",
+    "english": "{2:Rudra, }{1:the Fire }{0:of Time, }{3,4:Nīlakaṇṭha, }{5,6:Mṛtyuñjaya,}",
     "words": [
       {
         "roman": "kāl",
@@ -12515,7 +12515,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṭhāya",
-        "gloss": "to him whose throat (is): dative",
+        "gloss": "to the blue-throated one; Śiva: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12527,7 +12527,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jayāya",
-        "gloss": "to the conqueror: dative",
+        "gloss": "to the conqueror of Death; Śiva: dative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -12589,7 +12589,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarveśvarāya sadāśivāya śrīmanmahādevāya namaḥ",
-    "english": "{1:Lord }{0:of all, }{2:the ever-}{3:auspicious, }{4:the glorious }{5:Great }{6:God, }{7:homage.}",
+    "english": "{1:Lord }{0:of all, }{2,3:Sadāśiva, }{4:glorious }{5,6:Mahādeva, }{7:homage.}",
     "words": [
       {
         "roman": "sarv",
@@ -12629,7 +12629,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devāya",
-        "gloss": "to the god: dative",
+        "gloss": "to the Great God; Śiva: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16867,7 +16867,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namo bhavāya ca rudrāya ca",
-    "english": "{0:Homage }{1:to Being’s Source }{2,4:and }{3:to Grief’s Dispeller;}",
+    "english": "{0:Homage }{1:to Bhava }{2,4:and }{3:to Rudra;}",
     "words": [
       {
         "roman": "namo",
@@ -16877,7 +16877,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavāya",
-        "gloss": "to the source from whom beings come; Bhava: dative",
+        "gloss": "to the source of beings; Śiva: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16889,7 +16889,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rudrāya",
-        "gloss": "to him who drives off grief: dative",
+        "gloss": "to the roarer, dispeller of grief; Śiva: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16945,7 +16945,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namaḥ śarvāya ca paśupataye ca",
-    "english": "{0:homage }{1:to Sin’s Destroyer }{2,5:and }{3:to the creatures’ }{4:Lord;}",
+    "english": "{0:homage }{1:to Śarva }{2,5:and }{3,4:to Paśupati;}",
     "words": [
       {
         "roman": "namaḥ",
@@ -16955,7 +16955,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śarvāya",
-        "gloss": "to him who destroys sin; Śarva: dative",
+        "gloss": "to the destroyer of sin; Śiva: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16973,7 +16973,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pataye",
-        "gloss": "to the lord: dative",
+        "gloss": "to the lord of creatures; Śiva: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17299,7 +17299,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namo giriśāya ca śipiviṣṭāya ca",
-    "english": "{0:homage }{1:to the Mountain Dweller }{2,4:and }{3:to the Ray-clad;}",
+    "english": "{0:homage }{1:to Giriśa }{2,4:and }{3:to Śipiviṣṭa;}",
     "words": [
       {
         "roman": "namo",
@@ -17309,7 +17309,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "giriśāya",
-        "gloss": "to the dweller on the mountain: dative",
+        "gloss": "to the mountain dweller; Śiva: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20359,7 +20359,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namaḥ somāya ca rudrāya ca",
-    "english": "{0:homage }{1:to Umā’s Companion }{2,4:and }{3:to Grief’s Dispeller;}",
+    "english": "{0:homage }{1:to Soma }{2,4:and }{3:to Rudra;}",
     "words": [
       {
         "roman": "namaḥ",
@@ -20369,7 +20369,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "somāya",
-        "gloss": "to him who is with Umā: dative",
+        "gloss": "to Soma; read as sa and Umā, Śiva with Umā: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20381,7 +20381,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rudrāya",
-        "gloss": "to him who drives off grief: dative",
+        "gloss": "to the roarer, dispeller of grief; Śiva: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20509,7 +20509,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namaḥ śaṅgāya ca paśupataye ca",
-    "english": "{0:homage }{1:to Joy’s Leader }{2,5:and }{3:to the creatures’ }{4:Lord;}",
+    "english": "{0:homage }{1:to Joy’s Leader }{2,5:and }{3,4:to Paśupati;}",
     "words": [
       {
         "roman": "namaḥ",
@@ -20537,7 +20537,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pataye",
-        "gloss": "to the lord: dative",
+        "gloss": "to the lord of creatures; Śiva: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20939,7 +20939,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhave",
-        "gloss": "to the source: dative",
+        "gloss": "to the source; with śam, giver of well-being; Śambhu, Śiva: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -21035,7 +21035,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karāya",
-        "gloss": "to the maker: dative",
+        "gloss": "to the maker; with śaṅ, giver of well-being; Śaṅkara, Śiva: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -21103,7 +21103,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namaḥ śivāya ca śivatarāya ca",
-    "english": "{0:homage }{1:to the Auspicious }{2,4:and }{3:to the More Auspicious;}",
+    "english": "{0:homage }{1:to Śiva }{2,4:and }{3:to the More Auspicious;}",
     "words": [
       {
         "roman": "namaḥ",
@@ -27739,7 +27739,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tryambakaṃ yajāmahe sugandhiṃ puṣṭivardhanam",
-    "english": "{2:We worship }{0:the three-}{1:eyed one, }{3:sweet }{4:in fragrance, }{6:who makes }{5:abundance }{6:grow;}",
+    "english": "{2:We worship }{0,1:Tryambaka, }{3:sweet }{4:in fragrance, }{6:who makes }{5:abundance }{6:grow;}",
     "words": [
       {
         "roman": "try",
@@ -28889,7 +28889,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṣṇave",
-        "gloss": "to the all-pervading: dative",
+        "gloss": "to the all-pervading one; Viṣṇu: dative",
         "concept_key": "",
         "preserve_in_english": false
       },

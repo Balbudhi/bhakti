@@ -488,7 +488,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ekadanta gajavadana",
-    "english": "{0:One-Tusked One, }{1:Elephant-Faced One,}",
+    "english": "{0:Ekadanta, }{1:Gajavadana,}",
     "words": [
       {
         "roman": "ekadanta",
@@ -590,7 +590,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ekadanta",
-    "english": "{0:One-Tusked One!}",
+    "english": "{0:Ekadanta!}",
     "words": [
       {
         "roman": "ekadanta",
@@ -620,7 +620,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "laṁbodara gajānana",
-    "english": "{0:Great-Bellied One, }{1:Elephant-Faced One,}",
+    "english": "{0:Lambodara, }{1:Gajānana,}",
     "words": [
       {
         "roman": "laṁbodara",

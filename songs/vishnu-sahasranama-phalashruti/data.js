@@ -4517,7 +4517,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "padmapatraviśālākṣa padmanābha surottama",
-    "english": "{3:You whose eyes }{2:are wide }{0:as lotus }{1:petals, }{5:whose navel }{4:bore the lotus, }{7:highest }{6:of gods,}",
+    "english": "{3:You whose eyes }{2:are wide }{0:as lotus }{1:petals, }{4,5:Padmanābha, }{7:highest }{6:of gods,}",
     "words": [
       {
         "roman": "padma",
@@ -4551,7 +4551,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nābha",
-        "gloss": "O you from whose navel rises",
+        "gloss": "O you from whose navel the lotus rises; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5975,7 +5975,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namo 'stv anantāya sahasramūrtaye",
-    "english": "{0:Homage }{1:be }{2:to the Endless, }{4:whose forms }{3:are a thousand,}",
+    "english": "{0:Homage }{1:be }{2:to Ananta, }{4:whose forms }{3:are a thousand,}",
     "words": [
       {
         "roman": "namo",

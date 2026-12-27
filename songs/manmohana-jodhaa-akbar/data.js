@@ -50,7 +50,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "manmohanā",
-    "english": "{0:Enchanter of hearts!}",
+    "english": "{0:Manmohanā!}",
     "words": [
       {
         "roman": "manmohanā",

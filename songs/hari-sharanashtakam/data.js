@@ -274,7 +274,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaktiṃ gaṇeśam apare tu divākaraṃ vai",
-    "english": "{0:Śakti; }{3:and }{2:others still, }{1:Gaṇeśa, }{5:or indeed }{4:the Sun who makes the day.}",
+    "english": "{0:Śakti; }{3:and }{2:others still, }{1:Gaṇeśa, }{5:or indeed }{4:Divākara.}",
     "words": [
       {
         "roman": "śaktiṃ",

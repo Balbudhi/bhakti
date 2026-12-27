@@ -194,7 +194,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tripurāntaka madanadahana",
-    "english": "{1:ender }{0:of the three cities, }{3:burner }{2:of the god of desire,}",
+    "english": "{1:ender }{0:of the three cities, }{3:burner }{2:of Madana,}",
     "words": [
       {
         "roman": "tripur",
@@ -362,7 +362,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viśvanātha viśvambhara",
-    "english": "{1:Master }{0:of the universe, }{3:bearer }{2:of the universe,}",
+    "english": "{0,1:Viśvanātha, }{3:bearer }{2:of the universe,}",
     "words": [
       {
         "roman": "viśva",
@@ -372,7 +372,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nātha",
-        "gloss": "O protector, master; as one name, the Lord of Kāśī",
+        "gloss": "lord of the universe; Śiva of Kāśī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -482,7 +482,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paśupate pinākapate",
-    "english": "{1:lord }{0:of creatures, }{3:lord }{2:of the bow Pināka,}",
+    "english": "{0,1:Paśupati, }{3:lord }{2:of the bow Pināka,}",
     "words": [
       {
         "roman": "paśu",
@@ -492,7 +492,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pate",
-        "gloss": "O lord",
+        "gloss": "lord of creatures; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -914,7 +914,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dayādhīśa nīlakaṇṭha",
-    "english": "{1:sovereign }{0:of mercy, }{2:blue-}{3:throated one,}",
+    "english": "{1:sovereign }{0:of mercy, }{2,3:Nīlakaṇṭha,}",
     "words": [
       {
         "roman": "day",
@@ -936,7 +936,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṭha",
-        "gloss": "O you whose throat (is), from the poison",
+        "gloss": "whose throat turned blue from poison; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

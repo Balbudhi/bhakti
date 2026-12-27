@@ -742,7 +742,7 @@ window.SONG_LINES = {
   "tumko_he_natnagar": {
     "source": "तुमको हे नटनागर",
     "roman": "Tumako he naṭanāgar",
-    "english": "{0:You over, }{1:O }{2:matchless dancer?}",
+    "english": "{0:You over, }{1:O }{2:Naṭanāgar?}",
     "words": [
       {
         "roman": "tumako",
@@ -754,7 +754,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "naṭanāgar",
-        "gloss": "consummate dancer; Kṛṣṇa"
+        "gloss": "consummate dancer; Sāī addressed as Kṛṣṇa"
       }
     ],
     "sourceWords": [

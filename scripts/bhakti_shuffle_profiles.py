@@ -690,8 +690,27 @@ def _qualified(part, kind, reader, qualification, *, slug=None, taxonomy=None, p
     targeted = _method_domain(part, kind, reader, qualification)
     if targeted:
         rule = qualification['methods'][kind]
-        key = semantic_input_hash(reader, taxonomy) if taxonomy is not None else part.get('inputHash')
-        case = _language_case(rule, reader['SONG_META']['languages'], key, slug)
+        actual = semantic_input_hash(reader, taxonomy) if taxonomy is not None else None
+        revision = part.get('editorialTextRevision')
+        if revision is not None and not preflight:
+            # A language exception stays bound to the exact original assessment.
+            # A separate review must bind both the new input and its full receipt.
+            key = part.get('inputHash')
+            case = _language_case(rule, reader['SONG_META']['languages'], key, slug)
+            approval = case.get('textReview')
+            if (not isinstance(revision, dict) or not isinstance(approval, dict)
+                    or revision.get('originalInputHash') != key
+                    or not isinstance(approval.get('reason'), str) or not approval['reason'].strip()
+                    or (actual is not None and actual != revision.get('inputHash'))):
+                raise ValueError('qualification language text review required for this input')
+            for field in ('inputHash', 'evidenceHash'):
+                require_hash(approval.get(field), 'qualification language text ' + field)
+                if revision.get(field) != approval[field]:
+                    raise ValueError('qualification language text review differs from amendment')
+            part = {k: v for k, v in part.items() if k != 'editorialTextRevision'}
+        else:
+            key = actual if actual is not None else part.get('inputHash')
+            case = _language_case(rule, reader['SONG_META']['languages'], key, slug)
         review = part.get('review', {})
         if not preflight and (part.get('inputHash') != key or review.get('kind') != 'independent-model'
                               or review.get('recordHash') != case['recordHash']

@@ -351,7 +351,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Nandalālā jaya Gōpālā",
-    "english": "{0:Hail }{1:Nanda’s darling, }{2:hail }{3:Gopāla!}",
+    "english": "{0:Hail }{1:Nandalālā, }{2:hail }{3:Gopāla!}",
     "words": [
       {
         "roman": "Jaya",
@@ -410,7 +410,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Nandalālā jaya jaya",
-    "english": "{0:Hail }{1:Nanda’s darling, }{2:hail, }{3:hail!}",
+    "english": "{0:Hail }{1:Nandalālā, }{2:hail, }{3:hail!}",
     "words": [
       {
         "roman": "Jaya",
@@ -707,7 +707,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nandalālā Hari kā pyārā nāma hai",
-    "english": "{0:Nanda’s darling }{5:is }{1,2:Hari’s }{3:own dear }{4:name!}",
+    "english": "{0:Nandalālā }{5:is }{1,2:Hari’s }{3:own dear }{4:name!}",
     "words": [
       {
         "roman": "Nandalālā",
@@ -1442,7 +1442,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Giradhara Nāgara kahatī Mīrā Sūra kō Śyāmala bhāyā",
-    "english": "{0:“Mountain-Holder, }{1:clever charmer,” }{2:says }{3:Mīrā; }{4,5:Sūr }{7:lost his heart to }{6:the dark one,}",
+    "english": "{0:“Giridhara }{1:Nāgara,” }{2:says }{3:Mīrā; }{4,5:Sūr }{7:lost his heart to }{6:Śyāmala,}",
     "words": [
       {
         "roman": "Giradhara",
@@ -1452,7 +1452,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Nāgara",
-        "gloss": "clever, courtly lover",
+        "gloss": "clever, courtly lover; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1525,7 +1525,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sūra kō Śyāmala bhāyā",
-    "english": "{0,1:Sūr }{3:lost his heart to }{2:the dark one!}",
+    "english": "{0,1:Sūr }{3:lost his heart to }{2:Śyāmala!}",
     "words": [
       {
         "roman": "Sūra",
@@ -1738,7 +1738,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rādhā śakti binā na kōī Śyāmala darśana pāvē",
-    "english": "{2:Without }{0:Rādhā’s }{1:power }{3:no }{4:one }{7:gains }{6:the sight }{5:of the dark one,}",
+    "english": "{2:Without }{0:Rādhā’s }{1:power }{3:no }{4:one }{7:gains }{6:the sight }{5:of Śyāmala,}",
     "words": [
       {
         "roman": "Rādhā",
@@ -1815,7 +1815,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śyāmala darśana pāvē",
-    "english": "{2:gains }{1:the sight }{0:of the dark one;}",
+    "english": "{2:gains }{1:the sight }{0:of Śyāmala;}",
     "words": [
       {
         "roman": "Śyāmala",

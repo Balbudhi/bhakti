@@ -303,7 +303,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nārāyaṇapriyam anaṅgamadāpahāraṃ",
-    "english": "{1:beloved }{0:of Nārāyaṇa, }{4:who strips }{2:the Bodiless One }{3:of his arrogance:}",
+    "english": "{1:beloved }{0:of Nārāyaṇa, }{4:who strips }{2:Anaṅga }{3:of his arrogance:}",
     "words": [
       {
         "roman": "nārāyaṇa",
@@ -1887,7 +1887,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vairāgyaśāntinilayaṃ girijāsahāyam",
-    "english": "{2:the home }{0:of dispassion }{1:and peace, }{4:whose companion }{3:is the Mountain’s daughter,}",
+    "english": "{2:the home }{0:of dispassion }{1:and peace, }{4:whose companion }{3:is Girijā,}",
     "words": [
       {
         "roman": "vairāgya",

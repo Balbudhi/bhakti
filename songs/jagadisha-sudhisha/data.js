@@ -89,7 +89,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jagadīśa sudhīśa bhaveśa vibho",
-    "english": "{1:Lord }{0:of the world, }{3:Lord }{2:of the wise, }{5:Lord }{4:of becoming, }{6:all-pervading one,}",
+    "english": "{0,1:Jagadīśa, }{2,3:Sudhīśa, }{4,5:Bhaveśa, }{6:all-pervading one,}",
     "words": [
       {
         "roman": "jagad",
@@ -99,7 +99,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśa",
-        "gloss": "O Lord",
+        "gloss": "lord of the world; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -111,7 +111,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśa",
-        "gloss": "O Lord",
+        "gloss": "lord of the wise; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -123,7 +123,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eśa",
-        "gloss": "O Lord",
+        "gloss": "lord of becoming; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },

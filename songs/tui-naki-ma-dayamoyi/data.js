@@ -92,7 +92,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "daẏāmaẏī",
-        "gloss": "Full of Mercy; title of the Mother",
+        "gloss": "full of mercy; Mother Kālī",
         "concept_key": "",
         "preserve_in_english": false
       }

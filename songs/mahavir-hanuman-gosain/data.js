@@ -291,7 +291,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hṛdaya virājata avadha bihārī",
-    "english": "{0:in whose heart }{1:shines }{3:the One who delights }{2:in Avadh.}",
+    "english": "{0:in whose heart }{1:shines }{2:Avadh }{3:Bihārī.}",
     "words": [
       {
         "roman": "hṛdaya",
@@ -356,7 +356,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya jaya jaya bajaraṅga balī",
-    "english": "{0:Hail, }{1:hail, }{2:hail, }{4:mighty one }{3:with thunderbolt limbs!}",
+    "english": "{0:Hail, }{1:hail, }{2:hail, }{3:Bajaraṅga }{4:Balī!}",
     "words": [
       {
         "roman": "jaya",
@@ -378,13 +378,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bajaraṅga",
-        "gloss": "thunderbolt-limbed; the mighty hero of this song; Hanumān",
+        "gloss": "thunderbolt-limbed; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "balī",
-        "gloss": "mighty one",
+        "gloss": "mighty one; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -119,7 +119,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śendūr lāl caṛhāyo acchā gajamukh ko",
-    "english": "{3:Fine }{1:red }{0:vermilion }{2:has been applied }{5:to }{4:the Elephant-Faced One.}",
+    "english": "{3:Fine }{1:red }{0:vermilion }{2:has been applied }{5:to }{4:Gajamukh.}",
     "words": [
       {
         "roman": "śendūr",

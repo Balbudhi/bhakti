@@ -239,7 +239,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī kārtikeyo devatā",
-    "english": "{1:Kārttikeya }{0:the Master }{2:is its deity;}",
+    "english": "{1:Kārtikeya }{0:the Master }{2:is its deity;}",
     "words": [
       {
         "roman": "svāmī",
@@ -249,7 +249,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kārtikeyo",
-        "gloss": "child of the Kṛttikā foster-mothers; Śiva’s son; Kārttikeya",
+        "gloss": "child of the Kṛttikā foster-mothers; Śiva’s son, Skanda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -482,7 +482,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yogīśvaro mahāsenaḥ kārtikeyo'gninandanaḥ |",
-    "english": "{1:Lord }{0:of yogis, }{2:commander of a great }{3:army, }{4:Kārttikeya, }{5:Agni’s }{6:delight,}",
+    "english": "{1:Lord }{0:of yogis, }{2,3:Mahāsena, }{4:Kārtikeya, }{5:Agni’s }{6:delight,}",
     "words": [
       {
         "roman": "yog",
@@ -504,13 +504,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "senaḥ",
-        "gloss": "whose army is",
+        "gloss": "army; Skanda, commander of a great army",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kārtikeyo",
-        "gloss": "child of the Kṛttikā foster-mothers; Kārttikeya",
+        "gloss": "child of the Kṛttikā foster-mothers; Śiva’s son, Skanda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -571,7 +571,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "skandaḥ kumāraḥ senānīḥ svāmī śaṅkarasambhavaḥ ||",
-    "english": "{0:Skanda, }{1:forever young, }{2:general of the gods, }{3:the Master, }{5:born }{4:of Śaṅkara,}",
+    "english": "{0:Skanda, }{1:Kumāra, }{2:general of the gods, }{3:the Master, }{5:born }{4:of Śaṅkara,}",
     "words": [
       {
         "roman": "skandaḥ",
@@ -581,7 +581,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kumāraḥ",
-        "gloss": "the eternal youth",
+        "gloss": "the eternal youth; Skanda",
         "concept_key": "",
         "preserve_in_english": false
       },

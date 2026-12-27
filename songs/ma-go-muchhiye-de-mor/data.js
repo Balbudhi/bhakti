@@ -294,7 +294,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "duḥkhaharā",
-        "gloss": "Remover of Sorrow; title of the Mother",
+        "gloss": "remover of sorrow; Duḥkhaharā, Mother Kālī",
         "concept_key": "",
         "preserve_in_english": false
       }

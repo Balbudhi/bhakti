@@ -176,7 +176,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī sāīnāth mahārāj",
-    "english": "{0:glorious }{2:Lord }{1:Sāī, }{3:the great king,}",
+    "english": "{0:glorious }{1,2:Sāīnāth, }{3:the great king,}",
     "words": [
       {
         "roman": "śrī",
@@ -1058,7 +1058,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī sāīnāthāya namaḥ namaḥ",
-    "english": "{0:To glorious }{2:Lord }{1:Sāī, }{3:homage, }{4:homage;}",
+    "english": "{0:To glorious }{1,2:Sāīnātha, }{3:homage, }{4:homage;}",
     "words": [
       {
         "roman": "śrī",

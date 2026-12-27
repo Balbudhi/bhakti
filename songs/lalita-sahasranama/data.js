@@ -2456,7 +2456,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "japākusumabhāsurāṃ japavidhau smared ambikām",
-    "english": "{2:bright }{0:as the hibiscus }{1:flower: }{5:so remember }{6:the Mother }{4:while performing }{3:the repetition.}",
+    "english": "{2:bright }{0:as the hibiscus }{1:flower: }{5:so remember }{6:Ambikā }{4:while performing }{3:the repetition.}",
     "words": [
       {
         "roman": "japā",
@@ -2496,7 +2496,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ambikām",
-        "gloss": "dear Mother: accusative",
+        "gloss": "dear Mother; the Goddess Lalitā: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7250,7 +7250,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sudhāsāgaramadhyasthā kāmākṣī kāmadāyinī",
-    "english": "{3:dwelling }{2:in the middle }{0:of the nectar }{1:ocean, }{5:her eyes }{4:desire itself, }{7:giver }{6:of desires.}",
+    "english": "{3:dwelling }{2:in the middle }{0:of the nectar }{1:ocean, }{4,5:Kāmākṣī, }{7:giver }{6:of desires.}",
     "words": [
       {
         "roman": "sudhā",
@@ -7284,7 +7284,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ākṣī",
-        "gloss": "she whose eyes (are): Goddess of Kāñcī",
+        "gloss": "she whose eyes are desire itself; Goddess of Kāñcī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12476,7 +12476,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māheśvarī mahādevī mahālakṣmīr mṛḍapriyā",
-    "english": "{0:Maheśvara’s own, }{1:great }{2:Goddess, }{3:great }{4:Lakṣmī, }{6:beloved }{5:of gracious Śiva.}",
+    "english": "{0:Māheśvarī, }{1,2:Mahādevī, }{3,4:Mahālakṣmī, }{6:beloved }{5:of Mṛḍa.}",
     "words": [
       {
         "roman": "māheśvarī",
@@ -15452,7 +15452,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ambikānādinidhanā haribrahmendrasevitā",
-    "english": "{0:Mother, }{1:without beginning }{2:or end, }{6:served }{3:by Hari, }{4:Brahmā }{5:and Indra.}",
+    "english": "{0:Ambikā, }{1:without beginning }{2:or end, }{6:served }{3:by Hari, }{4:Brahmā }{5:and Indra.}",
     "words": [
       {
         "roman": "ambik",
@@ -29660,7 +29660,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maheśvarī mahākālī mahāgrāsā mahāśanā",
-    "english": "{0:Great sovereign, }{1:the great }{2:Kālī, }{3:great }{4:her mouthful, }{5:great }{6:her feast,}",
+    "english": "{0:Maheśvarī, }{1,2:Mahākālī, }{3:great }{4:her mouthful, }{5:great }{6:her feast,}",
     "words": [
       {
         "roman": "maheśvarī",

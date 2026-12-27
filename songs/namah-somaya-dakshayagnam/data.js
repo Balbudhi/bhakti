@@ -114,7 +114,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namaḥ somāya rudrāya",
-    "english": "{0:Homage }{1:to Umā’s companion, }{2:to Rudra,}",
+    "english": "{0:Homage }{1:to Soma, }{2:to Rudra,}",
     "words": [
       {
         "roman": "namaḥ",
@@ -216,7 +216,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prapadye’haṃ virūpākṣaṃ",
-    "english": "{1:I }{0:take refuge }{2:in the odd}{3:-eyed one,}",
+    "english": "{1:I }{0:take refuge }{2,3:in Virūpākṣa,}",
     "words": [
       {
         "roman": "prapadye",
@@ -232,13 +232,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "virūp",
-        "gloss": "odd, unlike others’, three in number",
+        "gloss": "unusual, unlike others’",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ākṣaṃ",
-        "gloss": "whose eyes are; Śiva: accusative",
+        "gloss": "whose eyes are three; Śiva: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -378,7 +378,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahādevāya vedhase",
-    "english": "{0:to the Great }{1:God, }{2:the Creator,}",
+    "english": "{0,1:to Mahādeva, }{2:the Creator,}",
     "words": [
       {
         "roman": "mahā",
@@ -388,7 +388,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devāya",
-        "gloss": "God; with mahā, a name of Śiva: dative",
+        "gloss": "God; Śiva: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -426,7 +426,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śambhave sthāṇave nityaṃ",
-    "english": "{2:always }{0:to Śambhu, }{1:the Unmoving,}",
+    "english": "{2:always }{0:to Śambhu, }{1:to Sthāṇu,}",
     "words": [
       {
         "roman": "śambhave",
@@ -528,7 +528,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hara hara mahādēva śambhō",
-    "english": "{0:Hara, }{1:Hara, }{2:Great God, }{3:Śambhu,}",
+    "english": "{0:Hara, }{1:Hara, }{2:Mahādēva, }{3:Śambhu,}",
     "words": [
       {
         "roman": "hara",
@@ -642,7 +642,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hara hara mahādēvā",
-    "english": "{0:Hara, }{1:Hara, }{2:Great God!}",
+    "english": "{0:Hara, }{1:Hara, }{2:Mahādēva!}",
     "words": [
       {
         "roman": "hara",
@@ -1194,7 +1194,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahādēvā",
-    "english": "{0:Great God!}",
+    "english": "{0:Mahādēva!}",
     "words": [
       {
         "roman": "mahādēvā",

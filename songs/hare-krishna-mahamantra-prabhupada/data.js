@@ -399,7 +399,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī advaita gadādhara śrīvāsādi gaurabhaktavṛnda",
-    "english": "{0:glorious }{1:Advaita, }{2:Gadādhara, }{3:Śrīvāsa }{4:and all }{5:the Golden One’s }{7:company }{6:of devotees.}",
+    "english": "{0:glorious }{1:Advaita, }{2:Gadādhara, }{3:Śrīvāsa }{4:and all }{5:Gaura’s }{7:company }{6:of devotees.}",
     "words": [
       {
         "roman": "śrī",

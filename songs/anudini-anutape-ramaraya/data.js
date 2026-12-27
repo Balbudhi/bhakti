@@ -498,7 +498,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raghupati mati mājhī āpulīśī karāvī",
-    "english": "{0:Lord of Raghu’s line, }{4:make }{2:my }{1:mind }{3:your own.}",
+    "english": "{0:Raghupati, }{4:make }{2:my }{1:mind }{3:your own.}",
     "words": [
       {
         "roman": "raghupati",
@@ -4042,7 +4042,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rāmī",
-        "gloss": "in Rāma",
+        "gloss": "in the delight of Raghu’s line; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },

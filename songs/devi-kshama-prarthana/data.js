@@ -600,7 +600,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aparādhaśataṃ kṛtvā jagadambeti coccaret |",
-    "english": "{1:When someone has committed }{0:a hundred offences }{3:and then cries, }{2:“Mother of the world!”}",
+    "english": "{1:When someone has committed }{0:a hundred offences }{3:and then cries, }{2:“Jagadambā!”}",
     "words": [
       {
         "roman": "aparādhaśataṃ",
@@ -616,7 +616,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagadambeti",
-        "gloss": "“Mother of the world!” thus",
+        "gloss": "Mother of the world; the Goddess invoked by name",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -756,7 +756,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāparādho'smi śaraṇaṃ prāptastvāṃ jagadambike |",
-    "english": "{0:I have offended;}{2: I have come}{2: to you}{1: for refuge,}{3: Mother of the world.}",
+    "english": "{0:I have offended;}{2: I have come}{2: to you}{1: for refuge,}{3: Jagadambikā.}",
     "words": [
       {
         "roman": "sāparādho'smi",
@@ -778,7 +778,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagadambike",
-        "gloss": "O Mother of the world",
+        "gloss": "Mother of the world; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -250,7 +250,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāndhā lagā kē bōlō jaya sāīṁnātha kī,",
-    "english": "{1,2:put }{0:your shoulder }{1:to it }{3:and shout }{4,6:victory to }{5:Lord Sāī.}",
+    "english": "{1,2:put }{0:your shoulder }{1:to it }{3:and shout }{4,6:victory to }{5:Sāīnātha.}",
     "words": [
       {
         "roman": "kāndhā",
@@ -345,7 +345,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāndhā lagā kē bōlō jaya sāīṁnātha kī,",
-    "english": "{1,2:put }{0:your shoulder }{1:to it }{3:and shout }{4,6:victory to }{5:Lord Sāī.}",
+    "english": "{1,2:put }{0:your shoulder }{1:to it }{3:and shout }{4,6:victory to }{5:Sāīnātha.}",
     "words": [
       {
         "roman": "kāndhā",
@@ -761,7 +761,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāīṁnātha, sāīṁnātha, sāīṁnātha",
-    "english": "{0:Lord Sāī, }{1:Lord Sāī, }{2:Lord Sāī!}",
+    "english": "{0:Sāīnātha, }{1:Sāīnātha, }{2:Sāīnātha!}",
     "words": [
       {
         "roman": "sāīṁnātha,",
@@ -1510,7 +1510,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadguru sāīṁnātha mahārāja kī jaya!",
-    "english": "{3,4:Victory to }{0:the True Guru, }{1:Lord Sāī, }{2:the Great King!}",
+    "english": "{3,4:Victory to }{0:the True Guru, }{1:Sāīnātha, }{2:the Great King!}",
     "words": [
       {
         "roman": "sadguru",

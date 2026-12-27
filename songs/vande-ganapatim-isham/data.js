@@ -510,7 +510,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sumukhaś caikadantaś ca",
-    "english": "{4:Both }{0:fair }{1:of face }{2:and single }{3:of tusk,}",
+    "english": "{0,1:Sumukha }{2:and }{2,3:Ekadanta }{4:too,}",
     "words": [
       {
         "roman": "su",
@@ -520,7 +520,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mukhaś",
-        "gloss": "whose face (is)",
+        "gloss": "one with a kindly face; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -532,7 +532,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dantaś",
-        "gloss": "whose tusk (is)",
+        "gloss": "one with a single tusk; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -570,11 +570,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kapilo gajakarṇakaḥ",
-    "english": "{0:tawny, }{2:with the ears }{1:of an elephant,}",
+    "english": "{0:Kapila, }{1,2:Gajakarṇaka,}",
     "words": [
       {
         "roman": "kapilo",
-        "gloss": "tawny, reddish-brown",
+        "gloss": "tawny, reddish-brown; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -586,7 +586,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karṇakaḥ",
-        "gloss": "whose ears (are)",
+        "gloss": "one with elephant ears; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -624,7 +624,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lambodaraś ca vikaṭo",
-    "english": "{0:pendulous }{1:of belly }{2:and }{3:vast,}",
+    "english": "{0,1:Lambodara }{2:and }{3:Vikaṭa,}",
     "words": [
       {
         "roman": "lamb",
@@ -634,7 +634,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "odaraś",
-        "gloss": "whose belly (is)",
+        "gloss": "one with a pendulous belly; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -646,7 +646,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vikaṭo",
-        "gloss": "vast, formidable",
+        "gloss": "vast, formidable; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -678,7 +678,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vighnanāśo vināyakaḥ",
-    "english": "{1:destroyer }{0:of obstacles, }{2:Vināyaka,}",
+    "english": "{0,1:Vighnanāśa, }{2:Vināyaka,}",
     "words": [
       {
         "roman": "vighna",
@@ -688,7 +688,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāśo",
-        "gloss": "destruction, destroyer",
+        "gloss": "destroyer of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -732,7 +732,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dhūmaketur gaṇādhyakṣo",
-    "english": "{1:whose banner }{0:is smoke, }{3:overseer }{2:of the gaṇas,}",
+    "english": "{0,1:Dhūmaketu, }{2,3:Gaṇādhyakṣa,}",
     "words": [
       {
         "roman": "dhūma",
@@ -742,7 +742,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ketur",
-        "gloss": "whose banner (is)",
+        "gloss": "one whose banner is smoke; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -754,7 +754,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādhyakṣo",
-        "gloss": "overseer, lord",
+        "gloss": "overseer of the hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -792,7 +792,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhālacandro gajānanaḥ",
-    "english": "{1:with the moon }{0:on his brow, }{3:with the face }{2:of an elephant.}",
+    "english": "{0,1:Bhālacandra, }{2,3:Gajānana.}",
     "words": [
       {
         "roman": "bhāla",
@@ -802,7 +802,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "candro",
-        "gloss": "who has the moon on",
+        "gloss": "one who wears the moon on his brow; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -814,7 +814,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānanaḥ",
-        "gloss": "whose face (is)",
+        "gloss": "one with an elephant’s face; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -876,7 +876,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ekadanta mahākāya lambodara gajānana",
-    "english": "{0:One-}{1:Tusked, }{2:Great-}{3:Bodied, }{4:Pendulous-}{5:Bellied, }{6:Elephant-}{7:Faced:}",
+    "english": "{0,1:Ekadanta, }{2,3:Mahākāya, }{4,5:Lambodara, }{6,7:Gajānana,}",
     "words": [
       {
         "roman": "eka",
@@ -886,7 +886,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "danta",
-        "gloss": "O you whose tusk (is)",
+        "gloss": "O one with a single tusk; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -898,7 +898,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāya",
-        "gloss": "O you whose body (is)",
+        "gloss": "O one of vast body; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -910,7 +910,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "odara",
-        "gloss": "O you whose belly (is)",
+        "gloss": "O one with a pendulous belly; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -922,7 +922,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānana",
-        "gloss": "O you whose face (is)",
+        "gloss": "O one with an elephant’s face; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -960,17 +960,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nirvighnaṃ kuru me deva",
-    "english": "{3:God, }{1:create }{2:for me }{0:freedom from obstacles}",
+    "english": "{3:O God, }{1:grant }{2:me }{0:freedom from obstacles}",
     "words": [
       {
         "roman": "nirvighnaṃ",
-        "gloss": "freedom from obstacles: accusative",
+        "gloss": "freedom from obstacles",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kuru",
-        "gloss": "make!",
+        "gloss": "grant; imperative",
         "concept_key": "",
         "preserve_in_english": false
       },

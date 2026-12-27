@@ -624,11 +624,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śyāma jagadabhirāma sāketadhāma",
-    "english": "{0:dark one, }{2:delight }{1:of the world, }{4:whose home }{3:is Sāketa!}",
+    "english": "{0:Śyāma, }{2:delight }{1:of the world, }{4:whose home }{3:is Sāketa!}",
     "words": [
       {
         "roman": "śyāma",
-        "gloss": "O dark one",
+        "gloss": "dark-hued one; Sītā’s bridegroom, Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -102,7 +102,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gajānanaṃ bhūtagaṇādisevitaṃ",
-    "english": "{0:To the elephant-}{1:faced one, }{5:attended }{3:by the hosts }{2:of spirits }{4:and others,}",
+    "english": "{0,1:Gajānana, }{5:attended }{3:by the hosts }{2:of spirits }{4:and others,}",
     "words": [
       {
         "roman": "gaj",
@@ -112,7 +112,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānanaṃ",
-        "gloss": "whose face (is); Gaṇeśa: accusative",
+        "gloss": "one whose face is an elephant’s; Gaṇeśa, accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -252,7 +252,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "umāsutaṃ śokavināśakāraṇaṃ",
-    "english": "{0:to Umā’s }{1:son, }{4:cause }{2:of sorrow’s }{3:destruction,}",
+    "english": "{0:Umā’s }{1:son, }{4:who brings }{3:an end }{2:to sorrow,}",
     "words": [
       {
         "roman": "umā",
@@ -324,7 +324,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namāmi vighneśvarapādapaṅkajam",
-    "english": "{0:I bow, }{4:to the lotus }{3:feet }{2:of the lord }{1:of obstacles.}",
+    "english": "{0:I bow to }{4:the lotus }{3:feet }{1,2:of Vighneśvara.}",
     "words": [
       {
         "roman": "namāmi",
@@ -340,7 +340,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eśvara",
-        "gloss": "lord; with “obstacles”: Gaṇeśa",
+        "gloss": "lord of obstacles; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },

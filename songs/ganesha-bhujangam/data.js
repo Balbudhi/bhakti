@@ -78,7 +78,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṇādhīśam īśānasūnuṃ tam īḍe",
-    "english": "{4:that }{1:Lord }{0:of the gaṇas, }{2:Īśāna’s }{3:son, }{5:I praise.}",
+    "english": "{4:that }{0,1:Gaṇādhīśa, }{2:Īśāna’s }{3:son, }{5:I praise.}",
     "words": [
       {
         "roman": "gaṇ",
@@ -88,7 +88,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādhīśam",
-        "gloss": "overlord: accusative",
+        "gloss": "overlord of the hosts; Gaṇeśa, accusative",
         "concept_key": "",
         "preserve_in_english": false
       },

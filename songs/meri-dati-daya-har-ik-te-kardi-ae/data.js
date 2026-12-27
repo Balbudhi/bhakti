@@ -70,7 +70,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaikārā Śerā̃vālī dā",
-    "english": "{0:Raise the cry of victory }{2:for }{1:the lion-riding Mother!}",
+    "english": "{0:Raise the cry of victory }{2:for }{1:Śerā̃vālī!}",
     "words": [
       {
         "roman": "Jaikārā",
@@ -1046,7 +1046,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Eh maiyā ādi kumārī, eh ho javālā Mahākālī",
-    "english": "{0:She is }{1:Mother, }{2:the primordial }{3:Maiden; }{4:she, }{5:oh, }{6:is the Flame, }{7:Mahākālī.}",
+    "english": "{0:She is }{1:Mother }{2:Ādi }{3:Kumārī; }{4:she, }{5:oh, }{6:is Jvālā, }{7:Mahākālī.}",
     "words": [
       {
         "roman": "Eh",
@@ -1065,7 +1065,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kumārī,",
-        "gloss": "maiden; Mother Goddess",
+        "gloss": "maiden; the Mother Goddess in her maiden form",
         "sourceTokenIndex": 3
       },
       {
@@ -1080,7 +1080,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "javālā",
-        "gloss": "flame; Mother Goddess",
+        "gloss": "flame; the Mother Goddess as fire",
         "sourceTokenIndex": 6
       },
       {
@@ -1146,7 +1146,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Eh maiyā ādi kumārī, eh ho javālā Mahākālī",
-    "english": "{0:She is }{1:Mother, }{2:the primordial }{3:Maiden; }{4:she, }{5:oh, }{6:is the Flame, }{7:Mahākālī.}",
+    "english": "{0:She is }{1:Mother }{2:Ādi }{3:Kumārī; }{4:she, }{5:oh, }{6:is Jvālā, }{7:Mahākālī.}",
     "words": [
       {
         "roman": "Eh",
@@ -1165,7 +1165,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kumārī,",
-        "gloss": "maiden; Mother Goddess",
+        "gloss": "maiden; the Mother Goddess in her maiden form",
         "sourceTokenIndex": 3
       },
       {
@@ -1180,7 +1180,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "javālā",
-        "gloss": "flame; Mother Goddess",
+        "gloss": "flame; the Mother Goddess as fire",
         "sourceTokenIndex": 6
       },
       {

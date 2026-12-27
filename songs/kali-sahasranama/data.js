@@ -89,7 +89,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śmaśānakālikā kālī bhadrakālī kapālinī",
-    "english": "{1:Kālikā }{0:of the cremation ground, }{2:Kālī, }{3:gracious }{4:Kālī, }{5:bearer of skulls,}",
+    "english": "{0,1:Śmaśānakālikā, }{2:Kālī, }{3,4:Bhadrakālī, }{5:bearer of skulls,}",
     "words": [
       {
         "roman": "śmaśāna",
@@ -173,7 +173,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "guhyakālī mahākālī kurukullā virodhinī",
-    "english": "{0:secret }{1:Kālī, }{2:great }{3:Kālī, }{4:Kurukullā, }{5:the opposer.}",
+    "english": "{0,1:Guhyakālī, }{2,3:Mahākālī, }{4:Kurukullā, }{5:the opposer.}",
     "words": [
       {
         "roman": "guhya",
@@ -257,7 +257,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kālikā kālarātriś ca mahākālanitambinī",
-    "english": "{0:Kālikā }{3:and }{2:the night }{1:of time’s ending, }{4:Mahākāla’s }{5:fair-hipped love,}",
+    "english": "{0:Kālikā }{3:and }{1,2:Kālarātri, }{4:Mahākāla’s }{5:fair-hipped love,}",
     "words": [
       {
         "roman": "kālikā",
@@ -273,7 +273,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rātriś",
-        "gloss": "night",
+        "gloss": "night of time’s ending; form of the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -347,7 +347,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kālabhairavabhāryā ca kulavartmaprakāśinī",
-    "english": "{3:and }{2:wife }{0:of the black }{1:Bhairava, }{6:she who lights }{4:the Kula }{5:path.}",
+    "english": "{3:and }{2:wife }{0,1:of Kālabhairava, }{6:she who lights }{4:the Kula }{5:path.}",
     "words": [
       {
         "roman": "kāla",
@@ -1013,7 +1013,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaumārī kulajā kṛṣṇā kṛṣṇadehā kṛśodarī",
-    "english": "{0:Kumāra’s power, }{2:daughter }{1:of the Kula, }{3:the black one, }{4:black }{5:in body, }{6:slender }{7:of waist,}",
+    "english": "{0:Kaumārī, }{2:daughter }{1:of the Kula, }{3:the black one, }{4:black }{5:in body, }{6:slender }{7:of waist,}",
     "words": [
       {
         "roman": "kaumārī",
@@ -1535,7 +1535,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "brāhmī nārāyaṇī bhadrā subhadrā bhaktavatsalā",
-    "english": "{0:Brahmā’s power, }{1:Nārāyaṇa’s power, }{2:gracious, }{3:most }{4:gracious, }{6:tender }{5:to her devotees.}",
+    "english": "{0:Brāhmī, }{1:Nārāyaṇī, }{2:gracious, }{3:most }{4:gracious, }{6:tender }{5:to her devotees.}",
     "words": [
       {
         "roman": "brāhmī",
@@ -1619,7 +1619,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māheśvarī ca cāmuṇḍā vārāhī nārasiṃhikā",
-    "english": "{0:The great Lord’s power }{1:and }{2:Cāmuṇḍā, }{3:the Boar’s power, }{4:the Man-Lion’s power,}",
+    "english": "{0:Māheśvarī }{1:and }{2:Cāmuṇḍā, }{3:Vārāhī, }{4:Nārasiṃhikā,}",
     "words": [
       {
         "roman": "māheśvarī",
@@ -1647,7 +1647,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nārasiṃhikā",
-        "gloss": "the Man-Lion’s power; one of the Mothers; Nārasiṃhī",
+        "gloss": "power of Viṣṇu as the Man-Lion; one of the Mothers; Nārasiṃhikā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5495,7 +5495,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāṇī buddhir mahālakṣmīr lakṣmīr nīlasarasvatī",
-    "english": "{0:speech, }{1:understanding, }{2:great }{3:Lakṣmī, }{4:Lakṣmī, }{5:the blue }{6:Sarasvatī.}",
+    "english": "{0:speech, }{1:understanding, }{2,3:Mahālakṣmī, }{4:Lakṣmī, }{5,6:Nīlasarasvatī.}",
     "words": [
       {
         "roman": "vāṇī",
@@ -13997,7 +13997,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "laghimā caiva gāyatrī sāvitrī bhuvaneśvarī",
-    "english": "{0:Weightlessness }{1:and also }{2:Gāyatrī, }{3:Sāvitrī, }{5:sovereign }{4:of the worlds,}",
+    "english": "{0:Weightlessness }{1:and also }{2:Gāyatrī, }{3:Sāvitrī, }{4,5:Bhuvaneśvarī,}",
     "words": [
       {
         "roman": "laghimā",

@@ -60,6 +60,38 @@ class EditorialTextRevisionTests(unittest.TestCase):
         self.assertEqual(profiles.reviewed_subject_tag_revision(self.root,'example',self.changed,
                          revised,prior_tags=['Guru']),revised['semantic']['subjectTagRevision'])
 
+    def test_exceptional_language_needs_two_exact_reviews_for_an_amendment(self):
+        self.reader['SONG_META']['languages'].append('Dogri')
+        part = self.record['semantic']
+        key = part['inputHash'] = profiles.semantic_input_hash(self.reader, self.taxonomy)
+        self.store(self.record)
+        case = dict(slug='example', languages=['Hindi', 'Dogri'], recordHash=part['review']['recordHash'],
+                    summaryHash=profiles.digest(part), review=dict(kind='assistant-source-review',
+                    verdict='accept-exact-input', reason='Reviewed the original bilingual text.'))
+        self.policy['methods']['semantic']['languageSupplements'] = {key: case}
+        self.save(profiles.POLICY, self.policy)
+        with self.assertRaisesRegex(ValueError, 'qualification'):
+            self.prepare()
+        self.changed['SONG_LINES']['a']['sourceLanguage'] = 'hi'
+        self.evidence = self.receipt()
+        self.save_receipt()
+        current = profiles.semantic_input_hash(self.changed, self.taxonomy)
+        case['textReview'] = dict(inputHash=current, evidenceHash=profiles.digest(self.evidence),
+                                  reason='The new English keeps the same inner focus.')
+        self.save(profiles.POLICY, self.policy)
+        revised = self.revise()
+        self.assertEqual(self.project(revised)['semantic']['status'], 'accepted')
+        for item, name in [(case, 'summaryHash'), (case['textReview'], 'inputHash'),
+                           (case['textReview'], 'evidenceHash'), (case['textReview'], 'reason')]:
+            with self.subTest(name=name), patch.dict(item, {name: ''}), self.assertRaises(ValueError):
+                self.project(revised)
+        bad = copy.deepcopy(self.changed)
+        bad['SONG_LINES']['a']['english'] = 'unreviewed change'
+        with self.assertRaises(ValueError):
+            self.project(revised, bad)
+        with self.assertRaises(ValueError):
+            self.project(self.record, self.changed)
+
     def test_empty_semantic_features_need_explicit_review_too(self):
         self.record['semantic'].update(features={'themes': [], 'actions': [], 'subjects': []},
                                        outcome='unknown',reason='No supported semantic features')

@@ -603,7 +603,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nānyā spṛhā raghupate hṛdaye'smadīye",
-    "english": "{3:In my heart, }{2:Lord of the Raghus, }{0:there is no other }{1:longing;}",
+    "english": "{3:In my heart, }{2:Raghupati, }{0:there is no other }{1:longing;}",
     "words": [
       {
         "roman": "nānyā",
@@ -962,11 +962,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raghupatipriyabhaktaṁ vātajātaṁ namāmi",
-    "english": "{0:the devotee dear to the Lord of the Raghus, }{1:the son of the Wind: }{2:I bow to him.}",
+    "english": "{0:the devotee dear to Raghupati, }{1:the son of the Wind: }{2:I bow to him.}",
     "words": [
       {
         "roman": "raghupatipriyabhaktaṁ",
-        "gloss": "devotee dear to the lord of the Raghus",
+        "gloss": "devotee dear to Rāma, lord of Raghu’s line; Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1420,7 +1420,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yaha kahi nāi sabanhi kahu~ māthā। caleu haraṣi hiya~ dhari raghunāthā ॥",
-    "english": "{0:With this }{1:said, }{2:he bowed }{5:his head }{3,4:to them all }{6:and set out }{7:gladly, }{9:holding }{10:the Lord of the Raghus }{8:in his heart.}",
+    "english": "{0:With this }{1:said, }{2:he bowed }{5:his head }{3,4:to them all }{6:and set out }{7:gladly, }{9:holding }{10:Raghunātha }{8:in his heart.}",
     "words": [
       {
         "roman": "yaha",
@@ -1676,7 +1676,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bāra bāra raghubīra sam̐bhārī। tarakeu pavanatanaya bala bhārī ॥",
-    "english": "{0:Again }{1:and again }{3:he called to mind }{2:the hero of the Raghus, }{5:and the son of the Wind }{4:sprang up }{7:with tremendous }{6:strength.}",
+    "english": "{0:Again }{1:and again }{3:he called to mind }{2:Raghuvīra, }{5:and the son of the Wind }{4:sprang up }{7:with tremendous }{6:strength.}",
     "words": [
       {
         "roman": "bāra",
@@ -1920,7 +1920,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jimi amogha raghupati kara bānā। ehī bhā~ti caleu hanumānā ॥",
-    "english": "{0:Like }{1:an unerring }{4:arrow }{2,3:from the Lord of the Raghus, }{5,6:just so }{8:Hanumān }{7:flew.}",
+    "english": "{0:Like }{1:an unerring }{4:arrow }{2,3:from Raghupati, }{5,6:just so }{8:Hanumān }{7:flew.}",
     "words": [
       {
         "roman": "jimi",
@@ -2033,7 +2033,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jalanidhi raghupati dūta bicārī। taiṃ maināka hohi śramahārī ॥",
-    "english": "{0:The ocean }{3:saw he was }{1:the Lord of the Raghus’ }{2:messenger: }{5:“Maināka, }{4,6:be the one }{7:to ease his weariness.”}",
+    "english": "{0:The ocean }{3:saw he was }{1:Raghupati’s }{2:messenger: }{5:“Maināka, }{4,6:be the one }{7:to ease his weariness.”}",
     "words": [
       {
         "roman": "jalanidhi",
@@ -6854,7 +6854,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raghubīra sara tīratha sarīranhi tyāgi gati paihahi~ sahī.",
-    "english": "{4:giving up }{3:their bodies }{2:at the holy ford }{1:of the arrows }{0:of the hero of the Raghus, }{7:they will surely }{6:find }{5:liberation.}",
+    "english": "{4:giving up }{3:their bodies }{2:at the holy ford }{1:of the arrows }{0:of Raghuvīra, }{7:they will surely }{6:find }{5:liberation.}",
     "words": [
       {
         "roman": "raghubīra",
@@ -11401,7 +11401,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jau raghubīra anugraha kīnhā. tau tumha mohi darasu haṭhi dīnhā ॥",
-    "english": "{1:The hero of the Raghus }{3:has been }{2:gracious, }{0,4:and so }{5:you }{8:came of your own accord }{9:and gave }{6:me }{7:the sight of you.”}",
+    "english": "{1:Raghuvīra }{3:has been }{2:gracious, }{0,4:and so }{5:you }{8:came of your own accord }{9:and gave }{6:me }{7:the sight of you.”}",
     "words": [
       {
         "roman": "jau",
@@ -11925,7 +11925,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "asa maiṁ adhama sakhā sunu mohū para raghubīra.",
-    "english": "{0:That is how }{2:low }{1:I am. }{4:Listen, }{3:friend: }{5,6:even on me }{7:the hero of the Raghus}",
+    "english": "{0:That is how }{2:low }{1:I am. }{4:Listen, }{3:friend: }{5,6:even on me }{7:Raghuvīra}",
     "words": [
       {
         "roman": "asa",
@@ -13026,7 +13026,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kṛsa tana sīsa jaṭā eka benī. japati hṛdayam̐ raghupati guna śrenī.",
-    "english": "{1:her body }{0:wasted, }{3:her matted hair }{4:in a single }{5:braid }{2:on her head, }{6:repeating }{7:in her heart }{10:all }{9:the virtues }{8:of the Lord of the Raghus.}",
+    "english": "{1:her body }{0:wasted, }{3:her matted hair }{4:in a single }{5:braid }{2:on her head, }{6:repeating }{7:in her heart }{10:all }{9:the virtues }{8:of Raghupati.}",
     "words": [
       {
         "roman": "kṛsa",
@@ -14264,7 +14264,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "asa mana samujhu kahati jānakī. khala sudhi nahiṁ raghubīra bāna kī.",
-    "english": "{2:Get }{0:that }{1:into your mind,” }{3:said }{4:Jānakī. }{5:“Villain, }{7:you have no }{6:idea }{9,10:of the arrows }{8:of the hero of the Raghus!}",
+    "english": "{2:Get }{0:that }{1:into your mind,” }{3:said }{4:Jānakī. }{5:“Villain, }{7:you have no }{6:idea }{9,10:of the arrows }{8:of Raghuvīra!}",
     "words": [
       {
         "roman": "asa",
@@ -15318,7 +15318,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caṁdrahāsa haru mama paritāpaṁ | raghupati biraha anala saṁjātaṁ ||",
-    "english": "{0:Candrahāsa, }{1:take away }{2:my }{3:burning pain, }{7:born of }{6:the fire }{5:of parting }{4:from the Lord of the Raghus!}",
+    "english": "{0:Candrahāsa, }{1:take away }{2:my }{3:burning pain, }{7:born of }{6:the fire }{5:of parting }{4:from Raghupati!}",
     "words": [
       {
         "roman": "caṁdrahāsa",
@@ -16728,7 +16728,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nagara phirī raghubīra dohāī | taba prabhu sītā boli paṭhāī ||",
-    "english": "{3:The rule }{2:of the hero of the Raghus }{1:was proclaimed }{0:through the city; }{4:then }{5:the Lord }{7,8:sent for }{6:Sītā.}",
+    "english": "{3:The rule }{2:of Raghuvīra }{1:was proclaimed }{0:through the city; }{4:then }{5:the Lord }{7,8:sent for }{6:Sītā.}",
     "words": [
       {
         "roman": "nagara",
@@ -19383,7 +19383,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jīti ko sakai ajaya raghurāī. māyā tẽ asi raci nahĩ jāī ..",
-    "english": "{1:“Who }{2:could }{0:defeat }{4:the king of the Raghus? }{3:He is unconquerable. }{9:No }{5,6:magic }{10:could }{8:make }{7:such a thing.”}",
+    "english": "{1:“Who }{2:could }{0:defeat }{4:Raghurāī? }{3:He is unconquerable. }{9:No }{5,6:magic }{10:could }{8:make }{7:such a thing.”}",
     "words": [
       {
         "roman": "jīti",
@@ -21103,7 +21103,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kōmalacita kṛpāla raghurāī. kapi kēhi hētu dharī niṭhurāī.",
-    "english": "{2:The king of the Raghus }{0:is tender-hearted }{1:and kind; }{3:monkey, }{4,5:why }{6:has he grown }{7:so hard?}",
+    "english": "{2:Raghurāī }{0:is tender-hearted }{1:and kind; }{3:monkey, }{4,5:why }{6:has he grown }{7:so hard?}",
     "words": [
       {
         "roman": "kōmalacita",
@@ -21216,7 +21216,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sahaja bāni sēvaka sukha dāyaka. kabahum̐ka surati karata raghunāyaka.",
-    "english": "{0:By }{1:his very nature }{4:he gives }{2:his servants }{3:joy: }{8:does the leader of the Raghus }{5:ever }{6,7:think of me?}",
+    "english": "{0:By }{1:his very nature }{4:he gives }{2:his servants }{3:joy: }{8:does Raghunāyaka }{5:ever }{6,7:think of me?}",
     "words": [
       {
         "roman": "sahaja",
@@ -21996,7 +21996,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raghupati kara sandēsu aba sunu jananī dhari dhīra.",
-    "english": "{5:Mother, }{6,7:take heart }{3:now }{4:and hear }{2:the message }{1:from }{0:the Lord of the Raghus.”}",
+    "english": "{5:Mother, }{6,7:take heart }{3:now }{4:and hear }{2:the message }{1:from }{0:Raghupati.”}",
     "words": [
       {
         "roman": "raghupati",
@@ -23467,7 +23467,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ura ānahu raghupati prabhutāī. suni mama bacana tajahu kadarāī.",
-    "english": "{0:Into your heart }{1:bring }{3:the majesty }{2:of the Lord of the Raghus; }{4:hear }{5:my }{6:words }{7:and have done with }{8:faintheartedness.}",
+    "english": "{0:Into your heart }{1:bring }{3:the majesty }{2:of Raghupati; }{4:hear }{5:my }{6:words }{7:and have done with }{8:faintheartedness.}",
     "words": [
       {
         "roman": "ura",
@@ -23574,7 +23574,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nisicara nikara pataṅga sama raghupati bāna kṛsānu.",
-    "english": "{0:The demon }{1:swarms }{3:are like }{2:moths, }{5:and the arrows }{4:of the Lord of the Raghus }{6:are fire.}",
+    "english": "{0:The demon }{1:swarms }{3:are like }{2:moths, }{5:and the arrows }{4:of Raghupati }{6:are fire.}",
     "words": [
       {
         "roman": "nisicara",
@@ -23776,7 +23776,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jauṁ raghubīra hoti sudhi pāī. karate nahiṁ bilaṁbu raghurāī.",
-    "english": "{0:If }{1:the hero of the Raghus }{2:had }{4:received }{3:news of you, }{8:the king of the Raghus }{5:would have lost }{6:no }{7:time.}",
+    "english": "{0:If }{1:Raghuvīra }{2:had }{4:received }{3:news of you, }{8:Raghurāī }{5:would have lost }{6:no }{7:time.}",
     "words": [
       {
         "roman": "jauṁ",
@@ -24145,7 +24145,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kachuka divasa jananī dharu dhīrā. kapinha sahita aihahiṁ raghubīrā.",
-    "english": "{0:For a few }{1:days, }{2:Mother, }{3:hold on }{4:to your courage: }{8:the hero of the Raghus }{7:will come }{6:with }{5:the monkeys,}",
+    "english": "{0:For a few }{1:days, }{2:Mother, }{3:hold on }{4:to your courage: }{8:Raghuvīra }{7:will come }{6:with }{5:the monkeys,}",
     "words": [
       {
         "roman": "kachuka",
@@ -25335,7 +25335,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ajara amara gunanidhi suta hohū. karahuṁ bahuta raghunāyaka chohū.",
-    "english": "{3:My son, }{4:be }{0:ageless, }{1:deathless, }{2:a treasury of virtues; }{7:may the leader of the Raghus }{5:show you }{6:great }{8:tenderness.”}",
+    "english": "{3:My son, }{4:be }{0:ageless, }{1:deathless, }{2:a treasury of virtues; }{7:may Raghunāyaka }{5:show you }{6:great }{8:tenderness.”}",
     "words": [
       {
         "roman": "ajara",
@@ -26341,7 +26341,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raghupati carana hṛdaya~ dhari tāta madhura phala khāhu.",
-    "english": "{3:hold }{1:the feet }{0:of the Lord of the Raghus }{2:in your heart, }{4:dear child, }{7:and eat }{5:the sweet }{6:fruit.”}",
+    "english": "{3:hold }{1:the feet }{0:of Raghupati }{2:in your heart, }{4:dear child, }{7:and eat }{5:the sweet }{6:fruit.”}",
     "words": [
       {
         "roman": "raghupati",
@@ -32894,7 +32894,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pranatapāla raghunāyaka karunā sindhu kharāri.",
-    "english": "{1:The leader of the Raghus }{0:guards all who bow to him; }{4:the foe of Khara }{3:is an ocean }{2:of mercy.}",
+    "english": "{1:Raghunāyaka }{0:guards all who bow to him; }{4:the foe of Khara }{3:is an ocean }{2:of mercy.}",
     "words": [
       {
         "roman": "pranatapāla",
@@ -34233,7 +34233,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhajahu rāma raghunāyaka kṛpā sindhu bhagavāna .",
-    "english": "{0:and worship }{1:Rāma, }{2:Leader of the Raghus, }{4:that ocean }{3:of mercy, }{5:the Blessed Lord.”}",
+    "english": "{0:and worship }{1:Rāma, }{2:Raghunāyaka, }{4:that ocean }{3:of mercy, }{5:the Blessed Lord.”}",
     "words": [
       {
         "roman": "bhajahu",
@@ -38305,7 +38305,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mātu mōhi dījē kachu cīnhā. jaisēṁ raghunāyaka mōhi dīnhā.",
-    "english": "{0:“Mother, }{2:give }{1:me }{3:some }{4:token, }{5:just as }{6:the leader of the Raghus }{8:gave }{7:me one.”}",
+    "english": "{0:“Mother, }{2:give }{1:me }{3:some }{4:token, }{5:just as }{6:Raghunāyaka }{8:gave }{7:me one.”}",
     "words": [
       {
         "roman": "mātu",
@@ -40144,7 +40144,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cale haraṣi raghunāyaka pāsā. pūm̐chata kahata navala itihāsā.",
-    "english": "{1:Gladly }{0:they set out }{3:to }{2:the leader of the Raghus, }{4:asking }{5:and telling }{6:the whole new }{7:story.}",
+    "english": "{1:Gladly }{0:they set out }{3:to }{2:Raghunāyaka, }{4:asking }{5:and telling }{6:the whole new }{7:story.}",
     "words": [
       {
         "roman": "cale",
@@ -41394,7 +41394,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "suni sugrīva bahuri tehi mile'ū. kapinha sahita raghupati pahiṁ cale'ū.",
-    "english": "{0:Hearing this, }{1:Sugrīva }{4:embraced }{3:him }{2:again }{6:and with }{5:the monkeys }{9:set out }{8:to }{7:the Lord of the Raghus.}",
+    "english": "{0:Hearing this, }{1:Sugrīva }{4:embraced }{3:him }{2:again }{6:and with }{5:the monkeys }{9:set out }{8:to }{7:Raghupati.}",
     "words": [
       {
         "roman": "suni",
@@ -41769,7 +41769,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prīti sahita saba bheṭe raghupati karunā puṃja.",
-    "english": "{4:The Lord of the Raghus, }{5,6:compassion itself, }{3:embraced }{2:them all }{1:with }{0:love}",
+    "english": "{4:Raghupati, }{5,6:compassion itself, }{3:embraced }{2:them all }{1:with }{0:love}",
     "words": [
       {
         "roman": "prīti",
@@ -41989,7 +41989,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jāmavaṃta kaha sunu raghurāyā. jā para nātha karahu tumha dāyā ॥",
-    "english": "{0:Jāmbavān }{1:said, }{2:“Listen, }{3:king of the Raghus: }{4,5:anyone to whom }{8:you }{7:show }{9:mercy, }{6:Lord,}",
+    "english": "{0:Jāmbavān }{1:said, }{2:“Listen, }{3:Raghurāya: }{4,5:anyone to whom }{8:you }{7:show }{9:mercy, }{6:Lord,}",
     "words": [
       {
         "roman": "jāmavaṃta",
@@ -42650,7 +42650,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pavanatanaya ke carita suhāe. jāmavaṃta raghupatihi sunāe ॥",
-    "english": "{4:Then Jāmbavān }{6:told }{5:the Lord of the Raghus }{3:the splendid }{2:deeds }{1:of }{0:the son of the Wind.}",
+    "english": "{4:Then Jāmbavān }{6:told }{5:Raghupati }{3:the splendid }{2:deeds }{1:of }{0:the son of the Wind.}",
     "words": [
       {
         "roman": "pavanatanaya",
@@ -43221,7 +43221,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "calata mohi cūṛāmani dīnhī. raghupati hṛdayaṃ lāi soi līnhī ॥",
-    "english": "{0:As I left, }{3:she gave }{1:me }{2:this jewel from her hair.” }{4:The Lord of the Raghus }{8:took }{7:it }{6:and held it to }{5:his heart.}",
+    "english": "{0:As I left, }{3:she gave }{1:me }{2:this jewel from her hair.” }{4:Raghupati }{8:took }{7:it }{6:and held it to }{5:his heart.}",
     "words": [
       {
         "roman": "calata",
@@ -46787,7 +46787,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "so saba tava pratāpa raghurāī. nātha na kachū mori prabhutāī ॥",
-    "english": "{1:all }{0:that }{2:was your }{3:power, }{4:king of the Raghus. }{6,7:None of it, }{5:Lord, }{8:was my }{9:own might.}",
+    "english": "{1:all }{0:that }{2:was your }{3:power, }{4:Raghurāī. }{6,7:None of it, }{5:Lord, }{8:was my }{9:own might.}",
     "words": [
       {
         "roman": "so",
@@ -47525,7 +47525,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yaha saṃvāda jāsu ura āvā. raghupati carana bhagati soi pāvā.",
-    "english": "{2:Anyone whose }{3:heart }{4:has taken in }{0:this }{1:conversation }{8,9:has found }{7:devotion }{6:to the feet }{5:of the Lord of the Raghus.}",
+    "english": "{2:Anyone whose }{3:heart }{4:has taken in }{0:this }{1:conversation }{8,9:has found }{7:devotion }{6:to the feet }{5:of Raghupati.}",
     "words": [
       {
         "roman": "yaha",
@@ -47781,7 +47781,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "taba raghupati kapipatihi bolāvā. kahā calaiṃ kara karahu banāvā.",
-    "english": "{0:Then }{1:the Lord of the Raghus }{3:sent for }{2:the monkey king }{4:and said, }{7:“Make }{8:ready }{5,6:to march.}",
+    "english": "{0:Then }{1:Raghupati }{3:sent for }{2:the monkey king }{4:and said, }{7:“Make }{8:ready }{5,6:to march.}",
     "words": [
       {
         "roman": "taba",
@@ -50232,7 +50232,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raghubīra rucira prayāna prasthiti jāni parama suhāvanī.",
-    "english": "{4:Knowing }{1:the radiant }{2:march }{3:and setting out }{0:of the hero of the Raghus }{5:to be the loveliest }{6:of sights,}",
+    "english": "{4:Knowing }{1:the radiant }{2:march }{3:and setting out }{0:of Raghuvīra }{5:to be the loveliest }{6:of sights,}",
     "words": [
       {
         "roman": "raghubīra",
@@ -54744,7 +54744,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saba parihari raghubīrahi bhajahu bhajahiṁ jehi saṁta",
-    "english": "{1:Leave }{0:them all }{3:and worship }{2:the hero of the Raghus, }{5:whom }{6:the saints }{4:worship.}",
+    "english": "{1:Leave }{0:them all }{3:and worship }{2:Raghuvīra, }{5:whom }{6:the saints }{4:worship.}",
     "words": [
       {
         "roman": "saba",
@@ -55309,7 +55309,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tāhi bayaru taji nāia māthā. pranatārati bhaṁjana raghunāthā ॥",
-    "english": "{2:give up }{1:this enmity }{3:and bow }{4:your head }{0:to him; }{7:the Lord of the Raghus }{6:breaks }{5:the pain of those who bow to him.}",
+    "english": "{2:give up }{1:this enmity }{3:and bow }{4:your head }{0:to him; }{7:Raghunātha }{6:breaks }{5:the pain of those who bow to him.}",
     "words": [
       {
         "roman": "tāhi",
@@ -58774,7 +58774,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mai raghubīra sarana aba jāuṁ dēhu jani khōri",
-    "english": "{3:Now }{0:I }{4:go }{2:to the shelter }{1:of the hero of the Raghus; }{6:do not }{5,7:blame me.”}",
+    "english": "{3:Now }{0:I }{4:go }{2:to the shelter }{1:of Raghuvīra; }{6:do not }{5,7:blame me.”}",
     "words": [
       {
         "roman": "mai",
@@ -59244,7 +59244,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caleu haraṣi raghunāyaka pāhīṁ. karata manōratha bahu mana māhīṁ ॥",
-    "english": "{1:Rejoicing, }{0:Vibhīṣaṇa set out }{3:for }{2:the leader of the Raghus, }{4:dreaming }{6:many }{5:dreams }{8:in }{7:his heart:}",
+    "english": "{1:Rejoicing, }{0:Vibhīṣaṇa set out }{3:for }{2:Raghunāyaka, }{4:dreaming }{6:many }{5:dreams }{8:in }{7:his heart:}",
     "words": [
       {
         "roman": "caleu",
@@ -59714,7 +59714,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hara ura sara sarōja pada jēī. ahōbhāgya mai dēkhihauṁ tēī ॥",
-    "english": "{5:the very }{4:feet }{3:that are lotuses }{2:in the lake }{0:of Śiva’s }{1:heart: }{6:what luck is mine, }{7:that I }{8:will see }{9:those very feet!}",
+    "english": "{5:the very }{4:feet }{3:that are lotuses }{2:in the lake }{0:of Hara’s }{1:heart: }{6:what luck is mine, }{7:that I }{8:will see }{9:those very feet!}",
     "words": [
       {
         "roman": "hara",
@@ -60416,7 +60416,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaha sugrīva sunahu raghurāī. āvā milana dasānana bhāī ॥",
-    "english": "{1:Sugrīva }{0:said, }{2:“Listen, }{3:king of the Raghus: }{6:the Ten-Headed One’s }{7:brother }{4:has come }{5:to meet you.”}",
+    "english": "{1:Sugrīva }{0:said, }{2:“Listen, }{3:Raghurāī: }{6:the Ten-Headed One’s }{7:brother }{4:has come }{5:to meet you.”}",
     "words": [
       {
         "roman": "kaha",
@@ -62576,7 +62576,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sādara tēhi āgēṁ kari bānara. calē jahām̐ raghupati karunākara ..",
-    "english": "{0:With respect }{4:the monkeys }{3:put }{1:him }{2:in front }{5:and went }{6:to where }{7:the Lord of the Raghus was, }{8:that mine of compassion.}",
+    "english": "{0:With respect }{4:the monkeys }{3:put }{1:him }{2:in front }{5:and went }{6:to where }{7:Raghupati was, }{8:that mine of compassion.}",
     "words": [
       {
         "roman": "sādara",
@@ -63659,7 +63659,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "trāhi trāhi ārati harana sarana sukhada raghubīra.",
-    "english": "{0:Save me, }{1:save me, }{3:you who take away }{2:suffering }{5:and give joy }{4:to those you shelter, }{6:hero of the Raghus!”}",
+    "english": "{0:Save me, }{1:save me, }{3:you who take away }{2:suffering }{5:and give joy }{4:to those you shelter, }{6:Raghuvīra!”}",
     "words": [
       {
         "roman": "trāhi",
@@ -64695,7 +64695,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aba pada dēkhi kusala raghurāyā. jauṁ tumha kīnha jāni jana dāyā.",
-    "english": "{0:“Now }{2:that I have seen }{1:your feet, }{3:all is well, }{4:king of the Raghus, }{5:since }{6:you }{8:have known me }{9:as your own }{7:and shown me }{10:mercy.}",
+    "english": "{0:“Now }{2:that I have seen }{1:your feet, }{3:all is well, }{4:Raghurāya, }{5:since }{6:you }{8:have known me }{9:as your own }{7:and shown me }{10:mercy.}",
     "words": [
       {
         "roman": "aba",
@@ -65231,7 +65231,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaba lagi ura na basata raghunāthā. dharēṁ cāpa sāyaka kaṭi bhāthā.",
-    "english": "{0,1:as }{5:the Lord of the Raghus }{3:does not }{4:live }{2:there }{6:holding }{7:his bow }{8:and arrow, }{10:his quiver }{9:at his waist.}",
+    "english": "{0,1:as }{5:Raghunātha }{3:does not }{4:live }{2:there }{6:holding }{7:his bow }{8:and arrow, }{10:his quiver }{9:at his waist.}",
     "words": [
       {
         "roman": "jaba",

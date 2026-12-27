@@ -36,7 +36,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v1-d": "In the Śiva Purāṇa, the demons’ three cities come together after a thousand years. At that instant Śiva burns all three with a single arrow."
+  }
 };
 
 window.SONG_LINES = {
@@ -350,7 +353,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cūḍa",
-        "gloss": "who has as his crest",
+        "gloss": "wearing as a crest; Candracūḍa, Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -412,7 +415,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "īśa girīśa puraārī śambhō",
-    "english": "{0:Sovereign, }{1:Lord of the Mountain, }{3:foe }{2:of the three cities, }{4:Śambhu!}",
+    "english": "{0:Sovereign, }{1:Girīśa, }{3:foe }{2:of the three cities, }{4:Śambhu!}",
     "words": [
       {
         "roman": "īśa",
@@ -544,7 +547,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahāliṅga smaragarvavibhaṅgā",
-    "english": "{0:great }{1:liṅga, }{4:shatterer }{2:of Desire’s }{3:pride,}",
+    "english": "{0:great }{1:liṅga, }{4:shatterer }{2:of Smara’s }{3:pride,}",
     "words": [
       {
         "roman": "mahā",

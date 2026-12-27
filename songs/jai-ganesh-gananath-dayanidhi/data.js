@@ -73,7 +73,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ā... jaya gaṇēśa gaṇanā...tha",
-    "english": "{0:Ā… }{1:Victory to }{2:Gaṇeśa, }{3:lord of the hosts…}",
+    "english": "{0:Ā… }{1:Victory to }{2:Gaṇeśa, }{3:Gaṇanātha…}",
     "words": [
       {
         "roman": "Ā...",
@@ -132,7 +132,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya gaṇēśa gaṇanāthā dayānidhi",
-    "english": "{0:Victory to }{1:Gaṇeśa, }{2:lord of the hosts, }{3:treasury of compassion!}",
+    "english": "{0:Victory to }{1:Gaṇeśa, }{2:Gaṇanātha, }{3:treasury of compassion!}",
     "words": [
       {
         "roman": "Jaya",
@@ -386,7 +386,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya gaṇēśa gaṇanā...tha",
-    "english": "{0:Victory to }{1:Gaṇeśa, }{2:lord of the hosts…}",
+    "english": "{0:Victory to }{1:Gaṇeśa, }{2:Gaṇanātha…}",
     "words": [
       {
         "roman": "Jaya",
@@ -433,7 +433,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Lambōdara gajavadana manōharā",
-    "english": "{0:Great-bellied, }{1:elephant-faced, }{2:stealer of hearts,}",
+    "english": "{0:Lambodara, }{1:Gajavadana, }{2:stealer of hearts,}",
     "words": [
       {
         "roman": "Lambōdara",
@@ -443,7 +443,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gajavadana",
-        "gloss": "elephant-faced",
+        "gloss": "elephant-faced one; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -474,7 +474,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Lambōdara... ā...",
-    "english": "{0:Great-bellied one… }{1:ā…}",
+    "english": "{0:Lambodara… }{1:ā…}",
     "words": [
       {
         "roman": "Lambōdara...",
@@ -1054,7 +1054,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gaṇanā...tha",
-    "english": "{0:Lord of the hosts…}",
+    "english": "{0:Gaṇanātha…}",
     "words": [
       {
         "roman": "Gaṇanā...tha",

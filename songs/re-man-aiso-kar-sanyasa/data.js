@@ -433,11 +433,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "Gobind",
-        "gloss": "finder of cattle, a name of Kṛṣṇa; the tenth Gurū; Gobind"
+        "gloss": "finder of cattle; tenth Sikh Gurū; Gobind Siṅgh"
       },
       {
         "roman": "Siṅgh",
-        "gloss": "lion; the tenth Gurū’s name; Siṅgh"
+        "gloss": "lion; tenth Sikh Gurū; Gobind Siṅgh"
       },
       {
         "roman": "sāhib",

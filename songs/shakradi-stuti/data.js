@@ -93,11 +93,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śakrādayaḥ suragaṇā nihate 'tivīrye",
-    "english": "{1:Led }{0:by Indra, }{3:the hosts }{2:of gods, }{4:when he was slain }{5:whose might surpassed all,}",
+    "english": "{1:Led }{0:by Śakra, }{3:the hosts }{2:of gods, }{4:when he was slain }{5:whose might surpassed all,}",
     "words": [
       {
         "roman": "śakr",
-        "gloss": "the mighty king of the gods; Indra",
+        "gloss": "the mighty one; king of the gods; Indra",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -639,7 +639,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tām ambikām akhiladevamaharṣipūjyāṃ",
-    "english": "{0:her, }{1:the Mother }{6:to be worshipped }{2:by all }{3:the gods }{4:and the great }{5:seers,}",
+    "english": "{0:her, }{1:Ambikā, }{6:to be worshipped }{2:by all }{3:the gods }{4:and the great }{5:seers,}",
     "words": [
       {
         "roman": "tām",
@@ -7725,7 +7725,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śūlena pāhi no devi pāhi khaḍgena cāmbike",
-    "english": "{0:With your spear }{1:protect }{2:us, }{3:O Goddess, }{6:and }{4:protect us }{5:with your sword, }{7:O Mother;}",
+    "english": "{0:With your spear }{1:protect }{2:us, }{3:O Goddess, }{6:and }{4:protect us }{5:with your sword, }{7:O Ambikā;}",
     "words": [
       {
         "roman": "śūlena",
@@ -8331,7 +8331,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "khaḍgaśūlagadādīni yāni cāstrāṇi te 'mbike",
-    "english": "{5:And }{4:whatever }{6:weapons }{7:are yours, }{0:sword, }{1:spear, }{2:mace }{3:and the rest, }{8:O Mother,}",
+    "english": "{5:And }{4:whatever }{6:weapons }{7:are yours, }{0:sword, }{1:spear, }{2:mace }{3:and the rest, }{8:O Ambikā,}",
     "words": [
       {
         "roman": "khaḍga",

@@ -91,7 +91,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nṛsiṃhakavacaṃ vakṣye prahlādenoditaṃ purā",
-    "english": "{2:I shall speak }{1:the armour }{0:of the Man-Lion, }{4:uttered }{5:long ago }{3:by Prahlāda,}",
+    "english": "{2:I shall speak }{1:the armour }{0:of Nṛsiṃha, }{4:uttered }{5:long ago }{3:by Prahlāda,}",
     "words": [
       {
         "roman": "nṛsiṃha",
@@ -385,7 +385,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dhyātvā nṛsiṃhaṃ deveśaṃ hemasiṃhāsanasthitam",
-    "english": "{0:Meditating }{1:on the Man-Lion, }{3:Lord }{2:of gods, }{6:seated }{4:on a golden }{5:throne,}",
+    "english": "{0:Meditating }{1:on Nṛsiṃha, }{3:Lord }{2:of gods, }{6:seated }{4:on a golden }{5:throne,}",
     "words": [
       {
         "roman": "dhyātvā",
@@ -1351,7 +1351,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nṛsiṃho me śiraḥ pātu lokarakṣātmasambhavaḥ",
-    "english": "{0:May the Man-Lion, }{7:born }{6:of himself }{5:to guard }{4:the world, }{3:protect }{1:my }{2:head;}",
+    "english": "{0:May Nṛsiṃha, }{7:born }{6:of himself }{5:to guard }{4:the world, }{3:protect }{1:my }{2:head;}",
     "words": [
       {
         "roman": "nṛsiṃho",
@@ -1579,7 +1579,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nṛsiṃho me dṛśau pātu somasūryāgnilocanaḥ",
-    "english": "{0:may the Man-Lion, }{7:whose eyes }{4:are moon, }{5:sun }{6:and fire, }{3:protect }{1:my }{2:two eyes;}",
+    "english": "{0:may Nṛsiṃha, }{7:whose eyes }{4:are moon, }{5:sun }{6:and fire, }{3:protect }{1:my }{2:two eyes;}",
     "words": [
       {
         "roman": "nṛsiṃho",
@@ -1909,7 +1909,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvavidyādhipaḥ pātu nṛsiṃho rasanāṃ mama",
-    "english": "{4:may the Man-Lion, }{2:sovereign }{0:of all }{1:knowledge, }{3:protect }{6:my }{5:tongue;}",
+    "english": "{4:may Nṛsiṃha, }{2:sovereign }{0:of all }{1:knowledge, }{3:protect }{6:my }{5:tongue;}",
     "words": [
       {
         "roman": "sarva",
@@ -2113,7 +2113,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nṛsiṃhaḥ pātu me kaṇṭhaṃ skandhau bhūbharaṇāntakṛt",
-    "english": "{0:may the Man-Lion }{1:protect }{2:my }{3:throat; }{8:he who makes }{7:an end }{5:of earth’s }{6:burden, }{4:my shoulders;}",
+    "english": "{0:may Nṛsiṃha }{1:protect }{2:my }{3:throat; }{8:he who makes }{7:an end }{5:of earth’s }{6:burden, }{4:my shoulders;}",
     "words": [
       {
         "roman": "nṛsiṃhaḥ",
@@ -2227,7 +2227,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "divyāstraśobhitabhujo nṛsiṃhaḥ pātu me bhujau",
-    "english": "{4:may the Man-Lion, }{3:his arms }{2:adorned }{0:with heavenly }{1:weapons, }{5:protect }{6:my }{7:two arms;}",
+    "english": "{4:may Nṛsiṃha, }{3:his arms }{2:adorned }{0:with heavenly }{1:weapons, }{5:protect }{6:my }{7:two arms;}",
     "words": [
       {
         "roman": "divy",
@@ -2329,7 +2329,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karau me devavarado nṛsiṃhaḥ pātu sarvataḥ",
-    "english": "{4:may the Man-Lion, }{3:giver of boons }{2:to the gods, }{5:protect }{1:my }{0:hands }{6:on every side;}",
+    "english": "{4:may Nṛsiṃha, }{3:giver of boons }{2:to the gods, }{5:protect }{1:my }{0:hands }{6:on every side;}",
     "words": [
       {
         "roman": "karau",
@@ -3067,7 +3067,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaṅghe pātu dharābhārahartā yo 'sau nṛkesarī",
-    "english": "{6:may that }{7:maned Man-Lion }{5:who }{4:takes away }{2:the earth’s }{3:burden }{1:protect }{0:the shins;}",
+    "english": "{6:may that }{7:Nṛkesarī }{5:who }{4:takes away }{2:the earth’s }{3:burden }{1:protect }{0:the shins;}",
     "words": [
       {
         "roman": "jaṅghe",
@@ -3113,7 +3113,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nṛkesarī",
-        "gloss": "Man-Lion with the mane; Nṛsiṃha",
+        "gloss": "man-lion with a mane; Nṛsiṃha, Viṣṇu’s form",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3691,7 +3691,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nṛsiṃhaḥ pātu vāyavyāṃ saumyāṃ bhīṣaṇavigrahaḥ",
-    "english": "{0:may the Man-Lion }{1:protect }{2:in the northwest, }{5:his form }{4:terrifying, }{3:in the gentle north;}",
+    "english": "{0:may Nṛsiṃha }{1:protect }{2:in the northwest, }{5:his form }{4:terrifying, }{3:in the gentle north;}",
     "words": [
       {
         "roman": "nṛsiṃhaḥ",
@@ -3871,7 +3871,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṃsārabhayataḥ pātu mṛtyor mṛtyur nṛkesarī",
-    "english": "{5:may the maned Man-Lion, }{4:death }{3:of death, }{2:protect }{1:from the terror }{0:of birth after birth.}",
+    "english": "{5:may Nṛkesarī, }{4:death }{3:of death, }{2:protect }{1:from the terror }{0:of birth after birth.}",
     "words": [
       {
         "roman": "saṃsāra",
@@ -3905,7 +3905,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nṛkesarī",
-        "gloss": "Man-Lion with the mane; Nṛsiṃha",
+        "gloss": "man-lion with a mane; Nṛsiṃha, Viṣṇu’s form",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3955,7 +3955,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "idaṃ nṛsiṃhakavacaṃ prahlādamukhamaṇḍitam",
-    "english": "{0:This }{2:armour }{1:of the Man-Lion, }{5:adorned }{3:by Prahlāda’s }{4:mouth:}",
+    "english": "{0:This }{2:armour }{1:of Nṛsiṃha, }{5:adorned }{3:by Prahlāda’s }{4:mouth:}",
     "words": [
       {
         "roman": "idaṃ",
@@ -5665,7 +5665,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prāśayed yaṃ naraṃ mantraṃ nṛsiṃhadhyānam ācaret",
-    "english": "{3:this mantra, }{1:whatever }{2:person }{0:one gives it to drink, }{6:let one practise }{5:meditation }{4:on the Man-Lion:}",
+    "english": "{3:this mantra, }{1:whatever }{2:person }{0:one gives it to drink, }{6:let one practise }{5:meditation }{4:on Nṛsiṃha:}",
     "words": [
       {
         "roman": "prāśayed",
@@ -5869,7 +5869,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kim atra bahunoktena nṛsiṃhasadṛśo bhavet",
-    "english": "{0:What need }{1:here }{3:of saying }{2:much? }{6:One would become }{5:like }{4:the Man-Lion;}",
+    "english": "{0:What need }{1:here }{3:of saying }{2:much? }{6:One would become }{5:like }{4:Nṛsiṃha;}",
     "words": [
       {
         "roman": "kim",
@@ -6499,7 +6499,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "iti śrībrahmāṇḍapurāṇe prahlādoktaṃ śrīnṛsiṃhakavacaṃ sampūrṇam",
-    "english": "{0:Thus }{1:in the glorious }{2:Brahmāṇḍa }{3:Purāṇa }{6:the glorious }{8:armour }{7:of the Man-Lion }{5:spoken }{4:by Prahlāda }{9:is complete.}",
+    "english": "{0:Thus }{1:in the glorious }{2:Brahmāṇḍa }{3:Purāṇa }{6:the glorious }{8:armour }{7:of Nṛsiṃha }{5:spoken }{4:by Prahlāda }{9:is complete.}",
     "words": [
       {
         "roman": "iti",

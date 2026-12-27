@@ -2121,7 +2121,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śiv",
-        "gloss": "of Śiva"
+        "gloss": "of the Auspicious One; Śiva"
       },
       {
         "roman": "ādi",

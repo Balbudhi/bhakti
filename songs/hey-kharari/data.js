@@ -576,7 +576,7 @@ window.SONG_LINES = {
   "l07": {
     "source": "हे खरारी, दूषणारी, रावणारी, राम",
     "roman": "he kharārī dūṣaṇārī rāvaṇārī rām",
-    "english": "{0:O }{1:Foe of Khara, }{2:Foe of Dūṣaṇa, }{3:Foe of Rāvaṇa, }{4:Rāma!}",
+    "english": "{0:O }{1:Kharārī, }{2:Dūṣaṇārī, }{3:Rāvaṇārī, }{4:Rāma!}",
     "words": [
       {
         "roman": "he",

@@ -256,7 +256,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nīlakaṃṭha triśūla ḍamaru hastālaṃkṛta rakṣa",
-    "english": "{0:Blue-throated one,}{1: trident}{2: and drum}{3: gracing your hands,}{4: protect me,}",
+    "english": "{0:Nīlakaṇṭha,}{1: trident}{2: and drum}{3: gracing your hands,}{4: protect me,}",
     "words": [
       {
         "roman": "nīlakaṃṭha",
@@ -472,7 +472,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakumī",
-        "gloss": "of Lakṣmī"
+        "gloss": "of the Goddess of prosperity; Lakṣmī"
       },
       {
         "roman": "śana",
@@ -608,11 +608,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāsavanuta haridāsa īśa kailāsavāsa dēva",
-    "english": "{0:Praised by Indra,}{1: servant of Hari,}{2: Lord,}{4: god}{3: at home on Kailāsa,}",
+    "english": "{0:Praised by Vāsava,}{1: servant of Hari,}{2: Lord,}{4: god}{3: at home on Kailāsa,}",
     "words": [
       {
         "roman": "vāsavanuta",
-        "gloss": "praised by Vāsava, Indra"
+        "gloss": "praised by the Lord of the Vasus; Indra"
       },
       {
         "roman": "haridāsa",
@@ -670,7 +670,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dāśarathiya upāsaka sujanara pōṣipa prabhāva",
-    "english": "{1:worshipper}{0: of Daśaratha’s son,}{4: your power}{3: cares for}{2: the good.}",
+    "english": "{1:worshipper}{0: of Dāśarathi,}{4: your power}{3: cares for}{2: the good.}",
     "words": [
       {
         "roman": "dāśarathiya",
@@ -918,7 +918,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hattira karedu apatyanaṃte poreyuttirō trinētra",
-    "english": "{1:Call me}{0: close}{3: and keep me safe,}{2: like your own child,}{4: three-eyed Lord.}",
+    "english": "{1:Call me}{0: close}{3: and keep me safe,}{2: like your own child,}{4: Trinētra.}",
     "words": [
       {
         "roman": "hattira",

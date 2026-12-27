@@ -103,6 +103,11 @@
             "kind": "assistant-source-review",
             "verdict": "accept-exact-input",
             "reason": "Across all 25 lines the speaker addresses the Mother of the mountain and Lion Rider. Her silence, the undyed robe and locked doors support longing and petition. The appeal asks for grace alone. The outer victory calls support praise. The clipped final syllable establishes no other subject."
+          },
+          "textReview": {
+            "inputHash": "e0126aba44a65fc59c61df794d21715b02f6b4624102f82040011518d285812f",
+            "evidenceHash": "df0e574051482f4cc561c02016a7e3fc730bfe6505f54eceb82fc718255f8982",
+            "reason": "Reviewed all 25 lines against the original assessment. Only the English for the two linked addresses to Vaiṣṇo Devī and the closing cheer changes. Their popups still identify the lion and mountain. The plea for an answer and for grace, and the praise of the Mother, remain explicit."
           }
         },
         "3006a9fe460cf20c555a18837ae544108bc746f1e3ba03fdb953aec1067c7694": {

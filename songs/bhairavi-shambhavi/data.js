@@ -709,7 +709,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kalyāṇī uḍurājabimbavadanā dhūmrākṣasaṃhāriṇī",
-    "english": "{0:lovely in goodness, }{4:whose face }{3:is the disc }{2:of the king }{1:of stars, }{7:destroyer }{5:of the smoky-}{6:eyed demon,}",
+    "english": "{0:lovely in goodness, }{4:whose face }{3:is the disc }{2:of the king }{1:of stars, }{7:destroyer }{5,6:of Dhūmrākṣa,}",
     "words": [
       {
         "roman": "kalyāṇī",
@@ -749,7 +749,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ākṣa",
-        "gloss": "the eyed one; with “smoky”: the demon Dhūmrākṣa",
+        "gloss": "eye; the smoky-eyed demon",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -817,7 +817,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhairavi raudriṇi bhadrakāli bagalā jvālāmukhī vaiṣṇavī",
-    "english": "{0:Bhairavī, }{1:wrathful one, }{2:Bhadra}{3:kālī, }{4:Bagalā, }{6:whose mouth }{5:is flame, }{7:Vaiṣṇavī,}",
+    "english": "{0:Bhairavī, }{1:wrathful one, }{2,3:Bhadrakālī, }{4:Bagalā, }{5,6:Jvālāmukhī, }{7:Vaiṣṇavī,}",
     "words": [
       {
         "roman": "bhairavi",
@@ -857,7 +857,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mukhī",
-        "gloss": "whose mouth, face (is)",
+        "gloss": "whose mouth is flame; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },

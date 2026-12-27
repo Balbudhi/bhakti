@@ -78,7 +78,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cittaja guruḍā nīku śrīmaṃgaḷaṃ",
-    "english": "{1:Father}{0: of Love, the mind-born god,}{3: every blessing}{2: to you!}",
+    "english": "{1:Father}{0: of Cittaja,}{3: every blessing}{2: to you!}",
     "words": [
       {
         "roman": "cittaja",

@@ -101,7 +101,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Baso mere nainan meṃ nandlāl",
-    "english": "{0:Come, live }{3:in }{1:my }{2:eyes, }{4:darling son of Nanda,}",
+    "english": "{0:Come, live }{3:in }{1:my }{2:eyes, }{4:Nandalāla,}",
     "words": [
       {
         "roman": "Baso",

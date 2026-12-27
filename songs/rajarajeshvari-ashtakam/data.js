@@ -411,7 +411,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cidrūpī paradevatā bhagavatī śrīrājarājeśvarī",
-    "english": "{1:whose form }{0:is consciousness, }{2:highest }{3:deity, }{4:blessed Goddess, }{5:glorious }{8:sovereign }{7:of the king }{6:of kings.}",
+    "english": "{1:whose form }{0:is consciousness, }{2:highest }{3:deity, }{4:blessed Goddess, }{5:glorious }{6,7,8:Rājarājeśvarī.}",
     "words": [
       {
         "roman": "cid",
@@ -463,7 +463,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eśvarī",
-        "gloss": "sovereign Goddess; Lalitā Tripurasundarī; with the words before it: Rājarājeśvarī",
+        "gloss": "sovereign over the king of kings; Lalitā Tripurasundarī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -717,7 +717,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kalyāṇī uḍurājabimbavadanā dhūmrākṣasaṃhāriṇī",
-    "english": "{0:lovely in goodness, }{4:whose face }{3:is the disc }{2:of the king }{1:of stars, }{7:destroyer }{5:of the smoky-}{6:eyed demon,}",
+    "english": "{0:lovely in goodness, }{4:whose face }{3:is the disc }{2:of the king }{1:of stars, }{7:destroyer }{5,6:of Dhūmrākṣa,}",
     "words": [
       {
         "roman": "kalyāṇī",
@@ -757,7 +757,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ākṣa",
-        "gloss": "the eyed one; with “smoky”: the demon Dhūmrākṣa",
+        "gloss": "eye; the smoky-eyed demon",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1125,7 +1125,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ambā raudriṇi bhadrakāli bagalā jvālāmukhī vaiṣṇavī",
-    "english": "{0:Mother, }{1:wrathful one, }{2:Bhadra}{3:kālī, }{4:Bagalā, }{6:whose mouth }{5:is flame, }{7:Vaiṣṇavī,}",
+    "english": "{0:Mother, }{1:wrathful one, }{2,3:Bhadrakālī, }{4:Bagalā, }{5,6:Jvālāmukhī, }{7:Vaiṣṇavī,}",
     "words": [
       {
         "roman": "ambā",
@@ -1165,7 +1165,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mukhī",
-        "gloss": "whose mouth, face (is)",
+        "gloss": "whose mouth is flame; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },

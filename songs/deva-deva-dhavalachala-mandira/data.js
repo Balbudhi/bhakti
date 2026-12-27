@@ -39,7 +39,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v1-b": "In the Śiva Purāṇa, the demons’ three cities come together after a thousand years. At that instant Śiva burns all three with a single arrow."
+  }
 };
 
 window.SONG_LINES = {
@@ -151,7 +154,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṅgādharā hara namō namō",
-    "english": "{1:bearer }{0:of the Gaṅgā, }{2:Hara, }{3:homage, }{4:homage!}",
+    "english": "{0,1:Gaṅgādhara, }{2:Hara, }{3:homage, }{4:homage!}",
     "words": [
       {
         "roman": "gaṅgā",
@@ -161,7 +164,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharā",
-        "gloss": "bearer: vocative",
+        "gloss": "bearer; Śiva, who bears the Gaṅgā: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -415,7 +418,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaṅkara purahara namō namō",
-    "english": "{0:Śaṅkara, }{2:destroyer }{1:of the three cities, }{3:homage, }{4:homage!}",
+    "english": "{0:Śaṅkara, }{1,2:Purahara, }{3:homage, }{4:homage!}",
     "words": [
       {
         "roman": "śaṅkara",
@@ -431,7 +434,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hara",
-        "gloss": "destroyer",
+        "gloss": "destroyer; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -865,7 +868,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāmba digambara namō namō",
-    "english": "{0:with Ambā beside you, }{1:clothed in space, }{2:homage, }{3:homage!}",
+    "english": "{0:Sāmba, }{1:clothed in space, }{2:homage, }{3:homage!}",
     "words": [
       {
         "roman": "sāmba",

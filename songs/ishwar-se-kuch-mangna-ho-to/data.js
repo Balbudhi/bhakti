@@ -772,7 +772,7 @@ window.SONG_LINES = {
   "v3a": {
     "source": "धन्य धन्य श्री सद्गुरु मेरे, साईंनाथ श्री कृपा निधान।",
     "roman": "Dhanya dhanya śrī sadguru mere, Sāīnāth śrī kṛpā-nidhān",
-    "english": "{0:Blessed, }{1:blessed }{4:is my }{2:holy }{3:True Guru, }{5:Lord Sāī, }{6:the holy }{8:treasure-house }{7:of grace.}",
+    "english": "{0:Blessed, }{1:blessed }{4:is my }{2:holy }{3:True Guru, }{5:Sāīnāth, }{6:the holy }{8:treasure-house }{7:of grace.}",
     "words": [
       {
         "roman": "Dhanya",

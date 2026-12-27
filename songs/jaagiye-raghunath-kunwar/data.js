@@ -84,7 +84,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ādideva namastubhyaṁ prasīda mama bhāskara |",
-    "english": "{0:First of the gods, }{1:homage to you; }{2:be kind }{3:to me, }{4:maker of light.}",
+    "english": "{0:First of the gods, }{1:homage to you; }{2:be kind }{3:to me, }{4:Bhāskara.}",
     "words": [
       {
         "roman": "ādideva",
@@ -112,7 +112,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhāskara",
-        "gloss": "maker of light; the Sun",
+        "gloss": "maker of light; the Sun, Sūrya",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -156,11 +156,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "divākara namastubhyaṁ prabhākara namo'stu te ||",
-    "english": "{0:Maker of the day, }{1:homage to you; }{2:maker of radiance, }{3:let homage }{4:be yours.}",
+    "english": "{0:Divākara, }{1:homage to you; }{2:Prabhākara, }{3:let homage }{4:be yours.}",
     "words": [
       {
         "roman": "divākara",
-        "gloss": "maker of the day; the Sun",
+        "gloss": "maker of day; the Sun, Sūrya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -172,7 +172,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhākara",
-        "gloss": "maker of radiance; the Sun",
+        "gloss": "maker of radiance; the Sun, Sūrya",
         "concept_key": "",
         "preserve_in_english": false
       },

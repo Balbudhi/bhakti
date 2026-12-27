@@ -221,7 +221,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho tere bhagat karan ardāsā̃ jotā̃ vālīe",
-    "english": "{0:Oh, }{1:your }{2:devotees }{3:offer }{4:prayers}{5,6:, Lady of the Sacred Lights!}",
+    "english": "{0:Oh, }{1:your }{2:devotees }{3:offer }{4:prayers}{5,6:, Jotā̃vālī!}",
     "words": [
       {
         "roman": "ho",
@@ -311,7 +311,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tere bhagat karan ardāsā̃ jotā̃ vālīe",
-    "english": "{0:Your }{1:devotees }{2:offer }{3:prayers}{4,5:, Lady of the Sacred Lights!}",
+    "english": "{0:Your }{1:devotees }{2:offer }{3:prayers}{4,5:, Jotā̃vālī!}",
     "words": [
       {
         "roman": "tere",
@@ -407,7 +407,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho kar pūrīā̃ sabh dīā̃ āsā̃ lāṭā̃ vālīe",
-    "english": "{0:Oh, }{1,2:fulfil }{3,4:everyone’s }{5:hopes}{6,7:, Lady of the Flames!}",
+    "english": "{0:Oh, }{1,2:fulfil }{3,4:everyone’s }{5:hopes}{6,7:, Lāṭā̃vālī!}",
     "words": [
       {
         "roman": "ho",
@@ -509,7 +509,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kar pūrīā̃ sabh dīā̃ āsā̃ lāṭā̃ vālīe",
-    "english": "{0,1:Fulfil }{2,3:everyone’s }{4:hopes}{5,6:, Lady of the Flames!}",
+    "english": "{0,1:Fulfil }{2,3:everyone’s }{4:hopes}{5,6:, Lāṭā̃vālī!}",
     "words": [
       {
         "roman": "kar",
@@ -605,7 +605,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃ tere bhagat karan ardāsā̃ jotā̃ vālīe",
-    "english": "{0:Mother, }{1:your }{2:devotees }{3:offer }{4:prayers}{5,6:, Lady of the Sacred Lights!}",
+    "english": "{0:Mother, }{1:your }{2:devotees }{3:offer }{4:prayers}{5,6:, Jotā̃vālī!}",
     "words": [
       {
         "roman": "mā̃",
@@ -1565,7 +1565,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhagat karan ardāsā̃ jotā̃ vālīe",
-    "english": "{0:Devotees }{1:offer }{2:prayers}{3,4:, Lady of the Sacred Lights!}",
+    "english": "{0:Devotees }{1:offer }{2:prayers}{3,4:, Jotā̃vālī!}",
     "words": [
       {
         "roman": "bhagat",
@@ -4121,7 +4121,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho tere bhagat karan ardāsā̃ lāṭā̃ vālīe",
-    "english": "{0:Oh, }{1:your }{2:devotees }{3:offer }{4:prayers}{5,6:, Lady of the Flames!}",
+    "english": "{0:Oh, }{1:your }{2:devotees }{3:offer }{4:prayers}{5,6:, Lāṭā̃vālī!}",
     "words": [
       {
         "roman": "ho",
@@ -4295,7 +4295,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lāṭā̃ vālīe",
-    "english": "{0,1:Lady of the Flames!}",
+    "english": "{0,1:Lāṭā̃vālī!}",
     "words": [
       {
         "roman": "lāṭā̃",
@@ -4331,7 +4331,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jotā̃ vālīe",
-    "english": "{0,1:Lady of the Sacred Lights!}",
+    "english": "{0,1:Jotā̃vālī!}",
     "words": [
       {
         "roman": "jotā̃",
@@ -4397,7 +4397,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kar pūrīā̃ sabh dīā̃ āsā̃ jotā̃ vālīe",
-    "english": "{0,1:Fulfil }{2,3:everyone’s }{4:hopes}{5,6:, Lady of the Sacred Lights!}",
+    "english": "{0,1:Fulfil }{2,3:everyone’s }{4:hopes}{5,6:, Jotā̃vālī!}",
     "words": [
       {
         "roman": "kar",

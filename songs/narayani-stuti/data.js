@@ -3652,7 +3652,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gṛhītogramahācakre daṃṣṭroddhṛtavasundhare |\nvarāharūpiṇi śive nārāyaṇi namo'stu te ||",
-    "english": "{0:Holding} {2:the great} {1:fearsome} {3:discus,}{5: raising} {6:the earth} {4:upon your tusk,}{9: auspicious}{8: in} {7:the Boar’s} {8:form—}{10:Nārāyaṇī,}{11: homage}{12: to you.}",
+    "english": "{0:Holding} {2:the great} {1:fearsome} {3:discus,}{5: raising} {6:the earth} {4:upon your tusk,}{8: in} {7:Varāha’s} {8:form,}{9: Śivā—}{10:Nārāyaṇī,}{11: homage}{12: to you.}",
     "words": [
       {
         "roman": "gṛhīt",
@@ -3710,7 +3710,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śive",
-        "gloss": "O auspicious one",
+        "gloss": "O auspicious one; the Goddess, Śivā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3814,7 +3814,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nṛsiṃharūpeṇogreṇa hantuṃ daityān kṛtodyame |\ntrailokyatrāṇasahite nārāyaṇi namo'stu te ||",
-    "english": "{1:In} {2:the fierce} {0:Man-Lion’s} {1:form,}{5: striving}{3: to slay}{4: the Daityas}{7,8: and protect} {6:the three worlds—}{9:Nārāyaṇī,}{10: homage}{11: to you.}",
+    "english": "{1:In} {2:the fierce} {1:form} {0:of Nṛsiṃha,}{5: striving}{3: to slay}{4: the Daityas}{7,8: and protect} {6:the three worlds—}{9:Nārāyaṇī,}{10: homage}{11: to you.}",
     "words": [
       {
         "roman": "nṛsiṃha",
@@ -4150,7 +4150,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śivadūtīsvarūpeṇa hatadaityamahābale |\nghorarūpe mahārave nārāyaṇi namo'stu te ||",
-    "english": "{2:As} {0,1:Śivadūtī,} {0:with Śiva} {1:as your messenger,}{3: you destroyed} {5:the mighty} {4:demon} {6:army,}{7: terrible} {8:in form}{10: and roaring} {9:aloud.}{11: Nārāyaṇī,}{12: homage}{13: to you.}",
+    "english": "{2:As} {0,1:Śivadūtī,}{3: you destroyed} {5:the mighty} {4:demon} {6:army,}{7: terrible} {8:in form}{10: and roaring} {9:aloud.}{11: Nārāyaṇī,}{12: homage}{13: to you.}",
     "words": [
       {
         "roman": "śiva",
@@ -4468,7 +4468,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lakṣmi lajje mahāvidye śraddhe puṣṭisvadhe dhruve |\nmahārātri mahāvidye nārāyaṇi namo'stu te ||",
-    "english": "{0:Lakṣmī,}{1: modesty,}{2: great knowledge,}{3: faith,}{4: nourishment and the ancestral offering,}{5: steadfast one,}{6: great night,}{7: great ignorance—}{8:Nārāyaṇī,}{9: homage}{10: to you.}",
+    "english": "{0:Lakṣmī,}{1: modesty,}{2: great knowledge,}{3: faith,}{4: nourishment and Svadhā,}{5: steadfast one,}{6: great night,}{7: great ignorance—}{8:Nārāyaṇī,}{9: homage}{10: to you.}",
     "words": [
       {
         "roman": "lakṣmi",
@@ -7988,7 +7988,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yaśodā",
-        "gloss": "of Yaśodā",
+        "gloss": "giver of glory; Nanda’s wife, who gives birth to the Goddess; Yaśodā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8380,7 +8380,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tato māṃ devatāḥ svarge martyaloke ca mānavāḥ |\nstuvanto vyāhariṣyanti satataṃ raktadantikām ||",
-    "english": "{0:Then}{2: the gods}{3: in heaven}{5: and}{6: people}{4: in the mortal world}{9: will continually}{7,8: praise}{1: me}{10: as Raktadantikā, the Red-Toothed One.}",
+    "english": "{0:Then}{2: the gods}{3: in heaven}{5: and}{6: people}{4: in the mortal world}{9: will continually}{7,8: praise}{1: me}{10: as Raktadantikā.}",
     "words": [
       {
         "roman": "tato",
@@ -8650,7 +8650,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tataḥ śatena netrāṇāṃ nirīkṣiṣyāmi yanmunīn |\nkīrtayiṣyanti manujāḥ śatākṣīmiti māṃ tataḥ ||",
-    "english": "{4:Because}{0: I shall then}{3: look upon}{4: the sages}{1: with a hundred}{2: eyes,}{6: people}{5,9: will call}{8: me}{7: Śatākṣī, the Hundred-Eyed One.}",
+    "english": "{4:Because}{0: I shall then}{3: look upon}{4: the sages}{1: with a hundred}{2: eyes,}{6: people}{5,9: will call}{8: me}{7: Śatākṣī.}",
     "words": [
       {
         "roman": "tataḥ",
@@ -8962,7 +8962,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śākambharīti vikhyātiṃ tadā yāsyāmyahaṃ bhuvi |\ntatraiva ca vadhiṣyāmi durgamākhyaṃ mahāsuram ||",
-    "english": "{2:Then}{1,3: I shall be known}{4: on earth}{0: as Śākambharī, the Bearer of Vegetables.}{5: There}{6: I shall also}{7: slay}{9: the great demon}{8: Durgama.}",
+    "english": "{2:Then}{1,3: I shall be known}{4: on earth}{0: as Śākambharī.}{5: There}{6: I shall also}{7: slay}{9: the great demon}{8: Durgama.}",
     "words": [
       {
         "roman": "śākambharīti",
@@ -9406,7 +9406,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhīmādevīti vikhyātaṃ tanme nāma bhaviṣyati |\nyadāruṇākhyastrailokye mahābādhāṃ kariṣyati ||",
-    "english": "{4:Then my}{5: name}{6: will be}{3: famed}{2: as} {0:Bhīmā} {1:Devī,} {0:the Fearsome} {1:Goddess.}{7: When} {8,9:the demon Aruṇa}{13: brings}{11: great} {12:affliction}{10: upon the three worlds—}",
+    "english": "{4:Then my}{5: name}{6: will be}{3: famed}{2: as} {0:Bhīmā} {1:Devī.}{7: When} {8,9:the demon Aruṇa}{13: brings}{11: great} {12:affliction}{10: upon the three worlds—}",
     "words": [
       {
         "roman": "bhīmā",
@@ -9778,7 +9778,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhrāmarīti ca māṃ lokāstadā stoṣyanti sarvataḥ |\nitthaṃ yadā yadā bādhā dānavotthā bhaviṣyati ||\ntadā tadāvatīryāhaṃ kariṣyāmyarisaṅkṣayam ||",
-    "english": "{2:And}{5: then} {4:people}{7: everywhere}{6: will praise}{3: me}{1: as} {0:Bhrāmarī, the Bee-Goddess.}{8: Thus,}{9,10: whenever}{11: affliction}{13,14: arises}{12: from the Dānavas,}{18: I} {15,16,17:shall descend}{19: and bring} {20:the enemies} {21:to destruction.}",
+    "english": "{2:And}{5: then} {4:people}{7: everywhere}{6: will praise}{3: me}{1: as} {0:Bhrāmarī.}{8: Thus,}{9,10: whenever}{11: affliction}{13,14: arises}{12: from the Dānavas,}{18: I} {15,16,17:shall descend}{19: and bring} {20:the enemies} {21:to destruction.}",
     "words": [
       {
         "roman": "bhrāmarī",

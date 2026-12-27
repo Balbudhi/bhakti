@@ -97,7 +97,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śivadūtīsvarūpeṇa hatadaityamahābale",
-    "english": "{2:In your form }{1:as Śivadūtī, she whose messenger }{0:is Śiva, }{3:you destroyed }{5:the mighty }{6:army }{4:of demons.}",
+    "english": "{2:In your form }{0,1:as Śivadūtī, }{3:you destroyed }{5:the mighty }{6:army }{4:of demons.}",
     "words": [
       {
         "roman": "śiva",
@@ -107,7 +107,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dūtī",
-        "gloss": "messenger; with “Śiva”: Śivadūtī, she whose messenger is Śiva",
+        "gloss": "she whose messenger is Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -295,7 +295,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lakṣmi lajje mahāvidye śraddhe puṣṭisvadhe dhruve",
-    "english": "{0:Lakṣmī, }{1:modesty, }{2:great }{3:knowledge, }{4:faith, }{5:nourishment }{6:and ancestral offering, }{7:steadfast one,}",
+    "english": "{0:Lakṣmī, }{1:modesty, }{2:great }{3:knowledge, }{4:faith, }{5:nourishment }{6:and Svadhā, }{7:steadfast one,}",
     "words": [
       {
         "roman": "lakṣmi",

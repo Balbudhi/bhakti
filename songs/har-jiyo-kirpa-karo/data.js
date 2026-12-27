@@ -89,7 +89,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hari",
-        "gloss": "one who takes away suffering; the Divine Beloved; Hari",
+        "gloss": "remover of evil and suffering; Divine Beloved and giver of grace; Viṣṇu/Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },

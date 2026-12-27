@@ -265,11 +265,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nirañjanī nārāyaṇī",
-    "english": "{0:the stainless }{1:Nārāyaṇī.}",
+    "english": "{0:Nirañjanī, }{1:Nārāyaṇī.}",
     "words": [
       {
         "roman": "nirañjanī",
-        "gloss": "she who is without stain",
+        "gloss": "she who is without stain; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -295,11 +295,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nirañjanī",
-    "english": "{0:The stainless one!}",
+    "english": "{0:Nirañjanī!}",
     "words": [
       {
         "roman": "nirañjanī",
-        "gloss": "she who is without stain",
+        "gloss": "she who is without stain; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -523,7 +523,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahiṣāsuramardinī",
-    "english": "{2:who crushed }{0:the buffalo }{1:demon,}",
+    "english": "{2:who crushed }{0,1:Mahiṣāsura,}",
     "words": [
       {
         "roman": "mahiṣ",
@@ -533,7 +533,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āsura",
-        "gloss": "demon, enemy of the gods",
+        "gloss": "demon; Mahiṣāsura, the buffalo demon slain by the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },

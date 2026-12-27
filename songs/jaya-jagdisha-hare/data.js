@@ -60,7 +60,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ōṁ jaya jagadīśa harē",
-    "english": "{0:Oṃ, }{1:victory to you, }{2:Lord of the world, }{3:O Hari!}",
+    "english": "{0:Oṃ, }{1:victory to you, }{2:Jagadīśa }{3:Hari!}",
     "words": [
       {
         "roman": "ōṁ",
@@ -82,7 +82,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "harē",
-        "gloss": "O remover of evil and suffering; Hari, Viṣṇu",
+        "gloss": "remover of evil and suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -119,7 +119,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāmī jaya jagadīśa harē",
-    "english": "{0:O Master, }{1:victory to you, }{2:Lord of the world, }{3:O Hari!}",
+    "english": "{0:O Master, }{1:victory to you, }{2:Jagadīśa }{3:Hari!}",
     "words": [
       {
         "roman": "svāmī",
@@ -141,7 +141,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "harē",
-        "gloss": "O remover of evil and suffering; Hari, Viṣṇu",
+        "gloss": "remover of evil and suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }

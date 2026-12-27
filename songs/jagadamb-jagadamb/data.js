@@ -93,7 +93,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jagadamba jagadamba jagadamba jagadamba jagadamba",
-    "english": "{0:Mother of the World, }{1:Mother of the World, }{2:Mother of the World, }{3:Mother of the World, }{4:Mother of the World}",
+    "english": "{0:Jagadambā, }{1:Jagadambā, }{2:Jagadambā, }{3:Jagadambā, }{4:Jagadambā}",
     "words": [
       {
         "roman": "Jagadamba",
@@ -211,7 +211,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ṣaṇmukha stuti karanta",
-    "english": "{0:the six-faced one }{2:sings }{1:your praise,}",
+    "english": "{0:Ṣaṇmukha }{2:sings }{1:your praise,}",
     "words": [
       {
         "roman": "Ṣaṇmukha",
@@ -388,7 +388,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nācata śrī heramba jagadamba jagadamba jagadamba jagadamba",
-    "english": "{1:glorious }{2:Heramba }{0:dances. }{3:Mother of the World, }{4:Mother of the World, }{5:Mother of the World, }{6:Mother of the World}",
+    "english": "{1:glorious }{2:Heramba }{0:dances. }{3:Jagadambā, }{4:Jagadambā, }{5:Jagadambā, }{6:Jagadambā}",
     "words": [
       {
         "roman": "Nācata",
@@ -735,7 +735,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Koṭi canda sūrya bimba jagadamba jagadamba",
-    "english": "{3:on the orb }{0:of ten million }{1:moons }{2:and suns, }{4:Mother of the World, }{5:Mother of the World}",
+    "english": "{3:on the orb }{0:of ten million }{1:moons }{2:and suns, }{4:Jagadambā, }{5:Jagadambā}",
     "words": [
       {
         "roman": "Koṭi",

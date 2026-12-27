@@ -71,7 +71,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "giridhara",
-        "gloss": "bearer of the mountain"
+        "gloss": "mountain bearer; Hanumān bringing the healing herb"
       },
       {
         "roman": "pāhimāṃ",
@@ -157,7 +157,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "giridhara",
-        "gloss": "bearer of the mountain"
+        "gloss": "mountain bearer; Hanumān bringing the healing herb"
       },
       {
         "roman": "pāhimāṃ",

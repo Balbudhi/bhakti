@@ -344,7 +344,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāgō jāgō Sāīnāth prabhu darśan dēnē kō",
-    "english": "{0:Wake, }{1:wake, }{3:Lord }{2:Sāī, }{5,6:and let us }{4:see you.}",
+    "english": "{0:Wake, }{1:wake, }{3:Lord }{2:Sāīnāth, }{5,6:and let us }{4:see you.}",
     "words": [
       {
         "roman": "Jāgō",

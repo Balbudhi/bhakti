@@ -78,7 +78,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namo namo vindhyeśvarī namo namo jagadamba |",
-    "english": "{0,1:I bow, I bow }{2:to the Queen of the Vindhyas; }{3,4:I bow, I bow }{5:to the Mother of the World.}",
+    "english": "{0,1:I bow, I bow }{2:to Vindhyeśvarī; }{3,4:I bow, I bow }{5:to Jagadambā.}",
     "words": [
       {
         "roman": "namo",
@@ -112,7 +112,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagadamba",
-        "gloss": "Mother of the world",
+        "gloss": "Mother of the World; Bhavānī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2195,7 +2195,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vajradhāriṇī śoka nāśinī | āyu rakṣiṇī vindhyavāsinī ||",
-    "english": "{0:Wielder of the thunderbolt, }{2:destroyer }{1:of grief, }{4:guardian }{3:of our days, }{5:Dweller in the Vindhyas;}",
+    "english": "{0:Wielder of the thunderbolt, }{2:destroyer }{1:of grief, }{4:guardian }{3:of our days, }{5:Vindhyavāsinī;}",
     "words": [
       {
         "roman": "vajradhāriṇī",
@@ -2229,7 +2229,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vindhyavāsinī",
-        "gloss": "she who lives in the Vindhya hills",
+        "gloss": "dweller in the Vindhya hills; Goddess of Vindhyācala",
         "concept_key": "",
         "preserve_in_english": false
       }

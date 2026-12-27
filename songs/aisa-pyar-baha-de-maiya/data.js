@@ -1002,7 +1002,7 @@ window.SONG_LINES = {
   },
   "v2a": {
     "roman": "Kar kṛpā jagadambe bhavānī, main bālak nādān hūṅ",
-    "english": "{0:Have}{1: mercy,}{2: Mother of the world,}{3: Bhavānī;}{4: I}{7: am}{5: a child}{6: who knows nothing.}",
+    "english": "{0:Have}{1: mercy,}{2: Jagadambā,}{3: Bhavānī;}{4: I}{7: am}{5: a child}{6: who knows nothing.}",
     "words": [
       {
         "roman": "Kar",
@@ -1014,7 +1014,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagadambe",
-        "gloss": "O Mother of the world; Goddess"
+        "gloss": "Mother of the World; Pārvatī"
       },
       {
         "roman": "bhavānī",

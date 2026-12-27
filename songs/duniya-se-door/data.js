@@ -1641,7 +1641,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadguru sāīṁnāth mahārāj kī jay",
-    "english": "{3,4:Victory to }{0:the True Guru, }{1:Lord Sāī, }{2:the Great King!}",
+    "english": "{3,4:Victory to }{0:the True Guru, }{1:Sāīnāth, }{2:the Great King!}",
     "words": [
       {
         "roman": "sadguru",

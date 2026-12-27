@@ -386,7 +386,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhagavāna śiva śaṅkara sāre devõ mẽ nirāle ha͠i. sāgara manthana mẽ jaba viṣa nikalā, to sabhī deva aura dānava ghabarā gae the. parantu bholenātha ne svayaṁ viṣapāna karake saba ko cintāmukta kara diyā thā. bhagavāna śrī rāma ne bhī sāgara taṭa para jinakī pūjā arcanā kī, vo nīlakaṇṭha bhagavān śiva hī to ha͠i.",
-    "english": "{0:Lord }{1:Śiva }{2:Śaṅkara }{7:is }{6:like no other }{5:among }{3:all }{4:the gods. }{11:When }{12:poison }{13:came up }{10:from }{9:the churning }{8:of the ocean, }{14:then }{15:all }{16:the gods }{17:and }{18:demons }{19,20,21:took fright. }{22:But }{23,24:Bholenātha, }{25:He Himself }{27,28:drinking down }{26:the poison, }{33,34,35:set }{29,30:everyone }{32:free }{31:from fear. }{44:He whom }{40:even }{36:Lord }{37:Śrī }{38,39:Rāma }{45:worshiped }{46,47:and adored }{43:on }{41:the ocean }{42:shore, }{48:He }{52,53:indeed }{54:is }{49:the Blue-Throated }{50:Lord }{51:Śiva.}",
+    "english": "{0:Lord }{1:Śiva }{2:Śaṅkara }{7:is }{6:like no other }{5:among }{3:all }{4:the gods. }{11:When }{12:poison }{13:came up }{10:from }{9:the churning }{8:of the ocean, }{14:then }{15:all }{16:the gods }{17:and }{18:demons }{19,20,21:took fright. }{22:But }{23,24:Bholenātha }{25:himself }{27,28:drank }{26:the poison }{33,34,35:and set }{29,30:everyone }{32:free }{31:from fear. }{44:The one whom }{40:even }{36:Lord }{37:Śrī }{38,39:Rāma }{45:worshiped }{46,47:and adored }{43:on }{41:the ocean }{42:shore }{54:is }{52,53:indeed }{48:that very }{49:Nīlakaṇṭha, }{50:Lord }{51:Śiva.}",
     "words": [
       {
         "roman": "bhagavāna",
@@ -745,7 +745,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya śaṅkara bhole",
-    "english": "{0:Hail }{1:Śaṅkara, }{2:guileless one!}",
+    "english": "{0:Hail }{1:Śaṅkara }{2:Bhole!}",
     "words": [
       {
         "roman": "jaya",
@@ -905,7 +905,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya śiva śaṅkara jaya śiva śaṅkara jaya śaṅkara bhole\nsaba devõ mẽ deva nirāle jaya bama bama bhole",
-    "english": "{0:Hail }{1:Śiva }{2:Śaṅkara, }{3:hail }{4:Śiva }{5:Śaṅkara, }{6:hail }{8:guileless }{7:Śaṅkara! }{11:Among }{9:all }{10:the gods, }{12:a god }{13:like no other: }{14:hail, }{15:bam }{16:bam }{17:Bhole!}",
+    "english": "{0:Hail }{1:Śiva }{2:Śaṅkara, }{3:hail }{4:Śiva }{5:Śaṅkara, }{6:hail }{7:Śaṅkara }{8:Bhole! }{11:Among }{9:all }{10:the gods, }{12:a god }{13:like no other: }{14:hail, }{15:bam }{16:bam }{17:Bhole!}",
     "words": [
       {
         "roman": "jaya",
@@ -1364,7 +1364,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "isīlie hara prāṇī tujhako nīlakaṇṭha bole\nsaba devõ mẽ deva nirāle jaya bama bama bhole",
-    "english": "{0:That is why }{1:every }{2:living thing }{5:calls }{3:You }{4:the Blue-Throated. }{8:Among }{6:all }{7:the gods, }{9:a god }{10:like no other: }{11:hail, }{12:bam }{13:bam }{14:Bhole!}",
+    "english": "{0:That is why }{1:every }{2:living thing }{5:calls }{3:You }{4:Nīlakaṇṭha. }{8:Among }{6:all }{7:the gods, }{9:a god }{10:like no other: }{11:hail, }{12:bam }{13:bam }{14:Bhole!}",
     "words": [
       {
         "roman": "isīlie",

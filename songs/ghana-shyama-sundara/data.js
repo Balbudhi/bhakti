@@ -53,7 +53,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ghanashyāma sundarā",
-    "english": "{0:Dark as a raincloud, }{1:beautiful one,}",
+    "english": "{0:Ghanaśyāma, }{1:beautiful one,}",
     "words": [
       {
         "roman": "Ghanashyāma",
@@ -118,7 +118,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ghanashyāma sundarā śrīdharā palakeṁ ravi ne kholīṁ",
-    "english": "{0:Dark as a raincloud, }{1:beautiful one, }{2:bearer of Śrī, }{4,5:the sun }{6:has opened }{3:his eyes!}",
+    "english": "{0:Ghanaśyāma, }{1:beautiful one, }{2:Śrīdhara, }{4,5:the sun }{6:has opened }{3:his eyes!}",
     "words": [
       {
         "roman": "Ghanashyāma",
@@ -134,7 +134,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīdharā",
-        "gloss": "he who holds Śrī, Lakṣmī; Viṣṇu",
+        "gloss": "bearer of Śrī, Lakṣmī; Kṛṣṇa as Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -201,7 +201,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāgo he kṛṣṇa murārī giridhārī",
-    "english": "{0:Wake up, }{1:O }{2:Kṛṣṇa, }{3:slayer of Mura, }{4:lifter of the mountain!}",
+    "english": "{0:Wake up, }{1:O }{2:Kṛṣṇa, }{3:Murāri, }{4:Giridhārī!}",
     "words": [
       {
         "roman": "Jāgo",
@@ -229,7 +229,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "giridhārī",
-        "gloss": "lifter of the mountain; Kṛṣṇa",
+        "gloss": "lifter of Mount Govardhana; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -290,7 +290,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jāgo he kṛṣṇa murārī jagāe pavana ye matavārī",
-    "english": "{0:Wake up, }{1:O }{2:Kṛṣṇa, }{3:slayer of Mura! }{6:This }{7:tipsy }{5:breeze }{4:is calling You awake.}",
+    "english": "{0:Wake up, }{1:O }{2:Kṛṣṇa, }{3:Murāri! }{6:This }{7:tipsy }{5:breeze }{4:is calling You awake.}",
     "words": [
       {
         "roman": "Jāgo",
@@ -361,7 +361,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ghanashyāma sundarā",
-    "english": "{0:Dark as a raincloud, }{1:beautiful one,}",
+    "english": "{0:Ghanaśyāma, }{1:beautiful one,}",
     "words": [
       {
         "roman": "Ghanashyāma",
@@ -1387,7 +1387,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Uṭho he vaṁśīdhara",
-    "english": "{0:“Get up, }{1:O }{2:flute-bearer!”}",
+    "english": "{0:“Get up, }{1:O }{2:Vaṃśīdhara!”}",
     "words": [
       {
         "roman": "Uṭho",
@@ -1428,7 +1428,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ghanashyāma sundarā",
-    "english": "{0:Dark as a raincloud, }{1:beautiful one.}",
+    "english": "{0:Ghanaśyāma, }{1:beautiful one.}",
     "words": [
       {
         "roman": "Ghanashyāma",

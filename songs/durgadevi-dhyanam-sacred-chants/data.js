@@ -836,7 +836,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahiṣāsuramardinīm",
-    "english": "{2:crusher }{0:of the buffalo }{1:demon.}",
+    "english": "{2:crusher }{0,1:of Mahiṣāsura.}",
     "words": [
       {
         "roman": "mahiṣ",
@@ -846,7 +846,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āsura",
-        "gloss": "demon; asura",
+        "gloss": "demon; Mahiṣāsura, the buffalo demon slain by the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },

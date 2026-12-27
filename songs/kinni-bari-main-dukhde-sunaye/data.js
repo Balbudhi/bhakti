@@ -641,7 +641,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śere ālī migī tūṃ kī naīṃ boṛdī",
-    "english": "{0,1:Lion Rider, }{4:why }{5,3:won’t You }{6:speak }{2:to me?}",
+    "english": "{0,1:Śere Ālī, }{4:why }{5,3:won’t You }{6:speak }{2:to me?}",
     "words": [
       {
         "roman": "śere",
@@ -743,7 +743,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pahāṛe ālī migī tūṃ kī naīṃ boṛdī mām̐",
-    "english": "{0,1:Lady of the mountain, }{4:why }{5,3:won’t You }{6:speak }{2:to me, }{7:Mother?}",
+    "english": "{0,1:Pahāṛe Ālī, }{4:why }{5,3:won’t You }{6:speak }{2:to me, }{7:Mother?}",
     "words": [
       {
         "roman": "pahāṛe",
@@ -2099,7 +2099,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jakārā śere ālī dā",
-    "english": "{0:Raise a cheer }{3:for }{1,2:the Lion Rider!}",
+    "english": "{0:Raise a cheer }{3:for }{1,2:Śere Ālī!}",
     "words": [
       {
         "roman": "jakārā",

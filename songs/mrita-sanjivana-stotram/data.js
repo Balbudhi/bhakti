@@ -381,7 +381,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahādevasya kavacaṃ mṛtasañjīvanāmakam",
-    "english": "{2:the armour }{0:of the Great }{1:God, }{5:named }{4:Reviver }{3:of the Dead:}",
+    "english": "{2:the armour }{0,1:of Mahādeva, }{5:named }{4:Reviver }{3:of the Dead:}",
     "words": [
       {
         "roman": "mahā",
@@ -753,7 +753,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mṛtyuñjayo mahādevaḥ prācyāṃ māṃ pātu sarvadā",
-    "english": "{1:Conqueror }{0:of Death, }{2:Great }{3:God, }{6:may he guard }{5:me }{4:in the east }{7:at all times.}",
+    "english": "{0,1:Mṛtyuñjaya, }{2,3:Mahādeva, }{6:may he guard }{5:me }{4:in the east }{7:at all times.}",
     "words": [
       {
         "roman": "mṛtyuñ",
@@ -963,7 +963,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadāśivo 'gnirūpī mām āgneyyāṃ pātu sarvadā",
-    "english": "{0:Sadāśiva, }{2:in the form }{1:of Fire, }{5:may he guard }{3:me }{4:in the southeast }{6:at all times.}",
+    "english": "{0:Sadāśiva, }{2:in the form }{1:of Agni, }{5:may he guard }{3:me }{4:in the southeast }{6:at all times.}",
     "words": [
       {
         "roman": "sadāśivo",
@@ -1155,7 +1155,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yamarūpī mahādevo dakṣiṇasyāṃ sadāvatu",
-    "english": "{2:the Great }{3:God }{1:in the form }{0:of Yama, }{6:may he give protection }{4:in the south }{5:always.}",
+    "english": "{2,3:Mahādeva }{1:in the form }{0:of Yama, }{6:may he give protection }{4:in the south }{5:always.}",
     "words": [
       {
         "roman": "yama",
@@ -1557,7 +1557,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "varuṇātmā mahādevaḥ paścime māṃ sadāvatu",
-    "english": "{2:the Great }{3:God }{1:whose self }{0:is Varuṇa, }{7:may he protect }{5:me }{4:in the west }{6:always.}",
+    "english": "{2,3:Mahādeva }{1:whose self }{0:is Varuṇa, }{7:may he protect }{5:me }{4:in the west }{6:always.}",
     "words": [
       {
         "roman": "varuṇ",
@@ -1755,7 +1755,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāyavyāṃ mārutātmā māṃ śaṅkaraḥ pātu sarvadā",
-    "english": "{4:Śaṅkara, }{2:whose self }{1:is the Wind, }{5:may he guard }{3:me }{0:in the northwest }{6:at all times.}",
+    "english": "{4:Śaṅkara, }{2:whose self }{1:is Māruta, }{5:may he guard }{3:me }{0:in the northwest }{6:at all times.}",
     "words": [
       {
         "roman": "vāyavyāṃ",
@@ -2391,7 +2391,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śiro me śaṅkaraḥ pātu lalāṭaṃ candraśekharaḥ",
-    "english": "{3:May }{2:Śaṅkara }{3:guard }{1:my }{0:head, }{5:the Moon-}{6:Crested }{4:my forehead;}",
+    "english": "{3:May }{2:Śaṅkara }{3:guard }{1:my }{0:head, }{5,6:Candraśekhara }{4:my forehead;}",
     "words": [
       {
         "roman": "śiro",
@@ -2431,7 +2431,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śekharaḥ",
-        "gloss": "whose crest (is); Śiva",
+        "gloss": "whose crest bears the moon; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2613,7 +2613,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhrūyugmaṃ giriśaḥ pātu karṇau pātu maheśvaraḥ",
-    "english": "{3:may }{2:the Mountain-Dweller }{3:guard }{1:the pair }{0:of my brows, }{5:may }{6:the Great }{7:Sovereign }{5:guard }{4:my two ears;}",
+    "english": "{3:may }{2:Giriśa }{3:guard }{1:the pair }{0:of my brows, }{5:may }{6,7:Maheśvara }{5:guard }{4:my two ears;}",
     "words": [
       {
         "roman": "bhrū",
@@ -2721,7 +2721,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāsikāṃ me mahādeva oṣṭhau pātu vṛṣadhvajaḥ",
-    "english": "{5:may }{2:the Great }{3:God }{5:guard }{1:my }{0:nose, }{6:the Bull-}{7:Bannered }{4:my two lips;}",
+    "english": "{5:may }{2,3:Mahādeva }{5:guard }{1:my }{0:nose, }{6:the Bull-}{7:Bannered }{4:my two lips;}",
     "words": [
       {
         "roman": "nāsikāṃ",
@@ -2829,7 +2829,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jihvāṃ me dakṣiṇāmūrtir dantān me giriśo 'vatu",
-    "english": "{2,3:Dakṣiṇāmūrti }{1:my }{0:tongue, }{7:may }{6:the Mountain-Dweller }{7:protect }{5:my }{4:teeth;}",
+    "english": "{2,3:Dakṣiṇāmūrti }{1:my }{0:tongue, }{7:may }{6:Giriśa }{7:protect }{5:my }{4:teeth;}",
     "words": [
       {
         "roman": "jihvāṃ",
@@ -2937,7 +2937,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mṛtyuñjayo mukhaṃ pātu kaṇṭhaṃ me nāgabhūṣaṇaḥ",
-    "english": "{3:may }{1:the Conqueror }{0:of Death }{3:guard }{2:my face, }{7:he who is adorned }{6:with serpents }{5:my }{4:throat;}",
+    "english": "{3:may }{0,1:Mṛtyuñjaya }{3:guard }{2:my face, }{7:he who is adorned }{6:with serpents }{5:my }{4:throat;}",
     "words": [
       {
         "roman": "mṛtyuñ",
@@ -3237,7 +3237,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nābhiṃ pātu virūpākṣaḥ pārśvau me pārvatīpatiḥ",
-    "english": "{1:may }{2:the Strange-}{3:Eyed }{1:guard }{0:my navel, }{6:Pārvatī’s }{7:Lord }{5:my }{4:two sides;}",
+    "english": "{1:may }{2,3:Virūpākṣa }{1:guard }{0:my navel, }{6:Pārvatī’s }{7:Lord }{5:my }{4:two sides;}",
     "words": [
       {
         "roman": "nābhiṃ",
@@ -3351,7 +3351,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaṭidvayaṃ girīśo me pṛṣṭhaṃ me pramathādhipaḥ",
-    "english": "{2:the Mountain’s }{3:Lord }{4:my }{1:pair }{0:of hips, }{8:the Overlord }{7:of the Pramathas }{6:my }{5:back;}",
+    "english": "{2,3:Girīśa }{4:my }{1:pair }{0:of hips, }{8:the Overlord }{7:of the Pramathas }{6:my }{5:back;}",
     "words": [
       {
         "roman": "kaṭi",
@@ -3373,7 +3373,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśo",
-        "gloss": "Lord; Śiva",
+        "gloss": "lord of the mountain; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3465,7 +3465,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "guhyaṃ maheśvaraḥ pātu mamorū pātu bhairavaḥ",
-    "english": "{3:may }{1:the Great }{2:Sovereign }{3:guard }{0:my hidden parts, }{6:may }{7:Bhairava }{6:guard }{4:my }{5:two thighs;}",
+    "english": "{3:may }{1,2:Maheśvara }{3:guard }{0:my hidden parts, }{6:may }{7:Bhairava }{6:guard }{4:my }{5:two thighs;}",
     "words": [
       {
         "roman": "guhyaṃ",
@@ -3777,7 +3777,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "giriśaḥ pātu me bhāryāṃ bhavaḥ pātu sutān mama",
-    "english": "{1:may }{0:the Mountain-Dweller }{1:guard }{2:my }{3:wife, }{5:may }{4:Bhava }{5:guard }{7:my }{6:children,}",
+    "english": "{1:may }{0:Giriśa }{1:guard }{2:my }{3:wife, }{5:may }{4:Bhava }{5:guard }{7:my }{6:children,}",
     "words": [
       {
         "roman": "giriśaḥ",
@@ -3885,7 +3885,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mṛtyuñjayo mamāyuṣyaṃ cittaṃ me gaṇanāyakaḥ",
-    "english": "{1:the Conqueror }{0:of Death }{2:my }{3:span of life, }{7:the Leader }{6:of the Hosts }{5:my }{4:mind;}",
+    "english": "{0,1:Mṛtyuñjaya }{2:my }{3:span of life, }{7:the Leader }{6:of the Hosts }{5:my }{4:mind;}",
     "words": [
       {
         "roman": "mṛtyuñ",
@@ -4197,7 +4197,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mṛtasañjīvanaṃ nāmnā mahādevena kīrtitam",
-    "english": "{2:called by name }{1:Reviver }{0:of the Dead, }{5:proclaimed }{3:by the Great }{4:God;}",
+    "english": "{2:called by name }{1:Reviver }{0:of the Dead, }{5:proclaimed }{3,4:by Mahādeva;}",
     "words": [
       {
         "roman": "mṛta",

@@ -114,7 +114,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hara hara hara hara hara hara hara hara mahādeva",
-    "english": "{0:Hara, }{1:Hara, }{2:Hara, }{3:Hara, }{4:Hara, }{5:Hara, }{6:Hara, }{7:Hara, }{8:Great God!}",
+    "english": "{0:Hara, }{1:Hara, }{2:Hara, }{3:Hara, }{4:Hara, }{5:Hara, }{6:Hara, }{7:Hara, }{8:Mahādeva!}",
     "words": [
       {
         "roman": "hara",
@@ -1548,7 +1548,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namaḥ śaṅgāya ca paśupataye ca",
-    "english": "{0:homage }{1:to the bringer of joy }{2:and }{4:the Lord }{3:of creatures }{5:too,}",
+    "english": "{0:homage }{1:to the bringer of joy }{2:and }{3,4:Paśupati }{5:too,}",
     "words": [
       {
         "roman": "namaḥ",
@@ -1576,7 +1576,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pataye",
-        "gloss": "lord: dative",
+        "gloss": "lord of creatures; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1962,7 +1962,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namaḥ śambhave ca mayobhave ca",
-    "english": "{0:homage }{1:to well-being’s source }{2:and }{3:the source of joy }{4:too,}",
+    "english": "{0:homage }{1:to Śambhu }{2:and }{3:the source of joy }{4:too,}",
     "words": [
       {
         "roman": "namaḥ",
@@ -2034,7 +2034,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namaḥ śaṅkarāya ca mayaskarāya ca",
-    "english": "{0:homage }{1:to well-being’s maker }{2:and }{3:the maker of joy }{4:too,}",
+    "english": "{0:homage }{1:to Śaṅkara }{2:and }{3:the maker of joy }{4:too,}",
     "words": [
       {
         "roman": "namaḥ",

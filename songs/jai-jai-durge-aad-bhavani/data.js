@@ -97,7 +97,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaikārā śerāvālī dā",
-    "english": "{0:Raise a cry of victory}{2: for}{1: the lion-riding Mother!}",
+    "english": "{0:Raise a cry of victory}{2: for}{1: Śerāvālī!}",
     "words": [
       {
         "roman": "jaikārā",
@@ -1915,7 +1915,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tū śerāvālī jagajananī parvat dī mahārānī",
-    "english": "{0:You are}{1: the lion-rider}{2:, Mother of the world}{5:, great queen}{4: of}{3: the mountain.}",
+    "english": "{0:You are}{1: Śerāvālī}{2:, Mother of the world}{5:, great queen}{4: of}{3: the mountain.}",
     "words": [
       {
         "roman": "tū",
@@ -2005,7 +2005,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho tū śerāvālī jagajananī parvat dī mahārānī",
-    "english": "{0:Oh}{1:, you are}{2: the lion-rider}{3:, Mother of the world}{6:, great queen}{5: of}{4: the mountain.}",
+    "english": "{0:Oh}{1:, you are}{2: Śerāvālī}{3:, Mother of the world}{6:, great queen}{5: of}{4: the mountain.}",
     "words": [
       {
         "roman": "ho",
@@ -2353,7 +2353,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃ tū śerāvālī jagajananī parvat dī mahārānī",
-    "english": "{0:Mother}{1:, you are}{2: the lion-rider}{3:, Mother of the world}{6:, great queen}{5: of}{4: the mountain.}",
+    "english": "{0:Mother}{1:, you are}{2: Śerāvālī}{3:, Mother of the world}{6:, great queen}{5: of}{4: the mountain.}",
     "words": [
       {
         "roman": "mā̃",

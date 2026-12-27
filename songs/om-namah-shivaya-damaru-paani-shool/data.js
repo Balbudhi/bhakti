@@ -249,7 +249,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ḍamarū pāṇi śūla pāṇi he naṭarājana namo namo",
-    "english": "{0:Drum }{1:in hand, }{2:trident }{3:in hand, }{4:O }{5:King of Dancers, }{6:homage, }{7:homage!}",
+    "english": "{0:Drum }{1:in hand, }{2:trident }{3:in hand, }{4:O }{5:Naṭarāja, }{6:homage, }{7:homage!}",
     "words": [
       {
         "roman": "ḍamarū",
@@ -474,7 +474,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ḍamarū pāṇi śūla pāṇi he naṭarājana namo namo",
-    "english": "{0:Drum }{1:in hand, }{2:trident }{3:in hand, }{4:O }{5:King of Dancers, }{6:homage, }{7:homage!}",
+    "english": "{0:Drum }{1:in hand, }{2:trident }{3:in hand, }{4:O }{5:Naṭarāja, }{6:homage, }{7:homage!}",
     "words": [
       {
         "roman": "ḍamarū",
@@ -866,7 +866,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaśi lalāṭa tana virāṭa he trilocana namo namo",
-    "english": "{0:Moon }{1:on your brow, }{2:body }{3:vast as the cosmos, }{4:O }{5:three-eyed one, }{6:homage, }{7:homage!}",
+    "english": "{0:Moon }{1:on your brow, }{2:body }{3:vast as the cosmos, }{4:O }{5:Trilocana, }{6:homage, }{7:homage!}",
     "words": [
       {
         "roman": "śaśi",

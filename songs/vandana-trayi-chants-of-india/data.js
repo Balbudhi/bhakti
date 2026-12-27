@@ -107,7 +107,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī vakratuṇḍa mahākāya",
-    "english": "{0:Glorious one }{2:whose trunk }{1:is curved, }{4:whose body }{3:is vast,}",
+    "english": "{0:Śrī }{1,2:Vakratuṇḍa }{3:of mighty }{4:frame,}",
     "words": [
       {
         "roman": "śrī",
@@ -123,7 +123,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tuṇḍa",
-        "gloss": "O you whose trunk (is); Gaṇeśa",
+        "gloss": "O one with a curved trunk; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -1225,7 +1225,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sā̃variyā ke darasaṇa pāū̃",
-    "english": "{2,3:I will see }{0,1:my dark beloved,}",
+    "english": "{2,3:I will see }{0,1:Sā̃variyā,}",
     "words": [
       {
         "roman": "sā̃variyā",

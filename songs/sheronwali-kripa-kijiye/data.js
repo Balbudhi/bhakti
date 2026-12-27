@@ -1747,7 +1747,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śērōṁvālī kṛpā kījiē",
-    "english": "{0:O Lion-Rider, }{2:show }{1:your grace}",
+    "english": "{0:O Śeroṃvālī, }{2:show }{1:your grace}",
     "words": [
       {
         "roman": "śērōṁvālī",
@@ -1800,11 +1800,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hō śērōṁvālī kṛpā kījiē",
-    "english": "{0:Oh, }{1:Lion-Rider, }{3:show }{2:your grace}",
+    "english": "{0:Oh, }{1:Śeroṃvālī, }{3:show }{2:your grace}",
     "words": [
       {
         "roman": "hō",
-        "gloss": "may be",
+        "gloss": "oh, a sung call",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1859,7 +1859,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ō śērōṁvālī kṛpā kījiē",
-    "english": "{0:O }{1:Lion-Rider, }{3:show }{2:your grace}",
+    "english": "{0:O }{1:Śeroṃvālī, }{3:show }{2:your grace}",
     "words": [
       {
         "roman": "ō",
@@ -2019,7 +2019,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay mā̃ jay mā̃ śērōṁvālī kṛpā kījiē",
-    "english": "{0:Victory, }{1:Mother, }{2:victory, }{3:Mother, }{4:O Lion-Rider, }{6:show }{5:your grace}",
+    "english": "{0:Victory, }{1:Mother, }{2:victory, }{3:Mother, }{4:O Śeroṃvālī, }{6:show }{5:your grace}",
     "words": [
       {
         "roman": "jay",
@@ -2108,7 +2108,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay jay mā̃ śērōṁvālī kṛpā kījiē",
-    "english": "{0:Victory, }{1:victory, }{2:Mother, }{3:Lion-Rider, }{5:show }{4:your grace}",
+    "english": "{0:Victory, }{1:victory, }{2:Mother, }{3:Śeroṃvālī, }{5:show }{4:your grace}",
     "words": [
       {
         "roman": "jay",
@@ -2197,7 +2197,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ō śērōṁvālī mēhrōṁvālī śērōṁvālī kṛpā kījiē mā̃",
-    "english": "{0:O }{1:Lion-Rider, }{2:Lady of Mercies, }{3:Lion-Rider, }{5:show }{4:your grace, }{6:Mother}",
+    "english": "{0:O }{1:Śeroṃvālī, }{2:Lady of Mercies, }{3:Śeroṃvālī, }{5:show }{4:your grace, }{6:Mother}",
     "words": [
       {
         "roman": "ō",
@@ -2274,7 +2274,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śērōṁvālī kṛpā kījiē mā̃",
-    "english": "{0:O Lion-Rider, }{2:show }{1:your grace, }{3:Mother}",
+    "english": "{0:O Śeroṃvālī, }{2:show }{1:your grace, }{3:Mother}",
     "words": [
       {
         "roman": "śērōṁvālī",
@@ -2399,7 +2399,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ō śērōṁvālī (jay hō) ō mēhrōṁvālī (jay hō) ō śērōṁvālī mēhrōṁvālī śērōṁvālī kṛpā kījiē mā̃",
-    "english": "{0:O }{1:Lion-Rider }{2,3:(victory!), }{4:O }{5:Lady of Mercies }{6,7:(victory!), }{8:O }{9:Lion-Rider, }{10:Lady of Mercies, }{11:Lion-Rider, }{13:show }{12:your grace, }{14:Mother}",
+    "english": "{0:O }{1:Śeroṃvālī }{2,3:(victory!), }{4:O }{5:Lady of Mercies }{6,7:(victory!), }{8:O }{9:Śeroṃvālī, }{10:Lady of Mercies, }{11:Śeroṃvālī, }{13:show }{12:your grace, }{14:Mother}",
     "words": [
       {
         "roman": "ō",
@@ -2590,7 +2590,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ō śērōṁvālī (jay hō) ō mēhrōṁvālī (jay mā̃) ō śērōṁvālī mēhrōṁvālī śērōṁvālī kṛpā kījiē mā̃",
-    "english": "{0:O }{1:Lion-Rider }{2,3:(victory!), }{4:O }{5:Lady of Mercies }{6:(victory, }{7:Mother!), }{8:O }{9:Lion-Rider, }{10:Lady of Mercies, }{11:Lion-Rider, }{13:show }{12:your grace, }{14:Mother}",
+    "english": "{0:O }{1:Śeroṃvālī }{2,3:(victory!), }{4:O }{5:Lady of Mercies }{6:(victory, }{7:Mother!), }{8:O }{9:Śeroṃvālī, }{10:Lady of Mercies, }{11:Śeroṃvālī, }{13:show }{12:your grace, }{14:Mother}",
     "words": [
       {
         "roman": "ō",
@@ -2763,7 +2763,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ō śērōṁvālī ō mēhrōṁvālī (jay hō) ō śērōṁvālī mēhrōṁvālī śērōṁvālī kṛpā kījiē",
-    "english": "{0:O }{1:Lion-Rider, }{2:O }{3:Lady of Mercies }{4,5:(victory!), }{6:O }{7:Lion-Rider, }{8:Lady of Mercies, }{9:Lion-Rider, }{11:show }{10:your grace}",
+    "english": "{0:O }{1:Śeroṃvālī, }{2:O }{3:Lady of Mercies }{4,5:(victory!), }{6:O }{7:Śeroṃvālī, }{8:Lady of Mercies, }{9:Śeroṃvālī, }{11:show }{10:your grace}",
     "words": [
       {
         "roman": "ō",
@@ -3142,7 +3142,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hā̃ hā̃ hā̃ śērōṁvālī kṛpā kījiē",
-    "english": "{0:Yes, }{1:yes, }{2:yes, }{3:Lion-Rider, }{5:show }{4:your grace}",
+    "english": "{0:Yes, }{1:yes, }{2:yes, }{3:Śeroṃvālī, }{5:show }{4:your grace}",
     "words": [
       {
         "roman": "hā̃",
@@ -7593,7 +7593,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaykārā mā̃ śērōṁvālī kā bōl saccē darabār kī jay!",
-    "english": "{0:The cry of victory }{3:for }{1:Mother, }{2:the Lion-Rider! }{4:Call out: }{8:victory }{7:to the }{5:true }{6:court!}",
+    "english": "{0:The cry of victory }{3:for }{1:Mother }{2:Śeroṃvālī! }{4:Call out: }{8:victory }{7:to the }{5:true }{6:court!}",
     "words": [
       {
         "roman": "jaykārā",

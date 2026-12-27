@@ -3169,7 +3169,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "soi saṁpadā bibhīṣanahi sakuci dīnha raghunātha",
-    "english": "{0:those same }{1:riches }{5:the Lord of the Raghus }{3:shyly }{4:gave }{2:Vibhīṣaṇa.}",
+    "english": "{0:those same }{1:riches }{5:Raghunātha }{3:shyly }{4:gave }{2:Vibhīṣaṇa.}",
     "words": [
       {
         "roman": "soi",
@@ -4092,7 +4092,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaha laṁkesa sunahu raghunāyaka",
-    "english": "{1:The lord of Laṅkā }{0:said, }{2:“Listen, }{3:Leader of the Raghus:}",
+    "english": "{1:The lord of Laṅkā }{0:said, }{2:“Listen, }{3:Raghunāyaka:}",
     "words": [
       {
         "roman": "kaha",
@@ -5158,7 +5158,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sunata bihasi bole raghubīrā",
-    "english": "{0:Hearing this, }{3:the hero of the Raghus }{1:laughed }{2:and said,}",
+    "english": "{0:Hearing this, }{3:Raghuvīra }{1:laughed }{2:and said,}",
     "words": [
       {
         "roman": "sunata",
@@ -5359,7 +5359,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "siṁdhu samīpa gae raghurāī",
-    "english": "{3:and the king of the Raghus }{2:went }{1:down to }{0:the sea.}",
+    "english": "{3:and Raghurāī }{2:went }{1:down to }{0:the sea.}",
     "words": [
       {
         "roman": "siṁdhu",
@@ -10368,7 +10368,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "parama krodha mījahiṃ saba hāthā āyasu pai na dehiṃ raghunāthā sokhahiṃ siṃdhu sahita jhaṣa byālā pūrahīṃ na ta bhari kudhara bisālā",
-    "english": "{0:In utter }{1:fury }{3:they all }{2:wring }{4:their hands, }{6:but }{9:the Lord of the Raghus }{7:will not }{8:give }{5:the order. }{10:‘We will suck dry }{11:the ocean, }{12:with all }{13:its fish }{14:and serpents, }{17:or }{16:if not, }{18:fill it }{20:with huge }{19:mountains }{15:and bury it.}",
+    "english": "{0:In utter }{1:fury }{3:they all }{2:wring }{4:their hands, }{6:but }{9:Raghunātha }{7:will not }{8:give }{5:the order. }{10:‘We will suck dry }{11:the ocean, }{12:with all }{13:its fish }{14:and serpents, }{17:or }{16:if not, }{18:fill it }{20:with huge }{19:mountains }{15:and bury it.}",
     "words": [
       {
         "roman": "parama",
@@ -13372,7 +13372,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ati kōmala raghubīra subhāū. jadyapi akhila lōka kara rāu.",
-    "english": "{2:The hero of the Raghus }{3:is }{0:so }{1:tender }{3:by nature, }{4:though }{8:he is king }{7:of }{5:all }{6:the worlds.}",
+    "english": "{2:Raghuvīra }{3:is }{0:so }{1:tender }{3:by nature, }{4:though }{8:he is king }{7:of }{5:all }{6:the worlds.}",
     "words": [
       {
         "roman": "ati",
@@ -13628,7 +13628,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "janakasutā raghunāthahi dījai. itanā kahā mōra prabhu kījai.",
-    "english": "{2:Give }{0:Janaka’s daughter }{2:back }{1:to the Lord of the Raghus. }{6:My lord, }{7:do }{3:just this much }{5:of what I }{4:say.”}",
+    "english": "{2:Give }{0:Janaka’s daughter }{2:back }{1:to Raghunātha. }{6:My lord, }{7:do }{3:just this much }{5:of what I }{4:say.”}",
     "words": [
       {
         "roman": "janakasutā",
@@ -13872,7 +13872,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāi carana siru calā sō tahāṁ. kṛpāsiṁdhu raghunāyaka jahāṁ.",
-    "english": "{0:Bowing }{2:his head }{1:at those feet, }{4:he }{3:went }{5:to the place }{8:where }{7:the Lord of the Raghus, }{6:the ocean of mercy, }{8:was.}",
+    "english": "{0:Bowing }{2:his head }{1:at those feet, }{4:he }{3:went }{5:to the place }{8:where }{7:Raghunāyaka, }{6:the ocean of mercy, }{8:was.}",
     "words": [
       {
         "roman": "nāi",
@@ -15158,7 +15158,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "asa kahi raghupati cāpa caṛhāvā. yaha mata lachimana kē mana bhāvā.",
-    "english": "{1:Saying }{0:this, }{2:the Lord of the Raghus }{4:strung }{3:his bow, }{5:and this }{6:plan }{10:pleased }{7,8:Lakṣmaṇa’s }{9:heart.}",
+    "english": "{1:Saying }{0:this, }{2:Raghupati }{4:strung }{3:his bow, }{5:and this }{6:plan }{10:pleased }{7,8:Lakṣmaṇa’s }{9:heart.}",
     "words": [
       {
         "roman": "asa",
@@ -18436,7 +18436,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nija bhavana gavaneu sindhu śrīraghupatihi yaha mata bhāyaū",
-    "english": "{3:The ocean }{2:went }{0:to his own }{1:home, }{7:and this }{8:plan }{9:pleased }{4:the glorious }{6:Lord }{5:of the Raghus.}",
+    "english": "{3:The ocean }{2:went }{0:to his own }{1:home, }{7:and this }{8:plan }{9:pleased }{4:glorious }{5,6:Raghupati.}",
     "words": [
       {
         "roman": "nija",
@@ -18476,7 +18476,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "patihi",
-        "gloss": "lord; Rāma",
+        "gloss": "lord of Raghu’s line; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18656,7 +18656,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sukha bhavana saṁsaya samana davana bisāda raghupati guna ganā",
-    "english": "{7:The virtues }{6:of the Lord of the Raghus }{8:in their multitude }{1:are the home }{0:of joy, }{3:the end }{2:of doubt, }{4:the taming }{5:of sorrow.}",
+    "english": "{7:The virtues }{6:of Raghupati }{8:in their multitude }{1:are the home }{0:of joy, }{3:the end }{2:of doubt, }{4:the taming }{5:of sorrow.}",
     "words": [
       {
         "roman": "sukha",
@@ -18876,7 +18876,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sakala sumaṅgala dāyaka raghunāyaka guna gāna",
-    "english": "{5:Singing }{4:the virtues }{3:of the Lord of the Raghus }{2:brings }{0:every }{1:blessing;}",
+    "english": "{5:Singing }{4:the virtues }{3:of Raghunāyaka }{2:brings }{0:every }{1:blessing;}",
     "words": [
       {
         "roman": "sakala",
@@ -19926,7 +19926,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aba to he raghunātha",
-    "english": "{0:Now, }{1:at last, }{2:O }{3:Lord of the Raghus,}",
+    "english": "{0:Now, }{1:at last, }{2:O }{3:Raghunātha,}",
     "words": [
       {
         "roman": "aba",

@@ -558,7 +558,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "parāṃ rājarājeśvarīṃ tvāṃ bhavānīṃ",
-    "english": "{4:you, }{0:supreme }{5:Bhavānī, }{3:Sovereign }{2:over the king }{1:of kings,}",
+    "english": "{4:you, }{0:supreme }{5:Bhavānī, }{1,2,3:Rājarājeśvarī,}",
     "words": [
       {
         "roman": "parāṃ",
@@ -580,7 +580,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eśvarīṃ",
-        "gloss": "sovereign Lady: accusative",
+        "gloss": "sovereign over the king of kings; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },

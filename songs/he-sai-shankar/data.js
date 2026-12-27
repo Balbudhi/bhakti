@@ -166,7 +166,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Paramānanda Maheśvara",
-    "english": "{0:highest joy, }{1:great Lord,}",
+    "english": "{0:highest joy, }{1:Maheśvara,}",
     "words": [
       {
         "roman": "Paramānanda",
@@ -176,7 +176,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Maheśvara",
-        "gloss": "great Lord; Śiva",
+        "gloss": "Great Lord; Sāī addressed as Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

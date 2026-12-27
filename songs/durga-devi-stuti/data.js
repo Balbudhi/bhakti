@@ -1905,7 +1905,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "varāharūpiṇi śive nārāyaṇi namo 'stu te",
-    "english": "{1:in the form }{0:of the Boar, }{2:Śivā, }{3:Nārāyaṇī, }{4:homage }{5:be }{6:to you.}",
+    "english": "{1:in the form }{0:of Varāha, }{2:Śivā, }{3:Nārāyaṇī, }{4:homage }{5:be }{6:to you.}",
     "words": [
       {
         "roman": "varāha",
@@ -2001,7 +2001,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nṛsiṃharūpeṇogreṇa hantuṃ daityān kṛtodyame",
-    "english": "{1:In the form }{0:of the Man-Lion, }{2:fierce, }{5:rising }{6:in effort }{3:to slay }{4:the Daityas,}",
+    "english": "{2:In the fierce }{1:form }{0:of Nṛsiṃha, }{5:rising }{6:in effort }{3:to slay }{4:the Daityas,}",
     "words": [
       {
         "roman": "nṛsiṃha",
@@ -2397,7 +2397,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śivadūtīsvarūpeṇa hatadaityamahābale",
-    "english": "{2:In the very form }{1:of her whose messenger }{0:was Śiva, }{3:slaying }{4:the Daityas’ }{5:great }{6:army,}",
+    "english": "{2:In the very form }{0,1:of Śivadūtī, }{3:slaying }{4:the Daityas’ }{5:great }{6:army,}",
     "words": [
       {
         "roman": "śiva",
@@ -2407,7 +2407,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dūtī",
-        "gloss": "she whose messenger (is)",
+        "gloss": "she whose messenger is Śiva; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },

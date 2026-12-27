@@ -97,7 +97,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīmandirara prathama pāhācaku āsi / banda'i he jagannātha nīḷācaḷabāsī",
-    "english": "{3:Coming }{1:to the first }{2:step }{0:of the holy temple, }{4:I bow to you, }{5:O }{6:Jagannātha, }{7:dweller on the Blue Mountain.}",
+    "english": "{3:Coming }{1:to the first }{2:step }{0:of the holy temple, }{4:I bow to you, }{5:O }{6:Jagannātha, }{7:dweller on Nīḷācaḷa.}",
     "words": [
       {
         "roman": "śrīmandirara",
@@ -1032,7 +1032,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ṣaṣṭha pāhācare ṣaḍaripuṅku tyāgili / mahābāhuṅkara mahākarmaku dhyā'ili",
-    "english": "{0:On the sixth }{1:step }{3:I cast off }{2:the six inner enemies }{6:and dwelt on }{5:the mighty deeds }{4:of the Mighty-Armed One.}",
+    "english": "{0:On the sixth }{1:step }{3:I cast off }{2:the six inner enemies }{6:and dwelt on }{5:the mighty deeds }{4:of Mahābāhu.}",
     "words": [
       {
         "roman": "ṣaṣṭha",

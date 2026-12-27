@@ -881,7 +881,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yuddhe cakradharaṃ devaṃ pravāse ca trivikramam",
-    "english": "{0:in battle, }{3:the god }{2:who bears }{1:the discus; }{5:and }{4:far from home, }{6:Trivikrama;}",
+    "english": "{0:in battle, }{3:the god }{1,2:Cakradhara; }{5:and }{4:far from home, }{6:Trivikrama;}",
     "words": [
       {
         "roman": "yuddhe",
@@ -897,7 +897,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharaṃ",
-        "gloss": "bearer: accusative",
+        "gloss": "bearer of the discus; Viṣṇu: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1139,7 +1139,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kānane nārasiṃhaṃ ca pāvake jalaśāyinam",
-    "english": "{2:and }{0:in the forest, }{1:the Man-Lion; }{3:in fire, }{5:him who lies }{4:on the waters;}",
+    "english": "{2:and }{0:in the forest, }{1:Nārasiṃha; }{3:in fire, }{4,5:Jalaśāyin;}",
     "words": [
       {
         "roman": "kānane",
@@ -1173,7 +1173,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śāyinam",
-        "gloss": "who lies on: accusative",
+        "gloss": "he who lies on the waters; Viṣṇu: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1229,7 +1229,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jalamadhye varāhaṃ ca parvate raghunandanam",
-    "english": "{3:and }{1:in the midst }{0:of water, }{2:the Boar; }{4:on a mountain, }{6:the Delight }{5:of Raghu’s line;}",
+    "english": "{3:and }{1:in the midst }{0:of water, }{2:Varāha; }{4:on a mountain, }{5,6:Raghunandana;}",
     "words": [
       {
         "roman": "jala",
@@ -1319,7 +1319,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gamane vāmanaṃ caiva sarvakāryeṣu mādhavam",
-    "english": "{2:and indeed }{0:on setting out, }{1:the Dwarf; }{3:in every }{4:undertaking, }{5:Mādhava.}",
+    "english": "{2:and indeed }{0:on setting out, }{1:Vāmana; }{3:in every }{4:undertaking, }{5:Mādhava.}",
     "words": [
       {
         "roman": "gamane",

@@ -383,7 +383,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaykārā merī śerā̃vālī maiyā jī kā, bol sacce darabār kī jay!",
-    "english": "{0:A cry of victory }{5:for }{1:my }{4:dear }{3:Mother }{2:who rides the lion! }{6:Call out: }{10:victory }{7,9:to the true }{8:court!}",
+    "english": "{0:A cry of victory }{5:for }{1:my }{4:dear }{3:Mother }{2:Śerā̃vālī! }{6:Call out: }{10:victory }{7,9:to the true }{8:court!}",
     "words": [
       {
         "roman": "jaykārā",
@@ -399,7 +399,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śerā̃vālī",
-        "gloss": "she of the lion; the Mother; Durgā",
+        "gloss": "Lion Rider; Mother Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4735,7 +4735,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaykārā merī śerā̃vālī maiyā jī dā, bol sacce darabār kī jay!",
-    "english": "{0:A cry of victory }{5:for }{1:my }{4:dear }{3:Mother }{2:who rides the lion! }{6:Call out: }{10:victory }{7,9:to the true }{8:court!}",
+    "english": "{0:A cry of victory }{5:for }{1:my }{4:dear }{3:Mother }{2:Śerā̃vālī! }{6:Call out: }{10:victory }{7,9:to the true }{8:court!}",
     "words": [
       {
         "roman": "jaykārā",
@@ -4751,7 +4751,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śerā̃vālī",
-        "gloss": "she of the lion; the Mother; Durgā",
+        "gloss": "Lion Rider; Mother Goddess; Durgā",
         "concept_key": "",
         "preserve_in_english": false
       },

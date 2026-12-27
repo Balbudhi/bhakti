@@ -43,7 +43,7 @@ window.SONG_LINES = {
     "source": "हे शिवशंकर हे करुणाकर परमानन्द महेश्वर",
     "sourceLanguage": "hi",
     "roman": "he śivaśaṅkara he karuṇākara paramānanda maheśvara",
-    "english": "{0:O }{1:Śiva Śaṅkara, }{2:O }{3:fount of compassion, }{4:highest joy, }{5:great Lord,}",
+    "english": "{0:O }{1:Śiva Śaṅkara, }{2:O }{3:fount of compassion, }{4:highest joy, }{5:Maheśvara,}",
     "words": [
       {
         "roman": "he",
@@ -77,7 +77,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maheśvara",
-        "gloss": "great Lord; Śiva",
+        "gloss": "Great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -185,7 +185,7 @@ window.SONG_LINES = {
     "source": "परमानन्द महेश्वर",
     "sourceLanguage": "hi",
     "roman": "paramānanda maheśvara",
-    "english": "{0:highest joy, }{1:great Lord,}",
+    "english": "{0:highest joy, }{1:Maheśvara,}",
     "words": [
       {
         "roman": "paramānanda",
@@ -195,7 +195,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maheśvara",
-        "gloss": "great Lord; Śiva",
+        "gloss": "Great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1798,7 +1798,7 @@ window.SONG_LINES = {
     "source": "आज इस आनंद वर्षा में नहावो तुम महेश्वर",
     "sourceLanguage": "hi",
     "roman": "āja isa ānanda varṣā meñ nahāvo tuma maheśvara",
-    "english": "{0:today, }{4:in }{1:this }{3:rain }{2:of joy, }{6:may you }{5:bathe, }{7:great Lord.}",
+    "english": "{0:today, }{4:in }{1:this }{3:rain }{2:of joy, }{6:may you }{5:bathe, }{7:Maheśvara.}",
     "words": [
       {
         "roman": "āja",
@@ -1844,7 +1844,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maheśvara",
-        "gloss": "great Lord; Śiva",
+        "gloss": "Great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1905,7 +1905,7 @@ window.SONG_LINES = {
     "source": "शिवशंकर महेश्वर",
     "sourceLanguage": "hi",
     "roman": "śivaśaṅkara maheśvara",
-    "english": "{0:Śiva Śaṅkara, }{1:great Lord,}",
+    "english": "{0:Śiva Śaṅkara, }{1:Maheśvara,}",
     "words": [
       {
         "roman": "śivaśaṅkara",
@@ -1915,7 +1915,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "maheśvara",
-        "gloss": "great Lord; Śiva",
+        "gloss": "Great Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }

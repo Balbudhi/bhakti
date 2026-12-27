@@ -42,7 +42,7 @@ window.SONG_LINES = {
   "l001": {
     "source": "ଆହେ ନୀଳ ଶଇଳ ପ୍ରବଳ ମତ୍ତ ବାରଣ",
     "roman": "āhe nīḷa śaiḷa prabaḷa matta bāraṇa",
-    "english": "{0:O}{1: Blue}{2: Mountain,}{3: mighty}{5: elephant}{4: in musth,}",
+    "english": "{0:O}{1: Nīḷa}{2: Śaiḷa,}{3: mighty}{5: elephant}{4: in musth,}",
     "words": [
       {
         "roman": "āhe",
@@ -50,11 +50,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "nīḷa",
-        "gloss": "blue; the Blue Mountain at Purī; Jagannātha"
+        "gloss": "blue"
       },
       {
         "roman": "śaiḷa",
-        "gloss": "mountain; Jagannātha, called by the name of his hill"
+        "gloss": "mountain; the sacred hill at Purī; Jagannātha"
       },
       {
         "roman": "prabaḷa",
@@ -172,7 +172,7 @@ window.SONG_LINES = {
   "l003": {
     "source": "ଆହେ ନୀଳ ଶଇଳ",
     "roman": "āhe nīḷa śaiḷa",
-    "english": "{0:O}{1: Blue}{2: Mountain!}",
+    "english": "{0:O}{1: Nīḷa}{2: Śaiḷa!}",
     "words": [
       {
         "roman": "āhe",
@@ -180,11 +180,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "nīḷa",
-        "gloss": "blue; the Blue Mountain at Purī; Jagannātha"
+        "gloss": "blue"
       },
       {
         "roman": "śaiḷa",
-        "gloss": "mountain; Jagannātha, called by the name of his hill"
+        "gloss": "mountain; the sacred hill at Purī; Jagannātha"
       }
     ],
     "sourceWords": [

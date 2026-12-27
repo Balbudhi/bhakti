@@ -61,7 +61,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Jagadīśvarī māta Sarasvatī",
-    "english": "{0:Victory to }{1:the Queen of the universe, }{2:Mother }{3:Sarasvatī!}",
+    "english": "{0:Victory to }{1:Jagadīśvarī, }{2:Mother }{3:Sarasvatī!}",
     "words": [
       {
         "roman": "Jaya",

@@ -115,7 +115,8 @@ Translate it yourself, well, in one careful pass; then read it as a listener. Th
 word meanings, never the other way round, and each word opens the meaning that the English uses.
 
 1. For each verse settle who speaks to whom, what is asked, the image, and the turn. Read
-   neighboring lines together.
+   neighboring lines together. Identify [names and descriptions](#names-and-popups) and
+   check whether the image [needs a question mark](#when-an-image-needs-a-question-mark).
 2. Give each word its meaning *in this line*, short and plain, with grammar only where it
    helps. Account for every compound member and supported sandhi division.
 3. Write English that says all of it and reads beautifully: the image, wordplay, argument,
@@ -147,6 +148,27 @@ Sant and Sufi poetry; never flatten them to God or Lord. A tradition label does 
 name, and a shared name does not force a sectarian or incarnation identity the passage lacks.
 Distinguish proper names, poets' signatures and ordinary homophones.
 
+Decide what the singer is doing with each expression.
+
+- **Calling someone by name.** Keep the sung name in the English, including a distinctive
+  title used as a name. An explicit count of names, a naming formula, or different calls in
+  the same refrain are strong clues. In *Śaraṇu Siddhivināyaka* the two calls are “I seek
+  refuge in you, Siddhivināyaka” and “I seek refuge in you, Vidyāpradāyaka”. Both address
+  Gaṇeśa. The popups give “leader who grants success” and “giver of knowledge”.
+- **Saying something about them.** Translate praise, actions and relationships. In
+  *Aruṇācala Akṣara Maṇa Mālai*, “O Gaṇapati, treasure of compassion” keeps the person
+  and translates the praise. A dictionary may list both as names. Read the whole stanza.
+  If the poet plays on the meaning of a name, let the English carry the play.
+- **Reciting a list.** Keep the individual names when the verse teaches which names to
+  recite, as with the nine Durgās. Where a long litany unfolds through successive qualities,
+  keep those meanings readable. Preserve existing [name tables](READER_FORMAT.md) with
+  their names and short meanings.
+
+Compare each call with its returns, partial lines and other performances of the same verse.
+Keep regional forms. Link all parts of a compound to the name and check what a tap reveals
+in both the source and the English. Use `song.py meaning` to find comparisons. The register
+suggests identities. The passage decides whether the word functions as a name.
+
 Name popups use **meaning; contextual role or relationship; identity**, in concise
 semicolon-separated phrases. Har in the love-arrow hymn: “remover of evil and suffering;
 Divine Beloved; Viṣṇu/Kṛṣṇa”. Śaṅkara: “giver of well-being; Śiva”. Omit redundant parts; keep
@@ -164,6 +186,43 @@ In *Mere Man Prem Lago Har Teer*, Gurmukhi ਹਰਿ is Hari, the Divine Beloved
 Hara. Resolve other Har/Hari/Hara forms from their language and passage, not their English
 spelling. Likewise Narhari can name Nṛsiṃha, while Sundarakāṇḍa's naraharī names Rāma as Hari
 in human form.
+
+### When an image needs a question mark
+
+Read the whole sung stanza, including its answer or returning refrain.
+Keep the literal image in the English and explain a name in its word popup.
+Use a question mark only when the reader still needs a link to a ritual,
+a story or another teaching to understand the image. Give that link in
+one or two short sentences at the first line where it helps. In *Śaraṇu*,
+the popup for Mūṣikavāhana identifies Gaṇeśa and his mouse. When a bird
+appears, the question mark explains why the mount changes while the
+singer continues addressing Gaṇeśa.
+
+Ground each claim in the words of the performance or in the tradition
+that explains them. Consult the closest original in the local library and read its
+context and relevant commentary. Check the edition against the version
+actually sung, especially in an adaptation or a medley. For a newer song,
+the singer’s own explanation can settle the image. For a story, identify
+it as a story. Name a parallel verse as a parallel. If the tradition
+offers several readings, give only what the passage supports or say
+whose reading it is. Leave an open riddle open.
+
+For example, one āratī calls understanding the flame and offers the five
+breaths of life. Another explicitly makes the breaths the light. Neither
+line by itself tells us how many wicks the worshipper holds.
+
+Keep a private record for each line with the witness and location, the
+decisive words, their literal sense, and any relevant difference between
+versions. The same evidence can support several performances after
+checking each one. Omit an unsupported explanation, even if it sounds
+plausible. Leave ordinary metaphors and images the stanza fully explains
+alone. Keep research details and citations off the reader.
+
+Use `image:` under the line in song.txt. On a published reader, use
+`SONG_META.imageNotes` keyed by line reference. Keep the text plain, within
+300 characters. The question mark opens the existing meaning popup once
+per line reference, at its first sung occurrence. Do not copy grammar or
+research notes into it.
 
 ### Language and source evidence
 
@@ -427,40 +486,6 @@ run through the work, describe them together at its heading. Never mark
 each return of the refrain. Apply the same distinction to other traditions
 using ordinary credit or work notes, without a Sāī badge.
 
-### When an image needs a question mark
-
-Read the whole sung stanza, including its answer or returning refrain.
-Keep the literal image in the English and explain a name in its word popup.
-Use a question mark only when the reader still needs a link to a ritual,
-a story or another teaching to understand the image. Give that link in
-one or two short sentences at the first line where it helps.
-
-Ground each claim in the words of the performance or in the tradition
-that explains them. Consult the closest original in the local library and read its
-context and relevant commentary. Check the edition against the version
-actually sung, especially in an adaptation or a medley. For a newer song,
-the singer’s own explanation can settle the image. For a story, identify
-it as a story. Name a parallel verse as a parallel. If the tradition
-offers several readings, give only what the passage supports or say
-whose reading it is. Leave an open riddle open.
-
-For example, one āratī calls understanding the flame and offers the five
-breaths of life. Another explicitly makes the breaths the light. Neither
-line by itself tells us how many wicks the worshipper holds.
-
-Keep a private record for each line with the witness and location, the
-decisive words, their literal sense, and any relevant difference between
-versions. The same evidence can support several performances after
-checking each one. Omit an unsupported explanation, even if it sounds
-plausible. Leave ordinary metaphors and images the stanza fully explains
-alone. Keep research details and citations off the reader.
-
-Use `image:` under the line in song.txt. On a published reader, use
-`SONG_META.imageNotes` keyed by line reference. Keep the text plain, within
-300 characters. The question mark opens the existing meaning popup once
-per line reference, at its first sung occurrence. Do not copy grammar or
-research notes into it.
-
 After a change, open the singer and poet filters from the reader and check the results, for a
 duet and a longer list, including poets of a single passage.
 
@@ -696,6 +721,12 @@ Record an accepted case in `languageSupplements` in `data/shuffle-profile-policy
 exact input, following `_language_case` in `scripts/bhakti_shuffle_profiles.py`; leave doubts on
 hold. Then run `song.py assess SLUG`. If a receipt is missing or the input changed, stop and
 reconcile the evidence; a registered song is never charged again.
+
+For a reviewed translation correction to such a song, keep the original language case and
+assessment intact. Recheck the whole reading and the original evidence. An explicit
+`textReview` inside that case binds the corrected semantic `inputHash`, the full repair
+receipt’s `evidenceHash` and a `reason` for accepting this exact change. The usual text
+review and publication checks still apply. This gives no approval for another input.
 
 ## 5. Effort, money and stopping
 

@@ -201,7 +201,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jī māṃ śerāṃ vālīe",
-    "english": "{0:revered }{1:Mother, }{2,3:Lion Rider!}",
+    "english": "{0:revered }{1:Mother, }{2,3:Śerāṃvālī!}",
     "words": [
       {
         "roman": "jī",
@@ -471,7 +471,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o jī māṃ śerāṃ vālīe",
-    "english": "{0:O }{1:revered }{2:Mother, }{3,4:Lion Rider!}",
+    "english": "{0:O }{1:revered }{2:Mother, }{3,4:Śerāṃvālī!}",
     "words": [
       {
         "roman": "o",
@@ -1071,7 +1071,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oe pāvāṃ vicc desī ghī ghī māṃ śerāṃ vālīe",
-    "english": "{0:Oh, }{1:I pour }{3:country }{4:ghee, }{5:ghee }{2:into it, }{6:Mother, }{7,8:Lion Rider!}",
+    "english": "{0:Oh, }{1:I pour }{3:country }{4:ghee, }{5:ghee }{2:into it, }{6:Mother, }{7,8:Śerāṃvālī!}",
     "words": [
       {
         "roman": "oe",
@@ -1185,7 +1185,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāvāṃ vicc desī ghī ghī māṃ śerāṃ vālīe",
-    "english": "{0:I pour }{2:country }{3:ghee, }{4:ghee }{1:into it, }{5:Mother, }{6,7:Lion Rider!}",
+    "english": "{0:I pour }{2:country }{3:ghee, }{4:ghee }{1:into it, }{5:Mother, }{6,7:Śerāṃvālī!}",
     "words": [
       {
         "roman": "pāvāṃ",
@@ -1497,7 +1497,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tainūṃ caṛhāvāṃgī gī o śerāṃ vālīe",
-    "english": "{1:I’ll make my offering }{0:to You, }{2:I will, }{3:O }{4,5:Lion Rider!}",
+    "english": "{1:I’ll make my offering }{0:to You, }{2:I will, }{3:O }{4,5:Śerāṃvālī!}",
     "words": [
       {
         "roman": "tainūṃ",
@@ -1587,7 +1587,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiṃ tainūṃ caṛhāvāṃgī gī o śerāṃ vālīe",
-    "english": "{0:I }{2:shall offer it }{1:to You, }{3:I will, }{4:O }{5,6:Lion Rider!}",
+    "english": "{0:I }{2:shall offer it }{1:to You, }{3:I will, }{4:O }{5,6:Śerāṃvālī!}",
     "words": [
       {
         "roman": "maiṃ",
@@ -1665,7 +1665,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jī o śerāṃ vālīe",
-    "english": "{1:O }{0:revered }{2,3:Lion Rider!}",
+    "english": "{1:O }{0:revered }{2,3:Śerāṃvālī!}",
     "words": [
       {
         "roman": "jī",
@@ -2079,7 +2079,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maīā tainūṃ caṛhāvāṃgī gī māṃ śerāṃ vālīe",
-    "english": "{0:Mother, }{2:I shall offer them }{1:to You, }{3:I will, }{4:Mother, }{5,6:Lion Rider!}",
+    "english": "{0:Mother, }{2:I shall offer them }{1:to You, }{3:I will, }{4:Mother, }{5,6:Śerāṃvālī!}",
     "words": [
       {
         "roman": "maīā",
@@ -2175,7 +2175,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o tainūṃ caṛhāvāṃgī gī o śerāṃ vālīe",
-    "english": "{0:Oh, }{2:I’ll offer them }{1:to You, }{3:I will, }{4:O }{5,6:Lion Rider!}",
+    "english": "{0:Oh, }{2:I’ll offer them }{1:to You, }{3:I will, }{4:O }{5,6:Śerāṃvālī!}",
     "words": [
       {
         "roman": "o",
@@ -2619,7 +2619,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tainūṃ bhog lagāvāṃgī gī māṃ śerāṃ vālīe",
-    "english": "{2:I’ll bring }{0:You }{1:this offering of food, }{3:I will, }{4:Mother, }{5,6:Lion Rider!}",
+    "english": "{2:I’ll bring }{0:You }{1:this offering of food, }{3:I will, }{4:Mother, }{5,6:Śerāṃvālī!}",
     "words": [
       {
         "roman": "tainūṃ",
@@ -2709,7 +2709,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhog lagāvāṃgī gī o śerāṃ vālīe",
-    "english": "{1:I’ll bring }{0:this offering of food, }{2:I will, }{3:O }{4,5:Lion Rider!}",
+    "english": "{1:I’ll bring }{0:this offering of food, }{2:I will, }{3:O }{4,5:Śerāṃvālī!}",
     "words": [
       {
         "roman": "bhog",
@@ -2799,7 +2799,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oe bhog lagāvāṃgī gī māṃ śerāṃ vālīe",
-    "english": "{0:Oh, }{2:I’ll bring }{1:this offering of food, }{3:I will, }{4:Mother, }{5,6:Lion Rider!}",
+    "english": "{0:Oh, }{2:I’ll bring }{1:this offering of food, }{3:I will, }{4:Mother, }{5,6:Śerāṃvālī!}",
     "words": [
       {
         "roman": "oe",

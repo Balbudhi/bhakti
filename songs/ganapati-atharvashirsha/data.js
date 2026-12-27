@@ -814,7 +814,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ namas te gaṇapataye",
-    "english": "{0:Oṃ, }{1:homage }{2:to you, }{4:Lord }{3:of Hosts.}",
+    "english": "{0:Oṃ, }{1:homage }{2:to you, }{3,4:Gaṇapati.}",
     "words": [
       {
         "roman": "oṃ",
@@ -842,7 +842,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pataye",
-        "gloss": "to the lord of; Gaṇeśa: dative",
+        "gloss": "to the lord of the hosts; Gaṇeśa, dative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4282,11 +4282,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī mahāgaṇapatir devatā",
-    "english": "{0:the glorious }{1:great }{3:Lord }{2:of Hosts }{4:is the deity.}",
+    "english": "{0:Śrī }{1,2,3:Mahāgaṇapati }{4:is the deity.}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "glorious",
+        "gloss": "glorious; honorific",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4304,7 +4304,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "patir",
-        "gloss": "the lord of; Gaṇeśa",
+        "gloss": "lord of the hosts; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4354,7 +4354,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ gaṃ gaṇapataye namaḥ",
-    "english": "{0:Oṃ }{1:Gaṃ: }{3:to the Lord }{2:of Hosts, }{4:homage.}",
+    "english": "{0:Oṃ }{1:Gaṃ, }{4:homage }{2,3:to Gaṇapati.}",
     "words": [
       {
         "roman": "oṃ",
@@ -4376,7 +4376,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pataye",
-        "gloss": "to the lord of; Gaṇeśa: dative",
+        "gloss": "to the lord of the hosts; Gaṇeśa, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4432,7 +4432,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ekadantāya vidmahe vakratuṇḍāya dhīmahi",
-    "english": "{2:We know }{0:the One-}{1:Tusked, }{4:on him whose trunk }{3:is curved }{5:may we meditate;}",
+    "english": "{2:We know }{0,1:Ekadanta, }{5:may we meditate }{3,4:on Vakratuṇḍa,}",
     "words": [
       {
         "roman": "eka",
@@ -4442,7 +4442,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dantāya",
-        "gloss": "whose tusk (is); Gaṇeśa: dative for accusative",
+        "gloss": "one whose tusk is single; Gaṇeśa, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4460,7 +4460,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tuṇḍāya",
-        "gloss": "on him whose trunk (is); Gaṇeśa: dative",
+        "gloss": "one whose trunk is curved; Gaṇeśa, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4504,7 +4504,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tan no dantiḥ pracodayāt",
-    "english": "{0:to that end }{2:may the Tusked One }{3:impel }{1:us.}",
+    "english": "{0:to that end }{2:may Danti }{3:inspire }{1:us.}",
     "words": [
       {
         "roman": "tan",
@@ -4526,7 +4526,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pracodayāt",
-        "gloss": "may he impel",
+        "gloss": "may he inspire or impel us",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5272,7 +5272,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namo vrātapataye namo gaṇapataye",
-    "english": "{0:Homage }{2:to the Lord }{1:of Multitudes, }{3:homage }{5:to the Lord }{4:of Hosts,}",
+    "english": "{0:Homage }{2:to the Lord }{1:of Multitudes, }{3:homage }{4,5:to Gaṇapati,}",
     "words": [
       {
         "roman": "namo",
@@ -5288,7 +5288,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pataye",
-        "gloss": "to the lord of; Gaṇeśa: dative",
+        "gloss": "to the lord of multitudes; Gaṇeśa, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5306,7 +5306,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pataye",
-        "gloss": "to the lord of; Gaṇeśa: dative",
+        "gloss": "to the lord of the hosts; Gaṇeśa, dative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5440,7 +5440,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lambodarāyaikadantāya vighnavināśine",
-    "english": "{0:the Great-}{1:Bellied, }{2:the One-}{3:Tusked, }{5:the Destroyer }{4:of Obstacles,}",
+    "english": "{0,1:Lambodara, }{2,3:Ekadanta, }{5:destroyer }{4:of obstacles,}",
     "words": [
       {
         "roman": "lamb",
@@ -5450,7 +5450,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "odarāy",
-        "gloss": "whose belly (is); Gaṇeśa: dative",
+        "gloss": "one with an ample belly; Gaṇeśa, dative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5462,7 +5462,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dantāya",
-        "gloss": "whose tusk (is); Gaṇeśa: dative",
+        "gloss": "one with a single tusk; Gaṇeśa, dative",
         "concept_key": "",
         "preserve_in_english": false
       },

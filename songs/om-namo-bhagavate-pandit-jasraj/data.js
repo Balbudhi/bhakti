@@ -153,7 +153,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "govindaṃ gokulānandaṃ gopālaṃ gopīvallabham",
-    "english": "{0:The finder of cows, }{1:Gokula’s }{2:joy, }{3:the cowherd, }{4:the gopīs’ }{5:beloved,}",
+    "english": "{0:Govinda, }{1:Gokula’s }{2:joy, }{3:Gopāla, }{4:the gopīs’ }{5:beloved,}",
     "words": [
       {
         "roman": "govindaṃ",
@@ -345,7 +345,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nārāyaṇaṃ nirākāraṃ naravīraṃ narottamam",
-    "english": "{0:The refuge of beings, }{1:the formless, }{3:hero }{2:among men, }{5:highest }{4:of men,}",
+    "english": "{0:Nārāyaṇa, }{1:the formless, }{3:hero }{2:among men, }{5:highest }{4:of men,}",
     "words": [
       {
         "roman": "nārāyaṇaṃ",
@@ -423,7 +423,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nṛsiṃhaṃ nāganāthaṃ ca",
-    "english": "{0:the Man-}{1:Lion }{4:and }{3:lord }{2:of serpents:}",
+    "english": "{0,1:Nṛsiṃha }{4:and }{3:lord }{2:of serpents:}",
     "words": [
       {
         "roman": "nṛ",
@@ -573,7 +573,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pītāmbaraṃ padmanābhaṃ padmākṣaṃ puruṣottamam",
-    "english": "{0:In yellow }{1:garments clad, }{2:lotus-}{3:naveled, }{4:lotus-}{5:eyed, }{7:the Supreme }{6:Person,}",
+    "english": "{0:In yellow }{1:garments clad, }{2,3:Padmanābha, }{4:lotus-}{5:eyed, }{7:the Supreme }{6:Person,}",
     "words": [
       {
         "roman": "pītā",
@@ -595,7 +595,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nābhaṃ",
-        "gloss": "from whose navel rises; Viṣṇu",
+        "gloss": "whose navel bears a lotus; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -789,7 +789,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāghavaṃ rāmacandraṃ ca rāvaṇāriṃ ramāpatim",
-    "english": "{0:Raghu’s descendant, }{3:and }{1:Rāma, }{2:fair as the moon, }{4:Rāvaṇa’s }{5:foe, }{6:Lakṣmī’s }{7:husband,}",
+    "english": "{0:Rāghava }{3:and }{1,2:Rāmacandra, }{4:Rāvaṇa’s }{5:foe, }{6:Ramā’s }{7:husband,}",
     "words": [
       {
         "roman": "rāghavaṃ",
@@ -805,7 +805,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "candraṃ",
-        "gloss": "moon, lovely as the moon",
+        "gloss": "moon; Rāma, lovely as the moon",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -999,7 +999,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāmanaṃ viśvarūpaṃ ca vāsudevaṃ ca viṭṭhalam",
-    "english": "{0:The Dwarf, }{3:and he }{2:whose form is }{1:the universe, }{4:the Dweller in all, }{5:and }{6:Viṭṭhala,}",
+    "english": "{0:Vāmana, }{3:and he }{2:whose form is }{1:the universe, }{4:Vāsudeva, }{5:and }{6:Viṭṭhala,}",
     "words": [
       {
         "roman": "vāmanaṃ",
@@ -1215,7 +1215,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dāmodaraṃ divyasiṃhaṃ dayāluṃ dīnanāyakam",
-    "english": "{1:He whose belly }{0:the rope bound, }{2:divine }{3:lion, }{4:the compassionate, }{6:leader }{5:of the lowly,}",
+    "english": "{0,1:Dāmodara, }{2:divine }{3:lion, }{4:the compassionate, }{6:leader }{5:of the lowly,}",
     "words": [
       {
         "roman": "dāmo",
@@ -1225,7 +1225,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "daraṃ",
-        "gloss": "on whose belly is; Kṛṣṇa, the child Yaśodā bound",
+        "gloss": "belly; Kṛṣṇa, whom Yaśodā bound with a rope",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1443,7 +1443,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "murāriṃ mādhavaṃ matsyaṃ mukundaṃ muṣṭimardanam",
-    "english": "{0:Mura’s }{1:foe, }{2:Lakṣmī’s consort, }{3:the Fish, }{4:the giver of freedom, }{6:crusher }{5:of Muṣṭika,}",
+    "english": "{0,1:Murāri, }{2:Mādhava, }{3:Matsya, }{4:Mukunda, }{6:crusher }{5:of Muṣṭika,}",
     "words": [
       {
         "roman": "murā",
@@ -1453,7 +1453,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "riṃ",
-        "gloss": "foe; Kṛṣṇa",
+        "gloss": "enemy of Mura; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1581,7 +1581,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "taṃ vande madhusūdanam",
-    "english": "{0:to him }{1:I bow, }{3:slayer }{2:of Madhu}",
+    "english": "{0:to him }{1:I bow, }{2,3:Madhusūdana}",
     "words": [
       {
         "roman": "taṃ",
@@ -1603,7 +1603,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sūdanam",
-        "gloss": "slayer",
+        "gloss": "slayer of Madhu; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1659,7 +1659,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "keśavaṃ kamalākāntaṃ kāmeśaṃ kaustubhapriyam",
-    "english": "{0:The fine-haired one, }{1:the Lotus Goddess’s }{2:beloved, }{4:lord }{3:of desire, }{6:who loves }{5:the Kaustubha gem,}",
+    "english": "{0:Keśava, }{1:Kamalā’s }{2:beloved, }{4:lord }{3:of desire, }{6:who loves }{5:the Kaustubha gem,}",
     "words": [
       {
         "roman": "keśavaṃ",
@@ -1731,11 +1731,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaumodakīdharaṃ kṛṣṇaṃ",
-    "english": "{1:bearer }{0:of the mace, }{2:Kṛṣṇa:}",
+    "english": "{1:bearer }{0:of Kaumodakī, }{2:Kṛṣṇa:}",
     "words": [
       {
         "roman": "kaumodakī",
-        "gloss": "Viṣṇu’s mace",
+        "gloss": "Viṣṇu’s mace, Kaumodakī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2085,7 +2085,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "janārdanaṃ jagannāthaṃ jagajjāḍyavināśakam",
-    "english": "{0:Besought by all, }{1:the world’s }{2:lord, }{5:who destroys }{3:the world’s }{4:dullness,}",
+    "english": "{0:Janārdana, }{1,2:Jagannātha, }{5:who destroys }{3:the world’s }{4:dullness,}",
     "words": [
       {
         "roman": "janārdanaṃ",
@@ -2101,7 +2101,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nnāthaṃ",
-        "gloss": "lord, protector; Kṛṣṇa of Purī",
+        "gloss": "Lord of the world; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2151,7 +2151,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jāmadagnyaṃ varaṃ jyotiḥ",
-    "english": "{0:Jamadagni’s son, }{1:the finest }{2:light:}",
+    "english": "{0:Jāmadagnya, }{1:the finest }{2:light:}",
     "words": [
       {
         "roman": "jāmadagnyaṃ",
@@ -3171,7 +3171,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "trivikramaṃ tapomūrtiṃ trividhāghaughanāśanam",
-    "english": "{0:Of the three }{1:strides, }{3:embodiment }{2:of austerity, }{8:destroyer }{7:of the flood }{6:of sins }{4:of three}{5:fold kind,}",
+    "english": "{0,1:Trivikrama, }{3:embodiment }{2:of austerity, }{8:destroyer }{7:of the flood }{6:of sins }{4,5:of threefold kind,}",
     "words": [
       {
         "roman": "tri",
@@ -3181,7 +3181,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vikramaṃ",
-        "gloss": "whose strides crossed the worlds; Viṣṇu",
+        "gloss": "stride; Viṣṇu who crossed the worlds in three strides",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3411,7 +3411,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "anantam ādipuruṣam acyutaṃ ca varapradam",
-    "english": "{0:Endless, }{1:the primal }{2:Person, }{3:unfallen, }{4:and }{6:granter }{5:of boons,}",
+    "english": "{0:Ananta, }{1:the primal }{2:Person, }{3:Acyuta, }{4:and }{6:granter }{5:of boons,}",
     "words": [
       {
         "roman": "anantam",
@@ -3891,7 +3891,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hariṃ ca hariṇākṣaṃ ca harināthaṃ haripriyam",
-    "english": "{0:The remover of sorrow, }{1:and }{2:the deer-}{3:eyed, }{4:and }{6:lord }{5:of the monkeys, }{8:dear }{7:to the monkeys,}",
+    "english": "{0:Hari, }{1:and }{2:the deer-}{3:eyed, }{4:and }{6:lord }{5:of the monkeys, }{8:dear }{7:to the monkeys,}",
     "words": [
       {
         "roman": "hariṃ",

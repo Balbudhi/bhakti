@@ -373,11 +373,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jvālāmukhī māta sarasvatī",
-    "english": "{0:goddess with a mouth of flame, }{1:Mother }{2:Sarasvatī}",
+    "english": "{0:Jvālāmukhī, }{1:Mother }{2:Sarasvatī}",
     "words": [
       {
         "roman": "jvālāmukhī",
-        "gloss": "she whose mouth is flame",
+        "gloss": "she whose mouth is flame; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -917,11 +917,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aśvinī hara pārvatī",
-    "english": "{0:Ashvini, }{1:Hara, }{2:Pārvatī}",
+    "english": "{0:Aśvinī, }{1:Hara, }{2:Pārvatī}",
     "words": [
       {
         "roman": "aśvinī",
-        "gloss": "Goddess of the Aśvins’ star; Aśvinī",
+        "gloss": "Goddess invoked alongside Hara and Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },

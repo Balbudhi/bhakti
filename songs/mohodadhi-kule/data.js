@@ -85,7 +85,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Mahodadhi kūḷe kalpabaṭa mūḷe bijaye kāḷiā mūrati",
-    "english": "{1:On the shore}{0: of the great ocean,}{3: at the foot of}{2: the Kalpabaṭa tree,}{4: in splendour sits}{5: the Dark One}{6: in His holy form.}",
+    "english": "{1:On the shore}{0: of the great ocean,}{3: at the foot of}{2: the Kalpabaṭa tree,}{4: in splendour sits}{5: Kāḷiā}{6: in His holy form.}",
     "words": [
       {
         "roman": "Mahodadhi",
@@ -575,7 +575,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho... bijaye kāḷiā mūrati",
-    "english": "{0:O…}{1: in splendour sits}{2: the Dark One}{3: in His holy form.}",
+    "english": "{0:O…}{1: in splendour sits}{2: Kāḷiā}{3: in His holy form.}",
     "words": [
       {
         "roman": "Ho...",
@@ -864,7 +864,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bijaye kāḷiā mūrati",
-    "english": "{0:In splendour sits}{1: the Dark One}{2: in His holy form.}",
+    "english": "{0:In splendour sits}{1: Kāḷiā}{2: in His holy form.}",
     "words": [
       {
         "roman": "Bijaye",

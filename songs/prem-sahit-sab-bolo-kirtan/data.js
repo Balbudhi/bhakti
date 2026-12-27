@@ -204,7 +204,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raghupati rāghava rājā rāma",
-    "english": "{0:Lord of the Raghus, }{1:Raghu’s son, }{2:King }{3:Rāma}",
+    "english": "{0:Raghupati }{1:Rāghava, }{2:King }{3:Rāma}",
     "words": [
       {
         "roman": "raghupati",
@@ -263,7 +263,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raghupati rāghava rājā rāma",
-    "english": "{0:Lord of the Raghus, }{1:Raghu’s son, }{2:King }{3:Rāma}",
+    "english": "{0:Raghupati }{1:Rāghava, }{2:King }{3:Rāma}",
     "words": [
       {
         "roman": "raghupati",
@@ -1186,7 +1186,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "muralī manohara rādhe śyāma",
-    "english": "{1:Heart-stealer }{0:with the flute, }{2:Rādhā }{3:and Śyāma}",
+    "english": "{0:Muralī }{1:Manohara, }{2:Rādhā }{3:and Śyāma}",
     "words": [
       {
         "roman": "muralī",
@@ -1196,7 +1196,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "manohara",
-        "gloss": "stealing the heart",
+        "gloss": "enchanter of hearts; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1245,7 +1245,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "muralī manohara rādhe śyāma",
-    "english": "{1:Heart-stealer }{0:with the flute, }{2:Rādhā }{3:and Śyāma}",
+    "english": "{0:Muralī }{1:Manohara, }{2:Rādhā }{3:and Śyāma}",
     "words": [
       {
         "roman": "muralī",
@@ -1255,7 +1255,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "manohara",
-        "gloss": "stealing the heart",
+        "gloss": "enchanter of hearts; Kṛṣṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1814,7 +1814,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mere to giradhara gopāla",
-    "english": "{0:Mine }{1:is only }{2:the Mountain-Holder, }{3:Gopāla,}",
+    "english": "{2:Giradhara }{3:Gopāla }{1:alone }{0:is mine,}",
     "words": [
       {
         "roman": "mere",
@@ -1991,7 +1991,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "giradhara nāgara naṭavara śyāma",
-    "english": "{0:Mountain-Holder, }{1:clever charmer, }{2:best of dancers, }{3:Śyāma!}",
+    "english": "{0:Giradhara, }{1:clever charmer, }{2:Naṭavara, }{3:Śyāma!}",
     "words": [
       {
         "roman": "giradhara",
@@ -2050,7 +2050,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "giradhara nāgara naṭavara śyāma",
-    "english": "{0:Mountain-Holder, }{1:clever charmer, }{2:best of dancers, }{3:Śyāma!}",
+    "english": "{0:Giradhara, }{1:clever charmer, }{2:Naṭavara, }{3:Śyāma!}",
     "words": [
       {
         "roman": "giradhara",

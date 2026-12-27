@@ -147,7 +147,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ṣaḍānanādityakujārcitāya",
-    "english": "{0:the Six-}{1:Faced, }{2:the Sun, }{3:and Mars }{4:worshipped,}",
+    "english": "{0,1:Ṣaḍānana, }{2:Āditya, }{3:and Kuja }{4:worshipped,}",
     "words": [
       {
         "roman": "ṣaḍ",
@@ -157,7 +157,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānan",
-        "gloss": "faces; with “six”, Śiva’s son Skanda",
+        "gloss": "six-faced one; Śiva’s son Skanda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -219,7 +219,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīnīlakaṇṭhāya dayāmayāya",
-    "english": "{0:to the glorious }{2:one whose throat }{1:is blue, }{4:who is made }{3:of mercy:}",
+    "english": "{0:to the glorious }{1,2:Nīlakaṇṭha, }{4:who is made }{3:of mercy:}",
     "words": [
       {
         "roman": "śrī",
@@ -235,7 +235,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṭhāya",
-        "gloss": "to him whose throat (is)",
+        "gloss": "whose throat turned blue from the poison he drank; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -291,7 +291,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīvaidyanāthāya namaḥ śivāya",
-    "english": "{0:to the glorious }{2:Lord }{1:of Healers, }{4:to Śiva, }{3:homage.}",
+    "english": "{0:to the glorious }{1,2:Vaidyanātha, }{4:to Śiva, }{3:homage.}",
     "words": [
       {
         "roman": "śrī",
@@ -307,7 +307,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāthāya",
-        "gloss": "to the lord; with “healers”, Śiva at Vaidīśvaran Kōyil",
+        "gloss": "lord of healers; Śiva at Vaidīśvaran Kōyil",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1647,7 +1647,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīnīlakaṇṭhāya vṛṣadhvajāya",
-    "english": "{0:To the glorious }{2:one whose throat }{1:is blue, }{4:whose banner }{3:is the bull,}",
+    "english": "{0:To the glorious }{1,2:Nīlakaṇṭha, }{4:whose banner }{3:is the bull,}",
     "words": [
       {
         "roman": "śrī",
@@ -1663,7 +1663,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaṇṭhāya",
-        "gloss": "to him whose throat (is)",
+        "gloss": "whose throat turned blue from the poison he drank; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },

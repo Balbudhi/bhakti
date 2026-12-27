@@ -176,7 +176,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vakratuṇḍa mahākāya sūryakoṭisamaprabha",
-    "english": "{1:You whose trunk }{0:is curved, }{3:whose body }{2:is vast, }{7:whose radiance }{6:equals }{5:ten million }{4:suns,}",
+    "english": "{0,1:O Vakratuṇḍa, }{3:whose body }{2:is vast, }{7:whose radiance }{6:equals }{5:ten million }{4:suns,}",
     "words": [
       {
         "roman": "vakra",
@@ -186,7 +186,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tuṇḍa",
-        "gloss": "O you whose trunk (is); Gaṇeśa",
+        "gloss": "O one with a curved trunk; Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },

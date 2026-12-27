@@ -481,7 +481,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhuvaneśvarī mā̃ abhayaṅkarī mā̃",
-    "english": "{2:Mother, }{1:sovereign }{0:of the worlds, }{5:Mother, }{4:maker }{3:of fearlessness;}",
+    "english": "{2:Mother }{0,1:Bhuvaneśvarī, }{5:Mother, }{4:maker }{3:of fearlessness;}",
     "words": [
       {
         "roman": "bhuvan",
@@ -491,7 +491,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eśvarī",
-        "gloss": "sovereign lady; with bhuvana, the Goddess Bhuvaneśvarī",
+        "gloss": "sovereign of the worlds; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
