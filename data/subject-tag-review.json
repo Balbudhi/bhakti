@@ -10386,6 +10386,30 @@
         "inputHash": "fccb3cc87cad3bf228a8513e16a0dbd32b2a239482077827475030f234e24367",
         "reason": "Indirā identifies Govinda as her beloved. The poet calls Govinda, Mukunda and Hayavadana to come quickly, with no independent prayer to Lakṣmī."
       }
+    },
+    "chaadar-jheeni-rang-jheeni": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "0e1b687f42cc6fa11db2d9f127c4adfd98aa09123956d742a53f40ddf559ff72",
+        "reason": "Mathurā and Dvārakā become the mind and heart in an opening couplet. The glosses identify the cities through Kṛṣṇa. The performance turns inward to the light within and the cloth woven with Rāma’s nectar."
+      },
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "1d1a5d4a535d99e3f0bcd6c86f41efbd324b2428fe2037c1ac5fb246ac197b57",
+        "reason": "Dhruva and Prahlāda are among those who wore the cloth. Viṣṇu identifies the two devotees in the glosses. The verse concerns what becomes of the cloth."
+      }
+    },
+    "roopa-pahata-lochani": {
+      "Kṛṣṇa": {
+        "decision": "dismiss",
+        "inputHash": "0b24e5d351f2bddb35e20b50be216dd3e906b44917a5d45c912e911ab10ebd2f",
+        "reason": "The singer identifies Mādhava with the very Viṭṭhala whose sight gives her joy. The closing kīrtan continues to praise Viṭṭhala. Kṛṣṇa occurs in the identification of Mādhava."
+      },
+      "Lakṣmī": {
+        "decision": "dismiss",
+        "inputHash": "80d0581b555bc27de245b62bfed4c244e440012ac664dd2f9c167bf4019d8f33",
+        "reason": "Lakṣmī identifies Mādhava in the gloss. The paired Rakhumāī response belongs to the Viṭṭhala chant and is searchable by name. The song develops no separate prayer to her."
+      }
     }
   }
 }

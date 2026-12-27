@@ -288,6 +288,33 @@
             "verdict": "accept-exact-input",
             "reason": "In the Haryanvi and Hindi dialogue Śiva changes form and Pārvatī recognizes him. He is also the focus of worship and praise. Her vow to serve him birth after birth and her request for a saffron robe instead of the royal comforts he describes support service and detachment. The repeated Har Har responses and explicit call to remember Śiva support remembrance. Rāma and Gaṇeśa have brief supporting mentions. Checked 158 definitions, linked glosses, the two assessment exchanges and the projected roles."
           }
+        },
+        "bbf473388acf2bd1bffc69c4b0429945d08d4b589ba3cc00fdf8877099931575": {
+          "slug": "chaadar-jheeni-rang-jheeni",
+          "languages": [
+            "Malvi",
+            "Hindi",
+            "English"
+          ],
+          "recordHash": "f272536654833ede41a7e3d7183c26b0eb3c85f1ba37e508b75d810365ca7fea",
+          "summaryHash": "a9d5284d863905b07c3c0825e9ca86f8e2dcc828594669f81a0860cd4342c7c2",
+          "verification": {
+            "readerSha256": "bfa077bf20a6e743dc326132940a6bb390be661247c44f87d64e0ad6f75ddc9c",
+            "checks": "Verified both full requests against the 67-line reader and taxonomy, the exact proposal in the second request and both responses against the saved assessment.",
+            "extraction": {
+              "requestSha256": "a716543467fb8cef463395e30f12afa5924967c1d9a6aa3a1f61a0d876063860",
+              "responseSha256": "564191fc235f9aefc0fa28bbfa3291dbb1d0cb99e7b3c408bddee6d96196dda8"
+            },
+            "review": {
+              "requestSha256": "5ddd7f2ea38871fa7170bb964e904408fad4f454ddf6d599b8c336ca773e9ae7",
+              "responseSha256": "3819c1225c34d41064fcf45452dfd0e875b47819f37e2eb3d57a9d2f7e76ad31"
+            }
+          },
+          "review": {
+            "kind": "assistant-source-review",
+            "verdict": "accept-exact-input",
+            "reason": "The five-element puppet falls apart. The mind, heart and body become sacred cities and the light is within. The repeated nectar of Rāma defines the cloth throughout, without a direct address or action by Rāma. The washing and dyeing exchanges elaborate awareness and love. The weaver’s skill and the stone of awareness do not themselves describe an awakening."
+          }
         }
       },
       "supplementalEvidence": [

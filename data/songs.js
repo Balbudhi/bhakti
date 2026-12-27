@@ -41,6 +41,44 @@ window.BHAKTI_SONGS = [
     "queueNumber": 519
   },
   {
+    "slug": "tu-majhi-mauli",
+    "queueId": "5107c870",
+    "title": "Tū Mājhī Māulī",
+    "credit": "Nāmadev · Abhanga Repost",
+    "languageTags": [
+      "Marathi"
+    ],
+    "subjectTags": [
+      "Viṭṭhala",
+      "Viṣṇu"
+    ],
+    "searchAliases": [
+      "Tu Majhi Mauli",
+      "Tu Majhi Mauli Mi Tujha Tanha",
+      "Vithabai",
+      "Panduranga",
+      "Sant Namdev",
+      "Namadev",
+      "Vitthala",
+      "Visnu"
+    ],
+    "writer": "Nāmadev",
+    "singer": "Abhanga Repost",
+    "composer": "Abhanga Repost",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0622034bbdc3e14a19d26f3417284c5fa50b947c2febe57679ec3c6726b205a5.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/68b3d7a1909f658a475433bde5789449a923cda10077515ba21a650a94981609.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṭṭhala",
+    "queueNumber": 935
+  },
+  {
     "slug": "ashtami",
     "queueId": "162306aa",
     "title": "Aṣṭamī",
@@ -14086,6 +14124,45 @@ window.BHAKTI_SONGS = [
     "queueNumber": 349
   },
   {
+    "slug": "bolava-vitthal-pahava-vitthal",
+    "queueId": "2caadad8",
+    "title": "Bolāvā Viṭṭhala Pahāvā Viṭṭhala",
+    "credit": "Tukārām · Kishori Amonkar",
+    "languageTags": [
+      "Marathi"
+    ],
+    "subjectTags": [
+      "Viṭṭhala",
+      "Viṣṇu"
+    ],
+    "searchAliases": [
+      "Bolava Vitthal Pahava Vitthal",
+      "Bolava Vithal Pahava Vithal",
+      "Bolava Vitthala Pahava Vitthala",
+      "Sant Tukaram",
+      "Rangi Rangala Shrirang Abhang",
+      "Tukaram",
+      "Vitthala",
+      "Visnu"
+    ],
+    "writer": "Tukārām",
+    "singer": "Kishori Amonkar",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7641c98af6775288ae2e0c70a9f2872ec76f90d46e93e2934411d2b9abb3ea18.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/15ec125ca939e989cbdf734900e21afa3aae5a53dae0928fb9612f134e95ab6c.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "musicDirector": "Kishori Amonkar",
+    "subtitle": "Viṭṭhala",
+    "queueNumber": 932
+  },
+  {
     "slug": "shanti-durga-smritimala",
     "queueId": "23abf989",
     "title": "Śrī Śāntidurgā Smṛtimālā",
@@ -20426,6 +20503,58 @@ window.BHAKTI_SONGS = [
     "musicDirector": "Ashok Tipanya & Ajay Tipanya & Devnarayan Saroliya",
     "subtitle": "Nirguṇa",
     "queueNumber": 668
+  },
+  {
+    "slug": "chaadar-jheeni-rang-jheeni",
+    "queueId": "afedfa5a",
+    "title": "Cādar Jhīnī Raṅg Jhīnī",
+    "credit": "Kabīr · Prahlad Singh Tipanya & Ashok Tipanya",
+    "languageTags": [
+      "Malvi",
+      "Hindi",
+      "English"
+    ],
+    "subjectTags": [
+      "Nirguṇa",
+      "Rāma"
+    ],
+    "searchAliases": [
+      "Chaadar Jheeni Rang Jheeni",
+      "Chadar Jhini Rang Jhini",
+      "Chadariya Jhini Re Jhini",
+      "Prahlad Singh Tipaniya",
+      "Ajab Shahar",
+      "Kabir in America",
+      "Kabir Project",
+      "Malwi",
+      "Cadar Jhini Rang Jhini",
+      "Kabir",
+      "Nirguna",
+      "Rama"
+    ],
+    "writer": "Kabīr",
+    "singer": "Prahlad Singh Tipanya & Ashok Tipanya",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/74e60b1fa7f9cd51da26b646ba3e104128a71d33daaec0719cda8f63ca9021d5.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a17404598ab63599ecf11eb0259d895e97223a48ece6979e26f1474dd20713e0.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Prahlad Singh Tipanya",
+      "Ashok Tipanya"
+    ],
+    "sectionPoets": [
+      "Kabīr"
+    ],
+    "musicDirector": "Ajay Tipanya & Devnarayan Saroliya",
+    "subtitle": "Nirguṇa",
+    "queueNumber": 933
   },
   {
     "slug": "bhiksha-de-de-maai",
@@ -28772,6 +28901,50 @@ window.BHAKTI_SONGS = [
     "queueNumber": 925
   },
   {
+    "slug": "roopa-pahata-lochani",
+    "queueId": "076b86e5",
+    "title": "Rūpa Pāhatā Locanī",
+    "credit": "Jñāneśvar · Sivasri Skandaprasad",
+    "languageTags": [
+      "Marathi",
+      "Hindi"
+    ],
+    "subjectTags": [
+      "Viṭṭhala",
+      "Viṣṇu"
+    ],
+    "searchAliases": [
+      "Roopa Pahata Lochani",
+      "Rup Pahata Lochani",
+      "Roop Pahata Lochani",
+      "Dnyaneshwar",
+      "Jnanadev",
+      "Panduranga Abhang",
+      "Vitthal Rakhumai",
+      "Vithoba Rakhumai",
+      "Pandharinath",
+      "Rupa Pahata Locani",
+      "Jnanesvar",
+      "Vitthala",
+      "Visnu"
+    ],
+    "writer": "Jñāneśvar",
+    "singer": "Sivasri Skandaprasad",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/cee40e0ad41d1666f48e1aa2eb7a050e1568c94db78648a71ef1f50b39817e83.webm",
+        "type": "audio/webm; codecs=opus"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/afc983f22abaa985941225ffd2a2447e61c17e9b9ca32f51f118b6e61df31566.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Viṭṭhala",
+    "queueNumber": 934
+  },
+  {
     "slug": "maze-maher-pandhari",
     "queueId": "9fbdf824",
     "title": "Mājhe Māher Paṇḍharī",
@@ -34503,4 +34676,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "7341c843d261f9f5102513486c26b464de6d8fde2ea6dec8abb4491cdda1b7a0";
+window.BHAKTI_SHUFFLE_REVISION = "1169016f0ba2d551c291641708cc963eb01e8eeef0a4fdaf97a803961c859a30";

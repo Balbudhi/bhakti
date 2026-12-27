@@ -1260,6 +1260,20 @@
         "masterSha256": "b0a9aa3477a6afe4c67e2d280de7fb301e3d207b9772c119ed3f6edcccf2b114"
       }
     ],
+    "bolava-vitthal-pahava-vitthal": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7641c98af6775288ae2e0c70a9f2872ec76f90d46e93e2934411d2b9abb3ea18.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "7641c98af6775288ae2e0c70a9f2872ec76f90d46e93e2934411d2b9abb3ea18",
+        "masterSha256": "a5c2440746a0fe3a721df90de8d72da52d038c9f41cb4111cf73a4806f49b18a"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/15ec125ca939e989cbdf734900e21afa3aae5a53dae0928fb9612f134e95ab6c.m4a",
+        "type": "audio/mp4",
+        "sha256": "15ec125ca939e989cbdf734900e21afa3aae5a53dae0928fb9612f134e95ab6c",
+        "masterSha256": "ade4035a52ac59cd6bce8cb8f5325f53073ab15c9fe12a2d194aedb353e0de78"
+      }
+    ],
     "bolo-lakshmi-maat-ki-jai": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/bolo-lakshmi-maat-ki-jai.m4a",
@@ -1325,6 +1339,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/candracuda-sivasankara-727eab553200af47893a63375d53cea87777e99157251d7d253c31d9525ebe9f.m4a",
         "type": "audio/mp4",
         "sha256": "727eab553200af47893a63375d53cea87777e99157251d7d253c31d9525ebe9f"
+      }
+    ],
+    "chaadar-jheeni-rang-jheeni": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/74e60b1fa7f9cd51da26b646ba3e104128a71d33daaec0719cda8f63ca9021d5.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "74e60b1fa7f9cd51da26b646ba3e104128a71d33daaec0719cda8f63ca9021d5",
+        "masterSha256": "2e4bc3b5e3998d45221081cfc8958a50772168f7c7e4c7810bac52c8c236b40b"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/a17404598ab63599ecf11eb0259d895e97223a48ece6979e26f1474dd20713e0.m4a",
+        "type": "audio/mp4",
+        "sha256": "a17404598ab63599ecf11eb0259d895e97223a48ece6979e26f1474dd20713e0",
+        "masterSha256": "c789e9ac964e168be2c730026d60dca71e5d914f7b19de44abdbfdea434b5309"
       }
     ],
     "chadar-ho-gayi-bahut-purani": [
@@ -7701,6 +7729,20 @@
         "sha256": "5b003fd8cd552e415d82241ca88a1a2262e89d56105adf14dc1cb5155ecb4323"
       }
     ],
+    "roopa-pahata-lochani": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/cee40e0ad41d1666f48e1aa2eb7a050e1568c94db78648a71ef1f50b39817e83.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "cee40e0ad41d1666f48e1aa2eb7a050e1568c94db78648a71ef1f50b39817e83",
+        "masterSha256": "2b11866ad93a2b63f2793e55d6d7eb1f64bd658dac30edf2378e39ac845ce0c8"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/afc983f22abaa985941225ffd2a2447e61c17e9b9ca32f51f118b6e61df31566.m4a",
+        "type": "audio/mp4",
+        "sha256": "afc983f22abaa985941225ffd2a2447e61c17e9b9ca32f51f118b6e61df31566",
+        "masterSha256": "75cb8e490d12b99aa2522f01482077fdc13c89decc7f3a93f299570228ba2830"
+      }
+    ],
     "rudra-rudra-maharudra": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/780e3a211cd25d6d177e8082aee0f618d1617e45bb84e6b91ce16afae4424db2.webm",
@@ -9708,6 +9750,20 @@
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1ba98f711c54d02d302a4b57b3f64ef34d58e3893294e221e59c4900896ca2e5.m4a",
         "type": "audio/mp4",
         "sha256": "1ba98f711c54d02d302a4b57b3f64ef34d58e3893294e221e59c4900896ca2e5"
+      }
+    ],
+    "tu-majhi-mauli": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0622034bbdc3e14a19d26f3417284c5fa50b947c2febe57679ec3c6726b205a5.webm",
+        "type": "audio/webm; codecs=opus",
+        "sha256": "0622034bbdc3e14a19d26f3417284c5fa50b947c2febe57679ec3c6726b205a5",
+        "masterSha256": "fed7439c2939f547a560d6260af490c9e26d9d9f919afc94e8793656cecd24b3"
+      },
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/68b3d7a1909f658a475433bde5789449a923cda10077515ba21a650a94981609.m4a",
+        "type": "audio/mp4",
+        "sha256": "68b3d7a1909f658a475433bde5789449a923cda10077515ba21a650a94981609",
+        "masterSha256": "50c9f1dcb4716012a2789cdedc2d127084ff30a1e08e9b1a1c85151258aaea86"
       }
     ],
     "tu-pyar-ka-sagar-hai": [
