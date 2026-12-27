@@ -658,6 +658,37 @@ html, body {
   box-shadow: inset 1px 0 rgba(244, 234, 208, 0.34);
 }
 
+/* The optional explanation shares the seek gutter, beside the English. */
+.line button.word-link.image-note {
+  position: absolute;
+  right: 4px;
+  bottom: 0;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--kh-ink-soft);
+  font: 400 15px/1 Inter, sans-serif;
+  touch-action: manipulation;
+}
+.line .image-note::before {
+  content: "";
+  position: absolute;
+  inset: 11px;
+  border: 1px solid var(--kh-ink-mid);
+  border-radius: 50%;
+}
+.line button.image-note:focus-visible,
+.line button.image-note.is-hi {
+  color: var(--kh-ink);
+  outline: 1px solid currentColor;
+  outline-offset: -6px;
+  box-shadow: none;
+}
+
 /* ---------- Linked source, romanized, and English word spans ---------- */
 /* One mapping drives all three textual layers. The inset outline does not
    shift text or interfere with selection and copying. */

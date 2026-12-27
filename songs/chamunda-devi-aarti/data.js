@@ -40,7 +40,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v7-c": "In the yogic picture of the body, Iḍā and Piṅgalā run to either side of a central channel, Suṣumnā. The prayer finds the Goddess in all three paths of the vital breath."
+  }
 };
 
 window.SONG_LINES = {

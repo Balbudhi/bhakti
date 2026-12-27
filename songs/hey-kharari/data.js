@@ -36,7 +36,10 @@ window.SONG_META = {
       "type": "audio/mp4"
     }
   ],
-  "musicDirector": "Sadhu Tiwari"
+  "musicDirector": "Sadhu Tiwari",
+  "imageNotes": {
+    "l06": "Tripurāri is Śiva. The singer asks whom even Śiva worships, then answers by naming three foes that Rāma defeated."
+  }
 };
 
 window.SONG_LINES = {

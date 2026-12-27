@@ -59,19 +59,6 @@ window.SONG_META = {
       "title": "Dātā Ek Sāī",
       "poet": "Hari Om Sharan"
     }
-  ],
-  "adaptedSequenceIndices": [
-    3,
-    4,
-    5,
-    6,
-    13,
-    20,
-    27,
-    34,
-    35,
-    36,
-    37
   ]
 };
 

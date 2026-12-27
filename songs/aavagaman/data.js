@@ -40,7 +40,10 @@ window.SONG_META = {
       "type": "audio/mp4"
     }
   ],
-  "musicDirector": "Sadhu Tiwari"
+  "musicDirector": "Sadhu Tiwari",
+  "imageNotes": {
+    "l10": "Coming and going means being born and dying again. The plea to Śiva is for a way out of that cycle."
+  }
 };
 
 window.SONG_LINES = {

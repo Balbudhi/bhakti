@@ -406,6 +406,42 @@ place, only where the credit, title and text would leave a false impression. Plo
 comparisons and research stay in the private record. Never annotate a song to mention a later
 version: Gurumaa's Śiv Bholā Bhaṇḍārī needs no mention of Sāī. A change of addressee alone needs no note.
 
+**Adaptations.** Decide what the poet credit covers before marking a change.
+For a whole song or a returning refrain, qualify the credit once. If the roles
+alone could misattribute the words, add one short `sourceNote` beside them.
+For an adapted prayer within a service, use the `note` on its work heading.
+A different addressee, a shout of praise or a new verse by the credited adapter
+does not by itself call for a badge.
+
+Reserve `adaptedSequenceIndices` for a specific Sāī substitution within an
+otherwise credited older work. Mark the first changed passage once. For
+example, in Nāmadev’s dawn prayer Bābā stands on Viṭṭhala’s brick. If changes
+run through the work, describe them together at its heading. Never mark
+each return of the refrain. Apply the same distinction to other traditions
+using ordinary credit or work notes, without a Sāī badge.
+
+### When an image needs a question mark
+
+Read the whole stanza, including its answer or returning refrain. After
+checking the word meanings, ask what a reader would still need to understand
+the image. A ritual gesture, an unspoken episode or an inversion in a yogic
+riddle may supply the missing connection. Give it in one or two short sentences
+at the first line where it helps. For example, the five flames of an āratī
+become the five breaths of the worshipper. The reader needs to see how the
+gesture offers a whole life.
+
+Keep the literal image in the English. Explain a name in its word popup.
+Leave ordinary metaphors and images the stanza already explains alone.
+Check the interpretation against the words and tradition, and keep evidence
+in the editorial record. Identify a story as a story. Leave an open riddle
+open rather than assigning every object a hidden meaning.
+
+Use `image:` under the line in song.txt. On a published reader, use
+`SONG_META.imageNotes` keyed by line reference. Keep the text plain, within
+300 characters. The question mark opens the existing meaning popup once
+per line reference, at its first sung occurrence. Do not copy grammar or
+research notes into it.
+
 After a change, open the singer and poet filters from the reader and check the results, for a
 duet and a longer list, including poets of a single passage.
 
@@ -560,6 +596,8 @@ order: v1-a v1-b refrain v2-a*2 refrain
   displayed occurrences from zero. If the first added verse is occurrence 36:
   `sectionNotices: [{"sequenceIndex":35,"title":"Bas Ik Tamannā Hai","note":"The last three verses are absent from the printed poem."}]`.
   `poet` and `note` are optional. Check every index again after any change of order.
+- An optional `image:` row after `en:` adds a [question mark](#when-an-image-needs-a-question-mark).
+  The separate `note:` row is for grammar and is never displayed as an explanation.
 
 To revise a published song that has no song.txt, edit its `data.js` directly and run
 `release SLUG`; it keeps everything else.

@@ -219,7 +219,7 @@ def parse(slug):
             if current in lines:
                 problems.append(f"{number}: line id {current} used twice")
             lines[current] = {"section": head[2] or "verse", "lang": head[3], "tokens": [], "en": "", "note": "",
-                              "src": "", "rom": "", "row": number}
+                              "src": "", "rom": "", "image": "", "row": number}
             if lines[current]["section"] not in SECTIONS:
                 problems.append(f"{number}: section must be one of {', '.join(sorted(SECTIONS))}")
             continue
@@ -228,7 +228,7 @@ def parse(slug):
             order += field[2].split()
         elif field and current is None and field[1] in FIELDS:
             meta[field[1]] = field[2].strip()
-        elif field and current and field[1] in ("en", "note", "src", "rom"):
+        elif field and current and field[1] in ("en", "note", "src", "rom", "image"):
             lines[current][field[1]] = field[2].strip() if field[1] != "en" else field[2]
         elif current and row.count("|") == 2:
             lines[current]["tokens"].append([part.strip() for part in row.split("|")])
@@ -262,7 +262,11 @@ def compile_song(slug):
     for key, line in lines.items():
         tokens = line["tokens"]
         bad = lambda text: problems.append(f"line {line['row']} [{key}] {text}")
+        if len(line['image']) > 300:
+            bad('image: keep the explanation within 300 characters')
         if line['section'] == 'instrumental':
+            if line['image']:
+                bad('image: a note needs a sung line')
             if tokens or any(line[field].strip() for field in ('src', 'rom', 'en')):
                 bad('instrumental must have no words and empty source, roman and English')
             readers[key] = {'source': '', 'sourceLanguage': 'und', 'sourceWords': [], 'roman': '',
@@ -341,6 +345,9 @@ def compile_song(slug):
             "writer": meta.get("writer", ""), "singer": meta.get("singer", ""),
             "composer": meta.get("composer", ""),
             "languages": languages, "subjectTags": subjects, "searchAliases": aliases}
+    images = {key: line["image"] for key, line in lines.items() if line["image"]}
+    if images:
+        full["imageNotes"] = images
     for key, name in (("musicDirector", "musicDirector"), ("ensemble", "ensemble"), ("source", "sourceUrl")):
         if meta.get(key):
             full[name] = meta[key]

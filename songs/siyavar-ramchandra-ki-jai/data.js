@@ -37,7 +37,10 @@ window.SONG_META = {
       "type": "audio/mp4"
     }
   ],
-  "musicDirector": "Dhirendra Mulkalwar"
+  "musicDirector": "Dhirendra Mulkalwar",
+  "imageNotes": {
+    "l02": "In the story of the bridge to Laṅkā, even heavy stones float by Rāma’s grace. If his name can bear stones across the sea, the singer asks, how much more easily can it carry a person?"
+  }
 };
 
 window.SONG_LINES = {

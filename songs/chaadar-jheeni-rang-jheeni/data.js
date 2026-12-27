@@ -70,7 +70,11 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "wheel": "The cloth is the body. Earth, water, fire, air and space supply its substance. The three qualities of nature give each life its particular weave.",
+    "washer": "The washerman dips the cloth in a pool of sacred sound. Listening to the Word cleanses the person who wears this cloth of a body."
+  }
 };
 
 window.SONG_LINES = {

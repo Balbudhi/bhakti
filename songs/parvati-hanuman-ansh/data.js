@@ -41,7 +41,11 @@ window.SONG_META = {
       "type": "audio/mp4"
     }
   ],
-  "musicDirector": "Sadhu Tiwari"
+  "musicDirector": "Sadhu Tiwari",
+  "imageNotes": {
+    "l06": "Pārvatī is doing penance to win Śiva as her husband. The sages test her resolve by describing the marks of a great ascetic as faults in a prospective groom.",
+    "l23": "When Kāma, the god of desire, disturbed Śiva’s meditation, Śiva burned him with his third eye. The sages tease Pārvatī about marrying the very man who destroyed desire."
+  }
 };
 
 window.SONG_LINES = {

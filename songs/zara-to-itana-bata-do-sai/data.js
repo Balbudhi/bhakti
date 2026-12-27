@@ -28,14 +28,7 @@ window.SONG_META = {
       "type": "audio/mp4"
     }
   ],
-  "writerAttribution": "Poet (this version)",
-  "adaptedSequenceIndices": [
-    0,
-    2,
-    11,
-    18,
-    20
-  ]
+  "writerAttribution": "Poet (this version)"
 };
 
 window.SONG_LINES = {

@@ -46,7 +46,8 @@ window.SONG_META = {
     {
       "sequenceIndex": 1,
       "title": "Pāñcāhī Tattvāñcī Āratī",
-      "poet": "Tukārām"
+      "poet": "Tukārām",
+      "note": "The refrain adds Sāīnātha to Tukārām’s address to the Guru."
     },
     {
       "sequenceIndex": 19,
@@ -87,7 +88,8 @@ window.SONG_META = {
     {
       "sequenceIndex": 123,
       "title": "Pāvalā Prasāda Ātā",
-      "poet": "Tukārām"
+      "poet": "Tukārām",
+      "note": "Here Tukārām’s lullaby to Gopāḷa also addresses Sāī."
     },
     {
       "sequenceIndex": 135,
@@ -96,30 +98,12 @@ window.SONG_META = {
       "note": ""
     }
   ],
-  "adaptedSequenceIndices": [
-    1,
-    3,
-    4,
-    5,
-    7,
-    9,
-    11,
-    13,
-    15,
-    17,
-    89,
-    93,
-    97,
-    101,
-    105,
-    109,
-    113,
-    123,
-    125,
-    127,
-    129,
-    133
-  ]
+  "imageNotes": {
+    "line-002": "Earth, water, fire, air and space make up the world. Together they become one lamp, so the worshipper can offer the whole creation in a single gesture.",
+    "line-004": "A vessel can hold only so much. Each living body is such a vessel, yet even all of them together cannot contain the presence that fills them.",
+    "line-031": "In a story told of Tukārām, the pages of his songs were thrown into the Indrāyaṇī River and returned unharmed. The hymn pairs those pages with the stones that floated when Rāma’s bridge was built.",
+    "line-044": "The five flames of the ritual lamp become the five vital breaths that sustain the body. The worshipper offers the very life with which the prayer is sung."
+  }
 };
 
 window.SONG_LINES = {

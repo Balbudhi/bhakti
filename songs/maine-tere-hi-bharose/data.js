@@ -39,7 +39,10 @@ window.SONG_META = {
       "type": "audio/mp4"
     }
   ],
-  "musicDirector": "Suneel Lodhi"
+  "musicDirector": "Suneel Lodhi",
+  "imageNotes": {
+    "l14": "The song gives Rāma and Hanumān different parts in the same rescue. Rāma brings the traveller safely across, and Hanumān is the one at the oar."
+  }
 };
 
 window.SONG_LINES = {

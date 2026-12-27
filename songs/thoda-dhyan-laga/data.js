@@ -34,12 +34,7 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "writerAttribution": "Poet (this version)",
-  "adaptedSequenceIndices": [
-    1,
-    16,
-    49
-  ]
+  "writerAttribution": "Poet (this version)"
 };
 
 window.SONG_LINES = {

@@ -31,19 +31,6 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "adaptedSequenceIndices": [
-    0,
-    1,
-    3,
-    8,
-    10,
-    12,
-    13,
-    17,
-    18,
-    19,
-    21
-  ],
   "sectionNotices": [
     {
       "sequenceIndex": 4,

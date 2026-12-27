@@ -53,6 +53,16 @@ class SongText(unittest.TestCase):
             self.compile(text)
         return str(stop.exception)
 
+    def test_image_note_is_optional_and_separate_from_grammar(self):
+        line = self.compile(GOOD)[1]["r-1"]
+        self.assertNotIn("imageNotes", self.compile(GOOD)[0])
+        def with_image(note):
+            return GOOD.replace("note: A", f"image: {note}\nnote: A")
+        meta, lines, *_ = self.compile(with_image("A lamp."))
+        self.assertEqual(lines["r-1"], line)
+        self.assertEqual(meta["imageNotes"], {"r-1": "A lamp."})
+        self.assertIn("image", self.rejected(with_image("x" * 301)))
+
     def test_component_metadata_follows_displayed_order(self):
         text = 'writerAttribution: Poet (original verses)\nsourceNote: A variant.\n' + GOOD
         self.assertEqual(self.compile(text)[0]['sourceNote'], 'A variant.')

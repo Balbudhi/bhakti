@@ -153,11 +153,14 @@ window.SONG_META = {
     }
   ],
   "adaptedSequenceIndices": [
-    110,
-    143,
-    161,
     208
-  ]
+  ],
+  "imageNotes": {
+    "line-024": "In poetry the cātaka waits for rain to fall straight into its beak. Mādhava gives his own longing that shape. Only a gift from Bābā can quench it.",
+    "line-050": "The Candrabhāgā flows past Viṭṭhala’s temple at Paṇḍharpur. Puṇḍalīka is the devotee for whom he waited there. In the singer’s Śirḍī, devotion becomes the river and love takes Puṇḍalīka’s place.",
+    "line-122": "The singer has just called Bābā the son of Atri and Anasūyā, Dattātreya. His bath, meal and rest span distant shrines in a single day. Each place can know his presence.",
+    "line-145": "Neem leaves are famously bitter. The hymn imagines that Sāī’s presence beneath the tree made its bitter sap taste like nectar. The change measures the sweetness of his company."
+  }
 };
 
 window.SONG_LINES = {

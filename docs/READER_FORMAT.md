@@ -28,7 +28,10 @@ window.SONG_TIMINGS = [{ start, end }];
 - `writer`, `singer` and `composer` are separate strings; an unknown role is empty and is not
   mentioned. Optional: `sectionNotices`, `sourceNote`, `writerAttribution`, `originalPoet`,
   `singerGroup`, `ensemble`, `musicDirector`, `sourceUrl`. `adaptedSequenceIndices` marks a
-  line that carries a Sāī form of an older poet's words.
+  localized Sāī substitution in a credited work. For a full adaptation use the credit instead.
+- `imageNotes` on `SONG_META` maps a sung line reference to one short explanation.
+  Its question mark appears at the first occurrence only. Follow the
+  [editorial rule](ADD_A_SONG.md#when-an-image-needs-a-question-mark).
 - A verse of names has `nameTable: true`. Each word then has a `gloss` of at most 34 characters shown
   beside it, a `detail` sentence that opens on a tap, sometimes an `analysis` of its parts, and a
   `citationRoman` form. Its timing entry has `names`, the start of each name in seconds.

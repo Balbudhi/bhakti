@@ -85,7 +85,7 @@ window.SONG_META = {
       "sequenceIndex": 83,
       "title": "Bhakti Ke Udara Meṃ",
       "poet": "Tukārām",
-      "note": "Hindi adaptation of Bhaktīciyā Poṭī Bodh Kākaḍā."
+      "note": "This Hindi version of Bhaktīciyā Poṭī Bodh Kākaḍā places Sāī on Viṭṭhala’s brick."
     },
     {
       "sequenceIndex": 94,
@@ -106,15 +106,17 @@ window.SONG_META = {
       "note": ""
     }
   ],
-  "adaptedSequenceIndices": [
-    86,
-    93,
-    96,
-    103
-  ],
   "sourceStatus": "reviewed",
   "writerAttribution": "Poet (Marathi original)",
-  "musicDirector": "Sudhanshu & Shank–Neel"
+  "musicDirector": "Sudhanshu & Shank–Neel",
+  "adaptedSequenceIndices": [
+    96
+  ],
+  "imageNotes": {
+    "line-55-kama-krodha-mada": "Cotton is combed into fibres and twisted into a wick. Here anger and desire supply the fibres. As the lamp burns, it consumes the very faults that fed it.",
+    "line-71-pancha-prana-jiva": "The five vital breaths take the place of the five flames of a lamp. The singer offers a whole living self in the gesture of waving the light.",
+    "line-83-uthkar-bhor-me": "In the story of Paṇḍharpur, Viṭṭhala waits on a brick while Puṇḍalīka tends his parents. The singer puts Bābā on that brick, then calls him Rukmiṇī’s husband and Keśava."
+  }
 };
 
 window.SONG_LINES = {

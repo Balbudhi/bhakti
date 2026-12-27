@@ -114,7 +114,10 @@ window.SONG_META = {
       "title": "Sundarakāṇḍa · Dohās 1–47",
       "poet": "Tulsīdās"
     }
-  ]
+  ],
+  "imageNotes": {
+    "line-072": "A hoofprint holds barely a step’s worth of water. With Rāma’s favour, even the ocean Hanumān has to cross can shrink to that scale."
+  }
 };
 
 window.SONG_LINES = {

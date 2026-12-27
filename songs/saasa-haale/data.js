@@ -40,7 +40,15 @@ window.SONG_META = {
       "type": "audio/mp4"
     }
   ],
-  "musicDirector": "Sadhu Tiwari"
+  "musicDirector": "Sadhu Tiwari",
+  "imageNotes": {
+    "l01": "The swan is the soul, moving with the breath. The cord suggests how closely a life hangs on that movement. Later the singer calls breath both the lock and the key.",
+    "l03": "The riddle asks how to kindle a fire without striking a spark. The next verse calls it waking the yoga. Its fire burns within the practitioner.",
+    "l07": "The well lies within the body. The woman whom the yogi seeks in its depths reappears as a sleeping serpent. When she wakes, the well yields the nectar of immortality.",
+    "l10": "The song gives the answer to its own riddle a few verses later. Breath fastens the door of this inner chamber, and breath can open it.",
+    "l13": "In Nāth yoga the coiled serpent, Kuṇḍalinī, pictures a power asleep in the body. Her awakening explains why the yogi can find the nectar without going anywhere.",
+    "l22": "A lion rides the very animal it would hunt. By the end it is the lion that flees. Gorakh turns the familiar order upside down to show the force of the Nāth’s sound."
+  }
 };
 
 window.SONG_LINES = {

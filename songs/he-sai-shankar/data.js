@@ -50,15 +50,7 @@ window.SONG_META = {
       "poet": ""
     }
   ],
-  "adaptedSequenceIndices": [
-    1,
-    3,
-    7,
-    14,
-    22,
-    26,
-    27
-  ]
+  "sourceNote": "Kishore Gagare and Jayshree Medhi adapted Vasant Dev’s He Śivśaṅkar He Karuṇākar for Sāī."
 };
 
 window.SONG_LINES = {

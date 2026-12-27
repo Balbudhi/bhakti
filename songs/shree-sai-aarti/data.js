@@ -64,7 +64,10 @@ window.SONG_META = {
   "adaptedSequenceIndices": [
     34
   ],
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "line-verse-7a": "In poetry the cātaka waits for rain to fall straight into its beak. Mādhava gives his own longing that shape. Only a gift from Bābā can quench it."
+  }
 };
 
 window.SONG_LINES = {

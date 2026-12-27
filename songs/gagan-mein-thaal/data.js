@@ -49,7 +49,11 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "sourceNote": "Gurū Granth Sāhib · Aṅg 13 and 663 · Rāga Dhanāsarī."
+  "sourceNote": "Gurū Granth Sāhib · Aṅg 13 and 663 · Rāga Dhanāsarī.",
+  "imageNotes": {
+    "gagan-mai-thaal": "In āratī a worshipper circles a tray of lights before the Lord. Here the tray stretches across the sky. Even the breeze and the forests take part in the offering.",
+    "kirpa-jal-dehi": "The rainbird of poetry waits with its beak open for a drop from the sky. Nānak imagines himself waiting just as intently for grace."
+  }
 };
 
 window.SONG_LINES = {

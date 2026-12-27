@@ -156,19 +156,6 @@ window.SONG_META = {
       "note": ""
     }
   ],
-  "adaptedSequenceIndices": [
-    78,
-    87,
-    105,
-    108,
-    110,
-    112,
-    194,
-    195,
-    227,
-    245,
-    311
-  ],
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/kakad-aarti.m4a",
@@ -177,7 +164,17 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "adaptedSequenceIndices": [
+    78,
+    311
+  ],
+  "imageNotes": {
+    "line-094": "In poetry the cātaka waits for rain to fall straight into its beak. Mādhava gives his own longing that shape. Only a gift from Bābā can quench it.",
+    "line-119": "The Candrabhāgā flows past Viṭṭhala’s temple at Paṇḍharpur. Puṇḍalīka is the devotee for whom he waited there. In the singer’s Śirḍī, devotion becomes the river and love takes Puṇḍalīka’s place.",
+    "line-175": "The singer has just called Bābā the son of Atri and Anasūyā, Dattātreya. His bath, meal and rest span distant shrines in a single day. Each place can know his presence.",
+    "line-201": "Neem leaves are famously bitter. The hymn imagines that Sāī’s presence beneath the tree made its bitter sap taste like nectar. The change measures the sweetness of his company."
+  }
 };
 
 window.SONG_LINES = {

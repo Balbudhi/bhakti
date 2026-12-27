@@ -52,7 +52,10 @@ window.SONG_META = {
       "note": "Only the opening verse is sung here."
     }
   ],
-  "musicDirector": "Shreyas Dharmadhikari"
+  "musicDirector": "Shreyas Dharmadhikari",
+  "imageNotes": {
+    "l20": "Hanumān leapt across the sea to Laṅkā in search of Sītā. The next crossing belongs to the devotee. Hanumān now carries others through their troubles."
+  }
 };
 
 window.SONG_LINES = {

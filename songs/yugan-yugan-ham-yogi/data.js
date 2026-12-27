@@ -33,7 +33,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "ensemble": "Sounds of Isha"
+  "ensemble": "Sounds of Isha",
+  "imageNotes": {
+    "sound": "Ordinary sound needs something to strike, pluck or blow. The “unstruck” sound is heard inwardly in meditation, with no instrument playing."
+  }
 };
 
 window.SONG_LINES = {

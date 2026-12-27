@@ -33,31 +33,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "writerAttribution": "Poet (original)",
-  "adaptedSequenceIndices": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    8,
-    9,
-    14,
-    16,
-    17,
-    24,
-    25,
-    32,
-    33,
-    34,
-    36,
-    37,
-    38,
-    39,
-    40,
-    41
-  ]
+  "sourceNote": "Gurdas Maan’s original addresses the Mother. In this version the singer turns to Sāī Bābā."
 };
 
 window.SONG_LINES = {

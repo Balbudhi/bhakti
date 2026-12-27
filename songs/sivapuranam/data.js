@@ -31,7 +31,10 @@ window.SONG_META = {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sivapuranam-2e7c1fcf29cc1723f625140646a29ac1484238d9d4fa9c1ef8e9d2613e6fb7de.m4a",
       "type": "audio/mp4"
     }
-  ]
+  ],
+  "imageNotes": {
+    "l059": "The hut is the body. Its nine openings are the eyes, ears, nostrils, mouth and two lower outlets. The image makes a frail dwelling of the body we call our own."
+  }
 };
 
 window.SONG_LINES = {

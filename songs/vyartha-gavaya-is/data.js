@@ -33,12 +33,6 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "adaptedSequenceIndices": [
-    22,
-    23,
-    26,
-    27
-  ],
   "writerAttribution": "Poet (this version)"
 };
 

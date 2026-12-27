@@ -35,7 +35,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "ensemble": "Sounds of Isha"
+  "ensemble": "Sounds of Isha",
+  "imageNotes": {
+    "v1": "A bride leaves her parents’ house to join her husband. The speaker borrows her voice to ask how to reach a Beloved whose city lies beyond the sun and moon."
+  }
 };
 
 window.SONG_LINES = {

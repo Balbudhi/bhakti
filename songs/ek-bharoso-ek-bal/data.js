@@ -38,7 +38,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "musk": "The deer searches the forest for a fragrance that comes from its own body. The singer asks whether we too are searching far away for what is already within."
+  }
 };
 
 window.SONG_LINES = {

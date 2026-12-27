@@ -39,7 +39,10 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "ensemble": "Sounds of Isha"
+  "ensemble": "Sounds of Isha",
+  "imageNotes": {
+    "bathe": "A pilgrim travels to bathe where the sacred rivers meet. Gorakh brings both rivers and their meeting place inside the body. The seeker can make the pilgrimage within."
+  }
 };
 
 window.SONG_LINES = {

@@ -43,7 +43,10 @@ window.SONG_META = {
       "title": "Śaraṇam Asi"
     }
   ],
-  "singerGroup": true
+  "singerGroup": true,
+  "imageNotes": {
+    "ida-pingala-tvam-sushumna-ca-nadi": "In the yogic picture of the body, Iḍā and Piṅgalā run to either side of a central channel, Suṣumnā. The prayer finds the Goddess in all three paths of the vital breath."
+  }
 };
 
 window.SONG_LINES = {

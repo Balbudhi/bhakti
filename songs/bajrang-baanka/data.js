@@ -52,7 +52,11 @@ window.SONG_META = {
       "title": "Rām Nām Kī Khū̃ṭī",
       "poet": "Sadhu Tiwari"
     }
-  ]
+  ],
+  "imageNotes": {
+    "l001": "A roasted seed keeps its shape but cannot sprout. Deeds can bear fruit in a future birth. The chant of Rāma’s name is said to take away their power to do so.",
+    "l015": "The sweetness falling like rain is the sound of Rāma’s name. The singer asks us to drink with our ears."
+  }
 };
 
 window.SONG_LINES = {

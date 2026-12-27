@@ -247,8 +247,29 @@ def audit_song(directory: Path, catalogue_entry: dict[str, Any] | None = None) -
                 problems.append("SONG_META sectionNotices repeat a sequence index")
         adapted_indices = meta.get("adaptedSequenceIndices", []) if isinstance(meta, dict) else []
         if (not isinstance(adapted_indices, list)
-                or any(not isinstance(index, int) or not 0 <= index < len(sequence) for index in adapted_indices)):
+                or any(type(index) is not int or not 0 <= index < len(sequence) for index in adapted_indices)):
             problems.append("SONG_META adaptedSequenceIndices contains an invalid sequence index")
+        elif adapted_indices and isinstance(notices, list):
+            # A local substitution qualifies a credited passage. An entire
+            # adapted refrain or work is explained once beside its credit.
+            poets = {n["sequenceIndex"]: n.get("poet") for n in notices
+                     if isinstance(n, dict) and type(n.get("sequenceIndex")) is int}
+            marked = set()
+            for index in adapted_indices:
+                start = max((i for i in poets if i <= index), default=-1)
+                poet = poets.get(start, meta.get("writer") if start == -1 else None)
+                if not str(poet or "").strip() or start in marked:
+                    problems.append(f"sequence[{index}] needs a single adaptation notice at the work credit")
+                marked.add(start)
+        images = meta.get("imageNotes", {}) if isinstance(meta, dict) else {}
+        if not isinstance(images, dict):
+            problems.append("SONG_META imageNotes must map line references to explanations")
+        else:
+            sung = {e.get("ref") for e in sequence if isinstance(e, dict) and e.get("section") != "instrumental"}
+            for key, note in images.items():
+                if (not isinstance(note, str) or not note.strip() or len(note) > 300
+                        or key not in sung or not isinstance(lines.get(key), dict) or lines[key].get("nameTable")):
+                    problems.append(f"{key} needs a short image note on a sung lyric")
         previous_start = -0.001
         for index, entry in enumerate(sequence):
             if not isinstance(entry, dict) or entry.get("section") not in VALID_SECTIONS:

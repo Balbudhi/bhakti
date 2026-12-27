@@ -34,7 +34,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "soot-karam-ki-taani": "The warp is the set of threads stretched on a loom before weaving begins. The singer imagines our deeds as the threads on which a lifetime takes shape."
+  }
 };
 
 window.SONG_LINES = {

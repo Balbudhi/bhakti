@@ -33,7 +33,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v6-a": "An eclipse hides the sun or moon from view while it remains in the sky. The verse uses that distinction to ask what remains of us in deep sleep."
+  }
 };
 
 window.SONG_LINES = {

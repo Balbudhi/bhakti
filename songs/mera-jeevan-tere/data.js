@@ -48,19 +48,9 @@ window.SONG_META = {
     {
       "sequenceIndex": 4,
       "title": "Merā Jīvan Tere Havāle",
-      "poet": "Anup Jalota"
+      "poet": "Anup Jalota",
+      "note": "This version addresses Sāī in the verses of Anup Jalota’s bhajan."
     }
-  ],
-  "adaptedSequenceIndices": [
-    4,
-    5,
-    7,
-    8,
-    9,
-    10,
-    11,
-    13,
-    14
   ]
 };
 

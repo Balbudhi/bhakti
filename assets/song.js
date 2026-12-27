@@ -119,7 +119,7 @@ function renderNameVerse(line, interactive = true) {
 
 const isNameVerse = line => Boolean(line?.nameTable && line.words?.length);
 
-function renderLine(line, repeats, instanceId, defaultSourceLanguage, startSeconds, adapted = false, label = "", interactive = true) {
+function renderLine(line, repeats, instanceId, defaultSourceLanguage, startSeconds, adapted = false, label = "", interactive = true, imageNote = "") {
   const repBadge = repeats && repeats > 1
     ? `<span class="rep" aria-label="repeated ${repeats} times">×${repeats}</span>`
     : "";
@@ -135,6 +135,7 @@ function renderLine(line, repeats, instanceId, defaultSourceLanguage, startSecon
       <button class="line-seek" type="button" aria-label="${escapeHtml(opening ? seekLabel + ", " + opening : seekLabel)}" title="Play from this line">
         <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M7 5l12 7-12 7V5z" fill="currentColor"/></svg>
       </button>
+      ${imageNote ? `<button type="button" class="word-link image-note" aria-label="Explain this image. ${escapeHtml(imageNote)}" data-gloss="${escapeHtml(imageNote)}">?</button>` : ""}
       ${label ? `<div class="line-label">${escapeHtml(label)}</div>` : ""}
       ${nameVerse ? renderNameVerse(line, interactive) : `
         ${line.source ? `<div class="line-source" lang="${escapeHtml(line.sourceLanguage || defaultSourceLanguage || "")}">${interactive ? renderSourceWithSpans(line.source, line.sourceWords, line.words) : escapeHtml(line.source)}</div>` : ""}
@@ -315,7 +316,13 @@ function lineRenderContext() {
   const adapted = new Set((PAGE_META?.adaptedSequenceIndices || []).map(Number));
   const language = (PAGE_META?.languages || [])[0];
   const defaultSourceLanguage = { Bengali: "bn", Hindi: "hi", Sanskrit: "sa", Punjabi: "pa", Kannada: "kn", Marathi: "mr", Odia: "or", Braj: "bra" }[language] || "";
-  return { seq, lines, timings, notices, adapted, defaultSourceLanguage };
+  // Resolve once in performance order. A later chunk can be visited first.
+  const images = new Map();
+  const notes = PAGE_META?.imageNotes;
+  if (notes) seq.forEach(({ref}, index) => {
+    if (Object.hasOwn(notes, ref) && !images.has(ref)) images.set(ref, index);
+  });
+  return { seq, lines, timings, notices, adapted, images, defaultSourceLanguage };
 }
 
 function renderLineRange(context, start, end, interactive = true) {
@@ -334,7 +341,8 @@ function renderLineRange(context, start, end, interactive = true) {
     if (marker) html += renderStructuralMarker(marker);
     html += renderLine(line, entry.repeats, `ln-${idx}-${entry.ref}`,
       context.defaultSourceLanguage, context.timings[idx]?.start, context.adapted.has(idx),
-      PAGE_META?.lineLabels?.[entry.ref] || "", interactive);
+      PAGE_META?.lineLabels?.[entry.ref] || "", interactive,
+      context.images.get(entry.ref) === idx ? PAGE_META.imageNotes[entry.ref] : "");
   }
   return html;
 }
@@ -479,7 +487,8 @@ function placeTooltip(tip, anchor) {
   const margin = 8;
   const gap = 8;
   const rootTop = document.getElementById("songRoot")?.getBoundingClientRect().top;
-  const safeTop = Math.max(margin, Number.isFinite(rootTop) ? rootTop : margin);
+  const image = anchor.classList.contains("image-note");
+  const safeTop = Math.max(margin, !image && Number.isFinite(rootTop) ? rootTop : margin);
   const playerRect = document.querySelector(".audio-player")?.getBoundingClientRect();
   const playerVisible = playerRect && playerRect.width > 0 && playerRect.height > 0
     && playerRect.bottom > 0 && playerRect.top < viewportHeight;
@@ -491,6 +500,19 @@ function placeTooltip(tip, anchor) {
   tip.style.top = "0px";
   let tipRect = tip.getBoundingClientRect();
   const protectedRects = highlightedWordRects(anchor);
+  if (image) {
+    // The whole verse is the subject. Fall back to protecting the English
+    // on a short screen, then the trigger if even the English fills it.
+    const article = anchor.closest(".line");
+    for (const layer of [article, article.querySelector(".line-english")]) {
+      if (!layer) continue;
+      const rect = layer.getBoundingClientRect();
+      if (Math.max(rect.top - safeTop, safeBottom - rect.bottom) >= tipRect.height + gap) {
+        protectedRects.push(rect);
+        break;
+      }
+    }
+  }
   const bounds = protectedRects.reduce((box, rect) => ({
     left: Math.min(box.left, rect.left),
     right: Math.max(box.right, rect.right),
@@ -567,7 +589,7 @@ function activate(span, interactive = false) {
   const selected = new Set(indicesFrom(span.dataset.wordI));
   article.querySelectorAll(".word-link").forEach(element => {
     const linked = indicesFrom(element.dataset.wordI);
-    element.classList.toggle("is-hi", linked.some(index => selected.has(index)));
+    element.classList.toggle("is-hi", element === span || linked.some(index => selected.has(index)));
   });
   const tooltip = span.dataset.gloss || "";
   if (tooltip) showTooltip(span, tooltip, interactive);
