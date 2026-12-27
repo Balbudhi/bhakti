@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Offline dictionaries for the sung languages other than Sanskrit.
 
-The files live in the shared library (`~/.config/bhakti/kosha`, see its README).
+Link the local collection at `~/.config/bhakti/kosha` (see docs/ADD_A_SONG.md).
 `kosha.py build` indexes them once; `song.py meaning` and the review packets read the index.
 An entry is evidence about a word. The passage still chooses the sense.
 """

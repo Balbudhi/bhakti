@@ -192,8 +192,15 @@ Rajasthani; Molesworth, Dāte and Tulpule's Old Marathi; Biśvās and Dās for B
 Punjabi; Praharāj for Odia; Bhagavadgomaṇḍal for Gujarati; Kittel and Alar; Brown; the Madras Tamil
 Lexicon. With no language it uses the Sanskrit dictionaries (Śabdakalpadruma, Vācaspatya, Apte).
 Use the language of the line, not the word's Sanskrit cousin: Marathi has two words *māyā*, and in
-“tujabhavatī vaibhava, māyā” it is the Persian one, “wealth”. For texts and acquisition, consult the original edition. Maintainers with the local reference library
-can use its `INDEX.md`, `search` command and `DATABASES.md`. Read the actual entry or text. Generated definitions,
+“tujabhavatī vaibhava, māyā” it is the Persian one, “wealth”.
+
+For offline lookup, keep dictionary files outside Git. Under `~/.config/bhakti/`, link
+`kosha` to the dictionary collection containing `sources.tsv` and `babylon/`, and
+`prakriya` to the Sanskrit project containing `scripts/lookup/lookup.py`. Use trusted
+local sources. Run `python3 scripts/kosha.py build` once if the collection has no
+`index.sqlite`. Neither collection is needed to build the public site.
+
+For texts and acquisition, consult the original edition. Read the actual entry or text. Generated definitions,
 lookup rankings and parser output are not evidence, and never claim a source you did not read.
 Senses are candidates; grammar and the whole passage choose. A missing dictionary entry is not a
 missing meaning: make the best supported judgment, use a broader meaning when a narrower one
@@ -241,8 +248,8 @@ two names apart (*brahma*: Brahman or Brahmā), the popup says which.
 
 ### Sanskrit: how a meaning is derived
 
-Every Sanskrit line, new or already published, is settled in this order. Maintainers with the private
-Vidyā library can consult the Prakriyā sources under `projects/prakriya`. Run
+Every Sanskrit line, new or already published, is settled in this order. Consult the Prakriyā
+sources through `~/.config/bhakti/prakriya` when available. Run
 `python3 scripts/lookup/lookup.py` from that project. Its interpreter remains unfinished.
 
 1. **Grammar.** Undo sandhi. Fix each word's stem, case, number and gender, or its root and

@@ -44,7 +44,8 @@ to it, and a finished plan or dated review moves to `docs/history/`.
   task is to fix that tool.
 - Keep keys private and spending bounded. Never delete a ledger, relabel a stale assessment or
   invent a musical label to pass a gate.
-- For originals and dictionaries use the local reference library’s `INDEX.md` when available. Keep source files outside this repository.
+- For originals and dictionaries use the local library’s `INDEX.md`, `search` and `DATABASES.md` when
+  available. Keep source files outside this repository. See `docs/ADD_A_SONG.md` for dictionary setup.
 
 ## Before release
 

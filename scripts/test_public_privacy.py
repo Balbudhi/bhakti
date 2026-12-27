@@ -18,6 +18,10 @@ class PublicPrivacy(unittest.TestCase):
                 file.write_text(text)
 
             put("docs/reference.md", "https://example.org/home/archive/file")
+            put("docs/public.md", "https://en.wikisource.org/wiki/Example and ~/.config/bhakti/kosha")
+            put("prompt.py", "python3 ~" + "/Dev/library/tool.py")
+            put("local.sh", 'cd "$HOME' + '/Dev/library"')
+            put("lookup.py", 'root = Path.home() / "' + 'Dev" / "books"')
             put("review.json", "/" + "Users/" + "someone/book.pdf")
             put("secret.txt", "sk-" + "or-v1-" + "f" * 64)
             put(".env.local", "private")
@@ -27,7 +31,8 @@ class PublicPrivacy(unittest.TestCase):
             put(".transcription/ignored", "private")
             put("_site/data/notes.txt", "/private" + "/tmp/working")
             self.assertEqual(set(findings(root)), {
-                "review.json", "secret.txt", ".env.local", "songs/demo/audio.opus",
+                "prompt.py", "lookup.py", "local.sh", "review.json", "secret.txt",
+                ".env.local", "songs/demo/audio.opus",
                 ".transcription/notes", "_site/data/notes.txt",
             })
 
