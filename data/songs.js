@@ -17354,42 +17354,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 336
   },
   {
-    "slug": "shankara-re-shankara",
-    "queueId": "714816e9",
-    "title": "Śaṅkarā Re Śaṅkarā",
-    "credit": "Anil Verma · Mehul Vyas & Adarsh Shinde",
-    "languageTags": [
-      "Hindi",
-      "Marathi"
-    ],
-    "subjectTags": [
-      "Śiva"
-    ],
-    "searchAliases": [
-      "Shankara Re Shankara",
-      "Tanhaji",
-      "Tanaji",
-      "Tanhaji The Unsung Warrior",
-      "Sankara Re Sankara",
-      "Siva"
-    ],
-    "writer": "Anil Verma",
-    "singer": "Mehul Vyas & Adarsh Shinde",
-    "composer": "Mehul Vyas",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1f9500efd9751a65bc269e08936fb96ecdf822e79512117517d77221d627eea3.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "singers": [
-      "Mehul Vyas",
-      "Adarsh Shinde"
-    ],
-    "subtitle": "Śiva",
-    "queueNumber": 685
-  },
-  {
     "slug": "o-shirdiwale-sai",
     "queueId": "f169b949",
     "title": "Śirḍī Vāle Sāī̃ Bābā Tumko Lākhõ Praṇām",
@@ -24022,37 +23986,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 544
   },
   {
-    "slug": "o-je-mane-na-mana",
-    "queueId": "5cbc13e6",
-    "title": "O Ye Māne Nā Mānā",
-    "credit": "Rabindranath Tagore · Sahana Bajpaie",
-    "languageTags": [
-      "Bengali"
-    ],
-    "subjectTags": [],
-    "searchAliases": [
-      "O Je Mane Na Mana",
-      "O Je Mane Na Mana",
-      "O Je Manena Mana",
-      "Rabindrasangeet",
-      "O Ye Mane Na Mana"
-    ],
-    "writer": "Rabindranath Tagore",
-    "singer": "Sahana Bajpaie",
-    "composer": "Rabindranath Tagore",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/dff03e7daaa391b4ff1c2ac2b6deef151056105bf9219bbb7be0bf312c1a8398.webm",
-        "type": "audio/webm; codecs=opus"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ca77736dc086967fa843a0eb651193e82bfba4a6e2a7eab46cdc2a5bc3eb42e8.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "queueNumber": 509
-  },
-  {
     "slug": "sakatore-oi-kandiche-sakale",
     "queueId": "e4057ba2",
     "title": "Sakātare Oi Kā̃diche Sakale",
@@ -24082,97 +24015,6 @@ window.BHAKTI_SONGS = [
       }
     ],
     "queueNumber": 188
-  },
-  {
-    "slug": "tomra-ja-bolo-tai-balo",
-    "queueId": "82616614",
-    "title": "Tomrā Yā Balo Tāi Balo",
-    "credit": "Rabindranath Tagore · Sahana Bajpaie",
-    "languageTags": [
-      "Bengali"
-    ],
-    "subjectTags": [],
-    "searchAliases": [
-      "Tomra Ja Bolo Tai Balo",
-      "Tomra Ja Bolo Tai Bolo",
-      "Rabindrasangeet",
-      "Tomra Ya Balo Tai Balo"
-    ],
-    "writer": "Rabindranath Tagore",
-    "singer": "Sahana Bajpaie",
-    "composer": "Rabindranath Tagore",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/b72623a8694f16ce393bde8c9b1a9c4dc3d12f7870772c9d3e57ad4f9a935bb3.webm",
-        "type": "audio/webm; codecs=opus"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/3cd8d46bb6fcde06b7312ca11c82b46f83c022a017978c5c69752051a1faa398.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "queueNumber": 593
-  },
-  {
-    "slug": "tomay-gaan-shonabo",
-    "queueId": "c2faad96",
-    "title": "Tomāẏ Gān Śonāba",
-    "credit": "Rabindranath Tagore · Sahana Bajpaie",
-    "languageTags": [
-      "Bengali"
-    ],
-    "subjectTags": [],
-    "searchAliases": [
-      "Tomay Gaan Shonabo",
-      "Tomay Gan Shonabo",
-      "Tomay Gaan Shonabo",
-      "Rabindrasangeet",
-      "Tomay Gan Sonaba"
-    ],
-    "writer": "Rabindranath Tagore",
-    "singer": "Sahana Bajpaie",
-    "composer": "Rabindranath Tagore",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/2a601311ac8cb6d0a1c10aeb1bcfe2f86097205fc3b1eb27f870a4c81dd51911.webm",
-        "type": "audio/webm; codecs=opus"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/0baf552298295c8af8aa7f35bd74c35d007e712529dd75286961b8503e5916be.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "queueNumber": 558
-  },
-  {
-    "slug": "jakhan-esechile-andhokare",
-    "queueId": "69658ae8",
-    "title": "Yakhan Esechile Andhakāre",
-    "credit": "Rabindranath Tagore · Sahana Bajpaie",
-    "languageTags": [
-      "Bengali"
-    ],
-    "subjectTags": [],
-    "searchAliases": [
-      "Jakhan Esechile Andhokare",
-      "Jokhon Eshechhile Ondhokare",
-      "Rabindrasangeet",
-      "Yakhan Esechile Andhakare"
-    ],
-    "writer": "Rabindranath Tagore",
-    "singer": "Sahana Bajpaie",
-    "composer": "Rabindranath Tagore",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/defaebba437310ba8e27a2325de96d340b4d1ae3d0bca8d66a39b4a3c741ce5e.webm",
-        "type": "audio/webm; codecs=opus"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/c67936b3e6254fe0d63ffe65db7e8334920305e2cc9e248fda41e5dad6538b3e.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "queueNumber": 536
   },
   {
     "slug": "aaji-jhorer-raate-tomar",
@@ -34313,4 +34155,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "e4bb7f0f6d0e2179c421836deb0c7dcaa414b30d350daef28c83aabd0a155f24";
+window.BHAKTI_SHUFFLE_REVISION = "6ff0bfc0253a1589329fe4c489c1f631818c797a985bdfd5c896e7931eac89e9";
