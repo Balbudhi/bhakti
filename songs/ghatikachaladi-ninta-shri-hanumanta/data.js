@@ -34,7 +34,8 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "l008": "In Madhva’s tradition Hanumān is an incarnation of Vāyu, the wind god. One day he will take up the work of Brahmā, the four-faced creator."
+    "l006": "Brahmā was born on a lotus that sprang from Viṣṇu’s navel. So the poet calls Viṣṇu his father. The four forms Hanumanta worships are Vāsudeva, Saṃkarṣaṇa, Pradyumna and Aniruddha.",
+    "l008": "In Madhva’s account, Rāma grants Hanumān, an incarnation of Vāyu, the office of Brahmā in a future cycle of creation. Hanumān asks only to serve Rāma’s lotus feet."
   }
 };
 
@@ -363,7 +364,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caturayugadi tānu ati balavaṃtanu caturmukhanayyana",
-    "english": "{1:Through all}{0: four}{1: ages}{2: he is}{3: mightily}{4: strong.}{5: Four-}{6:faced Brahmā’s}{7: father,}",
+    "english": "{1:Through all}{0: four}{1: ages}{2: Hanumanta is}{4: mighty}{3: indeed.}{7: It is Viṣṇu, father of}{5: four-}{6:faced Brahmā,}",
     "words": [
       {
         "roman": "catura",
@@ -375,15 +376,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "tānu",
-        "gloss": "he himself"
+        "gloss": "he himself, Hanumanta"
       },
       {
         "roman": "ati",
-        "gloss": "very"
+        "gloss": "exceedingly; indeed"
       },
       {
         "roman": "balavaṃtanu",
-        "gloss": "mighty"
+        "gloss": "mighty; strong"
       },
       {
         "roman": "catur",
@@ -391,11 +392,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "mukhan",
-        "gloss": "whose faces are"
+        "gloss": "faced; the four-faced creator, Brahmā"
       },
       {
         "roman": "ayyana",
-        "gloss": "father; Viṣṇu"
+        "gloss": "of the father of Brahmā; Viṣṇu"
       }
     ],
     "nameTable": false,
@@ -431,7 +432,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "catura mūrutigaḷa caturatanadi bhajisi",
-    "english": "{0:in his four}{1: forms,}{3: he worships}{2: with wisdom,}",
+    "english": "{3:whom he worships}{2: with wisdom}{0: in all four}{1: forms.}",
     "words": [
       {
         "roman": "catura",
@@ -439,15 +440,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūrutigaḷa",
-        "gloss": "forms"
+        "gloss": "forms of Viṣṇu"
       },
       {
         "roman": "caturatanadi",
-        "gloss": "wisely"
+        "gloss": "with wisdom"
       },
       {
         "roman": "bhajisi",
-        "gloss": "worshipping"
+        "gloss": "worshipping with devotion"
       }
     ],
     "nameTable": false,
@@ -495,7 +496,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caturmukhanāgi caturvidha phala koḍuta",
-    "english": "{2:becoming}{0: the four-}{1:faced Brahmā}{5: and granting}{3: the four}{4: rewards.}",
+    "english": "{2:Hanumanta will become}{0: the four-}{1:faced Brahmā}{5: and grant}{3: the four}{4: fruits.}",
     "words": [
       {
         "roman": "catur",
@@ -507,11 +508,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "āgi",
-        "gloss": "becoming"
+        "gloss": "becoming; taking up the office of Brahmā"
       },
       {
         "roman": "caturvidha",
-        "gloss": "of four kinds: right conduct, wealth, love and liberation"
+        "gloss": "fourfold; duty, prosperity, desire and liberation"
       },
       {
         "roman": "phala",
@@ -567,7 +568,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarasija bhavagōskara kalmaṣadūra vara cakratīrtha sara",
-    "english": "{0:For the lotus-}{1:born Brahmā’s sake,}{2: the stainless,}{3: blessed}{4: Cakratīrtha}{5: pool—}",
+    "english": "{0:For lotus-}{1:born Brahmā’s sake,}{2: the pure}{3: and blessed}{5: pool of}{4: Cakratīrtha}",
     "words": [
       {
         "roman": "sarasija",
@@ -575,11 +576,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavagōskara",
-        "gloss": "for the sake of the one born from it; Brahmā"
+        "gloss": "for the sake of the one born from the lotus; Brahmā"
       },
       {
         "roman": "kalmaṣadūra",
-        "gloss": "far from stain"
+        "gloss": "free from stain; pure"
       },
       {
         "roman": "vara",
@@ -587,7 +588,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cakratīrtha",
-        "gloss": "the sacred bathing place"
+        "gloss": "sacred bathing place of the discus; the pool on Ghaṭikācala"
       },
       {
         "roman": "sara",
@@ -633,11 +634,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "merevācaladi nitya naraharigedurāgi",
-    "english": "{1:on the hill}{0: where it shines,}{2: forever}{4: facing}{3: Narahari,}",
+    "english": "{0:shines}{1: on the hill where}{2: Hanumanta always}{4: faces}{3: Narahari.}",
     "words": [
       {
         "roman": "merev",
-        "gloss": "where it shines"
+        "gloss": "shining; the pool shines"
       },
       {
         "roman": "ācaladi",
@@ -649,7 +650,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "naraharig",
-        "gloss": "to the man-lion; Nṛsiṃha, Viṣṇu’s avatāra"
+        "gloss": "the Man-Lion; Narasiṃha, a form of Viṣṇu"
       },
       {
         "roman": "edurāgi",
@@ -689,19 +690,19 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sthira yōgāsanadi varava koḍuveneṃdu",
-    "english": "{0:steady}{1: in his yoga seat,}{3: he says, “I will grant}{2: your wish.”}",
+    "english": "{1:Seated}{0: steadily}{1: in meditation,}{3: he says, “I will grant you}{2: a boon.”}",
     "words": [
       {
         "roman": "sthira",
-        "gloss": "steady"
+        "gloss": "steady; unmoving"
       },
       {
         "roman": "yōgāsanadi",
-        "gloss": "in a yoga seat"
+        "gloss": "seated in meditation"
       },
       {
         "roman": "varava",
-        "gloss": "a wish granted"
+        "gloss": "a boon; a blessing"
       },
       {
         "roman": "koḍuveneṃdu",
@@ -759,7 +760,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaṃkha cakrava dharisi bhaktara manada paṃkava pariharisi",
-    "english": "{2:Holding}{0: conch}{1: and discus,}{6: clearing}{5: the mud}{4: from the minds}{3: of devotees,}",
+    "english": "{2:He holds}{0: the conch}{1: and discus}{6: and clears}{5: the mud}{4: from the minds}{3: of his devotees.}",
     "words": [
       {
         "roman": "śaṃkha",
@@ -783,7 +784,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paṃkava",
-        "gloss": "mud"
+        "gloss": "mud; impurity"
       },
       {
         "roman": "pariharisi",
@@ -829,7 +830,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paṃkajanābha śrīpuraṃdaraviṭhalana",
-    "english": "{0:the lotus-}{1:navelled}{2: Śrī}{3: Purandara}{4: Viṭṭhala’s}",
+    "english": "{0:He is lotus-}{1:navelled}{2: Śrī}{3: Purandara}{4: Viṭṭhala’s}",
     "words": [
       {
         "roman": "paṃkaja",
@@ -885,11 +886,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "biṃkada sēvaka saṃkaṭa kaḷeyuta",
-    "english": "{0:proud}{1: servant,}{3: taking away}{2: our troubles.}",
+    "english": "{0:proud}{1: servant}{3: and dispels}{2: our distress.}",
     "words": [
       {
         "roman": "biṃkada",
-        "gloss": "proud"
+        "gloss": "proud of serving"
       },
       {
         "roman": "sēvaka",
@@ -901,7 +902,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaḷeyuta",
-        "gloss": "removing"
+        "gloss": "removing; dispelling"
       }
     ],
     "nameTable": false,

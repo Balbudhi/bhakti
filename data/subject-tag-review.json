@@ -351,8 +351,8 @@
     "ghatikachaladi-ninta-shri-hanumanta": {
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "6fa1ff03f99ba98919ac0d67a1ffa9d791f9bef582616af84b536a11ad35d1ef",
-        "reason": "Rama occurs only in explanatory Hanuman/Hari gloss context in these candidates; the performed words do not name Rama here."
+        "inputHash": "6be7918b8e0d1a30a744418449e80a2c41bf76eeb187c63d48e945174267bf23",
+        "reason": "Rāma appears in the explanation of Hanumān’s devotion. The sung refrain praises Hanumanta and gives his promise of protection."
       },
       "Narasimha": {
         "decision": "dismiss",
@@ -361,13 +361,13 @@
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "b9c8df00caedfb8ff858dc07f59320404d8c18c492968901fbca9f51de5cb2db",
-        "reason": "Narahari and the four forms describe the orientation and worship of Ghaṭikācala Hanumān. The actual protective promise and petition concern Hanumān; no independent Nṛsiṃha/Viṣṇu devotion is developed."
+        "inputHash": "ef6c7b7bff47ae5da8703921431b39785ada197f1d9d0e2aaa3c64570314a734",
+        "reason": "The father of Brahmā is Viṣṇu. His four forms are the object of Hanumanta’s worship, and Narahari is the deity he faces on the hill. These lines describe Hanumanta throughout."
       },
       "Viṭṭhala": {
         "decision": "dismiss",
-        "inputHash": "b9a196acd321ef317a351771d402265b54c8a21f425121aa48480da92fe6b506",
-        "reason": "Purandara Viṭṭhala identifies Hanumān’s master in the closing poet-signature compound; no prayer seeks Viṭṭhala or his sight here. This differs from the explicit request to show Viṭṭhala in Biḍuvenēnayya."
+        "inputHash": "4a69874d8a2738579697d84b20a45daba5decb559e201946093f495fb3e18f3e",
+        "reason": "The closing signature names Purandara Viṭṭhala as the Lord Hanumanta serves. Hanumanta remains the one praised for dispelling distress."
       },
       "Brahmā": {
         "decision": "dismiss",

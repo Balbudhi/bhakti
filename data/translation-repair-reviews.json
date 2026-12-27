@@ -122440,7 +122440,7 @@
     "ghatikachaladi-ninta-shri-hanumanta": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 rechecked the Kannada compounds, syntax, Madhva sources, and retained features. Protection, service and praise of Hanumanta remain explicit."
       },
       "beforeLines": {
         "l006": {
@@ -123399,7 +123399,7 @@
             }
           ],
           "roman": "caturayugadi tānu ati balavaṃtanu caturmukhanayyana",
-          "english": "{1:Through all}{0: four}{1: ages}{2: he is}{3: mightily}{4: strong.}{5: Four-}{6:faced Brahmā’s}{7: father,}",
+          "english": "{1:Through all}{0: four}{1: ages}{2: Hanumanta is}{4: mighty}{3: indeed.}{7: It is Viṣṇu, father of}{5: four-}{6:faced Brahmā,}",
           "words": [
             {
               "roman": "catura",
@@ -123411,15 +123411,15 @@
             },
             {
               "roman": "tānu",
-              "gloss": "he himself"
+              "gloss": "he himself, Hanumanta"
             },
             {
               "roman": "ati",
-              "gloss": "very"
+              "gloss": "exceedingly; indeed"
             },
             {
               "roman": "balavaṃtanu",
-              "gloss": "mighty"
+              "gloss": "mighty; strong"
             },
             {
               "roman": "catur",
@@ -123427,11 +123427,11 @@
             },
             {
               "roman": "mukhan",
-              "gloss": "whose faces are"
+              "gloss": "faced; the four-faced creator, Brahmā"
             },
             {
               "roman": "ayyana",
-              "gloss": "father; Viṣṇu"
+              "gloss": "of the father of Brahmā; Viṣṇu"
             }
           ],
           "nameTable": false,
@@ -123467,7 +123467,7 @@
             }
           ],
           "roman": "catura mūrutigaḷa caturatanadi bhajisi",
-          "english": "{0:in his four}{1: forms,}{3: he worships}{2: with wisdom,}",
+          "english": "{3:whom he worships}{2: with wisdom}{0: in all four}{1: forms.}",
           "words": [
             {
               "roman": "catura",
@@ -123475,15 +123475,15 @@
             },
             {
               "roman": "mūrutigaḷa",
-              "gloss": "forms"
+              "gloss": "forms of Viṣṇu"
             },
             {
               "roman": "caturatanadi",
-              "gloss": "wisely"
+              "gloss": "with wisdom"
             },
             {
               "roman": "bhajisi",
-              "gloss": "worshipping"
+              "gloss": "worshipping with devotion"
             }
           ],
           "nameTable": false,
@@ -123701,7 +123701,7 @@
             }
           ],
           "roman": "paṃkajanābha śrīpuraṃdaraviṭhalana",
-          "english": "{0:the lotus-}{1:navelled}{2: Śrī}{3: Purandara}{4: Viṭṭhala’s}",
+          "english": "{0:He is lotus-}{1:navelled}{2: Śrī}{3: Purandara}{4: Viṭṭhala’s}",
           "words": [
             {
               "roman": "paṃkaja",
@@ -123763,11 +123763,11 @@
             }
           ],
           "roman": "merevācaladi nitya naraharigedurāgi",
-          "english": "{1:on the hill}{0: where it shines,}{2: forever}{4: facing}{3: Narahari,}",
+          "english": "{0:shines}{1: on the hill where}{2: Hanumanta always}{4: faces}{3: Narahari.}",
           "words": [
             {
               "roman": "merev",
-              "gloss": "where it shines"
+              "gloss": "shining; the pool shines"
             },
             {
               "roman": "ācaladi",
@@ -123779,7 +123779,7 @@
             },
             {
               "roman": "naraharig",
-              "gloss": "to the man-lion; Nṛsiṃha, Viṣṇu’s avatāra"
+              "gloss": "the Man-Lion; Narasiṃha, a form of Viṣṇu"
             },
             {
               "roman": "edurāgi",
@@ -123925,7 +123925,7 @@
             }
           ],
           "roman": "caturmukhanāgi caturvidha phala koḍuta",
-          "english": "{2:becoming}{0: the four-}{1:faced Brahmā}{5: and granting}{3: the four}{4: rewards.}",
+          "english": "{2:Hanumanta will become}{0: the four-}{1:faced Brahmā}{5: and grant}{3: the four}{4: fruits.}",
           "words": [
             {
               "roman": "catur",
@@ -123937,11 +123937,11 @@
             },
             {
               "roman": "āgi",
-              "gloss": "becoming"
+              "gloss": "becoming; taking up the office of Brahmā"
             },
             {
               "roman": "caturvidha",
-              "gloss": "of four kinds: right conduct, wealth, love and liberation"
+              "gloss": "fourfold; duty, prosperity, desire and liberation"
             },
             {
               "roman": "phala",
@@ -123997,7 +123997,7 @@
             }
           ],
           "roman": "sarasija bhavagōskara kalmaṣadūra vara cakratīrtha sara",
-          "english": "{0:For the lotus-}{1:born Brahmā’s sake,}{2: the stainless,}{3: blessed}{4: Cakratīrtha}{5: pool—}",
+          "english": "{0:For lotus-}{1:born Brahmā’s sake,}{2: the pure}{3: and blessed}{5: pool of}{4: Cakratīrtha}",
           "words": [
             {
               "roman": "sarasija",
@@ -124005,11 +124005,11 @@
             },
             {
               "roman": "bhavagōskara",
-              "gloss": "for the sake of the one born from it; Brahmā"
+              "gloss": "for the sake of the one born from the lotus; Brahmā"
             },
             {
               "roman": "kalmaṣadūra",
-              "gloss": "far from stain"
+              "gloss": "free from stain; pure"
             },
             {
               "roman": "vara",
@@ -124017,7 +124017,7 @@
             },
             {
               "roman": "cakratīrtha",
-              "gloss": "the sacred bathing place"
+              "gloss": "sacred bathing place of the discus; the pool on Ghaṭikācala"
             },
             {
               "roman": "sara",
@@ -124057,19 +124057,19 @@
             }
           ],
           "roman": "sthira yōgāsanadi varava koḍuveneṃdu",
-          "english": "{0:steady}{1: in his yoga seat,}{3: he says, “I will grant}{2: your wish.”}",
+          "english": "{1:Seated}{0: steadily}{1: in meditation,}{3: he says, “I will grant you}{2: a boon.”}",
           "words": [
             {
               "roman": "sthira",
-              "gloss": "steady"
+              "gloss": "steady; unmoving"
             },
             {
               "roman": "yōgāsanadi",
-              "gloss": "in a yoga seat"
+              "gloss": "seated in meditation"
             },
             {
               "roman": "varava",
-              "gloss": "a wish granted"
+              "gloss": "a boon; a blessing"
             },
             {
               "roman": "koḍuveneṃdu",
@@ -124127,7 +124127,7 @@
             }
           ],
           "roman": "śaṃkha cakrava dharisi bhaktara manada paṃkava pariharisi",
-          "english": "{2:Holding}{0: conch}{1: and discus,}{6: clearing}{5: the mud}{4: from the minds}{3: of devotees,}",
+          "english": "{2:He holds}{0: the conch}{1: and discus}{6: and clears}{5: the mud}{4: from the minds}{3: of his devotees.}",
           "words": [
             {
               "roman": "śaṃkha",
@@ -124151,7 +124151,7 @@
             },
             {
               "roman": "paṃkava",
-              "gloss": "mud"
+              "gloss": "mud; impurity"
             },
             {
               "roman": "pariharisi",
@@ -124191,11 +124191,11 @@
             }
           ],
           "roman": "biṃkada sēvaka saṃkaṭa kaḷeyuta",
-          "english": "{0:proud}{1: servant,}{3: taking away}{2: our troubles.}",
+          "english": "{0:proud}{1: servant}{3: and dispels}{2: our distress.}",
           "words": [
             {
               "roman": "biṃkada",
-              "gloss": "proud"
+              "gloss": "proud of serving"
             },
             {
               "roman": "sēvaka",
@@ -124207,7 +124207,7 @@
             },
             {
               "roman": "kaḷeyuta",
-              "gloss": "removing"
+              "gloss": "removing; dispelling"
             }
           ],
           "nameTable": false,
@@ -124247,20 +124247,20 @@
         }
       },
       "lineEvidence": {
-        "l006": "Repair the coordinated cross-line genitive/object construction while preserving local source links. Same sung words; clearer, more natural English from the checked word meanings.",
-        "l007": "Repair the coordinated cross-line genitive/object construction while preserving local source links. Same sung words; clearer, more natural English from the checked word meanings.",
+        "l006": "The Kannada gloss on caturmukhanayyana identifies Nārāyaṇa, father of the four-faced Brahmā. The genitive continues into the four forms. Bhāgavata 3.8.13–16 describes the lotus and the four faces.",
+        "l007": "The Kannada note joins the four forms to the preceding genitive and explains caturatanadi as devotion informed by knowledge. Compare Bhāgavata 12.11.21 on the four vyūhas.",
         "l004": " Name-popup review 2026-12-06: 2 the revered Hanumān; Rāma’s monkey devotee; Hanumān means “having prominent jaws” → having prominent jaws; revered son of the Wind, Rāma’s devotee; Hanumān; 3 the revered Hanumān, repeated; Rāma’s monkey devotee; Hanumān means “having prominent jaws” → having prominent jaws; revered son of the Wind, Rāma’s devotee; Hanumān; 5 the revered Hanumān, repeated; Rāma’s monkey devotee; Hanumān means “having prominent jaws” → having prominent jaws; revered son of the Wind, Rāma’s devotee; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "l002": " Name-popup review 2026-12-06: 3 Hanumān, son of the wind god; Hanumān means “having prominent jaws” → having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "l005": " Name-popup review 2026-12-06: 0 Hanumān, son of the wind god; Hanumān means “having prominent jaws” → having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān; 1 Hanumān, repeated address; Rāma’s monkey devotee; Hanumān means “having prominent jaws” → having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "l013": " Name-popup review 2026-12-06: 4 of Viṭṭhala, Viṣṇu worshipped under the poet’s signature → of Viṭṭhala; Paṇḍharpur’s form of Viṣṇu; 3 Purandara, “destroyer of strongholds”; part of the poet’s signature → destroyer of strongholds; Purandara Viṭṭhala; 1 naveled; the whole is an epithet of Viṣṇu → navelled; lotus-navelled Viṣṇu. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "l010": " Name-popup review 2026-12-06: 3 to Narahari, Viṣṇu as the man-lion; dative -ge, joined e + e → to the man-lion; Nṛsiṃha, Viṣṇu’s avatāra. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "l013": "Paṃkajanābha identifies Viṭṭhala by the lotus springing from his navel. The possessive is completed by servant.",
+        "l010": "The pool is the subject of mereva. Acaladi locates Hanumanta on the hill and Narahari is the one he faces.",
         "l001": " Name-popup review 2026-12-06: 2 the revered Hanumān, son of the wind god; Hanumān means “having prominent jaws” → having prominent jaws; revered son of the Wind, Rāma’s devotee; Hanumān; 3 the revered Hanumān, repeated address; Rāma’s monkey devotee; Hanumān means “having prominent jaws” → having prominent jaws; revered son of the Wind, Rāma’s devotee; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "l003": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "l008": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "l009": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "l011": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "l012": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "l014": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "l008": "The Kannada note places this in a coming kalpa. Madhva, Mahābhāratatātparyanirṇaya 8.239–243, 247–248, gives Hanumān the office of the Creator. Padmanābha Tīrtha explicitly names his future Brahmāhood. The four fruits are the four human aims.",
+        "l009": "The Kannada annotation identifies lotus-born Brahmā as beneficiary and Cakratīrtha as the pool. Preserve the purpose phrase without adding a local legend.",
+        "l011": "The fixed posture is a meditative seat. Varava is the boon Hanumanta promises.",
+        "l012": "Keep the conch, discus and mud image. Resolve the chain of participles with Hanumanta as subject.",
+        "l014": "The Kannada gloss abhimāna expresses pride in serving Viṭṭhala. Hanumanta is the agent of relieving distress.",
         "l015": "Same sung words; clearer, more natural English from the checked word meanings."
       },
       "featureDispositions": [
