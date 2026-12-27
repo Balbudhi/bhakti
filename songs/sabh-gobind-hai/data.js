@@ -58,7 +58,8 @@ window.SONG_META = {
   ],
   "sourceNote": "Gurū Granth Sāhib · Aṅg 485 · Rāga Āsā · Hymn 1.",
   "imageNotes": {
-    "maia-chitr-bichitr-bimohit": "If all is Gobind, how can the world deceive us? Sahib Singh explains that we take the things we see, as fleeting as objects in a dream, to be ours to keep for ever."
+    "maia-chitr-bichitr-bimohit": "If all is Gobind, how can the world deceive us? Sahib Singh explains that we take the things we see, as fleeting as objects in a dream, to be ours to keep for ever.",
+    "sut-ek-mani-sat-sahans-jaise": "Bhāī Vīr Singh asks where the image of the thread falls short. Beads are still distinct from their thread, but the waves and bubbles later in the hymn are water through and through."
   }
 };
 
