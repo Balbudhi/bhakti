@@ -45,7 +45,7 @@ window.SONG_META = {
     "l01": "The Gorakṣapaddhati compares the soul drawn by the breath to a hawk pulled back by a cord. Haṃsa, “swan”, is also the mantra the soul repeats with every breath, ha going out and sa coming in.",
     "l02": "In another verse Gorakh sets a well upside down in the sky. Those with a guru drink their fill of its nectar, while those without one go thirsty.",
     "l03": "In Gorakh’s Bāṇī a learned man is asked to explain burning without fire. The answer has to be known by experience, much as the singer says later, “Who tastes it knows.”",
-    "l07": "In Buddhist Siddha poetry, a Ḍom woman whom caste rules call “untouchable” can stand for what lies beyond the reach of the senses. Listen for the change from pyāvai, “gives to drink”, to pāvai, “finds”.",
+    "l07": "In Gorakh’s Prāṇ Saṅkalī a woman guards the gate on the way to what lies beyond the senses. A Buddhist Siddha commentary plays on “untouchable” to describe the Ḍom woman herself as beyond the senses.",
     "l10": "In Gorakh’s Bāṇī the word is both lock and key. Baṛathvāl explains how the guru’s teaching leads to the sound within. Here the singer gives both roles to the breath.",
     "l13": "The Ḍom woman and the serpent may both be images of Kuṇḍalinī, for each awakening brings nectar. In the Gorakṣapaddhati she sleeps with her mouth over the gate of liberation and becomes the key that opens it.",
     "l22": "The lion roars from atop a hare, then flees when the Nāth’s sound rings out. In another of Gorakh’s songs cows drive off tigers and deer kill cheetahs."
