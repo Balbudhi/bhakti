@@ -85,7 +85,7 @@ class SongUiContractTests(unittest.TestCase):
         self.assertIn('assets/queue.js', page)
         self.assertIn('assets/app.js', page)
         self.assertIn('<h2 id="aboutHeading">About these songs</h2>', page)
-        self.assertIn('<p>Bhakti uses AI to help transcribe, time and translate these songs. Any mistakes are ours alone, never the poet’s, singer’s or musician’s.</p>', page)
+        self.assertIn('<p>I use AI to help transcribe and translate these songs. Any mistakes are mine alone, never those of the poets, singers, or musicians.</p>', page)
         self.assertEqual(page.split('id="aboutPanel"', 1)[1].split("</aside>", 1)[0].count("<p>"), 1)
         self.assertNotIn('please forgive', page.casefold())
         self.assertNotIn('corrections are welcome', page.casefold())
