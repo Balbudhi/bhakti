@@ -13,11 +13,11 @@ Go tests exercise real WebAuthn signatures and filesystem transactions; the race
 suite and independent security review passed. Browser event tests cover the
 entrance and inbox retry/import behavior. Codex in-app Browser checks covered
 390px, tablet, desktop and large-screen layouts, literal request rendering, and
-the former long-hold entrance. The owner subsequently reported that iPhone
-selection/callouts intercepted it; desktop held-click evidence did not establish
+the former long-hold entrance. On iPhone, text selection and callouts
+intercepted it. Desktop held-click evidence did not establish
 phone usability. Authenticated layout used a localhost fixture; it
 is not evidence of owner enrollment. Passkey enrollment and physical iPhone
-Now Playing behavior require a physical device.
+Now Playing behavior require an on-device check.
 
 The isolated release's 265-song contract audit and Python compilation passed.
 The local recording-quality audit reported 275 recordings and no errors. The

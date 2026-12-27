@@ -27,7 +27,7 @@ larger than their neighbours; swiping the filter tags in the app is slow and clu
 Checks: `test_reader_romanization.js` covers every stored line (word links kept,
 every displayed Latin character inside the one face); view-transition and shell
 regressions; all workflow tests. The measurements are desktop WebKit, not a
-physical iPhone; a physical phone remains the final judge of the swipe.
+physical iPhone. Verify the swipe on hardware.
 
 ## iPhone PWA silent playback — 15 November 2026
 

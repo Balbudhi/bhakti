@@ -583,8 +583,8 @@ OpenRouter path.
 A live probe on a 16-second Hindi excerpt, using the same strict JSON schema on
 both transports, resolved to Gemini 3.7 Flash through OpenRouter and returned the
 exact expected source and Roman line. The direct Google transport was rejected
-before inference with `429 RESOURCE_EXHAUSTED`, which is a quota/billing state on
-the calling project rather than a model-quality result. At that time OpenRouter
+before inference with `429 RESOURCE_EXHAUSTED`. This left model quality untested.
+At that time OpenRouter
 was the pinned default for hosted intake; Together was tried and OpenRouter has since been restored. Before switching a deployment to the
 direct transport, confirm that its own key passes:
 

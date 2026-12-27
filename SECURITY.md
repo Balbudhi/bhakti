@@ -8,6 +8,13 @@ public issues and pull requests.
 
 ## Before publishing
 
+* Before the first push, inspect the author and committer with `git var GIT_AUTHOR_IDENT`
+  and `git var GIT_COMMITTER_IDENT`. Set a project alias and a non-personal
+  email locally if needed. Git stores both identities and the timestamp on
+  each commit. Profile privacy settings cannot hide this information in a
+  public repository.
+* Record reproducible symptoms and platform requirements. Omit personal
+  device details, unrelated projects, account balances and workspace paths.
 * Git history, archived readers, workflow logs and release assets can all outlive
   a page. Keep raw evidence outside Git. Identify a source by edition, stable
   reference and digest where required.

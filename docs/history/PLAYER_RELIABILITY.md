@@ -146,9 +146,8 @@ cache normalization and deployment regression checks. Production handler tests a
 playback advances to a second song and returns to the first; paused scrubbing
 remains paused. The 265-song contract audit and 20,540 ready/deferred lyric seeks
 pass. The local audio audit passes 275 recordings; six historical trim-evidence
-conflicts remain unchanged. Independent review found no blocking findings. A device test
-confirmed that manifest changes did not fix wrong-PWA title taps; that defect is
-unresolved and must not be reported as fixed by this release.
+conflicts remain unchanged. Independent review found no blocking findings. Testing on iOS
+confirmed that manifest changes did not fix wrong-PWA title taps. The defect remains open.
 
 ## Interfaces and invariants
 
@@ -237,8 +236,8 @@ media controls, or Safari's occasional stale viewport measurements.
   That is a plausible process-attribution failure point, not a reproduction of
   this device's cause. Bug 321673 reproduces with `audioSession.type = "playback"`;
   bug 318944 survives reinstallation and top-level audio. Do not ship those as fixes.
-  The owner completed the second-install test on iOS: a fresh copy named
-  “Bhakti Test” still opens the wrong app from the lock-screen title. Fresh
+  A second installation under a new name still opened the wrong app from the
+  Lock Screen title. Fresh
   installation identity is therefore a failed workaround on this device, not a
   pending test or recommended fix. Do not repeat installation/name/manifest
   changes without new evidence. The report does not isolate which launch-order

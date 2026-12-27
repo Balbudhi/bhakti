@@ -22,6 +22,11 @@ class PublicPrivacy(unittest.TestCase):
             put("prompt.py", "python3 ~" + "/Dev/library/tool.py")
             put("local.sh", 'cd "$HOME' + '/Dev/library"')
             put("lookup.py", 'root = Path.home() / "' + 'Dev" / "books"')
+            put("docs/browser.md", "Reproduce on an iPhone. Supported iOS versions vary.")
+            put("cache.json", "/var/" + "folders/ab/device/T/file")
+            put("docs/report.md", "The owner " + "(iOS 18.3.2) confirmed playback.")
+            put("receipt.md", "Account reported $" + "12.25 remaining")
+            put("notes.md", "~" + "/Desktop/private/run")
             put("review.json", "/" + "Users/" + "someone/book.pdf")
             put("secret.txt", "sk-" + "or-v1-" + "f" * 64)
             put(".env.local", "private")
@@ -31,6 +36,7 @@ class PublicPrivacy(unittest.TestCase):
             put(".transcription/ignored", "private")
             put("_site/data/notes.txt", "/private" + "/tmp/working")
             self.assertEqual(set(findings(root)), {
+                "cache.json", "docs/report.md", "receipt.md", "notes.md",
                 "prompt.py", "lookup.py", "local.sh", "review.json", "secret.txt",
                 ".env.local", "songs/demo/audio.opus",
                 ".transcription/notes", "_site/data/notes.txt",
