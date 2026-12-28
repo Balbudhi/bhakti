@@ -57,6 +57,12 @@ rules are in [DESIGN_STANDARD.md](DESIGN_STANDARD.md).
   last paused position through metadata loading and a bounded reconnect.
   Elsewhere, route explicit Play synchronously from the Media Session handler.
   No application code can run while the OS suspends the entire web process.
+- **After a call.** An interruption can leave the page visible and the clock
+  advancing silently. The next explicit Play after a reported interruption
+  reloads the same recording once at its current position if online. Keep
+  buffered audio offline. A lyric tap supplies its own cue. Even without an
+  interruption event, Play in the installed iPhone app seeks to the paused
+  point in the same gesture. Never start a paused song because a call ended.
 - **Failed media.** Try the next source, then move forward; never loop on an unavailable list.
   An idle preload never starts playback.
 - **Seeking** keeps the paused state and any later scrub, and works by pointer and keyboard.

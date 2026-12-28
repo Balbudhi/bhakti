@@ -52,14 +52,83 @@ function setup({ unsupported = false, throws = false } = {}) {
   };
   const start = () => { playback.play(); audio.emit("playing"); };
   const visible = value => { doc.visibilityState = value ? "visible" : "hidden"; doc.emit("visibilitychange"); };
-  return { audio, playback, requests, problems, timers, session, win, start, tick, visible };
+  const bindPlayer = () => {
+    const button = events({ classList: { toggle() {} }, setAttribute(k, v) { this[k] = v; } });
+    const progress = events({ style: {}, setAttribute() {} });
+    audio.dataset = {};
+    const controls = { songAudio: audio, apPlayPause: button, apProgress: progress, apProgressBar: progress };
+    doc.getElementById = id => controls[id];
+    ctx.document = doc;
+    vm.runInContext(source.slice(source.indexOf("function fmtTime"), source.indexOf("function snapshotGlobals(")), ctx);
+    ctx.setupAudioPlayer();
+    return button;
+  };
+  return { audio, playback, requests, problems, timers, session, win, start, tick, visible, bindPlayer };
 }
 const flush = () => new Promise(resolve => setImmediate(resolve));
 (async () => {
-  let app = setup();
+  let app;
+  // A call can leave the page visible and even leave the native clock moving.
+  // Exercise the actual bottom button. A call ending is never itself a Play.
+  for (const before of ["paused", "playing", "native-resume", "scrub", "cancel", "replaced", "offline"]) {
+    app = setup();
+    app.win.navigator.standalone = true;
+    const button = app.bindPlayer();
+    app.start();
+    app.audio.currentTime = 68.25;
+    if (before !== "playing" && before !== "native-resume") button.emit("click");
+    app.session.state = "interrupted"; app.session.emit("statechange");
+    if (before === "playing") app.audio.pause();
+    app.tick(12000);
+    app.session.state = "inactive"; app.session.emit("statechange");
+    if (before === "native-resume") {
+      app.audio.currentTime += 2;
+      app.tick(4000);
+      assert.equal(button["aria-label"], "Pause");
+      button.emit("click");
+    }
+    assert.equal(app.requests.length, 1);
+    assert.equal(app.audio.loads, 0);
+    assert.equal(button["aria-label"], "Play");
+    if (before === "scrub") app.playback.seek(103.75);
+    if (before === "replaced") { app.playback.reset({replacing:true}); app.audio.currentTime = 0; }
+    if (before === "offline") app.win.navigator.onLine = false;
+    const position = app.audio.currentTime;
+    button.emit("click");
+    assert.equal(app.requests.length, 2, before + ": one synchronous Play");
+    assert.equal(app.audio.loads, ["replaced","offline"].includes(before) ? 0 : 1,
+      before + ": renew the interrupted audio stream only on explicit resume");
+    if (before === "cancel") {
+      button.emit("click");
+      app.audio.readyState = 4; app.audio.emit("loadedmetadata");
+      assert.ok(app.audio.paused);
+      assert.equal(app.requests.length, 2);
+      button.emit("click");
+    }
+    app.audio.readyState = 4; app.audio.emit("loadedmetadata"); app.audio.emit("playing");
+    assert.equal(app.audio.currentTime, position, before + ": keep the exact cue");
+    button.emit("click"); button.emit("click");
+    assert.ok(app.audio.loads <= 1, "A second pause/play must not reload again");
+    app.playback.pause();
+  }
+
+  // A successful explicit lyric start already gave the decoder a fresh cue.
+  app = setup();
+  const afterCall = app.bindPlayer();
+  app.start();
+  app.session.state = "interrupted"; app.session.emit("statechange");
+  app.audio.pause();
+  app.session.state = "active"; app.session.emit("statechange");
+  app.playback.play(38.75, {retry:true});
+  app.audio.emit("playing");
+  assert.equal(app.audio.currentTime, 38.75);
+  afterCall.emit("click"); afterCall.emit("click");
+  assert.equal(app.audio.loads, 0, "Do not discard a lyric restart on the next Play");
+  app.playback.pause();
+
   // A scrub while waiting for a second network retry replaces the saved
   // checkpoint, even if the failed decoder still reports the old position.
-  app.start();
+  app = setup(); app.start();
   for (let attempt = 0; attempt < 2; attempt++) {
     app.audio.error = { code: 2 };
     app.audio.emit("error");

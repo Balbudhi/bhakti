@@ -427,8 +427,8 @@ test('a library Play that starts while hidden opens the playing reader on return
   } finally {app.dom.window.close();}
 });
 
-test('main Play on return wakes the ready recording at the current scrub position', async () => {
-  const {dom,w,d,audio,loads}=await boot();
+for (const ios of [true, false]) test(`main Play wakes the recording at the current scrub position (installed iOS: ${ios})`, async () => {
+  const {dom,w,d,audio,loads}=await boot({ios});
   try {
     const button=d.getElementById('apPlayPause');
     audio.readyState=4;
@@ -455,7 +455,9 @@ test('main Play on return wakes the ready recording at the current scrub positio
     assert.equal(audio.paused,false);
     button.click();
     button.click();
-    assert.deepEqual(actions,[92.625,'play','play'],'ordinary foreground resumes retain their buffer');
+    assert.deepEqual(actions,ios ? [92.625,'play',92.625,'play'] : [92.625,'play','play'],
+      'only the installed iPhone player needs a seek without a visibility change');
+    assert.equal(loads(),before,'a foreground seek must retain the existing stream');
   } finally {dom.window.close();}
 });
 

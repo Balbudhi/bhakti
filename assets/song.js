@@ -1152,6 +1152,7 @@ function getPlaybackController(audio) {
   let awaitingMotion = false;
   let checkingResume = false;
   let backgrounded = false;
+  let interrupted = false;
   let needsReload = false;
   // Only clock movement replenishes this occurrence's reconnect budget.
   // A "playing" event or an initial metadata seek alone is insufficient.
@@ -1328,15 +1329,20 @@ function getPlaybackController(audio) {
   };
   const play = (start = null, { retry = false, fromSystem = false, handoff = false } = {}) => {
     stopRetry();
+    // A line tap supplies its own fresh cue and needs no later restart.
+    if (Number.isFinite(start) && retry && audioSession?.state !== "interrupted") interrupted = false;
     // A second system Play during loading must keep a pending lyric seek.
     if (start === null && intent) start = pendingSeek;
     if (!intent && retry) {
       networkRetryAt = null;
       networkAttempts = 0;
     }
-    // After returning from another app, wake the decoder in the same
-    // gesture as Play. Use the exact live position, including a paused scrub.
-    const resume = retry && start === null && audio.paused && !audio.ended && backgrounded;
+    // A call can keep the reader visible and its clock moving without sound.
+    // On the next explicit Play, renew the interrupted stream once. If iOS
+    // reported no interruption, still seek in the gesture like a lyric tap.
+    const resume = retry && start === null && audio.paused && !audio.ended
+      && (backgrounded || interrupted || (host?.navigator?.standalone === true && audio.currentTime > 0));
+    if (resume && interrupted && audio.readyState >= 1 && !offline()) needsReload = true;
     if (resume && !audio.seeking && audio.readyState >= 1 && !failed && !needsReload && !audio.error) {
       start = audio.currentTime;
     }
@@ -1409,6 +1415,7 @@ function getPlaybackController(audio) {
     retryPosition = null;
     pausedAt = null;
     backgrounded = false;
+    interrupted = false;
     failed = false;
     needsReload = false;
     networkRetryAt = null;
@@ -1588,8 +1595,10 @@ function getPlaybackController(audio) {
   host?.addEventListener("pageshow", refreshMonitoring);
   host?.addEventListener("pagehide", stopMonitoring);
   audioSession?.addEventListener?.("statechange", () => {
-    if (audioSession.state === "interrupted") disarm();
-    else armContinuation();
+    if (audioSession.state === "interrupted") {
+      if (intent || pausedAt !== null) interrupted = true;
+      disarm();
+    } else armContinuation();
     refreshMonitoring();
   });
   const controller = Object.freeze({ play, pause, reset, seek, setContinuation,
