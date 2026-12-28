@@ -81,15 +81,18 @@ async function setup({ controlled = true, paused = true, currentTime = 0, pendin
   assert.equal(idle.updates(), 2);
   await idle.emit("worker:", "controllerchange");
   await idle.emit("worker:", "controllerchange");
-  assert.equal(idle.reloads(), 1, "Unused documents still adopt updates once");
+  assert.equal(idle.reloads(), 0, "Worker activation must not restart a newly opened page");
 
   const hidden = await setup();
   hidden.document.visibilityState = "hidden";
   await hidden.emit("worker:", "controllerchange");
-  assert.equal(hidden.reloads(), 0, "Hidden idle documents wait for foreground");
+  assert.equal(hidden.reloads(), 0, "Do not reload a hidden reader");
+  hidden.tick(300000);
   hidden.document.visibilityState = "visible";
   await hidden.emit("document:", "visibilitychange");
-  assert.equal(hidden.reloads(), 1);
+  await hidden.emit("window:", "pageshow", { persisted: true });
+  assert.equal(hidden.updates(), 2, "Returning still checks for new releases");
+  assert.equal(hidden.reloads(), 0, "An update during suspension must not reload on return");
 
   const install = await setup({ controlled: false });
   await install.emit("worker:", "controllerchange");

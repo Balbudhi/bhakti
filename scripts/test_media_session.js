@@ -15,11 +15,12 @@ const path = require("node:path");
   const setNavigator = value => Object.defineProperty(globalThis, "navigator", { configurable: true, value });
   globalThis.MediaMetadata = class { constructor(value) { Object.assign(this, value); } };
 
-  function setup({ standalone = false, unsupported = [], sessionMissing = false, positionMissing = false } = {}) {
+  function setup({ standalone = false, alreadyPlaying = false, unsupported = [], sessionMissing = false, positionMissing = false } = {}) {
     const audio = new EventTarget();
     Object.assign(audio, { readyState: 1, duration: 90, currentTime: 25, playbackRate: 1, paused: true, ended: false });
     const calls = { play: 0, playArgs: [], pause: 0, previous: 0, next: 0, fastSeek: [] };
-    let playing = false;
+    let playing = alreadyPlaying;
+    audio.paused = !alreadyPlaying;
     let song = { slug: "first", title: "First title", credit: "Known singer" };
     let hasPrevious = false;
     let hasNext = true;
@@ -81,8 +82,16 @@ const path = require("node:path");
     app = setup({ standalone: true });
     app.setQueue(true, true);
     app.setSong({ slug: "after", title: "New track", credit: "Singer" });
+    app.emit("loadedmetadata");
+    app.emit("playing"); // stale event while paused
+    assert.equal(app.session.metadata, null, "Restoring a reader must not publish an idle song");
+    assert.deepEqual(app.handlers, {}, "Leave system actions alone while browsing");
     app.playing();
     assert.equal(app.session.metadata.title, "New track");
+    app.audio.paused = true;
+    app.emit("pause");
+    app.controller.refresh();
+    assert.equal(app.session.metadata.title, "New track", "A real session survives pause");
     assert.equal(app.handlers.play, null);
     assert.equal(app.handlers.pause, null);
     assert.equal(app.session.playbackState, "none");
@@ -96,6 +105,17 @@ const path = require("node:path");
     assert.equal(app.handlers.seekforward, null);
     assert.equal(app.handlers.seekbackward, null);
     app.controller.destroy();
+
+    // Dynamic import may finish after audio has already started.
+    app = setup({ standalone: true, alreadyPlaying: true });
+    assert.equal(app.session.metadata.title, "First title");
+    assert.equal(typeof app.handlers.nexttrack, "function");
+    app.controller.destroy();
+    app = setup({ standalone: true });
+    app.controller.destroy();
+    app.playing();
+    assert.equal(app.session.metadata, null);
+    assert.deepEqual(app.handlers, {}, "An unused adapter must never write system controls");
 
     // Metadata uses evidenced credit; source/queue updates replace prior title.
     app = setup();

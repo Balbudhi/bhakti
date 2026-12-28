@@ -14,6 +14,7 @@ function events(target = {}) {
   const listeners = new Map();
   return Object.assign(target, {
     addEventListener(type, fn) { if (!listeners.has(type)) listeners.set(type, []); listeners.get(type).push(fn); },
+    removeEventListener(type, fn) { listeners.set(type, (listeners.get(type) || []).filter(cb => cb !== fn)); },
     dispatchEvent(event) { for (const fn of listeners.get(event.type) || []) fn(event); return !event.defaultPrevented; },
     emit(type) { this.dispatchEvent({ type, target: this }); },
   });
@@ -191,7 +192,13 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
   app.playback.pause();
 
   app=setup();
-  assert.equal(app.session.type, "playback", "Music declares a playback audio session before starting");
+  app.visible(false); app.visible(true); app.win.emit("pageshow");
+  assert.equal(app.session.type, "auto", "Opening and restoring a reader must leave other audio alone");
+  const playAudio = app.audio.play;
+  app.audio.play = function () {
+    assert.equal(app.session.type, "playback", "Declare playback in the gesture before native play");
+    return playAudio.call(this);
+  };
   for (const options of [{ unsupported: true }, { throws: true }]) {
     const other = setup(options); other.start(); assert.equal(other.requests.length, 1); other.playback.pause();
   }

@@ -237,9 +237,9 @@ The current implementation is in `assets/app.css` under `.app-stage`, `.queue-sh
   Arrow keys seek ten seconds, Page Up/Down one minute, and Home/End the boundaries.
   Unknown duration disables seeking. A buffering request can be cancelled; an
   explicit Play can retry unavailable audio without creating an automatic retry loop.
-- Service-worker updates must not reload a document that has started listening,
-  including while paused or backgrounded. Adopt the new document on a later normal
-  load; an idle page may still update automatically.
+- Keep the current page onscreen through service-worker updates, including when
+  returning to an idle reader. Use the same ground before stylesheets load.
+  See [Player behaviour](PLAYER.md) for update and playback rules.
 - No destructive action is gesture-only.
 - A verse of names (Viṣṇu Sahasranāma) is one unit: the verse as sung in its own script, then one
   row per name with the name in IAST and its meaning. The whole verse fits a 402px phone between the

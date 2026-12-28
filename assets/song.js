@@ -1169,8 +1169,14 @@ function getPlaybackController(audio) {
   let audioSession;
   try {
     audioSession = host?.navigator?.audioSession;
-    if (audioSession) audioSession.type = "playback";
   } catch (_) { /* Audio Session is optional; native media remains usable. */ }
+  // Opening a reader or restoring its queue is not a request for audio.
+  const prepareAudioSession = () => {
+    try {
+      if (audioSession && audioSession.type !== "playback") audioSession.type = "playback";
+    } catch (_) { /* Some platforms expose a read-only session. */ }
+  };
+  if (intent) prepareAudioSession();
   // A transfer can keep advancing while currentTime stands still. Keep one
   // watchdog for pending loads (even when hidden), but only check the decoder
   // clock in the foreground or while verifying a start. Browser events also
@@ -1363,6 +1369,7 @@ function getPlaybackController(audio) {
     seekWhenReady();
     // Keep this call synchronous with the click/key gesture, including lyric seeks.
     let attempt;
+    prepareAudioSession();
     try { attempt = audio.play(); }
     catch (error) { attempt = Promise.reject(error); }
     startMonitoring();
@@ -1485,6 +1492,7 @@ function getPlaybackController(audio) {
     // Native interruption recovery may resume without controller.play().
     if (audio.paused || audio.ended || failed) return;
     if (!intent) {
+      prepareAudioSession();
       awaitingMotion = true;
       checkingResume = true;
       networkRetryAt = null;

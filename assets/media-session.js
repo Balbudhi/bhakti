@@ -8,6 +8,9 @@ export function attach({ audio, playback, getSong, canPrevious, canNext, previou
   // pause. WebKit routes unhandled Play/Pause directly to the active element.
   // Its native clock and state must not be overwritten by delayed JS events.
   const nativeTransport = navigator.standalone === true;
+  // Until the first real playback, browsing or restoring a Home Screen
+  // reader should leave Now Playing alone. Keep controls through pauses.
+  let active = !nativeTransport || playback.isPlaying();
   let destroyed = false;
   let metadataKey = null;
   const registered = new Map();
@@ -61,7 +64,7 @@ export function attach({ audio, playback, getSong, canPrevious, canNext, previou
   };
 
   const refresh = () => {
-    if (destroyed) return;
+    if (destroyed || !active) return;
     const song = getSong();
     const key = song ? JSON.stringify([song.slug, song.title, song.credit]) : null;
     if (key !== metadataKey) {
@@ -88,6 +91,13 @@ export function attach({ audio, playback, getSong, canPrevious, canNext, previou
     }
     syncPlayback();
   };
+  const onPlaying = () => {
+    if (audio.paused || audio.ended) return;
+    active = true;
+    audio.removeEventListener("playing", onPlaying);
+    refresh();
+  };
+  if (!active) audio.addEventListener("playing", onPlaying);
   const stateEvents = nativeTransport ? [] : ["bhakti:playback-state", "playing", "pause", "ended", "emptied"];
   const positionEvents = nativeTransport ? [] : ["loadedmetadata", "durationchange", "timeupdate", "seeked", "ratechange"];
   for (const event of stateEvents) audio.addEventListener(event, syncPlayback);
@@ -99,6 +109,8 @@ export function attach({ audio, playback, getSong, canPrevious, canNext, previou
     destroy() {
       if (destroyed) return;
       destroyed = true;
+      audio.removeEventListener("playing", onPlaying);
+      if (!active) return;
       for (const event of stateEvents) audio.removeEventListener(event, syncPlayback);
       for (const event of positionEvents) audio.removeEventListener(event, syncPosition);
       for (const action of registered.keys()) listen(action, null);

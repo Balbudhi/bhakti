@@ -48,7 +48,8 @@ rules are in [DESIGN_STANDARD.md](DESIGN_STANDARD.md).
 - **Lock Screen and Control Center.** In an installed Apple web app
   (`navigator.standalone === true`), let WebKit deliver Play and Pause directly
   to the persistent audio element. Leave the native playback state and clock
-  to that element. Keep the metadata, track commands and scrubber. A queue
+  to that element. Request the playback audio session at Play. Publish metadata,
+  track commands and the scrubber when playback begins and keep them through pause. A queue
   refresh must preserve this routing. Reconcile native events with the current
   element state. A delayed event must never replay a command.
 - **After an app switch.** An ordinary native resume reuses the buffer without
@@ -63,7 +64,8 @@ rules are in [DESIGN_STANDARD.md](DESIGN_STANDARD.md).
   Never invent a next song for a single page.
 - **Following the lyrics.** Movement starts 200 ms before the cue; seeks use the recording's
   own clock. Manual scrolling, unlinking and navigation stop it. Reduced motion is immediate.
-- **Updates.** An idle page may reload for a new release. A page that has started playing must not.
+- **Updates.** Check for releases in the background. Never reload an open page on
+  worker activation or foregrounding. Adopt new HTML on the next normal load.
 - **Installed app.** The player sits in the normal layout below a scrolling area. Never fix or
   translate it, move its audio element, or size the resting shell from a stored viewport.
 

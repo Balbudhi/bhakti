@@ -93,6 +93,8 @@ def prepare_release(staged: Path) -> None:
 
     for page in [staged / 'index.html', *sorted((staged / 'songs').glob('*/index.html'))]:
         html = page.read_text()
+        # Give the canvas its ground before any network stylesheet can block paint.
+        html = html.replace('<head>', '<head>\n  <style>html{background-color:#6b0e16}</style>', 1)
         # Historical source documents retain their reviewed identities. Apply
         # runtime adoption only to the independently validated deployment copy.
         html = re.sub(r'<script\b[^>]*src=["\'](?:/assets/shuffle\.js|/data/shuffle-profiles\.js)(?:\?[^"\']*)?["\'][^>]*>\s*</script>\s*', '', html)

@@ -61,6 +61,10 @@ for (const file of pages) {
   const deployed = new JSDOM(fs.readFileSync(path.join(site, file), 'utf8'));
   try {
     const source = original.window.document, doc = deployed.window.document;
+    // No external stylesheets load in this DOM. The first paint must have
+    // the same ground as the installed app even on a cold reader navigation.
+    assert.equal(deployed.window.getComputedStyle(doc.documentElement).backgroundColor,
+      'rgb(107, 14, 22)', file + ': early document background');
     const heading = document => document.querySelector('h1')?.textContent;
     assert.equal(heading(doc), heading(source), `${file}: preserve the visible heading`);
     const pageSlug = file.split('/')[1];
