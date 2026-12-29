@@ -7,8 +7,7 @@ window.SONG_META = {
   "singer": "Isha Samskriti",
   "composer": "",
   "languages": [
-    "Rajasthani",
-    "Hindi"
+    "Rajasthani"
   ],
   "subjectTags": [
     "Rāma",
@@ -46,7 +45,7 @@ window.SONG_META = {
 window.SONG_LINES = {
   "line-1": {
     "source": "मैं मेरा घर जाळिया रे जोगिया जियो, दीया पलीता हाथ",
-    "sourceLanguage": "",
+    "sourceLanguage": "raj",
     "sourceWords": [
       {
         "text": "मैं",
@@ -177,7 +176,7 @@ window.SONG_LINES = {
   },
   "line-2": {
     "source": "कोई जाळो घर आपणो रे जोगिया जियो, चलो हमारे साथ",
-    "sourceLanguage": "",
+    "sourceLanguage": "raj",
     "sourceWords": [
       {
         "text": "कोई",
@@ -308,7 +307,7 @@ window.SONG_LINES = {
   },
   "refrain-1": {
     "source": "कै राम रस",
-    "sourceLanguage": "",
+    "sourceLanguage": "raj",
     "sourceWords": [
       {
         "text": "कै",
@@ -355,7 +354,7 @@ window.SONG_LINES = {
   },
   "refrain-2": {
     "source": "मीठो घणो रे जोगिया जियो, पीये अमर होय जाय",
-    "sourceLanguage": "",
+    "sourceLanguage": "raj",
     "sourceWords": [
       {
         "text": "मीठो",
@@ -459,13 +458,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hōya",
-        "gloss": "being",
+        "gloss": "to be, to become",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāya",
-        "gloss": "becomes; is lost",
+        "gloss": "comes to be, with hōya",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -474,7 +473,7 @@ window.SONG_LINES = {
   },
   "line-3": {
     "source": "घर जाळ्यो घर ऊभरे रे जोगिया जियो, घर राखो घर जाय",
-    "sourceLanguage": "",
+    "sourceLanguage": "raj",
     "sourceWords": [
       {
         "text": "घर",
@@ -617,7 +616,7 @@ window.SONG_LINES = {
   },
   "line-4": {
     "source": "एक अचम्भो मैं देखियो रे जोगिया जियो, मढ़ो काल ने खाय",
-    "sourceLanguage": "",
+    "sourceLanguage": "raj",
     "sourceWords": [
       {
         "text": "एक",
@@ -760,7 +759,7 @@ window.SONG_LINES = {
   },
   "line-vocal": {
     "source": "आ...",
-    "sourceLanguage": "",
+    "sourceLanguage": "raj",
     "sourceWords": [
       {
         "text": "आ...",
@@ -783,7 +782,7 @@ window.SONG_LINES = {
   },
   "line-5": {
     "source": "आगे आगे धाव जळे रे जोगिया जियो, पीछे हरिया होय",
-    "sourceLanguage": "",
+    "sourceLanguage": "raj",
     "sourceWords": [
       {
         "text": "आगे",
@@ -914,7 +913,7 @@ window.SONG_LINES = {
   },
   "line-6": {
     "source": "बलिहारी उन रूखड़ी रे जोगिया जियो, जड़ काटो फल होय",
-    "sourceLanguage": "",
+    "sourceLanguage": "raj",
     "sourceWords": [
       {
         "text": "बलिहारी",
@@ -1045,7 +1044,7 @@ window.SONG_LINES = {
   },
   "line-7": {
     "source": "ध्रुव पियो प्रह्लाद पियो रे जोगिया जियो, पीये रह्यो रविदास",
-    "sourceLanguage": "",
+    "sourceLanguage": "raj",
     "sourceWords": [
       {
         "text": "ध्रुव",
@@ -1176,7 +1175,7 @@ window.SONG_LINES = {
   },
   "line-8": {
     "source": "भगत कबीर रस पीये रह्यो रे जोगिया जियो, फेर पीवण री आस",
-    "sourceLanguage": "",
+    "sourceLanguage": "raj",
     "sourceWords": [
       {
         "text": "भगत",
@@ -1331,7 +1330,7 @@ window.SONG_LINES = {
   },
   "line-closing": {
     "source": "कै राम रस",
-    "sourceLanguage": "",
+    "sourceLanguage": "raj",
     "sourceWords": [
       {
         "text": "कै",

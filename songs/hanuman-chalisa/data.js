@@ -2855,7 +2855,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "juga",
-        "gloss": "pair; an age",
+        "gloss": "pair, multiplying the thousands here",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4994,7 +4994,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aura devatā citta na dharaī । hanumata sei sarba sukha karaī ॥",
-    "english": "{4:Hold }{3:no }{0:other }{1:god }{2:in mind: }{6:serving}{5: Hanumān}{9: brings}{7: every }{8:joy.}",
+    "english": "{4:One who holds }{3:no }{0:other }{1:god }{2:in mind }{9:finds }{7:every }{8:joy }{6:in serving }{5:Hanumān.}",
     "words": [
       {
         "roman": "aura",
@@ -5052,7 +5052,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karaī",
-        "gloss": "makes, brings",
+        "gloss": "enjoys, experiences",
         "concept_key": "",
         "preserve_in_english": false
       }

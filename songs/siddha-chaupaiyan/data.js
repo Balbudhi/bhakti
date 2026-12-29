@@ -2315,7 +2315,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jahā̃ kumati tahã vipati nidānā",
-    "english": "{0:Where }{1:poor judgment prevails, }{2:there lies }{4:the root }{3:of misfortune.}",
+    "english": "{0:Where }{1:poor judgment prevails, }{2:there }{3:misfortune comes }{4:in the end.}",
     "words": [
       {
         "roman": "jahā̃",
@@ -2343,7 +2343,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nidānā",
-        "gloss": "source, root cause",
+        "gloss": "in the end, as a result",
         "concept_key": "",
         "preserve_in_english": false
       }

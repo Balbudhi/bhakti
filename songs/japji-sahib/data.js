@@ -5300,7 +5300,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kīṭā andari kīṭu kari dosī dosu dhare",
-    "english": "{3:He would make me }{2:a worm }{1:among }{0:worms }{6:and lay on me }{5:the guilt }{4:of sinners.}",
+    "english": "{3:He would count me }{2:a worm }{1:among }{0:worms }{6:and hold me }{4:guilty }{5:of wrongdoing.}",
     "words": [
       {
         "roman": "kīṭā",
@@ -5322,25 +5322,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "kari",
-        "gloss": "having made",
+        "gloss": "reckoning as",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dosī",
-        "gloss": "offenders",
+        "gloss": "guilty",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dosu",
-        "gloss": "guilt",
+        "gloss": "fault, wrongdoing",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhare",
-        "gloss": "assigns",
+        "gloss": "lays to my charge",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5600,7 +5600,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "suṇiai sidh pīr suri nāth",
-    "english": "{0:By listening, one comes to know }{1:the adepts, }{2:the spiritual guides, }{3:the gods, }{4:the masters of yoga.}",
+    "english": "{0:By listening, one rises to the rank of }{1:the adepts, }{2:the spiritual guides, }{3:the gods, }{4:the masters of yoga.}",
     "words": [
       {
         "roman": "suṇiai",
@@ -5990,7 +5990,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "suṇiai īsaru baramā indu",
-    "english": "{0:By listening, one comes to know }{1:Śiva, }{2:Brahmā }{3:and Indra.}",
+    "english": "{0:By listening, one rises to the rank of }{1:Śiva, }{2:Brahmā }{3:and Indra.}",
     "words": [
       {
         "roman": "suṇiai",
@@ -6126,7 +6126,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jog",
-        "gloss": "union",
+        "gloss": "yoga, union with the Divine",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6566,7 +6566,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "suṇiai sekh pīr pātisāh",
-    "english": "{0:By listening, one comes to know }{1:the Sufi elders, }{2:the spiritual guides, }{3:the sovereigns.}",
+    "english": "{0:By listening, one rises to the rank of }{1:the Sufi elders, }{2:the spiritual guides, }{3:the sovereigns.}",
     "words": [
       {
         "roman": "suṇiai",
@@ -11906,7 +11906,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "puṃnī pāpī ākhaṇu nāhi",
-    "english": "{0:Virtue }{1:and sin }{3:do not come }{2:of saying so.}",
+    "english": "{2:Calling you }{0:virtuous }{1:or sinful }{3:does not make you so.}",
     "words": [
       {
         "roman": "puṃnī",
@@ -11916,13 +11916,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāpī",
-        "gloss": "sinner",
+        "gloss": "sinful",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ākhaṇu",
-        "gloss": "saying so",
+        "gloss": "calling, naming",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12122,7 +12122,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nānak hukmī āvahu jāhu",
-    "english": "{0:O Nānak, }{1:by His command }{2:you come }{3:and go.}",
+    "english": "{0:O Nānak, }{1:by His command }{2:you come }{3:and go, }{2,3:life after life.}",
     "words": [
       {
         "roman": "nānak",
@@ -12138,13 +12138,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āvahu",
-        "gloss": "you come",
+        "gloss": "you come into life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāhu",
-        "gloss": "you go",
+        "gloss": "you depart in death",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -12638,7 +12638,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "suasati āthi bāṇī baramāu",
-    "english": "{0:Hail to You, }{1:abundance, }{2:sacred speech }{3:and Brahmā!}",
+    "english": "{0:Hail to You! }{1,2,3:You are }{1:abundance, }{2:sacred speech }{3:and Brahmā.}",
     "words": [
       {
         "roman": "suasati",
@@ -12654,7 +12654,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bāṇī",
-        "gloss": "utterance",
+        "gloss": "sacred utterance",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -22386,7 +22386,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "āsaṇu",
-        "gloss": "seat",
+        "gloss": "place, seat",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -22404,7 +22404,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaṇḍār",
-        "gloss": "stores",
+        "gloss": "storehouses",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -23552,7 +23552,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "joru na jugatī chuṭai saṃsāru",
-    "english": "{1:No }{0:power }{2:over the way }{3:to break free }{4:of the world.}",
+    "english": "{1:No }{0:power of our own }{2:to follow the way }{3:that ends }{4:the cycle of birth and death.}",
     "words": [
       {
         "roman": "joru",
@@ -23568,19 +23568,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "jugatī",
-        "gloss": "over the way",
+        "gloss": "in following a way of life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "chuṭai",
-        "gloss": "to break free",
+        "gloss": "comes to an end",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṃsāru",
-        "gloss": "world",
+        "gloss": "the cycle of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       }

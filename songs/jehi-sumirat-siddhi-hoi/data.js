@@ -72,7 +72,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jēhi sumirata sidhi hōī",
-    "english": "{0:The one whose }{1:remembering }{3:brings }{2:success,}",
+    "english": "{2:Success }{3:comes }{1:when we remember }{0:him—}",
     "words": [
       {
         "roman": "Jēhi",
@@ -441,7 +441,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "so",
-        "gloss": "most merciful",
+        "gloss": "that one, he",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -452,7 +452,7 @@ window.SONG_LINES = {
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Relative pronoun genitive 'jāsu' modifying instrumental 'kṛpām̐' (with nasalization). 'Sudayāla' is an epithet in apposition to the subject."
+    "grammarNote": "Jāsu means “whose” and modifies kṛpām̐, “by grace”. So points back to the one whose grace is at work. Dayāla means “merciful”."
   },
   "dravau-sakala": {
     "source": "द्रवौ सकल कलिमल दहना",

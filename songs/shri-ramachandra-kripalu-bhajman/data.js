@@ -1151,7 +1151,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "daśaratha",
-        "gloss": "of Dasharatha [king of Ayodhya]",
+        "gloss": "of him whose chariot goes in ten directions; king of Ayodhyā and Rāma’s father; Daśaratha",
         "concept_key": "",
         "preserve_in_english": false
       },

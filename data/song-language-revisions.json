@@ -542,6 +542,24 @@
       "reason": "The Sanskrit Sūryāṣṭaka verse ends with namo’stu te. The following morning song uses Braj bhayo, gayo, rajanī ko and dīnana ko to awaken Rāma. The speaker and object of praise are unchanged.",
       "sourceHash": "60e49f0c9e22126a9f59d31b89d8f52691145e02837cba9da882a4c3563b7060",
       "reviewHash": "c9f39ffb0e3e84f2b33dda5e8b8d23f402aa35eb9e4b3e664057361a233a0008"
+    },
+    "rama-rasa": {
+      "priorLanguages": [
+        "Rajasthani",
+        "Hindi"
+      ],
+      "languages": [
+        "Rajasthani"
+      ],
+      "priorStarts": [
+        [0, ""]
+      ],
+      "starts": [
+        [0, "raj"]
+      ],
+      "reason": "Jāḷiyā, āpaṇo and jāḷyo in the house verses, mīṭho ghaṇo describing Rāma’s rasa in the refrain, and pīvaṇ rī ās in the final verse belong to the same Rajasthani song. Calo hamāre sāth is part of the invitation in that verse. The wordless ālāp follows the same setting. The invitation, detachment, freedom and longing for Rāma remain unchanged.",
+      "sourceHash": "61474b9d54c8db384d735d33ec74812360701663f4ec0828d0e46bc4ea5b85fa",
+      "reviewHash": "9d508957940593ca5b0a9ed55a80ebe3c6965bfdf270806a0a3c5e292d2e609e"
     }
   }
 }

@@ -1474,7 +1474,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhav",
-        "gloss": "ocean of worldly existence",
+        "gloss": "worldly existence, an ocean of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },

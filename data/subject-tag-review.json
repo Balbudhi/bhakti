@@ -690,7 +690,7 @@
     "benti-chaupai": {
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "6e6e67c740fde949d79cd962972510abca372923cb1e9400b32e93ef7d27106e",
+        "inputHash": "28af0d9cdb72c9ef5ee02c1d85d3c8ada93eff680adf511e9d872dc7da2476d8",
         "reason": "Gobind in this match belongs to the historical Guru Gobind Singh introduction; no Krishna identity is asserted there."
       },
       "Guru": {
@@ -705,12 +705,12 @@
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "56339e7606eae459b13f1df802323a1d2d9362185f88fd9b364d7249d256b5e8",
+        "inputHash": "bb48c0903a176d63750d95d87668a79620d9f611664dedddb2c458b185586c5c",
         "reason": "These created beings illustrate Time’s supremacy; the homage is explicitly to their creator. Their names stay in English and popups, but these examples alone do not establish separate devotional subjects."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "18bbb6b03a2f81c27bdbe22779aa51d2bda2f2b286855c841376310422d98f66",
+        "inputHash": "e9c2ba483f041e557522f8ce6cab46bc6d602be6efdaf354bc82453adace29ad",
         "reason": "The prayer explicitly worships the formless supreme creator/Time. Shiva is subordinate manifestation and contrast, including warning against confusing Mahadeva with the Formless; this is not a Shiva devotional discovery result."
       }
     },
@@ -2233,12 +2233,12 @@
     "sampurna-sundarakanda": {
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "baff15d9338d718009da2f70aeaecc744dfba7525e6dfebc6baa70d3e67d560a",
-        "reason": "Syāma in line-124 and line-175 describes Rāma’s dark limbs in Sītā’s Sundarakāṇḍa narrative, not Kṛṣṇa. Naraharī in line-061 is Hari in human form, Rāma, corroborated by the Gita Press translation of Sundarakāṇḍa Doha 4; it does not introduce a different divine form."
+        "inputHash": "511bb6ba5b92a15492525a0c13ee737e5a069ede40a89bd1d0bffd8ca37cc6fe",
+        "reason": "In 124 Sītā compares Rāma’s arm to a garland of dark lotuses and in 175 she longs to see his dark limbs. In 61 Hanumān remembers the Lord whose work he has undertaken. None introduces a devotion to Kṛṣṇa."
       },
       "Durgā": {
         "decision": "dismiss",
-        "inputHash": "810229ab752861727967a8771e9e8468e211a915cbb7d6c89ce184140249db95",
+        "inputHash": "4f7f2be6a3e421580c545a8afa392c559d5e8bc8a9d6bb2a852cd6ca2986154b",
         "reason": "Durg in line-045 and line-377 means Laṅkā’s fortress or stronghold, not the goddess Durgā."
       },
       "Guru": {
@@ -2278,22 +2278,22 @@
       },
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "ae502cd8c153d6c0c4c6190aa7a3b71080d8e29f09acc952f84c106bf5f1aac5",
+        "inputHash": "d58103cfeed263b2dfc504449be7672bdf6ff8535313ab26c1e687b28b7d3f5b",
         "reason": "Umā/Bhavānī/Girijā is addressed as the narration’s listener. Repeated narrative address alone does not establish a separate devotional subject. Śakti remains through Sītā."
       },
       "Sarasvatī": {
         "decision": "dismiss",
-        "inputHash": "92174f0633a4dc3a593d2eb19461f39e1d7820a1fa36749922ad50cd283a51ac",
+        "inputHash": "510d87594be1e284c594750a57cc2cf273b789eb635756ed5755cd2705493a00",
         "reason": "Śāradā becoming an ally is a single inferred intervention in the plot, without invocation or a developed devotional portrayal."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "c688da0d6607b13717d0f3d1b63c3297dfe5cb73bea4bc0d1c27f032b0ada63e",
-        "reason": "These are subordinate cosmic witnesses, servants, or comparisons in a Rāma–Hanumān narrative, not devotional focuses of this performed excerpt."
+        "inputHash": "3c3e0d90c23151acd5fa75b6c68b1cfe4d192ec7c9d32235cdd0b9a3b53fea1b",
+        "reason": "The opening invocation names Hari as Rāma in human form. The separate Hari of the cosmic triad in 251 acts through Rāma’s strength. These references serve the sustained praise of Rāma."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "4704a279787c8beb7e6b0a6f7e329d83edde4542d02a56bed4bcc9fc6714643a",
+        "inputHash": "5671589829d4f5a99b0fc5820948bb91fc6598179a9da9b2f2c67b278dc2e631",
         "reason": "Śiva frames and delights in the Rāma narrative; this excerpt does not develop devotion toward Śiva. A Śiva discovery filter would be misleading."
       },
       "Brahmā": {
@@ -2526,18 +2526,18 @@
     "shri-ramachandra-kripalu-bhajman": {
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "cddef3dfba2ce1b49da81e23956b84d04bc7a1f7b5e6ba342e9f0425860ac530",
+        "inputHash": "fd9e89c42819ec262adbf30cab76af62fadf9092b29a0e5dcf13cd14689e479f",
         "reason": "Rāma’s glossary avatāra description and the separately named serpent Śeṣa do not establish a performed Viṣṇu reference."
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "ba5c83eca8aadaa888e3fe66d195c169e36ef44c5e1a650fffb1c82b1b60f8ca",
+        "inputHash": "74d248a51978fb23707800edf1062fc8051a2f35c4b01bd1a68a8123cbfe2e25",
         "reason": "Sītā adorns Rāma’s side and identifies him as her consort in the opening portrait; the petition and repeated worship address Rāma alone."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "4221e9007f4e72d3fe7f305e0c482f9cb3aa73312ee0cb6976fc57310e81b3e0",
-        "reason": "These are minds delighted by Rāma, not the devotional addressees."
+        "inputHash": "7f80d06a60ae67e4c72e60a781fd4c3bac5c50a027963517f2b0f4a7087ee9d1",
+        "reason": "Śaṅkara is one whose mind Rāma gladdens, along with Śeṣa and the sages. The petition to dwell in the heart addresses Rāma."
       },
       "Śeṣa": {
         "decision": "dismiss",
@@ -3076,12 +3076,12 @@
     "hanuman-chalisa": {
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "2115027bda0ef9e06a6a5328a2dcc8560ad75d692c6cacffcf6b82a9dbcebbe7",
+        "inputHash": "9b58261756fa65ac441983f796ab749ea4979ca86aa0b7a006dde9c9e4db2e37",
         "reason": "Gaurīśa identifies Śiva as the witness; Gaurī herself has no independent role. Whole-song review found no independent invocation, praise, appeal, or substantive narrative/liturgical role for this removed subject."
       },
       "Sarasvatī": {
         "decision": "dismiss",
-        "inputHash": "26e3f43133d1f74a213c03ca133732412eb58ea661a4339761004561910dd013",
+        "inputHash": "603b0e0929a456d95cb9e51641c4f88b4f90f9cccb5dab80f4089f869eb46951",
         "reason": "Śāradā appears in the 14–15 enumeration of exalted speakers unable fully to describe Hanumān’s glory; it is a comparison of expressive powers rather than a performed prayer to her or an acted narrative scene. Whole-song review found no independent invocation, praise, appeal, or substantive narrative/liturgical role for this removed subject."
       },
       "Guru": {
@@ -3101,13 +3101,13 @@
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "684109a5afc37a3c174e5234ecd39239eaa5d3ce276c96778438df33c16bac28",
-        "reason": "Hanumān and attainment of Rāma are central. The closing prayer expressly invites the Rāma-Sītā-Lakṣmaṇa company into the heart, supporting the conjoint devotional image. Śiva is parent/witness only; Hari here belongs to Rāma devotion, not a separate Viṣṇu focus."
+        "inputHash": "d76ed60c8887a955ea4bb3226f6088c3a62b77f3d55c4e5eab19f2d253f3ae6f",
+        "reason": "The Lord of Śrī embraces Hanumān as Rāma. Hari in the closing verses belongs to the same Rāma devotion. No distinct Viṣṇu hymn develops."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "909a297f41a11ce3e30597abdea7242b6147149d14838ba3d1be6be50f31a2fa",
-        "reason": "Hanumān and attainment of Rāma are central. The closing prayer expressly invites the Rāma-Sītā-Lakṣmaṇa company into the heart, supporting the conjoint devotional image. Śiva is parent/witness only; Hari here belongs to Rāma devotion, not a separate Viṣṇu focus."
+        "inputHash": "7c022808fa3cccea96e28a14a69230b587a56d6e1223f75e79dfe1533a1360be",
+        "reason": "Śaṅkara identifies Hanumān’s parent in the sung reading and Hanumān himself in the alternate reading. Gaurīśa witnesses the promise to readers. The hymn addresses Hanumān throughout."
       },
       "Lakṣmaṇa": {
         "decision": "dismiss",
@@ -3116,7 +3116,7 @@
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "de613f064b2d04ef0dbc8ee1f6d63ea9938131001270253bec3d18eaa989f321",
+        "inputHash": "3916c5e37044ec5e6337e86be1ab0a9db2b9ab2d15690126548fcfd6c5c38d60",
         "reason": "Sītā is a revered participant in Hanumān’s deeds and the closing requested company, including her past boon to him. As with Lakṣmaṇa, these supporting roles do not create independent Sītā devotion within the Cālīsā. Retain Hanumān and the sustained Rāma destination; remove the incidental Sītā filter and consequent Śakti umbrella consistently."
       },
       "Śakti": {
@@ -5158,13 +5158,13 @@
       },
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "3967f87ecf92b87fc2ef79623086e180652de43de9019193c23b2e3fd45dd57e",
-        "reason": "Girijā/Bhavānī is the knower and listener addressed by the narrator, without a separate prayer or developed devotional action. Śakti remains through Sītā."
+        "inputHash": "db4d23b1cbf54ee30006e93b59112e62901a7c8b551e7ce06c24d4eebe6bf951",
+        "reason": "Girijā knows Rāma’s nature in the opening. Bhavānī hears the account of Śuka’s curse. The narrator develops no separate prayer or praise addressed to her."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "37fded52eb268e245f04f89285ac81ceb689374d3e238609f2d2ccbfbe37d602",
-        "reason": "These appear in a warning about refuge and the conventional promise that the gods dwell where the text is recited, not as objects of this excerpt’s prayer."
+        "inputHash": "eb1357760f3daeb18e9f71c339f81346d4791eabfdab757e6a2a89fd1d90879c",
+        "reason": "Viṣṇu appears in a warning to Rāvaṇa and among the three Lords dwelling where the text is recited. The sustained praise and closing appeal address Rāma."
       },
       "Śakti": {
         "decision": "dismiss",
@@ -5173,12 +5173,12 @@
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "1813a2987d6a296f6944bbedb299cd9c9e68975a938bacaac45c42c8121dbdac",
+        "inputHash": "ae2541a575220fc76d37a1d9b4629fb4550f3081324998345eeab472cf01ac76",
         "reason": "Śiva is a witness, comparison and narrative framing voice; devotion pleasing his mind and his boon to Rāvaṇa support Rāma’s praise, not a Śiva-centered song."
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "67c5957e6cfd2b5858fe6d6d8a49f7e91b215c56b1feec6e78e19d44ce616901",
+        "inputHash": "e42842bceb3f9c7c31074739c86ee92e63ec5904944f54a1a618581161267f05",
         "reason": "Sītā is named in the demanded return from Rāvaṇa and Rāma’s husband-title; neither she nor the Mother receives an independent devotional focus in this excerpt."
       },
       "Brahmā": {
@@ -5208,8 +5208,8 @@
       },
       "Hanumān": {
         "decision": "dismiss",
-        "inputHash": "b3ab115e5e147427f43750fae5614fba19321c4a5f3a6852d935a7cf16249e1b",
-        "reason": "Despite the recording title, the complete performed text is the later Sundarakanda passage of Rama’s welcome to Vibhishana and action at the ocean, ending in refuge addressed to Raghunath. Hanuman receives a brief concluding acclamation and appears as the listener to Rama singing; he is not the developed devotional focus of this particular performance. Retain Rama; do not use album/title inference."
+        "inputHash": "088ea2e66df4b2866083d67623b78798023a6e837d50b2091ce94665717b9a79",
+        "reason": "The short victory cry praises Hanumān and the closing lines picture him listening wherever Rāma’s name is sung. These moments belong to the celebration of Rāma’s story. They provide no extended Hanumān hymn or prayer for separate browsing."
       }
     },
     "sankat-mochan-naam-tiharo": {
@@ -6426,17 +6426,17 @@
     "rama-stuti-by-shiva": {
       "Lakṣmī": {
         "decision": "dismiss",
-        "inputHash": "86f160516170b6a4729f4acd028766206d7b11576a02bbb563eb5d8f91466512",
+        "inputHash": "3a52beffdea159017e472210a7cf3eefec22c54453897541284ba7d31bad1f52",
         "reason": "Ramā identifies her Beloved, the Rāma whom the prayer praises."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "03ded30d900b706a7224023c3f84a39d3ef5133368e60ecf5dd6558bb3066424",
+        "inputHash": "f117d793f91c2319b79d3dbbb354ddf6b22cfa9dacaf6e206c928ceeba4ebea8",
         "reason": "Śiva speaks the praise to Rāma. His return to Kailāsa frames the prayer."
       },
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "2c20be48b01c1d9af1996473f39d29e7fd65dca1fabc9ee0b85ed76ebc137e73",
+        "inputHash": "30343123a6f4c0f9b105f6c16118a2cde35cbd20d65972599a109c52215c6024",
         "reason": "Umā identifies her husband as he returns to Kailāsa after praising Rāma."
       }
     },
@@ -7232,35 +7232,35 @@
     "guru-meri-pooja": {
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "242cf85aca0a4124d130d636f4a864a2ee084d20373dcba1da9665575b88c3bb",
+        "inputHash": "df9ab068ea051160d8c65a137dffb2151b6e335b22f2f643802857792b01a4ce",
         "reason": "The Guru is called Govinda and Gopāla in the same series that identifies the Guru as knowledge, meditation and the Almighty."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "63134a18f94bdd97eeae47dc8b6bf39f20a8b5990fab127a8142fe45630672e6",
+        "inputHash": "16c78504e92df851fbcb3e28d777632acc2157bd3ee86b1569e9a80fcf49d3c6",
         "reason": "The divine titles establish the Guru as the one all-pervading refuge. The devotees serve, contemplate and take shelter in the Guru."
       }
     },
     "siddha-chaupaiyan": {
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "db9374a791d36ff931038f8db5fb258295da3d56142147e281c7d49a9031366d",
+        "inputHash": "13fabe1a097da3dfc62393263bbd9a6f1f106f8b5cbbdb935629e8b4215386fe",
         "reason": "Śiva speaks the counsel to Umā about the reality of worship. He participates as the teacher of this verse."
       },
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "28664c774291c462e5b0d82af0ac3fd4f6c73985a48a88daae23a236d7755a73",
+        "inputHash": "f0d44914f5e4ed2e4be8b51bdb40af5a242e62bfd99759c7dec53aee41418d50",
         "reason": "Umā is the listener addressed in Śiva’s counsel about the worship of Hari."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "d746b445c317e7e0017ccfb4ed929616f2504d6aaf6049a46a65a7c9b306c277",
+        "inputHash": "b156181c1e48ff4a1b784634a333136d4cd5514694acbb3cb2101fc813010a56",
         "reason": "The paired verses on Hari identify the pervading Lord who appears through love. The collection opens by naming Sītā and Rāma as those who pervade all and returns to the worship of Rāma."
       },
       "Hanumān": {
         "decision": "dismiss",
-        "inputHash": "c84aec9dc154ae7f5ac990755b1996f110f0cacac4a441b1858369df60b1e80e",
-        "reason": "The collection centers on Sītā and Rāma. The couplets praising the son of the Wind and saluting the guru’s foot dust are brief units in that sequence."
+        "inputHash": "38d099a2918bf0709046b9d779f5e2447ff6ac6a8310575b39b5ebb2d1d78230",
+        "reason": "The opening couplet of Vinaya Patrikā 36 briefly praises Hanumān before the collection returns to the company of the good and Rāma’s grace. The short invocation supports a musical subject witness within a collection devoted to Sītā and Rāma, without developing a separate hymn for browsing."
       }
     },
     "maa-durga-maa": {
@@ -7273,32 +7273,32 @@
     "japji-sahib": {
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "22e9c90482c74a9756bebc221ce6b449cddd69fd743d782803faddf380e95ce6",
+        "inputHash": "0fc7649f59a2829179dcc2c0c5b4019b4731c6d1ce1125a609391a6c77c9749f",
         "reason": "Gorakh, read here in the triad with Śiva and Brahmā, is one of the identities ascribed to the Guru. The passage teaches the power of the Guru’s word."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "cab180f50e9c680c5f067525bceecc764c2d56969c7242169caeb56900119eb0",
-        "reason": "Śiva figures among the identities of the Guru, among those known through listening, and among those who speak and sing of the One."
+        "inputHash": "52eb98da2ae777746c627550018d7e7ad74781f931cc2b630c8fecab2a4160dc",
+        "reason": "Śiva is identified with the Guru, figures among those whose rank listening confers and joins the voices praising the One. None of these passages develops into a separate hymn addressed to Śiva."
       },
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "b2ab43c8685f16e63fff594e7e67baec7a639f750e749e8080c8917567a9a975",
+        "inputHash": "e05750cf3c39cb20ede507ed4e8716849fbc966e5ff59758eee4ee9fa78ea89a",
         "reason": "The description of the Guru culminates in Mother Pārvatī. The identification serves the teaching on the Guru’s word."
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "193d61590c661b0eed942e4db644ac462abf95c60d24cd910ce440f91ff8998f",
+        "inputHash": "7b454d3b9a155f8cadc040a54fe7df5928d6f88e1cd43f6bfe0adc527a3ffaf1",
         "reason": "Govinda speaks among many voices. The later vision of countless Kṛṣṇas and Śivas conveys the measurelessness of creation."
       },
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "70371b905e0f4209cc9e3f1fb193c1ebc8481de9f8efce5adbbcf19cd9af40bf",
+        "inputHash": "82d1635ae800e75ee2d5f1f6f338e724712e7accf22ac3ce40ef66fcd2433aae",
         "reason": "In the account of the realm of grace Rāma pervades the hearts of its inhabitants. Here the name designates the indwelling One."
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "de91b01dab976d9d00b9803806bd0361de22a9eed323e41656edb7deca49fb20",
+        "inputHash": "2dfaaf28a0a303dfc78b1f57f53b32bbece3174dfa86ccbd683b8c935945d795",
         "reason": "The Punjabi ਸੀਤਾ describes being stitched through in the greatness of the One. It is a participle here."
       }
     },
@@ -10320,7 +10320,7 @@
     "jehi-sumirat-siddhi-hoi": {
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "cb95f99795de26d8639d9061920fa4403341c0e8e7fd15867e3a9ab215f72bff",
+        "inputHash": "ae83fbead721396c0d88cb4ae05856603def767aded54373bb81308b52fba1eb",
         "reason": "Śiva appears only as the lord of the hosts whom Gaṇeśa leads."
       }
     },

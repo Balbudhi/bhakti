@@ -28953,7 +28953,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "brahmabāna kapi kahu~ tehi mārā. paratihu~ bāra kaṭaku saṃghārā.",
-    "english": "{3:He }{4:struck }{1,2:the monkey }{0:with Brahmā’s arrow; }{5,6:even as he fell, }{8:he destroyed }{7:an army.}",
+    "english": "{3:Meghanāda }{4:struck }{1,2:the monkey }{0:with Brahmā’s arrow. }{5,6:Even as Hanumān fell, }{8:he destroyed }{7:an army.}",
     "words": [
       {
         "roman": "brahmabāna",
@@ -28975,7 +28975,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tehi",
-        "gloss": "he",
+        "gloss": "he, Meghanāda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -28987,13 +28987,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "paratihu~",
-        "gloss": "even while falling",
+        "gloss": "even as Hanumān fell",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bāra",
-        "gloss": "time",
+        "gloss": "at that moment",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -29072,11 +29072,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tehi dekhā kapi muruchita bhayaū. nāgapāsa bā~dhesi lai gayaū.",
-    "english": "{0:When he }{1:saw }{2:the monkey }{4:had }{3:fainted, }{6:he bound him }{5:in the serpent-noose }{7,8:and carried him off.}",
+    "english": "{0:When Meghanāda }{1:saw }{2:the monkey }{4:had }{3:fainted, }{6:he bound him }{5:in the serpent-noose }{7,8:and carried him off.}",
     "words": [
       {
         "roman": "tehi",
-        "gloss": "he",
+        "gloss": "he, Meghanāda",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -29197,11 +29197,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jāsu nāma japi sunahu bhavānī. bhava baṃdhana kāṭahiṃ nara gyānī.",
-    "english": "{3:Listen, }{4:Bhavānī: }{2:by repeating }{0:his }{1:name, }{9:the wise }{8:among men }{7:cut }{6:the bonds }{5:of this world.}",
+    "english": "{3:Listen, }{4:Bhavānī. }{2:By repeating }{0:Rāma’s }{1:name, }{9:the wise }{8:among men }{7:cut }{6:the bonds }{5:of repeated birth and death.}",
     "words": [
       {
         "roman": "jāsu",
-        "gloss": "whose",
+        "gloss": "whose, Rāma’s",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -29231,7 +29231,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "this world",
+        "gloss": "the cycle of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -40388,7 +40388,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rakhavāre jaba barajana lāge. muṣṭi prahāra hanata saba bhāge.",
-    "english": "{1:When }{0:the guards }{3:tried }{2:to stop them, }{4:fists }{5,6:flew }{7:and they all }{8:ran.}",
+    "english": "{1:When }{0:the guards }{3:tried }{2:to stop them, }{7:all the guards }{8:fled }{6:as soon as the monkeys }{5,6:struck }{4:with their fists.}",
     "words": [
       {
         "roman": "rakhavāre",
@@ -40428,13 +40428,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hanata",
-        "gloss": "striking",
+        "gloss": "as soon as the monkeys struck",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saba",
-        "gloss": "all",
+        "gloss": "all the guards",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -51595,11 +51595,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tāsu nāri nija saciva bōlāī. paṭhavahu kanta jō cahahu bhalāī.",
-    "english": "{6:Dear husband, }{7:if }{8:you want }{9:what is good for you, }{4:call }{2:your own }{3:minister }{5:and send }{0:his }{1:wife back.}",
+    "english": "{6:Dear husband, }{7:if }{8:you want }{9:what is good for you, }{4:call }{2:your own }{3:minister }{5:and send }{0:Rāma’s }{1:wife }{5:back.}",
     "words": [
       {
         "roman": "tāsu",
-        "gloss": "his",
+        "gloss": "his, Rāma’s",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -53387,7 +53387,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saciva baida gura tīni jauṁ priya bolahiṁ bhaya āsa.",
-    "english": "{4:When }{3:these three, }{0:minister, }{1:doctor }{2:and guru, }{6:speak }{5:sweetly }{7:from fear }{8:or hope of gain,}",
+    "english": "{4:If, }{7:out of fear }{8:or hope of gain, }{3:these three—}{0:a minister, }{1:a doctor }{2:and a spiritual teacher—}{6:say }{5:what people want to hear,}",
     "words": [
       {
         "roman": "saciva",
@@ -53403,7 +53403,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gura",
-        "gloss": "guru",
+        "gloss": "spiritual teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -53421,7 +53421,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "priya",
-        "gloss": "pleasing words",
+        "gloss": "what pleases the listener",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -53500,7 +53500,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāja dharma tana tīni kara hoi begihīṁ nāsa",
-    "english": "{0:realm, }{1:virtue }{2:and body, }{3,4:all three, }{5:come to }{6:swift }{7:ruin.}",
+    "english": "{0:realm, }{1:right conduct }{2:and body, }{3,4:all three, }{5:come to }{6:swift }{7:ruin.}",
     "words": [
       {
         "roman": "rāja",
@@ -53510,7 +53510,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharma",
-        "gloss": "virtue",
+        "gloss": "right conduct in keeping with religious duty",
         "concept_key": "dharma",
         "preserve_in_english": false
       },
@@ -55571,7 +55571,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarana gaeṁ prabhu tāhu na tyāgā. bisva droha kṛta agha jehi lāgā ॥",
-    "english": "{1:Go }{0:to him for shelter, }{2:and the Lord }{4:will not }{5:turn away }{3:even one }{10:who }{11:bears }{9:the guilt }{8:of having }{7:wronged }{6:the whole world.}",
+    "english": "{1:If someone comes to him }{0:for shelter, }{2:the Lord }{4:will not }{5:turn }{3:him }{5:away, }{3:even }{10:if he }{11:bears }{9:the guilt }{8:of having }{7:wronged }{6:the whole world.}",
     "words": [
       {
         "roman": "sarana",
@@ -55581,7 +55581,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaeṁ",
-        "gloss": "on going",
+        "gloss": "on coming to him",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -55720,7 +55720,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jāsu nāma traya tāpa nasāvana. soi prabhu pragaṭa samujhu jiyaṁ rāvana ॥",
-    "english": "{5:The same }{6:Lord }{0:whose }{1:name }{4:destroys }{2:the three kinds of }{3:burning pain }{7:is here before our eyes: }{8:understand this }{9:in your heart, }{10:Rāvaṇa.}",
+    "english": "{5:The same }{6:Lord }{0:whose }{1:name }{4:destroys }{2:the three kinds of }{3:burning pain }{7:has appeared. }{8:Understand this }{9:in your heart, }{10:Rāvaṇa.}",
     "words": [
       {
         "roman": "jāsu",
@@ -55736,7 +55736,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "traya",
-        "gloss": "threefold",
+        "gloss": "of three kinds, from within oneself, the forces of nature or other beings",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -55766,7 +55766,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pragaṭa",
-        "gloss": "openly present",
+        "gloss": "has appeared",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -63558,7 +63558,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śravana sujasu suni āyaum̐ prabhu bhañjana bhava bhīra.",
-    "english": "{0:With my own ears }{2:I heard }{1:of your good name }{3:and have come: }{4:Lord, }{5:you break }{6:this world’s }{7:terrors.}",
+    "english": "{0:With my own ears }{2:I heard }{1:of your good name }{3:and have come. }{4:Lord, }{5:you shatter }{7:the fear }{6:of being born and dying again and again.}",
     "words": [
       {
         "roman": "śravana",
@@ -63592,19 +63592,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhañjana",
-        "gloss": "breaker",
+        "gloss": "one who shatters",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhava",
-        "gloss": "this world",
+        "gloss": "the cycle of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhīra.",
-        "gloss": "terror",
+        "gloss": "fear, dread",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -65779,7 +65779,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tumha kṛpāla jā para anukūlā. tāhi na byāpa tribidha bhava sūlā.",
-    "english": "{1:Merciful one, }{2:when }{0:you }{4:smile }{3:on someone, }{8:the three }{10:torments }{9:of this world }{6:do not }{7:touch }{5:him.}",
+    "english": "{1:Merciful one, }{2:when }{0:you }{4:smile }{3:on someone, }{8:the three }{10:piercing pains }{9:of mortal life }{6:do not }{7:touch }{5:him.}",
     "words": [
       {
         "roman": "tumha",
@@ -65831,19 +65831,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "tribidha",
-        "gloss": "of three kinds",
+        "gloss": "of three kinds, from within oneself, the forces of nature or other beings",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhava",
-        "gloss": "this world",
+        "gloss": "mortal life in the cycle of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sūlā.",
-        "gloss": "stabbing pains",
+        "gloss": "piercing pains",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -12213,8 +12213,7 @@ window.BHAKTI_SONGS = [
     "title": "Rāma Rasa",
     "credit": "Kabīr · Isha Samskriti",
     "languageTags": [
-      "Rajasthani",
-      "Hindi"
+      "Rajasthani"
     ],
     "subjectTags": [
       "Rāma",
@@ -34978,4 +34977,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "8fc800e782f574a5b76e6457d2f6263e7b6bee034f5d5abe5dd44c542a6aa7c4";
+window.BHAKTI_SHUFFLE_REVISION = "a480e52da326e6cd09a8a70eab1795838800eb5c0e8fd9a807c5f41db6c8efd4";

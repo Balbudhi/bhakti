@@ -992,7 +992,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumahi chāḍ kōī avar na dhyāū̃.",
-    "english": "{1:Leaving }{0:You, }{5:may I think }{4:of no }{3:other }{2:at all;}",
+    "english": "{5:May I meditate on }{4:no }{2:one }{3:other }{1:than }{0:You;}",
     "words": [
       {
         "roman": "Tumahi",
@@ -1002,7 +1002,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "chāḍ",
-        "gloss": "leaving",
+        "gloss": "apart from, except",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1026,7 +1026,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhyāū̃.",
-        "gloss": "may I hold in mind",
+        "gloss": "may I meditate on",
         "concept_key": "",
         "preserve_in_english": false
       }

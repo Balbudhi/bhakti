@@ -2097,7 +2097,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pranatapāla ura antarajāmī.",
-    "english": "{0:protector of those who bow to you, }{2:you who dwell within }{1:the heart:}",
+    "english": "{0:protector of those who bow to you, }{2:you who know what lies within }{1:the heart:}",
     "words": [
       {
         "roman": "pranatapāla",
@@ -2113,7 +2113,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "antarajāmī.",
-        "gloss": "one who dwells within",
+        "gloss": "knower of what is hidden within",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2890,7 +2890,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāvana krodha anala nija svāsa samīra pracaṇḍa",
-    "english": "{2:In the fire }{0:of Rāvaṇa’s }{1:wrath, }{6:fanned fierce }{5:by the wind }{3:of his own }{4:breath,}",
+    "english": "{2:The fire }{0:of Rāvaṇa’s }{1:wrath }{6:blazed up }{5:in the wind }{3:of Vibhīṣaṇa’s own }{4:breath.}",
     "words": [
       {
         "roman": "rāvana",
@@ -2930,12 +2930,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "pracaṇḍa",
-        "gloss": "fierce, raging",
+        "gloss": "blazing fiercely",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "rāvana krodha anala is a metaphorical compound (rūpaka: 'anger-fire of Rāvaṇa'). nija svāsa samīra pracaṇḍa is an appositional metaphorical compound ('fierce wind of his own sighs') acting as the fuel/fanning agent."
+    "grammarNote": "Rāvana krodha anala makes Rāvaṇa’s anger a fire. Nija refers to Vibhīṣaṇa, whose own breath, the words he spoke, is the wind that fans the flames."
   },
   "line-039": {
     "source": "जरत बिभीषन राखेउ दीन्हेउ राज अखंड",
@@ -2979,7 +2979,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jarata bibhīṣana rākheu dīnheu rāja akhaṇḍa",
-    "english": "{1:Vibhīṣaṇa }{0:was burning. }{2:He saved him }{3:and gave him }{5:an unbroken }{4:kingdom.}",
+    "english": "{1:Vibhīṣaṇa }{0:was burning. }{2:Rāma saved him }{3:and gave him }{5:an undivided }{4:kingdom.}",
     "words": [
       {
         "roman": "jarata",
@@ -2995,13 +2995,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "rākheu",
-        "gloss": "saved",
+        "gloss": "Rāma saved him",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīnheu",
-        "gloss": "gave",
+        "gloss": "gave him",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3013,7 +3013,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "akhaṇḍa",
-        "gloss": "unbroken",
+        "gloss": "undivided",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -10105,7 +10105,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "asa maiṃ sunā śravana dasakaṃdhara | paduma aṭhāraha jūthapa baṃdara || nātha kaṭaka mahaṃ so kapi nāhīṃ | jo na tumhahi jītai rana māhīṃ ||",
-    "english": "{4:Ten-Necked One, }{1:I }{2:have heard }{3:with my own ears }{0:this: }{7:the commanders }{8:of the monkeys }{6:are eighteen }{5:thousand trillion. }{9:Lord, }{10:in that army }{11:there }{14:is not }{12:one }{13:monkey }{15:who }{16:could not }{18:defeat }{17:you }{20:in }{19:battle.}",
+    "english": "{4:Ten-Necked One, }{0:this is what }{1:I }{2:heard }{3:with my own ears. }{8:The monkey }{7:commanders alone number }{6:eighteen }{5:padmas. }{9:Lord, }{10:in that army }{11:there }{14:is not }{12:one }{13:monkey }{15:who }{16:could not }{18:defeat }{17:you }{20:in }{19:battle.}",
     "words": [
       {
         "roman": "asa",
@@ -10139,7 +10139,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "paduma",
-        "gloss": "a padma, a thousand trillion",
+        "gloss": "a vast number, a quadrillion in modern Indian reckoning",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10368,7 +10368,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "parama krodha mījahiṃ saba hāthā āyasu pai na dehiṃ raghunāthā sokhahiṃ siṃdhu sahita jhaṣa byālā pūrahīṃ na ta bhari kudhara bisālā",
-    "english": "{0:In utter }{1:fury }{3:they all }{2:wring }{4:their hands, }{6:but }{9:Raghunātha }{7:will not }{8:give }{5:the order. }{10:‘We will suck dry }{11:the ocean, }{12:with all }{13:its fish }{14:and serpents, }{17:or }{16:if not, }{18:fill it }{20:with huge }{19:mountains }{15:and bury it.}",
+    "english": "{0:In utter }{1:fury }{3:they all }{2:wring }{4:their hands, }{6:but }{9:Raghunātha }{7:will not }{8:give }{5:the order. }{10:‘We will suck dry }{11:the ocean, }{12:with all }{13:its fish }{14:and serpents. }{16:If not, }{17:then }{15:we will fill it in, }{18:packing it full }{20:of huge }{19:mountains.}",
     "words": [
       {
         "roman": "parama",
@@ -10432,7 +10432,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sokhahiṃ",
-        "gloss": "they would dry up; desiccate",
+        "gloss": "we will suck dry",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10462,25 +10462,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūrahīṃ",
-        "gloss": "they would fill up; bury",
+        "gloss": "we will fill it in",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "or; if not",
+        "gloss": "if not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ta",
-        "gloss": "then; otherwise",
+        "gloss": "then",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhari",
-        "gloss": "filling [it]",
+        "gloss": "packing it full",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10497,7 +10497,7 @@ window.SONG_LINES = {
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Awadhi 3pl present/optative forms in -ahiṃ (mījahiṃ, sokhahiṃ, pūrahīṃ) and 3sg honorific present in -ahiṃ (dehiṃ). 'na ta' functions disjunctively as 'otherwise'."
+    "grammarNote": "Mījahiṃ describes the monkeys and dehiṃ refers to Raghunātha. Sokhahiṃ and pūrahīṃ begin the monkeys’ own words, as the next line makes clear. Na ta introduces the alternative."
   },
   "line-121": {
     "source": "मर्दि गर्दु मिलवहिं दससीसा। ऐसेइ बचन कहहिं सब कीसा॥ गरजहिं तरजहिं सहज असंका। मानहु ग्रसन चहत हहिं लंका॥",
@@ -16186,7 +16186,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tava prērita māyām̐ upajāē",
-    "english": "{0:At your }{1:bidding }{2:the power of illusion }{3:brought them forth}",
+    "english": "{0:At your }{1:bidding }{2:Māyā }{3:brought them forth}",
     "words": [
       {
         "roman": "tava",
@@ -16202,7 +16202,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māyām̐",
-        "gloss": "māyā, the power that makes the world appear",
+        "gloss": "the Lord’s power that brings the world into being",
         "concept_key": "maya",
         "preserve_in_english": false
       },
@@ -18971,7 +18971,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sādara sunahiṁ te tarahiṁ bhava sindhu binā jalajāna",
-    "english": "{2:those who }{1:listen }{0:with reverence }{3:cross }{4:this world’s }{5:ocean }{6:without }{7:a ship.}",
+    "english": "{2:those who }{1:listen }{0:with reverence }{3:cross }{5:the ocean }{4:of birth and death }{6:without }{7:a ship.}",
     "words": [
       {
         "roman": "sādara",
@@ -18999,7 +18999,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "worldly life",
+        "gloss": "the cycle of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19547,7 +19547,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhu",
-        "gloss": "the Lord",
+        "gloss": "the Lords",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19979,23 +19979,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavasāgara se tāriye",
-    "english": "{2:carry me }{1:over }{0:the ocean of this world;}",
+    "english": "{2:carry me }{1,2:across }{0:the ocean of birth and death;}",
     "words": [
       {
         "roman": "bhavasāgara",
-        "gloss": "the ocean of worldly life",
+        "gloss": "the ocean of repeated birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "se",
-        "gloss": "across",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāriye",
-        "gloss": "please carry across",
+        "gloss": "please carry me across",
         "concept_key": "",
         "preserve_in_english": false
       }

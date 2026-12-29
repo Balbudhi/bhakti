@@ -29261,9 +29261,9 @@
             }
           },
           "originalInputHash": "28e7c77dfebd69d1d1d56ba4acccae545a1178188495941387c61f6979cf5969",
-          "inputHash": "6aa250b218d887087d8fcec445ea3123d1eee20404895ef3bdfc93e43f243df6",
           "baseFeaturesHash": "951a19a236c55e5b149020303c6992a6ab9204aa89d417e687a37326701567c8",
-          "evidenceHash": "29468da353d36e8b5ad9016828195cbb11d31f289eb0192a07db0f4e48a6271a"
+          "inputHash": "32c8fa9c9c434aa185dea6123a9f1547fc075109876e8029f13dbc6483213073",
+          "evidenceHash": "fbf1a45cd968658ea10c4f92be4b11846788cd452b7e3194aa06200ace76375b"
         }
       }
     },
@@ -110857,9 +110857,9 @@
             }
           },
           "originalInputHash": "2d922809d2f37461e1dcff42f9f696eb8b436b7e0f57aaa58a68370cb768fbb7",
-          "inputHash": "4ad324aff065b151c2ad580dbdcfa4d8cdbb0605c45c5da2178fe3bc7b4ce445",
           "baseFeaturesHash": "37ab0c2167d05806b6b2a0852d5a0c2e7a011459c83545de8cc48883b39623df",
-          "evidenceHash": "ea54a99be55bfcb7069e923d96c55f72a08f5d566fe9c8ed0dce37368efda214"
+          "inputHash": "5ee4824fb734808ed8a0316cfe3ff85d3cff3d766b4b7d13722a9518a2049bba",
+          "evidenceHash": "7817db32c9df31ea80775de8d3e60e50000081545c8568544dbc4697951ba6b1"
         }
       }
     },
@@ -130992,9 +130992,9 @@
             }
           },
           "originalInputHash": "b2f3452d2f85a086d7b0dcf94ae0d6a6b64e2ff936e562cd7a27bfcc95f5487a",
-          "inputHash": "bcc881eecada2f12c0d787b577342ebd1bc8fafedcf0e634eef87b1a4a0a8ae4",
           "baseFeaturesHash": "c49c9de1a0c2448ad133bc963d7c85896ed428959db6614c726580d2d2048372",
-          "evidenceHash": "e88c65c126625199ccaca7e72912341c844146efb5cb77855afefd2ba4ffd97b"
+          "inputHash": "72fed99a98a65e78d49dac923427f6b71b1b930932282b5c0eb4d240f1cadf6d",
+          "evidenceHash": "73d9e32cc1d27caf108e31bb80086b91e6a50383c3c3950114543f3b7603f2ea"
         }
       }
     },
@@ -197179,9 +197179,9 @@
             }
           },
           "originalInputHash": "b6eaf24f03619f1dfe254540857788de44c1b97794ce1ce358e684d03ab3d332",
-          "inputHash": "dfd28201245fda329e1b868d38e8f0947494543753d4d70c8729cdf1c566ef4d",
           "baseFeaturesHash": "0a0432d2121f6f4b865ea86e9fd0925e8a14ffb8371ed7b00324f33e7539c231",
-          "evidenceHash": "7bed6e1e47d9ff9b94ac3ea1ec7ba842bcd07558eb5e8629e0f6555c00745f10"
+          "inputHash": "135f253e661eef27e8d44c4bf18dec68a736437fb0daa0e158b5412f51a64108",
+          "evidenceHash": "1406001ee34c98cf66bec0c7d0b20de446bd5086d3d48bb7eb0f0b715ca5c46a"
         }
       },
       "audio": {
@@ -250572,9 +250572,9 @@
             }
           },
           "originalInputHash": "388c785a121d3f651353bdd71b1afc3fc39bb08a2caea4979c7defd73aa62c8e",
-          "inputHash": "0e63227239ca01917b4b41469e7578efd4bb4ed6a6fdfbfdec3bb204871650e0",
           "baseFeaturesHash": "932d3dd0342c26c5368498b360e372a4959047ff826e0afeffe22c6f9768d0e8",
-          "evidenceHash": "f94d5e37f25b75c7517cda4b843cc8e0d31736af9c5d2a8ab3ee1ac7cf2fbce1"
+          "inputHash": "2cbf4217dcff88e74497dbfe1f6b1f7c52316b5c30ca241ceebd9cbb447f7cb7",
+          "evidenceHash": "78831bce149c1ce9c2e34ad1aac41d910e09cc042dca73baf9209b0a3eeb039e"
         }
       }
     },
@@ -400940,9 +400940,9 @@
             }
           },
           "originalInputHash": "9a6dfd91371a59910d82ecb25bda91929cd2ef5176aa71587c74de8388b4f339",
-          "inputHash": "6e0d1e04cd0a4b7c7bcb4a2801cd8debea30f88080ed45a06ae8dd4408a4e4bb",
           "baseFeaturesHash": "723f458cc850716284285fd01d3c3b52fcf4033c076dba7fc9593d10e7c76291",
-          "evidenceHash": "72960642137cb8a305a780966754c3146bcf3d88f227e7cae865ffdb31d9b7db"
+          "inputHash": "c407440436720e4930a9f5f7e1103579c3cbe33d4c327d449d17fc1766580412",
+          "evidenceHash": "b1113bb077a254bfae6e41d11260ac02440755aa16dbdf09baf324b6e687e784"
         }
       }
     },
@@ -408184,9 +408184,9 @@
             }
           },
           "originalInputHash": "707afa12db36f22625a4dc4e99590601e9516ab1f4d98f0f46fd5325d7d51cd6",
-          "inputHash": "a2aaf828258cf77a2161acff8624f890e3861d613ab43da70cb9de4091367f03",
           "baseFeaturesHash": "4571a66e39436a0119aae6e621dd2090a1cc7485199a9fc39dd3ae21091b0cb2",
-          "evidenceHash": "ab9886b05e7e025a989c28323ea2f3026092ca44fb13fe20c08b941cf871396e"
+          "inputHash": "3e16ffe6562a8e3fb84dbeca6f8f107f854a70ea883106377731bc51128050bf",
+          "evidenceHash": "b6c2fcc23ef7e4d9f86f1c2ea844a031df5a4be4e1b555e474833cbe6f4d9f2c"
         }
       }
     },
@@ -835919,12 +835919,228 @@
               ],
               "nameTable": false,
               "grammarNote": ""
+            },
+            "glory": {
+              "source": "जय राम रमारमनं समनं भव ताप भयाकुल पाहि जनं",
+              "sourceLanguage": "awa",
+              "sourceWords": [
+                {
+                  "text": "जय",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "राम",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "रमा",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "रमनं",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "समनं",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "भव",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "ताप",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "भया",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "कुल",
+                  "wordIndices": [
+                    8
+                  ]
+                },
+                {
+                  "text": "पाहि",
+                  "wordIndices": [
+                    9
+                  ]
+                },
+                {
+                  "text": "जनं",
+                  "wordIndices": [
+                    10
+                  ]
+                }
+              ],
+              "roman": "jaya rāma ramāramanaṃ samanaṃ bhava tāpa bhayākula pāhi janaṃ",
+              "english": "{0:Glory to you, }{1:Rāma, }{3:beloved of }{2:Ramā, }{4:who quell affliction! }{9:Protect }{10:this servant, }{8:distraught with }{7:fear }{6:and the burning pain }{5:of birth and death.}",
+              "words": [
+                {
+                  "roman": "jaya",
+                  "gloss": "glory",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rāma",
+                  "gloss": "Delightful One; Rāma",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ramā",
+                  "gloss": "Delight; Lakṣmī",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ramanaṃ",
+                  "gloss": "Beloved; Rāma",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "samanaṃ",
+                  "gloss": "One Who Quells Affliction; Rāma",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhava",
+                  "gloss": "worldly existence, birth and death",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tāpa",
+                  "gloss": "burning distress",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhay",
+                  "gloss": "fear",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ākula",
+                  "gloss": "distraught",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pāhi",
+                  "gloss": "protect",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "janaṃ",
+                  "gloss": "this servant",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "sages": {
+              "source": "मुनि त्यागत जोग भरोस सदा",
+              "sourceLanguage": "awa",
+              "sourceWords": [
+                {
+                  "text": "मुनि",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "त्यागत",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "जोग",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "भरोस",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "सदा",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "muni tyāgata joga bharosa sadā",
+              "english": "{0:those sages who }{1:give up }{4:forever }{3:their reliance }{2:on spiritual discipline.}",
+              "words": [
+                {
+                  "roman": "muni",
+                  "gloss": "sages",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tyāgata",
+                  "gloss": "give up",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "joga",
+                  "gloss": "spiritual discipline",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bharosa",
+                  "gloss": "reliance",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sadā",
+                  "gloss": "always",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "1e3c831227023b38f6cabf2bbbcf6bc9ce372f2a6b9150f7f29a306c09e8eef8",
-          "inputHash": "8710fb4ce2a468789a6abda4401301ef836a8b0a42a926e51df8b34f282c4b9b",
           "baseFeaturesHash": "664f9a3433bc13a3745be7f5af23b249e5ddb839f3c1f2cb63c4dc3bab8c558b",
-          "evidenceHash": "53647fa29dbd655a6d6d2c406d11d97a1af916d8fbd246d1c0e9946f9f2686e0"
+          "inputHash": "f8f58c0ea5b0a11d69b414db9a9c8a12b4028dc61a2de80ad8133aef24e6e30c",
+          "evidenceHash": "ce3928fdc93c0ffc3dd932ba0078e309b2be4972e0e872e10f1e565367500e4c"
         }
       },
       "audio": {
@@ -857306,7 +857522,88 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "l18": {
+              "source": "ਗੁਰੁ ਬਹੁਤ ਤਾਰੇ ਭਵ ਪਾਰਿ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਗੁਰੁ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਬਹੁਤ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਤਾਰੇ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਭਵ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਪਾਰਿ",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "guru bahut tāre bhav pāri",
+              "english": "{0:The Guru }{2:carries }{1:many }{4:to the far shore }{3:of the ocean of existence.}",
+              "words": [
+                {
+                  "roman": "guru",
+                  "gloss": "spiritual teacher",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bahut",
+                  "gloss": "many",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tāre",
+                  "gloss": "carries over",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhav",
+                  "gloss": "ocean of worldly existence",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pāri",
+                  "gloss": "to the far shore",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "079ccea0bf8105c2ab3f6c9ee12e288976afc11b00313975a86bd02838c95186",
+          "baseFeaturesHash": "7369b6a981c7660776153099947c7b51f02b2be3f9c293d4a4fdfca0b293f092",
+          "inputHash": "d7ad038a438dc82d087936bcff7d0c69de9eb44900d1a4996001fd1bdedc522a",
+          "evidenceHash": "5509158c3bf198b59089b9a4ecd8d58613a157af62d987758bc74912d43a7f1b"
+        }
       },
       "audio": {
         "inputHash": "2427b2c0b070997abf7b17c2f3387a0e6586cb4f11ed40bfa16b860a84eb8fed",
@@ -857444,6 +857741,87 @@
           "originalInputHash": "8734e7f2b343c578dfed99f6a465a2fb9bcc06cb9f21753a93a922a74d638b2d",
           "inputHash": "dd120360dbac2f50deaccd676803324c65f41b82cd47ce6ce971848e7fb75913",
           "evidenceHash": "9b3efc9388f5ed8a82b851930794f21634c82076b316b4208508a5cf58e45740"
+        },
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "folly": {
+              "source": "जहाँ कुमति तहँ विपति निदाना",
+              "sourceLanguage": "awa",
+              "sourceWords": [
+                {
+                  "text": "जहाँ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "कुमति",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "तहँ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "विपति",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "निदाना",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "jahā̃ kumati tahã vipati nidānā",
+              "english": "{0:Where }{1:poor judgment prevails, }{2:there lies }{4:the root }{3:of misfortune.}",
+              "words": [
+                {
+                  "roman": "jahā̃",
+                  "gloss": "where",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kumati",
+                  "gloss": "poor judgment",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tahã",
+                  "gloss": "there",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vipati",
+                  "gloss": "misfortune",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nidānā",
+                  "gloss": "source, root cause",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "8734e7f2b343c578dfed99f6a465a2fb9bcc06cb9f21753a93a922a74d638b2d",
+          "baseFeaturesHash": "677bebfebb354eead25f607f7d3acdf786698c5130a4a1e10cb90f0793dedd61",
+          "inputHash": "93e4f8a27351681809244472759929309a94e140adbb5448f1d8103d80adc0a8",
+          "evidenceHash": "9f48bec0024e7e7ecc850fee77f6c32805cb43e7f3fd77c1e3a49091e1fc8836"
         }
       },
       "audio": {
@@ -858432,12 +858810,684 @@
               ],
               "nameTable": false,
               "grammarNote": ""
+            },
+            "p57": {
+              "source": "ਕੀਟਾ ਅੰਦਰਿ ਕੀਟੁ ਕਰਿ ਦੋਸੀ ਦੋਸੁ ਧਰੇ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਕੀਟਾ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਅੰਦਰਿ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਕੀਟੁ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਕਰਿ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਦੋਸੀ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ਦੋਸੁ",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "ਧਰੇ",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "kīṭā andari kīṭu kari dosī dosu dhare",
+              "english": "{3:He would make me }{2:a worm }{1:among }{0:worms }{6:and lay on me }{5:the guilt }{4:of sinners.}",
+              "words": [
+                {
+                  "roman": "kīṭā",
+                  "gloss": "worms",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "andari",
+                  "gloss": "among",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kīṭu",
+                  "gloss": "worm",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kari",
+                  "gloss": "having made",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dosī",
+                  "gloss": "offenders",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dosu",
+                  "gloss": "guilt",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dhare",
+                  "gloss": "assigns",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "p60": {
+              "source": "ਸੁਣਿਐ ਸਿਧ ਪੀਰ ਸੁਰਿ ਨਾਥ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਸੁਣਿਐ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਸਿਧ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਪੀਰ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਸੁਰਿ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਨਾਥ",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "suṇiai sidh pīr suri nāth",
+              "english": "{0:By listening, one comes to know }{1:the adepts, }{2:the spiritual guides, }{3:the gods, }{4:the masters of yoga.}",
+              "words": [
+                {
+                  "roman": "suṇiai",
+                  "gloss": "by listening",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sidh",
+                  "gloss": "accomplished adepts",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pīr",
+                  "gloss": "spiritual guides",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "suri",
+                  "gloss": "gods",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nāth",
+                  "gloss": "masters of yoga",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "p66": {
+              "source": "ਸੁਣਿਐ ਈਸਰੁ ਬਰਮਾ ਇੰਦੁ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਸੁਣਿਐ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਈਸਰੁ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਬਰਮਾ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਇੰਦੁ",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "suṇiai īsaru baramā indu",
+              "english": "{0:By listening, one comes to know }{1:Śiva, }{2:Brahmā }{3:and Indra.}",
+              "words": [
+                {
+                  "roman": "suṇiai",
+                  "gloss": "by listening",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "īsaru",
+                  "gloss": "Lord; Śiva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "baramā",
+                  "gloss": "Creator; Brahmā",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "indu",
+                  "gloss": "king of the gods; Indra",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "p68": {
+              "source": "ਸੁਣਿਐ ਜੋਗ ਜੁਗਤਿ ਤਨਿ ਭੇਦ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਸੁਣਿਐ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਜੋਗ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਜੁਗਤਿ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਤਨਿ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਭੇਦ",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "suṇiai jog jugati tani bhed",
+              "english": "{0:By listening, one learns }{2:the way }{1:of union, }{4:the mysteries }{3:within the body.}",
+              "words": [
+                {
+                  "roman": "suṇiai",
+                  "gloss": "by listening",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jog",
+                  "gloss": "union",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jugati",
+                  "gloss": "way",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tani",
+                  "gloss": "in the body",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhed",
+                  "gloss": "mysteries",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "p79": {
+              "source": "ਸੁਣਿਐ ਸੇਖ ਪੀਰ ਪਾਤਿਸਾਹ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਸੁਣਿਐ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਸੇਖ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਪੀਰ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਪਾਤਿਸਾਹ",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "suṇiai sekh pīr pātisāh",
+              "english": "{0:By listening, one comes to know }{1:the Sufi elders, }{2:the spiritual guides, }{3:the sovereigns.}",
+              "words": [
+                {
+                  "roman": "suṇiai",
+                  "gloss": "by listening",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sekh",
+                  "gloss": "Sufi elders",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pīr",
+                  "gloss": "spiritual guides",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pātisāh",
+                  "gloss": "sovereigns",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "p177": {
+              "source": "ਪੁੰਨੀ ਪਾਪੀ ਆਖਣੁ ਨਾਹਿ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਪੁੰਨੀ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਪਾਪੀ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਆਖਣੁ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਨਾਹਿ",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "puṃnī pāpī ākhaṇu nāhi",
+              "english": "{0:Virtue }{1:and sin }{3:do not come }{2:of saying so.}",
+              "words": [
+                {
+                  "roman": "puṃnī",
+                  "gloss": "virtuous",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pāpī",
+                  "gloss": "sinner",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ākhaṇu",
+                  "gloss": "saying so",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nāhi",
+                  "gloss": "not",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "p180": {
+              "source": "ਨਾਨਕ ਹੁਕਮੀ ਆਵਹੁ ਜਾਹੁ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਨਾਨਕ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਹੁਕਮੀ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਆਵਹੁ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਜਾਹੁ",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "nānak hukmī āvahu jāhu",
+              "english": "{0:O Nānak, }{1:by His command }{2:you come }{3:and go.}",
+              "words": [
+                {
+                  "roman": "nānak",
+                  "gloss": "the poet; Gurū Nānak",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "hukmī",
+                  "gloss": "by His command",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "āvahu",
+                  "gloss": "you come",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jāhu",
+                  "gloss": "you go",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "p187": {
+              "source": "ਸੁਅਸਤਿ ਆਥਿ ਬਾਣੀ ਬਰਮਾਉ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਸੁਅਸਤਿ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਆਥਿ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਬਾਣੀ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਬਰਮਾਉ",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "suasati āthi bāṇī baramāu",
+              "english": "{0:Hail to You, }{1:abundance, }{2:sacred speech }{3:and Brahmā!}",
+              "words": [
+                {
+                  "roman": "suasati",
+                  "gloss": "hail",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "āthi",
+                  "gloss": "material abundance",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bāṇī",
+                  "gloss": "utterance",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "baramāu",
+                  "gloss": "Creator; Brahmā",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "p305": {
+              "source": "ਆਸਣੁ ਲੋਇ ਲੋਇ ਭੰਡਾਰ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਆਸਣੁ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਲੋਇ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਲੋਇ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਭੰਡਾਰ",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "āsaṇu loi loi bhaṇḍār",
+              "english": "{1:In world }{2:after world }{0:stand }{3:His storehouses.}",
+              "words": [
+                {
+                  "roman": "āsaṇu",
+                  "gloss": "seat",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "loi",
+                  "gloss": "in a world",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "loi",
+                  "gloss": "in every world",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhaṇḍār",
+                  "gloss": "stores",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "p321": {
+              "source": "ਜੋਰੁ ਨ ਜੁਗਤੀ ਛੁਟੈ ਸੰਸਾਰੁ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਜੋਰੁ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਨ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਜੁਗਤੀ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਛੁਟੈ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਸੰਸਾਰੁ",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "joru na jugatī chuṭai saṃsāru",
+              "english": "{1:No }{0:power }{2:over the way }{3:to break free }{4:of the world.}",
+              "words": [
+                {
+                  "roman": "joru",
+                  "gloss": "power",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "na",
+                  "gloss": "no",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jugatī",
+                  "gloss": "over the way",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "chuṭai",
+                  "gloss": "to break free",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "saṃsāru",
+                  "gloss": "world",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "278211d89c805994f59b5189284ef2acc628b2d7370eebfb8dad3d988cc38328",
-          "inputHash": "0985e6a8d8bf242713760b5f8967bcd1952cfe8edd440657575c1a12a1e7f8a3",
           "baseFeaturesHash": "2e9cba2a76f016bad9de03d633e6ae8b8c234266bc8ab4f4f076e673cf30cb0e",
-          "evidenceHash": "9414c27f8a6f9675bd742c70dfeef89f36ea34cae12796fa0fc92a2186b6391f"
+          "inputHash": "49c4c450c2dc79866c962df304d6a8d66f96e257d0f7d61839a3ae20faa6e284",
+          "evidenceHash": "a4067658286d6ede0206f4c6586dbe5ab8bfd3f135f10fbb4fbf3ebb32ecbb23"
         }
       },
       "audio": {

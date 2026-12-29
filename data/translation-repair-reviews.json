@@ -186353,7 +186353,7 @@
     "hanuman-bhajan-hariharan": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. I followed the speakers from Rāma’s welcome of Vibhīṣaṇa through the messenger’s account and the Ocean’s reply, then checked the promise to listeners and the Hindi closing prayer separately. The ocean to be bridged and the ocean from which listeners seek release require different readings. Rāma remains both an actor in the story and the Lord addressed at the close."
       },
       "beforeLines": {
         "line-041": {
@@ -206531,7 +206531,7 @@
             }
           ],
           "roman": "tava prērita māyām̐ upajāē",
-          "english": "{0:At your }{1:bidding }{2:the power of illusion }{3:brought them forth}",
+          "english": "{0:At your }{1:bidding }{2:Māyā }{3:brought them forth}",
           "words": [
             {
               "roman": "tava",
@@ -206547,7 +206547,7 @@
             },
             {
               "roman": "māyām̐",
-              "gloss": "māyā, the power that makes the world appear",
+              "gloss": "the Lord’s power that brings the world into being",
               "concept_key": "maya",
               "preserve_in_english": false
             },
@@ -210089,7 +210089,7 @@
             }
           ],
           "roman": "rāvana krodha anala nija svāsa samīra pracaṇḍa",
-          "english": "{2:In the fire }{0:of Rāvaṇa’s }{1:wrath, }{6:fanned fierce }{5:by the wind }{3:of his own }{4:breath,}",
+          "english": "{2:The fire }{0:of Rāvaṇa’s }{1:wrath }{6:blazed up }{5:in the wind }{3:of Vibhīṣaṇa’s own }{4:breath.}",
           "words": [
             {
               "roman": "rāvana",
@@ -210129,12 +210129,12 @@
             },
             {
               "roman": "pracaṇḍa",
-              "gloss": "fierce, raging",
+              "gloss": "blazing fiercely",
               "concept_key": "",
               "preserve_in_english": false
             }
           ],
-          "grammarNote": "rāvana krodha anala is a metaphorical compound (rūpaka: 'anger-fire of Rāvaṇa'). nija svāsa samīra pracaṇḍa is an appositional metaphorical compound ('fierce wind of his own sighs') acting as the fuel/fanning agent."
+          "grammarNote": "Rāvana krodha anala makes Rāvaṇa’s anger a fire. Nija refers to Vibhīṣaṇa, whose own breath, the words he spoke, is the wind that fans the flames."
         },
         "line-208": {
           "source": "सुख भवन संसय समन दवन बिसाद रघुपति गुन गना",
@@ -211657,7 +211657,7 @@
             }
           ],
           "roman": "asa maiṃ sunā śravana dasakaṃdhara | paduma aṭhāraha jūthapa baṃdara || nātha kaṭaka mahaṃ so kapi nāhīṃ | jo na tumhahi jītai rana māhīṃ ||",
-          "english": "{4:Ten-Necked One, }{1:I }{2:have heard }{3:with my own ears }{0:this: }{7:the commanders }{8:of the monkeys }{6:are eighteen }{5:thousand trillion. }{9:Lord, }{10:in that army }{11:there }{14:is not }{12:one }{13:monkey }{15:who }{16:could not }{18:defeat }{17:you }{20:in }{19:battle.}",
+          "english": "{4:Ten-Necked One, }{0:this is what }{1:I }{2:heard }{3:with my own ears. }{8:The monkey }{7:commanders alone number }{6:eighteen }{5:padmas. }{9:Lord, }{10:in that army }{11:there }{14:is not }{12:one }{13:monkey }{15:who }{16:could not }{18:defeat }{17:you }{20:in }{19:battle.}",
           "words": [
             {
               "roman": "asa",
@@ -211691,7 +211691,7 @@
             },
             {
               "roman": "paduma",
-              "gloss": "a padma, a thousand trillion",
+              "gloss": "a vast number, a quadrillion in modern Indian reckoning",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -212051,7 +212051,7 @@
             }
           ],
           "roman": "parama krodha mījahiṃ saba hāthā āyasu pai na dehiṃ raghunāthā sokhahiṃ siṃdhu sahita jhaṣa byālā pūrahīṃ na ta bhari kudhara bisālā",
-          "english": "{0:In utter }{1:fury }{3:they all }{2:wring }{4:their hands, }{6:but }{9:Raghunātha }{7:will not }{8:give }{5:the order. }{10:‘We will suck dry }{11:the ocean, }{12:with all }{13:its fish }{14:and serpents, }{17:or }{16:if not, }{18:fill it }{20:with huge }{19:mountains }{15:and bury it.}",
+          "english": "{0:In utter }{1:fury }{3:they all }{2:wring }{4:their hands, }{6:but }{9:Raghunātha }{7:will not }{8:give }{5:the order. }{10:‘We will suck dry }{11:the ocean, }{12:with all }{13:its fish }{14:and serpents. }{16:If not, }{17:then }{15:we will fill it in, }{18:packing it full }{20:of huge }{19:mountains.}",
           "words": [
             {
               "roman": "parama",
@@ -212115,7 +212115,7 @@
             },
             {
               "roman": "sokhahiṃ",
-              "gloss": "they would dry up; desiccate",
+              "gloss": "we will suck dry",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -212145,25 +212145,25 @@
             },
             {
               "roman": "pūrahīṃ",
-              "gloss": "they would fill up; bury",
+              "gloss": "we will fill it in",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "na",
-              "gloss": "or; if not",
+              "gloss": "if not",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "ta",
-              "gloss": "then; otherwise",
+              "gloss": "then",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "bhari",
-              "gloss": "filling [it]",
+              "gloss": "packing it full",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -212180,7 +212180,7 @@
               "preserve_in_english": false
             }
           ],
-          "grammarNote": "Awadhi 3pl present/optative forms in -ahiṃ (mījahiṃ, sokhahiṃ, pūrahīṃ) and 3sg honorific present in -ahiṃ (dehiṃ). 'na ta' functions disjunctively as 'otherwise'."
+          "grammarNote": "Mījahiṃ describes the monkeys and dehiṃ refers to Raghunātha. Sokhahiṃ and pūrahīṃ begin the monkeys’ own words, as the next line makes clear. Na ta introduces the alternative."
         },
         "line-151": {
           "source": "सुनहु बचन मम परिहरि क्रोधा। नाथ राम सन तजहु विरोधा॥",
@@ -215141,7 +215141,7 @@
             }
           ],
           "roman": "jarata bibhīṣana rākheu dīnheu rāja akhaṇḍa",
-          "english": "{1:Vibhīṣaṇa }{0:was burning. }{2:He saved him }{3:and gave him }{5:an unbroken }{4:kingdom.}",
+          "english": "{1:Vibhīṣaṇa }{0:was burning. }{2:Rāma saved him }{3:and gave him }{5:an undivided }{4:kingdom.}",
           "words": [
             {
               "roman": "jarata",
@@ -215157,13 +215157,13 @@
             },
             {
               "roman": "rākheu",
-              "gloss": "saved",
+              "gloss": "Rāma saved him",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "dīnheu",
-              "gloss": "gave",
+              "gloss": "gave him",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -215175,7 +215175,7 @@
             },
             {
               "roman": "akhaṇḍa",
-              "gloss": "unbroken",
+              "gloss": "undivided",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -217233,7 +217233,7 @@
             }
           ],
           "roman": "pranatapāla ura antarajāmī.",
-          "english": "{0:protector of those who bow to you, }{2:you who dwell within }{1:the heart:}",
+          "english": "{0:protector of those who bow to you, }{2:you who know what lies within }{1:the heart:}",
           "words": [
             {
               "roman": "pranatapāla",
@@ -217249,7 +217249,7 @@
             },
             {
               "roman": "antarajāmī.",
-              "gloss": "one who dwells within",
+              "gloss": "knower of what is hidden within",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -225552,7 +225552,7 @@
             }
           ],
           "roman": "sādara sunahiṁ te tarahiṁ bhava sindhu binā jalajāna",
-          "english": "{2:those who }{1:listen }{0:with reverence }{3:cross }{4:this world’s }{5:ocean }{6:without }{7:a ship.}",
+          "english": "{2:those who }{1:listen }{0:with reverence }{3:cross }{5:the ocean }{4:of birth and death }{6:without }{7:a ship.}",
           "words": [
             {
               "roman": "sādara",
@@ -225580,7 +225580,7 @@
             },
             {
               "roman": "bhava",
-              "gloss": "worldly life",
+              "gloss": "the cycle of birth and death",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -226010,7 +226010,7 @@
             },
             {
               "roman": "prabhu",
-              "gloss": "the Lord",
+              "gloss": "the Lords",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -226254,23 +226254,23 @@
             }
           ],
           "roman": "bhavasāgara se tāriye",
-          "english": "{2:carry me }{1:over }{0:the ocean of this world;}",
+          "english": "{2:carry me }{1,2:across }{0:the ocean of birth and death;}",
           "words": [
             {
               "roman": "bhavasāgara",
-              "gloss": "the ocean of worldly life",
+              "gloss": "the ocean of repeated birth and death",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "se",
-              "gloss": "across",
+              "gloss": "from",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "tāriye",
-              "gloss": "please carry across",
+              "gloss": "please carry me across",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -226340,7 +226340,7 @@
       "lineEvidence": {
         "line-041": "sakuci describes Rāma’s bashful generosity after giving kingdom; hesitation can imply reluctance. Word map itself allows modesty. Name-popup review 2026-12-06: 2 to Vibhīṣaṇa → to the terrifying one; Rāvaṇa’s brother; Vibhīṣaṇa; 5 Raghunātha, lord of the Raghu lineage; Rāma → Lord of Raghu’s Lineage; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Raghunātha is the giver of Laṅkā, the one who restrains the army and the one to whom Sītā should be returned, directly invoked again in the closing plea.",
         "line-087": "Two they pronouns refer to different groups in one sentence; preceding capture/beating makes agents explicit. Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-176": "Five inert elements created under Lord’s direction; this is creative manifestation sense, not generic illusion. The legacy preserve-in-English flag now agrees with the selected English sense; proper-name glosses explain their referent where applicable. Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-176": "Five inert elements created under Lord’s direction; this is creative manifestation sense, not generic illusion. The legacy preserve-in-English flag now agrees with the selected English sense; proper-name glosses explain their referent where applicable. Same sung words; clearer, more natural English from the checked word meanings. The Ocean has just named five elements. At Rāma’s prompting Māyā brings them forth for creation, सृष्टि हेतु in 177. Poddar p. 767 and Rāmabhadrācārya after Sundara 58 give माया ने as agent. Tulasī Śabdakośa माया 1 distinguishes this creative power from its deluding operation in sense 3.",
         "line-017": "Current whole-song reading: Replace literal English syntax with natural phrasing while retaining the source meaning. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-023": "Current whole-song reading: Replace literal English syntax with natural phrasing while retaining the source meaning. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-052": "Current whole-song reading: Replace literal English syntax with natural phrasing while retaining the source meaning. Same sung words; clearer, more natural English from the checked word meanings.",
@@ -226376,7 +226376,7 @@
         "line-200": "Current whole-song reading: Replace literal English syntax with natural phrasing while retaining the source meaning. Name-popup review 2026-12-06: 1 the compassionate Lord [Rama] → the compassionate Lord; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-204": "Current whole-song reading: Replace literal English syntax with natural phrasing while retaining the source meaning. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-210": "Current whole-song reading: Replace literal English syntax with natural phrasing while retaining the source meaning. Name-popup review 2026-12-06: 3 of the leader of the Raghus [Rama] → of the leader of the Raghus; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The second of the two closing appeals to sing Rāma’s virtues changes Raghupati to Raghunāyaka. See Rāmcaritmānas, Sundara 60.",
-        "line-038": " Name-popup review 2026-12-06: 0 of Rāvaṇa → of the one who makes others cry; king of Laṅkā; Rāvaṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-038": "Name-popup review 2026-12-06: 0 of Rāvaṇa → of the one who makes others cry; king of Laṅkā; Rāvaṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Poddar p. 759 identifies निज as Vibhīṣaṇa’s and explains his breath as his words. In Sundara 49a Rāvaṇa’s anger is the fire and Vibhīṣaṇa’s breath the wind that makes it blaze. Naming the owner of the breath prevents the preceding Rāvaṇa from taking his place.",
         "line-208": " Name-popup review 2026-12-06: 6 of Rāma, guardian of the Raghus → of the guardian of Raghu’s lineage; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The two closing appeals to sing Rāma’s virtues distinguish raghupati guna ganā and raghunāyaka guna gāna.",
         "line-228": " Name-popup review 2026-12-06: 3 Lord of the Raghu lineage; Rama → Lord of Raghu’s Lineage; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. A direct closing plea to Raghunātha following an address to Pavanaputra Hanumān.",
         "line-125": " Name-popup review 2026-12-06: 0 Śeṣa, the remainder; the thousand-headed cosmic serpent on whom Viṣṇu rests → remainder; cosmic serpent on whom Viṣṇu rests; Śeṣa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
@@ -226392,9 +226392,9 @@
         "line-152": " Name-popup review 2026-12-06: 2 of the hero of Raghu's line (Rāma) → of the hero of Raghu’s line; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The verse contrasts the tenderness of Raghuvīra with his kingship over all worlds.",
         "line-201": " Name-popup review 2026-12-06: 2 Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā → delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-081": " Name-popup review 2026-12-06: 2 the lord of monkeys (Sugrīva) → King of Monkeys; Sugrīva. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-119": " Name-popup review 2026-12-06: 4 O ten-necked one (Ravana) → O ten-necked one; Rāvaṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-119": "Name-popup review 2026-12-06: 4 O ten-necked one (Ravana) → O ten-necked one; Rāvaṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Poddar p. 763 and Rāmabhadrācārya before Sundara 55 count the commanders alone in eighteen padmas. Tulasī Śabdakośa पदुम 2 gives a hundred kharvas in this very verse. Śabdasāgara पद्म 15 gives the sixteenth place, a hundred nīlas. Preserve the counted unit and qualify the modern conversion on tap.",
         "line-165": " Name-popup review 2026-12-06: 3 Hari, Viṣṇu as Rāma, the Lord who removes evil and sin → remover of evil and sin; Viṣṇu as Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-120": " Name-popup review 2026-12-06: 9 the Lord of the Raghus (Rama) → Lord of Raghu’s Lineage; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Printed Rāmcaritmānas (Gītā Press) 'kudhara bisālā'; the recording fits it better. Raghunātha is the giver of Laṅkā, the one who restrains the army and the one to whom Sītā should be returned, directly invoked again in the closing plea.",
+        "line-120": "Name-popup review 2026-12-06: 9 the Lord of the Raghus (Rama) → Lord of Raghu’s Lineage; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Printed Rāmcaritmānas (Gītā Press) 'kudhara bisālā'; the recording fits it better. Raghunātha is the giver of Laṅkā, the one who restrains the army and the one to whom Sītā should be returned, directly invoked again in the closing plea. Poddar pp. 763–764 and Rāmabhadrācārya before Sundara 55 give the monkeys direct speech. The report ऐसेइ बचन कहहिं सब कीसा in 121 confirms the shift. Their second plan is to fill in the ocean by packing it with mountains. भरि supplies the packing and पूरहीं the completed filling.",
         "line-151": " Name-popup review 2026-12-06: 6 Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā → delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-040": " Name-popup review 2026-12-06: 3 to Ravana → to the one who makes others cry; king of Laṅkā; Rāvaṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-022": " Name-popup review 2026-12-06: 1 Vibhīṣaṇa → terrifying one; Rāvaṇa’s brother and Rāma’s ally; Vibhīṣaṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
@@ -226430,7 +226430,7 @@
         "line-159": " Name-popup review 2026-12-06: 1 Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā → delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-071": " Name-popup review 2026-12-06: 3 king of Raghu's line (Rama) → king of Raghu's line; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Raghurāī goes down to the sea, matching the same form of address in the companion performance, sunahu raghurāī.",
         "line-153": " Name-popup review 2026-12-06: 4 the Lord (Rāma) → the Lord; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-039": " Name-popup review 2026-12-06: 1 Vibhīṣaṇa → terrifying one; Rāvaṇa’s brother and Rāma’s ally; Vibhīṣaṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-039": "Name-popup review 2026-12-06: 1 Vibhīṣaṇa → terrifying one; Rāvaṇa’s brother and Rāma’s ally; Vibhīṣaṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Poddar p. 759 and Rāmabhadrācārya, Sundara 49a–b, give both rescue and gift to Rāma. Vibhīṣaṇa is burning and receives the undivided kingdom. The next couplet names the giver Raghunātha.",
         "line-095": " Name-popup review 2026-12-06: 0 Sītā, Rāma’s consort; furrow, recalling her emergence from the ploughed earth → furrow-born one; Rāma’s consort; Sītā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-114": " Name-popup review 2026-12-06: 0 of Ravana → of the one who makes others cry; king of Laṅkā; Rāvaṇa; 14 of Rāma, the delightful Lord of Ayodhyā, Sītā’s husband → of the delightful one; Lord of Ayodhyā and Sītā’s husband; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-036": " Name-popup review 2026-12-06: 2 Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā → delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
@@ -226456,7 +226456,7 @@
         "line-024": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-025": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-026": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-027": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-027": "Same sung words; clearer, more natural English from the checked word meanings. Śabdasāgara अंतरजामी 1 and Poddar p. 758 support knowing the heart’s secrets. Vibhīṣaṇa immediately discloses a former desire in his heart. The later उर बासी in 046 explicitly describes dwelling there.",
         "line-028": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-029": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-030": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -226555,7 +226555,7 @@
         "line-205": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-207": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-209": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-211": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-211": "Same sung words; clearer, more natural English from the checked word meanings. The listeners cross by hearing Rāma’s praises. No ship is needed. Poddar p. 769 and Rāmabhadrācārya at Sundara 60 read भवसागर. Tulasī Śabdakośa भवसिंधु and भवसागर specify the cycle of repeated coming and going. Retain the ocean image and distinguish it from the physical sea in the story.",
         "line-213": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-215": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-216": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -226563,11 +226563,11 @@
         "line-218": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-219": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-220": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-221": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-221": "Same sung words; clearer, more natural English from the checked word meanings. The three names Brahmā, Viṣṇu and Maheśa in 222 supply the subject of वासा करें. The popup for प्रभु now agrees with the plural English.",
         "line-224": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-225": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-227": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-229": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-229": "Same sung words; clearer, more natural English from the checked word meanings. The Hindi prayer asks Raghunātha to hold the petitioner’s hand as he carries him across. Compare the promise in 211 and Śabdasāgara तारना 1–2. से marks what one is freed from. Link the English crossing to the verb together with its complement marker.",
         "line-230": "Same sung words; clearer, more natural English from the checked word meanings."
       },
       "featureDispositions": [
@@ -226579,16 +226579,6 @@
           "reason": "Rāma’s grace gives the monkeys incomparable strength.",
           "sourceLineIds": [
             "line-118"
-          ]
-        },
-        {
-          "facet": "themes",
-          "id": "theme.liberation",
-          "disposition": "retain",
-          "factor": 1,
-          "reason": "Reverent listeners cross the ocean of worldly existence.",
-          "sourceLineIds": [
-            "line-211"
           ]
         },
         {
@@ -226610,17 +226600,6 @@
           "sourceLineIds": [
             "line-003",
             "line-027"
-          ]
-        },
-        {
-          "facet": "actions",
-          "id": "action.petition",
-          "disposition": "retain",
-          "factor": 1,
-          "reason": "The closing addresses Raghunātha and asks to be ferried across worldly existence.",
-          "sourceLineIds": [
-            "line-228",
-            "line-229"
           ]
         },
         {
@@ -226647,28 +226626,53 @@
           ]
         },
         {
+          "facet": "themes",
+          "id": "theme.liberation",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "line-211",
+            "line-229"
+          ],
+          "reason": "Listeners cross the ocean of birth and death by hearing Rāma’s virtues. The final prayer asks for the same deliverance."
+        },
+        {
+          "facet": "actions",
+          "id": "action.petition",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "line-228",
+            "line-229",
+            "line-230"
+          ],
+          "reason": "The speaker asks Raghunātha to carry him across and keep hold of his hand."
+        },
+        {
           "facet": "subjects",
           "id": "subject.rama",
           "role": "worship_focus",
-          "disposition": "retain",
           "factor": 1,
-          "reason": "Raghunātha is directly petitioned for deliverance.",
+          "disposition": "retain",
           "sourceLineIds": [
+            "line-210",
             "line-228",
             "line-229"
-          ]
+          ],
+          "reason": "The hymn promises blessings from singing Rāma’s virtues and petitions him under the name Raghunātha."
         },
         {
           "facet": "subjects",
           "id": "subject.rama",
           "role": "narrative_subject",
-          "disposition": "retain",
           "factor": 1,
-          "reason": "The narrative has Rāma crown Vibhīṣaṇa and empower the monkey army.",
+          "disposition": "retain",
           "sourceLineIds": [
-            "line-113",
-            "line-118"
-          ]
+            "line-036",
+            "line-039",
+            "line-113"
+          ],
+          "reason": "Rāma rescues and consecrates Vibhīṣaṇa. The messenger then reports this act to Rāvaṇa."
         }
       ]
     },
@@ -420212,7 +420216,7 @@
     "sampurna-sundarakanda": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. Sanskrit wording, word meanings and English were rechecked on 2026-12-24 against grammar, dictionaries and the commentaries named in the line evidence; every retained feature was read against the corrected lines. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. Sanskrit wording, word meanings and English were rechecked on 2026-12-24 against grammar, dictionaries and the commentaries named in the line evidence; every retained feature was read against the corrected lines. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Checked the Awadhi of the battle, the return to Madhuvana, the counsel in Laṅkā and Vibhīṣaṇa’s appeal for shelter against the Rāmacaritamānasa with Gita Press commentary and Tulasī Śabdakośa. Resolved changes of agent and the distinction between a physical noose, the bonds of repeated birth and the three sources of suffering. Checked the witnesses for the existing features and the roles of other figures in this excerpt."
       },
       "beforeLines": {
         "line-001": {
@@ -494323,7 +494327,7 @@
             }
           ],
           "roman": "rāja dharma tana tīni kara hoi begihīṁ nāsa",
-          "english": "{0:realm, }{1:virtue }{2:and body, }{3,4:all three, }{5:come to }{6:swift }{7:ruin.}",
+          "english": "{0:realm, }{1:right conduct }{2:and body, }{3,4:all three, }{5:come to }{6:swift }{7:ruin.}",
           "words": [
             {
               "roman": "rāja",
@@ -494333,7 +494337,7 @@
             },
             {
               "roman": "dharma",
-              "gloss": "virtue",
+              "gloss": "right conduct in keeping with religious duty",
               "concept_key": "dharma",
               "preserve_in_english": false
             },
@@ -498174,7 +498178,7 @@
             }
           ],
           "roman": "jāsu nāma traya tāpa nasāvana. soi prabhu pragaṭa samujhu jiyaṁ rāvana ॥",
-          "english": "{5:The same }{6:Lord }{0:whose }{1:name }{4:destroys }{2:the three kinds of }{3:burning pain }{7:is here before our eyes: }{8:understand this }{9:in your heart, }{10:Rāvaṇa.}",
+          "english": "{5:The same }{6:Lord }{0:whose }{1:name }{4:destroys }{2:the three kinds of }{3:burning pain }{7:has appeared. }{8:Understand this }{9:in your heart, }{10:Rāvaṇa.}",
           "words": [
             {
               "roman": "jāsu",
@@ -498190,7 +498194,7 @@
             },
             {
               "roman": "traya",
-              "gloss": "threefold",
+              "gloss": "of three kinds, from within oneself, the forces of nature or other beings",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -498220,7 +498224,7 @@
             },
             {
               "roman": "pragaṭa",
-              "gloss": "openly present",
+              "gloss": "has appeared",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -506118,11 +506122,11 @@
             }
           ],
           "roman": "jāsu nāma japi sunahu bhavānī. bhava baṃdhana kāṭahiṃ nara gyānī.",
-          "english": "{3:Listen, }{4:Bhavānī: }{2:by repeating }{0:his }{1:name, }{9:the wise }{8:among men }{7:cut }{6:the bonds }{5:of this world.}",
+          "english": "{3:Listen, }{4:Bhavānī. }{2:By repeating }{0:Rāma’s }{1:name, }{9:the wise }{8:among men }{7:cut }{6:the bonds }{5:of repeated birth and death.}",
           "words": [
             {
               "roman": "jāsu",
-              "gloss": "whose",
+              "gloss": "whose, Rāma’s",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -506152,7 +506156,7 @@
             },
             {
               "roman": "bhava",
-              "gloss": "this world",
+              "gloss": "the cycle of birth and death",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -532362,7 +532366,7 @@
             }
           ],
           "roman": "brahmabāna kapi kahu~ tehi mārā. paratihu~ bāra kaṭaku saṃghārā.",
-          "english": "{3:He }{4:struck }{1,2:the monkey }{0:with Brahmā’s arrow; }{5,6:even as he fell, }{8:he destroyed }{7:an army.}",
+          "english": "{3:Meghanāda }{4:struck }{1,2:the monkey }{0:with Brahmā’s arrow. }{5,6:Even as Hanumān fell, }{8:he destroyed }{7:an army.}",
           "words": [
             {
               "roman": "brahmabāna",
@@ -532384,7 +532388,7 @@
             },
             {
               "roman": "tehi",
-              "gloss": "he",
+              "gloss": "he, Meghanāda",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -532396,13 +532400,13 @@
             },
             {
               "roman": "paratihu~",
-              "gloss": "even while falling",
+              "gloss": "even as Hanumān fell",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "bāra",
-              "gloss": "time",
+              "gloss": "at that moment",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -532481,11 +532485,11 @@
             }
           ],
           "roman": "tehi dekhā kapi muruchita bhayaū. nāgapāsa bā~dhesi lai gayaū.",
-          "english": "{0:When he }{1:saw }{2:the monkey }{4:had }{3:fainted, }{6:he bound him }{5:in the serpent-noose }{7,8:and carried him off.}",
+          "english": "{0:When Meghanāda }{1:saw }{2:the monkey }{4:had }{3:fainted, }{6:he bound him }{5:in the serpent-noose }{7,8:and carried him off.}",
           "words": [
             {
               "roman": "tehi",
-              "gloss": "he",
+              "gloss": "he, Meghanāda",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -539077,7 +539081,7 @@
             }
           ],
           "roman": "rakhavāre jaba barajana lāge. muṣṭi prahāra hanata saba bhāge.",
-          "english": "{1:When }{0:the guards }{3:tried }{2:to stop them, }{4:fists }{5,6:flew }{7:and they all }{8:ran.}",
+          "english": "{1:When }{0:the guards }{3:tried }{2:to stop them, }{7:all the guards }{8:fled }{6:as soon as the monkeys }{5,6:struck }{4:with their fists.}",
           "words": [
             {
               "roman": "rakhavāre",
@@ -539117,13 +539121,13 @@
             },
             {
               "roman": "hanata",
-              "gloss": "striking",
+              "gloss": "as soon as the monkeys struck",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "saba",
-              "gloss": "all",
+              "gloss": "all the guards",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -544772,11 +544776,11 @@
             }
           ],
           "roman": "tāsu nāri nija saciva bōlāī. paṭhavahu kanta jō cahahu bhalāī.",
-          "english": "{6:Dear husband, }{7:if }{8:you want }{9:what is good for you, }{4:call }{2:your own }{3:minister }{5:and send }{0:his }{1:wife back.}",
+          "english": "{6:Dear husband, }{7:if }{8:you want }{9:what is good for you, }{4:call }{2:your own }{3:minister }{5:and send }{0:Rāma’s }{1:wife }{5:back.}",
           "words": [
             {
               "roman": "tāsu",
-              "gloss": "his",
+              "gloss": "his, Rāma’s",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -545802,7 +545806,7 @@
             }
           ],
           "roman": "saciva baida gura tīni jauṁ priya bolahiṁ bhaya āsa.",
-          "english": "{4:When }{3:these three, }{0:minister, }{1:doctor }{2:and guru, }{6:speak }{5:sweetly }{7:from fear }{8:or hope of gain,}",
+          "english": "{4:If, }{7:out of fear }{8:or hope of gain, }{3:these three—}{0:a minister, }{1:a doctor }{2:and a spiritual teacher—}{6:say }{5:what people want to hear,}",
           "words": [
             {
               "roman": "saciva",
@@ -545818,7 +545822,7 @@
             },
             {
               "roman": "gura",
-              "gloss": "guru",
+              "gloss": "spiritual teacher",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -545836,7 +545840,7 @@
             },
             {
               "roman": "priya",
-              "gloss": "pleasing words",
+              "gloss": "what pleases the listener",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -546939,7 +546943,7 @@
             }
           ],
           "roman": "sarana gaeṁ prabhu tāhu na tyāgā. bisva droha kṛta agha jehi lāgā ॥",
-          "english": "{1:Go }{0:to him for shelter, }{2:and the Lord }{4:will not }{5:turn away }{3:even one }{10:who }{11:bears }{9:the guilt }{8:of having }{7:wronged }{6:the whole world.}",
+          "english": "{1:If someone comes to him }{0:for shelter, }{2:the Lord }{4:will not }{5:turn }{3:him }{5:away, }{3:even }{10:if he }{11:bears }{9:the guilt }{8:of having }{7:wronged }{6:the whole world.}",
           "words": [
             {
               "roman": "sarana",
@@ -546949,7 +546953,7 @@
             },
             {
               "roman": "gaeṁ",
-              "gloss": "on going",
+              "gloss": "on coming to him",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -550975,7 +550979,7 @@
             }
           ],
           "roman": "śravana sujasu suni āyaum̐ prabhu bhañjana bhava bhīra.",
-          "english": "{0:With my own ears }{2:I heard }{1:of your good name }{3:and have come: }{4:Lord, }{5:you break }{6:this world’s }{7:terrors.}",
+          "english": "{0:With my own ears }{2:I heard }{1:of your good name }{3:and have come. }{4:Lord, }{5:you shatter }{7:the fear }{6:of being born and dying again and again.}",
           "words": [
             {
               "roman": "śravana",
@@ -551009,19 +551013,19 @@
             },
             {
               "roman": "bhañjana",
-              "gloss": "breaker",
+              "gloss": "one who shatters",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "bhava",
-              "gloss": "this world",
+              "gloss": "the cycle of birth and death",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "bhīra.",
-              "gloss": "terror",
+              "gloss": "fear, dread",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -552160,7 +552164,7 @@
             }
           ],
           "roman": "tumha kṛpāla jā para anukūlā. tāhi na byāpa tribidha bhava sūlā.",
-          "english": "{1:Merciful one, }{2:when }{0:you }{4:smile }{3:on someone, }{8:the three }{10:torments }{9:of this world }{6:do not }{7:touch }{5:him.}",
+          "english": "{1:Merciful one, }{2:when }{0:you }{4:smile }{3:on someone, }{8:the three }{10:piercing pains }{9:of mortal life }{6:do not }{7:touch }{5:him.}",
           "words": [
             {
               "roman": "tumha",
@@ -552212,19 +552216,19 @@
             },
             {
               "roman": "tribidha",
-              "gloss": "of three kinds",
+              "gloss": "of three kinds, from within oneself, the forces of nature or other beings",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "bhava",
-              "gloss": "this world",
+              "gloss": "mortal life in the cycle of birth and death",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "sūlā.",
-              "gloss": "stabbing pains",
+              "gloss": "piercing pains",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -552586,7 +552590,7 @@
         "line-425": "Current whole-song reading: Read the complete narrative and source clause; replace literal word-order/nominalization with natural English while preserving agency, imagery and argument. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-429": "Current whole-song reading: Read the complete narrative and source clause; replace literal word-order/nominalization with natural English while preserving agency, imagery and argument. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-434": "Current whole-song reading: Read the complete narrative and source clause; replace literal word-order/nominalization with natural English while preserving agency, imagery and argument. Root final review replaces residual what account are with idiomatic count for. Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-436": "Current whole-song reading: Read the complete narrative and source clause; replace literal word-order/nominalization with natural English while preserving agency, imagery and argument. Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-436": "Current whole-song reading: Read the complete narrative and source clause; replace literal word-order/nominalization with natural English while preserving agency, imagery and argument. Same sung words; clearer, more natural English from the checked word meanings. Keep the sung order राज धर्म तन. The teacher guides conduct, just as the doctor tends the body and the minister the realm. Tulasī Śabdakośa, धरम sense 1, gives right conduct and duty. Compare the protection of right living in 450.",
         "line-440": "Current whole-song reading: Read the complete narrative and source clause; replace literal word-order/nominalization with natural English while preserving agency, imagery and argument. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-441": "Current whole-song reading: Read the complete narrative and source clause; replace literal word-order/nominalization with natural English while preserving agency, imagery and argument. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-470": "Current whole-song reading: Read the complete narrative and source clause; replace literal word-order/nominalization with natural English while preserving agency, imagery and argument. Same sung words; clearer, more natural English from the checked word meanings.",
@@ -552617,7 +552621,7 @@
         "line-138": "Name-popup review 2026-12-06: 2 of the hero of Raghu's line (Rama) → of the hero of Raghu's line; Rāma; 6 for Sita; Rāma’s wife; Sītā means “furrow” → for the furrow-born one; Rāma’s consort; Sītā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Raghuvīra is proclaimed through the streets in Trijaṭā’s dream.",
         "line-270": "Name-popup review 2026-12-06: 0 of Rāma, the delightful Lord of Ayodhyā, Sītā’s husband → of the delightful one; Lord of Ayodhyā and Sītā’s husband; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-274": "Name-popup review 2026-12-06: 0 from Rāma, the delightful Lord of Ayodhyā, Sītā’s husband → from the delightful one; Lord of Ayodhyā and Sītā’s husband; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-454": "Name-popup review 2026-12-06: 10 O Rāvaṇa → O one who makes others cry; king of Laṅkā; Rāvaṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-454": "Name-popup review 2026-12-06: 10 O Rāvaṇa → O one who makes others cry; king of Laṅkā; Rāvaṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. प्रगट describes the Lord’s appearance in human form in Gita Press 81, Sundarakāṇḍa before dohā 39, stanza 4. His army is still across the sea in 432. Preserve the burning of ताप. Tulasī Śabdakośa, तापत्रय, specifies the three sources of affliction.",
         "line-320": "Name-popup review 2026-12-06: 0 to Janaka's daughter [Sītā] → to Janaka's daughter; Sītā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-389": "Name-popup review 2026-12-06: 1 the guardian of Raghu's line → the guardian of Raghu's line; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The close of the dialogue names the feet of Raghupati and the march opens with his summons by the same name.",
         "line-395": "Name-popup review 2026-12-06: 1 hero of the Rāmāyaṇa and Viṣṇu’s avatāra; Rāma means “pleasing” or “delightful” → delightful one; Rāmāyaṇa’s hero and Viṣṇu’s avatāra; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
@@ -552683,7 +552687,7 @@
         "line-085": "Name-popup review 2026-12-06: 6 Vibhishana → terrifying one; Rāvaṇa’s brother and Rāma’s ally; Vibhīṣaṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-293": "Name-popup review 2026-12-06: 7 Śāradā, Sarasvatī, the goddess of speech and learning → Goddess of Speech and Learning; Sarasvatī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-215": "Name-popup review 2026-12-06: 0 protector of Raghu's lineage → protector of Raghu's lineage; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Jānakī gives Hanumān leave to eat the fruit with Raghupati’s feet in his heart.",
-        "line-239": "Name-popup review 2026-12-06: 4 O Bhavānī [Pārvatī]; Bhavānī means “Bhava’s consort”; Bhava is Śiva → O consort of Bhava (Śiva); Pārvatī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-239": "Name-popup review 2026-12-06: 4 O Bhavānī [Pārvatī]; Bhavānī means “Bhava’s consort”; Bhava is Śiva → O consort of Bhava (Śiva); Pārvatī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. जासु corresponds to तासु in the question about Rāma’s messenger in 240. भवानी addresses Pārvatī. भव बंधन names the bonds which repeating Rāma’s name cuts. Gita Press 81, Sundarakāṇḍa after dohā 19, stanza 2, specifies जन्म-मरण. Tulasī Śabdakośa links भव-बंधन to भवपास, the snare of birth and death. This gives force to Hanumān’s willing acceptance of the noose.",
         "line-337": "Name-popup review 2026-12-06: 1 Vānara king and ally of Rāma → beautiful-necked one; Vānara king and Rāma’s ally; Sugrīva; 7 the guardian of Raghu's line [Rāma] → the guardian of Raghu's line; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Sugrīva sets out for Raghupati and Jāmbavān reports to Raghupati. The intervening direct address uses Raghurāya.",
         "line-374": "Name-popup review 2026-12-06: 10 Shiva; Gaurīśa means “Gaurī’s lord”; Gaurī is Śiva’s consort → consort of Gaurī; Śiva. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-410": "Name-popup review 2026-12-06: 0 champion of Raghu's line; Raghu's hero → champion of Raghu's line; Raghu's hero; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The summing up of the march names Raghuvīra, whose coming Hanumān promised Jānakī.",
@@ -552899,8 +552903,8 @@
         "line-233": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-235": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-236": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-237": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-238": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-237": "Same sung words; clearer, more natural English from the checked word meanings. Meghanāda aims the weapon in 235. The monkey resolves to respect it in 236. परतिहुँ बार marks what Hanumān does even as he falls. Tulasī Śabdakośa cites the construction under परतिहुँ. Gita Press 81, Sundarakāṇḍa after dohā 19, stanza 1, confirms the change of agent.",
+        "line-238": "Same sung words; clearer, more natural English from the checked word meanings. तेहि resumes the archer as subject after Hanumān’s fall. It is Meghanāda who sees that the monkey has fainted, binds him and takes him away, as in Gita Press 81, Sundarakāṇḍa after dohā 19, stanza 1.",
         "line-240": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-241": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-242": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -552952,7 +552956,7 @@
         "line-322": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-323": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-326": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-329": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-329": "Same sung words; clearer, more natural English from the checked word meanings. Tulasī Śabdakośa, हनत sense 2, cites this line for the immediate effect of the blows. In Gita Press 81, Sundarakāṇḍa immediately before dohā 28, all the guards flee. They go on to report the crown prince in 330.",
         "line-330": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-333": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-334": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -552999,7 +553003,7 @@
         "line-417": "Printed Rāmcaritmānas (Gītā Press) \"dūtinha\"; the recording fits it better (0.814 against 0.793).",
         "line-418": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-420": "Gita Press Rāmcaritmānas 5.36.4 prints घरनी (wives), rhyming with करनी; धरनी means earth and does not fit; misspelling घ/ध",
-        "line-421": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-421": "Same sung words; clearer, more natural English from the checked word meanings. तासु resumes जासु from 420. The messenger is Hanumān, the husband of the woman to be returned is Rāma and निज qualifies the minister whom Mandodarī asks Rāvaṇa to summon. Compare Sītā in 422–423 and Gita Press 81, Sundarakāṇḍa before dohā 36, stanza 4.",
         "line-426": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-427": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-428": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -553007,7 +553011,7 @@
         "line-431": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-432": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-433": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-435": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-435": "Same sung words; clearer, more natural English from the checked word meanings. The ministers flatter Rāvaṇa in 434 and 437. Gita Press 81, Sundarakāṇḍa dohā 37, contrasts speaking for the listener’s good with saying what pleases them from fear or hope of gain. गुर is the spiritual teacher, the third adviser.",
         "line-437": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-439": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-442": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -553016,7 +553020,7 @@
         "line-445": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-449": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-450": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-453": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-453": "Same sung words; clearer, more natural English from the checked word meanings. सरन गएँ gives the condition of coming for refuge. The person bearing guilt in the जेहि clause is the very person whom the Lord will not abandon. Compare 500, आएँ सरन, and Gita Press 81, Sundarakāṇḍa before dohā 39, stanza 4.",
         "line-457": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-460": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-462": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -553048,7 +553052,7 @@
         "line-514": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-516": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-517": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-518": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-518": "Same sung words; clearer, more natural English from the checked word meanings. Gita Press 81, Sundarakāṇḍa dohā 45, explains भव भीर as fear of birth and death. Tulasī Śabdakośa, भवभीर under भवभय, भीर sense 2 and भंजन sense 2, support the fear and its breaking. Vibhīṣaṇa comes after hearing of Rāma’s renown and cries for rescue twice in 519.",
         "line-521": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-522": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-524": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -553057,7 +553061,7 @@
         "line-530": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-532": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-533": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-535": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-535": "Same sung words; clearer, more natural English from the checked word meanings. Gita Press 81, Sundarakāṇḍa before dohā 47, stanza 3, identifies त्रिबिध भव सूला with the three afflictions. Tulasī Śabdakośa, भवसूल and तापत्रय, specifies the pains of mortal existence and distinguishes their sources. Keep the piercing pain of सूला distinct from the burning in 454.",
         "line-536": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-537": "Same sung words; clearer, more natural English from the checked word meanings."
       },
@@ -553082,17 +553086,6 @@
           "sourceLineIds": [
             "line-144",
             "line-174"
-          ]
-        },
-        {
-          "facet": "themes",
-          "id": "theme.name_power",
-          "disposition": "retain",
-          "factor": 1,
-          "reason": "The name severs worldly bondage and acts as watchman.",
-          "sourceLineIds": [
-            "line-239",
-            "line-350"
           ]
         },
         {
@@ -553141,18 +553134,6 @@
         },
         {
           "facet": "subjects",
-          "id": "subject.hanuman",
-          "disposition": "retain",
-          "factor": 1,
-          "reason": "Hanumān is the active narrative protagonist entering Laṅkā and receiving the message.",
-          "sourceLineIds": [
-            "line-074",
-            "line-208"
-          ],
-          "role": "narrative_subject"
-        },
-        {
-          "facet": "subjects",
           "id": "subject.rama",
           "disposition": "retain",
           "factor": 1,
@@ -553174,6 +553155,32 @@
             "line-144"
           ],
           "role": "narrative_subject"
+        },
+        {
+          "facet": "themes",
+          "id": "theme.name_power",
+          "disposition": "retain",
+          "factor": 1,
+          "sourceLineIds": [
+            "line-239",
+            "line-350",
+            "line-454"
+          ],
+          "reason": "Repeating Rāma’s name cuts the bonds of repeated birth and death. His name stands guard over Sītā and dispels three kinds of burning pain."
+        },
+        {
+          "facet": "subjects",
+          "id": "subject.hanuman",
+          "role": "narrative_subject",
+          "disposition": "retain",
+          "factor": 1,
+          "sourceLineIds": [
+            "line-074",
+            "line-208",
+            "line-313",
+            "line-314"
+          ],
+          "reason": "Hanumān enters Laṅkā, hears Sītā’s blessing and accepts her jewel and message for Rāma. His mission drives the narrative."
         }
       ]
     },
@@ -729742,7 +729749,7 @@
     "benti-chaupai": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Read the appeal to the sole Protector between the thirst for worship and the request to receive every boon from that same giver. Checked the Braj construction in Gurmukhi script, the subsequent praise of Kāl and the distinction between the Creator and the beings who appear through Kāl."
       },
       "beforeLines": {
         "line-16": {
@@ -738473,7 +738480,7 @@
             }
           ],
           "roman": "Tumahi chāḍ kōī avar na dhyāū̃.",
-          "english": "{1:Leaving }{0:You, }{5:may I think }{4:of no }{3:other }{2:at all;}",
+          "english": "{5:May I meditate on }{4:no }{2:one }{3:other }{1:than }{0:You;}",
           "words": [
             {
               "roman": "Tumahi",
@@ -738483,7 +738490,7 @@
             },
             {
               "roman": "chāḍ",
-              "gloss": "leaving",
+              "gloss": "apart from, except",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -738507,7 +738514,7 @@
             },
             {
               "roman": "dhyāū̃.",
-              "gloss": "may I hold in mind",
+              "gloss": "may I meditate on",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -743982,7 +743989,7 @@
         "line-10": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-11": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-12": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-13": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-13": "Same sung words; clearer, more natural English from the checked word meanings. The speaker asks to meditate on no other. ਤੁਮਹਿ ਛਾਡਿ sets You apart as the exception to ਕੋਈ ਅਵਰ ਨ. Compare the Tulsīdās dictionary छाड़ि sense 3, रामहि छाडि, and Platts छोड़ in the sense excepting. Hindi Śabdasāgara ध्याना supports meditation. The speaker asks to remain devoted rather than declaring a departure from the One.",
         "line-14": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-15": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-17": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -744067,89 +744074,92 @@
           "id": "theme.creation",
           "factor": 1,
           "disposition": "retain",
-          "reason": "The performed source explicitly supports this theme: That Time which created the entire universe, / and brought forth gods, demons, and nature spirits,",
           "sourceLineIds": [
             "line-33",
             "line-34"
-          ]
+          ],
+          "reason": "Kāl makes the whole world and brings forth gods, demons and spirits."
         },
         {
           "facet": "themes",
           "id": "theme.grace",
           "factor": 1,
           "disposition": "retain",
-          "reason": "The performed source explicitly supports this theme: Whomever You look upon with a gaze of grace, / You remove his afflictions in an instant.",
           "sourceLineIds": [
             "line-89",
             "line-90"
-          ]
+          ],
+          "reason": "The merciful glance of the Protector takes away burning pain."
         },
         {
           "facet": "themes",
           "id": "theme.limits_of_knowing",
           "factor": 1,
           "disposition": "retain",
-          "reason": "The performed source explicitly supports this theme: the fool presumes to declare His mystery, / Whose mystery the Vedas do not comprehend.",
           "sourceLineIds": [
             "line-59",
             "line-60"
-          ]
+          ],
+          "reason": "The fool claims to tell a secret beyond the reach of the Vedas."
         },
         {
           "facet": "themes",
           "id": "theme.refuge",
           "factor": 1,
           "disposition": "retain",
-          "reason": "The performed source explicitly supports this theme: Extend Your hand and protect me, / Protect me, O Protector!",
           "sourceLineIds": [
             "line-01",
-            "line-21"
-          ]
+            "line-21",
+            "line-97"
+          ],
+          "reason": "The speaker asks for the Protector’s hand and explicitly takes shelter with Khaṛag Ket."
         },
         {
           "facet": "actions",
           "id": "action.petition",
           "factor": 1,
           "disposition": "retain",
-          "reason": "The performed source explicitly supports this action: Extend Your hand and protect me, / Protect me, O Protector!",
           "sourceLineIds": [
             "line-01",
-            "line-21"
-          ]
+            "line-13",
+            "line-14"
+          ],
+          "reason": "The prayer petitions the single giver for safety, undivided meditation and every boon."
         },
         {
           "facet": "actions",
           "id": "action.praise",
           "factor": 1,
           "disposition": "retain",
-          "reason": "The performed source explicitly supports this action: Formless, changeless, self-sustaining, / primal, spotless, beginningless, unborn—",
           "sourceLineIds": [
             "line-57",
             "line-58"
-          ]
+          ],
+          "reason": "The singer praises the One who is formless, changeless, without beginning and unborn."
         },
         {
           "facet": "actions",
           "id": "action.remembrance",
           "factor": 1,
           "disposition": "retain",
-          "reason": "The performed source explicitly supports this action: Whoever remembered You even once, / You delivered him from the snare of Death.",
           "sourceLineIds": [
             "line-93",
             "line-94"
-          ]
+          ],
+          "reason": "Remembering the Protector even once saves a person from Death’s noose."
         },
         {
           "facet": "subjects",
           "id": "subject.guru",
           "factor": 1,
+          "role": "worship_focus",
           "disposition": "retain",
-          "reason": "The performed source explicitly supports this subject: from beginning to end, the one sole manifestation— / know That very One as my spiritual teacher.",
           "sourceLineIds": [
-            "line-35",
-            "line-36"
+            "line-33",
+            "line-36",
+            "line-37"
           ],
-          "role": "worship_focus"
+          "reason": "The speaker explicitly names the Creator as my Guru and bows to that One alone."
         }
       ]
     },
@@ -815896,7 +815906,7 @@
     "hanuman-chalisa": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. I checked the sun episode against the four ages in 29 and read the promises in 33–36 together. I also compared the parallel performance and Mahāvīrī. The sung text and the four alternate readings remain distinct. The hymn still praises Hanumān and recounts his service to Rāma and Sītā."
       },
       "beforeLines": {
         "chaupai-21": {
@@ -824130,7 +824140,7 @@
             }
           ],
           "roman": "aura devatā citta na dharaī । hanumata sei sarba sukha karaī ॥",
-          "english": "{4:Hold }{3:no }{0:other }{1:god }{2:in mind: }{6:serving}{5: Hanumān}{9: brings}{7: every }{8:joy.}",
+          "english": "{4:One who holds }{3:no }{0:other }{1:god }{2:in mind }{9:finds }{7:every }{8:joy }{6:in serving }{5:Hanumān.}",
           "words": [
             {
               "roman": "aura",
@@ -824188,7 +824198,7 @@
             },
             {
               "roman": "karaī",
-              "gloss": "makes, brings",
+              "gloss": "enjoys, experiences",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -825955,7 +825965,7 @@
           "words": [
             {
               "roman": "juga",
-              "gloss": "pair; an age",
+              "gloss": "pair, multiplying the thousands here",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -827087,7 +827097,7 @@
         "chaupai-06": " Name-popup review 2026-12-06: 0 of Shankara (Shiva); Śaṅkara means “causing welfare” or “beneficent”. → of the beneficent one; Śaṅkara, Śiva; 2 delight of Kesari → delight of Kesarī; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "chaupai-32": " Name-popup review 2026-12-06: 0 Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”. → delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra; 6 of Rāma, guardian of the Raghus → of the guardian of Raghu’s lineage; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "closing-doha-1b": " Name-popup review 2026-12-06: 0 Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”. → delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra; 1 Lakshmana, Rāma’s younger brother; Lakṣmaṇa means “endowed with auspicious marks”. → endowed with auspicious marks; Rāma’s younger brother; Lakṣmaṇa; 2 Rāma's consort; Sītā means “furrow”, the line made by a plough. → furrow; Rāma’s wife; Sītā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "chaupai-35": " Name-popup review 2026-12-06: 5 Hanuman, Rāma’s devoted servant; Hanumān means “having prominent jaws”. → prominent-jawed one; Rāma’s devoted servant; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "chaupai-35": "Name-popup review 2026-12-06: 5 Hanuman, Rāma’s devoted servant; Hanumān means “having prominent jaws”. → prominent-jawed one; Rāma’s devoted servant; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. धरई and करई share a third-person singular subject. Tulasī Śabdakośa धरई 2 and both explanations of Mahāvīrī 35 support a promise to the devotee who serves Hanumān. सुख करई expresses experiencing joy. Compare the same verse in Śrī Rāmāñjaneya.",
         "chaupai-25": " Name-popup review 2026-12-06: 7 on Hanumat, Rāma’s devoted servant; Hanumān means “having prominent jaws”. → on the prominent-jawed one; Rāma’s devoted servant; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "doha-1b": " Name-popup review 2026-12-06: 1 of the chief of the Raghus (Rama) → of the chief of Raghu’s lineage; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The same Raghubara whose city is reached near the end is named as the subject of the praise at the beginning.",
         "chaupai-34": " Name-popup review 2026-12-06: 2 of Rama (the best of Raghus) → of the best of Raghu’s lineage; Rāma; 7 devotee of Hari → devotee of the remover of evil and suffering; Hari. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
@@ -827102,7 +827112,7 @@
         "chaupai-05": "Same sung words; clearer, more natural English from the checked word meanings.",
         "chaupai-12": "Same sung words; clearer, more natural English from the checked word meanings.",
         "chaupai-13": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "chaupai-18": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "chaupai-18": "Same sung words; clearer, more natural English from the checked word meanings. Mahāvīrī 18 explains जुग सहस्र as many thousands, passing from the sense of a pair to multiplicity. Tulasī Śabdakośa जुग distinguishes the pair and the age. Keep the linked phrase for thousands upon thousands and the separate four ages of 29.",
         "chaupai-19": "Same sung words; clearer, more natural English from the checked word meanings.",
         "chaupai-20": "Same sung words; clearer, more natural English from the checked word meanings.",
         "chaupai-22": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -827123,7 +827133,7 @@
             "chaupai-24",
             "chaupai-25"
           ],
-          "reason": "name power remains supported by the performed passage: Ghosts and fiends do not come near when one recites the name of Mahavira. / Diseases vanish and all pain is dispelled while continuously chanting the name of the heroic Hanumat."
+          "reason": "Speaking Mahāvīra’s name keeps spirits away. Repeating Hanumān’s name dispels sickness and pain."
         },
         {
           "facet": "themes",
@@ -827133,7 +827143,7 @@
           "sourceLineIds": [
             "chaupai-22"
           ],
-          "reason": "refuge remains supported by the performed passage: One attains all happiness in your refuge; when you are the protector, there is no fear for anyone."
+          "reason": "Happiness and freedom from fear are promised under Hanumān’s protection."
         },
         {
           "facet": "themes",
@@ -827142,9 +827152,10 @@
           "disposition": "retain",
           "sourceLineIds": [
             "chaupai-07",
-            "chaupai-10"
+            "chaupai-10",
+            "chaupai-35"
           ],
-          "reason": "service remains supported by the performed passage: Learned, virtuous, and exceedingly astute, eager to carry out the work of Rama. / Assuming a colossal form you slaughtered the demons and accomplished the tasks of Ramachandra."
+          "reason": "Hanumān eagerly carries out Rāma’s tasks. In turn the devotee finds joy in serving Hanumān."
         },
         {
           "facet": "actions",
@@ -827155,7 +827166,7 @@
             "doha-2b",
             "chaupai-40a"
           ],
-          "reason": "petition remains supported by the performed passage: Grant me strength, intellect, and wisdom, and remove my afflictions and impurities. / Tulsidas is ever the servant of Hari; O Lord, please make your abode within my heart."
+          "reason": "The singer asks for strength, understanding and learning, then asks the Lord to dwell in his heart."
         },
         {
           "facet": "actions",
@@ -827165,7 +827176,7 @@
           "sourceLineIds": [
             "chaupai-01"
           ],
-          "reason": "praise remains supported by the performed passage: Hail Hanumān, ocean of wisdom and virtues! Hail the Lord of Monkeys, who illuminates the three worlds!"
+          "reason": "Repeated cries of जय hail Hanumān’s wisdom, virtue and light."
         },
         {
           "facet": "actions",
@@ -827176,42 +827187,44 @@
             "chaupai-26",
             "chaupai-36"
           ],
-          "reason": "remembrance remains supported by the performed passage: Hanumān frees whoever meditates on him in thought, deed, and word from distress. / Distress is cut away and all pain is wiped out for whoever remembers Hanumat, the mighty hero."
+          "reason": "The hymn describes holding Hanumān in thought, deed and word, and remembering him in trouble."
         },
         {
           "facet": "subjects",
           "id": "subject.hanuman",
+          "role": "worship_focus",
           "factor": 1,
           "disposition": "retain",
           "sourceLineIds": [
-            "chaupai-01"
+            "chaupai-01",
+            "chaupai-35",
+            "chaupai-37"
           ],
-          "reason": "hanuman remains supported by the performed passage: Hail Hanumān, ocean of wisdom and virtues! Hail the Lord of Monkeys, who illuminates the three worlds!",
-          "role": "worship_focus"
+          "reason": "The singer hails Hanumān, praises the joy in serving him and asks him for compassion."
         },
         {
           "facet": "subjects",
           "id": "subject.rama",
+          "role": "narrative_subject",
           "factor": 1,
           "disposition": "retain",
           "sourceLineIds": [
             "chaupai-11",
             "chaupai-12"
           ],
-          "reason": "rama remains supported by the performed passage: Bringing the life-restoring herb, you revived Lakshmana; Shri Raghubira rejoiced and clasped you to his heart. / Rāma, guardian of the Raghus, praised you greatly, saying, 'You are as dear to me as brother Bharata.'",
-          "role": "narrative_subject"
+          "reason": "Rāma embraces Hanumān when Lakṣmaṇa revives and declares him as dear as Bharata."
         },
         {
           "facet": "subjects",
           "id": "subject.sita",
+          "role": "narrative_subject",
           "factor": 1,
           "disposition": "retain",
           "sourceLineIds": [
             "chaupai-09",
             "chaupai-31"
           ],
-          "reason": "sita remains supported by the performed passage: Assuming a minute form you appeared before Sita, and assuming a formidable form you burned Lanka. / Bestower of the eight supernatural powers and nine treasures—such was the boon Mother Janaki gave.",
-          "role": "narrative_subject"
+          "reason": "Sītā sees Hanumān’s tiny form and as Mother Jānakī grants him a boon."
         }
       ]
     },
@@ -886451,7 +886464,7 @@
     "jehi-sumirat-siddhi-hoi": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. I checked both opening soraṭhās against the performed refrain and the description of the elephant-faced Gaṇanāyaka. The people who remember him receive success. The next petition relies on the compassion of the one whose grace enables speech and ascent."
       },
       "beforeLines": {
         "jehi-sumirat": {
@@ -886945,7 +886958,7 @@
             }
           ],
           "roman": "Jēhi sumirata sidhi hōī",
-          "english": "{0:The one whose }{1:remembering }{3:brings }{2:success,}",
+          "english": "{2:Success }{3:comes }{1:when we remember }{0:him—}",
           "words": [
             {
               "roman": "Jēhi",
@@ -887314,7 +887327,7 @@
             },
             {
               "roman": "so",
-              "gloss": "most merciful",
+              "gloss": "that one, he",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -887325,7 +887338,7 @@
               "preserve_in_english": false
             }
           ],
-          "grammarNote": "Relative pronoun genitive 'jāsu' modifying instrumental 'kṛpām̐' (with nasalization). 'Sudayāla' is an epithet in apposition to the subject."
+          "grammarNote": "Jāsu means “whose” and modifies kṛpām̐, “by grace”. So points back to the one whose grace is at work. Dayāla means “merciful”."
         },
         "dravau-sakala": {
           "source": "द्रवौ सकल कलिमल दहना",
@@ -887388,28 +887401,17 @@
         }
       },
       "lineEvidence": {
-        "jehi-sumirat": "Current whole-song reading: Repaired introductory relative construction and collective-subject verb agreement. Mapped him to jehi and remembering to sumirata. Same sung words; clearer, more natural English from the checked word meanings.",
+        "jehi-sumirat": "Current whole-song reading: Repaired introductory relative construction and collective-subject verb agreement. Mapped him to jehi and remembering to sumirata. Same sung words; clearer, more natural English from the checked word meanings. The performed जेहि is the object of remembering and सिधि is the subject of होई. Poddar p. 18 prints जो but explains it with जिन्हें स्मरण करनेसे. The dash lets Gaṇanāyaka in the next line identify the one remembered.",
         "muka-hoi": "Current whole-song reading: Repaired introductory relative construction and collective-subject verb agreement. Same sung words; clearer, more natural English from the checked word meanings.",
         "pangu-charhai": "Current whole-song reading: Repaired introductory relative construction and collective-subject verb agreement. Same sung words; clearer, more natural English from the checked word meanings.",
         "gananayaka": " Name-popup review 2026-12-06: 0 leader of the divine attendants (Ganesha) → leader of the divine attendants; Gaṇeśa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The sung Gaṇanāyaka uses a distinctive name of Gaṇeśa in an invocation. Preserve the name in English and explain its force in the linked words.",
         "gananayaka-karivara": " Name-popup review 2026-12-06: 0 leader of the divine attendants (Ganesha) → leader of the divine attendants; Gaṇeśa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The sung Gaṇanāyaka karivara badanā uses a distinctive name of Gaṇeśa in an invocation. Preserve the name in English and explain its force in the linked words.",
         "karau-anugraha": "Same sung words; clearer, more natural English from the checked word meanings.",
         "buddhi-rasi": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "jasu-kripa": "Printed Rāmcaritmānas (Gītā Press), Bālakāṇḍa sorṭhā 2: \"so dayāla\"; the recording fits it better (0.36 against 0.30).",
+        "jasu-kripa": "Printed Rāmcaritmānas (Gītā Press), Bālakāṇḍa sorṭhā 2: \"so dayāla\"; the recording fits it better (0.36 against 0.30). Poddar p. 18 reads जासु कृपाँ सो दयाल and expands the pair as जिनकी and वे. Give सो its answering pronoun sense. दयाल alone supplies merciful. The prior note instead assumed a single Sudayāla.",
         "dravau-sakala": "Same sung words; clearer, more natural English from the checked word meanings."
       },
       "featureDispositions": [
-        {
-          "facet": "themes",
-          "id": "theme.compassion",
-          "factor": 1,
-          "disposition": "retain",
-          "sourceLineIds": [
-            "jasu-kripa",
-            "dravau-sakala"
-          ],
-          "reason": "compassion remains supported by the performed passage: through whose grace, the profoundly compassionate one, / may he melt with compassion, the burner of all impurities of the Kali age."
-        },
         {
           "facet": "themes",
           "id": "theme.grace",
@@ -887431,16 +887433,6 @@
           "reason": "petition remains supported by the performed passage: may that very one bestow grace,"
         },
         {
-          "facet": "actions",
-          "id": "action.remembrance",
-          "factor": 1,
-          "disposition": "retain",
-          "sourceLineIds": [
-            "jehi-sumirat"
-          ],
-          "reason": "remembrance remains supported by the performed passage: By remembering him, perfection is attained,"
-        },
-        {
           "facet": "subjects",
           "id": "subject.ganesha",
           "factor": 1,
@@ -887450,6 +887442,28 @@
           ],
           "reason": "ganesha remains supported by the performed passage: Leader of the divine attendants, having the face of a noble elephant,",
           "role": "worship_focus"
+        },
+        {
+          "facet": "themes",
+          "id": "theme.compassion",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "jasu-kripa",
+            "dravau-sakala"
+          ],
+          "reason": "The prayer calls the giver of grace merciful and asks him to melt with pity."
+        },
+        {
+          "facet": "actions",
+          "id": "action.remembrance",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "jehi-sumirat",
+            "gananayaka-karivara"
+          ],
+          "reason": "The refrain links success with remembering the elephant-faced Gaṇanāyaka."
         }
       ]
     },
@@ -1246686,7 +1246700,7 @@
     "rama-rasa": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. I compared the drinker’s becoming deathless with the loss of the house in the next stanza and checked both uses in Rajasthani. The invitation, paradox of renunciation and desire for another draught remain intact."
       },
       "beforeLines": {
         "line-1": {
@@ -1248415,13 +1248429,13 @@
             },
             {
               "roman": "hōya",
-              "gloss": "being",
+              "gloss": "to be, to become",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "jāya",
-              "gloss": "becomes; is lost",
+              "gloss": "comes to be, with hōya",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -1249314,7 +1249328,7 @@
         "line-1": "2026-11-27: Honorific jiyō is rendered revered; retained the inherited torch-in-hand clause after rejecting an unsupported syntactic simplification. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-2": "2026-11-27: Contextual English and primary word senses reread together; retain the concrete image and improve natural phrasing. Same sung words; clearer, more natural English from the checked word meanings.",
         "refrain-1": "2026-11-27: Rasa is the sweet drink that the adjacent line explicitly says makes its drinker immortal. Nectar conveys that concrete contextual image; juice/essence stays as the literal gloss, without replacing it by an abstraction. Name-popup review 2026-12-06: 1 Rāma, the delightful Lord invoked here as the supreme divine reality; the name is also that of Rāma of Ayodhyā → delightful one; Supreme Divine Reality; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "refrain-2": "2026-11-27: Contextual English and primary word senses reread together; retain the concrete image and improve natural phrasing. Same sung words; clearer, more natural English from the checked word meanings.",
+        "refrain-2": "2026-11-27: Contextual English and primary word senses reread together; retain the concrete image and improve natural phrasing. Same sung words; clearer, more natural English from the checked word meanings. Lāḷas होणौ 1 and the note on completion under जावणौ 1 account for होय जाय as a single change of state. अमर supplies the result. Keep the paired link to becomes. जावणौ 3 and 6 support the different loss of home in line-3.",
         "line-3": "2026-11-27: Contextual English and primary word senses reread together; retain the concrete image and improve natural phrasing. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-4": "2026-11-27: Corpse is the direct concrete sense of maḍhō, preserving the paradox of a corpse devouring Death. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-5": "2026-11-27: Contextual English and primary word senses reread together; retain the concrete image and improve natural phrasing. Same sung words; clearer, more natural English from the checked word meanings.",
@@ -1249335,17 +1249349,6 @@
             "line-3"
           ],
           "reason": "detachment remains supported by the performed passage: I burned my house, O revered ascetic, putting the torch in hand. / Whoever you are, burn your own house, O revered ascetic; walk with us. / If the house is burned, the home is saved, O revered ascetic; if the house is kept, the home is lost."
-        },
-        {
-          "facet": "themes",
-          "id": "theme.liberation",
-          "factor": 1,
-          "disposition": "retain",
-          "sourceLineIds": [
-            "refrain-2",
-            "line-4"
-          ],
-          "reason": "liberation remains supported by the performed passage: it is exceedingly sweet, O revered ascetic; whoever drinks it becomes immortal. / I saw a wonder, O revered ascetic: a corpse devours Death."
         },
         {
           "facet": "themes",
@@ -1249378,6 +1249381,17 @@
           ],
           "reason": "rama remains supported by the performed passage: Indeed, the nectar of Rāma— / Indeed, the nectar of Rāma!",
           "role": "worship_focus"
+        },
+        {
+          "facet": "themes",
+          "id": "theme.liberation",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "refrain-2",
+            "line-4"
+          ],
+          "reason": "Drinking Rāma’s nectar makes the drinker deathless. Later a corpse devours Death."
         }
       ]
     },
@@ -1386577,7 +1386591,7 @@
             },
             {
               "roman": "daśaratha",
-              "gloss": "of Dasharatha [king of Ayodhya]",
+              "gloss": "of him whose chariot goes in ten directions; king of Ayodhyā and Rāma’s father; Daśaratha",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -1386723,12 +1386737,12 @@
         "nava-kanja-lochana": "Same sung words; clearer, more natural English from the checked word meanings.",
         "pata-peeta-manahu": "Same sung words; clearer, more natural English from the checked word meanings.",
         "bhaju-deena-bandhu": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "raghunanda-anandakanda": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "raghunanda-anandakanda": "Same sung words; clearer, more natural English from the checked word meanings. दशरथ नन्दनम् praises the son of Daśaratha. Tulasī Śabdakośa, दसरथ senses 1 and 3, gives the traditional ten directions of the chariot and the identity as Rāma’s father. Hindī Śabdasāgara, दशरथ, confirms the king of Ayodhyā. The popup now gives these names in IAST.",
         "mama-hridaya-kanja": "Same sung words; clearer, more natural English from the checked word meanings."
       },
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. Sanskrit wording, word meanings and English were rechecked on 2026-12-24 against grammar, dictionaries and the commentaries named in the line evidence; every retained feature was read against the corrected lines. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. Sanskrit wording, word meanings and English were rechecked on 2026-12-24 against grammar, dictionaries and the commentaries named in the line evidence; every retained feature was read against the corrected lines. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Read the hymn from its opening portrait to the appeal for Rāma to dwell in the heart. Only the popup for Daśaratha in the praise of Rāma as his son changes. The English and links remain intact. Checked the existing witnesses for beauty, mercy, praise, invitation and worship of Rāma."
       },
       "featureDispositions": [
         {
@@ -1386741,16 +1386755,6 @@
             "kandarpa-aganita"
           ],
           "reason": "Lotus features and beauty surpassing countless gods of love are explicit."
-        },
-        {
-          "facet": "themes",
-          "id": "theme.compassion",
-          "factor": 1,
-          "disposition": "retain",
-          "sourceLineIds": [
-            "shri-ramachandra-kripalu"
-          ],
-          "reason": "Rāmacandra is called compassionate and remover of worldly fear."
         },
         {
           "facet": "actions",
@@ -1386782,6 +1386786,17 @@
           ],
           "reason": "The mind is directed to worship Rāmacandra.",
           "role": "worship_focus"
+        },
+        {
+          "facet": "themes",
+          "id": "theme.compassion",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "shri-ramachandra-kripalu",
+            "bhaju-deena-bandhu"
+          ],
+          "reason": "Rāmacandra is the compassionate one who lifts the dread of birth and death and the friend of the poor."
         }
       ]
     },
@@ -1606935,7 +1606950,7 @@
     "japji-sahib": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines."
+        "reason": "Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Read the affected stanzas with Gurū Nānak’s repeated constructions and Sahib Singh’s Guru Granth Darpan. The prayer asks how to live under the One’s command. It treats what listening confers, the deeds one carries away, the limit of one’s own power and the grace by which the Name is known. Reviewed the earlier feature witnesses and the roles of named figures in the lists."
       },
       "beforeLines": {
         "s2700": {
@@ -1607051,6 +1607066,678 @@
             {
               "roman": "duāre",
               "gloss": "at the door",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "p57": {
+          "source": "ਕੀਟਾ ਅੰਦਰਿ ਕੀਟੁ ਕਰਿ ਦੋਸੀ ਦੋਸੁ ਧਰੇ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਕੀਟਾ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਅੰਦਰਿ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਕੀਟੁ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਕਰਿ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਦੋਸੀ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਦੋਸੁ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ਧਰੇ",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "kīṭā andari kīṭu kari dosī dosu dhare",
+          "english": "{3:He would make me }{2:a worm }{1:among }{0:worms }{6:and lay on me }{5:the guilt }{4:of sinners.}",
+          "words": [
+            {
+              "roman": "kīṭā",
+              "gloss": "worms",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "andari",
+              "gloss": "among",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kīṭu",
+              "gloss": "worm",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kari",
+              "gloss": "having made",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dosī",
+              "gloss": "offenders",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dosu",
+              "gloss": "guilt",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dhare",
+              "gloss": "assigns",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "p60": {
+          "source": "ਸੁਣਿਐ ਸਿਧ ਪੀਰ ਸੁਰਿ ਨਾਥ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਸੁਣਿਐ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਸਿਧ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਪੀਰ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਸੁਰਿ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਨਾਥ",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "suṇiai sidh pīr suri nāth",
+          "english": "{0:By listening, one comes to know }{1:the adepts, }{2:the spiritual guides, }{3:the gods, }{4:the masters of yoga.}",
+          "words": [
+            {
+              "roman": "suṇiai",
+              "gloss": "by listening",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sidh",
+              "gloss": "accomplished adepts",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pīr",
+              "gloss": "spiritual guides",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "suri",
+              "gloss": "gods",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "nāth",
+              "gloss": "masters of yoga",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "p66": {
+          "source": "ਸੁਣਿਐ ਈਸਰੁ ਬਰਮਾ ਇੰਦੁ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਸੁਣਿਐ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਈਸਰੁ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਬਰਮਾ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਇੰਦੁ",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "roman": "suṇiai īsaru baramā indu",
+          "english": "{0:By listening, one comes to know }{1:Śiva, }{2:Brahmā }{3:and Indra.}",
+          "words": [
+            {
+              "roman": "suṇiai",
+              "gloss": "by listening",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "īsaru",
+              "gloss": "Lord; Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "baramā",
+              "gloss": "Creator; Brahmā",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "indu",
+              "gloss": "king of the gods; Indra",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "p68": {
+          "source": "ਸੁਣਿਐ ਜੋਗ ਜੁਗਤਿ ਤਨਿ ਭੇਦ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਸੁਣਿਐ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਜੋਗ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਜੁਗਤਿ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਤਨਿ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਭੇਦ",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "suṇiai jog jugati tani bhed",
+          "english": "{0:By listening, one learns }{2:the way }{1:of union, }{4:the mysteries }{3:within the body.}",
+          "words": [
+            {
+              "roman": "suṇiai",
+              "gloss": "by listening",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jog",
+              "gloss": "union",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jugati",
+              "gloss": "way",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tani",
+              "gloss": "in the body",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhed",
+              "gloss": "mysteries",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "p79": {
+          "source": "ਸੁਣਿਐ ਸੇਖ ਪੀਰ ਪਾਤਿਸਾਹ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਸੁਣਿਐ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਸੇਖ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਪੀਰ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਪਾਤਿਸਾਹ",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "roman": "suṇiai sekh pīr pātisāh",
+          "english": "{0:By listening, one comes to know }{1:the Sufi elders, }{2:the spiritual guides, }{3:the sovereigns.}",
+          "words": [
+            {
+              "roman": "suṇiai",
+              "gloss": "by listening",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sekh",
+              "gloss": "Sufi elders",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pīr",
+              "gloss": "spiritual guides",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pātisāh",
+              "gloss": "sovereigns",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "p177": {
+          "source": "ਪੁੰਨੀ ਪਾਪੀ ਆਖਣੁ ਨਾਹਿ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਪੁੰਨੀ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਪਾਪੀ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਆਖਣੁ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਨਾਹਿ",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "roman": "puṃnī pāpī ākhaṇu nāhi",
+          "english": "{0:Virtue }{1:and sin }{3:do not come }{2:of saying so.}",
+          "words": [
+            {
+              "roman": "puṃnī",
+              "gloss": "virtuous",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pāpī",
+              "gloss": "sinner",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ākhaṇu",
+              "gloss": "saying so",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "nāhi",
+              "gloss": "not",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "p180": {
+          "source": "ਨਾਨਕ ਹੁਕਮੀ ਆਵਹੁ ਜਾਹੁ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਨਾਨਕ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਹੁਕਮੀ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਆਵਹੁ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਜਾਹੁ",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "roman": "nānak hukmī āvahu jāhu",
+          "english": "{0:O Nānak, }{1:by His command }{2:you come }{3:and go.}",
+          "words": [
+            {
+              "roman": "nānak",
+              "gloss": "the poet; Gurū Nānak",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hukmī",
+              "gloss": "by His command",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "āvahu",
+              "gloss": "you come",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jāhu",
+              "gloss": "you go",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "p187": {
+          "source": "ਸੁਅਸਤਿ ਆਥਿ ਬਾਣੀ ਬਰਮਾਉ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਸੁਅਸਤਿ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਆਥਿ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਬਾਣੀ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਬਰਮਾਉ",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "roman": "suasati āthi bāṇī baramāu",
+          "english": "{0:Hail to You, }{1:abundance, }{2:sacred speech }{3:and Brahmā!}",
+          "words": [
+            {
+              "roman": "suasati",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "āthi",
+              "gloss": "material abundance",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bāṇī",
+              "gloss": "utterance",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "baramāu",
+              "gloss": "Creator; Brahmā",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "p305": {
+          "source": "ਆਸਣੁ ਲੋਇ ਲੋਇ ਭੰਡਾਰ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਆਸਣੁ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਲੋਇ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਲੋਇ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਭੰਡਾਰ",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "roman": "āsaṇu loi loi bhaṇḍār",
+          "english": "{1:In world }{2:after world }{0:stand }{3:His storehouses.}",
+          "words": [
+            {
+              "roman": "āsaṇu",
+              "gloss": "seat",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "loi",
+              "gloss": "in a world",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "loi",
+              "gloss": "in every world",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhaṇḍār",
+              "gloss": "stores",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "p321": {
+          "source": "ਜੋਰੁ ਨ ਜੁਗਤੀ ਛੁਟੈ ਸੰਸਾਰੁ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਜੋਰੁ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਨ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਜੁਗਤੀ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਛੁਟੈ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਸੰਸਾਰੁ",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "joru na jugatī chuṭai saṃsāru",
+          "english": "{1:No }{0:power }{2:over the way }{3:to break free }{4:of the world.}",
+          "words": [
+            {
+              "roman": "joru",
+              "gloss": "power",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "na",
+              "gloss": "no",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jugatī",
+              "gloss": "over the way",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "chuṭai",
+              "gloss": "to break free",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "saṃsāru",
+              "gloss": "world",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -1607179,10 +1607866,692 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "p57": {
+          "source": "ਕੀਟਾ ਅੰਦਰਿ ਕੀਟੁ ਕਰਿ ਦੋਸੀ ਦੋਸੁ ਧਰੇ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਕੀਟਾ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਅੰਦਰਿ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਕੀਟੁ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਕਰਿ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਦੋਸੀ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਦੋਸੁ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ਧਰੇ",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "kīṭā andari kīṭu kari dosī dosu dhare",
+          "english": "{3:He would count me }{2:a worm }{1:among }{0:worms }{6:and hold me }{4:guilty }{5:of wrongdoing.}",
+          "words": [
+            {
+              "roman": "kīṭā",
+              "gloss": "worms",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "andari",
+              "gloss": "among",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kīṭu",
+              "gloss": "worm",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kari",
+              "gloss": "reckoning as",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dosī",
+              "gloss": "guilty",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dosu",
+              "gloss": "fault, wrongdoing",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dhare",
+              "gloss": "lays to my charge",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "p60": {
+          "source": "ਸੁਣਿਐ ਸਿਧ ਪੀਰ ਸੁਰਿ ਨਾਥ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਸੁਣਿਐ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਸਿਧ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਪੀਰ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਸੁਰਿ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਨਾਥ",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "suṇiai sidh pīr suri nāth",
+          "english": "{0:By listening, one rises to the rank of }{1:the adepts, }{2:the spiritual guides, }{3:the gods, }{4:the masters of yoga.}",
+          "words": [
+            {
+              "roman": "suṇiai",
+              "gloss": "by listening",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sidh",
+              "gloss": "accomplished adepts",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pīr",
+              "gloss": "spiritual guides",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "suri",
+              "gloss": "gods",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "nāth",
+              "gloss": "masters of yoga",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "p66": {
+          "source": "ਸੁਣਿਐ ਈਸਰੁ ਬਰਮਾ ਇੰਦੁ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਸੁਣਿਐ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਈਸਰੁ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਬਰਮਾ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਇੰਦੁ",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "roman": "suṇiai īsaru baramā indu",
+          "english": "{0:By listening, one rises to the rank of }{1:Śiva, }{2:Brahmā }{3:and Indra.}",
+          "words": [
+            {
+              "roman": "suṇiai",
+              "gloss": "by listening",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "īsaru",
+              "gloss": "Lord; Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "baramā",
+              "gloss": "Creator; Brahmā",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "indu",
+              "gloss": "king of the gods; Indra",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "p68": {
+          "source": "ਸੁਣਿਐ ਜੋਗ ਜੁਗਤਿ ਤਨਿ ਭੇਦ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਸੁਣਿਐ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਜੋਗ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਜੁਗਤਿ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਤਨਿ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਭੇਦ",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "suṇiai jog jugati tani bhed",
+          "english": "{0:By listening, one learns }{2:the way }{1:of union, }{4:the mysteries }{3:within the body.}",
+          "words": [
+            {
+              "roman": "suṇiai",
+              "gloss": "by listening",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jog",
+              "gloss": "yoga, union with the Divine",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jugati",
+              "gloss": "way",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tani",
+              "gloss": "in the body",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhed",
+              "gloss": "mysteries",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "p79": {
+          "source": "ਸੁਣਿਐ ਸੇਖ ਪੀਰ ਪਾਤਿਸਾਹ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਸੁਣਿਐ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਸੇਖ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਪੀਰ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਪਾਤਿਸਾਹ",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "roman": "suṇiai sekh pīr pātisāh",
+          "english": "{0:By listening, one rises to the rank of }{1:the Sufi elders, }{2:the spiritual guides, }{3:the sovereigns.}",
+          "words": [
+            {
+              "roman": "suṇiai",
+              "gloss": "by listening",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sekh",
+              "gloss": "Sufi elders",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pīr",
+              "gloss": "spiritual guides",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pātisāh",
+              "gloss": "sovereigns",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "p177": {
+          "source": "ਪੁੰਨੀ ਪਾਪੀ ਆਖਣੁ ਨਾਹਿ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਪੁੰਨੀ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਪਾਪੀ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਆਖਣੁ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਨਾਹਿ",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "roman": "puṃnī pāpī ākhaṇu nāhi",
+          "english": "{2:Calling you }{0:virtuous }{1:or sinful }{3:does not make you so.}",
+          "words": [
+            {
+              "roman": "puṃnī",
+              "gloss": "virtuous",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pāpī",
+              "gloss": "sinful",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ākhaṇu",
+              "gloss": "calling, naming",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "nāhi",
+              "gloss": "not",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "p180": {
+          "source": "ਨਾਨਕ ਹੁਕਮੀ ਆਵਹੁ ਜਾਹੁ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਨਾਨਕ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਹੁਕਮੀ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਆਵਹੁ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਜਾਹੁ",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "roman": "nānak hukmī āvahu jāhu",
+          "english": "{0:O Nānak, }{1:by His command }{2:you come }{3:and go, }{2,3:life after life.}",
+          "words": [
+            {
+              "roman": "nānak",
+              "gloss": "the poet; Gurū Nānak",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hukmī",
+              "gloss": "by His command",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "āvahu",
+              "gloss": "you come into life",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jāhu",
+              "gloss": "you depart in death",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "p187": {
+          "source": "ਸੁਅਸਤਿ ਆਥਿ ਬਾਣੀ ਬਰਮਾਉ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਸੁਅਸਤਿ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਆਥਿ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਬਾਣੀ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਬਰਮਾਉ",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "roman": "suasati āthi bāṇī baramāu",
+          "english": "{0:Hail to You! }{1,2,3:You are }{1:abundance, }{2:sacred speech }{3:and Brahmā.}",
+          "words": [
+            {
+              "roman": "suasati",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "āthi",
+              "gloss": "material abundance",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bāṇī",
+              "gloss": "sacred utterance",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "baramāu",
+              "gloss": "Creator; Brahmā",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "p305": {
+          "source": "ਆਸਣੁ ਲੋਇ ਲੋਇ ਭੰਡਾਰ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਆਸਣੁ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਲੋਇ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਲੋਇ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਭੰਡਾਰ",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "roman": "āsaṇu loi loi bhaṇḍār",
+          "english": "{1:In world }{2:after world }{0:stand }{3:His storehouses.}",
+          "words": [
+            {
+              "roman": "āsaṇu",
+              "gloss": "place, seat",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "loi",
+              "gloss": "in a world",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "loi",
+              "gloss": "in every world",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhaṇḍār",
+              "gloss": "storehouses",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "p321": {
+          "source": "ਜੋਰੁ ਨ ਜੁਗਤੀ ਛੁਟੈ ਸੰਸਾਰੁ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਜੋਰੁ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਨ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਜੁਗਤੀ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਛੁਟੈ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਸੰਸਾਰੁ",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "joru na jugatī chuṭai saṃsāru",
+          "english": "{1:No }{0:power of our own }{2:to follow the way }{3:that ends }{4:the cycle of birth and death.}",
+          "words": [
+            {
+              "roman": "joru",
+              "gloss": "power",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "na",
+              "gloss": "no",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jugatī",
+              "gloss": "in following a way of life",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "chuṭai",
+              "gloss": "comes to an end",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "saṃsāru",
+              "gloss": "the cycle of birth and death",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
-        "s2700": "Same sung words; clearer, more natural English from the checked word meanings."
+        "s2700": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "p57": "Ang 2, Japjī 7. In Sahib Singh’s reading the speaker counts for as little as a worm despite his fame and is held at fault himself. ਦੋਸੀ describes the accused and ਦੋਸੁ gives the charge. No possession or transfer of other people’s guilt is expressed.",
+        "p60": "Ang 2, Japjī 8. The list after ਸੁਣਿਐ supplies no finite verb. Sahib Singh reads ਪਦਵੀ ਪਾ ਲੈਂਦੇ ਹਨ, the listener attains the standing of these figures. This supplies the sense of the clause without treating it as a lexical definition of listening. The next lists of places have a different construction.",
+        "p66": "Ang 2, Japjī 9. Sahib Singh understands the listener to attain the standing of Śiva, Brahmā and Indra, as with the adepts in the preceding stanza. The following line also gives a change in the listener, even the wicked now voice praise.",
+        "p68": "Ang 2, Japjī 9. ਜੋਗ ਜੁਗਤਿ is the means of yoga. Sahib Singh explains it as ਪ੍ਰਭੂ-ਮੇਲ ਦੀ ਜੁਗਤੀ, the way to union with the Divine. The popup clarifies the object of union and keeps the resonance of yoga beside the mysteries within the body.",
+        "p79": "Ang 3, Japjī 11. As in the earlier lists of persons, Sahib Singh supplies attainment of the elders’, guides’ and sovereigns’ standing. The verse goes on to tell how the blind find their way.",
+        "p177": "Ang 4, Japjī 20. The parallel ਪੁੰਨੀ and ਪਾਪੀ qualify the person. Maya Singh gives the adjective sinful for ਪਾਪੀ. Sahib Singh reads ਆਖਣੁ as naming or saying. The next lines address the person whose deeds and harvest matter more than any label.",
+        "p180": "Ang 4, Japjī 20. Sahib Singh interprets the second-person pair ਆਵਹੁ ਜਾਹੁ as repeated birth and death under His command. The recorded deeds and the fruit of one’s own sowing govern this reading. The recurrence belongs to both verbs together.",
+        "p187": "Ang 4, Japjī 21. The speaker addresses the One whose virtues make worship possible. Sahib Singh supplies ਤੂੰ ਆਪ ਹੀ with each of the three expressions. The shared English predicate keeps the same addressee as the lines on either side.",
+        "p305": "Ang 7, Japjī 31. Sahib Singh construes ਆਸਣੁ ਭੰਡਾਰ as the place of the stores. In each world the storehouses stand where He has already put what they contain. Keep the existing English and align the two popups with it.",
+        "p321": "Ang 7, Japjī 33. Sahib Singh takes ਜੁਗਤੀ as a way of life, ਛੁਟੈ as coming to an end and ਸੰਸਾਰੁ as birth and death. The refrain denies power of our own and the next line names the One who holds it. Contrast Ang 71, where ਉਪਾਇਆ makes the same ਸੰਸਾਰੁ the world brought into being."
       },
       "featureDispositions": [
         {
@@ -1661623,7 +1662992,7 @@
     "rama-stuti-by-shiva": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features."
+        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Śiva praises Rāma, asks him for shelter and describes how the sages serve him. I checked the words surrounding each plea against the Uttarakāṇḍa hymn before dohā 14, including the recurrence of bhava in the images of ocean and sickness. The references to the Goddess identify Rāma or the speaker."
       },
       "beforeLines": {
         "warrior": {
@@ -1661841,6 +1663210,222 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "glory": {
+          "source": "जय राम रमारमनं समनं भव ताप भयाकुल पाहि जनं",
+          "sourceLanguage": "awa",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "रमा",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "रमनं",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "समनं",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "भव",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ताप",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "भया",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "कुल",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "पाहि",
+              "wordIndices": [
+                9
+              ]
+            },
+            {
+              "text": "जनं",
+              "wordIndices": [
+                10
+              ]
+            }
+          ],
+          "roman": "jaya rāma ramāramanaṃ samanaṃ bhava tāpa bhayākula pāhi janaṃ",
+          "english": "{0:Glory to you, }{1:Rāma, }{3:beloved of }{2:Ramā, }{4:who quell affliction! }{9:Protect }{10:this servant, }{8:distraught with }{7:fear }{6:and the burning pain }{5:of birth and death.}",
+          "words": [
+            {
+              "roman": "jaya",
+              "gloss": "glory",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rāma",
+              "gloss": "Delightful One; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ramā",
+              "gloss": "Delight; Lakṣmī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ramanaṃ",
+              "gloss": "Beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "samanaṃ",
+              "gloss": "One Who Quells Affliction; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhava",
+              "gloss": "worldly existence, birth and death",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tāpa",
+              "gloss": "burning distress",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhay",
+              "gloss": "fear",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ākula",
+              "gloss": "distraught",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pāhi",
+              "gloss": "protect",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "janaṃ",
+              "gloss": "this servant",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "sages": {
+          "source": "मुनि त्यागत जोग भरोस सदा",
+          "sourceLanguage": "awa",
+          "sourceWords": [
+            {
+              "text": "मुनि",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "त्यागत",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "जोग",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "भरोस",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "सदा",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "muni tyāgata joga bharosa sadā",
+          "english": "{0:those sages who }{1:give up }{4:forever }{3:their reliance }{2:on spiritual discipline.}",
+          "words": [
+            {
+              "roman": "muni",
+              "gloss": "sages",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tyāgata",
+              "gloss": "give up",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "joga",
+              "gloss": "spiritual discipline",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bharosa",
+              "gloss": "reliance",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sadā",
+              "gloss": "always",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "afterLines": {
@@ -1661874,7 +1663459,7 @@
             }
           ],
           "roman": "raghubīra mahā ranadhīra aje",
-          "english": "{0:Raghuvīra, }{1:great One }{2:steadfast in battle, }{3:Unborn One!}",
+          "english": "{0:Raghuvīra, }{1:great One }{2:steadfast in battle, }{3:Invincible One!}",
           "words": [
             {
               "roman": "raghubīra",
@@ -1661896,7 +1663481,7 @@
             },
             {
               "roman": "aje",
-              "gloss": "O Unborn One; Rāma",
+              "gloss": "O Invincible One; Rāma",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -1662059,12 +1663644,230 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "glory": {
+          "source": "जय राम रमारमनं समनं भव ताप भयाकुल पाहि जनं",
+          "sourceLanguage": "awa",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "रमा",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "रमनं",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "समनं",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "भव",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ताप",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "भया",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "कुल",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "पाहि",
+              "wordIndices": [
+                9
+              ]
+            },
+            {
+              "text": "जनं",
+              "wordIndices": [
+                10
+              ]
+            }
+          ],
+          "roman": "jaya rāma ramāramanaṃ samanaṃ bhava tāpa bhayākula pāhi janaṃ",
+          "english": "{0:Glory to you, }{1:Rāma, }{3:beloved of }{2:Ramā, }{4:who soothe }{6:the burning pain }{5:of birth and death! }{9:Protect }{10:this servant, }{8:distraught with }{7:fear.}",
+          "words": [
+            {
+              "roman": "jaya",
+              "gloss": "glory",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rāma",
+              "gloss": "Delightful One; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ramā",
+              "gloss": "Delight; Lakṣmī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ramanaṃ",
+              "gloss": "Beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "samanaṃ",
+              "gloss": "one who stills the burning pain of birth and death; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhava",
+              "gloss": "the cycle of birth and death",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tāpa",
+              "gloss": "burning pain",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhay",
+              "gloss": "fear",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ākula",
+              "gloss": "distraught",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pāhi",
+              "gloss": "protect",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "janaṃ",
+              "gloss": "this servant",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "sages": {
+          "source": "मुनि त्यागत जोग भरोस सदा",
+          "sourceLanguage": "awa",
+          "sourceWords": [
+            {
+              "text": "मुनि",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "त्यागत",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "जोग",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "भरोस",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "सदा",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "muni tyāgata joga bharosa sadā",
+          "english": "{0:those sages who }{1:give up }{4:forever }{3:their reliance }{2:on yoga.}",
+          "words": [
+            {
+              "roman": "muni",
+              "gloss": "sages",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tyāgata",
+              "gloss": "give up",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "joga",
+              "gloss": "yoga, the discipline of concentration and meditation",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bharosa",
+              "gloss": "reliance",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sadā",
+              "gloss": "for ever",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
-        "warrior": "Śiva calls on Raghuvīra just before saying he repeats Hari’s name. Keep the distinct praise of steadfastness in battle.",
+        "warrior": "Śiva calls on Raghuvīra just before saying he repeats Hari’s name. Keep the distinct praise of steadfastness in battle. The Tulasī entry अजे and Śabdasāgara अजे 3 cite this line under अजेय. Poddar p. 924 and Rāmabhadrācārya, Uttara 9, likewise pair invincibility with steadfastness in battle. Keep the existing address Raghuvīra.",
         "uproot": "Raghunanda directly precedes an imperative asking Rāma to uproot the opposites. Distinguish this call from Raghuvīra above.",
-        "boon": "Śrīraṅga closes the direct petition. The preceding śrīramana already gives the relationship to Śrī."
+        "boon": "Śrīraṅga closes the direct petition. The preceding śrīramana already gives the relationship to Śrī.",
+        "glory": "Poddar, Mānas p. 923, joins भव ताप to समनं across the verse break and explains it as the pain of birth and death. Rāmabhadrācārya, Uttara stanza 1, likewise leaves भयाकुल with जनं. The servant fears, and Rāma soothes the burning pain. Keep the distinct long vowels of Rāma and Ramā.",
+        "sages": "Poddar p. 924 takes सदा with the giving up of reliance on yoga. Rāmabhadrācārya, Uttara 7–8, also specifies योग का भरोसा. The sages still observe a vow and serve lovingly. Tulasī Śabdakośa, जोग under चित्त की एकाग्रता, supports the narrower practice sense."
       },
       "featureDispositions": [
         {
@@ -1662111,17 +1663914,6 @@
         },
         {
           "facet": "actions",
-          "id": "action.praise",
-          "factor": 1,
-          "disposition": "retain",
-          "reason": "Śiva humbly seeks Rāma’s shelter, repeats his name, praises the sages’ service at his feet and asks for unfailing devotion.",
-          "sourceLineIds": [
-            "glory",
-            "warrior"
-          ]
-        },
-        {
-          "facet": "actions",
           "id": "action.remembrance",
           "factor": 1,
           "disposition": "retain",
@@ -1662141,6 +1663933,17 @@
             "glory",
             "kailasa"
           ]
+        },
+        {
+          "facet": "actions",
+          "id": "action.praise",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "glory",
+            "warrior"
+          ],
+          "reason": "Śiva cries glory to Rāma as Ramā’s beloved and hails Raghuvīra as invincible in battle."
         }
       ]
     },
@@ -1694383,6 +1696186,534 @@
             "birth"
           ],
           "reason": "रामकृष्ण मेरे names the one teacher addressed directly in the recurring appeal."
+        }
+      ]
+    },
+    "siddha-chaupaiyan": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "Read the collected couplets including both halves of the saying on judgment, compared the parallel in Sundarakāṇḍa and checked the consequences for the existing themes, petitions, praise and objects of worship. The change concerns the outcome of poor judgment."
+      },
+      "beforeLines": {
+        "folly": {
+          "source": "जहाँ कुमति तहँ विपति निदाना",
+          "sourceLanguage": "awa",
+          "sourceWords": [
+            {
+              "text": "जहाँ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "कुमति",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "तहँ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "विपति",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "निदाना",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "jahā̃ kumati tahã vipati nidānā",
+          "english": "{0:Where }{1:poor judgment prevails, }{2:there lies }{4:the root }{3:of misfortune.}",
+          "words": [
+            {
+              "roman": "jahā̃",
+              "gloss": "where",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kumati",
+              "gloss": "poor judgment",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tahã",
+              "gloss": "there",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vipati",
+              "gloss": "misfortune",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "nidānā",
+              "gloss": "source, root cause",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "afterLines": {
+        "folly": {
+          "source": "जहाँ कुमति तहँ विपति निदाना",
+          "sourceLanguage": "awa",
+          "sourceWords": [
+            {
+              "text": "जहाँ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "कुमति",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "तहँ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "विपति",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "निदाना",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "jahā̃ kumati tahã vipati nidānā",
+          "english": "{0:Where }{1:poor judgment prevails, }{2:there }{3:misfortune comes }{4:in the end.}",
+          "words": [
+            {
+              "roman": "jahā̃",
+              "gloss": "where",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kumati",
+              "gloss": "poor judgment",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tahã",
+              "gloss": "there",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vipati",
+              "gloss": "misfortune",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "nidānā",
+              "gloss": "in the end, as a result",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "lineEvidence": {
+        "folly": "Tulasī Śabdakośa, निदाना sense 2, cites this very verse for अन्त, फल, परिणाम. Gita Press 81, Sundarakāṇḍa before dohā 40, stanza 3, reads परिणाममें विपत्ति. In the pair with wisdom, good judgment brings prosperity and poor judgment ends in misfortune."
+      },
+      "featureDispositions": [
+        {
+          "facet": "themes",
+          "id": "theme.divine_presence",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "whole",
+            "everywhere",
+            "manifest"
+          ],
+          "reason": "Sītā and Rāma pervade the world. The couplet on Hari speaks of his presence everywhere and his appearance through love."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.ethical_conduct",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "help",
+            "harm",
+            "wisdom",
+            "folly"
+          ],
+          "reason": "The singer sets helping others against inflicting suffering and contrasts the consequences of good and poor judgment."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.grace",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "grow",
+            "grace",
+            "mercy"
+          ],
+          "reason": "Grace deepens the singer’s love, makes the company of the good accessible and is promised to the worshipper."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.humility",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "poet",
+            "sing",
+            "poetry"
+          ],
+          "reason": "The singer disclaims poetic skill and accepts the limits of his understanding in singing Rāma’s virtues."
+        },
+        {
+          "facet": "actions",
+          "id": "action.petition",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "trouble",
+            "favor",
+            "pray"
+          ],
+          "reason": "Direct requests ask for relief from distress and grace to sing the Lord’s praises day and night."
+        },
+        {
+          "facet": "actions",
+          "id": "action.praise",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "home",
+            "wind",
+            "uproot",
+            "close"
+          ],
+          "reason": "The singer praises the one who takes misfortune away, praises the son of the Wind and closes with cries of victory."
+        },
+        {
+          "facet": "subjects",
+          "id": "subject.hanuman",
+          "role": "worship_focus",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "wind",
+            "uproot"
+          ],
+          "reason": "The brief address to the son of the Wind praises Hanumān directly as the one who uproots misfortune. It is a distinct moment of worship in the collection."
+        },
+        {
+          "facet": "subjects",
+          "id": "subject.rama",
+          "role": "worship_focus",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "whole",
+            "feet",
+            "leave",
+            "close"
+          ],
+          "reason": "Rāma pervades the world with Sītā, receives worship and is acclaimed by name in the closing refrain."
+        },
+        {
+          "facet": "subjects",
+          "id": "subject.sita",
+          "role": "worship_focus",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "whole",
+            "bow",
+            "feet",
+            "grow",
+            "close"
+          ],
+          "reason": "The singer bows to the world pervaded by Sītā and Rāma, asks for growing love at both their feet and acclaims them together."
+        }
+      ]
+    },
+    "guru-meri-pooja": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "Compared the repeated crossing line with Gurū Arjan’s Gond hymn on Ang 864 and the lines on freedom and rescue in this performance. Only the gloss of ਭਵ changes. The reading of the preceding noun in the recording requires a separate hearing. Reviewed the petitions of service and surrender and the framing voices of Mīrābāī and Bullhe Śāh."
+      },
+      "beforeLines": {
+        "l18": {
+          "source": "ਗੁਰੁ ਬਹੁਤ ਤਾਰੇ ਭਵ ਪਾਰਿ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਗੁਰੁ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਬਹੁਤ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਤਾਰੇ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਭਵ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਪਾਰਿ",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "guru bahut tāre bhav pāri",
+          "english": "{0:The Guru }{2:carries }{1:many }{4:to the far shore }{3:of the ocean of existence.}",
+          "words": [
+            {
+              "roman": "guru",
+              "gloss": "spiritual teacher",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bahut",
+              "gloss": "many",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tāre",
+              "gloss": "carries over",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhav",
+              "gloss": "ocean of worldly existence",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pāri",
+              "gloss": "to the far shore",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "afterLines": {
+        "l18": {
+          "source": "ਗੁਰੁ ਬਹੁਤ ਤਾਰੇ ਭਵ ਪਾਰਿ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਗੁਰੁ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਬਹੁਤ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਤਾਰੇ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਭਵ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਪਾਰਿ",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "guru bahut tāre bhav pāri",
+          "english": "{0:The Guru }{2:carries }{1:many }{4:to the far shore }{3:of the ocean of existence.}",
+          "words": [
+            {
+              "roman": "guru",
+              "gloss": "spiritual teacher",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bahut",
+              "gloss": "many",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tāre",
+              "gloss": "carries over",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhav",
+              "gloss": "worldly existence, an ocean of birth and death",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pāri",
+              "gloss": "to the far shore",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "lineEvidence": {
+        "l18": "In ਤਾਰੇ ਭਵ ਪਾਰਿ the Guru carries people to the far shore. Sahib Singh on Ang 864 explicitly glosses ਭਵ as ਸੰਸਾਰ-ਸਮੁੰਦਰ. Release from Yama follows and gives the crossing its force as deliverance from birth and death. The text on Ang 864 reads ਬੋਹਿਥੁ, a ship, where the reader has ਬਹੁਤ, many. That difference does not affect ਭਵ. The popup leaves the variant and the English line untouched."
+      },
+      "featureDispositions": [
+        {
+          "facet": "themes",
+          "id": "theme.humility",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "l22",
+            "l23"
+          ],
+          "reason": "The speaker finds no virtue in the fold of her garment and asks what she can claim with pride."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.liberation",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "l15",
+            "l18",
+            "l19"
+          ],
+          "reason": "The free Guru ferries others across. Service releases the devotee from Yama."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.longing",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "l8",
+            "l28",
+            "l29"
+          ],
+          "reason": "The Guru’s sight sustains life. Without a meeting with the guide, the speaker can only weep on the bank."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.refuge",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "l10",
+            "l16",
+            "l17"
+          ],
+          "reason": "The speaker stands with hands joined and knows no refuge beyond the Guru."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.service",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "l7",
+            "l9",
+            "l31"
+          ],
+          "reason": "The devotee serves and washes the Guru’s feet. The close returns to the benefit of this service."
+        },
+        {
+          "facet": "actions",
+          "id": "action.praise",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "l4",
+            "l5",
+            "l6"
+          ],
+          "reason": "The recurring praise identifies the Guru with Govinda, the Almighty and the unfathomable radiant Lord."
+        },
+        {
+          "facet": "actions",
+          "id": "action.remembrance",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "l11",
+            "l12"
+          ],
+          "reason": "The devotee repeats the Name day after day and meditates on the Guru in the heart."
+        },
+        {
+          "facet": "subjects",
+          "id": "subject.guru",
+          "factor": 1,
+          "role": "worship_focus",
+          "disposition": "retain",
+          "sourceLineIds": [
+            "l4",
+            "l7",
+            "l16"
+          ],
+          "reason": "The song makes the Guru the object of worship and the one at whose feet the devotee serves and takes refuge."
         }
       ]
     }

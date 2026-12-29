@@ -112,7 +112,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya rāma ramāramanaṃ samanaṃ bhava tāpa bhayākula pāhi janaṃ",
-    "english": "{0:Glory to you, }{1:Rāma, }{3:beloved of }{2:Ramā, }{4:who quell affliction! }{9:Protect }{10:this servant, }{8:distraught with }{7:fear }{6:and the burning pain }{5:of birth and death.}",
+    "english": "{0:Glory to you, }{1:Rāma, }{3:beloved of }{2:Ramā, }{4:who soothe }{6:the burning pain }{5:of birth and death! }{9:Protect }{10:this servant, }{8:distraught with }{7:fear.}",
     "words": [
       {
         "roman": "jaya",
@@ -140,19 +140,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "samanaṃ",
-        "gloss": "One Who Quells Affliction; Rāma",
+        "gloss": "one who stills the burning pain of birth and death; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhava",
-        "gloss": "worldly existence, birth and death",
+        "gloss": "the cycle of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tāpa",
-        "gloss": "burning distress",
+        "gloss": "burning pain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2044,7 +2044,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "muni tyāgata joga bharosa sadā",
-    "english": "{0:those sages who }{1:give up }{4:forever }{3:their reliance }{2:on spiritual discipline.}",
+    "english": "{0:those sages who }{1:give up }{4:forever }{3:their reliance }{2:on yoga.}",
     "words": [
       {
         "roman": "muni",
@@ -2060,7 +2060,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "joga",
-        "gloss": "spiritual discipline",
+        "gloss": "yoga, the discipline of concentration and meditation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2072,7 +2072,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sadā",
-        "gloss": "always",
+        "gloss": "for ever",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2458,7 +2458,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raghubīra mahā ranadhīra aje",
-    "english": "{0:Raghuvīra, }{1:great One }{2:steadfast in battle, }{3:Unborn One!}",
+    "english": "{0:Raghuvīra, }{1:great One }{2:steadfast in battle, }{3:Invincible One!}",
     "words": [
       {
         "roman": "raghubīra",
@@ -2480,7 +2480,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aje",
-        "gloss": "O Unborn One; Rāma",
+        "gloss": "O Invincible One; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
