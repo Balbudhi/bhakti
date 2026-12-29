@@ -1094,7 +1094,13 @@ def preflight_reviews(slugs):
                 changed = passage_review.reader_hash(reader) != passage_review.reader_hash(old)
             if changed and not draft:
                 languages = reader["SONG_META"].get("languages", [])
+                sections = {}
+                for event in reader["SONG_SEQUENCE"]:
+                    sections.setdefault(event["ref"], set()).add(event.get("section"))
                 for ref, line in reader["SONG_LINES"].items():
+                    # Some legacy instrumental rows display wordless vocalization.
+                    if sections.get(ref) == {"instrumental"} and not line.get("source") and not line.get("sourceWords"):
+                        continue
                     if line.get("words") and not line_language(line, languages):
                         problems.append(f"{slug}/{ref}: confirm the line language before release")
             problems.extend(passage_review.check(slug, reader, WORK, required=changed or draft))

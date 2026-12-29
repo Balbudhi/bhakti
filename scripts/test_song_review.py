@@ -107,6 +107,22 @@ class Release(unittest.TestCase):
         with self.assertRaisesRegex(SystemExit, 'missing passage review'):
             song.preflight_reviews(['live'])
 
+    def test_wordless_instrumental_has_no_lexical_language(self):
+        slug = "aisa-pyar-baha-de-maiya"
+        reader = passage_review.load_reader(slug, self.project)
+        self.assertEqual(reader["SONG_SEQUENCE"][18]["ref"], "alap")
+        path = self.root / "songs" / slug / "data.js"
+        path.parent.mkdir(parents=True)
+        def write():
+            path.write_text("".join(f"window.{k}={json.dumps(v)};\n" for k,v in reader.items()))
+            self.approve(slug)
+        write()
+        song.preflight_reviews([slug])
+        reader["SONG_SEQUENCE"][18]["section"] = "verse"
+        write()
+        with self.assertRaisesRegex(SystemExit, "confirm the line language"):
+            song.preflight_reviews([slug])
+
     def test_direct_edit_overwritten_by_new_draft(self):
         self.draft(GOOD)
         self.approve('new', True)

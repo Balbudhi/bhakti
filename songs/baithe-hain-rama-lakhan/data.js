@@ -977,7 +977,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dhāvani navani bilokani bithakani",
-    "english": "{0:The running, }{1:the stooping, }{2:the glancing, }{3:the stopping for breath}",
+    "english": "{0:The running, }{1:the stooping, }{2:the glancing, }{3:the pauses}",
     "words": [
       {
         "roman": "dhāvani",
@@ -999,7 +999,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bithakani",
-        "gloss": "way of stopping, tired",
+        "gloss": "pausing, stopping",
         "concept_key": "",
         "preserve_in_english": false
       }

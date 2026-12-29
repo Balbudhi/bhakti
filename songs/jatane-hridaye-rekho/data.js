@@ -671,7 +671,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jñān naẏane praharī rekho",
-    "english": "{3:Keep }{2:a watchman }{1:at the eye }{0:of knowledge.}",
+    "english": "{3:Keep }{1:the eye }{0:of knowledge }{2:as your watchman.}",
     "words": [
       {
         "roman": "jñān",
@@ -681,13 +681,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "naẏane",
-        "gloss": "at the eye",
+        "gloss": "the eye",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "praharī",
-        "gloss": "watchman",
+        "gloss": "as your watchman",
         "concept_key": "",
         "preserve_in_english": false
       },

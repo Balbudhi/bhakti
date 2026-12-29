@@ -1306,7 +1306,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāth",
-        "gloss": "Lord; the ascetic addressing Pārvatī; Śiva",
+        "gloss": "Lord; the ascetic Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5602,7 +5602,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāth",
-        "gloss": "Lord; the ascetic addressing Pārvatī; Śiva",
+        "gloss": "Lord; the ascetic Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5686,7 +5686,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāth",
-        "gloss": "Lord; the ascetic addressing Pārvatī; Śiva",
+        "gloss": "Lord; the ascetic Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5962,7 +5962,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāth",
-        "gloss": "Lord; the ascetic addressing Pārvatī; Śiva",
+        "gloss": "Lord; the ascetic Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10312,13 +10312,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "tere",
-        "gloss": "with you",
+        "gloss": "your",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rūp",
-        "gloss": "form, appearance",
+        "gloss": "forms, appearances",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10390,7 +10390,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rūp",
-        "gloss": "form, appearance",
+        "gloss": "forms, appearances",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10900,7 +10900,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gavarajā",
-        "gloss": "Daughter of the Mountain; the bride speaking to Śiva; Pārvatī",
+        "gloss": "Daughter of the Mountain; bride addressed here; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10954,7 +10954,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gavarajā",
-        "gloss": "Daughter of the Mountain; the bride speaking to Śiva; Pārvatī",
+        "gloss": "Daughter of the Mountain; bride addressed here; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12586,7 +12586,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāth",
-        "gloss": "Lord; the ascetic addressing Pārvatī; Śiva",
+        "gloss": "Lord; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },

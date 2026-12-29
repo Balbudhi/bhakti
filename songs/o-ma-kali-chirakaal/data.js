@@ -96,7 +96,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o mā kālī cirakāli saṅ sājāli e saṃsāre",
-    "english": "{0:O }{1:Mother }{2:Kālī, }{3:all along }{5:you have dressed me as }{4:a clown }{6,7:in this world.}",
+    "english": "{0:O }{1:Mother }{2:Kālī, }{3:all along }{5:you have dressed me as }{4:a clown }{7:in }{6:this }{7:round of life.}",
     "words": [
       {
         "roman": "o",
@@ -142,7 +142,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃsāre",
-        "gloss": "in the world",
+        "gloss": "in the round of life, taking form after form",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -210,7 +210,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "e saṅ sājāẏ nāiko majā sājā pāi mā antare",
-    "english": "{3:There is no }{4:fun }{0,2:in this business of playing }{1:the clown. }{7:Mother, }{6:I suffer }{5:punishment }{8:within.}",
+    "english": "{3:There is no }{4:fun }{2:in dressing up as }{0:this }{1:clown. }{7:Mother, }{6:I suffer }{5:punishment }{8:within.}",
     "words": [
       {
         "roman": "e",
@@ -226,7 +226,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sājāẏ",
-        "gloss": "in dressing as",
+        "gloss": "in dressing up as",
         "concept_key": "",
         "preserve_in_english": false
       },

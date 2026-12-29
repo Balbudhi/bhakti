@@ -548,7 +548,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktārjan yugal caraṇ",
-    "english": "{1:Your two }{2:feet, }{0:won by devotion,}",
+    "english": "{1:Your two }{2:feet, }{0:won by your devotees,}",
     "words": [
       {
         "roman": "bhaktārjan",
@@ -596,7 +596,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tāraṇ bhaba pār",
-    "english": "{0:carry us }{1:across this world }{2:to the farther shore.}",
+    "english": "{0:carry us }{2:to the far shore }{1:of worldly existence.}",
     "words": [
       {
         "roman": "tāraṇ",
@@ -606,7 +606,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaba",
-        "gloss": "worldly existence",
+        "gloss": "worldly existence, pictured as a sea to cross",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -728,7 +728,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nirodhan samāhita man",
-    "english": "{2:Your mind, }{0:stilled }{1:and utterly absorbed,}",
+    "english": "{2:The mind, }{0:stilled }{1:and absorbed in meditation,}",
     "words": [
       {
         "roman": "nirodhan",
@@ -738,7 +738,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "samāhita",
-        "gloss": "deeply absorbed",
+        "gloss": "absorbed in meditation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1412,7 +1412,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sampad taba śrīpad bhaba goṣpad bāri yathāẏ",
-    "english": "{1:Your }{2:blessed feet }{0:are a treasure }{6:where }{3:the world }{5:is but the water }{4:in a cow’s hoofprint.}",
+    "english": "{1:Your }{2:blessed feet }{0:are a treasure. }{6:There }{3:all of worldly existence }{5:is but the water }{4:in a cow’s hoofprint.}",
     "words": [
       {
         "roman": "sampad",
@@ -1434,7 +1434,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaba",
-        "gloss": "worldly existence",
+        "gloss": "worldly existence, pictured as a sea to cross",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2042,7 +2042,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāiche chanda bhakat bṛnda ārati tomār",
-    "english": "{3:The company }{2:of devotees }{0:sings }{1:in rhythm }{5:your }{4:hymn of lamps.}",
+    "english": "{3:The gathered }{2:devotees }{0:sing }{1:in rhythm }{4:as they offer lamps }{5:to you.}",
     "words": [
       {
         "roman": "gāiche",
@@ -2076,7 +2076,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tomār",
-        "gloss": "your",
+        "gloss": "to you, the one worshipped",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2114,7 +2114,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaẏ jaẏ ārati tomār",
-    "english": "{0:Glory, }{1:glory }{3:to your }{2:offering of lamps!}",
+    "english": "{0:Glory, }{1:glory }{2:to the lamps offered }{3:to you!}",
     "words": [
       {
         "roman": "jaẏ",
@@ -2136,7 +2136,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tomār",
-        "gloss": "your",
+        "gloss": "to you, the one worshipped",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2174,7 +2174,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "har har ārati tomār",
-    "english": "{0:Hara, }{1:Hara! }{3:Your }{2:offering of lamps!}",
+    "english": "{0:Hara, }{1:Hara! }{2:An offering of lamps }{3:to you!}",
     "words": [
       {
         "roman": "har",
@@ -2196,7 +2196,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tomār",
-        "gloss": "your",
+        "gloss": "to you, the one worshipped",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2234,7 +2234,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śib śib ārati tomār",
-    "english": "{0:Śiva, }{1:Śiva! }{3:Your }{2:offering of lamps!}",
+    "english": "{0:Śiva, }{1:Śiva! }{2:An offering of lamps }{3:to you!}",
     "words": [
       {
         "roman": "śib",
@@ -2256,7 +2256,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tomār",
-        "gloss": "your",
+        "gloss": "to you, the one worshipped",
         "concept_key": "",
         "preserve_in_english": false
       }

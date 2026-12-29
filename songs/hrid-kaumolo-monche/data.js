@@ -150,17 +150,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "man pabane dulāiche",
-    "english": "{2:She sways }{1:in the wind }{0:of the mind}",
+    "english": "{1:The wind }{0:of the mind }{2:keeps her swinging}",
     "words": [
       {
         "roman": "man",
-        "gloss": "mind",
+        "gloss": "of the mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pabane",
-        "gloss": "in the wind",
+        "gloss": "the wind",
         "concept_key": "",
         "preserve_in_english": false
       },

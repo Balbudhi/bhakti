@@ -1753,16 +1753,13 @@ def balanced_overlap(left: list[dict[str, Any]], right: list[dict[str, Any]], li
 
 
 def normalized_language(value: str) -> str:
+    from reader_languages import CODES, LABELS, language
+    # A register supplied by the editor survives even when dictionary routes coincide.
     key = value.strip().casefold()
-    return {"hi": "Hindi", "hin": "Hindi", "hindi": "Hindi", "mr": "Marathi", "mar": "Marathi",
-            "marathi": "Marathi", "sa": "Sanskrit", "san": "Sanskrit", "sanskrit": "Sanskrit",
-            "pa": "Punjabi", "pan": "Punjabi", "punjabi": "Punjabi", "kn": "Kannada", "kan": "Kannada",
-            "kannada": "Kannada", "awa": "Awadhi", "awadhi": "Awadhi", "bra": "Braj", "braj": "Braj", "raj": "Rajasthani",
-            "rajasthani": "Rajasthani", "ta": "Tamil", "tam": "Tamil", "tamil": "Tamil",
-            "te": "Telugu", "tel": "Telugu", "telugu": "Telugu", "or": "Odia", "ori": "Odia", "odia": "Odia",
-            "bn": "Bengali", "ben": "Bengali", "bengali": "Bengali", "ml": "Malayalam", "mal": "Malayalam",
-            "malayalam": "Malayalam", "fa": "Persian", "fas": "Persian", "per": "Persian", "persian": "Persian",
-            "ur": "Urdu", "urd": "Urdu", "urdu": "Urdu"}.get(key, value.strip())
+    for label in CODES:
+        if label.casefold() == key:
+            return label
+    return LABELS.get(language(value), value.strip())
 
 
 def overlap_language_issue(left: list[dict[str, Any]], right: list[dict[str, Any]]) -> str | None:
@@ -5792,9 +5789,8 @@ def nearby_dohā_number(lines: list[dict[str, Any]], line_index: int) -> str:
 
 
 def language_code(language: str) -> str:
-    return {"Hindi": "hi", "Sanskrit": "sa", "Punjabi": "pa", "Kannada": "kn", "Marathi": "mr",
-            "Awadhi": "awa", "Braj": "bra", "Rajasthani": "raj", "Tamil": "ta", "Telugu": "te",
-            "Odia": "or", "Bengali": "bn", "Malayalam": "ml", "Persian": "fa", "Urdu": "ur"}.get(language, "")
+    from reader_languages import CODES
+    return CODES.get(language, "")
 
 
 def resolve_reviewed_languages(

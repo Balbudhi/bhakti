@@ -500,11 +500,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nāte neha Rāma ke maniyata",
-    "english": "{0:Every tie }{1:and every love }{4:is honoured }{3:for the sake of }{2:Rāma,}",
+    "english": "{0:Ties of kinship }{1:and love }{4:are prized }{3:for }{2:Rāma’s }{3:sake.}",
     "words": [
       {
         "roman": "Nāte",
-        "gloss": "ties of family",
+        "gloss": "ties of kinship",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -522,13 +522,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "of",
+        "gloss": "for the sake of",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "maniyata",
-        "gloss": "is honoured",
+        "gloss": "are valued",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -565,11 +565,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Suhṛda susevya jahā̃ laũ",
-    "english": "{2,3:for all }{0:our friends }{1:and all who deserve our service.}",
+    "english": "{2,3:Only to that extent }{0:do we count others true friends }{1:and worthy of our service.}",
     "words": [
       {
         "roman": "Suhṛda",
-        "gloss": "good-hearted friends",
+        "gloss": "true friends",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -581,7 +581,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jahā̃",
-        "gloss": "as many",
+        "gloss": "to the extent that",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -147,7 +147,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāler kole dis nā phele",
-    "english": "{2,3:Do not let me }{4:fall }{1:into the lap }{0:of Death.}",
+    "english": "{2:Do }{3:not }{2,4:drop me }{1:into the lap }{0:of Death.}",
     "words": [
       {
         "roman": "kāler",
@@ -163,7 +163,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dis",
-        "gloss": "let me",
+        "gloss": "drop me, in the plea to Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -175,7 +175,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "phele",
-        "gloss": "fall",
+        "gloss": "dropping me",
         "concept_key": "",
         "preserve_in_english": false
       }

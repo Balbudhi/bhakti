@@ -996,11 +996,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhai sindh bhav pār",
-    "english": "{0:has reached }{3:the far shore }{1:of the ocean }{2:of existence.}",
+    "english": "{0:has reached }{3:the far shore }{1:of the ocean }{2:of birth and death.}",
     "words": [
       {
         "roman": "bhai",
-        "gloss": "has come",
+        "gloss": "has reached",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1012,7 +1012,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhav",
-        "gloss": "of worldly existence",
+        "gloss": "worldly existence through birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1572,7 +1572,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pritham bhagautī simari kai",
-    "english": "{0:First }{2,3:call }{1:Bhagautī to mind.}",
+    "english": "{3:Having }{0:first }{2:called }{1:Bhagautī }{2:to mind,}",
     "words": [
       {
         "roman": "pritham",
@@ -1588,7 +1588,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "simari",
-        "gloss": "remembering",
+        "gloss": "calling to mind",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1632,7 +1632,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gurū nānak laīṃ dhiāi",
-    "english": "{2:Let me }{3:meditate on }{0:Gurū }{1:Nānak.}",
+    "english": "{2:let me }{3:meditate on }{0:Gurū }{1:Nānak.}",
     "words": [
       {
         "roman": "gurū",
@@ -1654,7 +1654,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhiāi",
-        "gloss": "meditation",
+        "gloss": "meditate on",
         "concept_key": "",
         "preserve_in_english": false
       }

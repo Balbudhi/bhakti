@@ -232952,9 +232952,9 @@
             }
           },
           "originalInputHash": "1cd3ccdf40543132065081cbd570215b2a24888eb79d67f7bdbcaf0b00b4e6be",
-          "inputHash": "7168f550693c1123067b58fb0dceea2496e2f77b500510d0f64f25b2409b6a11",
           "baseFeaturesHash": "bf0d80b7cc2a6445981275f4c374e60c3e3db9972b7f7c2dfd831aa818964e06",
-          "evidenceHash": "53c8374c0b533f3f33f8ea8d7eaeabd5e53703a682ec08de9fdfd2a6192b588b"
+          "inputHash": "dbd89ac59cd56537d9e53dc21caad3743450adf5aba25f5fd08ef672fa6ba40b",
+          "evidenceHash": "5d3e08f5741435d5b8d7545eee4d560caf681ed4ce3e124578ca408e15759238"
         }
       }
     },
@@ -472422,9 +472422,9 @@
             }
           },
           "originalInputHash": "da6cb543575a90f9a899d4f3ce5f39716a7e09438c60f928062b8216c9acee1b",
-          "inputHash": "4d2c031b9314d24352c835c7dedadcd69e694467acaf3f04bdfb5819604a6215",
           "baseFeaturesHash": "911f9b22404091806976c2194ff5f9d44179933471696b153ce77b738cf2b97b",
-          "evidenceHash": "61b0ab438fc735ee2df9d786c0ba65116ebf6bf7b6179682333725eb93ee1084"
+          "inputHash": "5c9c639a381584e6fa447cf4e14ad0040881184d68577af266260b3ef20f4154",
+          "evidenceHash": "bc29479a9e3b6cfc8d9aa072d89f75bcf550653a3fcc0451f1350f8b1839ee25"
         }
       },
       "audio": {
@@ -600202,9 +600202,9 @@
             }
           },
           "originalInputHash": "87e3a0c3f69197d7b6b54d7d6a6fb28b38ca9700c24c9601ec2f8a65315bf34c",
-          "inputHash": "09943b1ae62231555af5c2ccc2922756713c73ace6a1238df3e9f2b63e4701e1",
           "baseFeaturesHash": "c9350414ee8213c0acc11fa3976da1b6e3aabb19986c4ef216371d28d484fb1b",
-          "evidenceHash": "4b42df2d5362ee6382cb05556bb7302aad1c9f737218095c9b8a383c47a47990"
+          "inputHash": "66a08dfcdacba924545e795ae1f15aceddb8514f59bbd8303d806d3e92994e9b",
+          "evidenceHash": "5a81774c801d299f6b15a4601ee835da1a4e6b3e159b18c26e47b2beb1b07bd5"
         }
       }
     },
@@ -601208,9 +601208,9 @@
             }
           },
           "originalInputHash": "c05a2dee308c7fdcbaf7fb4c9f3c282237fe4f2f69633c216b7d7b80436601fa",
-          "inputHash": "3bbb0090f84f465bbcbb9bcd63901ed45323630a5d69e3cce410e7fd21efffc5",
           "baseFeaturesHash": "84a074d9fd1745e4ee1fe53431e8ee59e14ece3446af08c13e8bb2babec37330",
-          "evidenceHash": "a6418762154f15f06244b8ac157c6edf506c4cef2daf30dea25bc323b5ec0fcd"
+          "inputHash": "09f8f06dbb5929a9b6af021c9186f4744d77bb22d1545e9b85555cf107da5f1b",
+          "evidenceHash": "3e7b4d7e0f688d968882f93a3b918e660b7eab12cc2eccd309cdb7b34d9f1b2f"
         }
       },
       "audio": {
@@ -833405,7 +833405,220 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "drop": {
+              "source": "কারে তুই দিস মা ফেলে",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "কারে",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "তুই",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "দিস",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "মা",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ফেলে",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "kāre tui dis mā phele",
+              "english": "{3:Mother, }{1:you }{2:let }{0:one person }{4:fall.}",
+              "words": [
+                {
+                  "roman": "kāre",
+                  "gloss": "one person",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tui",
+                  "gloss": "you, intimate",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dis",
+                  "gloss": "you let",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mā",
+                  "gloss": "Mother; Kālī",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "phele",
+                  "gloss": "fall",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "game": {
+              "source": "এই ফেলা তোলার ভবের খেলা",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "এই",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ফেলা",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "তোলার",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ভবের",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "খেলা",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "ei phelā tolār bhaber khelā",
+              "english": "{0:This }{3:world’s }{4:game }{1:of letting fall }{2:and lifting up—}",
+              "words": [
+                {
+                  "roman": "ei",
+                  "gloss": "this",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "phelā",
+                  "gloss": "letting fall",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tolār",
+                  "gloss": "of lifting up",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhaber",
+                  "gloss": "of the world",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "khelā",
+                  "gloss": "game",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "again": {
+              "source": "ফেলা তোলার ভবের খেলা",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "ফেলা",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "তোলার",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ভবের",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "খেলা",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "phelā tolār bhaber khelā",
+              "english": "{2:The world’s }{3:game }{0:of letting fall }{1:and lifting up—}",
+              "words": [
+                {
+                  "roman": "phelā",
+                  "gloss": "letting fall",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tolār",
+                  "gloss": "of lifting up",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhaber",
+                  "gloss": "of the world",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "khelā",
+                  "gloss": "game",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "26a7e45ba9367ed3f6d51075911c27dd40d83eb378fdb39bdf2f2131bc59e0f2",
+          "baseFeaturesHash": "de7673ae693834670ecefbab6b822a7abb68a3b19cbaefcb51e90cfc27b71463",
+          "inputHash": "2554a2cf2d132b962b87e3560c167f53df06d5e2a15ba8658775ee7ad9e2fc4d",
+          "evidenceHash": "36d827b3730daf31aac450faeec51a2a31f1c95f80fcdb68ba0fd139dfb4c4cf"
+        }
       },
       "audio": {
         "inputHash": "bedbebe86dfd19205b80ed675ead5e19115d08fd471bb8806b36cb5899d02d6a",
@@ -836874,7 +837087,244 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "clown": {
+              "source": "ও মা কালী চিরকালই সং সাজালি এ সংসারে",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "ও",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "মা",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "কালী",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "চিরকালই",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "সং",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "সাজালি",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "এ",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "সংসারে",
+                  "wordIndices": [
+                    7
+                  ]
+                }
+              ],
+              "roman": "o mā kālī cirakāli saṅ sājāli e saṃsāre",
+              "english": "{0:O }{1:Mother }{2:Kālī, }{3:all along }{5:you have dressed me as }{4:a clown }{6,7:in this world.}",
+              "words": [
+                {
+                  "roman": "o",
+                  "gloss": "O",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mā",
+                  "gloss": "Mother; Kālī",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kālī",
+                  "gloss": "the Dark One; Divine Mother",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "cirakāli",
+                  "gloss": "all along",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "saṅ",
+                  "gloss": "a clown",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sājāli",
+                  "gloss": "you dressed me as",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "e",
+                  "gloss": "this",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "saṃsāre",
+                  "gloss": "in the world",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "pain": {
+              "source": "এ সং সাজায় নাইকো মজা সাজা পাই মা অন্তরে",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "এ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "সং",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "সাজায়",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "নাইকো",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "মজা",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "সাজা",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "পাই",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "মা",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "অন্তরে",
+                  "wordIndices": [
+                    8
+                  ]
+                }
+              ],
+              "roman": "e saṅ sājāẏ nāiko majā sājā pāi mā antare",
+              "english": "{3:There is no }{4:fun }{0,2:in this business of playing }{1:the clown. }{7:Mother, }{6:I suffer }{5:punishment }{8:within.}",
+              "words": [
+                {
+                  "roman": "e",
+                  "gloss": "this",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "saṅ",
+                  "gloss": "clown",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sājāẏ",
+                  "gloss": "in dressing as",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nāiko",
+                  "gloss": "no",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "majā",
+                  "gloss": "fun",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sājā",
+                  "gloss": "punishment",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pāi",
+                  "gloss": "I get",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mā",
+                  "gloss": "Mother; Kālī",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "antare",
+                  "gloss": "within",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "e0c664507e98ea556735d21c37363a4e1953f2dc0c7da8e8844f7c25067c2bad",
+          "baseFeaturesHash": "1b969fa56eb0eaf473c6fd4be2a755b62ab773ecfe04a0bb2c1ee64124d176b9",
+          "inputHash": "01cd499738a1872e3d90494075cf1f10e477b773ccdd0eff00c92b0dd0279074",
+          "evidenceHash": "f106a3fc46b4effc8289b4b949fac234a59f4c0cb1be8ceb4ec4ad3969e06d41"
+        }
       },
       "audio": {
         "inputHash": "d88b418146fb0e4f168cd8bf906c22fb63449e5f53cdb14c866cf2b4439eb1fb",
@@ -836986,7 +837436,76 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "sea": {
+              "source": "ভীম ভবার্ণব তারণ হেতু",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "ভীম",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ভবার্ণব",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "তারণ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "হেতু",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "bhīma bhabārṇab tāraṇ hetu",
+              "english": "{3,2:To cross }{0:the dreaded }{1:ocean of worldly existence,}",
+              "words": [
+                {
+                  "roman": "bhīma",
+                  "gloss": "terrible",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhabārṇab",
+                  "gloss": "ocean of worldly existence",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tāraṇ",
+                  "gloss": "crossing",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "hetu",
+                  "gloss": "for the sake of",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "bd04cd60cb5a9c1ecb564fd928234ee1899741de62c10e53bd59d617351980ec",
+          "baseFeaturesHash": "7889d1a160e52792de76d0ebbcb107c5c586831071a5987705023ebe387aef57",
+          "inputHash": "86190ba9d4e616e6fbf6d6bafd719f98d61461e2105dfb5e8ba39f3448636371",
+          "evidenceHash": "84bb26b981ad2d4643e3dabb63c62c7f0eaedaeed9d315e02b51944cf05e9029"
+        }
       },
       "audio": {
         "inputHash": "0f2bb793f0385aa2fc9ecac4f5171b5b67862c5234dadc8e9ff5555b6d763e0c",
@@ -837957,7 +838476,88 @@
           "subjects": []
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "full": {
+              "source": "পূর্ণ করিয়া লবে এ জীবন",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "পূর্ণ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "করিয়া",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "লবে",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "এ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "জীবন",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "pūrṇa kariẏā labe e jīban",
+              "english": "{2:You will take }{3:this }{4:life }{1,0:and make it whole,}",
+              "words": [
+                {
+                  "roman": "pūrṇa",
+                  "gloss": "complete",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kariẏā",
+                  "gloss": "having made",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "labe",
+                  "gloss": "You will take",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "e",
+                  "gloss": "this",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jīban",
+                  "gloss": "life",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "8b880120d4ecf587c012b7030c79544e2424dc12e868053282c3567bc5ec3442",
+          "baseFeaturesHash": "5c34757faf52e29b9e8230049f36e0973d976a811264dc12ec87ad2b81ea36bc",
+          "inputHash": "cff0c8c868e98ed821eb9f7331ecf5471049f396a89f06e3ff624a59e2c16264",
+          "evidenceHash": "1756e14a6c5e04ca8e69450446ced86a1879a6a92d7a9ad4b22ce2f772c41e23"
+        }
       },
       "audio": {
         "inputHash": "7506cf3a6f0f4f64abb423720016acf8b0758046058df042d39ae5c4665c684c",
@@ -839177,7 +839777,64 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "noise": {
+              "source": "মায়ার সংসারে কর্মকোলাহলে",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "মায়ার",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "সংসারে",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "কর্মকোলাহলে",
+                  "wordIndices": [
+                    2
+                  ]
+                }
+              ],
+              "roman": "māẏār saṃsāre karmakolāhale",
+              "english": "{1:In this world }{0:of illusion, }{2:in the clamor of work,}",
+              "words": [
+                {
+                  "roman": "māẏār",
+                  "gloss": "of illusion",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "saṃsāre",
+                  "gloss": "in the world",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "karmakolāhale",
+                  "gloss": "in the clamor of activity",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "89ec65cbc8e3ed924264f6a75fb6181789f9a7571d8b159947951dbf4ff2fd39",
+          "baseFeaturesHash": "d1aa0c2388e1f4c362092a626a36edd74b1ba40bd6242c8ef1afca8a6d88aba9",
+          "inputHash": "e8373b2f68c1c01282297486b9c982990cfc94c9bf919ee99623a0884274f7d9",
+          "evidenceHash": "76411958b677230e8167070fc8c3c9c582a3a9ed2a4d70e5e666fec33a0bea27"
+        }
       },
       "audio": {
         "inputHash": "15e10c382a0b7886490c376b5eb20d5e0835651e40ea2637212ab7ebedbebdab",
@@ -841741,7 +842398,88 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "death": {
+              "source": "কালের কোলে দিস না ফেলে",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "কালের",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "কোলে",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "দিস",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "না",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ফেলে",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "kāler kole dis nā phele",
+              "english": "{2,3:Do not let me }{4:fall }{1:into the lap }{0:of Death.}",
+              "words": [
+                {
+                  "roman": "kāler",
+                  "gloss": "of Death, also Time",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kole",
+                  "gloss": "into the lap",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dis",
+                  "gloss": "let me",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nā",
+                  "gloss": "not",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "phele",
+                  "gloss": "fall",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "82217877c65275bb81afb73cdc470bd915bd5fe8c08b9ed0fbbbeea16d740080",
+          "baseFeaturesHash": "33b360b81dd013279732bcae402c008db1e6c23ff6c3caef4254daa30b2124bd",
+          "inputHash": "837ce9869a90dfd26c3acdd0ced63c03785bb88802a43142b9746b31017af2b0",
+          "evidenceHash": "6a8156cfbf582a2599477fac8e0a82365ca3c9f7609199d221da66a07b2c62c1"
+        }
       },
       "audio": {
         "inputHash": "debe52dd5a38377cec6a4c47758d535224d545c1d0198b24ca6d4290f9119aa8",
@@ -846276,7 +847014,196 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "bow": {
+              "source": "আমার ধর্মাধর্ম হলো কোদণ্ড স্বরূপ",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "আমার",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ধর্মাধর্ম",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "হলো",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "কোদণ্ড",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "স্বরূপ",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "āmār dharmādharma hala kodaṇḍa svarūp",
+              "english": "{0:My }{1:right and wrong }{2:took }{4:the form }{3:of a bow.}",
+              "words": [
+                {
+                  "roman": "āmār",
+                  "gloss": "my",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dharmādharma",
+                  "gloss": "right and wrong",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "hala",
+                  "gloss": "became",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kodaṇḍa",
+                  "gloss": "a bow, here used to dig",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "svarūp",
+                  "gloss": "form",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "weapon": {
+              "source": "ধর্মাধর্ম হলো কোদণ্ড স্বরূপ",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "ধর্মাধর্ম",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "হলো",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "কোদণ্ড",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "স্বরূপ",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "dharmādharma hala kodaṇḍa svarūp",
+              "english": "{0:Right and wrong }{1:took }{3:the form }{2:of a bow.}",
+              "words": [
+                {
+                  "roman": "dharmādharma",
+                  "gloss": "right and wrong",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "hala",
+                  "gloss": "became",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kodaṇḍa",
+                  "gloss": "a bow, here used to dig",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "svarūp",
+                  "gloss": "form",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "qualities": {
+              "source": "বিগুণ করেছে সগুণে",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "বিগুণ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "করেছে",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "সগুণে",
+                  "wordIndices": [
+                    2
+                  ]
+                }
+              ],
+              "roman": "biguṇ kareche saguṇe",
+              "english": "{2:Through qualities }{1:I have been made }{0:free of qualities.}",
+              "words": [
+                {
+                  "roman": "biguṇ",
+                  "gloss": "free of qualities",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kareche",
+                  "gloss": "has made",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "saguṇe",
+                  "gloss": "by means of qualities",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "cda1a51a9635d0199017a2e9e3ff06b92e8a1430444a89cd1b7ccfd589034028",
+          "baseFeaturesHash": "540cc689261f50155f93123f064c57e801acdb38ea70ed1a5bf897c5c788ff92",
+          "inputHash": "fb267c99445182da6ceedc0dd98cef31914612cb3e603fa64b1c15b6c45e3b61",
+          "evidenceHash": "6106b2495dd70f329b0c5ec9bacfdf97d63a37d4e660cebd890f7da4a59bc3c3"
+        }
       },
       "audio": {
         "inputHash": "1ea3a9cd75c7c7bc8e4cb85b2012de9a488cf38d006ca15bf713ef2ad7e6020f",
@@ -847420,12 +848347,132 @@
               ],
               "nameTable": false,
               "grammarNote": ""
+            },
+            "shore": {
+              "source": "অনায়াসে ভবনদী কালী কুলাবেন কূল",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "অনায়াসে",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ভবনদী",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "কালী",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "কুলাবেন",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "কূল",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "anāẏāse bhabanadī kālī kulāben kūl",
+              "english": "{2:Kālī }{3:will bring you }{0:effortlessly }{4:to the far bank }{1:of the river of worldly life.}",
+              "words": [
+                {
+                  "roman": "anāẏāse",
+                  "gloss": "effortlessly",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhabanadī",
+                  "gloss": "river of worldly life",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kālī",
+                  "gloss": "the Dark One; Divine Mother",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kulāben",
+                  "gloss": "will bring you to",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kūl",
+                  "gloss": "shore",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "ocean": {
+              "source": "ভব পারাবারে চলো",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "ভব",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "পারাবারে",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "চলো",
+                  "wordIndices": [
+                    2
+                  ]
+                }
+              ],
+              "roman": "bhaba pārābāre calo",
+              "english": "{2:let us set out }{1:on the ocean }{0:of worldly existence.}",
+              "words": [
+                {
+                  "roman": "bhaba",
+                  "gloss": "worldly existence",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pārābāre",
+                  "gloss": "onto the ocean",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "calo",
+                  "gloss": "let us go",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "0f67064a297bfd02b9744e44bbb0a845f3dd444b697da987e259163286db9d0b",
-          "inputHash": "1e283fc0c4fb057c693b702a5e8fe3b625054f73abb107a7eebc39bfc1c59b0e",
           "baseFeaturesHash": "2445ab7f0b0443e5db75bcf31ab58dfa717d208eee46163d2fa7ade7221bf989",
-          "evidenceHash": "77e259628ba709ec2ac109df536517846d6d2ca429deee82c7df5913e2c69d67"
+          "inputHash": "a85e021a970c6c80ea69a85026cbe49274d5ba810aebb41b8232f97594b80a4d",
+          "evidenceHash": "6f89c597b517d1a35ace9fa79606decbf7cc6bcfbd8313e92e56cfde6996cb79"
         }
       },
       "audio": {
@@ -849852,7 +850899,64 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "wind": {
+              "source": "মন পবনে দুলাইছে",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "মন",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "পবনে",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "দুলাইছে",
+                  "wordIndices": [
+                    2
+                  ]
+                }
+              ],
+              "roman": "man pabane dulāiche",
+              "english": "{2:She sways }{1:in the wind }{0:of the mind}",
+              "words": [
+                {
+                  "roman": "man",
+                  "gloss": "mind",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pabane",
+                  "gloss": "in the wind",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dulāiche",
+                  "gloss": "keeps her swinging",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "04644715a91edaeeb3824d8bd6a04e5895f1957ce0fe56da6494465de1032fc2",
+          "baseFeaturesHash": "cc7021bf4f7fbd8848d218f6870f0ae8325931a9e77641d65aaa71b9140b950e",
+          "inputHash": "d31ac33e0f241de94ba57dca74e1823f6bce875a684e7728c6ccde119cd6903e",
+          "evidenceHash": "e28d32329a6f13544152b6544e431e20561926ea7286361de19502b9a2d80d45"
+        }
       },
       "audio": {
         "inputHash": "1daa4d31805cf19f979f98b0126fbb64ecc6eb9a52980a10e23e2232709574f3",
@@ -851072,7 +852176,520 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "feet": {
+              "source": "ভক্তার্জন যুগল চরণ",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "ভক্তার্জন",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "যুগল",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "চরণ",
+                  "wordIndices": [
+                    2
+                  ]
+                }
+              ],
+              "roman": "bhaktārjan yugal caraṇ",
+              "english": "{1:Your two }{2:feet, }{0:won by devotion,}",
+              "words": [
+                {
+                  "roman": "bhaktārjan",
+                  "gloss": "attained by devotees",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "yugal",
+                  "gloss": "pair",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "caraṇ",
+                  "gloss": "feet",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "ferry": {
+              "source": "তারণ ভব পার",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "তারণ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ভব",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "পার",
+                  "wordIndices": [
+                    2
+                  ]
+                }
+              ],
+              "roman": "tāraṇ bhaba pār",
+              "english": "{0:carry us }{1:across this world }{2:to the farther shore.}",
+              "words": [
+                {
+                  "roman": "tāraṇ",
+                  "gloss": "carrying across",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhaba",
+                  "gloss": "worldly existence",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pār",
+                  "gloss": "far shore",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "still": {
+              "source": "নিরোধন সমাহিত মন",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "নিরোধন",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "সমাহিত",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "মন",
+                  "wordIndices": [
+                    2
+                  ]
+                }
+              ],
+              "roman": "nirodhan samāhita man",
+              "english": "{2:Your mind, }{0:stilled }{1:and utterly absorbed,}",
+              "words": [
+                {
+                  "roman": "nirodhan",
+                  "gloss": "restrained",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "samāhita",
+                  "gloss": "deeply absorbed",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "man",
+                  "gloss": "mind",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "treasure": {
+              "source": "সম্পদ তব শ্রীপদ ভব গোষ্পদ বারি যথায়",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "সম্পদ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "তব",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "শ্রীপদ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ভব",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "গোষ্পদ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "বারি",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "যথায়",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "sampad taba śrīpad bhaba goṣpad bāri yathāẏ",
+              "english": "{1:Your }{2:blessed feet }{0:are a treasure }{6:where }{3:the world }{5:is but the water }{4:in a cow’s hoofprint.}",
+              "words": [
+                {
+                  "roman": "sampad",
+                  "gloss": "treasure",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "taba",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "śrīpad",
+                  "gloss": "blessed feet",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhaba",
+                  "gloss": "worldly existence",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "goṣpad",
+                  "gloss": "a cow’s hoofprint",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bāri",
+                  "gloss": "water",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "yathāẏ",
+                  "gloss": "where",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "singers": {
+              "source": "গাইছে ছন্দ ভকত বৃন্দ আরতি তোমার",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "গাইছে",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ছন্দ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ভকত",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "বৃন্দ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "আরতি",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "তোমার",
+                  "wordIndices": [
+                    5
+                  ]
+                }
+              ],
+              "roman": "gāiche chanda bhakat bṛnda ārati tomār",
+              "english": "{3:The company }{2:of devotees }{0:sings }{1:in rhythm }{5:your }{4:hymn of lamps.}",
+              "words": [
+                {
+                  "roman": "gāiche",
+                  "gloss": "are singing",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "chanda",
+                  "gloss": "in rhythm",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhakat",
+                  "gloss": "devotees",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bṛnda",
+                  "gloss": "company",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ārati",
+                  "gloss": "offering of lamps",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tomār",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "hail": {
+              "source": "জয় জয় আরতি তোমার",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "জয়",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "জয়",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "আরতি",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "তোমার",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "jaẏ jaẏ ārati tomār",
+              "english": "{0:Glory, }{1:glory }{3:to your }{2:offering of lamps!}",
+              "words": [
+                {
+                  "roman": "jaẏ",
+                  "gloss": "glory",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jaẏ",
+                  "gloss": "glory",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ārati",
+                  "gloss": "offering of lamps",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tomār",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "hara": {
+              "source": "হর হর আরতি তোমার",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "হর",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "হর",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "আরতি",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "তোমার",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "har har ārati tomār",
+              "english": "{0:Hara, }{1:Hara! }{3:Your }{2:offering of lamps!}",
+              "words": [
+                {
+                  "roman": "har",
+                  "gloss": "Remover; Hara, name of Śiva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "har",
+                  "gloss": "Remover; Hara, name of Śiva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ārati",
+                  "gloss": "offering of lamps",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tomār",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "shiva": {
+              "source": "শিব শিব আরতি তোমার",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "শিব",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "শিব",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "আরতি",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "তোমার",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "śib śib ārati tomār",
+              "english": "{0:Śiva, }{1:Śiva! }{3:Your }{2:offering of lamps!}",
+              "words": [
+                {
+                  "roman": "śib",
+                  "gloss": "the Auspicious One; Śiva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "śib",
+                  "gloss": "the Auspicious One; Śiva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ārati",
+                  "gloss": "offering of lamps",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tomār",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "0fd27d543e580df0a97f5a578787c43d641da77765195388e21167552188a0fe",
+          "baseFeaturesHash": "8b1d482175d01ed1071ce1e95e6c8b424a21365fa9c7386776554a80a4db7e07",
+          "inputHash": "b836f91a1a2a5abd563482b70f7520b102a35f7bb09922fae76d31e02044599d",
+          "evidenceHash": "85500c17d83a03a5419f51fee2276ef81046d9295c5c6df83e74e39672be775e"
+        }
       },
       "audio": {
         "inputHash": "4ef38063287c77a3e34a0ba1a56b6b7f5e185c05307ac1b23d817cd9961263f6",
@@ -851389,7 +853006,76 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "watch": {
+              "source": "জ্ঞান নয়নে প্রহরী রেখো",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "জ্ঞান",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "নয়নে",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "প্রহরী",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "রেখো",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "jñān naẏane praharī rekho",
+              "english": "{3:Keep }{2:a watchman }{1:at the eye }{0:of knowledge.}",
+              "words": [
+                {
+                  "roman": "jñān",
+                  "gloss": "knowledge",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "naẏane",
+                  "gloss": "at the eye",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "praharī",
+                  "gloss": "watchman",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rekho",
+                  "gloss": "keep",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "e44cd04c1f1d06f0bd636bfce1f0c2a7a9ad77f30f1e4412a2b84ee3e3920b5d",
+          "baseFeaturesHash": "f83216c2f709bb82a5eb5c107eca2593df7850dad0aad9be11da6d70288aa24f",
+          "inputHash": "2860a249ccc82bcf3f223db428779eb903b1f8c5f8b92967549656dcee106c24",
+          "evidenceHash": "ed57c12e4c3ae8647c1e331aa8ccef69b9398eb58c1f0f95d17087fc2fe0b17a"
+        }
       },
       "audio": {
         "inputHash": "d9c1cea32e9ed8862bae4b5b494e84ea6884f5d7f791ddae8981d56cc58d39fb",
@@ -851936,6 +853622,111 @@
           "originalInputHash": "0fc92c37eadb86c871b24ff0f7f341b752a708535ce56fdc85cfd2898372401f",
           "inputHash": "cd3642af150c2afce07e182d0b9e71fec64ab0ce44885c157fce9c18670bf0fb",
           "evidenceHash": "cf3a3eac963319b25e942d2877cb9ec5da36f8f367959bfac33ef76e852a1cf4"
+        },
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "l3": {
+              "source": "যাহার প্রসাদে ভাই এ ভব তরিয়া যাই",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "যাহার",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "প্রসাদে",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ভাই",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "এ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ভব",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "তরিয়া",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "যাই",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "yāhār prasāde bhāi e bhaba tariẏā yāi",
+              "english": "{2:Brother, }{0,1:by his grace }{5,6:I cross }{3:this }{4:world of birth and death.}",
+              "words": [
+                {
+                  "roman": "yāhār",
+                  "gloss": "whose",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "prasāde",
+                  "gloss": "by grace",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhāi",
+                  "gloss": "brother",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "e",
+                  "gloss": "this",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhaba",
+                  "gloss": "worldly existence",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tariẏā",
+                  "gloss": "crossing",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "yāi",
+                  "gloss": "I go",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "0fc92c37eadb86c871b24ff0f7f341b752a708535ce56fdc85cfd2898372401f",
+          "baseFeaturesHash": "bd1d18a1ea4f0e626892104a77c835459addc024a1271afbb5db8db7328967a5",
+          "inputHash": "8e655b4224f330483689c93d662324a1ede612a61378430ce044bbf38cde6dd9",
+          "evidenceHash": "8c5e218afb74c3aba02e458840c5de1548fed97117065d54790d99a92ed68c2b"
         }
       },
       "audio": {
@@ -861894,7 +863685,112 @@
           "subjects": []
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "stranger": {
+              "source": "সংসার বিদেশে বিদেশীর বেশে ভ্রম কেন অকারণে",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "সংসার",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "বিদেশে",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "বিদেশীর",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "বেশে",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ভ্রম",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "কেন",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "অকারণে",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "saṃsār bideśe bideśīr beśe bhram kena akāraṇe",
+              "english": "{5:Why }{4:wander }{6:for no reason }{3:in the guise }{2:of a stranger }{1:in the foreign land }{0:of this world?}",
+              "words": [
+                {
+                  "roman": "saṃsār",
+                  "gloss": "worldly life",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bideśe",
+                  "gloss": "in a foreign land",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bideśīr",
+                  "gloss": "of a stranger",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "beśe",
+                  "gloss": "in the guise",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhram",
+                  "gloss": "wander",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kena",
+                  "gloss": "why",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "akāraṇe",
+                  "gloss": "without cause",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "9958fc26ab500fb76e26f3528b30af1e3398e4e73c1914d5659908505ba47ccc",
+          "baseFeaturesHash": "4a0be12330429bb55f1e4c1ce9a853a85a1bb20dc45a825ba20ed05e868aa955",
+          "inputHash": "2cd78f3127c66c823769df2353e2450313feb91bd9385b87f7f6d3e3d2364046",
+          "evidenceHash": "07715dda75f67184c759c9da12dbdb98a38e0867fca2efe98628aceab6a4389f"
+        }
       },
       "audio": {
         "inputHash": "65ee7ccda5338b6d4eeea0a6863252b111c8f69df6dfb791938d4acbd64cb592",
@@ -870559,7 +872455,196 @@
           "subjects": []
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "sea": {
+              "source": "ਭੈ ਸਿੰਧ ਭਵ ਪਾਰ",
+              "sourceLanguage": "bra",
+              "sourceWords": [
+                {
+                  "text": "ਭੈ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਸਿੰਧ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਭਵ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਪਾਰ",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "bhai sindh bhav pār",
+              "english": "{0:has reached }{3:the far shore }{1:of the ocean }{2:of existence.}",
+              "words": [
+                {
+                  "roman": "bhai",
+                  "gloss": "has come",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sindh",
+                  "gloss": "ocean",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhav",
+                  "gloss": "of worldly existence",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pār",
+                  "gloss": "to the far shore",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "first": {
+              "source": "ਪ੍ਰਿਥਮ ਭਗਉਤੀ ਸਿਮਰਿ ਕੈ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਪ੍ਰਿਥਮ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਭਗਉਤੀ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਸਿਮਰਿ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਕੈ",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "pritham bhagautī simari kai",
+              "english": "{0:First }{2,3:call }{1:Bhagautī to mind.}",
+              "words": [
+                {
+                  "roman": "pritham",
+                  "gloss": "first",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhagautī",
+                  "gloss": "Divine Power as the sword; Bhagautī",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "simari",
+                  "gloss": "remembering",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kai",
+                  "gloss": "having",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "nanak": {
+              "source": "ਗੁਰੂ ਨਾਨਕ ਲਈਂ ਧਿਆਇ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਗੁਰੂ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਨਾਨਕ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਲਈਂ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਧਿਆਇ",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "gurū nānak laīṃ dhiāi",
+              "english": "{2:Let me }{3:meditate on }{0:Gurū }{1:Nānak.}",
+              "words": [
+                {
+                  "roman": "gurū",
+                  "gloss": "spiritual teacher",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nānak",
+                  "gloss": "first Sikh Gurū; Nānak",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "laīṃ",
+                  "gloss": "let me take up",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dhiāi",
+                  "gloss": "meditation",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "1e3241471d54f386573d60d9562646a83225fd6a44d49acff4e63e451815daf8",
+          "baseFeaturesHash": "93bf764d5a8146d112f6f6c09b7b0a09ba13b4cb79b3bd5777a10612a2066125",
+          "inputHash": "c04647f230028dadc872b913a2edfce579694f75c292ac47339df3932a660583",
+          "evidenceHash": "905963030acd8b9d3b145e73682ea036e749e5d97b50aefa416f5eedafc3dd7c"
+        }
       },
       "audio": {
         "inputHash": "5a99758b677209a3c0606ca6ccd6af0cd33ebc408800c19a4f78bd530b6b58a5",
@@ -872117,7 +874202,712 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "v2-cheli-ka-kahana": {
+              "source": "चेली का कहणा छोड़ नाथ जी",
+              "sourceLanguage": "bgc",
+              "sourceWords": [
+                {
+                  "text": "चेली",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "का",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "कहणा",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "छोड़",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "नाथ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "जी",
+                  "wordIndices": [
+                    5
+                  ]
+                }
+              ],
+              "roman": "celī kā kahaṇā choṛ nāth jī",
+              "english": "{3:Stop }{1,2:calling me }{0:a disciple, }{5:my }{4:Lord.}",
+              "words": [
+                {
+                  "roman": "celī",
+                  "gloss": "female disciple",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kā",
+                  "gloss": "of",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kahaṇā",
+                  "gloss": "calling me",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "choṛ",
+                  "gloss": "stop, leave off",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nāth",
+                  "gloss": "Lord; the ascetic addressing Pārvatī; Śiva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jī",
+                  "gloss": "honorific of respect for the Lord",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v5-main-kai-bar-lead": {
+              "source": "मैं कई रे बार बहकाई नाथ जी",
+              "sourceLanguage": "bgc",
+              "sourceWords": [
+                {
+                  "text": "मैं",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "कई",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "रे",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "बार",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "बहकाई",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "नाथ",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "जी",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "maĩ kaī re bār bahakāī nāth jī",
+              "english": "{0:I }{4:have been led astray }{1:many }{3:times, }{2:O }{6:my }{5:Lord.}",
+              "words": [
+                {
+                  "roman": "maĩ",
+                  "gloss": "I",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kaī",
+                  "gloss": "many",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "re",
+                  "gloss": "O, calling out",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bār",
+                  "gloss": "times",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bahakāī",
+                  "gloss": "led astray, misled",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nāth",
+                  "gloss": "Lord; the ascetic addressing Pārvatī; Śiva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jī",
+                  "gloss": "honorific of respect for the Lord",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v5-main-kai-bar-chorus": {
+              "source": "कई रे बार बहकाई नाथ जी",
+              "sourceLanguage": "bgc",
+              "sourceWords": [
+                {
+                  "text": "कई",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "रे",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "बार",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "बहकाई",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "नाथ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "जी",
+                  "wordIndices": [
+                    5
+                  ]
+                }
+              ],
+              "roman": "kaī re bār bahakāī nāth jī",
+              "english": "{0:Many }{2:times }{3:I have been led astray, }{1:O }{5:my }{4:Lord.}",
+              "words": [
+                {
+                  "roman": "kaī",
+                  "gloss": "many",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "re",
+                  "gloss": "O, calling out",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bār",
+                  "gloss": "times",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bahakāī",
+                  "gloss": "led astray, misled",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nāth",
+                  "gloss": "Lord; the ascetic addressing Pārvatī; Śiva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jī",
+                  "gloss": "honorific of respect for the Lord",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v5-bhagava-chola": {
+              "source": "मेरा भगवा भी चोला रंग दे नाथ जी",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "मेरा",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "भगवा",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "भी",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "चोला",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "रंग",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "दे",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "नाथ",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "जी",
+                  "wordIndices": [
+                    7
+                  ]
+                }
+              ],
+              "roman": "merā bhagavā bhī colā raṅg de nāth jī",
+              "english": "{4,5:Dye }{0:my }{3:robe }{1:saffron }{2:too, }{7:my }{6:Lord.}",
+              "words": [
+                {
+                  "roman": "merā",
+                  "gloss": "my",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhagavā",
+                  "gloss": "saffron, the ascetic’s color",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhī",
+                  "gloss": "too, also",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "colā",
+                  "gloss": "robe",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "raṅg",
+                  "gloss": "dye, color",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "de",
+                  "gloss": "do it for me",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nāth",
+                  "gloss": "Lord; the ascetic addressing Pārvatī; Śiva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jī",
+                  "gloss": "honorific of respect for the Lord",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v8-tere-rup-anek-lead": {
+              "source": "तेरे रूप अनेक भोले लहरी",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "तेरे",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "रूप",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "अनेक",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "भोले",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "लहरी",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "tere rūp anek bhole lahrī",
+              "english": "{0:Your }{1:forms }{2:are many, }{3:Bhole, }{4:Carefree One.}",
+              "words": [
+                {
+                  "roman": "tere",
+                  "gloss": "with you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rūp",
+                  "gloss": "form, appearance",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "anek",
+                  "gloss": "many, manifold",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhole",
+                  "gloss": "Guileless One; the Lord in ascetic guise; Śiva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "lahrī",
+                  "gloss": "Carefree One; the wandering ascetic; Śiva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v8-tere-rup-anek-chorus": {
+              "source": "हो रूप अनेक भोले लहरी",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "हो",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "रूप",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "अनेक",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "भोले",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "लहरी",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "ho rūp anek bhole lahrī",
+              "english": "{0:Oh, }{1:your forms }{2:are many, }{3:Bhole, }{4:Carefree One.}",
+              "words": [
+                {
+                  "roman": "ho",
+                  "gloss": "O, calling out",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rūp",
+                  "gloss": "form, appearance",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "anek",
+                  "gloss": "many, manifold",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhole",
+                  "gloss": "Guileless One; the Lord in ascetic guise; Śiva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "lahrī",
+                  "gloss": "Carefree One; the wandering ascetic; Śiva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v9-gavarja-parvati-lead": {
+              "source": "मेरी गवरजा पार्वती जी",
+              "sourceLanguage": "bgc",
+              "sourceWords": [
+                {
+                  "text": "मेरी",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "गवरजा",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "पार्वती",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "जी",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "merī gavarajā pārvatī jī",
+              "english": "{0:My }{1:Gavarajā, }{2:Pārvatī }{3:dear,}",
+              "words": [
+                {
+                  "roman": "merī",
+                  "gloss": "my, addressing the Goddess",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "gavarajā",
+                  "gloss": "Daughter of the Mountain; the bride speaking to Śiva; Pārvatī",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pārvatī",
+                  "gloss": "Daughter of the Mountain; she seeks Śiva as husband; Pārvatī",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jī",
+                  "gloss": "honorific of respect for the Goddess",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v9-gavarja-parvati-chorus": {
+              "source": "मेरी गवरजा पार्वती",
+              "sourceLanguage": "bgc",
+              "sourceWords": [
+                {
+                  "text": "मेरी",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "गवरजा",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "पार्वती",
+                  "wordIndices": [
+                    2
+                  ]
+                }
+              ],
+              "roman": "merī gavarajā pārvatī",
+              "english": "{0:my }{1:Gavarajā, }{2:Pārvatī,}",
+              "words": [
+                {
+                  "roman": "merī",
+                  "gloss": "my",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "gavarajā",
+                  "gloss": "Daughter of the Mountain; the bride speaking to Śiva; Pārvatī",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pārvatī",
+                  "gloss": "Daughter of the Mountain; she seeks Śiva as husband; Pārvatī",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v10-shankar-bhole-nath-lead": {
+              "source": "शंकर भोले री नाथ महादेव",
+              "sourceLanguage": "bgc",
+              "sourceWords": [
+                {
+                  "text": "शंकर",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "भोले",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "री",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "नाथ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "महादेव",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "śaṅkar bhole rī nāth mahādev",
+              "english": "{0:Śaṅkar }{1:Bhole, }{2:O }{3:Lord }{4:Mahādev!}",
+              "words": [
+                {
+                  "roman": "śaṅkar",
+                  "gloss": "Giver of Well-Being; Pārvatī’s beloved; Śiva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhole",
+                  "gloss": "Guileless One; the Lord in ascetic guise; Śiva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rī",
+                  "gloss": "O, an emphatic call",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nāth",
+                  "gloss": "Lord; the ascetic addressing Pārvatī; Śiva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mahādev",
+                  "gloss": "Great God; the Lord invoked here; Śiva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "94160f7468cd8a2b59a5505c0ee4915138ebd44d51f30f7a6364996e5364c38b",
+          "baseFeaturesHash": "4924edc49c2878bf4c748d65e5af40fa1b773b1e2b088b38db8c3ada9c4bcd2b",
+          "inputHash": "83df41d104f98683616c9f85ac067f9b2b96c60f1f7977d5f0d58cce8c7162f6",
+          "evidenceHash": "aaf278b6d9d425b534f1371cf5a8991812a81b3ae5bbf51d7fd38756dd0849f2"
+        }
       },
       "audio": {
         "inputHash": "04471e9fc753aff1ee7ba6c63b69a3e83fde85030fbccb9932958946e913b4a1",

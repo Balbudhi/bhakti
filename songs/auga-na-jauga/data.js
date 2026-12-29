@@ -130,7 +130,7 @@ window.SONG_META = {
 window.SONG_LINES = {
   "spoken-intro": {
     "source": "یہ بھگت کبیر صاحب کے شلوک ہیں۔",
-    "sourceLanguage": "",
+    "sourceLanguage": "ur",
     "sourceWords": [
       {
         "text": "یہ",
@@ -225,7 +225,7 @@ window.SONG_LINES = {
   },
   "ghazal-1a": {
     "source": "نہ فنا میری نہ بقا میری",
-    "sourceLanguage": "",
+    "sourceLanguage": "ur",
     "sourceWords": [
       {
         "text": "نہ",
@@ -308,7 +308,7 @@ window.SONG_LINES = {
   },
   "ghazal-1b": {
     "source": "مجھے اے شکیل نہ ڈھونڈیئے",
-    "sourceLanguage": "",
+    "sourceLanguage": "ur",
     "sourceWords": [
       {
         "text": "مجھے",
@@ -379,7 +379,7 @@ window.SONG_LINES = {
   },
   "ghazal-1c": {
     "source": "میں کسی کا حسنِ خیال ہوں میرا کچھ وجود و عدم نہیں",
-    "sourceLanguage": "",
+    "sourceLanguage": "ur",
     "sourceWords": [
       {
         "text": "میں",
@@ -516,7 +516,7 @@ window.SONG_LINES = {
   },
   "ghazal-2a": {
     "source": "وہی زندگی وہی مرحلے وہی کارواں وہی راستے",
-    "sourceLanguage": "",
+    "sourceLanguage": "ur",
     "sourceWords": [
       {
         "text": "وہی",
@@ -623,7 +623,7 @@ window.SONG_LINES = {
   },
   "ghazal-2b": {
     "source": "مگر اپنے اپنے مقام پر کبھی تو نہیں کبھی ہم نہیں",
-    "sourceLanguage": "",
+    "sourceLanguage": "ur",
     "sourceWords": [
       {
         "text": "مگر",
@@ -766,7 +766,7 @@ window.SONG_LINES = {
   },
   "girah-fana-kaisi": {
     "source": "فنا کیسی بقا کیسی جب اس کے آشنا ٹھہرے",
-    "sourceLanguage": "",
+    "sourceLanguage": "ur",
     "sourceWords": [
       {
         "text": "فنا",
@@ -885,7 +885,7 @@ window.SONG_LINES = {
   },
   "girah-kabhi-us-ghar": {
     "source": "کبھی اس گھر میں آ بیٹھے کبھی اس گھر میں آ بیٹھے",
-    "sourceLanguage": "",
+    "sourceLanguage": "ur",
     "sourceWords": [
       {
         "text": "کبھی",
@@ -1040,7 +1040,7 @@ window.SONG_LINES = {
   },
   "farsi-line": {
     "source": "گفت قدوسِ فقیرِ در فنا و در بقا خود بخود آزاد بودی خود گرفتار آمدی",
-    "sourceLanguage": "",
+    "sourceLanguage": "fa",
     "sourceWords": [
       {
         "text": "گفت",
@@ -1231,7 +1231,7 @@ window.SONG_LINES = {
   },
   "refrain-main": {
     "source": "آؤں گا نہ جاؤں گا میں مروں گا نہ جیؤں گا",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "آؤں",
@@ -1350,7 +1350,7 @@ window.SONG_LINES = {
   },
   "girah-maut-aake": {
     "source": "موت آ کے فقیروں سے تجھے کیا لینا مرنے سے پہلے یہ لوگ مرا کرتے ہیں",
-    "sourceLanguage": "",
+    "sourceLanguage": "ur",
     "sourceWords": [
       {
         "text": "موت",
@@ -1553,7 +1553,7 @@ window.SONG_LINES = {
   },
   "verse-guraan-ke-shabad": {
     "source": "گراں کے شبد پیالا ہری رس پیؤں گا",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "گراں",
@@ -1654,7 +1654,7 @@ window.SONG_LINES = {
   },
   "verse-marhiyan-goran": {
     "source": "کوئی پوجے مڑیاں تے کوئی پوجے گوراں",
-    "sourceLanguage": "",
+    "sourceLanguage": "pa",
     "sourceWords": [
       {
         "text": "کوئی",
@@ -1749,7 +1749,7 @@ window.SONG_LINES = {
   },
   "verse-lut-lay-choran": {
     "source": "ویکھو رے باوا لٹ لئے ہیں چوراں",
-    "sourceLanguage": "",
+    "sourceLanguage": "pa",
     "sourceWords": [
       {
         "text": "ویکھو",
@@ -1844,7 +1844,7 @@ window.SONG_LINES = {
   },
   "verse-maala-tasbeeh": {
     "source": "کوئی پھیرے مالا تے کوئی پھیرے تسبیح",
-    "sourceLanguage": "",
+    "sourceLanguage": "pa",
     "sourceWords": [
       {
         "text": "کوئی",
@@ -1939,7 +1939,7 @@ window.SONG_LINES = {
   },
   "verse-dono-kasbi": {
     "source": "ویکھو رے باوا دونوں ہیں کسبی",
-    "sourceLanguage": "",
+    "sourceLanguage": "pa",
     "sourceWords": [
       {
         "text": "ویکھو",
@@ -2022,7 +2022,7 @@ window.SONG_LINES = {
   },
   "verse-makke-kashi": {
     "source": "کوئی جاوے مکے تے کوئی جاوے کاشی",
-    "sourceLanguage": "",
+    "sourceLanguage": "pa",
     "sourceWords": [
       {
         "text": "کوئی",
@@ -2117,7 +2117,7 @@ window.SONG_LINES = {
   },
   "verse-dohan-gal-phaansi": {
     "source": "ویکھو رے باوا دوہاں گل پھانسی",
-    "sourceLanguage": "",
+    "sourceLanguage": "pa",
     "sourceWords": [
       {
         "text": "ویکھو",
@@ -2200,7 +2200,7 @@ window.SONG_LINES = {
   },
   "verse-kahat-kabir": {
     "source": "کہت کبیر سنو موری لوئی",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "کہت",
@@ -2271,7 +2271,7 @@ window.SONG_LINES = {
   },
   "verse-hum-na-kisi-ke": {
     "source": "ہم نہ کسی کے ہمرا نہ کوئی",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "ہم",
@@ -2366,7 +2366,7 @@ window.SONG_LINES = {
   },
   "verse-hum-jo-marenge": {
     "source": "ہم جو مریں گے تو رویو نہ کوئی",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "ہم",
@@ -2467,7 +2467,7 @@ window.SONG_LINES = {
   },
   "girah-bedam": {
     "source": "وہ اور ہوں گے جنہیں موت آئے گی بیدم نگاہِ یار سے پائی ہے زندگی میں نے",
-    "sourceLanguage": "",
+    "sourceLanguage": "ur",
     "sourceWords": [
       {
         "text": "وہ",
@@ -2664,7 +2664,7 @@ window.SONG_LINES = {
   },
   "girah-jiyana-kya-agyan": {
     "source": "جیونا کیا اگیان ہے مرنا کیا ہے گیان ان دونوں سے چھوٹنا جو مکتی اس کو جان",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "جیونا",

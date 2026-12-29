@@ -27,6 +27,14 @@ class LanguageCodeTests(unittest.TestCase):
         for value,name in aliases.items():
             with self.subTest(value=value):self.assertEqual(pipeline.normalized_language(value),name)
 
+    def test_all_sung_languages_roundtrip_without_erasing_display_labels(self):
+        import reader_languages as routes
+        for label, code in routes.CODES.items():
+            with self.subTest(label=label):
+                self.assertEqual(pipeline.language_code(label), code)
+                self.assertEqual(pipeline.normalized_language(label.lower()), label)
+                self.assertEqual(pipeline.normalized_language(code), routes.LABELS[code])
+
     def test_unknown_or_script_names_are_not_language_guesses(self):
         self.assertEqual(pipeline.normalized_language('  Unknown  '), 'Unknown')
         for value in ['', 'Unknown', 'Devanagari', 'Gurmukhi']:

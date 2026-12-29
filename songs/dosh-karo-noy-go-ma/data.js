@@ -257,7 +257,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kodaṇḍa",
-        "gloss": "a bow, here used to dig",
+        "gloss": "a bow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -377,7 +377,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kodaṇḍa",
-        "gloss": "a bow, here used to dig",
+        "gloss": "a bow",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -607,23 +607,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "biguṇ kareche saguṇe",
-    "english": "{2:Through qualities }{1:I have been made }{0:free of qualities.}",
+    "english": "{2:Through these very qualities }{1:I have been left }{0:without a single good quality.}",
     "words": [
       {
         "roman": "biguṇ",
-        "gloss": "free of qualities",
+        "gloss": "stripped of good qualities",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kareche",
-        "gloss": "has made",
+        "gloss": "has left me",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saguṇe",
-        "gloss": "by means of qualities",
+        "gloss": "through the very qualities of nature",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -146,7 +146,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṃsār bideśe bideśīr beśe bhram kena akāraṇe",
-    "english": "{5:Why }{4:wander }{6:for no reason }{3:in the guise }{2:of a stranger }{1:in the foreign land }{0:of this world?}",
+    "english": "{5:Why }{4:wander }{6:aimlessly }{3:in the guise }{2:of a stranger }{1:in the foreign land }{0:of worldly life?}",
     "words": [
       {
         "roman": "saṃsār",
@@ -186,7 +186,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "akāraṇe",
-        "gloss": "without cause",
+        "gloss": "without purpose",
         "concept_key": "",
         "preserve_in_english": false
       }

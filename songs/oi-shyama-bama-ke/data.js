@@ -805,7 +805,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhabārṇab",
-        "gloss": "ocean of worldly existence",
+        "gloss": "ocean of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },

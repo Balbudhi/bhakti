@@ -421,7 +421,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhabanadī",
-        "gloss": "river of worldly life",
+        "gloss": "river of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -739,7 +739,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bhaba",
-        "gloss": "worldly existence",
+        "gloss": "worldly existence through birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },

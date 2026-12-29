@@ -285,7 +285,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaba",
-        "gloss": "worldly existence",
+        "gloss": "world of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },

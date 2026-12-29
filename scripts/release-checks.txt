@@ -37,6 +37,7 @@ python3 scripts/test_hosted_public_assembly.py
 python3 scripts/test_song.py
 python3 scripts/test_dictionary_languages.py
 python3 scripts/test_reader_languages.py
+python3 scripts/test_language_codes.py
 python3 scripts/test_passage_review.py
 python3 scripts/test_sensebank.py
 python3 scripts/test_meaning_lookup.py

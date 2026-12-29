@@ -34,7 +34,7 @@
     "auga-na-jauga": {
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "54b5c298ce69b56fe76fb6c2dba48ac0918784beb5be8fa02089dbd299b3cbf2",
+        "inputHash": "e9b0b6ecc6d9739913212f457a802436449c3609aced193b80b621a2ee000ebe",
         "reason": "Hari/Har is a divine name here, already handled under the broader Vishnu name-reference policy; Krishna appears only as a possible referent in its gloss, without a performed Krishna-specific name or image. Reread 2026-11-27 after contextual English/gloss changes: Hari remains the performed name; no additional Kṛṣṇa-specific form or narrative is introduced."
       },
       "Guru": {
@@ -44,19 +44,19 @@
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "dd100b8168d2f2f2381ebe588570edc65fb7ff797ec0c125ffb08b06621682b0",
+        "inputHash": "8082212d6448a9e88c268a767cb060f33d2f6b061e289cc5e6df3da4e80f2e51",
         "reason": "Hari’s nectar occurs in an interior, nonsectarian liberation teaching; it does not establish a distinct Viṣṇu devotional focus."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "958368fc90ea4c15aa38955500cd71106e095b49ad6730308f6a7b3c164467b8",
+        "inputHash": "2ddd4bd12413e2bac6628f0e57284d039a7524dfb49100714b5a1613be6f9be9",
         "reason": "Kāśī stands beside Mecca as a place of pilgrimage. Śiva is not addressed."
       }
     },
     "baithe-hain-rama-lakhan": {
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "c5ed2f3f247ea0309a89070967984b806e07c968df7ed83144665400c0970939",
+        "inputHash": "6060541281240754f1a3fdd17d4ba55d322d3abe1104fc88f09e6774fce8a5cb",
         "reason": "The screened Vishnu name is explanatory theology in the gloss of Rama or his devotee, not an additional performed name or narrative; no automatic incarnation-parent expansion."
       },
       "Lakṣmaṇa": {
@@ -66,7 +66,7 @@
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "1657f53443aa62b1142ba6efb73b96e5e67bf3370ac4f2aca58b52bda060e017",
+        "inputHash": "539d23bfe37aa659d279e1b02272337a445ab2207a6a949129d921afad4eea41",
         "reason": "Lakshmana belongs to the opening scene; Sita’s request motivates Rama’s chase. The concluding devotional contemplation is Rama’s beautiful running form dwelling in Tulsi’s heart. Narrative dialogue/companionship alone does not create separate Sita or Lakshmana devotion."
       },
       "Śakti": {
@@ -451,7 +451,7 @@
     "jaake-priya-na-rama": {
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "110228b75ec82d2fdbf2d2d79d967bcce9a68a0e44bbaa32057d6e073d51bace",
+        "inputHash": "387279688c43bc6080c153b2f1e8040283e297fb9bf69328c54a9afc5dd9e499",
         "reason": "The screened Vishnu name is explanatory theology in the gloss of Rama or his devotee, not an additional performed name or narrative; no automatic incarnation-parent expansion."
       },
       "Guru": {
@@ -461,7 +461,7 @@
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "a7828f30166103a45bb67b8022e2bab5956f3417496aaae5c4d771fae3ef3ff0",
+        "inputHash": "45e11ffcb7117ec8abefc82d0a0a56b6689212ab7fd64f199f9da87e1ac3f3e0",
         "reason": "The full song worships Rāma and Vaidehī. Kṛṣṇa is never performed as a name, addressee or narrated actor; the old tag inferred him as the unstated beloved in the brief example of Braj’s women abandoning husbands, alongside Prahlāda, Vibhīṣaṇa, Bharata and Bali abandoning obstructive relations. Under the revised rule this passing exemplar does not independently establish a Kṛṣṇa devotional subject. The explicitly invoked Rāma/Sītā/Śakti tags remain."
       }
     },
@@ -2924,12 +2924,12 @@
     "hanuman-bahuk": {
       "Durgā": {
         "decision": "dismiss",
-        "inputHash": "2b209fab02781e3c1b4ea60217a9003359dd37e1df0ffa1ac434b3c6b977b79d",
+        "inputHash": "7edb71b5cd4896717fa42d7038eb371948494a2d16d5f0cbcdbcc139f8a393a1",
         "reason": "Durga is the ordinary noun fortress/stronghold in these battlefield descriptions, not the goddess Durgā."
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "5cda2b1d7237790be6178849de9d0ef00d9337ccc1cac63d4a62172ef8f361ef",
+        "inputHash": "67015b066341f6dfa5bc9da945afe905c6e813e37954c41e019e8ac2ba342447",
         "reason": "Kapikānha compares Hanumān destroying arm-pain with Kṛṣṇa killing Pūtanā; Kamsa/Pūtanā material in the surrounding passage is a pain-demon analogy, not independent Kṛṣṇa devotion. Whole-song check found no independent invocation, praise, appeal, or substantive action for this removed subject elsewhere."
       },
       "Guru": {
@@ -2964,28 +2964,28 @@
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "3453c09af601cfeccd98e6e7498e2d6815949f56045bcdfefd8adaabdb927606",
-        "reason": "Hanumān is the sustained healer invoked throughout; the final pain appeals independently address Rāma and Śiva. The other figures establish ancestry, powers, comparisons, witnesses or benefits; the opening Gaṇeśa salutation is a conventional preface, not a devotional focus of this long Bāhuk. Sītā/Lakṣmaṇa references support Hanumān and the Rāma name rather than separate devotions."
+        "inputHash": "4d92781212ce365be38847c15a3cbdccfc93eef5841e8467c95fc67dbf28e268",
+        "reason": "Hari watches Hanumān’s feat and provides the analogy for his power to sustain. The personal prayer to Rāma stands on its own."
       },
       "Śakti": {
         "decision": "dismiss",
-        "inputHash": "739ee7d04170ca827eb48d5a4e99cb462167d0d7d0a983a48ab0d62b4169caff",
-        "reason": "Hanumān is the sustained healer invoked throughout; the final pain appeals independently address Rāma and Śiva. The other figures establish ancestry, powers, comparisons, witnesses or benefits; the opening Gaṇeśa salutation is a conventional preface, not a devotional focus of this long Bāhuk. Sītā/Lakṣmaṇa references support Hanumān and the Rāma name rather than separate devotions."
+        "inputHash": "d95e6a878de0f933bf029dc4cac66269a2d88defaa697674d45623a82857e51d",
+        "reason": "The goddesses join the heavenly assembly. The final list concerns what Rāma brings forth, including Māyā. There is no independent devotion to the Goddess here."
       },
       "Gaṇeśa": {
         "decision": "dismiss",
-        "inputHash": "9169896cca4ee122687b325d47c1b38241ba74c098d730601985210f23b28077",
-        "reason": "Hanumān is the sustained healer invoked throughout; the final pain appeals independently address Rāma and Śiva. The other figures establish ancestry, powers, comparisons, witnesses or benefits; the opening Gaṇeśa salutation is a conventional preface, not a devotional focus of this long Bāhuk. Sītā/Lakṣmaṇa references support Hanumān and the Rāma name rather than separate devotions."
+        "inputHash": "b62cb7d419b822beafde9fb89b1927913bafce1c5d8afb10b1cf8d6bb27f51e2",
+        "reason": "The initial homage to Gaṇeśa introduces the Bāhuk. The subsequent prayer for healing is directed chiefly to Hanumān."
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "c8698480fc64d82bdfbfc6c92ec44a90615d2cffbe6c983b5431beab38085177",
-        "reason": "Hanumān is the sustained healer invoked throughout; the final pain appeals independently address Rāma and Śiva. The other figures establish ancestry, powers, comparisons, witnesses or benefits; the opening Gaṇeśa salutation is a conventional preface, not a devotional focus of this long Bāhuk. Sītā/Lakṣmaṇa references support Hanumān and the Rāma name rather than separate devotions."
+        "inputHash": "cdcd24201e248a5cd6f2f927161e969635fd86912a23852f02a63a4cf0c1ea1d",
+        "reason": "Hanumān relieves Sītā’s grief in the account of his deeds. She figures again among those well disposed toward his devotee. Neither passage develops a prayer to Sītā."
       },
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "d9361372490a5c4c76d05d3ab2351f75f4eb12c85f69cade6a758fd96bd7cb1c",
-        "reason": "Hanumān is the sustained healer invoked throughout; the final pain appeals independently address Rāma and Śiva. The other figures establish ancestry, powers, comparisons, witnesses or benefits; the opening Gaṇeśa salutation is a conventional preface, not a devotional focus of this long Bāhuk. Sītā/Lakṣmaṇa references support Hanumān and the Rāma name rather than separate devotions."
+        "inputHash": "9f2eb85bd544946843d10f47d6f9fa038be044fd29487266d23840350880eb1a",
+        "reason": "Gaurī accompanies the trident bearer among those favouring the person who trusts Hanumān. The prayer continues to seek Hanumān’s help."
       },
       "Brahmā": {
         "decision": "dismiss",
@@ -3004,7 +3004,7 @@
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "a15021c0dc5c3447fff89abc4896fd840720eb2493a7b4ed0f05834b5e9350a0",
+        "inputHash": "0a2c39adabdf2f8f2ac170eb72353a3535e650557cb746a3d05234392a7944dd",
         "reason": "The plea for relief is to Hanumān, with sustained reliance on Rāma. A comparison, a witness to Hanumān’s praise and the closing joint appeal to Śaṅkara do not make this a Śiva bhajan."
       }
     },
@@ -5971,7 +5971,7 @@
     "saso-ki-mala-par-simaru-nisdina-pi-ka-nama": {
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "a8ee23a4af2251bb058e196d89178d237cda583f21d878be0c0109799636957e",
+        "inputHash": "a4ce3240753b4e46a75a26a82d8013205e27f5127eec26ce1ef74d6b02090b2f",
         "reason": "Rama occurs in the recurrent statement that Rama knows the beloved’s heart, not as the addressed beloved or requested spiritual destination. Sustained Shyam/Har passages identify the remembered beloved; retain Krishna/Vishnu but remove the knowing-witness Rama filter."
       }
     },
@@ -6517,17 +6517,17 @@
     "oi-shyama-bama-ke": {
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "101fa1209b1046136b5f79b59f97ed9bbd4a5c3694a85382693ba0f95a81449a",
+        "inputHash": "5036c23cbea307f4e46352564e9b15f0081bc2286048be7ff399ce87ddf8e72a",
         "reason": "Śyāmā is the dark Mother Kālī who stands over Śiva."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "a3d47925ff699b894f75de823a7c180d086fa330031b1ddc9da8be6faf0c6adc",
+        "inputHash": "8af9739ff8285c079138a37d4b0fdf130f15ce746205e85e34a07ff02c80d64c",
         "reason": "The conqueror of desire beneath the Mother’s feet helps the singer describe the sight of Kālī."
       },
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "a99636754bf88ff15f36e742a8fe6601463feebce731fdb459818966751ec86e",
+        "inputHash": "6ceb52edd743afbb519fc0ecc01de75bcd77858de7a34bf1e626daa979b8ea45",
         "reason": "Rāma occurs in the poet’s signature Rāmprasād, who describes the Mother."
       }
     },
@@ -6867,12 +6867,12 @@
     "dosh-karo-noy-go-ma": {
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "0db37708640664417ff471ee3d5158a79c323d20533b917a8553c8dbe9a32eb2",
+        "inputHash": "3880baf965a566f5def3c55965863f0f634f81bc77ba8e1bcf9d4b1d667bbc60",
         "reason": "Śyāmā addresses Mother Kālī, from whom the singer seeks a glance of deliverance."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "0b6c0a97cc6871fdc044b330ff3fe9f6db4238a4513e538512ac6b31bd6d2efa",
+        "inputHash": "b85b931a59b439e440d5c7a50e6babe9b49f703968647237f31f29dca465cf85",
         "reason": "Kāla names the one whose heart the Mother delights. She remains the addressee."
       }
     },
@@ -6919,7 +6919,7 @@
     "hrid-kaumolo-monche": {
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "f4eb5c917b244549c5ff703ae8cade5cb967b710ecc9d793a157570e2bf28fd4",
+        "inputHash": "cc90df45a63e76626f6f5bd11401e58fcbcc2bf8ddc2936934c9b3dc1b5a4d8e",
         "reason": "Śyāmā is Mother Kālī swinging on the lotus of the heart."
       }
     },
@@ -6972,12 +6972,12 @@
     "khandana-bhava-bandhana": {
       "Nirguṇa": {
         "decision": "dismiss",
-        "inputHash": "eebea507542ea5f28b53b3874e4dc6e46ee44e632cad850ba605c8ad1b325a41",
+        "inputHash": "4f029d986da5e03ee2f8a301b9171ff755aa990add10051699135e48b487215c",
         "reason": "Beyond qualities and full of qualities describe the named Rāmakṛṣṇa in this offering of lamps."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "d06318b85138bcd1220d7c7456c26ae10996d79368d0c7f0403580f267169018",
+        "inputHash": "96e175a353d325819758fd91758e40f8ab2d04fcc35c99e4c3a77876fd033610",
         "reason": "The Hara and Śiva acclamations are part of the same āratī of Rāmakṛṣṇa."
       }
     },
@@ -7013,7 +7013,7 @@
     "jatane-hridaye-rekho": {
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "e682d61fd7c1ced48698220b87e644b43bcf5c89ff69137115703d2808c5e2e9",
+        "inputHash": "dc3e482eebdfe9c153646132853cc829469910ac61a5e39424e4c1e1f85ebe8c",
         "reason": "Śyāmā is Mother Kālī whom the singer bids the mind keep in the heart."
       }
     },
@@ -7039,7 +7039,7 @@
     "shri-guru-vandana": {
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "975183b86fa94ebe078405b90da25218ff91106ca86eb5801c6e9afc484ba2f2",
+        "inputHash": "27d94564c72a18cdc441c61e15d6bcaeb4ded65a237c780dea167e4f763e71a3",
         "reason": "The guru’s gift is attainment of Kṛṣṇa. The hymn praises the teacher who gave that vision, then closes with the distinct acclamation of Prabhupāda."
       }
     },
@@ -7724,17 +7724,17 @@
     "bhagauti-astotar": {
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "c950a85ab0ab714b0d909c8b47ffee1960333279c6a0013325df21a6e868c9ba",
+        "inputHash": "3ae64f2ad3dc214edf23976e4982ef91dd5a7a19e97d0783717b49abd2fc7b58",
         "reason": "The conch sounds among battlefield instruments in the prelude."
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "5895d3fc91ccdd84eab03dfcba62f6205bed1fce2c8892937f0b2a1cc8992823",
+        "inputHash": "3fadf6243ab6df4c7b86359753dac98dd5c97e8d44797b22d425d7eb3f962e15",
         "reason": "Gobind is part of the name Gurū Gobind Siṅgh in the spoken credit."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "5c73e0a5b737a08aa1d37a292312b97084a21cd55d5bf50c10db47632dd35f5c",
+        "inputHash": "5b6a1e515d153d3d724854413821e7f988bab9a0d1f361e196a27102cbf730d8",
         "reason": "The sword bears a terrifying form in battle. Rudra expresses wrath and blood in these lines."
       }
     },
@@ -7880,12 +7880,12 @@
     "bam-lehri": {
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "26a73ade43b794123e78c83db4b48a55c3c95948810a0ce4648982f6d311cb71",
-        "reason": "The opening contrasts the names Rāma and Śiva sing in praise of one another. The ensuing devotion follows Śiva and Pārvatī."
+        "inputHash": "dde286effc582114052d25d3e654318096be20701bd1dcadcac96f0f9c47e128",
+        "reason": "Rāmacandra figures in the opening and Śiva tells the disciple to repeat Rāma’s name. The extended dialogue and recurring worship center on Śiva and Pārvatī. Neither mention forms a distinct hymn to Rāma."
       },
       "Gaṇeśa": {
         "decision": "dismiss",
-        "inputHash": "63a898a2b68ae7f342ba658a01e36977e7c3c9bab38671caccd6203925eaab74",
+        "inputHash": "60be95bddcf2bc8f59e74fe9175e0ee6ed3a5e0d8d6df69d1dcfe08cffb1cc2d",
         "reason": "A brief acclaim of Gaṇeśa accompanies Mahādeva at the close of the performance."
       }
     },

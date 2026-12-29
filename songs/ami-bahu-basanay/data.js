@@ -1186,7 +1186,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pūrṇa kariẏā labe e jīban",
-    "english": "{2:You will take }{3:this }{4:life }{1,0:and make it whole,}",
+    "english": "{2:You will }{1:make }{3:this }{4:life }{0:whole }{2:and take it to Yourself,}",
     "words": [
       {
         "roman": "pūrṇa",
@@ -1202,7 +1202,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "labe",
-        "gloss": "You will take",
+        "gloss": "You will take to Yourself",
         "concept_key": "",
         "preserve_in_english": false
       },

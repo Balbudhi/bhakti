@@ -333,13 +333,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ghana",
-        "gloss": "dense",
+        "gloss": "again",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghana",
-        "gloss": "dense",
+        "gloss": "and again",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -516,13 +516,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "ghana",
-        "gloss": "dense",
+        "gloss": "again",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghana",
-        "gloss": "dense",
+        "gloss": "and again",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1270,13 +1270,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghana",
-        "gloss": "dense",
+        "gloss": "again",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ghana",
-        "gloss": "dense",
+        "gloss": "and again",
         "concept_key": "",
         "preserve_in_english": false
       },

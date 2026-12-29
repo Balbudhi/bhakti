@@ -231,7 +231,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāre tui dis mā phele",
-    "english": "{3:Mother, }{1:you }{2:let }{0:one person }{4:fall.}",
+    "english": "{3:Mother, }{1:you }{2,4:cast }{0:one }{2,4:down.}",
     "words": [
       {
         "roman": "kāre",
@@ -247,7 +247,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dis",
-        "gloss": "you let",
+        "gloss": "you cast down",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -259,7 +259,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "phele",
-        "gloss": "fall",
+        "gloss": "casting down",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -375,7 +375,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ei phelā tolār bhaber khelā",
-    "english": "{0:This }{3:world’s }{4:game }{1:of letting fall }{2:and lifting up—}",
+    "english": "{0:This }{4:game }{3:of mortal life, }{1:casting down }{2:and lifting up—}",
     "words": [
       {
         "roman": "ei",
@@ -385,7 +385,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "phelā",
-        "gloss": "letting fall",
+        "gloss": "casting down",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -397,7 +397,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaber",
-        "gloss": "of the world",
+        "gloss": "of mortal life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -513,11 +513,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "phelā tolār bhaber khelā",
-    "english": "{2:The world’s }{3:game }{0:of letting fall }{1:and lifting up—}",
+    "english": "{3:The game }{2:of mortal life, }{0:casting down }{1:and lifting up—}",
     "words": [
       {
         "roman": "phelā",
-        "gloss": "letting fall",
+        "gloss": "casting down",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -529,7 +529,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhaber",
-        "gloss": "of the world",
+        "gloss": "of mortal life",
         "concept_key": "",
         "preserve_in_english": false
       },

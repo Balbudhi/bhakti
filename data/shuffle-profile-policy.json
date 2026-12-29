@@ -292,6 +292,11 @@
             "kind": "assistant-source-review",
             "verdict": "accept-exact-input",
             "reason": "In the Haryanvi and Hindi dialogue Śiva changes form and Pārvatī recognizes him. He is also the focus of worship and praise. Her vow to serve him birth after birth and her request for a saffron robe instead of the royal comforts he describes support service and detachment. The repeated Har Har responses and explicit call to remember Śiva support remembrance. Rāma and Gaṇeśa have brief supporting mentions. Checked 158 definitions, linked glosses, the two assessment exchanges and the projected roles."
+          },
+          "textReview": {
+            "inputHash": "83df41d104f98683616c9f85ac067f9b2b96c60f1f7977d5f0d58cce8c7162f6",
+            "evidenceHash": "aaf278b6d9d425b534f1371cf5a8991812a81b3ae5bbf51d7fd38756dd0849f2",
+            "reason": "The exchanges retain Haryanvi कहण लगे, सुणावै and बण गए alongside Hindi नारी कहो तेरे संग चलूँगी and तेरे रूप अनेक. Shared words such as नाथ take their roles from the dialogue and the names around them. The recorded language divisions are unchanged."
           }
         },
         "bbf473388acf2bd1bffc69c4b0429945d08d4b589ba3cc00fdf8877099931575": {

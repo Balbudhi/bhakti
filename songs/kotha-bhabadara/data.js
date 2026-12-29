@@ -315,23 +315,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māẏār saṃsāre karmakolāhale",
-    "english": "{1:In this world }{0:of illusion, }{2:in the clamor of work,}",
+    "english": "{1:In worldly life, }{0:under the spell of illusion, }{2:amid the clamor of work,}",
     "words": [
       {
         "roman": "māẏār",
-        "gloss": "of illusion",
+        "gloss": "under the spell of illusion and attachment",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṃsāre",
-        "gloss": "in the world",
+        "gloss": "in worldly life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karmakolāhale",
-        "gloss": "in the clamor of activity",
+        "gloss": "amid the clamor of work",
         "concept_key": "",
         "preserve_in_english": false
       }

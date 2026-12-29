@@ -39,6 +39,22 @@ class Senses(unittest.TestCase):
         self.assertNotIn('hi.samsar.return',' '.join(sensebank.lookup('hi',forms[::-1])))
         self.assertEqual(1,len(sensebank.lookup('hi',[' '.join(forms)],phrases_only=True)))
 
+    def test_reuse_does_not_decide_between_homonyms(self):
+        for code, form, expected in [
+            ("pa", "ਸੰਸਾਰੁ", {"pa.samsar.world", "pa.samsar.release"}),
+            ("pa", "ਭਵ", {"pa.bhav.births", "pa.bhav.ocean"}),
+            ("awa", "जुग", {"awa.juga.age", "awa.juga.many"}),
+            ("awa", "निदाना", {"awa.nidana.cause", "awa.nidana.result"}),
+            ("raj", "jāya", {"raj.jaya.loss", "raj.jaya.completion"}),
+            ("mr", "माया", {"mr.maya.affection", "mr.maya.wealth"}),
+        ]:
+            with self.subTest(form=form):
+                found = {row.id for row in sensebank.matches(code, [form])}
+                self.assertLessEqual(expected, found)
+        self.assertFalse(sensebank.matches("sa", ["augha"]))
+        self.assertIn("sa.ogha.flood", {row.id for row in sensebank.matches("sa", ["durit", "augha"])})
+        self.assertFalse(sensebank.matches("pa", ["jāhu", "āvahu"], phrases_only=True))
+
     def test_revision_and_corruption(self):
         p = self.home / 'new.tsv'
         line = 'hi.test\thi\tपरीक्षा\tparīkṣā\ttest\tcontrast with examination\tlexicon §1\n'

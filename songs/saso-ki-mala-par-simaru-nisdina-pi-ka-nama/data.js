@@ -166,7 +166,7 @@ window.SONG_META = {
 window.SONG_LINES = {
   "line-000": {
     "source": "سانسوں کی مالا پہ سمروں میں پی کا نام",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "سانسوں",
@@ -286,7 +286,7 @@ window.SONG_LINES = {
   },
   "line-001": {
     "source": "اپنے من کی میں جانوں اور پی کے من کی رام",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "اپنے",
@@ -430,7 +430,7 @@ window.SONG_LINES = {
   },
   "line-002": {
     "source": "سانسوں کی مالا پہ سمروں میں، سمروں میں، سمروں میں پی کا نام",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "سانسوں",
@@ -598,7 +598,7 @@ window.SONG_LINES = {
   },
   "line-003": {
     "source": "پی کا نام",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "پی",
@@ -646,7 +646,7 @@ window.SONG_LINES = {
   },
   "line-004": {
     "source": "پی کا نام، پی کا نام، پی کا نام، نام، نام",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "پی",
@@ -790,7 +790,7 @@ window.SONG_LINES = {
   },
   "line-005": {
     "source": "سمروں میں پی کا نام",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "سمروں",
@@ -862,7 +862,7 @@ window.SONG_LINES = {
   },
   "line-006": {
     "source": "سمروں میں پی کا نام، پی کا نام، نام، نام",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "سمروں",
@@ -994,7 +994,7 @@ window.SONG_LINES = {
   },
   "line-007": {
     "source": "سانسوں، سانسوں کی مالا پہ سمروں میں پی کا نام",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "سانسوں،",
@@ -1126,7 +1126,7 @@ window.SONG_LINES = {
   },
   "line-008": {
     "source": "یہی میری بندگی ہے یہی میری پوجا",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "یہی",
@@ -1222,7 +1222,7 @@ window.SONG_LINES = {
   },
   "line-009": {
     "source": "اک کا ساجن مندر میں، اک کا پریتم مسجد میں اور میں",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "اک",
@@ -1378,7 +1378,7 @@ window.SONG_LINES = {
   },
   "line-010": {
     "source": "پپیہے او پپیہے، تو یہ کیوں آنسو بہاتا ہے",
-    "sourceLanguage": "",
+    "sourceLanguage": "ur",
     "sourceWords": [
       {
         "text": "پپیہے",
@@ -1498,7 +1498,7 @@ window.SONG_LINES = {
   },
   "line-011": {
     "source": "زباں پہ تیری پی پی کس لئے رہ رہ کے آتا ہے",
-    "sourceLanguage": "",
+    "sourceLanguage": "ur",
     "sourceWords": [
       {
         "text": "زباں",
@@ -1756,7 +1756,7 @@ window.SONG_LINES = {
   },
   "line-018": {
     "source": "जो ख़ुद ही जल रहा हो और क्यों उसको जलाता है",
-    "sourceLanguage": "",
+    "sourceLanguage": "ur",
     "sourceWords": [
       {
         "text": "जो",
@@ -1900,7 +1900,7 @@ window.SONG_LINES = {
   },
   "line-019": {
     "source": "काटूँ तोरी चोंच पपीहरा",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "काटूँ",
@@ -1960,7 +1960,7 @@ window.SONG_LINES = {
   },
   "sanson-derivative-line-020": {
     "source": "डारूँ ओपे लून",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "डारूँ",
@@ -2008,7 +2008,7 @@ window.SONG_LINES = {
   },
   "line-021": {
     "source": "मैं पी की और पी मोरा",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "मैं",
@@ -2092,7 +2092,7 @@ window.SONG_LINES = {
   },
   "line-022": {
     "source": "तू पी कहे है कौन",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "तू",
@@ -2164,7 +2164,7 @@ window.SONG_LINES = {
   },
   "line-013": {
     "source": "सांसों की माला पे सिमरूँ मैं पी का नाम",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "सांसों",
@@ -2284,7 +2284,7 @@ window.SONG_LINES = {
   },
   "line-023": {
     "source": "अब क़िस्मत के हाथ है",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "अब",
@@ -2356,7 +2356,7 @@ window.SONG_LINES = {
   },
   "line-024": {
     "source": "इस बंधन की लाज",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "इस",
@@ -2416,7 +2416,7 @@ window.SONG_LINES = {
   },
   "line-025": {
     "source": "मैंने तो मन लिख दिया साँवरिया के नाम",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "मैंने",
@@ -2524,7 +2524,7 @@ window.SONG_LINES = {
   },
   "line-026": {
     "source": "मैं पी की मूरत को पूजूँ",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "मैं",
@@ -2608,7 +2608,7 @@ window.SONG_LINES = {
   },
   "line-027": {
     "source": "मैं पी की सूरत को पूजूँ हरदम",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "मैं",
@@ -2704,7 +2704,7 @@ window.SONG_LINES = {
   },
   "line-028": {
     "source": "पी के नाम का हूँ मैं पुजारी",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "पी",
@@ -2800,7 +2800,7 @@ window.SONG_LINES = {
   },
   "line-029": {
     "source": "नाम पी का हर साँस में गाऊँ",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "नाम",
@@ -2896,7 +2896,7 @@ window.SONG_LINES = {
   },
   "line-030": {
     "source": "हम और नहीं कछु काम के",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "हम",
@@ -2980,7 +2980,7 @@ window.SONG_LINES = {
   },
   "line-031": {
     "source": "मतवारे पी के नाम के",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "मतवारे",
@@ -3052,7 +3052,7 @@ window.SONG_LINES = {
   },
   "line-032": {
     "source": "सजनी पाती तब लिखूँ",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "सजनी",
@@ -3112,7 +3112,7 @@ window.SONG_LINES = {
   },
   "line-033": {
     "source": "जो प्रीतम हो परदेस",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "जो",
@@ -3172,7 +3172,7 @@ window.SONG_LINES = {
   },
   "line-034": {
     "source": "तन में, मन में, पिया बसे, मैं दूँ किसे संदेस",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "तन",
@@ -3304,7 +3304,7 @@ window.SONG_LINES = {
   },
   "line-035": {
     "source": "हर-हर में है हर बसे",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "हर-हर",
@@ -3376,7 +3376,7 @@ window.SONG_LINES = {
   },
   "line-036": {
     "source": "हर-हर को हर की आस",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "हर-हर",
@@ -3448,7 +3448,7 @@ window.SONG_LINES = {
   },
   "line-037": {
     "source": "हर को हर-हर ढूँढ फिरी",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "हर",
@@ -3520,7 +3520,7 @@ window.SONG_LINES = {
   },
   "line-038": {
     "source": "और हर है मोरे पास",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "और",
@@ -3664,7 +3664,7 @@ window.SONG_LINES = {
   },
   "line-040": {
     "source": "दीन धरम सब छोड़ के मैं तो",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "दीन",
@@ -3760,7 +3760,7 @@ window.SONG_LINES = {
   },
   "line-041": {
     "source": "पी की धुन में सुध-बुध खोई",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "पी",
@@ -3844,7 +3844,7 @@ window.SONG_LINES = {
   },
   "line-042": {
     "source": "जित जाऊँ, गुन पी के गाऊँ",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "जित",
@@ -3928,7 +3928,7 @@ window.SONG_LINES = {
   },
   "line-043": {
     "source": "और नहीं कोई दूजा काम",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "और",
@@ -4000,7 +4000,7 @@ window.SONG_LINES = {
   },
   "line-044": {
     "source": "जित जाऊँ गुन पी के गाऊँ और नहीं कोई दूजा काम",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "जित",
@@ -4144,7 +4144,7 @@ window.SONG_LINES = {
   },
   "line-046": {
     "source": "अपने मन की मैं जानूँ और पी के मन की राम",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "अपने",
@@ -4288,7 +4288,7 @@ window.SONG_LINES = {
   },
   "line-047": {
     "source": "प्रेम के रंग में ऐसी डूबी",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "प्रेम",
@@ -4372,7 +4372,7 @@ window.SONG_LINES = {
   },
   "line-048": {
     "source": "प्रेम के रंग में ऐसी डूबी बन गया एक ही रूप",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "प्रेम",
@@ -4516,7 +4516,7 @@ window.SONG_LINES = {
   },
   "line-049": {
     "source": "प्रेम की माला जपते जपते आप बनी मैं श्याम",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "प्रेम",
@@ -4768,7 +4768,7 @@ window.SONG_LINES = {
   },
   "line-070": {
     "source": "प्रेम के रंग में",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "प्रेम",
@@ -4828,7 +4828,7 @@ window.SONG_LINES = {
   },
   "line-050": {
     "source": "ऐसी डूबी प्रेम के रंग में",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "ऐसी",
@@ -4948,7 +4948,7 @@ window.SONG_LINES = {
   },
   "line-051": {
     "source": "पिया, इन नैनन में जो पलक ढाँप तोहे लूँ, ना मैं देखूँ ग़ैर को, ना तोहे देखन दूँ",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "पिया,",
@@ -5176,7 +5176,7 @@ window.SONG_LINES = {
   },
   "line-052": {
     "source": "प्रीतम हम तुम एक हैं, जो कहन सुनन में दो",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "प्रीतम",
@@ -5308,7 +5308,7 @@ window.SONG_LINES = {
   },
   "line-053": {
     "source": "हम तुम एक हैं",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "हम",
@@ -5368,7 +5368,7 @@ window.SONG_LINES = {
   },
   "line-054": {
     "source": "मन को मन से तोलिए तो दो मन कभू न हो",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "मन",
@@ -5512,7 +5512,7 @@ window.SONG_LINES = {
   },
   "line-055": {
     "source": "प्रीतम तुमरे संग है अपना राज सुहाग",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "प्रीतम",
@@ -5608,7 +5608,7 @@ window.SONG_LINES = {
   },
   "line-056": {
     "source": "तुम नाहीं तो कछु नाहीं, तुम मिले तो जागे भाग",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "तुम",
@@ -5740,7 +5740,7 @@ window.SONG_LINES = {
   },
   "line-057": {
     "source": "फ़ोकट पूजा पाठ तजे और लगा प्रेम का रोग",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "फ़ोकट",
@@ -5860,7 +5860,7 @@ window.SONG_LINES = {
   },
   "line-058": {
     "source": "प्रीतम का बस ध्यान रहे यही है अपना जोग",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "प्रीतम",
@@ -5980,7 +5980,7 @@ window.SONG_LINES = {
   },
   "line-059": {
     "source": "हाथ छुड़ावत जात हो जो निरबल जान के मोहे",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "हाथ",
@@ -6100,7 +6100,7 @@ window.SONG_LINES = {
   },
   "line-060": {
     "source": "हृदय में से जाओ तो तब मैं जानूँ तोहे",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "हृदय",
@@ -6220,7 +6220,7 @@ window.SONG_LINES = {
   },
   "line-061": {
     "source": "ऐसी डूबी",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "ऐसी",
@@ -6256,7 +6256,7 @@ window.SONG_LINES = {
   },
   "line-062": {
     "source": "डूबी डूबी डूबी ऐसी डूबी",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "डूबी",
@@ -6328,7 +6328,7 @@ window.SONG_LINES = {
   },
   "line-063": {
     "source": "हरदम देखूँ मोरा पियहरवा सदा रहत मोरे घर माहीं",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "हरदम",
@@ -6448,7 +6448,7 @@ window.SONG_LINES = {
   },
   "line-064": {
     "source": "अंदर बाहर आप वोही है मैं नाहीं मैं नाहीं",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "अंदर",
@@ -6568,7 +6568,7 @@ window.SONG_LINES = {
   },
   "line-065": {
     "source": "हो जोगनिया का भेस बना के पी को ढूँढन जाऊँ री",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "हो",
@@ -6712,7 +6712,7 @@ window.SONG_LINES = {
   },
   "line-066": {
     "source": "नगरी नगरी द्वारे द्वारे पी पी शब्द सुनाऊँ री",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "नगरी",
@@ -6832,7 +6832,7 @@ window.SONG_LINES = {
   },
   "line-067": {
     "source": "दरश भिखारी जग में हो के दर्शन भिक्खिया पाऊँ री",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "दरश",
@@ -6964,7 +6964,7 @@ window.SONG_LINES = {
   },
   "line-068": {
     "source": "तन मन उन पर वारूँ पी की जोगनिया कहलाऊँ री",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "तन",
@@ -7096,7 +7096,7 @@ window.SONG_LINES = {
   },
   "line-069": {
     "source": "बन गया एक ही रूप",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "बन",
@@ -7168,7 +7168,7 @@ window.SONG_LINES = {
   },
   "line-071": {
     "source": "प्रीतम का कुछ दोष नहीं है",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "प्रीतम",
@@ -7252,7 +7252,7 @@ window.SONG_LINES = {
   },
   "line-072": {
     "source": "ष नहीं है दोष नहीं है",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "ष",
@@ -7336,7 +7336,7 @@ window.SONG_LINES = {
   },
   "line-073": {
     "source": "वो तो है निर्दोष",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "वो",
@@ -7396,7 +7396,7 @@ window.SONG_LINES = {
   },
   "line-074": {
     "source": "अपने आप से बातें करके हो गई मैं बदनाम",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "अपने",
@@ -7516,7 +7516,7 @@ window.SONG_LINES = {
   },
   "line-075": {
     "source": "प्रेम पियाला जब से पिया है",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "प्रेम",
@@ -7600,7 +7600,7 @@ window.SONG_LINES = {
   },
   "line-079": {
     "source": "اے جب سے پیا ہے پریم پیالہ",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "اے",
@@ -7696,7 +7696,7 @@ window.SONG_LINES = {
   },
   "line-078": {
     "source": "پریم پیالہ جب سے پیا ہے",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "پریم",
@@ -7780,7 +7780,7 @@ window.SONG_LINES = {
   },
   "line-083": {
     "source": "پریم پیالہ",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "پریم",
@@ -7816,7 +7816,7 @@ window.SONG_LINES = {
   },
   "line-084": {
     "source": "اے پریم پیالہ",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "اے",
@@ -7864,7 +7864,7 @@ window.SONG_LINES = {
   },
   "line-085": {
     "source": "جب سے پیا ہے، پیا ہے، پیا ہے، پریم پیالہ جب سے پیا ہے",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "جب",
@@ -8044,7 +8044,7 @@ window.SONG_LINES = {
   },
   "line-086": {
     "source": "جی کا ہے یہ حال",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "جی",
@@ -8116,7 +8116,7 @@ window.SONG_LINES = {
   },
   "line-087": {
     "source": "انگاروں پہ نیند آ جائے، کانٹوں پہ آرام",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "انگاروں",
@@ -8224,7 +8224,7 @@ window.SONG_LINES = {
   },
   "line-088": {
     "source": "سِمروں میں پی کا نام، پی کا نام، پی کا نام",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "سِمروں",
@@ -8368,7 +8368,7 @@ window.SONG_LINES = {
   },
   "line-089": {
     "source": "سانسوں کی مالا پہ سِمروں میں، سِمروں میں، سِمروں میں پی کا، پی کا، پی کا نام",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "سانسوں",
@@ -8584,7 +8584,7 @@ window.SONG_LINES = {
   },
   "line-090": {
     "source": "جیون کا سنگھار ہے پریتم",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "جیون",
@@ -8716,7 +8716,7 @@ window.SONG_LINES = {
   },
   "line-092": {
     "source": "مورے ہے پریتم، جیون کا سنگھار ہے پریتم",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "مورے",
@@ -8860,7 +8860,7 @@ window.SONG_LINES = {
   },
   "line-095": {
     "source": "او ہے پریتم، پریتم، پریتم، میرے جیون کا سنگھار ہے پریتم",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "او",
@@ -9052,7 +9052,7 @@ window.SONG_LINES = {
   },
   "line-097": {
     "source": "پریتم، پریتم، پریتم، مورا پریتم، جیون کا سنگھار ہے پریتم",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "پریتم،",
@@ -9184,7 +9184,7 @@ window.SONG_LINES = {
   },
   "line-101": {
     "source": "हाँ जीवन का सिंगार है प्रीतम",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "हाँ",
@@ -9268,7 +9268,7 @@ window.SONG_LINES = {
   },
   "line-102": {
     "source": "जीवन का सिंगार है प्रीतम माँग का है सिंदूर",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "जीवन",
@@ -9388,7 +9388,7 @@ window.SONG_LINES = {
   },
   "line-103": {
     "source": "प्रीतम की नज़रों से गिर कर जीना है किस काम",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "प्रीतम",
@@ -9520,7 +9520,7 @@ window.SONG_LINES = {
   },
   "line-104": {
     "source": "सिमरूँ मैं पी का पी का पी का नाम",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "सिमरूँ",
@@ -9640,7 +9640,7 @@ window.SONG_LINES = {
   },
   "line-105": {
     "source": "साँसों की माला पे सिमरूँ मैं पी का नाम पी का नाम पी का नाम",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "साँसों",
@@ -9832,7 +9832,7 @@ window.SONG_LINES = {
   },
   "line-106": {
     "source": "साँसों की माला पे सिमरूँ मैं",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "साँसों",
@@ -9916,7 +9916,7 @@ window.SONG_LINES = {
   },
   "line-107": {
     "source": "पी का नाम",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "पी",
@@ -9964,7 +9964,7 @@ window.SONG_LINES = {
   },
   "line-108": {
     "source": "साँसों की माला पे",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "साँसों",
@@ -10024,7 +10024,7 @@ window.SONG_LINES = {
   },
   "line-110": {
     "source": "साँसों की माला पे सिमरूँ मैं पी का...",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "साँसों",
@@ -10132,7 +10132,7 @@ window.SONG_LINES = {
   },
   "line-113": {
     "source": "सिमरूँ मैं पी का नाम",
-    "sourceLanguage": "",
+    "sourceLanguage": "hi",
     "sourceWords": [
       {
         "text": "सिमरूँ",
