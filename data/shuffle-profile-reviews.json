@@ -352332,9 +352332,9 @@
             }
           },
           "originalInputHash": "e9d1ceca06182ee2a0f0e3a9e3e735d763bb0942fd1dc757835eaccf0d09be81",
-          "inputHash": "06ed1b0a2d99032e24d7703f07a221c83e58523a25dbdcbf77701dd7f95927e5",
           "baseFeaturesHash": "7ec6cdc7857f18b53f0a6d0ede4e8baf9bf8d8cf6917caa10a816d8540332645",
-          "evidenceHash": "152c410fc274d5c400c473d37d3b8d3c7241579d135913ecb204bb4d69737e41"
+          "inputHash": "f5394ca7bddec201cb2038701adc581b91f3b6bdce2a2649cefd4227eb64ec99",
+          "evidenceHash": "73fe18cdc2103eb4966088c3908735abdb6181d83f80872bb33285b5fac30b50"
         }
       }
     },
@@ -366668,9 +366668,9 @@
             }
           },
           "originalInputHash": "55db1ec3df330b20bc1321b726c6b0d6f752ea2206d04c59c6297c13cf8cbece",
-          "inputHash": "c4fb0e0605fd43ae172e41f3c9408b56f33e53db8f00992523bc5f6b68cd7b67",
           "baseFeaturesHash": "60767dfbf1013289af48faa8517fe65e85156e24e346d86add351ac884dc57df",
-          "evidenceHash": "a2cb93b3fa0436345d91cbf5e049e5482efd305eabb139a6245b70404cfc734a"
+          "inputHash": "57cd588175e1f683c23c644cfd53c6db172339f9326d4812a09762a84c933e07",
+          "evidenceHash": "458616f30376ea3a1d0fcda5836ad2981b12dc6ac3d0d23e3dc5f26832aa08df"
         }
       }
     },
@@ -381984,9 +381984,9 @@
             }
           },
           "originalInputHash": "2e9408cbc5607848348dad39caea77d2af474255b342b6af7a4d0d5c6a05890c",
-          "inputHash": "b75a234a6f70e85c30700f79995c4e5cc1a1a519d5830f5c81274a1b802b0969",
           "baseFeaturesHash": "29bfdc3848dbe2647f97e08fa8e6ebcf3c7ef4c4e308bfa64fc8aa6f96cd1fd7",
-          "evidenceHash": "dbd82f63aed52ecdc087af3becd594cad9a3c1c32909ce8691f95f12a2895072"
+          "inputHash": "682e1ca8c5e999334439f8e4c35ecbbe51a06399117b167da810097a2d3c56cf",
+          "evidenceHash": "97d005b0c3fee04134ad47f1b5cc46e469b1356a6c54dc95800c500d1477d0c4"
         }
       },
       "audio": {
@@ -495944,9 +495944,9 @@
             }
           },
           "originalInputHash": "97020c52f5e0ccdeedddfa58ff7d3ccdbcadd1141da8bdd74a2e5b134d93875f",
-          "inputHash": "06b51c72f28c466eedeb41415b7919fde0edc8300d9af7d6a3afab580d98cf06",
           "baseFeaturesHash": "677d451aa7ba7885a6bb912642a51f422253a4dadb6c82a1815edaa252ba6bc3",
-          "evidenceHash": "a8ed47e7f363c480020835db233acb72057699af1163d69a6b1a21659c75b79c"
+          "inputHash": "220db2734be57f90369b73f49986a08a35e626425e38f7aede2b7393895dcf5d",
+          "evidenceHash": "06b0d7fd59987b0fcbcad65ce4e20e470c68f4bdc855b0a33a2243b95394478f"
         }
       }
     },
@@ -842959,7 +842959,436 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "plea": {
+              "source": "अब मुझको प्रभु मत ठुकराना",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "अब",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "मुझको",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "प्रभु",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "मत",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ठुकराना",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "ab mujhko prabhu mat ṭhukrānā",
+              "english": "{2:Lord, }{3:do not }{4:turn }{1:me away }{0:now.}",
+              "words": [
+                {
+                  "roman": "ab",
+                  "gloss": "now",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mujhko",
+                  "gloss": "me",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "prabhu",
+                  "gloss": "Lord",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mat",
+                  "gloss": "do not",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ṭhukrānā",
+                  "gloss": "reject",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "birth": {
+              "source": "रामकृष्ण मेरे रोक दो संसार में आना जाना",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "रामकृष्ण",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "मेरे",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "रोक",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "दो",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "संसार",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "में",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "आना",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "जाना",
+                  "wordIndices": [
+                    7
+                  ]
+                }
+              ],
+              "roman": "rāmakṛṣṇa mere rok do saṃsār meṃ ānā jānā",
+              "english": "{1:My }{0:Rāmakṛṣṇa, }{3,2:put a stop to }{6:my coming }{7:and going }{5:in }{4:this world!}",
+              "words": [
+                {
+                  "roman": "rāmakṛṣṇa",
+                  "gloss": "Rāma and Kṛṣṇa; the saint of Dakshineswar; Rāmakṛṣṇa",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mere",
+                  "gloss": "my",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rok",
+                  "gloss": "stop",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "do",
+                  "gloss": "please do",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "saṃsār",
+                  "gloss": "world",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "meṃ",
+                  "gloss": "in",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ānā",
+                  "gloss": "coming, birth",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jānā",
+                  "gloss": "going, death",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "night": {
+              "source": "सदा रहत है मगन रात दिन",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "सदा",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "रहत",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "है",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "मगन",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "रात",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "दिन",
+                  "wordIndices": [
+                    5
+                  ]
+                }
+              ],
+              "roman": "sadā rahat hai magan rāt din",
+              "english": "{0:is always }{1,2,3:absorbed, }{4:night }{5:and day.}",
+              "words": [
+                {
+                  "roman": "sadā",
+                  "gloss": "always",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rahat",
+                  "gloss": "remains",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "hai",
+                  "gloss": "is",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "magan",
+                  "gloss": "absorbed",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rāt",
+                  "gloss": "night",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "din",
+                  "gloss": "day",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "master": {
+              "source": "कहते हो तुम मन के स्वामी",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "कहते",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "हो",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "तुम",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "मन",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "के",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "स्वामी",
+                  "wordIndices": [
+                    5
+                  ]
+                }
+              ],
+              "roman": "kahte ho tum man ke svāmī",
+              "english": "{0,1:They say }{2:you are }{5:the master }{4:of }{3:the mind.}",
+              "words": [
+                {
+                  "roman": "kahte",
+                  "gloss": "say",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ho",
+                  "gloss": "are",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tum",
+                  "gloss": "you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "man",
+                  "gloss": "mind",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ke",
+                  "gloss": "of",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "svāmī",
+                  "gloss": "Master; Rāmakṛṣṇa",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "feet": {
+              "source": "मन को अपने चरण लगाना",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "मन",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "को",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "अपने",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "चरण",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "लगाना",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "man ko apne caraṇ lagānā",
+              "english": "{4:Fix }{0,1:my mind }{2:at your own }{3:feet.}",
+              "words": [
+                {
+                  "roman": "man",
+                  "gloss": "mind",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ko",
+                  "gloss": "marks what is transformed",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "apne",
+                  "gloss": "your own",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "caraṇ",
+                  "gloss": "feet",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "lagānā",
+                  "gloss": "attach, fix",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "880b7a81a42a7d973f0ec65a48c0010b27f28cb0ca9674b58b4ad47af060f1a1",
+          "baseFeaturesHash": "8f5ce4912b870971863ed547ed8febd9933c49ecee612c46943a868bcc8f8dfe",
+          "inputHash": "61dd2f97e43fcbeafc0ef34577f68bfd54fca9a67aefd03bc91fc46efadc4d9e",
+          "evidenceHash": "1d232fa9262d2bdd2eeb7310aa25d555dde0c3bd99f47498930c6ace92959600"
+        }
       },
       "audio": {
         "inputHash": "37fe82d04c2fff66b403591412bc4292846cb9ebe436098910cf8bb8523138b9",

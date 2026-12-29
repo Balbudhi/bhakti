@@ -240,7 +240,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ab mujhko prabhu mat ṭhukrānā",
-    "english": "{2:Lord, }{3:do not }{4:turn }{1:me away }{0:now.}",
+    "english": "{2:Lord, }{3:do not }{4:turn }{1:me }{4:away }{0:now.}",
     "words": [
       {
         "roman": "ab",
@@ -366,7 +366,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāmakṛṣṇa mere rok do saṃsār meṃ ānā jānā",
-    "english": "{1:My }{0:Rāmakṛṣṇa, }{3,2:put a stop to }{6:my coming }{7:and going }{5:in }{4:this world!}",
+    "english": "{1:My }{0:Rāmakṛṣṇa, }{3,2:put a stop to }{6:my coming }{7:and going }{5:in }{4:saṃsāra, }{4,6,7:life after life!}",
     "words": [
       {
         "roman": "rāmakṛṣṇa",
@@ -394,7 +394,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃsār",
-        "gloss": "world",
+        "gloss": "the bondage of being born and dying again and again",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -406,13 +406,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānā",
-        "gloss": "coming, birth",
+        "gloss": "coming, here birth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jānā",
-        "gloss": "going, death",
+        "gloss": "going, here death",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -546,7 +546,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadā rahat hai magan rāt din",
-    "english": "{0:is always }{1,2,3:absorbed, }{4:night }{5:and day.}",
+    "english": "{1,2:is }{0:always }{3:absorbed, }{4:night }{5:and day.}",
     "words": [
       {
         "roman": "sadā",
@@ -930,7 +930,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kahte ho tum man ke svāmī",
-    "english": "{0,1:They say }{2:you are }{5:the master }{4:of }{3:the mind.}",
+    "english": "{0:They say }{2:you }{1:are }{5:the master }{4:of }{3:the mind.}",
     "words": [
       {
         "roman": "kahte",
@@ -1018,7 +1018,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "marks what is transformed",
+        "gloss": "marks the mind as what is to be fixed at your feet",
         "concept_key": "",
         "preserve_in_english": false
       },

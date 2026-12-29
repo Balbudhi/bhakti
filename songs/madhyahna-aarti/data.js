@@ -8886,11 +8886,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavī mohanīrāja hā tārī ātā",
-    "english": "{4:now }{3:carry }{2:this }{1:Mohanīrāja }{3:across }{0:this world.}",
+    "english": "{4:now }{3:carry }{2:this }{1:Mohanīrāja }{3:beyond }{0:birth and death.}",
     "words": [
       {
         "roman": "bhavī",
-        "gloss": "in this world of birth and death",
+        "gloss": "in the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8908,7 +8908,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tārī",
-        "gloss": "carry across",
+        "gloss": "carry across, deliver",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10699,11 +10699,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavadhvāntavidhvaṃsamārtaṇḍamīḍyaṃ manovāgatītaṃ munidhyānagamyam",
-    "english": "{4:Worthy of praise, }{3:the sun }{2:that scatters }{1:the darkness }{0:of this world, }{7:beyond }{5:mind }{6:and speech, }{10:reached }{9:in the meditation }{8:of sages,}",
+    "english": "{4:Worthy of praise, }{3:the sun }{2:that scatters }{1:the darkness }{0:of worldly existence, }{7:beyond }{5:mind }{6:and speech, }{10:reached }{9:in the meditation }{8:of sages,}",
     "words": [
       {
         "roman": "bhava",
-        "gloss": "this world of birth and death",
+        "gloss": "worldly existence through birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10913,11 +10913,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavāmbhodhimagnārditānāṃ janānāṃ svapādāśritānāṃ svabhaktipriyāṇām",
-    "english": "{4:For people }{2:sunk }{3:and suffering }{1:in the ocean }{0:of this world, }{7:who take shelter }{6:at }{5:his own }{6:feet }{10:and love }{9:devotion }{8:to him,}",
+    "english": "{4:For people }{2:sunk }{3:and suffering }{1:in the ocean }{0:of worldly existence, }{7:who take shelter }{6:at }{5:his own }{6:feet }{10:and love }{9:devotion }{8:to him,}",
     "words": [
       {
         "roman": "bhav",
-        "gloss": "this world of birth and death; bhava",
+        "gloss": "worldly existence through birth and death; bhava",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13834,11 +13834,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṃsārajanyaduritaughavinirgatāste kaivalyadhāma paramaṃ samavāpnuvanti",
-    "english": "{4:come clear }{3:of the flood }{2:of evils }{1:born }{0:of this world, }{5:and they }{9:reach in full }{8:the highest }{7:home }{6:of absolute freedom.}",
+    "english": "{4:come clear }{3:of the flood }{2:of evils }{1:born }{0:of saṃsāra, }{5:and they }{9:reach in full }{8:the highest }{7:home }{6:of absolute freedom.}",
     "words": [
       {
         "roman": "saṃsāra",
-        "gloss": "the round of birth and death",
+        "gloss": "the bondage of being born and dying again and again",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13856,7 +13856,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "augha",
-        "gloss": "flood",
+        "gloss": "flood; ogha",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -56055,7 +56055,7 @@
     "dhoop-aarti": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. Sanskrit wording, word meanings and English were rechecked on 2026-12-24 against grammar, dictionaries and the commentaries named in the line evidence; every retained feature was read against the corrected lines. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. Sanskrit wording, word meanings and English were rechecked on 2026-12-24 against grammar, dictionaries and the commentaries named in the line evidence; every retained feature was read against the corrected lines. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Checked the Sanskrit hymn from the origin and pervasion of the universe to the rescue of those sunk in bhava and the final release from saṃsāra. Reviewed the existing theme, action and subject witnesses and the distinct purposes of the short invocations and extended Datta worship. Also compared Mohanīrāja’s closing appeal in Marathi with its Hindi parallel."
       },
       "beforeLines": {
         "line-000": {
@@ -73185,11 +73185,11 @@
             }
           ],
           "roman": "bhavī mohanīrāja hā tārī ātā",
-          "english": "{4:now }{3:carry }{2:this }{1:Mohanīrāja }{3:across }{0:this world.}",
+          "english": "{4:now }{3:carry }{2:this }{1:Mohanīrāja }{3:beyond }{0:birth and death.}",
           "words": [
             {
               "roman": "bhavī",
-              "gloss": "in this world of birth and death",
+              "gloss": "in the round of birth and death",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -73207,7 +73207,7 @@
             },
             {
               "roman": "tārī",
-              "gloss": "carry across",
+              "gloss": "carry across, deliver",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -75226,11 +75226,11 @@
             }
           ],
           "roman": "saṃsārajanyaduritaughavinirgatāste kaivalyadhāma paramaṃ samavāpnuvanti",
-          "english": "{4:come clear }{3:of the flood }{2:of evils }{1:born }{0:of this world, }{5:and they }{9:reach in full }{8:the highest }{7:home }{6:of absolute freedom.}",
+          "english": "{4:come clear }{3:of the flood }{2:of evils }{1:born }{0:of saṃsāra, }{5:and they }{9:reach in full }{8:the highest }{7:home }{6:of absolute freedom.}",
           "words": [
             {
               "roman": "saṃsāra",
-              "gloss": "the round of birth and death",
+              "gloss": "the bondage of being born and dying again and again",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -75248,7 +75248,7 @@
             },
             {
               "roman": "augha",
-              "gloss": "flood",
+              "gloss": "flood; ogha",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -79348,11 +79348,11 @@
             }
           ],
           "roman": "bhavadhvāntavidhvaṃsamārtaṇḍamīḍyaṃ",
-          "english": "{4:Worthy of praise, }{3:the sun }{2:that scatters }{1:the darkness }{0:of this world,}",
+          "english": "{4:Worthy of praise, }{3:the sun }{2:that scatters }{1:the darkness }{0:of worldly existence,}",
           "words": [
             {
               "roman": "bhava",
-              "gloss": "this world of birth and death",
+              "gloss": "worldly existence through birth and death",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -79573,11 +79573,11 @@
             }
           ],
           "roman": "bhavāmbhodhimagnārditānāṃ janānāṃ",
-          "english": "{4:For people }{2:sunk }{3:and suffering }{1:in the ocean }{0:of this world,}",
+          "english": "{4:For people }{2:sunk }{3:and suffering }{1:in the ocean }{0:of worldly existence,}",
           "words": [
             {
               "roman": "bhav",
-              "gloss": "this world of birth and death; bhava",
+              "gloss": "worldly existence through birth and death; bhava",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -86756,7 +86756,7 @@
         "line-061": "Use the IAST forms evidenced by the existing native script and romanization for devotional and historical names. Current whole-song reading: Replace accord equality with idiomatic recognition. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-062": "Use the IAST forms evidenced by the existing native script and romanization for devotional and historical names. Current whole-song reading: Remove become humble calque. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-065": "Use the IAST forms evidenced by the existing native script and romanization for devotional and historical names. Current whole-song reading: Remove dance sport calque. Name-popup review 2026-12-06: 3 Lord Kṛṣṇa; Kṛṣṇa means “dark” or “dark-hued” → dark-hued Lord; Kṛṣṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-068": "Use the IAST forms evidenced by the existing native script and romanization for devotional and historical names. Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-068": "Use the IAST forms evidenced by the existing native script and romanization for devotional and historical names. Same sung words; clearer, more natural English from the checked word meanings. Dāte gives saṃsāra under भव. भवी locates the speaker in that condition and तारी asks for deliverance, as in Molesworth तारणें. The paired appeal with hands joined gives “carry this Mohanīrāja beyond birth and death”. The link for “beyond” belongs with the verb.",
         "line-069": "Use the IAST forms evidenced by the existing native script and romanization for devotional and historical names. Name-popup review 2026-12-06: 3 holy master → holy master; Śirḍī Sāī Bābā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-071": "Use the IAST forms evidenced by the existing native script and romanization for devotional and historical names. Name-popup review 2026-12-06: 5 O Bābā / O father → O revered father; Śirḍī Sāī Bābā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-072": "Use the IAST forms evidenced by the existing native script and romanization for devotional and historical names. Same sung words; clearer, more natural English from the checked word meanings.",
@@ -86773,7 +86773,7 @@
         "line-109": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-112": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-113": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-114": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-114": "Same sung words; clearer, more natural English from the checked word meanings. Aneka-janma in the preceding petition and kaivalya in the result point to repeated births and final release. Saṃsāra-janya qualifies durita. Ogha supplies the flood, with a + o giving au in duritaugha. Keep saṃsāra in the line and explain the bondage on tap.",
         "line-116": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-120": "Use the IAST forms evidenced by the existing native script and romanization for devotional and historical names. Name-popup review 2026-12-06: 2 holy master → holy master; Śirḍī Sāī Bābā; 1 Dattatreya the master; Datta means “given”; the name refers to Dattātreya, son of Atri and Anasūyā → given one; spiritual master, son of Atri and Anasūyā; Dattātreya. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-124": "Use the IAST forms evidenced by the existing native script and romanization for devotional and historical names. Name-popup review 2026-12-06: 3 holy master → holy master; Śirḍī Sāī Bābā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Printed Śirḍī āratī text; the recording fits it better (slightly).",
@@ -86816,10 +86816,10 @@
         "line-087": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-088": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-089": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-091": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-091": "Same sung words; clearer, more natural English from the checked word meanings. In bhava-dhvānta the darkness dispersed by the sun belongs to worldly existence. Compare jagad-vyāpaka in the same stanza, where Sāī pervades the universe, and the following rescue from the ocean of bhava.",
         "line-092": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-093": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-094": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-094": "Same sung words; clearer, more natural English from the checked word meanings. The compound bhava-ambhodhi puts those who suffer in an ocean. The purpose clause samuddharaṇārtham explains why Sāī comes to lift them out. The birth-and-death sense of bhava belongs to this rescue image.",
         "line-095": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-096": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-098": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -86899,16 +86899,6 @@
         "line-148": "Same sung words; clearer, more natural English from the checked word meanings."
       },
       "featureDispositions": [
-        {
-          "facet": "themes",
-          "id": "theme.compassion",
-          "disposition": "retain",
-          "factor": 1,
-          "reason": "Sāī is called ocean of compassion while offenses are confessed.",
-          "sourceLineIds": [
-            "line-112"
-          ]
-        },
         {
           "facet": "themes",
           "id": "theme.divine_presence",
@@ -87025,6 +87015,16 @@
           "sourceLineIds": [
             "line-001",
             "line-164"
+          ]
+        },
+        {
+          "facet": "themes",
+          "id": "theme.compassion",
+          "disposition": "retain",
+          "factor": 1,
+          "reason": "The speaker begs forgiveness of the Guru, addressing him as dayānidhi, treasure of mercy.",
+          "sourceLineIds": [
+            "line-112"
           ]
         }
       ]
@@ -255241,7 +255241,7 @@
     "kakad-aarti": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. Sanskrit wording, word meanings and English were rechecked on 2026-12-24 against grammar, dictionaries and the commentaries named in the line evidence; every retained feature was read against the corrected lines. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. Sanskrit wording, word meanings and English were rechecked on 2026-12-24 against grammar, dictionaries and the commentaries named in the line evidence; every retained feature was read against the corrected lines. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Checked the Sanskrit hymn from the origin and pervasion of the universe to the rescue of those sunk in bhava and the final release from saṃsāra. Reviewed the existing theme, action and subject witnesses and the distinct purposes of the short invocations and extended Datta worship. Compared the Hindi bonds, boat and drowning with the explicit pleas to be carried across, then read Mohanīrāja’s closing appeal alongside the Marathi prayer."
       },
       "beforeLines": {
         "line-175": {
@@ -282808,11 +282808,11 @@
           "source": "भवध्वान्तविध्वंसमार्तण्डमीड्यं",
           "sourceLanguage": "hi",
           "roman": "bhavadhvāntavidhvaṃsamārtaṇḍamīḍyaṃ",
-          "english": "{4:Worthy of praise, }{3:the sun }{2:that scatters }{1:the darkness }{0:of this world,}",
+          "english": "{4:Worthy of praise, }{3:the sun }{2:that scatters }{1:the darkness }{0:of worldly existence,}",
           "words": [
             {
               "roman": "bhava",
-              "gloss": "worldly life",
+              "gloss": "worldly existence through birth and death",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -283033,11 +283033,11 @@
           "source": "भवाम्भोधिमग्नार्दितानां जनानां",
           "sourceLanguage": "hi",
           "roman": "bhavāmbhodhimagnārditānāṃ janānāṃ",
-          "english": "{4:For people }{2:sunk }{3:and suffering }{1:in the ocean }{0:of this world,}",
+          "english": "{4:For people }{2:sunk }{3:and suffering }{1:in the ocean }{0:of worldly existence,}",
           "words": [
             {
               "roman": "bhav",
-              "gloss": "worldly life; bhava",
+              "gloss": "worldly existence through birth and death; bhava",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -284620,11 +284620,11 @@
           "source": "संसारजन्यदुरितौघविनिर्गतास्ते",
           "sourceLanguage": "hi",
           "roman": "saṃsārajanyaduritaughavinirgatāste",
-          "english": "{4:come clear }{3:of the flood }{2:of evils }{1:born }{0:of this world, }{5:and they}",
+          "english": "{4:come clear }{3:of the flood }{2:of evils }{1:born }{0:of saṃsāra, }{5:and they}",
           "words": [
             {
               "roman": "saṃsāra",
-              "gloss": "the round of birth and death",
+              "gloss": "the bondage of being born and dying again and again",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -286035,7 +286035,7 @@
           "source": "त्वदीय वचनों से कटे भव बंधन पल में",
           "sourceLanguage": "hi",
           "roman": "Tvadīya vachanoṁ se kaṭe bhava bandhana pal meṁ",
-          "english": "{2:By }{0:your }{1:words }{5:the bonds }{4:of this world }{3:are cut }{6,7:in a moment,}",
+          "english": "{2:By }{0:your }{1:words }{5:the bonds }{4:of birth and death }{3:are cut }{6,7:in a moment,}",
           "words": [
             {
               "roman": "Tvadīya",
@@ -286055,7 +286055,7 @@
             },
             {
               "roman": "bhava",
-              "gloss": "worldly life"
+              "gloss": "the round of birth and death"
             },
             {
               "roman": "bandhana",
@@ -288779,7 +288779,7 @@
           "source": "तू ही भवार्णव का तारू गुरुवरा",
           "sourceLanguage": "hi",
           "roman": "Tū hī bhavārṇava kā tārū guruvarā",
-          "english": "{0,1:You alone }{4:are the boat }{3:across }{2:the ocean of this world, }{5:best of Gurus!}",
+          "english": "{0,1:You alone }{4:are the boat }{3,4:for crossing }{2:the ocean of worldly life, }{5:best of Gurus!}",
           "words": [
             {
               "roman": "Tū",
@@ -288787,15 +288787,15 @@
             },
             {
               "roman": "hī",
-              "gloss": "indeed"
+              "gloss": "alone"
             },
             {
               "roman": "bhavārṇava",
-              "gloss": "the ocean of worldly life"
+              "gloss": "the ocean of worldly life, of birth and death"
             },
             {
               "roman": "kā",
-              "gloss": "of"
+              "gloss": "of, here for"
             },
             {
               "roman": "tārū",
@@ -288951,7 +288951,7 @@
           "source": "मैं डूबूँ भवसागर माहीं उद्धरो",
           "sourceLanguage": "hi",
           "roman": "Maĩ ḍūbū̃ bhavasāgara māhī̃ uddharo",
-          "english": "{0:I }{1:am sinking }{3:in }{2:the ocean of this world; }{4:save me!}",
+          "english": "{0:I }{1:am sinking }{3:in }{2:the ocean of worldly life; }{4:save me!}",
           "words": [
             {
               "roman": "Maĩ",
@@ -288963,7 +288963,7 @@
             },
             {
               "roman": "bhavasāgara",
-              "gloss": "the ocean of worldly life"
+              "gloss": "the ocean of worldly life, of birth and death"
             },
             {
               "roman": "māhī̃",
@@ -293198,11 +293198,11 @@
           "source": "भव से मोहनीराज ही तारे नाथा",
           "sourceLanguage": "hi",
           "roman": "bhava se mohanīrāja hī tāre nāthā",
-          "english": "{3,4:carry }{2:Mohanīrāja }{0:across this world, }{1,5:Lord!}",
+          "english": "{4:deliver }{2:Mohanīrāja }{3:himself }{1:from }{0:the round of birth and death, }{5:Lord!}",
           "words": [
             {
               "roman": "bhava",
-              "gloss": "worldly life"
+              "gloss": "the round of birth and death"
             },
             {
               "roman": "se",
@@ -293214,11 +293214,11 @@
             },
             {
               "roman": "hī",
-              "gloss": "indeed"
+              "gloss": "himself, for emphasis"
             },
             {
               "roman": "tāre",
-              "gloss": "carry across"
+              "gloss": "deliver, carry across"
             },
             {
               "roman": "nāthā",
@@ -293799,10 +293799,10 @@
         "line-143": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-190": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-191": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-194": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-194": "Same sung words; clearer, more natural English from the checked word meanings. In bhava-dhvānta the darkness dispersed by the sun belongs to worldly existence. Compare jagad-vyāpaka in the same stanza, where Sāī pervades the universe, and the following rescue from the ocean of bhava.",
         "line-195": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-196": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-197": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-197": "Same sung words; clearer, more natural English from the checked word meanings. The compound bhava-ambhodhi puts those who suffer in an ocean. The purpose clause samuddharaṇārtham explains why Sāī comes to lift them out. The birth-and-death sense of bhava belongs to this rescue image.",
         "line-198": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-199": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-201": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -293823,7 +293823,7 @@
         "line-228": "upāsaninā is instrumental, in apposition to mayā, the agent of stutaḥ. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-230": "abje fits the upajāti pāda; ambhoje has a syllable too many. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-236": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-237": "One reading, word split and English for this verse in every reader. Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-237": "One reading, word split and English for this verse in every reader. Same sung words; clearer, more natural English from the checked word meanings. Aneka-janma in the preceding petition and kaivalya in the result point to repeated births and final release. Saṃsāra-janya qualifies durita. Ogha supplies the flood, with a + o giving au in duritaugha. Keep saṃsāra in the line and explain the bondage on tap. The subject from 235–236 continues through te into the attainment in 238.",
         "line-238": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-239": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-240": "One reading, word split and English for this verse in every reader.",
@@ -293840,7 +293840,7 @@
         "line-009": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-011": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-013": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-014": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-014": "Same sung words; clearer, more natural English from the checked word meanings. In भव बंधन the bonds cut by the Guru’s teaching are those of recurring existence. Compare Śabdasāgara भव, sense 5, and the request for rescue later in this prayer cycle.",
         "line-016": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-017": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-019": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -293874,9 +293874,9 @@
         "line-057": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-059": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-060": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-061": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-061": "Same sung words; clearer, more natural English from the checked word meanings. भवार्णव and भवसागर two lines later describe the same peril. The two earlier calls तारो supply the aim of crossing. ही singles out the Guru as the boat. English “for crossing” makes its function explicit.",
         "line-062": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-063": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-063": "Same sung words; clearer, more natural English from the checked word meanings. Platts under भव gives the ocean compound. डूबूँ and उद्धरो give sinking and rescue, answering the earlier boat image. Retain worldly life in the English and explain birth and death in the gloss.",
         "line-064": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-065": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-066": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -293935,7 +293935,7 @@
         "line-167": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-169": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-170": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-171": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-171": "Same sung words; clearer, more natural English from the checked word meanings. The poet asks with hands joined to be delivered. भव से gives the condition from which he seeks release, in contrast to भाव on the preceding line. ही emphasizes Mohanīrāja. Compare the Marathi भवी मोहनीराज हा तारी आता.",
         "line-176": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-178": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-179": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -293954,7 +293954,7 @@
             "line-023",
             "line-173"
           ],
-          "reason": "Source passage retains this feature after the English repairs: May this very attitude arise: the entire world is the Sadguru's very form. / Imperishable incarnation, you pervade all,"
+          "reason": "The whole world is seen as the true Guru’s form, and the incarnation is hailed as filling all things."
         },
         {
           "facet": "themes",
@@ -293966,7 +293966,7 @@
             "line-115",
             "line-215"
           ],
-          "reason": "Source passage retains this feature after the English repairs: Darkness is born again, but by the Guru's grace, ignorance is not. / By your grace, all distresses pass away. / O Lord Śrī Sāī, ocean of grace, who grants the fulfilment of every aim to all people!"
+          "reason": "The Guru’s grace dispels ignorance and troubles. The Sanskrit prayer calls Sāī the treasure of grace."
         },
         {
           "facet": "themes",
@@ -293978,7 +293978,7 @@
             "line-020",
             "line-148"
           ],
-          "reason": "Source passage retains this feature after the English repairs: One may be very clever, but if there is no grace of the Guru, / he babbles in vain and does not know what is good for him. / O Infinite One, how can we come to you for refuge?"
+          "reason": "The speaker admits the limits of cleverness without the Guru’s grace and asks how to approach the Infinite for shelter."
         },
         {
           "facet": "themes",
@@ -293990,7 +293990,7 @@
             "line-237",
             "line-238"
           ],
-          "reason": "Source passage retains this feature after the English repairs: By your words, the bonds of worldly existence are severed in a moment. / freed from the flood of evils born of worldly existence, they / fully attain the supreme abode of liberation."
+          "reason": "The Guru’s words cut the bonds of bhava. Devotees emerge from the flood of evils born of saṃsāra and attain absolute freedom."
         },
         {
           "facet": "themes",
@@ -294003,7 +294003,7 @@
             "line-217",
             "line-218"
           ],
-          "reason": "Source passage retains this feature after the English repairs: Without you there is no refuge on this earthly plane. / I am drowning in the ocean of worldly existence; rescue me! / I have come for refuge, with true devotion and folded hands, O Lord. / I have no refuge but the lotus feet of the glorious supreme Lord Sāī."
+          "reason": "The plea for rescue from drowning culminates in the declaration that the lotus feet of Sāī are the only refuge."
         },
         {
           "facet": "themes",
@@ -294014,7 +294014,7 @@
             "line-129",
             "line-130"
           ],
-          "reason": "Source passage retains this feature after the English repairs: By body, by speech, by mind or by senses, by intellect or by self, or from innate disposition— / whatever I perform, all of that I surrender to the Supreme Narayana."
+          "reason": "The speaker offers all actions to the Supreme Nārāyaṇa, including acts of body, speech, senses and mind."
         },
         {
           "facet": "actions",
@@ -294027,7 +294027,7 @@
             "line-064",
             "line-065"
           ],
-          "reason": "Source passage retains this feature after the English repairs: What sacred food offering can I give you, O dark-complexioned one? / Devotees will bring sacred food offerings too— of many kinds! / Taking the five-wick lamp offering, / Let me perform Baba's aarti."
+          "reason": "The singer asks what food to offer, anticipates offerings by devotees and takes up the lamp of five flames for Bābā."
         },
         {
           "facet": "actions",
@@ -294039,7 +294039,7 @@
             "line-022",
             "line-063"
           ],
-          "reason": "Source passage retains this feature after the English repairs: May the all-capable Guru Sainath fulfill all desires. / O Guru, I make this plea: come and dwell in the temple of my heart. / I am drowning in the ocean of worldly existence; rescue me!"
+          "reason": "The prayers ask for fulfilment, the Guru’s presence in the heart and rescue from drowning."
         },
         {
           "facet": "actions",
@@ -294052,7 +294052,7 @@
             "line-098",
             "line-104"
           ],
-          "reason": "Source passage retains this feature after the English repairs: Let me perform Baba's aarti. / Let me perform Sai's aarti. / Hail, O Lord! Hail, O Lord, Datta Avadhuta, Om Sai Avadhuta! / Hail, O Lord! Hail, O Lord, Datta Avadhuta, Om Sai Avadhuta!"
+          "reason": "Waving the light before Bābā leads into cries of victory addressed to Datta and Sāī."
         },
         {
           "facet": "subjects",
@@ -294064,7 +294064,7 @@
             "line-098",
             "line-104"
           ],
-          "reason": "Source passage retains this feature after the English repairs: Lord Datta Digambara has descended incarnate. / Hail, O Lord! Hail, O Lord, Datta Avadhuta, Om Sai Avadhuta! / Hail, O Lord! Hail, O Lord, Datta Avadhuta, Om Sai Avadhuta!",
+          "reason": "Sky-clad Datta is named as the one who descended. The extended prayer addresses Datta Avadhūta together with Sāī.",
           "role": "worship_focus"
         },
         {
@@ -294077,7 +294077,7 @@
             "line-003",
             "line-057"
           ],
-          "reason": "Source passage retains this feature after the English repairs: Even so, with joined hands, I now offer prayer to the Guru. / May the all-capable Guru Sainath fulfill all desires. / Liberate me, O Guru-Lord, at this very moment!",
+          "reason": "The singer joins hands in prayer to Guru Sāīnātha and asks the Lord Guru to carry the singer across.",
           "role": "worship_focus"
         },
         {
@@ -294091,7 +294091,7 @@
             "line-066",
             "line-218"
           ],
-          "reason": "Source passage retains this feature after the English repairs: May the all-capable Guru Sainath fulfill all desires. / Liberate me, O Sai-Lord, at this very moment! / Let me perform Sai's aarti. / I have no refuge but the lotus feet of the glorious supreme Lord Sāī.",
+          "reason": "The petitions, waving of light and declaration of sole refuge at Sāī’s feet converge on Sāīnātha.",
           "role": "worship_focus"
         }
       ]
@@ -319279,7 +319279,7 @@
     "madhyahna-aarti": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. Sanskrit wording, word meanings and English were rechecked on 2026-12-24 against grammar, dictionaries and the commentaries named in the line evidence; every retained feature was read against the corrected lines. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. Sanskrit wording, word meanings and English were rechecked on 2026-12-24 against grammar, dictionaries and the commentaries named in the line evidence; every retained feature was read against the corrected lines. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Checked the Sanskrit hymn from the origin and pervasion of the universe to the rescue of those sunk in bhava and the final release from saṃsāra. Reviewed the existing theme, action and subject witnesses and the distinct purposes of the short invocations and extended Datta worship. Also compared Mohanīrāja’s closing appeal in Marathi with its Hindi parallel."
       },
       "beforeLines": {
         "line-000": {
@@ -336407,11 +336407,11 @@
             }
           ],
           "roman": "bhavadhvāntavidhvaṃsamārtaṇḍamīḍyaṃ manovāgatītaṃ munidhyānagamyam",
-          "english": "{4:Worthy of praise, }{3:the sun }{2:that scatters }{1:the darkness }{0:of this world, }{7:beyond }{5:mind }{6:and speech, }{10:reached }{9:in the meditation }{8:of sages,}",
+          "english": "{4:Worthy of praise, }{3:the sun }{2:that scatters }{1:the darkness }{0:of worldly existence, }{7:beyond }{5:mind }{6:and speech, }{10:reached }{9:in the meditation }{8:of sages,}",
           "words": [
             {
               "roman": "bhava",
-              "gloss": "this world of birth and death",
+              "gloss": "worldly existence through birth and death",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -336621,11 +336621,11 @@
             }
           ],
           "roman": "bhavāmbhodhimagnārditānāṃ janānāṃ svapādāśritānāṃ svabhaktipriyāṇām",
-          "english": "{4:For people }{2:sunk }{3:and suffering }{1:in the ocean }{0:of this world, }{7:who take shelter }{6:at }{5:his own }{6:feet }{10:and love }{9:devotion }{8:to him,}",
+          "english": "{4:For people }{2:sunk }{3:and suffering }{1:in the ocean }{0:of worldly existence, }{7:who take shelter }{6:at }{5:his own }{6:feet }{10:and love }{9:devotion }{8:to him,}",
           "words": [
             {
               "roman": "bhav",
-              "gloss": "this world of birth and death; bhava",
+              "gloss": "worldly existence through birth and death; bhava",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -339542,11 +339542,11 @@
             }
           ],
           "roman": "saṃsārajanyaduritaughavinirgatāste kaivalyadhāma paramaṃ samavāpnuvanti",
-          "english": "{4:come clear }{3:of the flood }{2:of evils }{1:born }{0:of this world, }{5:and they }{9:reach in full }{8:the highest }{7:home }{6:of absolute freedom.}",
+          "english": "{4:come clear }{3:of the flood }{2:of evils }{1:born }{0:of saṃsāra, }{5:and they }{9:reach in full }{8:the highest }{7:home }{6:of absolute freedom.}",
           "words": [
             {
               "roman": "saṃsāra",
-              "gloss": "the round of birth and death",
+              "gloss": "the bondage of being born and dying again and again",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -339564,7 +339564,7 @@
             },
             {
               "roman": "augha",
-              "gloss": "flood",
+              "gloss": "flood; ogha",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -346966,11 +346966,11 @@
             }
           ],
           "roman": "bhavī mohanīrāja hā tārī ātā",
-          "english": "{4:now }{3:carry }{2:this }{1:Mohanīrāja }{3:across }{0:this world.}",
+          "english": "{4:now }{3:carry }{2:this }{1:Mohanīrāja }{3:beyond }{0:birth and death.}",
           "words": [
             {
               "roman": "bhavī",
-              "gloss": "in this world of birth and death",
+              "gloss": "in the round of birth and death",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -346988,7 +346988,7 @@
             },
             {
               "roman": "tārī",
-              "gloss": "carry across",
+              "gloss": "carry across, deliver",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -348016,9 +348016,9 @@
         "line-138": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-139": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-140": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-141": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-141": "Same sung words; clearer, more natural English from the checked word meanings. In bhava-dhvānta the darkness dispersed by the sun belongs to worldly existence. Compare jagad-vyāpaka in the same stanza, where Sāī pervades the universe, and the following rescue from the ocean of bhava.",
         "line-142": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-143": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-143": "Same sung words; clearer, more natural English from the checked word meanings. The compound bhava-ambhodhi puts those who suffer in an ocean. The purpose clause samuddharaṇārtham explains why Sāī comes to lift them out. The birth-and-death sense of bhava belongs to this rescue image.",
         "line-144": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-145": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-146": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -348043,7 +348043,7 @@
         "line-165": "Actual Sanskrit prayers/mantras/stotra with Sanskrit inflection and syntax: tvameva/kayena/acyutam invocations, Vedic yajnena/mantrapushpanjali passages, and Sainath Mahimna verses. Song-level Marathi label was incorrectly inherited. Current whole-song reading: Read all 177 lines, including the full Sanskrit hymns; repaired missing objects, repeated copular syntax, treasure-hoard, taking-bath, all-pervading-the-universe and abstract destruction-may-occur calques. bhavet is optative, a wish: may it come. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-166": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-167": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-168": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-168": "Same sung words; clearer, more natural English from the checked word meanings. Aneka-janma in the preceding petition and kaivalya in the result point to repeated births and final release. Saṃsāra-janya qualifies durita. Ogha supplies the flood, with a + o giving au in duritaugha. Keep saṃsāra in the line and explain the bondage on tap.",
         "line-169": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-170": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-171": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -348137,7 +348137,7 @@
         "line-114": "Printed Śirḍī āratī text; the recording fits it better (0.749 against 0.696).",
         "line-116": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-117": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-118": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-118": "Same sung words; clearer, more natural English from the checked word meanings. Dāte gives saṃsāra under भव. भवी locates the speaker in that condition and तारी asks for deliverance, as in Molesworth तारणें. The paired appeal with hands joined gives “carry this Mohanīrāja beyond birth and death”. The link for “beyond” belongs with the verb.",
         "line-120": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-123": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-124": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -580445,7 +580445,7 @@
     "shree-sai-aarti": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. Sanskrit wording, word meanings and English were rechecked on 2026-12-24 against grammar, dictionaries and the commentaries named in the line evidence; every retained feature was read against the corrected lines. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. Sanskrit wording, word meanings and English were rechecked on 2026-12-24 against grammar, dictionaries and the commentaries named in the line evidence; every retained feature was read against the corrected lines. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Read the Hindi prayer and the connected Sanskrit petitions. The request to remove sins of many births supplies the setting for the release of devotees in the next verse. The service of the feet, devotee and goal of that service remain explicit."
       },
       "beforeLines": {
         "line-shloka-2": {
@@ -586539,7 +586539,7 @@
             }
           ],
           "roman": "śrīsāīnāthacaraṇāmṛtapūtacittāstatpādasevanaratāḥ satataṃ ca bhaktyā saṃsārajanyaduritaughavinirgatāste kaivalyadhāma paramaṃ samavāpnuvanti",
-          "english": "{5:Those whose minds }{4:are purified }{3:by the nectar }{2:of the feet }{0:of holy }{1:Sāīnātha, }{11:and }{10:ever }{9:delighting }{8:in the service }{6:of his }{7:feet }{12:with devotion, }{17:freed }{16:from the flood }{15:of evils }{14:born }{13:of this world, }{18:they }{22:come fully }{21:to the supreme }{20:abode }{19:of absolute freedom.}",
+          "english": "{5:Those whose minds }{4:are purified }{3:by the nectar }{2:of the feet }{0:of holy }{1:Sāīnātha, }{11:and who }{10:always }{9:delight }{8:in the service }{6:of his }{7:feet }{12:with devotion, }{17:emerge }{16:from the flood }{15:of evils }{14:born }{13:of saṃsāra, }{18:and they }{22:reach in full }{21:the supreme }{20:abode }{19:of absolute freedom.}",
           "words": [
             {
               "roman": "śrī",
@@ -586621,7 +586621,7 @@
             },
             {
               "roman": "saṃsāra",
-              "gloss": "the round of birth and death",
+              "gloss": "the bondage of being born and dying again and again",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -586639,13 +586639,13 @@
             },
             {
               "roman": "augha",
-              "gloss": "flood",
+              "gloss": "flood; ogha",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "vinirgatās",
-              "gloss": "freed; vinirgatāḥ, plural",
+              "gloss": "come out of, freed; vinirgatāḥ, plural",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -588410,7 +588410,7 @@
         "line-jayakara-1": "Name-popup review 2026-12-06: 3 Lord Sai; Sāī (“master” or “lord”) names the revered spiritual teacher Śirḍī Sāī Bābā here → master and protector; Śirḍī Sāī Bābā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Both acclamations name Sāīnātha as in the enclosed Mahimna verses. Preserve the distinct shorter name in the āratī proper.",
         "line-shloka-1": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-shloka-3": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-shloka-6": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-shloka-6": "Same sung words; clearer, more natural English from the checked word meanings. Aneka-janma in the preceding petition and kaivalya in the result point to repeated births and final release. Saṃsāra-janya qualifies durita. Ogha supplies the flood, with a + o giving au in duritaugha. Keep saṃsāra in the line and explain the bondage on tap. Pūta-cittāḥ and sevana-ratāḥ describe the same devotees. The coordinated relative clauses make that subject clear. English “emerge” renders vinirgatāḥ idiomatically, and te resumes the subject before samavāpnuvanti.",
         "line-verse-4b": "Name-popup review 2026-12-06: 4 “the given one”; Dattātreya, revered teacher-deity → given one; Divine Teacher; Dattātreya; 6 “the given one”; Dattātreya, revered teacher-deity → given one; Divine Teacher; Dattātreya. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-shloka-8": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-shloka-7": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -588426,17 +588426,6 @@
         "line-verse-7b": "Same sung words; clearer, more natural English from the checked word meanings."
       },
       "featureDispositions": [
-        {
-          "facet": "themes",
-          "id": "theme.compassion",
-          "disposition": "retain",
-          "factor": 1,
-          "reason": "The Lord is called a dense cloud and ocean of compassion. Rechecked against the complete current English and this repair; its cited evidence remains.",
-          "sourceLineIds": [
-            "line-verse-2b",
-            "line-shloka-5"
-          ]
-        },
         {
           "facet": "themes",
           "id": "theme.liberation",
@@ -588554,6 +588543,17 @@
             "line-shloka-1"
           ],
           "role": "worship_focus"
+        },
+        {
+          "facet": "themes",
+          "id": "theme.compassion",
+          "disposition": "retain",
+          "factor": 1,
+          "reason": "Dayāghana evokes a cloud of compassion. The petition for forgiveness addresses Sāī as dayānidhi, a treasure of kindness.",
+          "sourceLineIds": [
+            "line-verse-2b",
+            "line-shloka-5"
+          ]
         }
       ]
     },
@@ -1693455,6 +1693455,934 @@
             "l1",
             "l38"
           ]
+        }
+      ]
+    },
+    "beet-gaya-mera-aur-ek-din": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "Read the complete Hindi prayer, its word map and the corrected English. The refrain asks for an end to repeated birth and death. The following stanza locates the mind amid worldly cares. The petitions, longing, name image and single addressee still support the assessed features. The speaker in कहते हो remains provisional."
+      },
+      "beforeLines": {
+        "plea": {
+          "source": "अब मुझको प्रभु मत ठुकराना",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "अब",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "मुझको",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "प्रभु",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "मत",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ठुकराना",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "ab mujhko prabhu mat ṭhukrānā",
+          "english": "{2:Lord, }{3:do not }{4:turn }{1:me away }{0:now.}",
+          "words": [
+            {
+              "roman": "ab",
+              "gloss": "now",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mujhko",
+              "gloss": "me",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhu",
+              "gloss": "Lord",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mat",
+              "gloss": "do not",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ṭhukrānā",
+              "gloss": "reject",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "birth": {
+          "source": "रामकृष्ण मेरे रोक दो संसार में आना जाना",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "रामकृष्ण",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "मेरे",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "रोक",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "दो",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "संसार",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "आना",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जाना",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "rāmakṛṣṇa mere rok do saṃsār meṃ ānā jānā",
+          "english": "{1:My }{0:Rāmakṛṣṇa, }{3,2:put a stop to }{6:my coming }{7:and going }{5:in }{4:this world!}",
+          "words": [
+            {
+              "roman": "rāmakṛṣṇa",
+              "gloss": "Rāma and Kṛṣṇa; the saint of Dakshineswar; Rāmakṛṣṇa",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mere",
+              "gloss": "my",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rok",
+              "gloss": "stop",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "do",
+              "gloss": "please do",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "saṃsār",
+              "gloss": "world",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ānā",
+              "gloss": "coming, birth",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jānā",
+              "gloss": "going, death",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "night": {
+          "source": "सदा रहत है मगन रात दिन",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "सदा",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "रहत",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "मगन",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "रात",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "दिन",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "sadā rahat hai magan rāt din",
+          "english": "{0:is always }{1,2,3:absorbed, }{4:night }{5:and day.}",
+          "words": [
+            {
+              "roman": "sadā",
+              "gloss": "always",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rahat",
+              "gloss": "remains",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "magan",
+              "gloss": "absorbed",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rāt",
+              "gloss": "night",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "din",
+              "gloss": "day",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "master": {
+          "source": "कहते हो तुम मन के स्वामी",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "कहते",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "तुम",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "मन",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "के",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "स्वामी",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "kahte ho tum man ke svāmī",
+          "english": "{0,1:They say }{2:you are }{5:the master }{4:of }{3:the mind.}",
+          "words": [
+            {
+              "roman": "kahte",
+              "gloss": "say",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ho",
+              "gloss": "are",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tum",
+              "gloss": "you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "man",
+              "gloss": "mind",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ke",
+              "gloss": "of",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "svāmī",
+              "gloss": "Master; Rāmakṛṣṇa",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "feet": {
+          "source": "मन को अपने चरण लगाना",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "मन",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "को",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "अपने",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "चरण",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "लगाना",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "man ko apne caraṇ lagānā",
+          "english": "{4:Fix }{0,1:my mind }{2:at your own }{3:feet.}",
+          "words": [
+            {
+              "roman": "man",
+              "gloss": "mind",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ko",
+              "gloss": "marks what is transformed",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "apne",
+              "gloss": "your own",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "caraṇ",
+              "gloss": "feet",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "lagānā",
+              "gloss": "attach, fix",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "afterLines": {
+        "plea": {
+          "source": "अब मुझको प्रभु मत ठुकराना",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "अब",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "मुझको",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "प्रभु",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "मत",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ठुकराना",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "ab mujhko prabhu mat ṭhukrānā",
+          "english": "{2:Lord, }{3:do not }{4:turn }{1:me }{4:away }{0:now.}",
+          "words": [
+            {
+              "roman": "ab",
+              "gloss": "now",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mujhko",
+              "gloss": "me",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhu",
+              "gloss": "Lord",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mat",
+              "gloss": "do not",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ṭhukrānā",
+              "gloss": "reject",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "birth": {
+          "source": "रामकृष्ण मेरे रोक दो संसार में आना जाना",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "रामकृष्ण",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "मेरे",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "रोक",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "दो",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "संसार",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "आना",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जाना",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "rāmakṛṣṇa mere rok do saṃsār meṃ ānā jānā",
+          "english": "{1:My }{0:Rāmakṛṣṇa, }{3,2:put a stop to }{6:my coming }{7:and going }{5:in }{4:saṃsāra, }{4,6,7:life after life!}",
+          "words": [
+            {
+              "roman": "rāmakṛṣṇa",
+              "gloss": "Rāma and Kṛṣṇa; the saint of Dakshineswar; Rāmakṛṣṇa",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mere",
+              "gloss": "my",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rok",
+              "gloss": "stop",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "do",
+              "gloss": "please do",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "saṃsār",
+              "gloss": "the bondage of being born and dying again and again",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ānā",
+              "gloss": "coming, here birth",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jānā",
+              "gloss": "going, here death",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "night": {
+          "source": "सदा रहत है मगन रात दिन",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "सदा",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "रहत",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "मगन",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "रात",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "दिन",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "sadā rahat hai magan rāt din",
+          "english": "{1,2:is }{0:always }{3:absorbed, }{4:night }{5:and day.}",
+          "words": [
+            {
+              "roman": "sadā",
+              "gloss": "always",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rahat",
+              "gloss": "remains",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "magan",
+              "gloss": "absorbed",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rāt",
+              "gloss": "night",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "din",
+              "gloss": "day",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "master": {
+          "source": "कहते हो तुम मन के स्वामी",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "कहते",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "तुम",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "मन",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "के",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "स्वामी",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "kahte ho tum man ke svāmī",
+          "english": "{0:They say }{2:you }{1:are }{5:the master }{4:of }{3:the mind.}",
+          "words": [
+            {
+              "roman": "kahte",
+              "gloss": "say",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ho",
+              "gloss": "are",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tum",
+              "gloss": "you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "man",
+              "gloss": "mind",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ke",
+              "gloss": "of",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "svāmī",
+              "gloss": "Master; Rāmakṛṣṇa",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "feet": {
+          "source": "मन को अपने चरण लगाना",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "मन",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "को",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "अपने",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "चरण",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "लगाना",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "man ko apne caraṇ lagānā",
+          "english": "{4:Fix }{0,1:my mind }{2:at your own }{3:feet.}",
+          "words": [
+            {
+              "roman": "man",
+              "gloss": "mind",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ko",
+              "gloss": "marks the mind as what is to be fixed at your feet",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "apne",
+              "gloss": "your own",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "caraṇ",
+              "gloss": "feet",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "lagānā",
+              "gloss": "attach, fix",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "lineEvidence": {
+        "plea": "ठुकराना supplies both halves of “turn away”. मुझको supplies “me”. Only the links change.",
+        "birth": "Hindi Śabdasāgara, संसार sense 2, and Platts support successive births. In the prayer रोक दो governs the paired आना जाना. The two infinitives retain coming and going, with “life after life” linked jointly to the pair and संसार. दुनिया in the following line supplies the ordinary world. The bondage gloss explains this petition without making a claim about creation.",
+        "night": "सदा gives “always”, रहत है supplies continuing predication and मगन gives “absorbed”. Preserve the sentence across the break after मन.",
+        "master": "Separate तुम and हो under the existing English. Keep “They say” provisional. कहते हो could also mean “you say”, and the following plea by itself cannot decide between these readings.",
+        "feet": "In मन को अपने चरण लगाना, को marks the mind to be fixed at the Lord’s feet. The prior transformation gloss belongs to the earlier petition to turn the mind to gold."
+      },
+      "featureDispositions": [
+        {
+          "facet": "themes",
+          "id": "theme.humility",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "plea",
+            "practice"
+          ],
+          "reason": "The singer asks the Lord not to turn him away and admits that his mind will not settle into practice."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.liberation",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "stop",
+            "birth"
+          ],
+          "reason": "Each return of the refrain begs for the coming and going of repeated births to cease."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.longing",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "day",
+            "sight",
+            "last"
+          ],
+          "reason": "The day slips away without the sight of the Lord’s feet. The closing echo returns to that unfulfilled desire."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.name_power",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "stone",
+            "gold"
+          ],
+          "reason": "The Lord’s name is the stone that turns iron to gold. The singer asks that the same change happen to the mind."
+        },
+        {
+          "facet": "actions",
+          "id": "action.petition",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "plea",
+            "stop",
+            "birth",
+            "feet"
+          ],
+          "reason": "Direct requests for acceptance, release and a mind fixed at the Lord’s feet structure the prayer."
+        },
+        {
+          "facet": "subjects",
+          "id": "subject.ramakrishna",
+          "role": "worship_focus",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "birth"
+          ],
+          "reason": "रामकृष्ण मेरे names the one teacher addressed directly in the recurring appeal."
         }
       ]
     }

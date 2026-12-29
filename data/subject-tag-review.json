@@ -889,13 +889,13 @@
     "dhoop-aarti": {
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "c57e7e59eec5701bc995db6764e604bb0a17abf22592934f5097e4286e74fcfd",
+        "inputHash": "31dc91b669d242552b9c256de894448f41b1d241cf1285d711b76f9ddf7a60a7",
         "reason": "Trident and drum describe Dattatreya in the surrounding Datta aarti; these shared attributes do not alone make a separate Shiva reference."
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "0caf5a162ad5b24a10901b23dac298498020001dccc46c946992c64df2a70dfc",
-        "reason": "Jānakī occurs only in Jānakīnāyaka, an epithet of the worshipped Rāma. She has no independent invocation or action anywhere in the performed sequence. Other goddess subjects have independent evidence, including Lakṣmī dwelling in devotees’ houses and the address to Sarasvatī."
+        "inputHash": "684b45f575f27a576e9232b464bf5f1795ef39b108ba66f63c644ffde1ee5ca1",
+        "reason": "Jānakīnāyaka identifies Rāmacandra by his relation to Jānakī. She receives no separate prayer or sustained portrayal."
       },
       "Guru": {
         "decision": "dismiss",
@@ -904,7 +904,7 @@
       },
       "Sarasvatī": {
         "decision": "dismiss",
-        "inputHash": "e9700149a97dc2922aba5383751e622da79da153935961298b8f6e16ebe81f9e",
+        "inputHash": "b6cf7274313f23616819234babbf58b00aa049ee82fdeccde81e13c7fe85a4bf",
         "reason": "Across the whole performed text, Sarasvatī appears only in the concession that mind, Sarasvatī and restless consciousness may be displeased (line-141). There is no independent prayer, worshipping action, sought grace or developed devotional portrayal of her. This matches withdrawal of incidental Indra/Yama/Candra proposals from the neighbouring list."
       },
       "Marut": {
@@ -929,7 +929,7 @@
       },
       "Lakṣmī": {
         "decision": "dismiss",
-        "inputHash": "74a5b27ef8499fb1be5a958a299b83577546a055396a221e6a9d604c288cc8d8",
+        "inputHash": "a13404488f1f2141c49d7bb25cc74b06d1e4f078b908ba92d999c01817c9bf44",
         "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed."
       },
       "Śakti": {
@@ -954,23 +954,23 @@
       },
       "Viṭṭhala": {
         "decision": "dismiss",
-        "inputHash": "c0d5733952afc33a0c6404709c15b90419082d7dfb9be824086302c8498262fd",
-        "reason": "The Shirdi-is-Pandharpur verse identifies Sai with Pandharpur’s Lord rather than developing independent Vitthala devotion. Retain Sai. The performed suite also includes actual Rama/Krishna chanting, Narayana offering, an extended Datta devotional hymn, and a separate Kubera boon prayer; these go beyond a roster of interchangeable names."
+        "inputHash": "d86ccb3b3eb73bf5aaa3b2d4060290a5e3e3e465e56b7306c41669387a874a0f",
+        "reason": "The Paṇḍharapura verse invokes the pilgrimage place and its Lord to identify Śirḍī and Sāī. The verse leads to worship of Bābā."
       },
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "48e79ba0f0bfad750111130240807b42aafd718bc8aab08114fcadb4a0925fc7",
-        "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
+        "inputHash": "96ca722f651074dc3bf0898b928d3e1422a055d2b29475b64603fe457c975b21",
+        "reason": "The brief Rāma chant is part of the ritual sequence. The longer hymn describes Rāma himself appearing in Sāī’s form, with Sāīnātha as the continuing object of devotion."
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "062e550bfb35c2499522ce088e1aecd86d565a84d068f8bac84bcb61c3d35d8f",
-        "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
+        "inputHash": "0f25bddea78453e83d8cfa946dc1df1843b6017fd9e7100b0c90b9114f93ff49",
+        "reason": "The sung names, brief Hare Kṛṣṇa chant and rāsa passage within the Sāī prayer have a real Kṛṣṇa reference. They remain parts of the Sāī suite without an independently developed Kṛṣṇa devotion."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "bc230b88f246d1bd115f54dcc3eb54b22b6005357616c581a4fee87c056ad5d6",
-        "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
+        "inputHash": "6a39f835c1114765bb2738569591a6537ea92990db3ada7837298e528913277b",
+        "reason": "The offering of all actions to Nārāyaṇa and the brief name litany form part of the Sāī service. They do not develop into a distinct Viṣṇu hymn for browsing."
       }
     },
     "endaro-mahanubhavulu": {
@@ -1297,13 +1297,13 @@
     "madhyahna-aarti": {
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "61868d2897ed2f11f6ab766e743fc757a6076a15a464f368bc8a68583ad71bee",
+        "inputHash": "85bc04acc162d1e9e20108d148e5db27f965004c03c251b85dd1c3f5c294ea00",
         "reason": "The trident, drum and matted-hair description is addressed to Sai/Datta, explicitly the son of Anasūyā and Atri; it does not name Śiva separately."
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "a7f47d23f094e24c35d383b497659d732ea9587d8645894b4e5c40a833701e18",
-        "reason": "Jānakīnāyaka names the worshipped Rāmacandra as Jānakī’s husband; no independent Sītā subject occurs elsewhere in this complete performance. Whole-song check found no independent invocation, praise, appeal, or substantive action for this removed subject elsewhere."
+        "inputHash": "e06b2bb21dc3592c72d67b1131e0ea3729ed82fc1bebb010007a2e640fcc28cc",
+        "reason": "Jānakīnāyaka identifies Rāmacandra by his relation to Jānakī. She receives no separate prayer or sustained portrayal."
       },
       "Guru": {
         "decision": "dismiss",
@@ -1317,7 +1317,7 @@
       },
       "Lakṣmī": {
         "decision": "dismiss",
-        "inputHash": "e57f3aff93637ccac0a00e6363d6f724e10e85b9dd96f9fa4c46b4eae80420dc",
+        "inputHash": "dad6671e5862b8122a68cd9589c56e66d0dcd139f2faa92b124f0f72258b2fdc",
         "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed."
       },
       "Śakti": {
@@ -1342,23 +1342,23 @@
       },
       "Viṭṭhala": {
         "decision": "dismiss",
-        "inputHash": "0da50c7dd163a547775f1d2eb857822530232bd46e63944c68fbea598cb48036",
-        "reason": "The Shirdi-is-Pandharpur verse identifies Sai with Pandharpur’s Lord rather than developing independent Vitthala devotion. Retain Sai. The performed suite also includes actual Rama/Krishna chanting, Narayana offering, an extended Datta devotional hymn, and a separate Kubera boon prayer; these go beyond a roster of interchangeable names."
+        "inputHash": "6c8fbc579337e4d21d3a03bcd5b39d99ae40339409d2f9017374ce304135fc0a",
+        "reason": "The Paṇḍharapura verse invokes the pilgrimage place and its Lord to identify Śirḍī and Sāī. The verse leads to worship of Bābā."
       },
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "64aa29c694d0a4735cc56ac3e96cf9a6f62e5adc66890409642aed15153f1940",
-        "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
+        "inputHash": "23bf1f6bc76a725db6cd6be6022ba4541c3c15ba0fb37c0b0f34e63510861bea",
+        "reason": "The brief Rāma chant is part of the ritual sequence. The longer hymn describes Rāma himself appearing in Sāī’s form, with Sāīnātha as the continuing object of devotion."
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "a09039d211504d01c46cf2ee702ae94fb68dc242e6785203121cb680f0408b17",
-        "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
+        "inputHash": "a9f10edd74a29e1ec75c3baef9c83def907858ca2ec65565fd31d48776418206",
+        "reason": "The sung names, brief Hare Kṛṣṇa chant and rāsa passage within the Sāī prayer have a real Kṛṣṇa reference. They remain parts of the Sāī suite without an independently developed Kṛṣṇa devotion."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "dfecd9cef2c81263d45a287a6acea8f5dfadb26b6fa4f6cef9573383b2b02f07",
-        "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
+        "inputHash": "6d9da7f9a1f9beb6a7127a5b7d13fd375ef1f972d85f9d2d05f770be35f5819f",
+        "reason": "The offering of all actions to Nārāyaṇa and the brief name litany form part of the Sāī service. They do not develop into a distinct Viṣṇu hymn for browsing."
       }
     },
     "mahavir-hanuman-gosain": {
@@ -3179,7 +3179,7 @@
     "shree-sai-aarti": {
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "fbc1ecc859bc5e428d3a1ca3010322cd7473d9ceedebb5fc1addd3b1702e9345",
+        "inputHash": "8caaaef6f28c7e30631e9da517a87a4cc780696be7a5a301fa14c89121de64f2",
         "reason": "Mādhava is the poet-signature recipient of Sāī’s grace in this verse, as the word-map states; Śrīraṅga elsewhere supports Viṣṇu rather than a separate specifically Kṛṣṇa identification. Whole-song review found no independent invocation, praise, appeal, or substantive narrative/liturgical role for this removed subject."
       },
       "Guru": {
@@ -3189,12 +3189,12 @@
       },
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "969dc003dcbca89295fa1603fa723899df0ac9b716642afb8703eda2a9f2dd68",
+        "inputHash": "5dced12d8c3ba495ab5043f86243a26ff721f2bfa5efc5a54a56bc639a55975b",
         "reason": "Continuous Sai ārati and Sai hymn. Śrīraṅga, Datta avatāra and Raghava wearing Sai’s body interpret the worshipped Sai within brief verses; they are not independent devotion to those other subjects."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "dd9c039cd172d541920316fcfae28f806d1833f65042bbd0403869c15589d418",
+        "inputHash": "d995cd01643a874bb21c119603baeeae0203dd096553965d21394eac8b5fa8c4",
         "reason": "Continuous Sai ārati and Sai hymn. Śrīraṅga, Datta avatāra and Raghava wearing Sai’s body interpret the worshipped Sai within brief verses; they are not independent devotion to those other subjects."
       },
       "Dattātreya": {
@@ -3225,12 +3225,12 @@
     "kakad-aarti": {
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "96f28d74a647b42a17d1f3c090f164e54dbf261b30852fb11e6dd2e432374d82",
-        "reason": "Jānakī occurs only in Jānakīnāyaka, identifying Rāma by his consort. All 249 stored definitions and the complete performed sequence were checked; no separate Sītā invocation or action occurs. The Śakti umbrella remains independently supported by Lakṣmī dwelling in devotees’ homes."
+        "inputHash": "3dd4403a3082ef7a38f083ed293cee46a6228aed24b7eb2effa56efc6339afe4",
+        "reason": "Jānakīnāyaka identifies Rāmacandra by his relation to Jānakī. She receives no separate prayer or sustained portrayal."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "206122b119c66c9c1b4837754361fceadffe23b40e82e9a7399c205d4c581c86",
+        "inputHash": "03d942106c83fa6b85602f139b04d393a25607ab0a13d42a4dc7c8dcb068278e",
         "reason": "Hara is named only in the comparison that the Guru surpasses Vidhi, Hari and Hara. Later trident/drum/serpent attributes belong to the explicitly invoked Datta/Sāī form and do not independently identify another Śiva subject. No direct Śiva invocation occurs elsewhere in the performed sequence."
       },
       "Guru": {
@@ -3245,7 +3245,7 @@
       },
       "Lakṣmī": {
         "decision": "dismiss",
-        "inputHash": "1af85a15545624bbeab787358277565d0540418a9c3efcd600c5e4260d3cf2aa",
+        "inputHash": "486f16d1bf001b12c89f3d91b30b91438c40398d4849fa22319bd8ca3531502d",
         "reason": "Lakṣmī dwelling in reciters’ homes is the promised prosperity benefit; the remaining mentions identify a consort. No independent qualifying Goddess invocation or portrayal was found, so its derived Śakti umbrella is also removed."
       },
       "Śakti": {
@@ -3260,7 +3260,7 @@
       },
       "Jagannātha": {
         "decision": "dismiss",
-        "inputHash": "faaee212fd596a05107065079e09e409ae0779daa5472fadd82af47cd3f28f9a",
+        "inputHash": "eaa53d5baaa3c9d02f7bf8cc5ade3fcfad0b1b1bd46581dc8a6ed0d687d45031",
         "reason": "A single Lord-of-the-world address in the food-offering passage does not establish a Jagannātha-focused devotional segment or Puri-form identity."
       },
       "Śeṣa": {
@@ -3280,23 +3280,23 @@
       },
       "Viṭṭhala": {
         "decision": "dismiss",
-        "inputHash": "72c7084b974dc251f3b5b4d5b5777c0872a0e78dbdfb6a1ab00c0d4dbd819096",
-        "reason": "The Shirdi-is-Pandharpur verse identifies Sai with Pandharpur’s Lord rather than developing independent Vitthala devotion. Retain Sai. The performed suite also includes actual Rama/Krishna chanting, Narayana offering, an extended Datta devotional hymn, and a separate Kubera boon prayer; these go beyond a roster of interchangeable names."
+        "inputHash": "141452d9d7ca8695f7f54753f58f8a9cd9f64edcf4f6d1926aa04fca86368a3c",
+        "reason": "The Paṇḍharapura verse invokes the pilgrimage place and its Lord to identify Śirḍī and Sāī. The verse leads to worship of Bābā."
       },
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "47bed82ace25761ae8632618c143fda67409676171177ef8820e75923609a725",
-        "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
+        "inputHash": "d9aa0769068a74f7f81409ca10171b9be8e71c4a87038a27e8443d3eca1e3ff4",
+        "reason": "The brief Rāma chant is part of the ritual sequence. The longer hymn describes Rāma himself appearing in Sāī’s form, with Sāīnātha as the continuing object of devotion."
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "db4e1d100d0dbedf35e2ce8192c52807ead7012815400d142a3b6b92560ed8eb",
-        "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
+        "inputHash": "44abb6722b5da149ef331be21a72ed04d851be178a5cb34432bb897bb447d46f",
+        "reason": "The sung names, brief Hare Kṛṣṇa chant and rāsa passage within the Sāī prayer have a real Kṛṣṇa reference. They remain parts of the Sāī suite without an independently developed Kṛṣṇa devotion."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "e15b35b13878ea56fa3ed164cbce5cdd63cb7e7d0ebef9e985421bcfd31b3bee",
-        "reason": "The short closing chants and surrender formula, together with statements identifying Sāī with Rāma or Kṛṣṇa, do not turn the complete Sāī ārati suite into independent Rāma/Kṛṣṇa/Viṣṇu devotional destinations. Apply the same collection-level rule used for the Kubera formula and Maṅgala’s preliminary prayers. The extended Datta devotional section remains separately useful; no performed names are removed."
+        "inputHash": "0db5f4f08eaddbc41603176b9a7d2253e0dc324d987a2438865b6cf926c4d30e",
+        "reason": "The offering of all actions to Nārāyaṇa and the brief name litany form part of the Sāī service. They do not develop into a distinct Viṣṇu hymn for browsing."
       }
     },
     "namah-parvatipati": {
@@ -6646,12 +6646,12 @@
     "beet-gaya-mera-aur-ek-din": {
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "7dbe8e21aa4400a14033fba8a5263c311e601648794b0260d798162b3a727404",
+        "inputHash": "88bbd9bcfa50118cafdb0a6b52ac585306ee5b86735ef2eb78a94ea018ef63c8",
         "reason": "The petitioner asks Rāmakṛṣṇa to end rebirth and steady the mind. His name names one teacher here."
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "776facd53ad515d50597086330cec44cc0331440d915fb7986ff5b6dff7b0321",
+        "inputHash": "e2da26fd896bf8dfb8142658cc02dbec229a1e643c18810da5a6b80cb7bb9f38",
         "reason": "Rāmakṛṣṇa is the single addressee throughout the petition, with no separate prayer to Kṛṣṇa."
       }
     },

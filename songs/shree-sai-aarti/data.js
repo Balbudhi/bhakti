@@ -3472,7 +3472,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīsāīnāthacaraṇāmṛtapūtacittāstatpādasevanaratāḥ satataṃ ca bhaktyā saṃsārajanyaduritaughavinirgatāste kaivalyadhāma paramaṃ samavāpnuvanti",
-    "english": "{5:Those whose minds }{4:are purified }{3:by the nectar }{2:of the feet }{0:of holy }{1:Sāīnātha, }{11:and }{10:ever }{9:delighting }{8:in the service }{6:of his }{7:feet }{12:with devotion, }{17:freed }{16:from the flood }{15:of evils }{14:born }{13:of this world, }{18:they }{22:come fully }{21:to the supreme }{20:abode }{19:of absolute freedom.}",
+    "english": "{5:Those whose minds }{4:are purified }{3:by the nectar }{2:of the feet }{0:of holy }{1:Sāīnātha, }{11:and who }{10:always }{9:delight }{8:in the service }{6:of his }{7:feet }{12:with devotion, }{17:emerge }{16:from the flood }{15:of evils }{14:born }{13:of saṃsāra, }{18:and they }{22:reach in full }{21:the supreme }{20:abode }{19:of absolute freedom.}",
     "words": [
       {
         "roman": "śrī",
@@ -3554,7 +3554,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃsāra",
-        "gloss": "the round of birth and death",
+        "gloss": "the bondage of being born and dying again and again",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3572,13 +3572,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "augha",
-        "gloss": "flood",
+        "gloss": "flood; ogha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vinirgatās",
-        "gloss": "freed; vinirgatāḥ, plural",
+        "gloss": "come out of, freed; vinirgatāḥ, plural",
         "concept_key": "",
         "preserve_in_english": false
       },

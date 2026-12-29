@@ -1459,7 +1459,7 @@ window.SONG_LINES = {
     "source": "त्वदीय वचनों से कटे भव बंधन पल में",
     "sourceLanguage": "hi",
     "roman": "Tvadīya vachanoṁ se kaṭe bhava bandhana pal meṁ",
-    "english": "{2:By }{0:your }{1:words }{5:the bonds }{4:of this world }{3:are cut }{6,7:in a moment,}",
+    "english": "{2:By }{0:your }{1:words }{5:the bonds }{4:of birth and death }{3:are cut }{6,7:in a moment,}",
     "words": [
       {
         "roman": "Tvadīya",
@@ -1479,7 +1479,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "worldly life"
+        "gloss": "the round of birth and death"
       },
       {
         "roman": "bandhana",
@@ -5336,7 +5336,7 @@ window.SONG_LINES = {
     "source": "तू ही भवार्णव का तारू गुरुवरा",
     "sourceLanguage": "hi",
     "roman": "Tū hī bhavārṇava kā tārū guruvarā",
-    "english": "{0,1:You alone }{4:are the boat }{3:across }{2:the ocean of this world, }{5:best of Gurus!}",
+    "english": "{0,1:You alone }{4:are the boat }{3,4:for crossing }{2:the ocean of worldly life, }{5:best of Gurus!}",
     "words": [
       {
         "roman": "Tū",
@@ -5344,15 +5344,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "indeed"
+        "gloss": "alone"
       },
       {
         "roman": "bhavārṇava",
-        "gloss": "the ocean of worldly life"
+        "gloss": "the ocean of worldly life, of birth and death"
       },
       {
         "roman": "kā",
-        "gloss": "of"
+        "gloss": "of, here for"
       },
       {
         "roman": "tārū",
@@ -5508,7 +5508,7 @@ window.SONG_LINES = {
     "source": "मैं डूबूँ भवसागर माहीं उद्धरो",
     "sourceLanguage": "hi",
     "roman": "Maĩ ḍūbū̃ bhavasāgara māhī̃ uddharo",
-    "english": "{0:I }{1:am sinking }{3:in }{2:the ocean of this world; }{4:save me!}",
+    "english": "{0:I }{1:am sinking }{3:in }{2:the ocean of worldly life; }{4:save me!}",
     "words": [
       {
         "roman": "Maĩ",
@@ -5520,7 +5520,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavasāgara",
-        "gloss": "the ocean of worldly life"
+        "gloss": "the ocean of worldly life, of birth and death"
       },
       {
         "roman": "māhī̃",
@@ -14258,11 +14258,11 @@ window.SONG_LINES = {
     "source": "भव से मोहनीराज ही तारे नाथा",
     "sourceLanguage": "hi",
     "roman": "bhava se mohanīrāja hī tāre nāthā",
-    "english": "{3,4:carry }{2:Mohanīrāja }{0:across this world, }{1,5:Lord!}",
+    "english": "{4:deliver }{2:Mohanīrāja }{3:himself }{1:from }{0:the round of birth and death, }{5:Lord!}",
     "words": [
       {
         "roman": "bhava",
-        "gloss": "worldly life"
+        "gloss": "the round of birth and death"
       },
       {
         "roman": "se",
@@ -14274,11 +14274,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "indeed"
+        "gloss": "himself, for emphasis"
       },
       {
         "roman": "tāre",
-        "gloss": "carry across"
+        "gloss": "deliver, carry across"
       },
       {
         "roman": "nāthā",
@@ -15933,11 +15933,11 @@ window.SONG_LINES = {
     "source": "भवध्वान्तविध्वंसमार्तण्डमीड्यं",
     "sourceLanguage": "sa",
     "roman": "bhavadhvāntavidhvaṃsamārtaṇḍamīḍyaṃ",
-    "english": "{4:Worthy of praise, }{3:the sun }{2:that scatters }{1:the darkness }{0:of this world,}",
+    "english": "{4:Worthy of praise, }{3:the sun }{2:that scatters }{1:the darkness }{0:of worldly existence,}",
     "words": [
       {
         "roman": "bhava",
-        "gloss": "worldly life",
+        "gloss": "worldly existence through birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -16158,11 +16158,11 @@ window.SONG_LINES = {
     "source": "भवाम्भोधिमग्नार्दितानां जनानां",
     "sourceLanguage": "sa",
     "roman": "bhavāmbhodhimagnārditānāṃ janānāṃ",
-    "english": "{4:For people }{2:sunk }{3:and suffering }{1:in the ocean }{0:of this world,}",
+    "english": "{4:For people }{2:sunk }{3:and suffering }{1:in the ocean }{0:of worldly existence,}",
     "words": [
       {
         "roman": "bhav",
-        "gloss": "worldly life; bhava",
+        "gloss": "worldly existence through birth and death; bhava",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19250,11 +19250,11 @@ window.SONG_LINES = {
     "source": "संसारजन्यदुरितौघविनिर्गतास्ते",
     "sourceLanguage": "sa",
     "roman": "saṃsārajanyaduritaughavinirgatāste",
-    "english": "{4:come clear }{3:of the flood }{2:of evils }{1:born }{0:of this world, }{5:and they}",
+    "english": "{4:come clear }{3:of the flood }{2:of evils }{1:born }{0:of saṃsāra, }{5:and they}",
     "words": [
       {
         "roman": "saṃsāra",
-        "gloss": "the round of birth and death",
+        "gloss": "the bondage of being born and dying again and again",
         "concept_key": "",
         "preserve_in_english": false
       },
