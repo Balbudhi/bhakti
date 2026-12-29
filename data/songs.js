@@ -3098,46 +3098,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 369
   },
   {
-    "slug": "ik-onkar-mul-mantar",
-    "queueId": "73091b05",
-    "title": "Ik Oaṅkār · Mūl Mantar",
-    "credit": "Gurū Nānak · Asees Kaur · Raghav Sachar",
-    "languageTags": [
-      "Punjabi"
-    ],
-    "subjectTags": [
-      "Gurbāṇī",
-      "Nirguṇa"
-    ],
-    "searchAliases": [
-      "Ek Onkar",
-      "Ik Onkar",
-      "Mul Mantra",
-      "Japji Sahib",
-      "Raghav Sachar",
-      "Ik Oankar  Mul Mantar",
-      "Guru Nanak",
-      "Gurbani",
-      "Nirguna"
-    ],
-    "writer": "Gurū Nānak",
-    "singer": "Asees Kaur",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/56dc20e3509ee15f572e96822bc464ba441fe22cb5a5e357316848e20b4ceb02.webm",
-        "type": "audio/webm; codecs=opus"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/1b7958565b2c830223bac56b96912c444038a66dbc5c610cc5fe8cf4c912c6d4.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "musicDirector": "Raghav Sachar",
-    "subtitle": "Gurbāṇī",
-    "queueNumber": 493
-  },
-  {
     "slug": "mala-he-dattaguru-disale",
     "queueId": "247317e2",
     "title": "Malā He Dattagurū Disale",
@@ -34978,4 +34938,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "390cf0a0cbe24bfcf2989e074d47af138da4182ffbeeeece5cbaa19c45fe8280";
+window.BHAKTI_SHUFFLE_REVISION = "e2a376c87ad2834ca7a976af8248de243ac94e72d82f6c54f48c8cb2793093bf";
