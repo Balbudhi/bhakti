@@ -1220,6 +1220,42 @@ window.BHAKTI_SONGS = [
     "queueNumber": 522
   },
   {
+    "slug": "samba-sadashiva-shiva-shiva",
+    "queueId": "a940b5a3",
+    "title": "Sāmba Sadāśiva Śiva Śiva",
+    "credit": "Māṇik Prabhu · Anandraj Manik Prabhu & Kiran & Chijjwal",
+    "languageTags": [
+      "Marathi"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Saamba Sadashiva Shiva Shiva",
+      "Samba Sadashiv Shiv Shiv Har Har",
+      "Manik Prabhu",
+      "Garjata Kalahi Kapat Thar Thar",
+      "Samba Sadasiva Siva Siva",
+      "Siva"
+    ],
+    "writer": "Māṇik Prabhu",
+    "singer": "Anandraj Manik Prabhu & Kiran & Chijjwal",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/55067cc85c349e9cacac827d9ee00d92614bc7e45b7cbe01282007532612aa8d.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Anandraj Manik Prabhu",
+      "Kiran",
+      "Chijjwal"
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 943
+  },
+  {
     "slug": "sojugada-suju-mallige",
     "queueId": "15cc732d",
     "title": "Sōjugāda Sūju Mallige",
@@ -34938,4 +34974,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "e2a376c87ad2834ca7a976af8248de243ac94e72d82f6c54f48c8cb2793093bf";
+window.BHAKTI_SHUFFLE_REVISION = "b04e546ecda45251a81d3492a9ccdc2ba4457db9f47209d6d7741b5feb2542ea";

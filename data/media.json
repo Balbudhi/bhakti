@@ -8233,6 +8233,13 @@
         "sha256": "45482139db9c402e968caf37ded926ee81dfa9e660a605a123a3c8291de2628d"
       }
     ],
+    "samba-sadashiva-shiva-shiva": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/55067cc85c349e9cacac827d9ee00d92614bc7e45b7cbe01282007532612aa8d.m4a",
+        "type": "audio/mp4",
+        "sha256": "55067cc85c349e9cacac827d9ee00d92614bc7e45b7cbe01282007532612aa8d"
+      }
+    ],
     "sampati-vandana": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/sampati-vandana.m4a",
