@@ -950,6 +950,7 @@
   window.addEventListener("resize", syncQueueAccess);
   const openQueue = () => {
     if (!queueIsVisible(queueState)) return;
+    savePosition();
     clearTimeout(queueCloseTimer);
     queueSheet.classList.remove("is-closing");
     renderQueueSheet();
@@ -965,6 +966,7 @@
 
   const closeQueue = ({ returnFocus = false, immediate = false } = {}) => {
     if (queueSheet.hidden || queueSheet.classList.contains("is-closing")) return;
+    savePosition();
     if (draggedRow) resetDragGesture();
     document.body.classList.remove("queue-open");
     queuePill.setAttribute("aria-expanded", "false");
@@ -1553,7 +1555,41 @@
   if (view === "song" && !initialData) {
     showStatus("Lyrics could not load completely.", { label: "Reload song", href: location.href });
   }
+  // A discarded document can return with the same tab's history and queue.
+  // Keep one small checkpoint independent of the (potentially large) playlist.
+  const positionKey = "bhakti:position:v1";
+  const positionIdentity = () => JSON.stringify([queueState.sessionId,
+    currentSong.entryId, currentSong.slug, currentSong.audioSources[0]?.src]);
+  const savePosition = () => {
+    if (!mobileStandalone || !currentSong || currentSong.slug !== audio.dataset.songSlug
+      || !audio.readyState || audio.error || playback.isPending()) return;
+    const time = audio.currentTime;
+    try {
+      if (audio.ended || !(time > 0) || time >= audio.duration) sessionStorage.removeItem(positionKey);
+      else sessionStorage.setItem(positionKey, JSON.stringify({ identity: positionIdentity(), time }));
+    } catch (_) { /* Storage is optional. */ }
+  };
+  const previousSession = history.state?.bhaktiSessionId;
   initializeState();
+  if (mobileStandalone) {
+    // Matching history restores synchronously. A shared link that still needs
+    // decoding must never inherit this tab's position or receive a late seek.
+    if (currentSong && previousSession === queueState.sessionId && audio.paused
+        && !audio.ended && !audio.seeking && audio.currentTime === 0) {
+      try {
+        const saved = JSON.parse(sessionStorage.getItem(positionKey));
+        if (saved?.identity === positionIdentity() && Number.isFinite(saved.time) && saved.time > 0
+            && (!Number.isFinite(audio.duration) || saved.time < audio.duration)) {
+          playback.seek(saved.time);
+        }
+      } catch (_) { /* Ignore inaccessible or damaged checkpoints. */ }
+    }
+    for (const type of ["pause", "seeked", "ended", "playing"]) audio.addEventListener(type, savePosition);
+    window.addEventListener("pagehide", savePosition);
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "hidden") savePosition();
+    });
+  }
   window.BHAKTI_READER.setVisible(view === "song");
   import(assetPath("/assets/owner-entry.js")).catch(error => console.warn("Owner entry could not be initialized", error));
   import(assetPath("/assets/visit.js")).catch(() => {});

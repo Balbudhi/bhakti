@@ -76,6 +76,12 @@ rules are in [DESIGN_STANDARD.md](DESIGN_STANDARD.md).
   Keep the reader scroller, queue, audio, position and address intact through the
   exit, including a rapid reopen. A long playlist link pasted into the same
   document decodes in place. An invalid link cannot replace active audio.
+  On desktop the whole lyric column including its Play buttons stays within
+  the space left of the playlist. The lock and player remain fixed.
+- **Page recovery.** If an installed app document is actually reloaded, restore
+  the last saved time paused only for the same session, occurrence and recording.
+  Save it at playlist open and dismissal, pause, seek and backgrounding. A new
+  link or a completed song starts fresh. Explicit seeks always take precedence.
 - **Installed app.** The player sits in the normal layout below a scrolling area. Never fix or
   translate it, move its audio element, or size the resting shell from a stored viewport.
 

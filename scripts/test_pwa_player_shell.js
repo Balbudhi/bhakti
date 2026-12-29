@@ -9,11 +9,15 @@ const path = require('node:path');
 const {JSDOM} = require('jsdom');
 const root = path.resolve(__dirname, '..');
 const read = file => fs.readFileSync(path.join(root, file), 'utf8');
-async function boot({ios = true, touchApp = false, desktopApp = false} = {}) {
+async function boot({ios = true, touchApp = false, desktopApp = false, reload, readyState = 1} = {}) {
   const dom = new JSDOM(read('songs/paluke-bangaramayena/index.html'), {
     url: 'https://bhakti.eeshan.xyz/songs/paluke-bangaramayena/', runScripts:'outside-only', pretendToBeVisual:true,
   });
   const {window:w} = dom, d=w.document;
+  if (reload) {
+    w.history.replaceState(reload.state, '', reload.url);
+    for (const [name,value] of Object.entries(reload.storage)) w.sessionStorage.setItem(name,value);
+  }
   w.navigator.standalone=ios;
   w.matchMedia = query => ({matches: query.includes('reduced-motion') || (query.includes('standalone') && (touchApp || (desktopApp && !query.includes('coarse'))))});
   w.console.warn = () => {}; // jsdom cannot execute the unrelated dynamic owner module.
@@ -27,7 +31,7 @@ async function boot({ios = true, touchApp = false, desktopApp = false} = {}) {
   const audio=d.querySelector('audio'), player=d.getElementById('audioPlayer');
   const originalParent=player.parentElement, sources=[...audio.children];
   let loads=0;
-  Object.defineProperties(audio,Object.fromEntries(Object.entries({paused:true,ended:false,readyState:1,currentTime:0,duration:368,error:null}).map(([k,v])=>[k,{value:v,writable:true,configurable:true}])));
+  Object.defineProperties(audio,Object.fromEntries(Object.entries({paused:true,ended:false,readyState,currentTime:0,duration:368,error:null}).map(([k,v])=>[k,{value:v,writable:true,configurable:true}])));
   audio.load=()=>{loads++;}; audio.pause=()=>{audio.paused=true;};
   audio.play=()=>{audio.paused=false;audio.dispatchEvent(new w.Event('play'));return Promise.resolve();};
   for (const file of ['data/songs.js','songs/paluke-bangaramayena/data.js','assets/queue.js','assets/library.js','assets/song.js','assets/app.js']) w.eval(read(file));
@@ -198,6 +202,9 @@ test('desktop playlist pans the reader without capturing the fixed controls', as
     d.head.append(css);
     const desktop = [...css.sheet.cssRules].find(r => r.conditionText === '(min-width: 1101px)');
     const rules = [...desktop.cssRules].filter(r => r.selectorText);
+    const fit = rules.find(r => r.style.maxWidth?.includes('--queue-panel-width'));
+    assert.ok(fit && d.querySelector('.song-page').matches(fit.selectorText),
+      'the open panel must reserve room for the full reader and its Play buttons');
     const pan = rules.find(r => r.style.transform.includes('--queue-panel-shift'));
     for (const selector of ['.song-title', '.song-root'])
       assert.ok(d.querySelector(selector).closest(pan.selectorText), selector);
@@ -210,6 +217,7 @@ test('desktop playlist pans the reader without capturing the fixed controls', as
     assert.ok(rules.some(r => tools.matches(r.selectorText) && r.style.paddingBottom === '8px'));
     d.querySelector('[aria-controls="queueSheet"]').click();
     assert.ok(!d.getElementById('songShare').matches(inset.selectorText));
+    assert.ok(!d.querySelector('.song-page').matches(fit.selectorText));
   } finally { dom.window.close(); }
 });
 
@@ -288,6 +296,49 @@ test('tapping above the phone playlist only dismisses, even during rapid changes
       dismiss.click();
       await new Promise(resolve=>w.setTimeout(resolve,230));
       assert.ok(dismiss.hidden && panel.hidden);
+    }
+  } finally {dom.window.close();}
+});
+
+test('installed app reload keeps the dismissed playlist position without playing or affecting fresh links', async () => {
+  const {dom,w,d,audio} = await boot();
+  const snapshot = () => ({url:w.location.href,state:w.history.state,storage:{...w.sessionStorage}});
+  try {
+    d.dispatchEvent(new w.CustomEvent('bhakti:add-to-queue',{detail:{song:w.BHAKTI_SONGS[0],position:'end'}}));
+    audio.currentTime=17;
+    d.querySelector('[aria-controls="queueSheet"]').click();
+    const opened=snapshot();
+    audio.currentTime=83.125;
+    d.querySelector('.queue-dismiss').click();
+    const dismissed=snapshot();
+    const other=JSON.parse(JSON.stringify(dismissed));
+    const key='bhakti:listening-session:v1';
+    const queue=JSON.parse(other.storage[key]);
+    queue.items[queue.currentIndex].entryId='different-occurrence';
+    other.storage[key]=JSON.stringify(queue);
+    audio.currentTime=99;
+    w.dispatchEvent(new w.Event('pagehide'));
+    const hidden=snapshot();
+    audio.ended=true;
+    audio.dispatchEvent(new w.Event('ended'));
+    for (const [reload,expected] of [[opened,17],[dismissed,83.125],[hidden,99],
+        [{...dismissed,state:null},0],[other,0],[snapshot(),0]]) {
+      const next=await boot({reload});
+      try {
+        assert.equal(next.audio.currentTime,expected);
+        assert.equal(next.audio.paused,true);
+      } finally {next.dom.window.close();}
+    }
+    for (const override of [false,true]) {
+      const next=await boot({reload:dismissed,readyState:0});
+      try {
+        if (override) next.w.BHAKTI_READER.playback(next.audio).seek(46);
+        next.audio.currentTime=0; // an unloaded resource may discard a pre-metadata seek
+        next.audio.readyState=1;
+        next.audio.dispatchEvent(new next.w.Event('loadedmetadata'));
+        assert.equal(next.audio.currentTime,override?46:83.125);
+        assert.equal(next.audio.paused,true);
+      } finally {next.dom.window.close();}
     }
   } finally {dom.window.close();}
 });

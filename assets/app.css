@@ -13,7 +13,7 @@ html { touch-action: manipulation; }
   --queue-available-height: max(0px, calc(var(--app-viewport-height) - var(--app-player-height) - var(--app-safe-top)));
   --queue-panel-height: min(calc(var(--app-viewport-height) * 0.6), var(--queue-panel-limit), var(--queue-available-height));
   --queue-panel-width: clamp(340px, 29vw, 460px);
-  --queue-panel-shift: clamp(124px, 10vw, 196px);
+  --queue-panel-shift: calc(var(--queue-panel-width) / 2);
 }
 
 @supports (height: 100dvh) {
@@ -475,6 +475,10 @@ body.queue-open { overflow: hidden; }
   body.queue-open { overflow: visible; }
   .app-stage :is(.song-hero, .song-root) {
     transition: transform 200ms cubic-bezier(.2,.8,.2,1);
+  }
+  /* Center the column in the remaining space, including its line controls. */
+  body.queue-open .app-stage .song-page {
+    max-width: min(1040px, calc(100% - var(--queue-panel-width)));
   }
   body.queue-open .app-stage :is(.song-hero, .song-root) {
     transform: translateX(calc(-1 * var(--queue-panel-shift)));
