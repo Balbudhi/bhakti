@@ -154,7 +154,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chhoṭo so mero madana gopāl",
-    "english": "{0:and such a little one, }{1:so dear, }{2:my }{3:Madan }{4:Gopāl}",
+    "english": "{0,1:and such a little one, }{2:my }{3:Madan }{4:Gopāl}",
     "words": [
       {
         "roman": "chhoṭo",
@@ -164,7 +164,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "so",
-        "gloss": "dear, sweetly small",
+        "gloss": "so little, with chhoṭo",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -308,7 +308,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chhoṭo so mero madana gopāl",
-    "english": "{0:and such a little one, }{1:so dear, }{2:my }{3:Madan }{4:Gopāl}",
+    "english": "{0,1:and such a little one, }{2:my }{3:Madan }{4:Gopāl}",
     "words": [
       {
         "roman": "chhoṭo",
@@ -318,7 +318,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "so",
-        "gloss": "dear, sweetly small",
+        "gloss": "so little, with chhoṭo",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -557,7 +557,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chhoṭo so, chhoṭo so, chhoṭo so mero madana gopāl",
-    "english": "{0:Such a little, }{1:dear }{2:little, }{3:dear }{4:little, }{5:dear one, }{6:my }{7:Madan }{8:Gopāl}",
+    "english": "{0,1:So little, }{2,3:so little, }{4,5:so little, }{6:my }{7:Madan }{8:Gopāl}",
     "words": [
       {
         "roman": "chhoṭo",
@@ -567,7 +567,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "so,",
-        "gloss": "dear, sweetly small",
+        "gloss": "so little, with chhoṭo",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -579,7 +579,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "so,",
-        "gloss": "dear, sweetly small",
+        "gloss": "so little, with chhoṭo",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -591,7 +591,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "so",
-        "gloss": "dear, sweetly small",
+        "gloss": "so little, with chhoṭo",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -830,7 +830,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "chhoṭo so, chhoṭo so, chhoṭo so mero madana gopāl",
-    "english": "{0:Such a little, }{1:dear }{2:little, }{3:dear }{4:little, }{5:dear one, }{6:my }{7:Madan }{8:Gopāl}",
+    "english": "{0,1:So little, }{2,3:so little, }{4,5:so little, }{6:my }{7:Madan }{8:Gopāl}",
     "words": [
       {
         "roman": "chhoṭo",
@@ -840,7 +840,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "so,",
-        "gloss": "dear, sweetly small",
+        "gloss": "so little, with chhoṭo",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -852,7 +852,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "so,",
-        "gloss": "dear, sweetly small",
+        "gloss": "so little, with chhoṭo",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -864,7 +864,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "so",
-        "gloss": "dear, sweetly small",
+        "gloss": "so little, with chhoṭo",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1381,7 +1381,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "are chhoṭo so mero madana gopāl",
-    "english": "{0:Oh, }{1:such a little one, }{2:so dear, }{3:my }{4:Madan }{5:Gopāl}",
+    "english": "{0:Oh, }{1,2:such a little one, }{3:my }{4:Madan }{5:Gopāl}",
     "words": [
       {
         "roman": "are",
@@ -1397,7 +1397,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "so",
-        "gloss": "dear, sweetly small",
+        "gloss": "so little, with chhoṭo",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1464,7 +1464,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "are chhoṭo so mero madana gopāl",
-    "english": "{0:Oh, }{1:such a little one, }{2:so dear, }{3:my }{4:Madan }{5:Gopāl}",
+    "english": "{0:Oh, }{1,2:such a little one, }{3:my }{4:Madan }{5:Gopāl}",
     "words": [
       {
         "roman": "are",
@@ -1480,7 +1480,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "so",
-        "gloss": "dear, sweetly small",
+        "gloss": "so little, with chhoṭo",
         "concept_key": "",
         "preserve_in_english": false
       },

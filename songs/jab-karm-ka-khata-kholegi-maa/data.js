@@ -125,7 +125,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bol",
-        "gloss": "words; what you say",
+        "gloss": "call out",
         "sourceTokenIndex": 0
       },
       {

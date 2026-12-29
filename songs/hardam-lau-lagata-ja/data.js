@@ -798,7 +798,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hukum hai śāh qalandar kā",
-    "english": "{1:This is }{0:the command }{4:of }{2:the king }{3:of wandering dervishes.}",
+    "english": "{1:This is }{2:Shāh }{3,4:Qalandar’s }{0:command.}",
     "words": [
       {
         "roman": "hukum",
@@ -814,7 +814,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śāh",
-        "gloss": "king",
+        "gloss": "king, a title of Sufi ascetics",
         "concept_key": "",
         "preserve_in_english": false
       },

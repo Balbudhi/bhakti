@@ -367,7 +367,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nām let bhav sindhu sukhāhīṃ",
-    "english": "{1:At the utterance of }{0:the Name, }{3:the ocean }{2:of worldly existence }{4:dries up.}",
+    "english": "{1:At the utterance of }{0:the Name, }{3:the ocean }{2:of birth and death }{4:dries up.}",
     "words": [
       {
         "roman": "nām",
@@ -383,7 +383,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhav",
-        "gloss": "worldly existence",
+        "gloss": "worldly existence, the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -607,11 +607,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhav pār karo bhagavān tumrī śaraṇ paṛe",
-    "english": "{2:Carry us }{1:across }{0:the sea of existence, }{3:Lord. }{6:We have come }{4:to you }{5:for refuge.}",
+    "english": "{2:Carry us }{1:across }{0:the sea of birth and death, }{3:Lord. }{6:We have come }{4:to you }{5:for refuge.}",
     "words": [
       {
         "roman": "bhav",
-        "gloss": "worldly existence",
+        "gloss": "worldly existence, the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },

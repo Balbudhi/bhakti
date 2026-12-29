@@ -1410,7 +1410,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śiv kā choṭā saṃsār basāne ko",
-    "english": "{4,5:to settle }{0:Śiva }{1:in his own }{2:little }{3:world.}",
+    "english": "{5:to }{4:help }{0:Śiva }{4:set up }{2:a little }{3:home }{1:of his own.}",
     "words": [
       {
         "roman": "śiv",
@@ -1432,13 +1432,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃsār",
-        "gloss": "world, household",
+        "gloss": "household",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "basāne",
-        "gloss": "to establish",
+        "gloss": "to set up a home",
         "concept_key": "",
         "preserve_in_english": false
       },

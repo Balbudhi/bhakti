@@ -941,7 +941,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sura nara saba lēta nāma pāvata vaikuṇṭha dhāma",
-    "english": "{0:Gods }{1:and men, }{2:all }{3:who take }{4:your name }{5:reach }{6:Vaikuṇṭha, }{7:your home,}",
+    "english": "{0:Gods }{1:and men, }{2:all }{3:who take }{4:your name }{5:reach }{7:the sacred abode }{6:of Vaikuṇṭha,}",
     "words": [
       {
         "roman": "Sura",
@@ -987,7 +987,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhāma",
-        "gloss": "home",
+        "gloss": "sacred abode",
         "concept_key": "",
         "preserve_in_english": false
       }

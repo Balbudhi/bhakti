@@ -313,7 +313,10 @@ python3 scripts/song.py meaning --lang sa ogha --full
    commentary in the relevant tradition before settling an interpretation.
 3. Only then add `--compare` to check earlier decisions and examples in local
    readers. It reveals existing English, so a draft now needs a complete word map.
-   An earlier decision can apply to a different return, text or speaker. Check
+   For this line, ‘Passage choice’ identifies the reviewed words and sense IDs.
+   Use `--compare --full` for the reason, rival and returns. These choices require
+   a current reading of this edition, including its witnesses. An earlier
+   example can apply to a different return, text or speaker. Check
    its evidence again. `--loose --compare` broadens discovery. Examples omit
    unresolved languages and use default editions. Missing evidence calls for
    a direct witness. Keep a consequential change on hold if it remains uncertain.

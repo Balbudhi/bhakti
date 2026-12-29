@@ -726,7 +726,7 @@ window.SONG_LINES = {
   "l09": {
     "source": "ज्ञान, योग, जप, विराग, सबके मूल कारक",
     "roman": "jñān yog jap virāg sabke mūl kārak",
-    "english": "{0:Knowledge, }{1:yoga, }{2:japa, }{3:dispassion: }{4:of them all }{5:he is the root }{6:and cause.}",
+    "english": "{5:He is the root }{6:and cause }{4:of all these—}{0:knowledge, }{1:yoga, }{2:repetition of the Name }{3:and detachment.}",
     "words": [
       {
         "roman": "jñān",
@@ -734,11 +734,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "yog",
-        "gloss": "yoga"
+        "gloss": "a spiritual discipline of meditation"
       },
       {
         "roman": "jap",
-        "gloss": "repeating the holy Name"
+        "gloss": "prayerful repetition of the Name"
       },
       {
         "roman": "virāg",
@@ -806,7 +806,7 @@ window.SONG_LINES = {
   "l10": {
     "source": "द्वैत भी, अद्वैत भी, हैं गुणातीत रघुवर",
     "roman": "dvait bhī advait bhī haĩ guṇātīt raghuvar",
-    "english": "{6:Raghuvar }{4:is }{0:two }{1:and yet }{2,3:not two; }{5:he is beyond the qualities of nature,}",
+    "english": "{6:Raghuvar }{4:is }{1:both }{0:duality }{3:and }{2:non-duality, }{5:beyond the qualities of nature,}",
     "words": [
       {
         "roman": "dvait",

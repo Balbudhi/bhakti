@@ -484,7 +484,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ye",
-        "gloss": "these",
+        "gloss": "this",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -534,7 +534,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "samajh meṃ nā rahā",
-    "english": "{2,3:It lies beyond }{1,0:my understanding.}",
+    "english": "{2,3:It was beyond }{0,1:my understanding.}",
     "words": [
       {
         "roman": "samajh",
@@ -556,7 +556,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahā",
-        "gloss": "kept on",
+        "gloss": "remained, was",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -766,7 +766,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jo",
-        "gloss": "whoever",
+        "gloss": "when",
         "concept_key": "",
         "preserve_in_english": false
       },

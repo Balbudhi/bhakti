@@ -3017,7 +3017,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dī",
-        "gloss": "to, for",
+        "gloss": "of, as in “Victory to Mother!”",
         "concept_key": "",
         "preserve_in_english": false
       },

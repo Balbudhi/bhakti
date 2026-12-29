@@ -712,7 +712,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kaun so prītam kaun devaravā̃",
-    "english": "{0,1:“Which one }{2:is your love, }{3:and which }{4:is his brother?”}",
+    "english": "{0,1:“Which one }{2:is your love, }{3:and which }{4:is his younger brother?”}",
     "words": [
       {
         "roman": "Kaun",
@@ -783,7 +783,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Siyā musakāī bolat mṛdu bānī",
-    "english": "{0:Sītā }{1:smiled, }{2:and speaks }{3:in a soft }{4:voice:}",
+    "english": "{1:Smiling, }{0:Sītā }{2:speaks }{3:in a soft }{4:voice:}",
     "words": [
       {
         "roman": "Siyā",
@@ -793,7 +793,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "musakāī",
-        "gloss": "smiled",
+        "gloss": "having smiled",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -848,7 +848,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sā̃varo prītam gor devaravā̃",
-    "english": "{0:“The dark one }{1:is my love, }{2:the fair one }{3:is his brother.”}",
+    "english": "{0:“The dark one }{1:is my love, }{2:the fair one }{3:is his younger brother.”}",
     "words": [
       {
         "roman": "Sā̃varo",

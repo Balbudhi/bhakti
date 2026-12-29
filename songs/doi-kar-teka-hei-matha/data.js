@@ -917,7 +917,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hāthoṁ se chūṭe tere bhava bandha gaṭhaḍī",
-    "english": "{1:by }{3:your own }{0:hands }{6:let the bundle }{5:of bonds }{4:to this world }{2:come undone.}",
+    "english": "{1:by }{3:your own }{0:hands }{2:may }{6:the bundle }{5:of bonds that tie me }{4:to birth and death }{2:come undone.}",
     "words": [
       {
         "roman": "Hāthoṁ",
@@ -945,7 +945,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "this world of birth and death",
+        "gloss": "the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1837,7 +1837,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ādhi vyādhi bhava tāpoṁ se jaḍa jīva taravāo",
-    "english": "{4:from }{0:sickness of mind, }{1:sickness of body }{3:and the burning pains }{2:of this world }{7:carry }{5:these dull }{6:souls }{7:across.}",
+    "english": "{7:carry }{5:these uncomprehending }{6:souls }{4,7:beyond }{0:distress of mind, }{1:sickness of body }{3:and the burning pains }{2:of worldly existence.}",
     "words": [
       {
         "roman": "Ādhi",
@@ -1853,7 +1853,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "this world of birth and death",
+        "gloss": "worldly existence",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1871,7 +1871,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaḍa",
-        "gloss": "dull, unknowing",
+        "gloss": "uncomprehending",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2081,7 +2081,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Phira bhī ajñāna sī chāī hai tumharī yoga māyā",
-    "english": "{0,1:and still }{8:the spell }{6:of your }{7:yoga }{5:is }{4:spread over us }{3:like }{2:ignorance.}",
+    "english": "{0:yet }{8:the veil }{6:of your }{7:divine power }{1:still }{4,5:hangs over us }{3:like }{2:ignorance.}",
     "words": [
       {
         "roman": "Phira",
@@ -2109,7 +2109,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "chāī",
-        "gloss": "spread over",
+        "gloss": "hanging over us",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2127,13 +2127,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "yoga",
-        "gloss": "yoga, divine power",
+        "gloss": "divine power, with māyā",
         "concept_key": "yoga",
         "preserve_in_english": false
       },
       {
         "roman": "māyā",
-        "gloss": "the power that makes the world appear",
+        "gloss": "the veil that hides you",
         "concept_key": "maya",
         "preserve_in_english": false
       }
@@ -2396,7 +2396,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bho Sāīnātha Mahārāja bhavatimiranāśaka ravi",
-    "english": "{0:O }{2:Lord }{1:Sāī }{3:Mahārāja, }{7:sun }{6:who ends }{5:the darkness }{4:of this world,}",
+    "english": "{0:O }{2:Lord }{1:Sāī }{3:Mahārāja, }{7:sun }{6:who dispels }{5:the darkness }{4:of worldly existence,}",
     "words": [
       {
         "roman": "Bho",
@@ -2424,7 +2424,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "this world of birth and death",
+        "gloss": "worldly existence",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2436,7 +2436,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāśaka",
-        "gloss": "destroyer of",
+        "gloss": "one who dispels",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5786,7 +5786,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhū khecara vyāpita sabake hṛtkamala meṁ rahate",
-    "english": "{2:Filling }{0:earth }{1:and sky, }{6:you live }{5:in }{3:everyone’s }{4:heart-lotus;}",
+    "english": "{2:You pervade }{0:the earth }{1:and all that moves in the sky, }{6:and dwell }{5:in }{4:the lotus }{3:of every }{4:heart;}",
     "words": [
       {
         "roman": "Bhū",
@@ -5796,7 +5796,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khecara",
-        "gloss": "sky, where the birds go",
+        "gloss": "all that moves in the sky",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5814,7 +5814,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hṛtkamala",
-        "gloss": "heart-lotus",
+        "gloss": "lotus of the heart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7330,7 +7330,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Koṭi brahma hatyā naṣṭa hotī darśana se",
-    "english": "{0:Ten million }{1,2:murders of Brahmins }{3,4:are wiped out }{6:by }{5:the sight of you.}",
+    "english": "{6:At }{5:the sight of you, }{2:the sin of killing }{0:ten million }{1:Brahmins }{3,4:is wiped away.}",
     "words": [
       {
         "roman": "Koṭi",
@@ -7346,7 +7346,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hatyā",
-        "gloss": "killing",
+        "gloss": "the sin of killing",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7358,7 +7358,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hotī",
-        "gloss": "become",
+        "gloss": "is, with naṣṭa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7375,7 +7375,7 @@ window.SONG_LINES = {
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Brahma hatyā is a compound noun. Naṣṭa hotī is a stative conjunct verb agreeing with the feminine plural noun hatyā."
+    "grammarNote": "Brahma hatyā names the sin of killing a Brahmin. Hotī agrees with the feminine noun hatyā."
   },
   "line-77-rai-rakhumabai-khadi": {
     "source": "राई रखुमाबाई खड़ी दोनों दो बाजू",

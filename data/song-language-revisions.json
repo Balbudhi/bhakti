@@ -641,6 +641,25 @@
       "reason": "The same Hindustani refrain continues across two scripts. Preserve the distinct labels for Hindustani and Hindi while using the Hindi lookup route for both. The papīhā address with ṣadā-e dard-o-ġam uses Urdu. Torī and morā distinguish the Braj reply. Compare nainan and tohe in the later lines.",
       "sourceHash": "7a9de3c5520a35683fa3c8e8bb094d6229b31e974bb3ad24a37b9097f3b57399",
       "reviewHash": "4f0912f2fc24b0ecf3845efd0d667671728a6ba3468df35ad629bef99c76eb72"
+    },
+    "damaru-har-kar-baaje": {
+      "priorLanguages": [
+        "Braj"
+      ],
+      "languages": [
+        "Braj",
+        "Sanskrit"
+      ],
+      "priorStarts": [
+        [0, "bra"]
+      ],
+      "starts": [
+        [0, "sa"],
+        [5, "bra"]
+      ],
+      "reason": "Gita Press 81, Ayodhyākāṇḍa opening 1. The opening Sanskrit verse runs from yasyāṅke to pātu mām, including the repeated final invocation. The Braj refrain begins with ḍamarū. Both praise Śiva.",
+      "sourceHash": "e07899038a75a37372b1505e3424a9de586c42759b1613057990829647674a84",
+      "reviewHash": "9fa13936bee9f078cd3d0edec884a1c6b76951ea98527a546bb8f659ae77dea7"
     }
   }
 }

@@ -855,7 +855,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kṛṣṇa nām binu janam na huihai",
-    "english": "{2:Without }{0:Kṛṣṇa’s }{1:name }{5:there will be }{4:no }{3:birth.}",
+    "english": "{2:Without }{0:Kṛṣṇa’s }{1:name, }{4,5:nothing will come of }{3:this life.}",
     "words": [
       {
         "roman": "kṛṣṇa",
@@ -877,7 +877,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "janam",
-        "gloss": "birth, human life",
+        "gloss": "this human life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -889,7 +889,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "huihai",
-        "gloss": "will be",
+        "gloss": "will be, with na, will come to nothing",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1171,7 +1171,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "janam",
-        "gloss": "birth, human life",
+        "gloss": "this human life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1183,7 +1183,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kari",
-        "gloss": "having made, as",
+        "gloss": "make",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -1372,7 +1372,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaise sone milat suhāgā,",
-    "english": "{0:as when }{3:borax }{2:melts into }{1:gold.}",
+    "english": "{0:as when }{3:borax }{2:mingles with }{1:gold.}",
     "words": [
       {
         "roman": "Jaise",
@@ -1394,7 +1394,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "suhāgā,",
-        "gloss": "borax, which makes gold melt and shine",
+        "gloss": "borax, used as a flux when melting gold",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1437,7 +1437,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho jaise sone milat suhāgā",
-    "english": "{0:Oh, }{1:as when }{4:borax }{3:melts into }{2:gold.}",
+    "english": "{0:Oh, }{1:as when }{4:borax }{3:mingles with }{2:gold.}",
     "words": [
       {
         "roman": "Ho",
@@ -1465,7 +1465,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "suhāgā",
-        "gloss": "borax, which makes gold melt and shine",
+        "gloss": "borax, used as a flux when melting gold",
         "concept_key": "",
         "preserve_in_english": false
       }

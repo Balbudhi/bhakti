@@ -262,21 +262,50 @@ def record(slug, reader, work, decision) -> None:
         _atomic(path, dict(id=_digest([decision, bindings]), decision=decision, bindings=bindings))
 
 
+def _validated(slug, reader, work):
+    """Read a single snapshot, so comparison and release enforce the same checks."""
+    current = _current(_path(slug, work))
+    if current:
+        decision = current['decision']
+        bindings = _bindings(slug, reader, decision)
+        _require(bindings == current['bindings'], 'stale passage review (policy, sense or evidence changed)')
+        _require(decision['status'] != 'hold', f"passage review on hold: {decision['reading']}")
+    return current
+
+
+_INVALID = (ValueError, OSError, TypeError, KeyError, ImportError)
+
+
 def check(slug, reader, work, *, required=False) -> list[str]:
     """Blocking issues. Existing readers without private records stay untouched."""
     try:
-        current = _current(_path(slug, work))
-        if not current:
-            return [f'{slug}: missing passage review'] if required else []
-        decision = current['decision']
-        bindings = _bindings(slug, reader, decision)
-        if bindings != current['bindings']:
-            return [f'{slug}: stale passage review (policy, sense or evidence changed)']
-        if decision['status'] == 'hold':
-            return [f"{slug}: passage review on hold: {decision['reading']}"]
-    except (ValueError, OSError, TypeError, KeyError, ImportError) as exc:
+        if not _validated(slug, reader, work) and required:
+            return [f'{slug}: missing passage review']
+    except _INVALID as exc:
         return [f'{slug}: review required: {exc}']
     return []
+
+
+def comparisons(slug, reader, work, edition, ref, *, full=False):
+    """Line-level comparisons only. Never treat an earlier choice as a dictionary entry."""
+    try:
+        current = _validated(slug, reader, work)
+    except _INVALID:
+        return ['  Passage review excluded. Check song.py review for details.']
+    if not current:
+        return []
+    hints = []
+    for use, location in zip(current['decision']['passages'], current['bindings']['locations']):
+        if location['edition'] != (edition or 'base') or not any(r == ref for r, _ in use['words']):
+            continue
+        words = ' '.join(f"{r}[{','.join(map(str, indices))}]" for r, indices in use['words'])
+        senses = ' '.join(use['senses'])
+        hint = f"  Passage choice {words} · {use['mode']} {senses}".rstrip()
+        if full:
+            starts = ', '.join(f'#{start}' for start, _ in location['returns'])
+            hint += f" · {starts} · {use['reason']} (alternative: {use['alternative']})"
+        hints.append(hint)
+    return hints
 
 
 def run(args, root, work):

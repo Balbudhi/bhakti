@@ -2412,7 +2412,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāeṃge",
-        "gloss": "will go"
+        "gloss": "will scatter, with chaṭ"
       },
       {
         "roman": "duḥkh",
@@ -2488,7 +2488,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāeṃge",
-        "gloss": "will go"
+        "gloss": "will scatter, with chaṭ"
       },
       {
         "roman": "duḥkh",
@@ -2550,7 +2550,7 @@ window.SONG_LINES = {
   "l032": {
     "source": "कट जाएँगे तेरे जन्मों के फेरे",
     "roman": "kaṭ jāeṃge tere janmoṃ ke phere",
-    "english": "{2:your }{5:rounds }{3,4:of birth after birth }{0,1:will be cut short.}",
+    "english": "{5:the cycle }{4:of }{2:your }{3:births }{0,1:will be broken.}",
     "words": [
       {
         "roman": "kaṭ",
@@ -2558,7 +2558,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāeṃge",
-        "gloss": "will go"
+        "gloss": "will be broken, with kaṭ"
       },
       {
         "roman": "tere",
@@ -2574,7 +2574,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "phere",
-        "gloss": "rounds"
+        "gloss": "rounds, cycle"
       }
     ],
     "sourceWords": [

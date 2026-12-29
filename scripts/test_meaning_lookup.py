@@ -55,6 +55,41 @@ class Meaning(unittest.TestCase):
             meaning_lookup.run(list(args), self.root, self.root, self.root)
         return out.getvalue()
 
+    def test_reviewed_passages_compare_exact_reader_only(self):
+        import passage_review as review
+        self.meta.update(editionDefault="main", editionVariants={
+            "main": {}, "alternate": {"lines": {"a": {"english": "another text"}}}})
+        self.save()
+        meta, lines, seq = meaning_lookup.reader(self.root / 'songs/sample/data.js')
+        reader = dict(SONG_META=meta, SONG_LINES=lines, SONG_SEQUENCE=seq)
+        record = review.template('sample', reader, self.root)
+        witness = self.root / 'private.txt'
+        witness.write_text('source')
+        record.update(status='reviewed', reviewer='editor', reading='Compare crossing.',
+                      passages=[dict(words=[['a', [0]]], languages=['hi'], senses=[],
+                                     mode='translate', reason='Use the crossing image.',
+                                     alternative='discarded reading', evidence=[str(witness)])])
+        review.record('sample', reader, self.root, record)
+        args = ['--song', 'sample', '--line', 'a']
+        self.assertNotIn('Passage choice', self.lookup(*args))
+        args.append('--compare')
+        output = self.lookup(*args)
+        self.assertIn('Passage choice', output)
+        self.assertNotIn('discarded reading', output)
+        self.assertIn('discarded reading', self.lookup(*args, '--full'))
+        self.assertNotIn('Passage choice', self.lookup(*args, '--edition', 'alternate'))
+        self.assertNotIn('Passage choice', self.lookup(*args, '--lang', 'bra'))
+        self.assertNotIn('Passage choice', self.lookup('--song', 'sample', '--line', 'b', '--compare'))
+        witness.write_text('new source')
+        stale = self.lookup(*args, '--full')
+        self.assertNotIn('Passage choice', stale)
+        self.assertIn('Passage review excluded', stale)
+        self.assertNotIn(str(witness), stale)
+        witness.write_text('source')
+        self.lines['c']['english'] = 'changed'
+        self.save()
+        self.assertNotIn('Passage choice', self.lookup(*args))
+
     def test_prior_decisions_are_comparisons_only(self):
         import bhakti_translation_catalog as catalog
         context = dict(stale=[{"id": "stale"}], superseded=[],

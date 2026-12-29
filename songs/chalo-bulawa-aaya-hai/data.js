@@ -503,7 +503,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dī",
-        "gloss": "to",
+        "gloss": "of, as in “Victory to Mother!”",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1295,7 +1295,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dī",
-        "gloss": "to",
+        "gloss": "of, as in “Victory to Mother!”",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2747,7 +2747,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dī",
-        "gloss": "to",
+        "gloss": "of, as in “Victory to Mother!”",
         "concept_key": "",
         "preserve_in_english": false
       }

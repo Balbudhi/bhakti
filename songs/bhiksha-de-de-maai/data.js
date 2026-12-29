@@ -763,17 +763,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dān dharm se moh hai ghaṭtā yah batlāne āye",
-    "english": "{2:By }{0:giving }{1:and right living, }{3:infatuation }{4,5:shrinks: }{6:this }{8:he has come }{7:to tell.}",
+    "english": "{8:He has come }{7:to tell us }{6:that }{3:infatuation }{4,5:grows weaker }{2:as }{1:we fulfil our duty }{0:to give.}",
     "words": [
       {
         "roman": "dān",
-        "gloss": "giving",
+        "gloss": "giving alms",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharm",
-        "gloss": "right living",
+        "gloss": "duty, here the duty of giving",
         "concept_key": "dharma",
         "preserve_in_english": false
       },
@@ -797,7 +797,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghaṭtā",
-        "gloss": "shrinking",
+        "gloss": "growing weaker",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -929,11 +929,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhav se tū tar jāye",
-    "english": "{2:and you }{3,4:cross over }{0,1:this world.}",
+    "english": "{2:and you }{3,4:cross }{1:beyond }{0:the round of birth and death.}",
     "words": [
       {
         "roman": "bhav",
-        "gloss": "this world of birth and death",
+        "gloss": "the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -951,13 +951,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tar",
-        "gloss": "crossing over",
+        "gloss": "cross",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāye",
-        "gloss": "goes",
+        "gloss": "through to the other side, with tar",
         "concept_key": "",
         "preserve_in_english": false
       }

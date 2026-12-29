@@ -537,7 +537,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "de",
-        "gloss": "gives; completes the act as a gift",
+        "gloss": "brings about the change, with kar",
         "concept_key": "",
         "preserve_in_english": false
       },

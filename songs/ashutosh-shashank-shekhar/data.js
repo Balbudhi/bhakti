@@ -404,13 +404,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "devā",
-        "gloss": "gods",
+        "gloss": "gods, deva in Devādhidev",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhi",
-        "gloss": "over",
+        "gloss": "above, adhi in Devādhidev",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -596,13 +596,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāle",
-        "gloss": "time",
+        "gloss": "time, kāla in Kāleśvar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śvar",
-        "gloss": "Lord of time; Śiva",
+        "gloss": "Lord of time (īśvara, Lord); Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -614,13 +614,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jogī",
-        "gloss": "yogis",
+        "gloss": "yogis, jogī in Jogīśvarā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śvarā",
-        "gloss": "Lord of yogis; Śiva",
+        "gloss": "Lord of yogis (īśvara, Lord); Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -674,13 +674,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dānī",
-        "gloss": "givers",
+        "gloss": "givers, dānī in Dānīśvarā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śvarā",
-        "gloss": "Lord of givers; Śiva",
+        "gloss": "Lord of givers (īśvara, Lord); Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -914,13 +914,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahe",
-        "gloss": "great",
+        "gloss": "great, mahā in Maheś",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ś",
-        "gloss": "Lord; Śiva",
+        "gloss": "Great Lord (īśa, Lord); Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -986,13 +986,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "viś",
-        "gloss": "world",
+        "gloss": "world, viśva in Viśambharā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ambharā",
-        "gloss": "sustainer of the world; Śiva",
+        "gloss": "sustainer of the world (bhara, bearer); Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1070,13 +1070,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāge",
-        "gloss": "serpents",
+        "gloss": "serpents, nāga in Nāgeśvar",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śvar",
-        "gloss": "Lord of serpents; Śiva",
+        "gloss": "Lord of serpents (īśvara, Lord); Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1466,13 +1466,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jagadī",
-        "gloss": "world",
+        "gloss": "world, jagat in Jagadīśvarā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śvarā",
-        "gloss": "Lord of the world; Śiva",
+        "gloss": "Lord of the world (īśvara, Lord); Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1694,13 +1694,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pañcā",
-        "gloss": "five",
+        "gloss": "five, pañca in pañcākṣarā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṣarā",
-        "gloss": "the five-syllable invocation to Śiva",
+        "gloss": "syllables, akṣara in pañcākṣarā; namaḥ śivāya",
         "concept_key": "",
         "preserve_in_english": false
       }

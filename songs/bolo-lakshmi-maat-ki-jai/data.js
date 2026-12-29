@@ -1212,7 +1212,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaganidhi kī trātā",
-    "english": "{2:who save us }{1:from }{0:the ocean of the world.}",
+    "english": "{1,2:who save us from }{0:the ocean of the world.}",
     "words": [
       {
         "roman": "Jaganidhi",
@@ -1222,7 +1222,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kī",
-        "gloss": "of; from",
+        "gloss": "of, linking the ocean to the saviour",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -408,24 +408,24 @@ window.SONG_LINES = {
       },
       {
         "roman": "rukata",
-        "gloss": "while stopping",
+        "gloss": "comes to a stop",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "na",
-        "gloss": "stop",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "roko",
-        "gloss": "held back",
+        "gloss": "hold it back",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "'manomohana' is a vocative compound (mana + mohana). 'rukatāṁ' is an imperfective/adverbial participle of 'rukanā' with Braj nasalization; 'roko' is a direct second-person imperative.",
+    "grammarNote": "Manomohana addresses Kṛṣṇa. Rukata describes the mind coming to rest, negated by na. Roko addresses the one who would restrain it.",
     "sourceWords": [
       {
         "text": "मनमोहन",

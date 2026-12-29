@@ -833,7 +833,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ham se tum parīkṣā mat lenā,",
-    "english": "{2,4:do not }{5:put }{0,1:us }{3:to the test,}",
+    "english": "{2,4:do not }{5:put }{0,1:us }{3:to the test.}",
     "words": [
       {
         "roman": "Ham",
@@ -910,7 +910,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ham hārẽge to ro dẽge,",
-    "english": "{0:we }{1,2:would lose, }{3,4:and burst into tears.}",
+    "english": "{2:If }{0:we }{1:fail, }{3,4:we’ll burst into tears.}",
     "words": [
       {
         "roman": "Ham",
@@ -920,25 +920,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "hārẽge",
-        "gloss": "will lose; will fail",
+        "gloss": "will fail",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "to",
-        "gloss": "then",
+        "gloss": "then, if that happens",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ro",
-        "gloss": "weep; cry",
+        "gloss": "weep",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dẽge,",
-        "gloss": "will give; will burst into",
+        "gloss": "will burst out, with “weep”",
         "concept_key": "",
         "preserve_in_english": false
       }

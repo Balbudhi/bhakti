@@ -146,13 +146,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Kar",
-        "gloss": "doing",
+        "gloss": "show, bestow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "De",
-        "gloss": "please give",
+        "gloss": "do, as in “do show”",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -658,25 +658,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "Dene",
-        "gloss": "giving",
+        "gloss": "gives",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Vālī",
-        "gloss": "she who has",
+        "gloss": "she who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kar",
-        "gloss": "doing",
+        "gloss": "show, bestow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "De",
-        "gloss": "please give",
+        "gloss": "do, as in “do show”",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1075,13 +1075,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Kar",
-        "gloss": "doing",
+        "gloss": "show, bestow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "De",
-        "gloss": "please give",
+        "gloss": "do, as in “do show”",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1420,25 +1420,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "Dene",
-        "gloss": "giving",
+        "gloss": "gives",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Vālī",
-        "gloss": "she who has",
+        "gloss": "she who",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Kar",
-        "gloss": "doing",
+        "gloss": "show, bestow",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "De",
-        "gloss": "please give",
+        "gloss": "do, as in “do show”",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -657,7 +657,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hī",
-        "gloss": "to",
+        "gloss": "to the forest, with bana",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1522,7 +1522,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāhī kiyo bhala kāma",
-    "english": "{0,1:you have done }{2:no good }{3:thing}",
+    "english": "{1:you have done }{0:no }{2:good }{3:thing}",
     "words": [
       {
         "roman": "nāhī",

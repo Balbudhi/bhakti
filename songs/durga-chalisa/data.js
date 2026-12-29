@@ -1751,7 +1751,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kṣīrasindhu mēṁ karata vilāsā | dayāsindhu dījai mana āsā ||\nhiṅgalāja mēṁ tumhīṁ bhavānī | mahimā amita na jāta bakhānī ||\nmātaṅgī dhūmāvati mātā | bhuvanēśvarī bagalā sukhadātā ||\nśrī bhairava tārā jaga tāriṇī | chinna bhāla bhava duḥkha nivāriṇī ||",
-    "english": "{1:In }{0:the ocean of milk }{2,3:you play; }{4:O ocean of compassion, }{5:grant }{6:my heart’s }{7:hope! }{9:In }{8:Hiṅglāj }{10:you }{11:are Bhavānī }{10:herself; }{13:your boundless }{12:glory }{14,15:cannot be }{16:told. }{19:You are Mother }{17:Mātaṅgī }{18:and Dhūmāvatī, }{20:Bhuvaneśvarī }{21:and Bagalā, }{22:the giver of joy; }{23:holy }{24:Bhairavī }{25:and Tārā, }{27:who carries }{26:the world }{27:across, }{28,29:and she of the severed head, }{32:who takes away }{31:the sorrow }{30:of this world.}",
+    "english": "{1:In }{0:the ocean of milk }{2,3:you play; }{4:O ocean of compassion, }{5:grant }{6:my heart’s }{7:hope! }{9:In }{8:Hiṅglāj }{10:you }{11:are Bhavānī }{10:herself; }{13:your boundless }{12:glory }{14,15:cannot be }{16:told. }{19:You are Mother }{17:Mātaṅgī }{18:and Dhūmāvatī, }{20:Bhuvaneśvarī }{21:and Bagalā, }{22:the giver of joy; }{23:holy }{24:Bhairavī }{25:and Tārā, }{27:who carries }{26:the world }{27:across, }{28,29:and she of the severed head, }{32:who takes away }{31:the sorrow }{30:of birth and death.}",
     "words": [
       {
         "roman": "kṣīrasindhu",
@@ -1935,7 +1935,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "the world of birth and death",
+        "gloss": "the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },

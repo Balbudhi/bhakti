@@ -739,7 +739,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "with",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -995,11 +995,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhav sāgar se tār",
-    "english": "{3:carry me over }{1,2:the ocean }{0:of this world.}",
+    "english": "{2,3:carry me across }{1:the ocean }{0:of birth and death.}",
     "words": [
       {
         "roman": "bhav",
-        "gloss": "this world of birth and death",
+        "gloss": "the cycle of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1011,13 +1011,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "with",
+        "gloss": "from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tār",
-        "gloss": "carry over",
+        "gloss": "carry across",
         "concept_key": "",
         "preserve_in_english": false
       }

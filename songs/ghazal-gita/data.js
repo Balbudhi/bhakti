@@ -2109,7 +2109,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāve",
-        "gloss": "wholly",
+        "gloss": "come to be, together with ho",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2153,7 +2153,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaṇṭh ruke bolā nahīṃ jāve",
-    "english": "{0:The throat }{1:closes, }{2:speech }{3,4:fails.}",
+    "english": "{0:The throat }{1:closes, }{3,4:they cannot }{2:speak.}",
     "words": [
       {
         "roman": "kaṇṭh",
@@ -2169,7 +2169,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bolā",
-        "gloss": "speech",
+        "gloss": "speak",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2181,7 +2181,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāve",
-        "gloss": "is possible",
+        "gloss": "can, with “speak”",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4859,7 +4859,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "samjhe yah saṃsār asār",
-    "english": "{0:Know }{1:this }{2:world }{3:to have no substance.}",
+    "english": "{0:Know }{1:this }{2:worldly life }{3:to be without substance.}",
     "words": [
       {
         "roman": "samjhe",
@@ -4875,7 +4875,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃsār",
-        "gloss": "world",
+        "gloss": "worldly life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5129,11 +5129,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavasāgar ke pār lagāūm̐",
-    "english": "{4:and bring them }{3,2:to the far shore of }{1:the ocean }{0:of worldly existence.}",
+    "english": "{4:and bring them }{3,2:to the far shore of }{1:the ocean }{0:of birth and death.}",
     "words": [
       {
         "roman": "bhava",
-        "gloss": "worldly existence",
+        "gloss": "the cycle of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5543,7 +5543,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vah bhī ho bhavasāgar pār",
-    "english": "{0:that person }{1:too }{2,5:will cross }{4:the ocean }{3:of worldly existence.}",
+    "english": "{0:that person }{1:too }{2,5:will cross }{4:the ocean }{3:of birth and death.}",
     "words": [
       {
         "roman": "vah",
@@ -5565,7 +5565,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "worldly existence",
+        "gloss": "the cycle of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -530,17 +530,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nirat surat ke bail banāvo",
-    "english": "{4:Make }{3:oxen }{2:of }{0:detachment }{1:and remembrance.}",
+    "english": "{4:Make }{3:oxen }{2:of }{0:inward absorption }{1:and attentive remembrance.}",
     "words": [
       {
         "roman": "nirat",
-        "gloss": "detachment",
+        "gloss": "inward absorption",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "surat",
-        "gloss": "constant remembrance",
+        "gloss": "attentive remembrance",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -926,7 +926,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāṭyā khet mīṃḍā ghar lyāve",
-    "english": "{0:Having reaped }{1:the field, }{4:one brings }{2:the harvest }{3:home.}",
+    "english": "{0:Having reaped }{1:the field, }{4:one brings }{2:the harvest }{3:home—}",
     "words": [
       {
         "roman": "kāṭyā",
@@ -986,7 +986,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jākī pūran kisānī",
-    "english": "{0:Only then is one’s }{2:farming }{1:complete.}",
+    "english": "{0:one whose }{2:work in the field }{1:is done.}",
     "words": [
       {
         "roman": "jākī",

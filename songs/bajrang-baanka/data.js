@@ -1027,7 +1027,7 @@ window.SONG_LINES = {
   "l018": {
     "source": "राम नाम के गोला छूटें",
     "roman": "rām nām ke golā chūṭeṃ",
-    "english": "{3:the cannons }{2:of }{0:Rāma’s }{1:name }{4:go off}",
+    "english": "{3:cannonballs }{2:of }{0:Rāma’s }{1:name }{4:fly forth}",
     "words": [
       {
         "roman": "rām",
@@ -1095,7 +1095,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāeṃ",
-        "gloss": "go"
+        "gloss": "away, in bhāg jāeṃ"
       },
       {
         "roman": "yamdūt",

@@ -7,7 +7,8 @@ window.SONG_META = {
   "singer": "Rajan Mishra & Sajan Mishra",
   "composer": "Rajan Mishra",
   "languages": [
-    "Braj"
+    "Braj",
+    "Sanskrit"
   ],
   "subjectTags": [
     "Śiva"
@@ -46,7 +47,7 @@ window.SONG_META = {
 window.SONG_LINES = {
   "shloka-1": {
     "source": "यस्याङ्के च विभाति भूधरसुता देवापगा मस्तके",
-    "sourceLanguage": "bra",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "यस्याङ्के",
@@ -90,7 +91,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "yasyāṅke",
-        "gloss": "on whose lap",
+        "gloss": "on whose lap; yasya + aṅke, locative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -108,19 +109,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhūdharasutā",
-        "gloss": "daughter of the mountain; Śiva’s wife; Pārvatī",
+        "gloss": "Daughter of the Mountain; Śiva’s wife; Pārvatī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "devāpagā",
-        "gloss": "river of the gods; Gaṅgā",
+        "gloss": "River of the Gods; Gaṅgā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mastake",
-        "gloss": "on the head",
+        "gloss": "on the head; locative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -129,7 +130,7 @@ window.SONG_LINES = {
   },
   "shloka-2": {
     "source": "भाले बालविधुर्गले च गरलम् यस्योरसि व्यालराट्",
-    "sourceLanguage": "bra",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "भाले",
@@ -197,7 +198,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bhāle",
-        "gloss": "on the brow",
+        "gloss": "on the brow; locative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -209,13 +210,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vidhur",
-        "gloss": "moon",
+        "gloss": "moon; vidhuḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gale",
-        "gloss": "in the throat",
+        "gloss": "in the throat; locative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -233,13 +234,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "yasy",
-        "gloss": "whose",
+        "gloss": "whose; yasya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "orasi",
-        "gloss": "on the chest",
+        "gloss": "on the chest; urasi, locative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -260,7 +261,7 @@ window.SONG_LINES = {
   },
   "shloka-3": {
     "source": "सोऽयं भूतिविभूषणः सुरवरः सर्वाधिपः सर्वदा",
-    "sourceLanguage": "bra",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "सो",
@@ -322,13 +323,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "so",
-        "gloss": "he, that one",
+        "gloss": "that same one; saḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "'yaṃ",
-        "gloss": "this",
+        "gloss": "this one; ayam",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -358,13 +359,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sarv",
-        "gloss": "all",
+        "gloss": "all; sarva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādhipaḥ",
-        "gloss": "master",
+        "gloss": "lord; adhipaḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -379,7 +380,7 @@ window.SONG_LINES = {
   },
   "shloka-4": {
     "source": "शर्वः सर्वगतः शिवः शशिनिभः श्रीशङ्करः पातु माम्",
-    "sourceLanguage": "bra",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "शर्वः",
@@ -429,7 +430,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śarvaḥ",
-        "gloss": "the archer who destroys; Śiva",
+        "gloss": "The Destroyer; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -441,7 +442,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śivaḥ",
-        "gloss": "the gracious one; Śiva",
+        "gloss": "The Auspicious One; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -453,19 +454,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīśaṅkaraḥ",
-        "gloss": "holy giver of well-being; Śiva",
+        "gloss": "Blessed Giver of Well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pātu",
-        "gloss": "may he protect",
+        "gloss": "may he protect; third-person imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mām",
-        "gloss": "me",
+        "gloss": "me; accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -474,7 +475,7 @@ window.SONG_LINES = {
   },
   "shloka-5": {
     "source": "श्रीशङ्करः पातु माम्",
-    "sourceLanguage": "bra",
+    "sourceLanguage": "sa",
     "sourceWords": [
       {
         "text": "श्रीशङ्करः",
@@ -500,19 +501,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śrīśaṅkaraḥ",
-        "gloss": "holy giver of well-being; Śiva",
+        "gloss": "Blessed Giver of Well-being; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pātu",
-        "gloss": "may he protect",
+        "gloss": "may he protect; third-person imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mām",
-        "gloss": "me",
+        "gloss": "me; accusative",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -42,6 +42,15 @@ class Senses(unittest.TestCase):
     def test_reuse_does_not_decide_between_homonyms(self):
         for code, form, expected in [
             ("pa", "ਸੰਸਾਰੁ", {"pa.samsar.world", "pa.samsar.release"}),
+            ("bra", "मान", {"bra.man.strength", "bra.man.honour"}),
+            ("bra", "आखर", {"bra.akhar.syllable", "bra.akhar.word"}),
+            ("bra", "माया", {"bra.maya.creation", "bra.maya.magic"}),
+            ("bra", "जनम", {"bra.janam.birth", "bra.janam.life"}),
+            ("hi", "माया", {"hi.maya.wealth", "hi.maya.illusion"}),
+            ("hi", "संसार", {"hi.samsar.worldly", "hi.samsar.house", "hi.samsar.cycle"}),
+            ("hi", "करम", {"hi.karam.deeds", "hi.karam.fate"}),
+            ("hi", "आवागमन", {"hi.avagaman.travel", "hi.avagaman.cycle"}),
+            ("hi", "जाये", {"hi.jana.motion", "hi.jana.completion"}),
             ("pa", "ਭਵ", {"pa.bhav.births", "pa.bhav.ocean"}),
             ("awa", "जुग", {"awa.juga.age", "awa.juga.many"}),
             ("awa", "निदाना", {"awa.nidana.cause", "awa.nidana.result"}),
@@ -54,6 +63,29 @@ class Senses(unittest.TestCase):
         self.assertFalse(sensebank.matches("sa", ["augha"]))
         self.assertIn("sa.ogha.flood", {row.id for row in sensebank.matches("sa", ["durit", "augha"])})
         self.assertFalse(sensebank.matches("pa", ["jāhu", "āvahu"], phrases_only=True))
+
+    def test_script_length_compounds_and_vernacular_meanings(self):
+        for lang, form, expected, wrong in [
+            ("bn", "ভব", "bn.bhaba.crossing", "bn.bhab.feeling"),
+            ("bn", "ভাব", "bn.bhab.feeling", "bn.bhaba.existence"),
+            ("bn", "ভবের খেলা", "bn.bhaber.play", "bn.bhab.feeling"),
+            ("bn", "ভবার্ণব", "bn.bhaba.ocean", "bn.bhab.feeling"),
+            ("bn", "ঘন ঘন", "bn.ghana.often", "bn.bhaba.ocean"),
+            ("bn", "ঘন", "bn.ghana.dense", "bn.ghana.often"),
+            ("bra", "भवसागर", "bra.bhav.ocean", "hi.bhav.ocean"),
+            ("hi", "दान धर्म", "hi.dandharm.giving", "hi.bhav.affliction"),
+            ("hi", "भव तापों", "hi.bhav.affliction", "hi.bhav.ocean"),
+            ("hi", "निष्काम", "hi.niskama.unselfish", "hi.kam.desire"),
+            ("hi", "संसारी", "hi.samsari.entangled", "hi.samsar.worldly"),
+            ("hi", "कर्म", "hi.karam.deeds", "hi.karam.fate"),
+            ("pa", "dī", "pa.di.of", "hi.di.gave"),
+            ("hi", "dī", "hi.di.gave", "pa.di.of"),
+        ]:
+            with self.subTest(lang=lang, form=form):
+                ids = [s.id for s in sensebank.matches(lang, form.split())]
+                self.assertEqual(ids[0], expected)
+                self.assertNotIn(wrong, ids)
+        self.assertFalse(sensebank.matches("hi", ["धर्म", "दान"], phrases_only=True))
 
     def test_revision_and_corruption(self):
         p = self.home / 'new.tsv'

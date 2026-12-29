@@ -1160,7 +1160,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho gaī maiṁ jogana",
-    "english": "{2:I }{0,1:have become }{3:a jogan;}",
+    "english": "{2:I }{0,1:have become }{3:an ascetic;}",
     "words": [
       {
         "roman": "ho",
@@ -1170,7 +1170,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaī",
-        "gloss": "went",
+        "gloss": "have become, with ho",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1182,7 +1182,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jogana",
-        "gloss": "a woman who has left the world for love of the Lord",
+        "gloss": "a woman ascetic",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1243,7 +1243,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "moha māyā āśā triṣṇā taja choṛa diyā saṁsāra",
-    "english": "{4:giving up }{0:infatuation, }{1:māyā, }{2:hope }{3:and craving, }{5,6:I have left }{7:the world,}",
+    "english": "{4:giving up }{0:infatuation, }{1:the spell of māyā, }{2:hope }{3:and craving, }{5,6:I have renounced }{7:worldly life,}",
     "words": [
       {
         "roman": "moha",
@@ -1253,7 +1253,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māyā",
-        "gloss": "the world’s enchantment, which hides what is real",
+        "gloss": "the spell of worldly illusion",
         "concept_key": "maya",
         "preserve_in_english": true
       },
@@ -1277,19 +1277,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "choṛa",
-        "gloss": "leave",
+        "gloss": "renounce",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diyā",
-        "gloss": "gave, did for good",
+        "gloss": "for good, with choṛa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṁsāra",
-        "gloss": "world",
+        "gloss": "worldly life",
         "concept_key": "samsara",
         "preserve_in_english": false
       }
@@ -1320,23 +1320,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "choṛa diyā saṁsāra",
-    "english": "{0,1:I have left }{2:the world.}",
+    "english": "{0,1:I have renounced }{2:worldly life.}",
     "words": [
       {
         "roman": "choṛa",
-        "gloss": "leave",
+        "gloss": "renounce",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diyā",
-        "gloss": "gave, did for good",
+        "gloss": "for good, with choṛa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṁsāra",
-        "gloss": "world",
+        "gloss": "worldly life",
         "concept_key": "samsara",
         "preserve_in_english": false
       }

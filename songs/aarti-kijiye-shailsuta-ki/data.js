@@ -581,7 +581,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Dayāmayī bhavasāgara tāriṇī",
-    "english": "{0:all mercy, }{2:she carries us across }{1:the ocean of this world.}",
+    "english": "{0:full of mercy, }{2:she carries us across }{1:the ocean of birth and death.}",
     "words": [
       {
         "roman": "Dayāmayī",
@@ -591,7 +591,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavasāgara",
-        "gloss": "ocean of this world, of birth and death",
+        "gloss": "ocean of worldly existence, of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -781,7 +781,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Gaurava gāna kare jaga prāṇī",
-    "english": "{4:the living beings }{3:of the world }{2:sing }{0:her glory }{1:in song.}",
+    "english": "{4:the living beings }{3:of the world }{1,2:sing }{0:her glory.}",
     "words": [
       {
         "roman": "Gaurava",
@@ -797,7 +797,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "do",
+        "gloss": "sing, with gāna",
         "concept_key": "",
         "preserve_in_english": false
       },

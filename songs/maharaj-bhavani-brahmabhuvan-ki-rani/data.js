@@ -593,7 +593,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sūradāsa",
-        "gloss": "servant of the sun; poet of this song; Sūrdās",
+        "gloss": "poet named in this song; Sūrdās",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -640,7 +640,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sūradāsa",
-        "gloss": "servant of the sun; poet of this song; Sūrdās",
+        "gloss": "poet named in this song; Sūrdās",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -669,7 +669,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Sūradāsa",
-        "gloss": "servant of the sun; poet of this song; Sūrdās",
+        "gloss": "poet named in this song; Sūrdās",
         "concept_key": "",
         "preserve_in_english": false
       },

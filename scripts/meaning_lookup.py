@@ -191,6 +191,7 @@ def passage(o, root, work):
         apply_reviewed_languages(root, o.song, meta, lines, seq)
     else:
         meta, lines, seq = reader(root / "songs" / o.song / "data.js")
+    snapshot = dict(SONG_META=meta, SONG_LINES=lines, SONG_SEQUENCE=seq)
     lines, edition = edition_lines(meta, lines, o.edition)
     refs = [s["ref"] for s in seq]
     if o.line not in refs or not lines[o.line].get("words"):
@@ -243,8 +244,12 @@ def passage(o, root, work):
             adjacent = set(phrases(neighbor))
             hints.update(dict.fromkeys(h for h in phrases(span) if h not in adjacent))
         limited(list(hints), o.full, 4)
-    if o.compare and declared == code and (not edition or edition == meta.get("editionDefault")):
-        prior_readings(root, o, meta, lines, seq)
+    if o.compare and declared == code:
+        import passage_review
+        limited(passage_review.comparisons(o.song, snapshot, work, edition, o.line, full=o.full),
+                o.full, 3)
+        if not edition or edition == meta.get("editionDefault"):
+            prior_readings(root, o, meta, lines, seq)
     joined_targets = {targets[i] for i in fragments}
     if o.words:
         requested = []

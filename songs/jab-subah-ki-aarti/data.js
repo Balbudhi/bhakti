@@ -336,7 +336,7 @@ window.SONG_LINES = {
     "source": "जब सुबह की आरती ख़त्म हुई और बाबा ने स्नान किया",
     "sourceLanguage": "hi",
     "roman": "jab subah kī āratī k͟hatam huī aur bābā nē snān kiyā",
-    "english": "{0:When }{1,2:the morning }{3:āratī }{4,5:was over }{6:and }{7,8:Bābā }{9,10:had been bathed,}",
+    "english": "{0:When }{1,2:the morning }{3:āratī }{4,5:was over }{6:and }{7,8:Bābā }{9,10:had bathed,}",
     "words": [
       {
         "roman": "jab",
@@ -388,7 +388,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nē",
-        "gloss": "by",
+        "gloss": "marks Bābā as the one who bathed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -400,7 +400,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kiyā",
-        "gloss": "did",
+        "gloss": "took, with “bath”",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -479,7 +479,7 @@ window.SONG_LINES = {
     "source": "उसे देख के मेरे पाप धुले",
     "sourceLanguage": "hi",
     "roman": "usē dēkh kē mērē pāp dhulē",
-    "english": "{1,2:seeing }{0:him, }{3:my }{4:sins }{5:were washed away;}",
+    "english": "{1,2:when I saw }{0:him, }{3:my }{4:sins }{5:were washed away;}",
     "words": [
       {
         "roman": "usē",
@@ -1130,13 +1130,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "phēṁk",
-        "gloss": "throwing",
+        "gloss": "threw off",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "diyē",
-        "gloss": "gave away",
+        "gloss": "completely, with “threw off”",
         "concept_key": "",
         "preserve_in_english": false
       }

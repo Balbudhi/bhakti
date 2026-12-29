@@ -349,7 +349,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "roga doṣa jāke nikaṭa na jhām̐pai ॥",
-    "english": "{0:disease }{1:and affliction }{4:never }{5:peer }{2,3:near him;}",
+    "english": "{4:no }{0:disease }{1:or affliction }{5:closes in }{3:on }{2:him;}",
     "words": [
       {
         "roman": "roga",
@@ -359,19 +359,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "doṣa",
-        "gloss": "afflictions",
+        "gloss": "affliction",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāke",
-        "gloss": "whose",
+        "gloss": "him, in jāke nikaṭa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nikaṭa",
-        "gloss": "near",
+        "gloss": "near, close to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -383,7 +383,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jhām̐pai",
-        "gloss": "peer in",
+        "gloss": "closes in, overtakes",
         "concept_key": "",
         "preserve_in_english": false
       }

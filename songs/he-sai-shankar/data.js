@@ -491,11 +491,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kṣudra janoṃ se rahī anasunī",
-    "english": "{3:has gone }{4:unheard }{2:by }{0:small }{1:people.}",
+    "english": "{3:has gone }{4:unheard }{2:by }{0:small-minded }{1:people.}",
     "words": [
       {
         "roman": "Kṣudra",
-        "gloss": "small, petty",
+        "gloss": "petty, small-minded",
         "concept_key": "",
         "preserve_in_english": false
       },

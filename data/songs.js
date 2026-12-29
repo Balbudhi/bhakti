@@ -22724,41 +22724,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 86
   },
   {
-    "slug": "damaru-har-kar-baaje",
-    "queueId": "dfe9501f",
-    "title": "Ḍamarū Har Kar Bāje",
-    "credit": "Rajan Mishra & Sajan Mishra",
-    "languageTags": [
-      "Braj"
-    ],
-    "subjectTags": [
-      "Śiva"
-    ],
-    "searchAliases": [
-      "Shiva",
-      "Siva",
-      "Damaru Har Kar Baaje"
-    ],
-    "writer": "",
-    "singer": "Rajan Mishra & Sajan Mishra",
-    "composer": "Rajan Mishra",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/damaru-har-kar-baaje.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "singers": [
-      "Rajan Mishra",
-      "Sajan Mishra"
-    ],
-    "sectionPoets": [
-      "Tulsīdās"
-    ],
-    "subtitle": "Śiva",
-    "queueNumber": 36
-  },
-  {
     "slug": "sheesh-gang-ardhang-parvati",
     "queueId": "decf09b9",
     "title": "Śīśa Gaṅga Aradhaṅga Pārvatī",
@@ -22792,6 +22757,42 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śiva",
     "queueNumber": 196
+  },
+  {
+    "slug": "damaru-har-kar-baaje",
+    "queueId": "dfe9501f",
+    "title": "Ḍamarū Har Kar Bāje",
+    "credit": "Rajan Mishra & Sajan Mishra",
+    "languageTags": [
+      "Braj",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Shiva",
+      "Siva",
+      "Damaru Har Kar Baaje"
+    ],
+    "writer": "",
+    "singer": "Rajan Mishra & Sajan Mishra",
+    "composer": "Rajan Mishra",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/damaru-har-kar-baaje.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "singers": [
+      "Rajan Mishra",
+      "Sajan Mishra"
+    ],
+    "sectionPoets": [
+      "Tulsīdās"
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 36
   },
   {
     "slug": "he-shivshankar-he-karunakar",
@@ -34977,4 +34978,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "86c0a160964806f2144ed4aac1fe46fcaa46e3fd0af7461157238df380801a4b";
+window.BHAKTI_SHUFFLE_REVISION = "2c5cb3d0d6b5d7dfb8d66a43bd377cd5decf2178138fb84d34a83f95cf8ad286";

@@ -652,7 +652,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sukha ke lie lākhoṁ duḥkha sahakara",
-    "english": "{1,2:for }{0:happiness }{5:it suffers }{3:a hundred thousand }{4:sorrows,}",
+    "english": "{1,2:for }{0:pleasure }{5:it suffers }{3:hundreds of thousands of }{4:sorrows,}",
     "words": [
       {
         "roman": "sukha",
@@ -919,7 +919,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "apane ko niṣkāma premī banāūṁ",
-    "english": "{4:let me make }{0,1:myself }{3:a lover }{2:who wants nothing;}",
+    "english": "{4:let me make }{0,1:myself }{3:a lover }{2:who asks nothing in return;}",
     "words": [
       {
         "roman": "apane",

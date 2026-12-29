@@ -356,7 +356,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāyē",
-        "gloss": "go",
+        "gloss": "may come to be, with hō",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1349,13 +1349,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mil",
-        "gloss": "being found",
+        "gloss": "obtain, find",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jāyē",
-        "gloss": "go",
+        "gloss": "may find, with mil",
         "concept_key": "",
         "preserve_in_english": false
       }

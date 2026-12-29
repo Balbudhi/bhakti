@@ -423,11 +423,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhav jaladhi ati ghor māyā pavan jhor",
-    "english": "{1:The ocean of }{0:existence is }{2:so }{3:fearsome, }{4:illusion’s }{5:wind }{6:a gale.}",
+    "english": "{1:The ocean }{0:of birth and death }{2:is so }{3:fearsome, }{4:illusion’s }{5:wind }{6:a gale.}",
     "words": [
       {
         "roman": "bhav",
-        "gloss": "worldly existence",
+        "gloss": "the cycle of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -519,7 +519,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tū hī taruṇī ek bhav santaraṇ meṃ",
-    "english": "{0:You }{1:alone, }{3:the one }{2:maiden }{6:in }{5:the crossing of }{4:worldly existence.}",
+    "english": "{0:You }{1:alone, }{3:the one }{2:maiden }{6:on }{5:the crossing beyond }{4:birth and death.}",
     "words": [
       {
         "roman": "tū",
@@ -547,7 +547,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhav",
-        "gloss": "worldly existence",
+        "gloss": "the cycle of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -559,7 +559,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "meṃ",
-        "gloss": "in",
+        "gloss": "on this crossing",
         "concept_key": "",
         "preserve_in_english": false
       }

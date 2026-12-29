@@ -570,7 +570,7 @@ window.SONG_LINES = {
   },
   "v1a": {
     "roman": "Jag meṅ ākar jag ko maiyā, ab tak na pahchān sakā",
-    "english": "{2:I came}{1: into}{0: the world,}{5: Mother,}{6: and to this day}{7: I have not}{9: been able}{8: to understand}{4: the}{3: world;}",
+    "english": "{2:I came}{1: into}{0: the world,}{5: Mother,}{6: and to this day}{7: I have not}{9: been able}{8: to understand}{3,4: the world;}",
     "words": [
       {
         "roman": "Jag",
@@ -590,7 +590,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "the; marks what is understood"
+        "gloss": "marks what is understood"
       },
       {
         "roman": "maiyā",

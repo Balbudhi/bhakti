@@ -349,7 +349,7 @@ window.SONG_LINES = {
   },
   "jeevan_ka_har_din_to": {
     "roman": "Jīvan kā har din to",
-    "english": "{2:Each }{3:day }{1:of }{0:life, }{4:after all…}",
+    "english": "{2,3:The days }{1:of }{0:life, }{4:after all…}",
     "words": [
       {
         "roman": "Jīvan",
@@ -409,7 +409,7 @@ window.SONG_LINES = {
   },
   "roshan_nahin_hota": {
     "roman": "Roshan nahīṅ hotā",
-    "english": "{1:…cannot }{2:be }{0:bright.}",
+    "english": "{2:…are }{1:not all }{0:bright.}",
     "words": [
       {
         "roman": "Roshan",

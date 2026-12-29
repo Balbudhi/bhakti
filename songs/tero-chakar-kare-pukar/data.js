@@ -1072,11 +1072,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhavasāgar meṃ bahu ḍūbat hāth pasāro nā",
-    "english": "{3:I am sinking }{2:deep }{0,1:in the ocean of this world; }{6:won’t you }{5:reach out }{4:your hand?}",
+    "english": "{3:I am sinking }{2:deep }{1:in }{0:the ocean of birth and death. }{6:Won’t you }{5:reach out }{4:your hand?}",
     "words": [
       {
         "roman": "Bhavasāgar",
-        "gloss": "ocean of this world",
+        "gloss": "ocean of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },

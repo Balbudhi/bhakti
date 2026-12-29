@@ -8042,7 +8042,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kaṭhin kulhāṛī le ke lakṛiyā̃ kāṭtī hai karam likhe ko par kāṭ nahīṃ pātī hai",
-    "english": "{2,3:Taking }{0:a hard }{1:axe, }{5,6:she cuts }{4:wood, }{10:but }{12,13,14:she cannot }{11:cut through }{8,9:what }{7:her deeds have written.}",
+    "english": "{2,3:Taking }{0:a hard }{1:axe, }{5,6:she cuts }{4:wood, }{10:but }{12,13,14:she cannot }{11:cut through }{8,9:what }{7:Fate }{8:has written.}",
     "words": [
       {
         "roman": "kaṭhin",
@@ -8088,7 +8088,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karam",
-        "gloss": "deeds and their consequences",
+        "gloss": "fate",
         "concept_key": "",
         "preserve_in_english": false
       },

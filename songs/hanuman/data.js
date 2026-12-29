@@ -950,7 +950,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "basiyā",
-        "gloss": "one who dwells",
+        "gloss": "dwelling in the heart",
         "concept_key": "",
         "preserve_in_english": false
       }

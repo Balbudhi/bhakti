@@ -1549,7 +1549,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tere nāma anekõ bābā terī mahimā nyārī\ntere bheda anokhe sabase kyā jāne saṁsārī",
-    "english": "{0:Your }{1:names }{2:are countless, }{3:Bābā; }{4:Your }{5:greatness }{6:stands alone. }{7:Your }{8:secrets }{9:are stranger }{10:than all; }{11:what }{12:can }{13:a man of the world }{12:know?}",
+    "english": "{0:Your }{1:names }{2:are countless, }{3:Bābā; }{4:Your }{5:greatness }{6:stands alone. }{7:Your }{8:secrets }{9:are stranger }{10:than all; }{11:what }{12:can }{13:someone caught up in worldly affairs }{12:know?}",
     "words": [
       {
         "roman": "tere",
@@ -1631,7 +1631,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṁsārī",
-        "gloss": "a man of the world",
+        "gloss": "someone caught up in worldly affairs",
         "concept_key": "",
         "preserve_in_english": false
       }

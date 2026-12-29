@@ -530,11 +530,11 @@ window.SONG_LINES = {
   "l10": {
     "source": "के आवागमन मिटा दो भोले शंकरा",
     "roman": "ke āvāgaman miṭā do bhole śaṅkarā",
-    "english": "{2,3:put an end to }{0,1:this coming and going, }{4:guileless }{5:Śaṅkara.}",
+    "english": "{0,2,3:put an end to }{1:this coming and going, birth after birth, }{4:guileless }{5:Śaṅkara.}",
     "words": [
       {
         "roman": "ke",
-        "gloss": "that"
+        "gloss": "introduces the plea"
       },
       {
         "roman": "āvāgaman",
