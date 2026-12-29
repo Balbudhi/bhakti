@@ -1046,7 +1046,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mūṉṟu tēkam maṟantu muppata vāḻviṉil kuṭiyēṟiṉāṉ",
-    "english": "{2:Forgetting }{0:the three }{1:bodies, }{5:he made his home }{4:in the }{3:threefold life of being, consciousness and bliss.}",
+    "english": "{2:Forgetting }{0:the three }{1:bodies, }{5:he made his home }{4:in the life }{3:of the three words “You are That.”}",
     "words": [
       {
         "roman": "mūṉṟu",
@@ -1068,7 +1068,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "muppata",
-        "gloss": "of the three terms, being, consciousness and bliss",
+        "gloss": "of the three words “You are That” (tat tvam asi)",
         "concept_key": "",
         "preserve_in_english": false
       },

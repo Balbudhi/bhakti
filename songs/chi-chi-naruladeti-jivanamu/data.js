@@ -535,7 +535,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dommula karmamulīvī tōyavaccunā",
-    "english": "{2:can}{1: these karmas,}{0: heap upon heap,}{2: be pushed away?}",
+    "english": "{2:can }{1:these }{0:heaps upon heaps }{1:of past deeds and their consequences }{2:be pushed away?}",
     "words": [
       {
         "roman": "dommula",
@@ -543,7 +543,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karmamulīvī",
-        "gloss": "these karmas; past deeds and what follows from them"
+        "gloss": "these past deeds and their consequences"
       },
       {
         "roman": "tōyavaccunā",

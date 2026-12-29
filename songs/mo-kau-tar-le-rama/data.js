@@ -61,7 +61,7 @@ window.SONG_META = {
     }
   ],
   "imageNotes": {
-    "g004": "In another hymn Nāmadev asks Viṭṭhala for his arm in almost the same words. There he names the water he cannot swim across as the ocean of this world."
+    "g004": "In another hymn Nāmadev asks Viṭṭhala for his arm in almost the same words. There he calls worldly life an ocean and greed a wave that threatens to drown him."
   }
 };
 

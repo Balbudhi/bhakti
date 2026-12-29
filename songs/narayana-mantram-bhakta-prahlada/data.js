@@ -183,11 +183,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhava bandhālu pāradrōli paramunosaṅgē sādhanaṃ",
-    "english": "{4:This is the means }{2:that breaks }{1:the bonds of }{0:worldly life }{3:and grants the highest state.}",
+    "english": "{4:This is the means }{2:that breaks }{1:the bonds of }{0:birth and death }{3:and grants the highest state.}",
     "words": [
       {
         "roman": "bhava",
-        "gloss": "worldly existence",
+        "gloss": "mortal existence, the cycle of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },

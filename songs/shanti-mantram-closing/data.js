@@ -447,7 +447,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tvam eva pratyakṣaṃ brahmāsi",
-    "english": "{0:You }{1:alone }{4:are }{3:Brahman }{2:before our eyes;}",
+    "english": "{0:You }{1:alone }{4:are }{3:Brahman, }{2:directly present to us;}",
     "words": [
       {
         "roman": "tvam",
@@ -463,7 +463,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pratyakṣaṃ",
-        "gloss": "before our eyes, directly perceived",
+        "gloss": "directly perceptible, present to our senses",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -519,7 +519,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tvām eva pratyakṣaṃ brahmāvādiṣam",
-    "english": "{0:you }{1:alone }{4:I have proclaimed }{3:Brahman }{2:before our eyes.}",
+    "english": "{4:I have proclaimed }{0:you }{1:alone }{3:as Brahman, }{2:directly present to us.}",
     "words": [
       {
         "roman": "tvām",
@@ -535,7 +535,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pratyakṣaṃ",
-        "gloss": "before our eyes, directly perceived",
+        "gloss": "directly perceptible, present to our senses",
         "concept_key": "",
         "preserve_in_english": false
       },

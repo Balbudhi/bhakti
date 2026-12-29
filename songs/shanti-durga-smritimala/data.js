@@ -557,7 +557,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadbrahmacaryaṃ nijabodhaniṣṭhāṃ",
-    "english": "{0:the true }{2:walk }{1:in Brahman, }{5:firm abiding }{3:in my own }{4:awareness:}",
+    "english": "{0:a truly }{2:chaste life }{1:devoted to Brahman, }{5:firm abiding }{3:in my own }{4:awareness:}",
     "words": [
       {
         "roman": "sad",
@@ -573,7 +573,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "caryaṃ",
-        "gloss": "conduct, walking in: accusative; with brahma, chaste life given to Brahman",
+        "gloss": "conduct: accusative; with brahma, a chaste life devoted to Brahman",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3215,7 +3215,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vrajannidānīṃ parahaṃsavṛttiṃ",
-    "english": "{0:Entering }{1:now }{4:the life }{2:of the highest }{3:swan,}",
+    "english": "{0:As I }{1:now }{0:take up }{4:the life }{2,3:of a renouncer, }{2:a “supreme }{3:swan,”}",
     "words": [
       {
         "roman": "vrajann",
@@ -3237,7 +3237,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "haṃsa",
-        "gloss": "swan; with para, the highest order of renouncer",
+        "gloss": "swan; with para, a renouncer of the highest order",
         "concept_key": "",
         "preserve_in_english": false
       },

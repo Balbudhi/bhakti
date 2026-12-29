@@ -2285,7 +2285,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhānu",
-        "gloss": "ray; with gaura, the white-rayed one: the moon, or radiant Śiva",
+        "gloss": "ray, with gaura the white-rayed one",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -695,11 +695,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dharmārthī prāpnuyād dharmam arthārthī cārtham āpnuyāt",
-    "english": "{1:The seeker }{0:of dharma }{2:would attain }{3:dharma, }{6:and }{5:the seeker }{4:of wealth }{8:would gain }{7:wealth;}",
+    "english": "{1:The seeker }{0:of righteousness }{2:would attain }{3:righteousness, }{6:and }{5:the seeker }{4:of wealth }{8:would gain }{7:wealth;}",
     "words": [
       {
         "roman": "dharm",
-        "gloss": "dharma, what upholds; right living",
+        "gloss": "righteousness, living rightly",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -717,7 +717,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharmam",
-        "gloss": "dharma, what upholds; right living: accusative",
+        "gloss": "righteousness: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1661,17 +1661,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "durgāṇy atitaraty āśu puruṣaḥ puruṣottamam",
-    "english": "{2:Swiftly }{3:a person }{1:crosses beyond }{0:hard passages, }{5:to the Supreme }{4:Person}",
+    "english": "{3:A person }{2:swiftly }{1:overcomes }{0:hardships }{5:when the Supreme }{4:Person}",
     "words": [
       {
         "roman": "durgāṇy",
-        "gloss": "hard passages, straits: accusative",
+        "gloss": "hardships, difficult passages: accusative plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "atitaraty",
-        "gloss": "crosses beyond",
+        "gloss": "passes beyond, overcomes",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1745,7 +1745,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "stuvan nāmasahasreṇa nityaṃ bhaktisamanvitaḥ",
-    "english": "{0:giving praise }{2:with a thousand }{1:names, }{3:ever }{5:filled }{4:with devotion.}",
+    "english": "{0:is the one he praises }{2:with a thousand }{1:names, }{3:ever }{5:filled }{4:with devotion.}",
     "words": [
       {
         "roman": "stuvan",
@@ -2513,7 +2513,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavanti kṛtapuṇyānāṃ bhaktānāṃ puruṣottame",
-    "english": "{0:arises }{2:in those whose merit }{1:is made, }{3:devotees }{5:of the Supreme }{4:Person.}",
+    "english": "{0:arises }{3:in devotees }{5:of the Supreme }{4:Person }{1:who have done }{2:good deeds.}",
     "words": [
       {
         "roman": "bhavanti",
@@ -2523,19 +2523,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛta",
-        "gloss": "done",
+        "gloss": "who have done",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "puṇyānāṃ",
-        "gloss": "for those whose good deeds (are): genitive",
+        "gloss": "good deeds, acts of merit",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhaktānāṃ",
-        "gloss": "for the devotees: genitive",
+        "gloss": "among the devotees: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2547,7 +2547,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ottame",
-        "gloss": "toward the highest: locative",
+        "gloss": "the highest: locative, object of devotion",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3293,7 +3293,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ācāraprabhavo dharmo dharmasya prabhur acyutaḥ",
-    "english": "{2:dharma }{1:has its source }{0:in right conduct, }{4:and the master }{3:of dharma }{5:is Acyuta.}",
+    "english": "{2:righteousness }{1:arises from }{0:right conduct, }{5:and Acyuta }{3:is its }{4:lord.}",
     "words": [
       {
         "roman": "ācāra",
@@ -3303,25 +3303,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "prabhavo",
-        "gloss": "that whose source (is)",
+        "gloss": "arising from",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharmo",
-        "gloss": "what upholds; right living",
+        "gloss": "righteousness",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharmasya",
-        "gloss": "of dharma",
+        "gloss": "of righteousness: genitive",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "prabhur",
-        "gloss": "master",
+        "gloss": "lord",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6617,11 +6617,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ananyāś cintayanto māṃ ye janāḥ paryupāsate",
-    "english": "{4:The people }{3:who, }{1:thinking }{2:of me }{0:with no other, }{5:draw near in worship—}",
+    "english": "{4:Those }{3:who }{5:draw near in worship, }{1:thinking }{2:of me }{0:alone—}",
     "words": [
       {
         "roman": "ananyāś",
-        "gloss": "having no other",
+        "gloss": "having no other object of devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6707,7 +6707,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "teṣāṃ nityābhiyuktānāṃ yogakṣemaṃ vahāmy aham",
-    "english": "{0:for them, }{1:ever }{2:joined to me, }{6:I }{5:carry }{3:the gaining }{4:and the safekeeping.}",
+    "english": "{0:for them, }{1:ever }{2:devoted to me, }{6:I }{5:bear the burden }{3:of bringing them what they lack }{4:and guarding what they have.}",
     "words": [
       {
         "roman": "teṣāṃ",
@@ -6723,25 +6723,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "ābhiyuktānāṃ",
-        "gloss": "of those joined, devoted",
+        "gloss": "of those devoted to me: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yoga",
-        "gloss": "gaining what is not yet had",
+        "gloss": "bringing what they lack",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṣemaṃ",
-        "gloss": "keeping safe what is had: accusative",
+        "gloss": "keeping safe what they have",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vahāmy",
-        "gloss": "carry",
+        "gloss": "I carry, I bear the burden",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6869,17 +6869,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dharmasaṃsthāpanārthāya sambhavāmi yuge yuge",
-    "english": "{2:for the sake }{1:of firmly founding }{0:dharma, }{3:I come into being }{4:in age }{5:after age.}",
+    "english": "{2:to }{1:re-establish }{0:righteousness, }{3:I come into being }{4:in age }{5:after age.}",
     "words": [
       {
         "roman": "dharma",
-        "gloss": "what upholds; right living",
+        "gloss": "righteousness, the right order of life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "saṃsthāpan",
-        "gloss": "setting firm",
+        "gloss": "setting firmly in place, restoring",
         "concept_key": "",
         "preserve_in_english": false
       },

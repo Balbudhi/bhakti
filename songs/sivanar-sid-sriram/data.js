@@ -446,7 +446,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "civakāma cuntaritaṉ varapāla kantāniṉ ceyalē virumpi uḷam niṉaiyāmal",
-    "english": "{2:Noble son }{1:of Sundarī, }{0:beloved of Śiva, }{3:Kantā, }{6:my heart }{7:has failed to dwell on }{5:the longing for }{4:your service alone.}",
+    "english": "{2:Noble son }{1:of Sundarī, }{0:beloved of Śiva, }{3:Kantā, }{6:my heart }{7:has failed to dwell }{5:with love }{3:on your }{4:deeds alone.}",
     "words": [
       {
         "roman": "civakāma",
@@ -474,13 +474,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ceyalē",
-        "gloss": "service alone, work for you",
+        "gloss": "deeds alone",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "virumpi",
-        "gloss": "longing for",
+        "gloss": "loving",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -492,7 +492,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "niṉaiyāmal",
-        "gloss": "without keeping in mind",
+        "gloss": "without dwelling on",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -548,7 +548,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "avamāyai koṇṭulakil virutā alaintuḻalum aṭiyēṉai añcaleṉa varavēṇum",
-    "english": "{6:Come to }{4:me, your servant, }{1:caught in }{0:ruinous illusion, }{3:wandering the world }{2:in vain, }{5:and say, “Fear not.”}",
+    "english": "{6:Come to }{4:me, your servant, }{1:caught in }{0:ruinous illusion, }{3:wandering and struggling }{1:in the world }{2:in vain, }{5:and say, “Fear not.”}",
     "words": [
       {
         "roman": "avamāyai",

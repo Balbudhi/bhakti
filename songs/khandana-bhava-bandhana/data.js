@@ -2114,7 +2114,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaẏ jaẏ ārati tomār",
-    "english": "{0:Glory, }{1:glory }{2:to the lamps offered }{3:to you!}",
+    "english": "{0:Glory, }{1:glory! }{2:An offering of lamps }{3:to you!}",
     "words": [
       {
         "roman": "jaẏ",

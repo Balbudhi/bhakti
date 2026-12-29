@@ -3072,7 +3072,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "smaracchidaṃ puracchidaṃ bhavacchidaṃ makhacchidaṃ",
-    "english": "{1:he who cut down }{0:Love, }{3:cut down }{2:the Cities, }{5:cuts down }{4:becoming, }{7:cut down }{6:the Sacrifice,}",
+    "english": "{1:he who cut down }{0:Love, }{3:cut down }{2:the Cities, }{5:cuts through }{4:the cycle of rebirth, }{7:cut down }{6:the Sacrifice,}",
     "words": [
       {
         "roman": "smara",
@@ -3100,13 +3100,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "becoming; the round of birth and death",
+        "gloss": "the cycle of rebirth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cchidaṃ",
-        "gloss": "who cuts down: accusative",
+        "gloss": "who cuts through, chidam, accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3444,7 +3444,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "smarāntakaṃ purāntakaṃ bhavāntakaṃ makhāntakaṃ",
-    "english": "{1:ender }{0:of Love, }{3:ender }{2:of the Cities, }{5:ender }{4:of becoming, }{7:ender }{6:of the Sacrifice,}",
+    "english": "{1:ender }{0:of Love, }{3:ender }{2:of the Cities, }{5:ender }{4:of the cycle of rebirth, }{7:ender }{6:of the Sacrifice,}",
     "words": [
       {
         "roman": "smar",
@@ -3472,13 +3472,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhav",
-        "gloss": "becoming; the round of birth and death",
+        "gloss": "the cycle of rebirth, bhava",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āntakaṃ",
-        "gloss": "ender: accusative",
+        "gloss": "ender, antakam, accusative",
         "concept_key": "",
         "preserve_in_english": false
       },

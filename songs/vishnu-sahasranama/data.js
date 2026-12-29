@@ -3728,7 +3728,7 @@ window.SONG_LINES = {
       {
         "roman": "nandakī",
         "citationRoman": "nandakī",
-        "gloss": "bearer of Nandaka",
+        "gloss": "bearer of the sword Nandaka",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7077,7 +7077,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ajaḥ sarveśvaraḥ siddhaḥ siddhiḥ sarvādir acyutaḥ vṛṣākapir ameyātmā sarvayogaviniḥsṛtaḥ",
-    "english": "{0:unborn} · {1:ruler over all rulers} · {2:ever accomplished} · {3:fruit of all striving} · {4:first beginning of all} · {5:never falling from himself} · {6:the Boar who raises dharma} · {7:of countless forms} · {8:free of every tie}",
+    "english": "{0:unborn} · {1:ruler over all rulers} · {2:ever accomplished} · {3:fruit of all striving} · {4:first beginning of all} · {5:never falling from himself} · {6:the Boar who lifts a fallen world} · {7:of countless forms} · {8:free of every tie}",
     "words": [
       {
         "roman": "ajaḥ",
@@ -7131,7 +7131,7 @@ window.SONG_LINES = {
       {
         "roman": "vṛṣākapir",
         "citationRoman": "vṛṣākapiḥ",
-        "gloss": "the Boar who raises dharma",
+        "gloss": "the Boar who lifts a fallen world",
         "concept_key": "",
         "preserve_in_english": false,
         "detail": "“Vṛṣa” is dharma and “kapi” the Boar: he raised the drowned earth from the flood, and so he raises a world sunk in wrong."
@@ -8791,7 +8791,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gurur gurutamo dhāma satyaḥ satyaparākramaḥ nimiṣo nimiṣaḥ sragvī vācaspatirudāradhīḥ",
-    "english": "{0:teacher of sacred knowledge} · {1:greatest of all teachers} · {2:light and final home} · {3:truth within all truths} · {4:of valour that never fails} · {5:with eyes closed in stillness} · {6:unblinking} · {7:wearer of the unfading garland} · {8:generous lord of speech}",
+    "english": "{0:teacher of sacred knowledge} · {1:greatest of all teachers} · {2:light and final home} · {3:truth within all truths} · {4:of valour that never fails} · {5:with eyes closed in stillness} · {6:unblinking} · {7:wearer of the unfading garland} · {8:broad-minded lord of speech}",
     "words": [
       {
         "roman": "gurur",
@@ -8862,7 +8862,7 @@ window.SONG_LINES = {
       {
         "roman": "vācaspatirudāradhīḥ",
         "citationRoman": "vācaspatir-udāradhīḥ",
-        "gloss": "generous lord of speech",
+        "gloss": "broad-minded lord of speech",
         "concept_key": "",
         "preserve_in_english": false,
         "detail": "He speaks the highest law, yet his understanding is wide and kind, and he feels for our weakness.",
@@ -9349,7 +9349,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "asaṅkhyeyo 'prameyātmā viśiṣṭaḥ śiṣṭakṛc chuciḥ siddhārthaḥ siddhasaṅkalpaḥ siddhidaḥ siddhisādhanaḥ",
-    "english": "{0:uncountable} · {1:Self that nothing can prove} · {2:set apart above everything} · {3:lawgiver who guards the good} · {4:pure, untouched by māyā} · {5:with every aim attained} · {6:whose every wish comes true} · {7:giver of success} · {8:means to every success}",
+    "english": "{0:uncountable} · {1:Self beyond the intellect’s grasp} · {2:set apart above everything} · {3:lawgiver who guards the good} · {4:pure, untouched by māyā} · {5:with every aim attained} · {6:whose every wish comes true} · {7:giver of success} · {8:means to every success}",
     "words": [
       {
         "roman": "asaṅkhyeyo",
@@ -9362,7 +9362,7 @@ window.SONG_LINES = {
       {
         "roman": "'prameyātmā",
         "citationRoman": "aprameyātmā",
-        "gloss": "Self that nothing can prove",
+        "gloss": "Self beyond the intellect’s grasp",
         "concept_key": "",
         "preserve_in_english": false,
         "detail": "Neither the senses nor reasoning can establish what he is, for he is no object that the mind can reach."
@@ -9768,7 +9768,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ojastejodyutidharaḥ prakāśātmā pratāpanaḥ ṛddhaḥ spaṣṭākṣaro mantraś candrāṃśur bhāskaradyutiḥ",
-    "english": "{0:bearing vigour, radiance, beauty} · {1:the Self that is light} · {2:warmer of the worlds} · {3:full of every richness} · {4:made clear by the syllable Oṃ} · {5:the sacred mantra} · {6:cool as moonbeams} · {7:radiant as the sun}",
+    "english": "{0:bearing vigour, radiance, beauty} · {1:the Self that is light} · {2:warmer of the worlds} · {3:full of every richness} · {4:made clear by the syllable Oṃ} · {5:the sacred utterance of the Vedas} · {6:cool as moonbeams} · {7:radiant as the sun}",
     "words": [
       {
         "roman": "ojastejodyutidharaḥ",
@@ -9814,7 +9814,7 @@ window.SONG_LINES = {
       {
         "roman": "mantraś",
         "citationRoman": "mantraḥ",
-        "gloss": "the sacred mantra",
+        "gloss": "the sacred utterance of the Vedas",
         "concept_key": "",
         "preserve_in_english": false,
         "detail": "He is the very nature of the Vedic mantras, which protect those who dwell on them and carry them to him."
@@ -10277,7 +10277,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "iṣṭo 'viśiṣṭaḥ śiṣṭeṣṭaḥ śikhaṇḍī nahuṣo vṛṣaḥ krodhahā krodhakṛtkartā viśvabāhur mahīdharaḥ",
-    "english": "{0:loved by all} · {1:noblest of all} · {2:beloved of the good} · {3:crested with a peacock feather} · {4:binder of beings with māyā} · {5:righteousness itself} · {6:destroyer of anger} · {7:rouser of anger against evil} · {8:whose arms are everywhere} · {9:bearer of the earth}",
+    "english": "{0:loved by all} · {1:noblest of all} · {2:beloved of the good} · {3:crested with a peacock feather} · {4:binder of beings with māyā} · {5:righteousness itself} · {6:destroyer of anger} · {7:creator who stirs righteous anger} · {8:whose arms are everywhere} · {9:bearer of the earth}",
     "words": [
       {
         "roman": "iṣṭo",
@@ -10339,7 +10339,7 @@ window.SONG_LINES = {
       {
         "roman": "krodhakṛtkartā",
         "citationRoman": "krodhakṛt-kartā",
-        "gloss": "rouser of anger against evil",
+        "gloss": "creator who stirs righteous anger",
         "concept_key": "",
         "preserve_in_english": false,
         "detail": "In a sincere seeker he stirs anger at the lower impulses; or: he cuts down those who act in rage."
@@ -11566,7 +11566,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāmo virāmo virajo mārgo neyo nayo 'nayaḥ vīraḥ śaktimatāṃ śreṣṭho dharmo dharmaviduttamaḥ",
-    "english": "{0:in whom yogīs delight} · {1:the final rest} · {2:free from the dust of passion} · {3:the only path to freedom} · {4:soul led to its true Self} · {5:leader on the way} · {6:with no leader above him} · {7:hero whom demons fear} · {8:mightiest of the mighty} · {9:the inner law of every being} · {10:best of all who know dharma}",
+    "english": "{0:in whom yogīs delight} · {1:the final rest} · {2:free from the dust of passion} · {3:the only path to freedom} · {4:soul led to its true Self} · {5:leader on the way} · {6:with no leader above him} · {7:hero whom demons fear} · {8:mightiest of the mighty} · {9:the inner law of every being} · {10:first among knowers of that law}",
     "words": [
       {
         "roman": "rāmo",
@@ -11653,7 +11653,7 @@ window.SONG_LINES = {
       {
         "roman": "dharmaviduttamaḥ",
         "citationRoman": "dharma-viduttamaḥ",
-        "gloss": "best of all who know dharma",
+        "gloss": "first among knowers of that law",
         "concept_key": "",
         "preserve_in_english": false,
         "detail": "Among all the wise who have known the truth he stands highest, for the truth they know is himself.",
@@ -12170,7 +12170,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "anirviṇṇaḥ sthaviṣṭho 'bhūr dharmayūpo mahāmakhaḥ nakṣatranemir nakṣatrī kṣamaḥ kṣāmaḥ samīhanaḥ",
-    "english": "{0:never disheartened} · {1:most massive, the cosmos itself} · {2:unborn} · {3:post to which dharma is tied} · {4:whose sacrifice sets us free} · {5:hub of the wheel of stars} · {6:the moon, lord of the stars} · {7:able and patient} · {8:remaining when all has dwindled} · {9:whose wishes are for our good}",
+    "english": "{0:never disheartened} · {1:most massive, the cosmos itself} · {2:unborn} · {3:post where righteousness is bound} · {4:whose sacrifice sets us free} · {5:hub of the wheel of stars} · {6:the moon, lord of the stars} · {7:able and patient} · {8:remaining when all has dwindled} · {9:whose wishes are for our good}",
     "words": [
       {
         "roman": "anirviṇṇaḥ",
@@ -12200,7 +12200,7 @@ window.SONG_LINES = {
       {
         "roman": "dharmayūpo",
         "citationRoman": "dharma-yūpaḥ",
-        "gloss": "post to which dharma is tied",
+        "gloss": "post where righteousness is bound",
         "concept_key": "",
         "preserve_in_english": false,
         "detail": "As the offering is tied to the sacrificial post, every act of righteousness is bound to him and held firm.",
@@ -14132,7 +14132,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sudhanvā khaṇḍaparaśur dāruṇo draviṇapradaḥ divaspṛk sarvadṛgvyāso vācaspatirayonijaḥ",
-    "english": "{0:bearer of the splendid bow} · {1:wielder of the cleaving axe} · {2:merciless to the wicked} · {3:giver of riches} · {4:touching the sky} · {5:all-seeing arranger of the Vedas} · {6:unborn lord of speech}",
+    "english": "{0:bearer of the splendid bow} · {1:wielder of the cleaving axe} · {2:merciless to the wicked} · {3:giver of riches} · {4:touching the sky} · {5:all-seeing arranger of the Vedas} · {6:lord of speech, born of no womb}",
     "words": [
       {
         "roman": "sudhanvā",
@@ -14186,7 +14186,7 @@ window.SONG_LINES = {
       {
         "roman": "vācaspatirayonijaḥ",
         "citationRoman": "vācaspatirayonijaḥ",
-        "gloss": "unborn lord of speech",
+        "gloss": "lord of speech, born of no womb",
         "concept_key": "",
         "preserve_in_english": false,
         "detail": "All knowledge is at his command, and he came from no mother’s womb."
@@ -18598,7 +18598,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sattvavān sāttvikaḥ satyaḥ satyadharmaparāyaṇaḥ abhiprāyaḥ priyārho 'rhaḥ priyakṛt prītivardhanaḥ",
-    "english": "{0:full of courage} · {1:pure and serene} · {2:truth itself} · {3:devoted to truth and dharma} · {4:aim of all seekers} · {5:worthy of what we love most} · {6:worthy of worship} · {7:bringer of delight} · {8:deepener of love}",
+    "english": "{0:full of courage} · {1:pure and serene} · {2:truth itself} · {3:devoted to truth and righteousness} · {4:aim of all seekers} · {5:worthy of what we love most} · {6:worthy of worship} · {7:bringer of delight} · {8:deepener of love}",
     "words": [
       {
         "roman": "sattvavān",
@@ -18627,7 +18627,7 @@ window.SONG_LINES = {
       {
         "roman": "satyadharmaparāyaṇaḥ",
         "citationRoman": "satya-dharma-parāyaṇaḥ",
-        "gloss": "devoted to truth and dharma",
+        "gloss": "devoted to truth and righteousness",
         "concept_key": "",
         "preserve_in_english": false,
         "detail": "Truth in thought, word and deed, and doing what is right: these have their home in him.",
@@ -20677,7 +20677,7 @@ window.SONG_LINES = {
       {
         "roman": "śārṅgī",
         "citationRoman": "śārṅgī",
-        "gloss": "bearer of Śārṅga",
+        "gloss": "bearer of the bow Śārṅga",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20705,7 +20705,7 @@ window.SONG_LINES = {
       {
         "roman": "nandakī",
         "citationRoman": "nandakī",
-        "gloss": "bearer of Nandaka",
+        "gloss": "bearer of the sword Nandaka",
         "concept_key": "",
         "preserve_in_english": false
       },

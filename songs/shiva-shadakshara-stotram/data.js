@@ -194,17 +194,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāmadaṃ mokṣadaṃ caiva oṃkārāya namo namaḥ",
-    "english": "{1:giver }{0:of desires }{4:and indeed }{3:giver }{2:of liberation: }{6:to the syllable }{5:Oṃ }{7:homage, }{8:homage.}",
+    "english": "{1:it grants }{0:wishes }{4:and indeed }{3:grants }{2:liberation. }{6:To the syllable }{5:Oṃ }{7:homage, }{8:homage.}",
     "words": [
       {
         "roman": "kāma",
-        "gloss": "desires",
+        "gloss": "what one wishes for",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "daṃ",
-        "gloss": "giver: accusative",
+        "gloss": "granting, accusative describing Oṃ",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -216,7 +216,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "daṃ",
-        "gloss": "giver: accusative",
+        "gloss": "granting, accusative describing Oṃ",
         "concept_key": "",
         "preserve_in_english": false
       },

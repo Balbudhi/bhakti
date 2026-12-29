@@ -7,7 +7,7 @@ window.SONG_META = {
   "singer": "Hari Om Sharan",
   "composer": "Murli Manohar Swarup",
   "languages": [
-    "Awadhi"
+    "Braj"
   ],
   "subjectTags": [
     "Hanumān"
@@ -40,7 +40,7 @@ window.SONG_META = {
 window.SONG_LINES = {
   "v1-l1": {
     "source": "बाल समय रबि भक्ष लियो तब तीनहुँ लोक भयो अँधियारो ।",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "बाल",
@@ -171,7 +171,7 @@ window.SONG_LINES = {
   },
   "v1-l2": {
     "source": "ताहि सों त्रास भयो जग को यह संकट काहु सों जात न टारो ॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ताहि",
@@ -338,7 +338,7 @@ window.SONG_LINES = {
   },
   "v1-l3": {
     "source": "देवन आनि करी बिनती तब छाँड़ि दियो रबि कष्ट निवारो ।",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "देवन",
@@ -469,7 +469,7 @@ window.SONG_LINES = {
   },
   "refrain-lead": {
     "source": "को नहिं जानत है जग में कपि",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "को",
@@ -564,7 +564,7 @@ window.SONG_LINES = {
   },
   "refrain-response": {
     "source": "संकटमोचन नाम तिहारो ॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "संकटमोचन",
@@ -611,7 +611,7 @@ window.SONG_LINES = {
   },
   "v2-l1": {
     "source": "बालि की त्रास कपीस बसै गिरि जात महाप्रभु पंथ निहारो ।",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "बालि",
@@ -742,7 +742,7 @@ window.SONG_LINES = {
   },
   "v2-l2": {
     "source": "चौंकि महामुनि साप दियो तब चाहिए कौन बिचार बिचारो ॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "चौंकि",
@@ -861,7 +861,7 @@ window.SONG_LINES = {
   },
   "v2-l3": {
     "source": "कै द्विज रूप लिवाए महाप्रभु सो तुम दास के सोक निवारो ।",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "कै",
@@ -1004,7 +1004,7 @@ window.SONG_LINES = {
   },
   "v3-l1": {
     "source": "अंगद के संग लेन गए सिय खोज कपीस यह बैन उचारो ।",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "अंगद",
@@ -1147,7 +1147,7 @@ window.SONG_LINES = {
   },
   "v3-l2": {
     "source": "जीवत ना बचिहौ हम सो जु बिना सुधि लाए इहाँ पग धारो ॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "जीवत",
@@ -1302,7 +1302,7 @@ window.SONG_LINES = {
   },
   "v3-l3": {
     "source": "हेरि थके तट सिंधु सबै तब लाए सिया-सुधि प्रान उबारो ।",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "हेरि",
@@ -1433,7 +1433,7 @@ window.SONG_LINES = {
   },
   "v4-l1": {
     "source": "रावन त्रास दई सिय को सब राक्षसि सों कहि सोक निवारो ।",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "रावन",
@@ -1576,7 +1576,7 @@ window.SONG_LINES = {
   },
   "v4-l2": {
     "source": "ताहि समय हनुमान महाप्रभु जाए महा रजनीचर मारो ॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ताहि",
@@ -1683,7 +1683,7 @@ window.SONG_LINES = {
   },
   "v4-l3": {
     "source": "चाहत सीय असोक सों आगि सु दै प्रभु मुद्रिका सोक निवारो ।",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "चाहत",
@@ -1826,7 +1826,7 @@ window.SONG_LINES = {
   },
   "v5-l1": {
     "source": "बान लग्यो उर लछिमन के तब प्रान तजे सुत रावन मारो ।",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "बान",
@@ -1969,7 +1969,7 @@ window.SONG_LINES = {
   },
   "v5-l2": {
     "source": "लै गृह बैद्य सुषेन समेत तबै गिरि द्रोण सु बीर उपारो ॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "लै",
@@ -2112,7 +2112,7 @@ window.SONG_LINES = {
   },
   "v5-l3": {
     "source": "आनि सजीवन हाथ दई तब लछिमन के तुम प्रान उबारो ।",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "आनि",
@@ -2243,7 +2243,7 @@ window.SONG_LINES = {
   },
   "v6-l1": {
     "source": "रावन जुद्ध अजान कियो तब नाग कि फाँस सबै सिर डारो ।",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "रावन",
@@ -2386,7 +2386,7 @@ window.SONG_LINES = {
   },
   "v6-l2": {
     "source": "श्रीरघुनाथ समेत सबै दल मोह भयो यह संकट भारो ॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "श्रीरघुनाथ",
@@ -2505,7 +2505,7 @@ window.SONG_LINES = {
   },
   "v6-l3": {
     "source": "आनि खगेस तबै हनुमान जु बंधन काटि सुत्रास निवारो ।",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "आनि",
@@ -2624,7 +2624,7 @@ window.SONG_LINES = {
   },
   "v7-l1": {
     "source": "बंधु समेत जबै अहिरावन लै रघुनाथ पताल सिधारो ।",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "बंधु",
@@ -2731,7 +2731,7 @@ window.SONG_LINES = {
   },
   "v7-l2": {
     "source": "देबिहि पूजि भली विधि सों बलि देउ सबै मिलि मंत्र बिचारो ॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "देबिहि",
@@ -2874,7 +2874,7 @@ window.SONG_LINES = {
   },
   "v7-l3": {
     "source": "जाए सहाय भयो तब ही अहिरावन सैन्य समेत संहारो ।",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "जाए",
@@ -2993,7 +2993,7 @@ window.SONG_LINES = {
   },
   "v8-l1": {
     "source": "काज किए बड़ देवन के तुम बीर महाप्रभु देखि बिचारो ।",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "काज",
@@ -3124,7 +3124,7 @@ window.SONG_LINES = {
   },
   "v8-l2": {
     "source": "कौन सो संकट मोर गरीब को जो तुमसों नहिं जात है टारो ॥",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "कौन",
@@ -3279,7 +3279,7 @@ window.SONG_LINES = {
   },
   "v8-l3": {
     "source": "बेगि हरो हनुमान महाप्रभु जो कछु संकट होए हमारो ।",
-    "sourceLanguage": "",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "बेगि",

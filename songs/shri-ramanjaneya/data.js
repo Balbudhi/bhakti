@@ -8378,7 +8378,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ullaṅghya sindhusalilaṃ paramāṇutulyam",
-    "english": "{0:Having leapt }{1:the ocean’s }{2:waters }{5:as if }{3:the smallest }{4:atom,}",
+    "english": "{0:Having leapt across }{1:the ocean’s }{2:waters }{5:as though they were }{3:the tiniest }{4:particle,}",
     "words": [
       {
         "roman": "ullaṅghya",
@@ -8400,19 +8400,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "param",
-        "gloss": "utmost, smallest",
+        "gloss": "smallest, ultimate (parama)",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āṇu",
-        "gloss": "atom",
+        "gloss": "particle, atom (aṇu)",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tulyam",
-        "gloss": "as equal to",
+        "gloss": "equal in size to, describing the water: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -18332,7 +18332,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ahimahirāvaṇamāraṇa rām",
-    "english": "{3:slayer }{0:of Ahi}{2:rāvaṇa }{1:and his fellow Mahi, }{4:Rāma;}",
+    "english": "{3:who brought about the slaying of }{0,2:Ahirāvaṇa }{1,2:and Mahirāvaṇa, }{4:Rāma;}",
     "words": [
       {
         "roman": "ahi",
@@ -18342,7 +18342,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahi",
-        "gloss": "earth; with rāvaṇa, his fellow; Mahirāvaṇa",
+        "gloss": "earth; Ahirāvaṇa’s ally in the netherworld; Mahirāvaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -18354,7 +18354,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māraṇa",
-        "gloss": "slayer",
+        "gloss": "who brought about the slaying",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -20696,7 +20696,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvabhavāmayavāraka rām",
-    "english": "{3:who wards off }{0:every }{2:sickness }{1:of worldly life, }{4:Rāma;}",
+    "english": "{3:who wards off }{0:every }{2:ill }{1:of birth after birth, }{4:Rāma;}",
     "words": [
       {
         "roman": "sarva",

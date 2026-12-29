@@ -863,11 +863,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "no śaktaścendriyebhyo bhavaguṇajanitā jantavo māṃ tudanti",
-    "english": "{0:and no }{1:match }{2:for my senses; }{6:creatures }{5:born }{4:of the strands }{3:of this world }{8:sting }{7:me.}",
+    "english": "{2:and }{0:no }{1:match }{2:for my senses; }{6:creatures }{5:born }{4:of the strands }{3:of embodied life }{8:sting }{7:me.}",
     "words": [
       {
         "roman": "no",
-        "gloss": "and not",
+        "gloss": "not",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -885,13 +885,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "worldly becoming, the round of birth",
+        "gloss": "embodied existence, the round of birth",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guṇa",
-        "gloss": "strands of nature, qualities",
+        "gloss": "the strands of nature",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1343,11 +1343,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaivīcintāvihīnaṃ mama hṛdayam aho mānagarvādhirūḍhaṃ",
-    "english": "{2:Bereft }{0:of Śiva’s }{1:thought, }{3:my }{4:heart, }{5:alas, }{8:rides high }{6:on conceit }{7:and arrogance.}",
+    "english": "{2:With no }{1:thought }{0:of Śiva, }{3:my }{4:heart, }{5:alas, }{8:rides high }{6:on conceit }{7:and arrogance.}",
     "words": [
       {
         "roman": "śaivī",
-        "gloss": "of Śiva, turned to Śiva",
+        "gloss": "directed toward Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },

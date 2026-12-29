@@ -2679,7 +2679,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "pōkkuvāy",
-        "gloss": "you send away, into the world"
+        "gloss": "you send away"
       },
       {
         "roman": "eṉṉaip",
@@ -5156,7 +5156,7 @@ window.SONG_LINES = {
   "l094": {
     "source": "நள்ளிருளில் நட்டம் பயின்றாடும் நாதனே",
     "roman": "naḷḷiruḷil naṭṭam payiṉṟāṭum nātaṉē",
-    "english": "{3:O Lord }{2:who dances and dances }{1:your dance }{0:in the dead of night!}",
+    "english": "{3:O Lord, }{2:you who dance and dance }{1:your dance }{0:in the deepest darkness!}",
     "words": [
       {
         "roman": "naḷḷiruḷil",

@@ -93,7 +93,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṃsāradāvānalalīḍhalokatrāṇāya kāruṇyaghanāghanatvam",
-    "english": "{4:To rescue }{3:a world }{2:licked by }{0:saṃsāra’s }{1:forest fire, }{6:a pouring raincloud }{5:of compassion}",
+    "english": "{4:To rescue }{3:a world }{2:licked by }{1:the forest fire }{0:of birth and death, }{6:a pouring raincloud }{5:of compassion}",
     "words": [
       {
         "roman": "saṃsāra",
@@ -235,7 +235,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guroḥ",
-        "gloss": "of the guru: genitive",
+        "gloss": "of the spiritual teacher: genitive",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -315,7 +315,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mahāprabhoḥ kīrtananṛtyagītavāditramādyanmanaso rasena",
-    "english": "{6:his mind }{5:intoxicated }{0:by Mahāprabhu’s }{1:kīrtana, }{2:dance, }{3:song }{4:and playing, }{7:with their rasa,}",
+    "english": "{6:His mind }{5:intoxicated }{7:by the sweetness }{0:of Mahāprabhu’s }{1:singing of the Lord’s names and glory, }{2:dance, }{3:song }{4:and instrumental music,}",
     "words": [
       {
         "roman": "mahāprabhoḥ",
@@ -361,7 +361,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rasena",
-        "gloss": "with rasa, the tasted sweetness of devotion: instrumental",
+        "gloss": "by the sweetness of devotion: instrumental",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -475,7 +475,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guroḥ",
-        "gloss": "of the guru: genitive",
+        "gloss": "of the spiritual teacher: genitive",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -739,7 +739,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guroḥ",
-        "gloss": "of the guru: genitive",
+        "gloss": "of the spiritual teacher: genitive",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -837,7 +837,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "caturvidhaśrībhagavatprasādasvādvannatṛptān haribhaktasaṅghān",
-    "english": "{10:Companies }{9:of devotees }{8:of Hari, }{7:satisfied }{5:with the delicious }{6:food, }{0:the four}{1:fold }{4:grace }{2:of the glorious }{3:Lord:}",
+    "english": "{7:He satisfies }{10:the gathered }{9:devotees }{8:of Hari }{0:with the four }{1:kinds }{5:of delicious }{6:food }{4:offered to }{2:the glorious }{3:Lord.}",
     "words": [
       {
         "roman": "catur",
@@ -865,7 +865,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "prasāda",
-        "gloss": "grace, food first offered to him",
+        "gloss": "food first offered to the Lord and received as his grace",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -969,11 +969,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kṛtvaiva tṛptiṃ bhajataḥ sadaiva vande guroḥ śrīcaraṇāravindam",
-    "english": "{0:only making them so }{3:does he ever }{2:enjoy }{1:satisfaction: }{4:I bow to }{5:the guru’s }{6:glorious }{8:lotus }{7:feet.}",
+    "english": "{0:Only in doing so }{3:does he ever }{2:find }{1:satisfaction. }{4:I bow to }{5:the guru’s }{6:glorious }{8:lotus }{7:feet.}",
     "words": [
       {
         "roman": "kṛtvaiva",
-        "gloss": "only by having made (them so)",
+        "gloss": "only by making them so, kṛtvā + eva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1003,7 +1003,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guroḥ",
-        "gloss": "of the guru: genitive",
+        "gloss": "of the spiritual teacher: genitive",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1243,7 +1243,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guroḥ",
-        "gloss": "of the guru: genitive",
+        "gloss": "of the spiritual teacher: genitive",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1495,7 +1495,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guroḥ",
-        "gloss": "of the guru: genitive",
+        "gloss": "of the spiritual teacher: genitive",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1759,7 +1759,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guroḥ",
-        "gloss": "of the guru: genitive",
+        "gloss": "of the spiritual teacher: genitive",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2035,7 +2035,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guroḥ",
-        "gloss": "of the guru: genitive",
+        "gloss": "of the spiritual teacher: genitive",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2107,7 +2107,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guroḥ",
-        "gloss": "of the guru: genitive",
+        "gloss": "of the spiritual teacher: genitive",
         "concept_key": "",
         "preserve_in_english": false
       },

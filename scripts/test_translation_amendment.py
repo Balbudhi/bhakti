@@ -40,6 +40,22 @@ class AmendmentTests(unittest.TestCase):
         self.new['SONG_LINES']['a']['words'][0]['gloss'] = 'the mind'
         self.path = self.root / 'songs/example/data.js'
 
+    def test_name_table_joins_exact_visible_glosses_with_middle_dots(self):
+        before = copy.deepcopy(self.old)
+        line = before["SONG_LINES"]["a"]
+        line.update(nameTable=True, english="{0:Lord} · {1:friend}",
+                    words=[dict(roman='īśa', gloss='Lord'), dict(roman='mitra', gloss='friend')])
+        after = copy.deepcopy(before)
+        line = after["SONG_LINES"]["a"]
+        line["words"][1]["gloss"] = "companion"
+        line["english"] = "{0:Lord} · {1:companion}"
+        self.assertIn('a', amend.changes(before, after))
+        for value in ("{0:Lord} · {1:friend}", "{1:companion} · {0:Lord}",
+                      "{0:Lord} aside {1:companion}", "{0:Lord}"):
+            line["english"] = value
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                amend.changes(before, after)
+
     def test_scope(self):
         for change in (lambda r: r['SONG_META'].update(title='Edited'),
                        lambda r: r['SONG_TIMINGS'][0].update(start=False),

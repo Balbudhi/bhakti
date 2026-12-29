@@ -628,7 +628,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tasmai makāramahitāya namaḥ śivāya",
-    "english": "{0:to him }{3:glorified }{2:by the syllable }{1:“ma,” }{5:to Śiva, }{4:homage.}",
+    "english": "{0:to him }{3:glorified }{2:by the letter }{1:“ma,” }{5:to Śiva, }{4:homage.}",
     "words": [
       {
         "roman": "tasmai",
@@ -638,13 +638,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ma",
-        "gloss": "second syllable of “namaḥ śivāya”",
+        "gloss": "ma, in the second syllable maḥ of namaḥ śivāya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāra",
-        "gloss": "the syllable, sounded letter",
+        "gloss": "the letter, with ma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1186,7 +1186,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tasmai vakārāya namaḥ śivāya",
-    "english": "{0:to him, }{2:the syllable }{1:“va,” }{4:to Śiva, }{3:homage.}",
+    "english": "{0:to him, }{2:the letter }{1:“va,” }{4:to Śiva, }{3:homage.}",
     "words": [
       {
         "roman": "tasmai",
@@ -1196,13 +1196,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "va",
-        "gloss": "fourth syllable of “namaḥ śivāya”",
+        "gloss": "va, heard as vā in the fourth syllable of namaḥ śivāya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kārāya",
-        "gloss": "the syllable, sounded letter: dative",
+        "gloss": "to him who is that letter: dative",
         "concept_key": "",
         "preserve_in_english": false
       },

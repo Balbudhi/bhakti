@@ -1806,7 +1806,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūjāṃ",
-        "gloss": "ritual worship"
+        "gloss": "ritual worship; accusative"
       },
       {
         "roman": "nato’haṃ",

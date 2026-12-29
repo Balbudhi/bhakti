@@ -12,7 +12,8 @@ window.SONG_META = {
   "composer": "",
   "ensemble": "",
   "languages": [
-    "Hindi"
+    "Hindi",
+    "Punjabi"
   ],
   "subjectTags": [
     "Vaiṣṇo Devī",
@@ -56,7 +57,7 @@ window.SONG_META = {
 window.SONG_LINES = {
   "jaikara-1": {
     "source": "जयकारा शेरावाली दा",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "pa",
     "sourceWords": [
       {
         "text": "जयकारा",

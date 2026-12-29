@@ -1256,7 +1256,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dīkṣe",
-        "gloss": "whose solemn vow is; dīkṣā, locative singular"
+        "gloss": "whose solemn vow is; compound in -dīkṣa, locative singular"
       }
     ],
     "nameTable": false,

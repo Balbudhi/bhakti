@@ -88,7 +88,13 @@ def changes(old, new):
             compare(was, now, ('gloss', 'concept_key', 'preserve_in_english'), f'{i}/{now["roman"]}/')
         require(p.digest(expected) == p.digest(line),
                 f'{key} changes source, tokenization or other unsupported fields')
-        if 'english' in notes:
+        if line.get('nameTable') is True:
+            # Each name has its own short visible gloss. The dots separate
+            # table entries and are not sung words.
+            display = ' · '.join('{' + str(i) + ':' + word['gloss'] + '}'
+                                 for i, word in enumerate(line['words']))
+            require(line['english'] == display, f'{key}: name table and visible glosses disagree')
+        elif 'english' in notes:
             links = re.compile(r'\{([0-9]+(?:,[0-9]+)*):[^{}]*\}')
             groups = [set(map(int, ids.split(','))) for ids in links.findall(line['english'])]
             require(not links.sub('', line['english']).strip() and all(len(group) <= 3 for group in groups)

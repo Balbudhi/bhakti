@@ -1256,7 +1256,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāmadaṃ mokṣadaṃ caiva oṃkārāya namo namaḥ",
-    "english": "{1:giver }{0:of desires }{4:and also }{3:giver }{2:of freedom: }{5:to Oṃ }{6:I bow, }{7:I bow.}",
+    "english": "{1:giver }{0:of what we desire }{4:and also }{3:giver }{2:of liberation. }{5:To Oṃ }{6:I bow, }{7:I bow.}",
     "words": [
       {
         "roman": "kāma",
@@ -1272,7 +1272,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mokṣa",
-        "gloss": "freedom from rebirth",
+        "gloss": "liberation from rebirth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1868,7 +1868,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vande viṣṇuṃ bhavabhayaharaṃ sarvalokaikanātham",
-    "english": "{0:I bow to }{1:Viṣṇu, }{4:who takes away }{3:the fear }{2:of becoming, }{6:the one }{7:Lord }{5:of all }{6:the worlds.}",
+    "english": "{0:I bow to }{1:Viṣṇu, }{4:who takes away }{3:the fear }{2:of birth and death, }{6:the one }{7:Lord }{5:of all }{6:the worlds.}",
     "words": [
       {
         "roman": "vande",

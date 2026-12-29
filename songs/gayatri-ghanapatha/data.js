@@ -1657,7 +1657,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ tat savitur vareṇyam",
-    "english": "{0:Oṃ. }{2:Savitṛ’s }{1:is that }{3:longed-for}",
+    "english": "{0:Oṃ. }{1:That }{2:which is Savitṛ’s, }{3:the longed-for}",
     "words": [
       {
         "roman": "oṃ",
@@ -1711,7 +1711,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhargo devasya dhīmahi",
-    "english": "{0:splendour }{1:of the God. }{2:May we meditate on it,}",
+    "english": "{0:splendour }{1:of the God—}{2:may we meditate on it.}",
     "words": [
       {
         "roman": "bhargo",
@@ -1765,7 +1765,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dhiyo yo naḥ pracodayāt",
-    "english": "{1:may he }{3:impel }{2:our }{0:thoughts.}",
+    "english": "{1:May he }{3:impel }{2:our }{0:thoughts.}",
     "words": [
       {
         "roman": "dhiyo",

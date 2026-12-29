@@ -7,7 +7,8 @@ window.SONG_META = {
   "singer": "Mahendra Kapoor & Asha Bhosle & Narendra Chanchal",
   "composer": "Laxmikant–Pyarelal",
   "languages": [
-    "Hindi"
+    "Hindi",
+    "Punjabi"
   ],
   "subjectTags": [
     "Śakti",
@@ -465,7 +466,7 @@ window.SONG_LINES = {
   },
   "jay": {
     "source": "जय माता दी",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "pa",
     "sourceWords": [
       {
         "text": "जय",
@@ -2697,7 +2698,7 @@ window.SONG_LINES = {
   },
   "ojay": {
     "source": "ओ जय माता दी",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "pa",
     "sourceWords": [
       {
         "text": "ओ",

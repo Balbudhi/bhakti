@@ -608,7 +608,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paṭṭi viḍuva rādu kṛṣṇa",
-    "english": "{0:Once you take hold, }{2:you must never }{1:let go, }{3:Kṛṣṇa!}",
+    "english": "{0:Once hands are clasped, }{2:there’s no }{1:letting go, }{3:Kṛṣṇa!}",
     "words": [
       {
         "roman": "paṭṭi",

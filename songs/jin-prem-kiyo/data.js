@@ -12,7 +12,7 @@ window.SONG_META = {
   "composer": "Bhai Harjinder Singh (Srinagar Wale)",
   "ensemble": "",
   "languages": [
-    "Punjabi"
+    "Braj"
   ],
   "subjectTags": [
     "Gurbāṇī"
@@ -51,7 +51,7 @@ window.SONG_META = {
 window.SONG_LINES = {
   "saach-kaho-intro": {
     "source": "ਸਾਚੁ ਕਹੋਂ ਸੁਨ ਲੇਹੁ ਸਭੈ",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸਾਚੁ",
@@ -123,7 +123,7 @@ window.SONG_LINES = {
   },
   "saach-kaho-refrain": {
     "source": "ਸਾਚੁ ਕਹੋਂ ਸੁਨ ਲੇਹੁ ਸਭੈ",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸਾਚੁ",
@@ -195,7 +195,7 @@ window.SONG_LINES = {
   },
   "jin-prem-kiyo": {
     "source": "ਜਿਨ ਪ੍ਰੇਮ ਕੀਓ ਤਿਨ ਹੀ ਪ੍ਰਭ ਪਾਇਓ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਜਿਨ",
@@ -291,7 +291,7 @@ window.SONG_LINES = {
   },
   "saach-kaho-alap": {
     "source": "ਸਾਚੁ ਕਹੋਂ",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸਾਚੁ",
@@ -327,7 +327,7 @@ window.SONG_LINES = {
   },
   "kaha-bhayo": {
     "source": "ਕਹਾ ਭਯੋ ਜੋ ਦੋਊ ਲੋਚਨ ਮੂੰਦ ਕੈ ਬੈਠਿ ਰਹਿਓ ਬਕ ਧਿਆਨ ਲਗਾਇਓ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਕਹਾ",
@@ -483,7 +483,7 @@ window.SONG_LINES = {
   },
   "baith-rahio": {
     "source": "ਬੈਠਿ ਰਹਿਓ ਬਕ ਧਿਆਨ ਲਗਾਇਓ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਬੈਠਿ",
@@ -555,7 +555,7 @@ window.SONG_LINES = {
   },
   "nhat-phirio": {
     "source": "ਨ੍ਹਾਤ ਫਿਰਿਓ ਲੀਏ ਸਾਤ ਸਮੁੰਦ੍ਰਨਿ ਲੋਕ ਗਯੋ ਪਰਲੋਕ ਗਵਾਇਓ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਨ੍ਹਾਤ",
@@ -675,7 +675,7 @@ window.SONG_LINES = {
   },
   "lok-gayo": {
     "source": "ਲੋਕ ਗਯੋ ਪਰਲੋਕ ਗਵਾਇਓ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਲੋਕ",
@@ -735,7 +735,7 @@ window.SONG_LINES = {
   },
   "baas-kio": {
     "source": "ਬਾਸੁ ਕੀਓ ਬਿਖਿਆਨ ਸੋ ਬੈਠ ਕੈ ਐਸੇ ਹੀ ਐਸੇ ਸੁ ਬੈਸ ਬਿਤਾਇਓ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਬਾਸੁ",
@@ -891,7 +891,7 @@ window.SONG_LINES = {
   },
   "aaise-hee": {
     "source": "ਐਸੇ ਹੀ ਐਸੇ ਸੁ ਬੈਸ ਬਿਤਾਇਓ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਐਸੇ",
@@ -975,7 +975,7 @@ window.SONG_LINES = {
   },
   "saach-kaho-closing": {
     "source": "ਸਾਚੁ ਕਹੋਂ ਸੁਨ ਲੇਹੁ ਸਭੈ",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸਾਚੁ",

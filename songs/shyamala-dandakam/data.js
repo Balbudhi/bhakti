@@ -9498,7 +9498,7 @@ window.SONG_LINES = {
   "l110": {
     "source": "सर्वयोगात्मिके सर्वनादात्मिके",
     "roman": "sarvayogātmike sarvanādātmike",
-    "english": "{2:you are }{0:all }{1:yoga, }{5:you are }{3:all }{4:resounding,}",
+    "english": "{2:you are }{0:all }{1:yoga, }{5:you are }{3:all }{4:resonant sound,}",
     "words": [
       {
         "roman": "sarva",
@@ -9518,7 +9518,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nād",
-        "gloss": "resounding sound (nāda)"
+        "gloss": "resonant sound (nāda)"
       },
       {
         "roman": "ātmike",

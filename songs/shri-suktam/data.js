@@ -1851,7 +1851,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gandhadvārāṃ durādharṣāṃ nityapuṣṭāṃ karīṣiṇīm",
-    "english": "{1:Whose gateway }{0:is fragrance, }{2:whom none overpowers, }{3:ever }{4:thriving, }{5:rich in herds,}",
+    "english": "{1:Whose gateway }{0:is fragrance, }{2:whom none overpowers, }{3:ever }{4:thriving, }{5:rich in cow dung,}",
     "words": [
       {
         "roman": "gandha",
@@ -1885,7 +1885,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karīṣiṇīm",
-        "gloss": "rich in dung, in whom herds abound",
+        "gloss": "rich in cow dung, a sign of wealth in cattle: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }

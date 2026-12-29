@@ -7,7 +7,8 @@ window.SONG_META = {
   "singer": "Hari Om Sharan",
   "composer": "Murli Manohar Swarup",
   "languages": [
-    "Hindi"
+    "Hindi",
+    "Awadhi"
   ],
   "subjectTags": [
     "Hanumān"
@@ -817,7 +818,7 @@ window.SONG_LINES = {
   },
   "naase-rog-hare-sab-peera": {
     "source": "नासै रोग हरै सब पीरा",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "नासै",
@@ -888,7 +889,7 @@ window.SONG_LINES = {
   },
   "ram-lakhan-sita-man-basiya": {
     "source": "राम लखन सीता मन बसिया",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "awa",
     "sourceWords": [
       {
         "text": "राम",

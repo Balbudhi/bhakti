@@ -2387,7 +2387,7 @@ window.SONG_LINES = {
   "l028": {
     "source": "ప్రేమ ముప్పిరిగొను వేళ నామము దలచేవారు",
     "roman": "prēma muppirigonu vēḷa nāmamu dalacēvāru",
-    "english": "{2:When }{0:love }{1:swells threefold, }{4:they call to mind }{3:the name,}",
+    "english": "{2:When }{0:love }{1:swells, }{4:they call to mind }{3:the name,}",
     "words": [
       {
         "roman": "prēma",
@@ -2395,7 +2395,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "muppirigonu",
-        "gloss": "swells; becomes threefold"
+        "gloss": "swells, grows intense"
       },
       {
         "roman": "vēḷa",

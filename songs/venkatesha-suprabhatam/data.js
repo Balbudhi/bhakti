@@ -7272,7 +7272,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṃsārasāgarasamuttaraṇaikaseto",
-    "english": "{3:sole }{4:bridge }{2:for crossing over }{1:the ocean }{0:of saṃsāra,}",
+    "english": "{3:sole }{4:bridge }{2:across }{1:the ocean }{0:of birth and death,}",
     "words": [
       {
         "roman": "saṃsāra",
@@ -11712,11 +11712,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saurabhyasaurabhakarau samasanniveśau",
-    "english": "{2:they give }{0:that fragrance }{1:its perfume; }{4:set }{3:evenly together,}",
+    "english": "{2:your two feet give }{0:the flowers’ fragrance }{1:its very perfume; }{4:set }{3:evenly together,}",
     "words": [
       {
         "roman": "saurabhya",
-        "gloss": "fragrance",
+        "gloss": "the flowers’ fragrance",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11728,7 +11728,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karau",
-        "gloss": "the two that make",
+        "gloss": "the two that give it, your feet: dual",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11790,7 +11790,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saumyau sadānubhavane'pi navānubhāvyau",
-    "english": "{0:gentle, }{3:even }{2:in the enjoying }{1:always }{5:to be enjoyed }{4:anew—}",
+    "english": "{0:gentle, }{3:though }{1:always }{2:savoured, }{5:to be savoured }{4:anew—}",
     "words": [
       {
         "roman": "saumyau",
@@ -11800,13 +11800,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sad",
-        "gloss": "always",
+        "gloss": "always: sadā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ānubhavane",
-        "gloss": "in the experiencing, enjoying",
+        "gloss": "in savouring: anubhavane, locative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11824,7 +11824,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ānubhāvyau",
-        "gloss": "the two to be experienced: gerundive",
+        "gloss": "the two to be savoured: anubhāvyau, gerundive",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -12636,7 +12636,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṃvāhane'pi sapadi klamam ādadhānau",
-    "english": "{0:press them, }{1:and even so }{4:they take on }{3:weariness }{2:at once;}",
+    "english": "{0:press them, }{1:yet }{4:your feet grow }{3:weary }{2:at once;}",
     "words": [
       {
         "roman": "saṃvāhane",
@@ -12664,7 +12664,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ādadhānau",
-        "gloss": "the two that take on",
+        "gloss": "the two that take on weariness, your feet: dual",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -14574,7 +14574,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sattvottaraiḥ satatasevyapadāmbujena",
-    "english": "{5:He whose lotus }{4:feet }{1:the pure }{0:in goodness }{2:must ever }{3:serve,}",
+    "english": "{5:He whose lotus }{4:feet }{3:are }{2:ever }{3:to be served }{1:by those in whom }{0:goodness }{1:prevails,}",
     "words": [
       {
         "roman": "sattv",
@@ -14658,7 +14658,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṃsāratārakadayārdradṛgañcalena",
-    "english": "{5:the corner }{4:of whose eye }{3:is moist }{2:with the mercy }{1:that ferries across }{0:saṃsāra,}",
+    "english": "{5:the corner }{4:of whose eye }{3:is moist }{2:with mercy }{1:that ferries us across }{0:the round of birth and death,}",
     "words": [
       {
         "roman": "saṃsāra",

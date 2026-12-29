@@ -3372,7 +3372,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sūtra",
-        "gloss": "aphorisms; the fourteen sounds from his drum",
+        "gloss": "aphorisms, here the fourteen groups of sounds from Śiva’s drum",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10754,17 +10754,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lalāṭākṣo viśvadehaḥ sāraḥ saṃsāracakrabhṛt",
-    "english": "{1:with the eye }{0:in his forehead, }{3:whose body }{2:is the universe, }{4:the essence, }{7:who bears }{6:the wheel }{5:of saṃsāra;}",
+    "english": "{1:with an eye }{0:in his forehead, }{3:whose body }{2:is the universe, }{4:the essence, }{7:who bears }{6:the wheel }{5:of birth and death;}",
     "words": [
       {
         "roman": "lalāṭ",
-        "gloss": "forehead",
+        "gloss": "in the forehead",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ākṣo",
-        "gloss": "in whose (it) an eye (is)",
+        "gloss": "with an eye, akṣa",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11714,7 +11714,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "uttāraṇo duṣkṛtihā vijñeyo duḥsaho 'bhavaḥ",
-    "english": "{0:who lifts us across, }{2:slayer }{1:of evil deeds, }{3:the one to be known, }{4:hard to withstand, }{5:free of becoming;}",
+    "english": "{0:who lifts us across, }{2:slayer }{1:of evil deeds, }{3:the one to be known, }{4:hard to withstand, }{5:the unborn;}",
     "words": [
       {
         "roman": "uttāraṇo",
@@ -11748,7 +11748,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "'bhavaḥ",
-        "gloss": "without birth, without becoming",
+        "gloss": "unborn, free from the bonds of rebirth, abhavaḥ",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -11804,7 +11804,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "anādir bhūrbhuvo lakṣmīḥ kirīṭī tridaśādhipaḥ",
-    "english": "{0:the beginningless, }{3:the splendour }{1:of earth }{2:and sky, }{4:the crowned, }{6:overlord }{5:of the thirty gods,}",
+    "english": "{0:the beginningless, }{3:the splendour }{1:of earth }{2:and sky, }{4:the crowned, }{6:overlord }{5:of the gods,}",
     "words": [
       {
         "roman": "anādir",
@@ -11838,13 +11838,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tridaś",
-        "gloss": "the thirty gods",
+        "gloss": "the gods, tridaśa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādhipaḥ",
-        "gloss": "overlord",
+        "gloss": "overlord, adhipaḥ",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -14678,11 +14678,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mātāmaho mātariśvā nabhasvān nāgahāradhṛk",
-    "english": "{0:the mothers’ father, }{1:Mātariśvan, }{2:the wind of the clouds, }{5:wearer }{4:of a necklace }{3:of serpents;}",
+    "english": "{0:father of the Mothers, }{1:Mātariśvan, }{2:the wind of the clouds, }{5:wearer }{4:of a necklace }{3:of serpents;}",
     "words": [
       {
         "roman": "mātāmaho",
-        "gloss": "mother's father, sire of the divine Mothers",
+        "gloss": "father of the divine Mothers",
         "concept_key": "",
         "preserve_in_english": false
       },

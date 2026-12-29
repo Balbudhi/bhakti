@@ -1434,7 +1434,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "cidātmakaṃ bhavabhayahārakam",
-    "english": "{1:whose very self }{0:is consciousness, }{4:who takes away }{3:the fear }{2:of becoming,}",
+    "english": "{1:whose very self }{0:is consciousness, }{4:who takes away }{3:the fear }{2:of birth and death,}",
     "words": [
       {
         "roman": "cid",
@@ -1450,7 +1450,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "becoming; the round of birth and death",
+        "gloss": "worldly existence, the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1654,7 +1654,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dānava",
-        "gloss": "demon, son of Danu",
+        "gloss": "demon",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1972,7 +1972,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "atharvaṇa",
-        "gloss": "the seer of the Gaṇapati Upaniṣad; Atharvan",
+        "gloss": "the Vedic sage Atharvan",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1984,7 +1984,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sugeya",
-        "gloss": "to be sung beautifully by",
+        "gloss": "fair song",
         "concept_key": "",
         "preserve_in_english": false
       },

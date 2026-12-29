@@ -2628,7 +2628,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namāmi devaṃ bhavaduḥkhaśoka",
-    "english": "{0:I bow to }{1:God: }{2:of this world’s }{3:pain }{4:and grief}",
+    "english": "{0:I bow to }{1:God. }{3:The pain }{4:and grief }{2:of birth after birth}",
     "words": [
       {
         "roman": "namāmi",
@@ -2644,7 +2644,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "worldly existence, the round of birth",
+        "gloss": "the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2656,7 +2656,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śoka",
-        "gloss": "grief; joins “destroyer”",
+        "gloss": "grief",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2694,11 +2694,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vināśanaṃ candradharaṃ namāmi",
-    "english": "{0:the destroyer, }{2:bearer }{1:of the moon, }{3:I bow;}",
+    "english": "{0:he destroys. }{3:I bow to }{2:the bearer }{1:of the moon.}",
     "words": [
       {
         "roman": "vināśanaṃ",
-        "gloss": "destroyer: accusative",
+        "gloss": "one who destroys: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -503,19 +503,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "manoharā",
-        "gloss": "heart-stealing, enchanting",
+        "gloss": "heart-stealing, enchanting, manohara",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sitā",
-        "gloss": "dark, black",
+        "gloss": "dark, asita",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lakam",
-        "gloss": "whose locks of hair are",
+        "gloss": "whose locks of hair are, alaka",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1543,7 +1543,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "idaṃ samāhito hitaṃ",
-    "english": "{1:With mind collected, }{0:this }{2:healing}",
+    "english": "{1:With mind collected, }{0:this }{2:beneficial}",
     "words": [
       {
         "roman": "idaṃ",
@@ -1553,7 +1553,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "samāhito",
-        "gloss": "with mind collected: the person who prays",
+        "gloss": "with mind collected, samāhitaḥ, said of the reciter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1585,11 +1585,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "samāhito hitaṃ",
-    "english": "{0:with mind collected, }{1:healing}",
+    "english": "{0:with mind collected, }{1:beneficial}",
     "words": [
       {
         "roman": "samāhito",
-        "gloss": "with mind collected: the person who prays",
+        "gloss": "with mind collected, samāhitaḥ, said of the reciter",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1633,17 +1633,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "varāṣṭakaṃ sadā mudā",
-    "english": "{0:choicest }{1:octet }{2:always }{3:with joy}",
+    "english": "{0:and excellent }{1:eight-verse hymn }{2:ever }{3:joyfully}",
     "words": [
       {
         "roman": "varā",
-        "gloss": "choicest; also the chosen one, Rādhā’s Lord",
+        "gloss": "excellent, vara, also the chosen one, Rādhā’s Lord",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṣṭakaṃ",
-        "gloss": "hymn of eight verses",
+        "gloss": "hymn of eight verses, aṣṭakam",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1711,35 +1711,35 @@ window.SONG_LINES = {
       }
     ],
     "roman": "japañ jano janurjarādito drutaṃ pramucyate",
-    "english": "{0:murmuring, }{1:a person }{5:is swiftly }{6:set free }{2:from birth, }{3:old age }{4:and the rest}",
+    "english": "{0:murmured in prayer, }{1:one }{6:is }{5:swiftly }{6:set free }{4:from }{2:birth, }{3:old age }{4:and the rest.}",
     "words": [
       {
         "roman": "japañ",
-        "gloss": "murmuring in prayer",
+        "gloss": "one who recites softly in prayer, japan",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jano",
-        "gloss": "a person",
+        "gloss": "a person, janaḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "janu",
-        "gloss": "birth",
+        "gloss": "birth, janus",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rjarā",
-        "gloss": "old age",
+        "gloss": "old age, jarā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dito",
-        "gloss": "from … and the rest",
+        "gloss": "from … and the rest, āditaḥ",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -120,7 +120,7 @@ window.SONG_LINES = {
   },
   "refrain-madan-gopal-m": {
     "source": "छोटो सो मेरो मदन गोपाल",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "छोटो",
@@ -274,7 +274,7 @@ window.SONG_LINES = {
   },
   "refrain-madan-gopal-f": {
     "source": "छोटो सो मेरो मदन गोपाल",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "छोटो",
@@ -428,7 +428,7 @@ window.SONG_LINES = {
   },
   "verse-beech-me": {
     "source": "बीच में मेरो मदन गोपाल",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "बीच",
@@ -499,7 +499,7 @@ window.SONG_LINES = {
   },
   "refrain-chhoti-triplet-f": {
     "source": "छोटो सो, छोटो सो, छोटो सो मेरो मदन गोपाल",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "छोटो",
@@ -701,7 +701,7 @@ window.SONG_LINES = {
   },
   "verse-shyam-varan": {
     "source": "श्यामा वरण मेरो मदन गोपाल",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "श्यामा",
@@ -772,7 +772,7 @@ window.SONG_LINES = {
   },
   "refrain-chhoti-triplet-m": {
     "source": "छोटो सो, छोटो सो, छोटो सो मेरो मदन गोपाल",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "छोटो",
@@ -974,7 +974,7 @@ window.SONG_LINES = {
   },
   "verse-bansi-bajave": {
     "source": "बंसी बजावे मेरो मदन गोपाल",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "बंसी",
@@ -1116,7 +1116,7 @@ window.SONG_LINES = {
   },
   "verse-raas-rachave": {
     "source": "रास रचावे मेरो मदन गोपाल",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "रास",
@@ -1187,7 +1187,7 @@ window.SONG_LINES = {
   },
   "verse-ghaas-doodh": {
     "source": "घास खावे गैयाँ, दूध पीवे ग्वाल",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "घास",
@@ -1270,7 +1270,7 @@ window.SONG_LINES = {
   },
   "verse-makhan-khave": {
     "source": "माखन खावे मेरो मदन गोपाल",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "माखन",
@@ -1341,7 +1341,7 @@ window.SONG_LINES = {
   },
   "refrain-are-madan-gopal-f": {
     "source": "अरे छोटो सो मेरो मदन गोपाल",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "अरे",
@@ -1424,7 +1424,7 @@ window.SONG_LINES = {
   },
   "refrain-are-madan-gopal-m": {
     "source": "अरे छोटो सो मेरो मदन गोपाल",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "अरे",

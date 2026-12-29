@@ -157,7 +157,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvadharmaparameśa sāī",
-    "english": "{2:supreme }{3:Lord }{0:of every }{1:dharma, }{4:Sāī!}",
+    "english": "{2:supreme }{3:Lord }{0:of every }{1:faith, }{4:Sāī!}",
     "words": [
       {
         "roman": "sarva",
@@ -167,7 +167,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharma",
-        "gloss": "way of righteousness, faith",
+        "gloss": "faith, religious path",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -223,7 +223,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "satya dharma śānti prema",
-    "english": "{0:Truth, }{1:dharma, }{2:peace, }{3:love—}",
+    "english": "{0:Truth, }{1:right conduct, }{2:peace, }{3:love—}",
     "words": [
       {
         "roman": "satya",
@@ -233,7 +233,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharma",
-        "gloss": "right living, sacred duty",
+        "gloss": "right conduct",
         "concept_key": "",
         "preserve_in_english": false
       },

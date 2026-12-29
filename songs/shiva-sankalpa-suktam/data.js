@@ -1246,7 +1246,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "suṣārathir aśvān iva yan manuṣyān nenīyate ’bhīśubhir vājina iva",
-    "english": "{4:That which }{6:drives on }{5:human beings }{3:as }{0:a good }{1:charioteer }{2:his horses, }{9:as }{7:with reins }{8:his swift steeds,}",
+    "english": "{4:That which }{6:drives }{5:human beings }{6:on }{3:as }{0:a skilled }{1:charioteer }{6:drives }{2:his horses, }{9:as }{7:he reins in }{8:his swift steeds,}",
     "words": [
       {
         "roman": "su",
@@ -1292,7 +1292,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "’bhīśubhir",
-        "gloss": "with reins",
+        "gloss": "with reins, holding them in check, abhīśubhiḥ",
         "concept_key": "",
         "preserve_in_english": false
       },

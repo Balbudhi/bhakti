@@ -572,7 +572,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nārāyaṇaṉē",
-        "gloss": "refuge of living beings alone; Lord resting upon the primordial waters; Viṣṇu",
+        "gloss": "he alone, the refuge of living beings; Lord resting upon the primordial waters; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -632,7 +632,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "nārāyaṇaṉē",
-        "gloss": "refuge of living beings alone; Lord resting upon the primordial waters; Viṣṇu",
+        "gloss": "he alone, the refuge of living beings; Lord resting upon the primordial waters; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },

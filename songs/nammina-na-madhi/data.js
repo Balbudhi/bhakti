@@ -1195,7 +1195,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bhavamu",
-        "gloss": "worldly existence",
+        "gloss": "the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },

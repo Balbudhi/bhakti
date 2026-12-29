@@ -666,7 +666,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vedāntavedya bhavasāgarakarṇadhāra",
-    "english": "{1:You who are to be known }{0:through Vedānta, }{4:helmsman }{3:on the ocean }{2:of becoming,}",
+    "english": "{1:You who are to be known }{0:through Vedānta, }{4:helmsman }{3:on the ocean }{2:of worldly life,}",
     "words": [
       {
         "roman": "vedānta",
@@ -682,7 +682,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "becoming; the round of birth and death",
+        "gloss": "worldly life, the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2286,7 +2286,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lakṣmīṃ ca dehi mama dharmasamṛddhihetum",
-    "english": "{1:and }{2:give }{3:me }{0:the fortune }{6:that makes }{4:dharma }{5:flourish;}",
+    "english": "{1:and }{2:give }{3:me }{0:the fortune }{6:that makes }{4:right living }{5:flourish;}",
     "words": [
       {
         "roman": "lakṣmīṃ",

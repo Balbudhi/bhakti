@@ -423,11 +423,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavasāgaraduḥkhavidūnahṛdam",
-    "english": "{4:whose heart }{3:is tormented }{2:by the sorrow }{1:of the ocean }{0:of becoming;}",
+    "english": "{4:whose heart }{3:is tormented }{2:by sorrow }{1:in the ocean }{0:of birth and death;}",
     "words": [
       {
         "roman": "bhava",
-        "gloss": "becoming; the round of birth and death",
+        "gloss": "becoming through repeated birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1095,7 +1095,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "atidīnam imaṃ paripālaya māṃ",
-    "english": "{3:protect on every side }{4:me, }{2:this }{0:utterly }{1:wretched one;}",
+    "english": "{3:protect }{4:me }{3:on every side, }{2:this }{0:utterly }{1:wretched one;}",
     "words": [
       {
         "roman": "ati",

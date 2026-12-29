@@ -908,7 +908,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ī snēha bandhaṃ nā pūrva puṇyaṃ",
-    "english": "{0:This }{2:bond of }{1:friendship }{3:is my }{5:good fortune }{4:from a past life.}",
+    "english": "{0:This }{2:bond of }{1:friendship }{5:is the fruit of }{3:my }{5:good deeds }{4:in a past life.}",
     "words": [
       {
         "roman": "ī",
@@ -936,13 +936,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūrva",
-        "gloss": "past",
+        "gloss": "former, in a past life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "puṇyaṃ",
-        "gloss": "merit",
+        "gloss": "merit earned by good deeds",
         "concept_key": "",
         "preserve_in_english": false
       }

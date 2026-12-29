@@ -29,9 +29,9 @@ window.SONG_META = {
   "editionNote": {
     "title": "Text note",
     "summary": "Choose the common reading or the Rāmabhadrācārya edition. Your choice stays on this device.",
-    "detail": "Hari Om Sharan’s sung text is selected by default. The other setting shows four readings from Rāmabhadrācārya’s two-page text, in verses 6, 27, 32 and 38. The recording stays the same.",
-    "sourceLabel": "Rāmabhadrācārya’s text (PDF)",
-    "sourceUrl": "https://archive.org/download/Hanuman_Chalisa/Hanuman%20Chalisa.pdf"
+    "detail": "The common reading follows Hari Om Sharan’s performance and is selected by default.",
+    "sourceLabel": "Official critical-edition PDF",
+    "sourceUrl": "https://jagadgururambhadracharya.org/wp-content/uploads/2016/10/hanuman-chalisa.pdf"
   },
   "editionDefault": "common",
   "editionVariants": {
@@ -95,18 +95,18 @@ window.SONG_META = {
             }
           ],
           "roman": "śaṅkara svayaṃ kesarīnandana । teja pratāpa mahā jaga bandana ॥",
-          "english": "{0:Śaṅkara }{1:himself, }{2:joy of Kesarī, }{5:great }{3:in splendour }{4:and in glory, }{6:the whole world }{7:bows to you.}",
+          "english": "{0,1:Shankara himself,}{2: delight of Kesari,}{5: of immense}{3: splendour}{4: and glory,}{7: revered}{6: by the whole world.}",
           "wordEdits": {
             "0": {
               "roman": "śaṅkara",
-              "gloss": "giver of well-being; Śiva"
+              "gloss": "Śiva; the auspicious one"
             },
             "1": {
               "roman": "svayaṃ",
               "gloss": "himself; in person"
             }
           },
-          "grammarNote": "Svayaṃ gives emphasis to Śaṅkara, “Śaṅkara himself.”"
+          "grammarNote": "Svayaṃ is an emphatic adverb, yielding “Shankara himself”; the remaining syntax follows the common reading."
         },
         "chaupai-27": {
           "source": "सब पर राम राय सिरताजा । तिन के काज सकल तुम साजा ॥",
@@ -179,21 +179,21 @@ window.SONG_META = {
             }
           ],
           "roman": "saba para rāma rāya siratājā । tina ke kāja sakala tuma sājā ॥",
-          "english": "{2:Rāma, }{1:above }{0:all, }{4:the crown jewel }{3:of kings—}{9:you }{10:carried out }{8:every one }{5,6:of his }{7:tasks.}",
+          "english": "{2:Rama,}{3: the king,}{4: crowned above}{1: all—}{9:you}{10: accomplished}{8: all}{5,6: his}{7: tasks.}",
           "wordEdits": {
             "3": {
               "roman": "rāya",
-              "gloss": "of kings"
+              "gloss": "king; sovereign"
             },
             "4": {
               "roman": "siratājā",
-              "gloss": "crown jewel, foremost among them"
+              "gloss": "crown of the head; supreme ruler"
             }
           },
-          "grammarNote": "Saba para means “above all.” Rāya siratājā calls Rāma the crown jewel of kings."
+          "grammarNote": "Rāya and siratājā replace the common reading’s “ascetic king,” presenting Rāma as sovereign above all."
         },
         "chaupai-32": {
-          "source": "राम रसायन तुम्हरे पासा । सदा रहउ रघुपति के दासा ॥",
+          "source": "राम रसायन तुम्हरे पासा । सादर रहउ रघुपति के दासा ॥",
           "sourceWords": [
             {
               "text": "राम",
@@ -220,7 +220,7 @@ window.SONG_META = {
               ]
             },
             {
-              "text": "सदा",
+              "text": "सादर",
               "wordIndices": [
                 4
               ]
@@ -250,22 +250,22 @@ window.SONG_META = {
               ]
             }
           ],
-          "roman": "rāma rasāyana tumhare pāsā । sadā rahau raghupati ke dāsā ॥",
-          "english": "{1:The elixir }{0:of Rāma }{2:is in your }{3:keeping. }{4:Always }{5:remain }{8:the servant }{7:of }{6:Raghupati.}",
+          "roman": "rāma rasāyana tumhare pāsā । sādara rahau raghupati ke dāsā ॥",
+          "english": "{1:The elixir}{0: of Rama}{2: is in your}{3: custody;}{4: with reverence}{5: remain}{8: the servant}{7: of}{6: Raghupati.}",
           "wordEdits": {
             "4": {
-              "roman": "sadā",
-              "gloss": "always"
+              "roman": "sādara",
+              "gloss": "with reverence; respectfully"
             },
             "5": {
               "roman": "rahau",
               "gloss": "remain; abide"
             }
           },
-          "grammarNote": "Sadā means “always.” Rahau addresses Hanumān directly."
+          "grammarNote": "Sādara qualifies the imperative rahau: “remain reverently,” rather than the common “always remain.”"
         },
         "chaupai-38": {
-          "source": "यह शत बार पाठ कर जोई । छूटे बंदि महा सुख सोई ॥",
+          "source": "यह शत बार पाठ कर जोई । छूटहि बंदि महा सुख होई ॥",
           "sourceWords": [
             {
               "text": "यह",
@@ -304,7 +304,7 @@ window.SONG_META = {
               ]
             },
             {
-              "text": "छूटे",
+              "text": "छूटहि",
               "wordIndices": [
                 6
               ]
@@ -328,14 +328,14 @@ window.SONG_META = {
               ]
             },
             {
-              "text": "सोई",
+              "text": "होई",
               "wordIndices": [
                 10
               ]
             }
           ],
-          "roman": "yaha śata bāra pāṭha kara joī । chūṭe bandi mahā sukha soī ॥",
-          "english": "{5:Whoever }{3,4:recites }{0:this }{1:a hundred }{2:times }{6:is freed }{7:from bondage. }{8:Great }{9:joy }{10:is theirs.}",
+          "roman": "yaha śata bāra pāṭha kara joī । chūṭahi bandi mahā sukha hoī ॥",
+          "english": "{5:Whoever}{3,4: recites}{0: this}{1: a hundred}{2: times}{6: is released}{7: from bondage}{8: and great}{9: bliss}{10: arises.}",
           "wordEdits": {
             "0": {
               "roman": "yaha",
@@ -348,17 +348,9 @@ window.SONG_META = {
             "5": {
               "roman": "joī",
               "gloss": "whoever does so"
-            },
-            "6": {
-              "roman": "chūṭe",
-              "gloss": "is freed"
-            },
-            "10": {
-              "roman": "soī",
-              "gloss": "that very person"
             }
           },
-          "grammarNote": "Joī and soī go together. The great joy belongs to the very person who recites the hymn."
+          "grammarNote": "Yaha specifies “this” recitation; joī is the relative subject of the result clause."
         }
       }
     }

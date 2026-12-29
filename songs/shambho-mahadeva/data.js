@@ -738,7 +738,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "yog",
-        "gloss": "yoga, union and its discipline",
+        "gloss": "yogis, those who practise yoga; yogi + īśa",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -232,13 +232,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "virūp",
-        "gloss": "unusual, unlike others’",
+        "gloss": "unusual, virūpa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ākṣaṃ",
-        "gloss": "whose eyes are three; Śiva: accusative",
+        "gloss": "eyed one, from akṣi (eye); three-eyed Śiva, accusative",
         "concept_key": "",
         "preserve_in_english": false
       }

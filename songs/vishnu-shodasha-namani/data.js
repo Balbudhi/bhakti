@@ -605,7 +605,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vande viṣṇuṃ bhavabhayaharaṃ sarvalokaikanātham",
-    "english": "{0:I bow }{1:to Viṣṇu, }{4:who takes away }{3:the fear }{2:of becoming, }{7:the one }{8:Lord }{5:of all }{6:the worlds.}",
+    "english": "{0:I bow }{1:to Viṣṇu, }{4:who takes away }{3:the fear }{2:of birth and death, }{7:the one }{8:Lord }{5:of all }{6:the worlds.}",
     "words": [
       {
         "roman": "vande",
@@ -621,7 +621,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "becoming; the round of birth and death",
+        "gloss": "the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -651,7 +651,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aika",
-        "gloss": "one, only",
+        "gloss": "one, sole. The vowels of loka + eka join in lokaika.",
         "concept_key": "",
         "preserve_in_english": false
       },

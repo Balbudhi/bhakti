@@ -242,7 +242,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "saṃsāra",
-        "gloss": "the turning round of birth and death",
+        "gloss": "the round of worldly existence",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2128,7 +2128,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yogīndram īḍyaṃ bhavarogavaidyam",
-    "english": "{0:lord of yogis, }{1:worthy of praise, }{4:physician }{3:for the disease }{2:of becoming:}",
+    "english": "{0:lord of yogis, }{1:worthy of praise, }{4:physician }{3:for the disease }{2:of birth and death:}",
     "words": [
       {
         "roman": "yogīndram",
@@ -2144,7 +2144,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "becoming, the round of birth and death",
+        "gloss": "worldly existence, the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3424,7 +3424,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhāvātītaṃ triguṇarahitaṃ sadguruṃ taṃ namāmi",
-    "english": "{1:beyond }{0:all states, }{4:free of }{2:the three }{3:guṇas: }{8:I bow to }{7:that }{5:true }{6:Guru.}",
+    "english": "{1:beyond }{0:all states, }{4:free of }{2:the three }{3:strands of nature: }{8:I bow to }{7:that }{5:true }{6:Guru.}",
     "words": [
       {
         "roman": "bhāv",

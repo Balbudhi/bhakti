@@ -2025,7 +2025,7 @@ window.SONG_LINES = {
   "l038": {
     "source": "ஊனாய் உயிரானாய் உடலானாய் உலகானாய்",
     "roman": "ūṉāy uyirāṉāy uṭalāṉāy ulakāṉāy",
-    "english": "{0:You are flesh, }{1:you are breath, }{2:you are the body, }{3:you are the world,}",
+    "english": "{0:You are flesh, }{1:you are life, }{2:you are the body, }{3:you are the world,}",
     "words": [
       {
         "roman": "ūṉāy",
@@ -2033,7 +2033,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "uyirāṉāy",
-        "gloss": "you are life; you are breath"
+        "gloss": "you are life"
       },
       {
         "roman": "uṭalāṉāy",

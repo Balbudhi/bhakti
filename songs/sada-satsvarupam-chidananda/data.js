@@ -377,7 +377,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavadhvāntavidhvaṃsamārtaṇḍam īḍyaṃ",
-    "english": "{4:The sun, worthy of praise, }{2,3:that shatters }{1:the darkness }{0:of worldly existence,}",
+    "english": "{3:The sun, }{4:worthy of praise, }{2:that shatters }{1:the darkness }{0:of worldly existence,}",
     "words": [
       {
         "roman": "bhava",

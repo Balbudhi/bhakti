@@ -2749,7 +2749,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ drāṃ drīṃ drūṃ drāvayantī sakalabhuvi tathā yakṣagandharvanāgaiḥ",
-    "english": "{0:Oṃ }{1:drāṃ }{2:drīṃ }{3:drūṃ! }{4:putting to flight }{5:the whole }{6:earth, }{7:likewise }{8:its yakṣas, }{9:gandharvas }{10:and serpents,}",
+    "english": "{0:Oṃ }{1:drāṃ }{2:drīṃ }{3:drūṃ! }{4:causing a rout }{6:across }{5:the whole }{6:earth, }{10:with }{8:yakṣas, }{9:gandharvas }{10:and serpents }{7:too,}",
     "words": [
       {
         "roman": "oṃ",
@@ -2777,7 +2777,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "drāvayantī",
-        "gloss": "putting to flight",
+        "gloss": "causing flight, putting to rout",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2795,7 +2795,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tathā",
-        "gloss": "likewise",
+        "gloss": "likewise, too",
         "concept_key": "",
         "preserve_in_english": false
       },

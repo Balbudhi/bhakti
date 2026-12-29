@@ -268,7 +268,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kōpā itaḻp paruka mārpōṭu aṇaittu kaṇai kōlpōl cuḻaṟṟi iṭai uṭai nāṇak",
-    "english": "{4:They clasp me }{3:to their breasts }{2:so I may drink from }{1:lips }{0:crimson as the red velvet mite. }{8:They dart }{5:their eyes }{7:like }{6:arrows, }{10:the cloth }{9:at their waists }{11:coming loose.}",
+    "english": "{4:They clasp me }{3:to their breasts }{2:so I may drink from }{1:lips }{0:crimson as the red velvet mite. }{8:They dart }{5:their eyes }{7:like }{6:arrows, }{10:the cloth }{9:at their waists }{11:shrinking shyly back.}",
     "words": [
       {
         "roman": "kōpā",
@@ -338,7 +338,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāṇak",
-        "gloss": "as it slackens",
+        "gloss": "shrinking back shyly",
         "concept_key": "",
         "preserve_in_english": false
       }

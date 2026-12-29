@@ -253,7 +253,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "athātmānaṃ śivātmānaṃ śrīrudrarūpaṃ dhyāyet",
-    "english": "{0:Now }{7:let one meditate }{1:on oneself }{3:as the self }{2:of Śiva, }{6:in the form }{4:of glorious }{5:Rudra:}",
+    "english": "{0:Now }{7:let one meditate }{1:on oneself }{3:with }{2:Śiva }{3:as one’s very self, }{6:in the form }{4:of glorious }{5:Rudra:}",
     "words": [
       {
         "roman": "ath",
@@ -8293,11 +8293,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viśvaṃ ca me mahaś ca me saṃvic ca me jñātraṃ ca me",
-    "english": "{1:and }{0:the whole world }{2:for me, }{4:and }{3:honour }{5:for me, }{7:and }{6:understanding }{8:for me, }{10:and }{9:power to know }{11:for me,}",
+    "english": "{1:and }{0:everyone’s goodwill }{2:for me, }{4:and }{3:honour }{5:for me, }{7:and }{6:understanding }{8:for me, }{10:and }{9:power to know }{11:for me,}",
     "words": [
       {
         "roman": "viśvaṃ",
-        "gloss": "all, the goodwill of everyone",
+        "gloss": "the goodwill of everyone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -24901,7 +24901,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rakṣā ca no adhi ca deva brūhy adhā ca naḥ śarma yaccha dvibarhāḥ",
-    "english": "{1,4:Both }{0:protect }{2:us }{1,4:and }{6:speak }{3:for us, }{5:God, }{8:and }{7:then }{11:grant }{9:us }{10:shelter, }{12:twofold }{13:in strength.}",
+    "english": "{5:O God }{12:of twofold }{13:strength, }{0:protect }{2:us }{1,4:and }{6:speak }{3:for }{2:us, }{8:and }{7:then }{11:grant }{9:us }{10:shelter.}",
     "words": [
       {
         "roman": "rakṣā",
@@ -34085,7 +34085,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śyāmaṃ",
-        "gloss": "dark metal, bronze",
+        "gloss": "dark metal",
         "concept_key": "",
         "preserve_in_english": false
       },

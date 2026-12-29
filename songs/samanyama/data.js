@@ -250,7 +250,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃsāra",
-        "gloss": "the round of birth and death"
+        "gloss": "the round of birth and death, with an echo of married life"
       },
       {
         "roman": "bandhaṃbu",

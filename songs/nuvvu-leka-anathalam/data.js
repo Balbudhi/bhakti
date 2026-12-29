@@ -440,7 +440,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ika nī parīkṣaku mēmāgalēmu",
-    "english": "{1:Your }{2:test }{3:we cannot stand }{0:any longer.}",
+    "english": "{3:We cannot hold out }{2:under }{1:your }{2:test }{0:any longer.}",
     "words": [
       {
         "roman": "ika",
@@ -462,7 +462,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mēmāgalēmu",
-        "gloss": "we cannot wait",
+        "gloss": "we cannot hold out",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1328,7 +1328,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "guru nānakainā guru gōvindainā gurudvāramainā nī dvārakēnani nī bhaktulaināmu sāyi",
-    "english": "{0:Guru }{1:Nānak or }{2:Guru }{3:Govind, }{4:even the gurdwara }{5:is your }{6:Dvārakā, we believed. }{7:Your }{8:devotees we became, }{9:Sāyi.}",
+    "english": "{0:Guru }{1:Nānak or }{2:Guru }{3:Govind, }{4:even the gurdwara }{5:is your }{6:own Dvārakā, we believed. }{7:Your }{8:devotees we became, }{9:Sāyi.}",
     "words": [
       {
         "roman": "guru",
@@ -1368,7 +1368,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dvārakēnani",
-        "gloss": "believing it is Dvārakā, Kṛṣṇa’s city",
+        "gloss": "believing it is Dvārakā itself, Kṛṣṇa’s city, evoking Sāyi’s mosque Dvārakāmāī",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -342,7 +342,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mellamellane vicci mēlukonavēlayyā",
-    "english": "{0:gently, gently}{1: open them}{2: and wake,}{3: Lord.}",
+    "english": "{2:won’t you}{0: gently, gently}{1: open them}{2: and wake,}{3: Lord?}",
     "words": [
       {
         "roman": "mellamellane",

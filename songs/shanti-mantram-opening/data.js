@@ -200,7 +200,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saha vīryaṃ karavāvahai",
-    "english": "{0:together }{2:may we two do }{1:heroic work;}",
+    "english": "{0:together }{2:may we two build }{1:the strength that learning gives;}",
     "words": [
       {
         "roman": "saha",
@@ -210,13 +210,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vīryaṃ",
-        "gloss": "heroic strength, the power that learning gives",
+        "gloss": "strength, the power that learning gives: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karavāvahai",
-        "gloss": "may we two bring about",
+        "gloss": "may we two bring about: first person dual",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1040,7 +1040,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tvam eva pratyakṣaṃ brahmāsi",
-    "english": "{0:You }{1:alone }{4:are }{3:Brahman }{2:before our eyes;}",
+    "english": "{0:You }{1:alone }{4:are }{3:Brahman, }{2:directly present to us;}",
     "words": [
       {
         "roman": "tvam",
@@ -1056,7 +1056,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pratyakṣaṃ",
-        "gloss": "before our eyes, directly perceived",
+        "gloss": "directly perceptible, present to our senses",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1112,7 +1112,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tvām eva pratyakṣaṃ brahma vadiṣyāmi",
-    "english": "{0:you }{1:alone }{4:I will proclaim }{3:Brahman }{2:before our eyes.}",
+    "english": "{4:I will proclaim }{0:you }{1:alone }{3:as Brahman, }{2:directly present to us.}",
     "words": [
       {
         "roman": "tvām",
@@ -1128,7 +1128,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pratyakṣaṃ",
-        "gloss": "before our eyes, directly perceived",
+        "gloss": "directly perceptible, present to our senses",
         "concept_key": "",
         "preserve_in_english": false
       },

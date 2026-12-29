@@ -660,6 +660,210 @@
       "reason": "Gita Press 81, Ayodhyākāṇḍa opening 1. The opening Sanskrit verse runs from yasyāṅke to pātu mām, including the repeated final invocation. The Braj refrain begins with ḍamarū. Both praise Śiva.",
       "sourceHash": "e07899038a75a37372b1505e3424a9de586c42759b1613057990829647674a84",
       "reviewHash": "9fa13936bee9f078cd3d0edec884a1c6b76951ea98527a546bb8f659ae77dea7"
+    },
+    "jin-prem-kiyo": {
+      "priorLanguages": [
+        "Punjabi"
+      ],
+      "languages": [
+        "Braj"
+      ],
+      "priorStarts": [
+        [0, "pa"]
+      ],
+      "starts": [
+        [0, "bra"]
+      ],
+      "reason": "Akāl Ustat 9 (29) is written in Gurmukhi here. Kahā bhayo, doū locan, baiṭhi rahio, phirio, gayo and the refrain’s kīo and pāio belong to one Braj stanza. The fragments and returns are drawn from the same verse on attaining the Lord through love.",
+      "sourceHash": "59b2369ae2a2c5605fa169b8d7e815a4542cd643ee49dd048e089ae2c469151d",
+      "reviewHash": "0b41a860e33fa2fdd50e0a0e2015de513791d9280707122519ab2b00be4e7ab8"
+    },
+    "sankat-mochan-naam-tiharo": {
+      "priorLanguages": [
+        "Awadhi"
+      ],
+      "languages": [
+        "Braj"
+      ],
+      "priorStarts": [
+        [0, ""]
+      ],
+      "starts": [
+        [0, "bra"]
+      ],
+      "reason": "The eight stanzas and their answering refrain form one Braj hymn. Liyo, bhayo and diyo occur alongside the constructions tāhi soṃ and tumasoṃ, the future bacihau and the possessives tihāro and hamāro. The petition addresses Hanumān throughout.",
+      "sourceHash": "d7c5fe9baed78856082fbe3504fc67759a2bdfa7c121979cea2575e43e3137ad",
+      "reviewHash": "62ac52664524178f3eb03d765fe60de60417a445e1988b74096399a7008fa2bb"
+    },
+    "mujhe-apni-sharan-mein-le-lo-maa": {
+      "priorLanguages": [
+        "Hindi"
+      ],
+      "languages": [
+        "Hindi",
+        "Punjabi"
+      ],
+      "priorStarts": [
+        [0, "hi"]
+      ],
+      "starts": [
+        [0, "pa"],
+        [1, "hi"],
+        [93, "pa"],
+        [94, "hi"]
+      ],
+      "reason": "The Punjabi genitive dā in Jaikārā Śerāvālī dā marks the call at both ends. Bol sacce darbār kī jay replies in Hindi each time. The intervening Hindi verses ask the same Mother for shelter.",
+      "sourceHash": "24447908beb842f0e00611523c22573aa619594746cf565f75cf2a37cfc39079",
+      "reviewHash": "893fab83e49df8e856b36d5c84063eaed10a953bcfc85248e172429dc5915f7d"
+    },
+    "benti-chaupai": {
+      "priorLanguages": [
+        "Punjabi"
+      ],
+      "languages": [
+        "Punjabi",
+        "Braj"
+      ],
+      "priorStarts": [
+        [0, "pa"]
+      ],
+      "starts": [
+        [0, "pa"],
+        [1, "bra"]
+      ],
+      "reason": "Keep the received label for the Pātisāhī 10 rubric. The prayer in Caritropākhyān 404, stanzas 377–401, follows Braj grammar in Gurmukhi script. Compare moro, tumahi chāḍi, jo bar cahoṃ su tum te pāūṃ, sivakan ko, bhayo and tihāro. The plea for protection continues to the final line.",
+      "sourceHash": "ba2eebbacbdaa507b8a548535377f6fcc916890de4fb416d38b6ff0303ca1fdf",
+      "reviewHash": "396c571b298bbaed13577e9d02bc51b7cc2cc0cdabae5e8d997ac0030eb01d31"
+    },
+    "choti-choti-gaiya-chote-chote-gwal": {
+      "priorLanguages": [
+        "Hindi",
+        "Braj"
+      ],
+      "languages": [
+        "Hindi",
+        "Braj"
+      ],
+      "priorStarts": [
+        [0, "hi"]
+      ],
+      "starts": [
+        [0, "hi"],
+        [1, "bra"],
+        [2, "hi"],
+        [3, "bra"],
+        [4, "hi"],
+        [5, "bra"],
+        [6, "hi"],
+        [7, "bra"],
+        [8, "hi"],
+        [9, "bra"],
+        [11, "hi"],
+        [12, "bra"],
+        [13, "hi"],
+        [14, "bra"],
+        [16, "hi"],
+        [17, "bra"],
+        [18, "hi"],
+        [19, "bra"],
+        [21, "hi"],
+        [22, "bra"],
+        [23, "hi"],
+        [24, "bra"],
+        [28, "hi"],
+        [29, "bra"],
+        [31, "hi"],
+        [32, "bra"]
+      ],
+      "reason": "Keep the shared descriptions of cows, cowherds and the grove under Hindi. Choṭo so mero marks the Braj response in both voices. Mero recurs in each verse, with bajāve, racāve and khāve. The paired khāve and pīve already begin this construction before the butter line. The same child Kṛṣṇa is praised throughout.",
+      "sourceHash": "b28d85a8baa3c7950abd0adae93bb30089cdf89da4c29f7ddc0e1968cb07d14d",
+      "reviewHash": "f497266f87db48629ad46f2ae42ce17bc5a48653beb4eefdff59c08d60e7af3b"
+    },
+    "jai-ganesh-jai-ganesh-pyare": {
+      "priorLanguages": [
+        "Hindi"
+      ],
+      "languages": [
+        "Braj"
+      ],
+      "priorStarts": [
+        [0, "hi"]
+      ],
+      "starts": [
+        [0, "bra"]
+      ],
+      "reason": "Motiyan kī, keśar ko, dou, jo and vāko, duṣṭan and bhaktan, and the closing tihāre connect all four stanzas in Braj. The short refrain and repeated fragments continue the same praise of Gaṇeśa.",
+      "sourceHash": "16114166099e2290cd036b5e70723d5f23d921c7cdcb6260e84a80cb7710ef6f",
+      "reviewHash": "6ec01f93ebf1d15b0b9c1bce6445f24b6f3123fe5c233240cec1ede53f69ade3"
+    },
+    "hanuman": {
+      "priorLanguages": [
+        "Hindi"
+      ],
+      "languages": [
+        "Hindi",
+        "Awadhi"
+      ],
+      "priorStarts": [
+        [0, "hi"]
+      ],
+      "starts": [
+        [0, "hi"],
+        [25, "awa"],
+        [26, "hi"],
+        [27, "awa"],
+        [29, "hi"]
+      ],
+      "reason": "The Hindi prayer quotes the Awadhi Hanumān Cālīsā at nāsai roga harai saba pīrā twice and Rāma Lakhana Sītā mana basiyā once, from verses 25 and 8. Terā sumirana is the adapted Hindi lead and śaraṇa paṛe kā returns to the Hindi petition to Hanumān.",
+      "sourceHash": "05485a2bf4e770e4318e50cf1dcb1c53a3be56c9b6badd1cd97adc2a17453d7b",
+      "reviewHash": "99dcff6cc58ed13f9e86c413566dbf013de76c1892d93c8d6ff8630d1c8522d7"
+    },
+    "chalo-bulawa-aaya-hai": {
+      "priorLanguages": [
+        "Hindi"
+      ],
+      "languages": [
+        "Hindi",
+        "Punjabi"
+      ],
+      "priorStarts": [
+        [0, "hi"]
+      ],
+      "starts": [
+        [0, "hi"],
+        [9, "pa"],
+        [10, "hi"],
+        [15, "pa"],
+        [16, "hi"],
+        [24, "pa"],
+        [25, "hi"],
+        [26, "pa"],
+        [27, "hi"],
+        [28, "pa"],
+        [29, "hi"],
+        [34, "pa"],
+        [35, "hi"],
+        [42, "pa"],
+        [43, "hi"],
+        [63, "pa"],
+        [64, "hi"],
+        [65, "pa"],
+        [68, "hi"],
+        [69, "pa"],
+        [70, "hi"],
+        [71, "pa"],
+        [72, "hi"],
+        [73, "pa"],
+        [74, "hi"],
+        [75, "pa"],
+        [76, "hi"],
+        [77, "pa"],
+        [78, "hi"],
+        [79, "pa"]
+      ],
+      "reason": "The standalone Jay Mātā Dī responses, including the calls with O, use the Punjabi feminine genitive dī. The line with kahte jāo quotes the cry inside a Hindi instruction. The summons and pilgrimage to Vaiṣṇo Devī remain the subject.",
+      "sourceHash": "e386b721d22dbdb3e8ff2388f82b041d2eb5e6182d622dc39dd4d0cfc3f22510",
+      "reviewHash": "5acc78cb66439ca5129d5984ff965cac4e272c4cab8623812918559e211d5f9b"
     }
   }
 }

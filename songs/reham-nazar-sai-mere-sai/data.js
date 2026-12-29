@@ -709,7 +709,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tan par pahnā hai jholā",
-    "english": "{3:You have }{2:put on }{4:a loose tunic }{1:on }{0:your body.}",
+    "english": "{3:You have }{2:put }{4:a loose tunic }{1:on }{0:your body.}",
     "words": [
       {
         "roman": "tan",

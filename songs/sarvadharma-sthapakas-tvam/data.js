@@ -78,7 +78,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvadharmasthāpakas tvaṃ",
-    "english": "{3:You are }{2:the establisher }{0:of every }{1:dharma,}",
+    "english": "{3:You are }{2:the one who establishes }{0:every }{1:path of faith,}",
     "words": [
       {
         "roman": "sarva",
@@ -88,7 +88,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharma",
-        "gloss": "dharma, path of faith and right living",
+        "gloss": "religious path, a way of faith and practice",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -132,7 +132,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvadharmasvarūpakaḥ",
-    "english": "{2:the very form }{0:of every }{1:dharma,}",
+    "english": "{2:the very form }{0:of every }{1:path of faith,}",
     "words": [
       {
         "roman": "sarva",
@@ -142,7 +142,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharma",
-        "gloss": "dharma, path of faith and right living",
+        "gloss": "religious path, a way of faith and practice",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -558,7 +558,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yo dharmasthāpanarato",
-    "english": "{0:he }{3:gave himself }{2:to establishing }{1:dharma—}",
+    "english": "{0:he who }{3:gave himself }{2:to establishing }{1:religion—}",
     "words": [
       {
         "roman": "yo",
@@ -568,7 +568,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharma",
-        "gloss": "dharma, the law that upholds right living",
+        "gloss": "religion as lived in faith and right conduct",
         "concept_key": "",
         "preserve_in_english": false
       },

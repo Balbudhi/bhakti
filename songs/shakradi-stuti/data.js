@@ -1257,7 +1257,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāpātmanāṃ kṛtadhiyāṃ hṛdayeṣu buddhiḥ",
-    "english": "{1:in those of hearts }{0:given to sin, }{5:discernment }{4:in the hearts }{3:of those whose minds }{2:are trained,}",
+    "english": "{1:in the homes of those who do }{0:evil, }{5:discernment }{4:in the hearts }{3:of those whose minds }{2:are trained,}",
     "words": [
       {
         "roman": "pāp",
@@ -1267,7 +1267,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātmanāṃ",
-        "gloss": "of those whose hearts (are): genitive plural",
+        "gloss": "of those whose nature is bent on: genitive plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1875,7 +1875,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hetuḥ samastajagatāṃ triguṇāpi doṣaiḥ",
-    "english": "{0:Cause }{1:of all }{2:the worlds, }{5:though }{3:threefold }{4:in guṇas, }{6:by faults}",
+    "english": "{0:Cause }{1:of all }{2:the worlds, }{5:though }{4:you embody the }{3:three }{4:strands of Nature, }{6:faults}",
     "words": [
       {
         "roman": "hetuḥ",
@@ -1903,7 +1903,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "guṇ",
-        "gloss": "whose guṇas (are): the strands of Nature, light, passion and darkness",
+        "gloss": "the strands of Nature you embody, light, passion and darkness",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1915,7 +1915,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "doṣaiḥ",
-        "gloss": "by faults, such as passion: instrumental plural",
+        "gloss": "with faults such as attachment: instrumental plural",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1971,7 +1971,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "na jñāyase hariharādibhir apy apārā",
-    "english": "{0:you are never }{1:known; }{6:shoreless }{5:even }{2:to Hari, }{3:Hara }{4:and the rest.}",
+    "english": "{0:are never }{1:seen in you. }{5:Even }{2:to Hari, }{3:Hara }{4:and the rest }{6:you are boundless.}",
     "words": [
       {
         "roman": "na",
@@ -2229,11 +2229,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yasyāḥ samastasuratā samudīraṇena",
-    "english": "{0:You }{3:by whose utterance }{1:the whole }{2:company of gods}",
+    "english": "{3:When }{0:you }{3:are uttered aloud, }{1:the whole }{2:company of gods}",
     "words": [
       {
         "roman": "yasyāḥ",
-        "gloss": "of whom: genitive",
+        "gloss": "of you, the sacred call: genitive",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2295,11 +2295,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tṛptiṃ prayāti sakaleṣu makheṣu devi",
-    "english": "{1:comes }{0:to fulness }{2:in all }{3:sacrifices, }{4:O Goddess,}",
+    "english": "{1:is }{0:satisfied }{2:in every }{3:sacrifice, }{4:O Goddess.}",
     "words": [
       {
         "roman": "tṛptiṃ",
-        "gloss": "fulness, satisfaction: accusative",
+        "gloss": "satisfaction: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2385,7 +2385,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "svāhāsi vai pitṛgaṇasya ca tṛptihetur",
-    "english": "{1:you are }{2:indeed }{0:Svāhā; }{5:and, }{7:cause }{6:of fulness }{4:to the host }{3:of forefathers,}",
+    "english": "{1:You are }{2:indeed }{0:Svāhā, }{5:and }{7:you bring }{6:satisfaction }{4:to the host }{3:of forefathers.}",
     "words": [
       {
         "roman": "svāh",
@@ -2425,13 +2425,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tṛpti",
-        "gloss": "of fulness",
+        "gloss": "satisfaction",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hetur",
-        "gloss": "cause",
+        "gloss": "the cause, she who brings it",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2487,7 +2487,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "uccāryase tvam ata eva janaiḥ svadhā ca",
-    "english": "{3:for this very }{2:reason }{1:you }{0:are uttered }{4:by people }{6:also }{5:as Svadhā.}",
+    "english": "{2:For }{3:this very }{2:reason }{4:people }{0:utter }{1:you }{6:also }{5:as Svadhā.}",
     "words": [
       {
         "roman": "uccāryase",
@@ -3363,7 +3363,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "durgāsi durgabhavasāgaranaur asaṅgā",
-    "english": "{1:you are }{0:Durgā, }{5:boat }{2:on the hard }{4:ocean }{3:of becoming, }{6:yourself without attachment;}",
+    "english": "{1:you are }{0:Durgā, }{5:the boat }{2:on the hard-to-cross }{4:ocean }{3:of birth and death, }{6:yourself unattached;}",
     "words": [
       {
         "roman": "durg",
@@ -3385,7 +3385,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "of becoming, birth and death",
+        "gloss": "of worldly existence through birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4671,7 +4671,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "teṣāṃ yaśāṃsi na ca sīdati dharmavargaḥ",
-    "english": "{0:theirs }{1:are glories, }{3:and }{5:dharma }{6:with all life’s aims }{2:does not }{4:fail them;}",
+    "english": "{0:theirs }{1:are glories, }{3:and }{2:none }{6:of life’s aims, }{5:beginning with right conduct, }{4:fails them;}",
     "words": [
       {
         "roman": "teṣāṃ",
@@ -4705,13 +4705,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharma",
-        "gloss": "what upholds; duty and right",
+        "gloss": "right conduct, the first of life’s aims",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vargaḥ",
-        "gloss": "the group: dharma with life’s other aims",
+        "gloss": "the group of aims in human life",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4965,11 +4965,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dharmyāṇi devi sakalāni sadaiva karmāṇy atyādṛtaḥ pratidinaṃ sukṛtī karoti",
-    "english": "{8:The doer of good, }{1:O Goddess, }{9:does }{2:all }{5:works }{0:that dharma asks, }{4:ever }{3:and always, }{7:day by day, }{6:with deepest reverence,}",
+    "english": "{8:The doer of good, }{1:O Goddess, }{9:performs }{2:all }{5:deeds }{0:that are right, }{4:ever }{3:and always, }{7:day by day, }{6:with deepest reverence,}",
     "words": [
       {
         "roman": "dharmyāṇi",
-        "gloss": "in accord with dharma: accusative plural",
+        "gloss": "in keeping with what is right: accusative plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7431,7 +7431,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "trātaṃ tvayā samaramūrdhani te 'pi hatvā",
-    "english": "{1:you have }{0:saved; }{6:and slaying }{5:even }{4:them }{3:at the head }{2:of battle,}",
+    "english": "{1:you have }{0:saved. }{5:Even }{4:those }{6:you slew }{3:at the forefront }{2:of battle,}",
     "words": [
       {
         "roman": "trātaṃ",
@@ -7459,7 +7459,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "te",
-        "gloss": "them",
+        "gloss": "they, those enemies: nominative plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7527,11 +7527,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nītā divaṃ ripugaṇā bhayam apy apāstam",
-    "english": "{0:you have led }{3:the hosts }{2:of foes }{1:to heaven; }{4:and the fear }{5:too }{6:is cast away}",
+    "english": "{3:the hosts }{2:of foes, }{0:were led by you }{1:to heaven. }{4:The fear }{5:too }{6:is cast away}",
     "words": [
       {
         "roman": "nītā",
-        "gloss": "led: plural",
+        "gloss": "were led: nominative plural",
         "concept_key": "",
         "preserve_in_english": false
       },

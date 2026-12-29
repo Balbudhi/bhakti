@@ -602,7 +602,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "narasiṃha jaya jayatu narakēsarī",
-    "english": "{1:Victory, }{0:Narasiṃha! }{2:Be victorious, }{3:Narakēsarī!}",
+    "english": "{1:Victory, }{0:Narasiṃha! }{2:May }{3:Narakēsarī }{2:triumph!}",
     "words": [
       {
         "roman": "narasiṃha",
@@ -622,7 +622,7 @@ window.SONG_LINES = {
       }
     ],
     "nameTable": false,
-    "grammarNote": "jaya acclamation followed by jayatu third-person benediction; English direct-address shift conventional but both acts preserved."
+    "grammarNote": "Jaya is an acclamation. Jayatu is a third-person singular imperative expressing a wish for victory."
   }
 };
 

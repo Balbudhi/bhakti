@@ -135,7 +135,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "damaya manaḥ śamaya viṣayamṛgatṛṣṇām",
-    "english": "{0:tame }{1:my mind, }{2:still }{4:the deer’s }{5:thirst }{3:for sense-objects;}",
+    "english": "{0:tame }{1:my mind, }{2:still }{5:my thirst }{4,5:for the mirage }{3:of sense pleasures;}",
     "words": [
       {
         "roman": "damaya",
@@ -157,19 +157,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṣaya",
-        "gloss": "the objects of the senses",
+        "gloss": "what the senses enjoy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mṛga",
-        "gloss": "deer",
+        "gloss": "deer, drawn to what looks like water",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tṛṣṇām",
-        "gloss": "thirst; with “deer”, the mirage that thirsty deer run after",
+        "gloss": "thirst. Mṛgatṛṣṇā, “a deer’s thirst”, means a mirage.",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -489,11 +489,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavabhayakhedacchide vande",
-    "english": "{3:which cut off }{0:becoming’s }{1:fear }{2:and weariness, }{4:I revere.}",
+    "english": "{3:which cut away }{1:the fear }{2:and weariness }{0:of birth after birth, }{4:I revere.}",
     "words": [
       {
         "roman": "bhava",
-        "gloss": "becoming; the round of birth and death",
+        "gloss": "birth after birth, the round of worldly life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1017,7 +1017,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "na bhavati kiṃ bhavatiraskāraḥ",
-    "english": "{2:does }{0:not }{4:disdain }{3:for worldly becoming }{1:arise?}",
+    "english": "{2:does }{0:not }{4:disdain }{3:for worldly life }{1:arise?}",
     "words": [
       {
         "roman": "na",
@@ -1039,7 +1039,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "becoming; the round of birth and death",
+        "gloss": "worldly life, with its repeated births",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1245,7 +1245,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavatā bhavatāpabhīto’ham",
-    "english": "{0:by you }{4:am I, }{3:afraid }{1:of becoming’s }{2:burning heat.}",
+    "english": "{0:by you }{4:am I, }{3:who dread }{2:the burning heat }{1:of birth after birth.}",
     "words": [
       {
         "roman": "bhavatā",
@@ -1255,7 +1255,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "becoming; the round of birth and death",
+        "gloss": "birth after birth, the round of worldly life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1267,7 +1267,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhīto",
-        "gloss": "afraid",
+        "gloss": "afraid of, dreading",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1419,11 +1419,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavajaladhimathanamandara",
-    "english": "{3:Mount Mandara }{2:that churns }{1:the ocean }{0:of becoming,}",
+    "english": "{3:Mount Mandara }{2:that churns }{1:the ocean }{0:of birth and death,}",
     "words": [
       {
         "roman": "bhava",
-        "gloss": "becoming; the round of birth and death",
+        "gloss": "the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },

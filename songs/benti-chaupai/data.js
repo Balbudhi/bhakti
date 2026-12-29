@@ -9,7 +9,8 @@ window.SONG_META = {
   "composer": "",
   "ensemble": "",
   "languages": [
-    "Punjabi"
+    "Punjabi",
+    "Braj"
   ],
   "subjectTags": [
     "Nirguṇa",
@@ -136,7 +137,7 @@ window.SONG_LINES = {
   },
   "line-01": {
     "source": "ਹਮਰੀ ਕਰੋ ਹਾਥ ਦੈ ਰੱਛਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਹਮਰੀ",
@@ -207,7 +208,7 @@ window.SONG_LINES = {
   },
   "line-02": {
     "source": "ਪੂਰਨ ਹੋਇ ਚਿੱਤ ਕੀ ਇੱਛਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਪੂਰਨ",
@@ -278,7 +279,7 @@ window.SONG_LINES = {
   },
   "line-03": {
     "source": "ਤਵ ਚਰਨਨ ਮਨ ਰਹੈ ਹਮਾਰਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਤਵ",
@@ -349,7 +350,7 @@ window.SONG_LINES = {
   },
   "line-04": {
     "source": "ਅਪਨਾ ਜਾਨ ਕਰੋ ਪ੍ਰਤਿਪਾਰਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਅਪਨਾ",
@@ -408,7 +409,7 @@ window.SONG_LINES = {
   },
   "line-05": {
     "source": "ਹਮਰੇ ਦੁਸਟ ਸਭੈ ਤੁਮ ਘਾਵਹੁ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਹਮਰੇ",
@@ -479,7 +480,7 @@ window.SONG_LINES = {
   },
   "line-06": {
     "source": "ਆਪੁ ਹਾਥ ਦੈ ਮੋਹਿ ਬਚਾਵਹੁ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਆਪੁ",
@@ -550,7 +551,7 @@ window.SONG_LINES = {
   },
   "line-07": {
     "source": "ਸੁਖੀ ਬਸੈ ਮੋਰੋ ਪਰਿਵਾਰਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸੁਖੀ",
@@ -609,7 +610,7 @@ window.SONG_LINES = {
   },
   "line-08": {
     "source": "ਸੇਵਕ ਸਿੱਖ ਸਭੈ ਕਰਤਾਰਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸੇਵਕ",
@@ -668,7 +669,7 @@ window.SONG_LINES = {
   },
   "line-09": {
     "source": "ਮੋ ਰੱਛਾ ਨਿਜੁ ਕਰ ਦੈ ਕਰਿਯੈ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਮੋ",
@@ -751,7 +752,7 @@ window.SONG_LINES = {
   },
   "line-10": {
     "source": "ਸਭ ਬੈਰਨ ਕੋ ਆਜ ਸੰਘਰਿਯੈ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸਭ",
@@ -822,7 +823,7 @@ window.SONG_LINES = {
   },
   "line-11": {
     "source": "ਪੂਰਨ ਹੋਇ ਹਮਾਰੀ ਆਸਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਪੂਰਨ",
@@ -881,7 +882,7 @@ window.SONG_LINES = {
   },
   "line-12": {
     "source": "ਤੋਰਿ ਭਜਨ ਕੀ ਰਹੈ ਪਿਯਾਸਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਤੋਰਿ",
@@ -952,7 +953,7 @@ window.SONG_LINES = {
   },
   "line-13": {
     "source": "ਤੁਮਹਿ ਛਾਡਿ ਕੋਈ ਅਵਰ ਨ ਧ੍ਯਾਊਂ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਤੁਮਹਿ",
@@ -1035,7 +1036,7 @@ window.SONG_LINES = {
   },
   "line-14": {
     "source": "ਜੋ ਬਰ ਚਹੋਂ ਸੁ ਤੁਮ ਤੇ ਪਾਊਂ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਜੋ",
@@ -1130,7 +1131,7 @@ window.SONG_LINES = {
   },
   "line-15": {
     "source": "ਸੇਵਕ ਸਿੱਖ ਹਮਾਰੇ ਤਾਰੀਅਹਿ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸੇਵਕ",
@@ -1189,7 +1190,7 @@ window.SONG_LINES = {
   },
   "line-16": {
     "source": "ਚੁਨ ਚੁਨ ਸੱਤ੍ਰ ਹਮਾਰੇ ਮਾਰੀਅਹਿ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਚੁਨ",
@@ -1260,7 +1261,7 @@ window.SONG_LINES = {
   },
   "line-17": {
     "source": "ਆਪੁ ਹਾਥ ਦੈ ਮੁਝੈ ਉਬਰਿਯੈ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਆਪੁ",
@@ -1331,7 +1332,7 @@ window.SONG_LINES = {
   },
   "line-18": {
     "source": "ਮਰਨ ਕਾਲ ਕਾ ਤ੍ਰਾਸ ਨਿਵਰਿਯੈ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਮਰਨ",
@@ -1402,7 +1403,7 @@ window.SONG_LINES = {
   },
   "line-19": {
     "source": "ਹੂਜੋ ਸਦਾ ਹਮਾਰੇ ਪੱਛਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਹੂਜੋ",
@@ -1461,7 +1462,7 @@ window.SONG_LINES = {
   },
   "line-20": {
     "source": "ਸ੍ਰੀ ਅਸਿਧੁਜ ਜੂ ਕਰਿਯਹੁ ਰੱਛਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸ੍ਰੀ",
@@ -1532,7 +1533,7 @@ window.SONG_LINES = {
   },
   "line-21": {
     "source": "ਰਾਖਿ ਲੇਹੁ ਮੁਹਿ ਰਾਖਨਹਾਰੇ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਰਾਖਿ",
@@ -1591,7 +1592,7 @@ window.SONG_LINES = {
   },
   "line-22": {
     "source": "ਸਾਹਿਬ ਸੰਤ ਸਹਾਇ ਪਿਯਾਰੇ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸਾਹਿਬ",
@@ -1650,7 +1651,7 @@ window.SONG_LINES = {
   },
   "line-23": {
     "source": "ਦੀਨ ਬੰਧੁ ਦੁਸਟਨ ਕੇ ਹੰਤਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਦੀਨ",
@@ -1721,7 +1722,7 @@ window.SONG_LINES = {
   },
   "line-24": {
     "source": "ਤੁਮ ਹੋ ਪੁਰੀ ਚਤੁਰ ਦਸ ਕੰਤਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਤੁਮ",
@@ -1804,7 +1805,7 @@ window.SONG_LINES = {
   },
   "line-25": {
     "source": "ਕਾਲ ਪਾਇ ਬ੍ਰਹਮਾ ਬਪੁ ਧਰਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਕਾਲ",
@@ -1875,7 +1876,7 @@ window.SONG_LINES = {
   },
   "line-26": {
     "source": "ਕਾਲ ਪਾਇ ਸਿਵਜੂ ਅਵਤਰਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਕਾਲ",
@@ -1934,7 +1935,7 @@ window.SONG_LINES = {
   },
   "line-27": {
     "source": "ਕਾਲ ਪਾਇ ਕਰਿ ਬਿਸਨ ਪ੍ਰਕਾਸਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਕਾਲ",
@@ -2005,7 +2006,7 @@ window.SONG_LINES = {
   },
   "line-28": {
     "source": "ਸਕਲ ਕਾਲ ਕਾ ਕੀਯਾ ਤਮਾਸਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸਕਲ",
@@ -2076,7 +2077,7 @@ window.SONG_LINES = {
   },
   "line-29": {
     "source": "ਜਵਨ ਕਾਲ ਜੋਗੀ ਸਿਵ ਕੀਯੋ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਜਵਨ",
@@ -2147,7 +2148,7 @@ window.SONG_LINES = {
   },
   "line-30": {
     "source": "ਬੇਦ ਰਾਜ ਬ੍ਰਹਮਾ ਜੂ ਥੀਯੋ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਬੇਦ",
@@ -2218,7 +2219,7 @@ window.SONG_LINES = {
   },
   "line-31": {
     "source": "ਜਵਨ ਕਾਲ ਸਭ ਲੋਕ ਸਵਾਰਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਜਵਨ",
@@ -2289,7 +2290,7 @@ window.SONG_LINES = {
   },
   "line-32": {
     "source": "ਨਮਸਕਾਰ ਹੈ ਤਾਹਿ ਹਮਾਰਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਨਮਸਕਾਰ",
@@ -2348,7 +2349,7 @@ window.SONG_LINES = {
   },
   "line-33": {
     "source": "ਜਵਨ ਕਾਲ ਸਭ ਜਗਤ ਬਨਾਯੋ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਜਵਨ",
@@ -2419,7 +2420,7 @@ window.SONG_LINES = {
   },
   "line-34": {
     "source": "ਦੇਵ ਦੈਤ ਜੱਛਨ ਉਪਜਾਯੋ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਦੇਵ",
@@ -2478,7 +2479,7 @@ window.SONG_LINES = {
   },
   "line-35": {
     "source": "ਆਦਿ ਅੰਤਿ ਏਕੈ ਅਵਤਾਰਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਆਦਿ",
@@ -2537,7 +2538,7 @@ window.SONG_LINES = {
   },
   "line-36": {
     "source": "ਸੋਈ ਗੁਰੂ ਸਮਝਿਯਹੁ ਹਮਾਰਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸੋਈ",
@@ -2596,7 +2597,7 @@ window.SONG_LINES = {
   },
   "line-37": {
     "source": "ਨਮਸਕਾਰ ਤਿਸ ਹੀ ਕੋ ਹਮਾਰੀ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਨਮਸਕਾਰ",
@@ -2667,7 +2668,7 @@ window.SONG_LINES = {
   },
   "line-38": {
     "source": "ਸਕਲ ਪ੍ਰਜਾ ਜਿਨ ਆਪ ਸਵਾਰੀ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸਕਲ",
@@ -2738,7 +2739,7 @@ window.SONG_LINES = {
   },
   "line-39": {
     "source": "ਸਿਵਕਨ ਕੋ ਸਿਵਗੁਨ ਸੁਖ ਦੀਯੋ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸਿਵਕਨ",
@@ -2809,7 +2810,7 @@ window.SONG_LINES = {
   },
   "line-40": {
     "source": "ਸੱਤ੍ਰੁਨ ਕੋ ਪਲ ਮੋ ਬਧ ਕੀਯੋ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸੱਤ੍ਰੁਨ",
@@ -2892,7 +2893,7 @@ window.SONG_LINES = {
   },
   "line-41": {
     "source": "ਘਟ ਘਟ ਕੇ ਅੰਤਰ ਕੀ ਜਾਨਤ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਘਟ",
@@ -2975,7 +2976,7 @@ window.SONG_LINES = {
   },
   "line-42": {
     "source": "ਭਲੇ ਬੁਰੇ ਕੀ ਪੀਰ ਪਛਾਨਤ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਭਲੇ",
@@ -3046,7 +3047,7 @@ window.SONG_LINES = {
   },
   "line-43": {
     "source": "ਚੀਟੀ ਤੇ ਕੁੰਚਰ ਅਸਥੂਲਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਚੀਟੀ",
@@ -3105,7 +3106,7 @@ window.SONG_LINES = {
   },
   "line-44": {
     "source": "ਸਭ ਪਰ ਕ੍ਰਿਪਾ ਦ੍ਰਿਸਟਿ ਕਰਿ ਫੂਲਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸਭ",
@@ -3188,7 +3189,7 @@ window.SONG_LINES = {
   },
   "line-45": {
     "source": "ਸੰਤਨ ਦੁਖ ਪਾਏ ਤੇ ਦੁਖੀ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸੰਤਨ",
@@ -3259,7 +3260,7 @@ window.SONG_LINES = {
   },
   "line-46": {
     "source": "ਸੁਖ ਪਾਏ ਸਾਧੁਨ ਕੇ ਸੁਖੀ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸੁਖ",
@@ -3330,7 +3331,7 @@ window.SONG_LINES = {
   },
   "line-47": {
     "source": "ਏਕ ਏਕ ਕੀ ਪੀਰ ਪਛਾਨੈ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਏਕ",
@@ -3401,7 +3402,7 @@ window.SONG_LINES = {
   },
   "line-48": {
     "source": "ਘਟ ਘਟ ਕੇ ਪਟ ਪਟ ਕੀ ਜਾਨੈ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਘਟ",
@@ -3496,7 +3497,7 @@ window.SONG_LINES = {
   },
   "line-49": {
     "source": "ਜਬ ਉਦਕਰਖ ਕਰਾ ਕਰਤਾਰਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਜਬ",
@@ -3555,7 +3556,7 @@ window.SONG_LINES = {
   },
   "line-50": {
     "source": "ਪ੍ਰਜਾ ਧਰਤ ਤਬ ਦੇਹ ਅਪਾਰਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਪ੍ਰਜਾ",
@@ -3626,7 +3627,7 @@ window.SONG_LINES = {
   },
   "line-51": {
     "source": "ਜਬ ਆਕਰਖ ਕਰਤ ਹੋ ਕਬਹੂੰ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਜਬ",
@@ -3697,7 +3698,7 @@ window.SONG_LINES = {
   },
   "line-52": {
     "source": "ਤੁਮ ਮੈ ਮਿਲਤ ਦੇਹ ਧਰ ਸਭਹੂੰ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਤੁਮ",
@@ -3780,7 +3781,7 @@ window.SONG_LINES = {
   },
   "line-53": {
     "source": "ਜੇਤੇ ਬਦਨ ਸ੍ਰਿਸਟਿ ਸਭ ਧਾਰੈ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਜੇਤੇ",
@@ -3851,7 +3852,7 @@ window.SONG_LINES = {
   },
   "line-54": {
     "source": "ਆਪੁ ਆਪੁਨੀ ਬੂਝਿ ਉਚਾਰੈ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਆਪੁ",
@@ -3910,7 +3911,7 @@ window.SONG_LINES = {
   },
   "line-55": {
     "source": "ਤੁਮ ਸਭਹੀ ਤੇ ਰਹਤ ਨਿਰਾਲਮ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਤੁਮ",
@@ -3981,7 +3982,7 @@ window.SONG_LINES = {
   },
   "line-56": {
     "source": "ਜਾਨਤ ਬੇਦ ਭੇਦ ਅਰੁ ਆਲਮ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਜਾਨਤ",
@@ -4052,7 +4053,7 @@ window.SONG_LINES = {
   },
   "line-57": {
     "source": "ਨਿਰੰਕਾਰ ਨ੍ਰਿਬਿਕਾਰ ਨਿਰਲੰਭ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਨਿਰੰਕਾਰ",
@@ -4099,7 +4100,7 @@ window.SONG_LINES = {
   },
   "line-58": {
     "source": "ਆਦਿ ਅਨੀਲ ਅਨਾਦਿ ਅਸੰਭ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਆਦਿ",
@@ -4158,7 +4159,7 @@ window.SONG_LINES = {
   },
   "line-59": {
     "source": "ਤਾ ਕਾ ਮੂੜ੍ਹ ਉਚਾਰਤ ਭੇਦਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਤਾ",
@@ -4229,7 +4230,7 @@ window.SONG_LINES = {
   },
   "line-60": {
     "source": "ਜਾ ਕੋ ਭੇਵ ਨ ਪਾਵਤ ਬੇਦਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਜਾ",
@@ -4312,7 +4313,7 @@ window.SONG_LINES = {
   },
   "line-61": {
     "source": "ਤਾ ਕੌ ਕਰਿ ਪਾਹਨ ਅਨੁਮਾਨਤ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਤਾ",
@@ -4383,7 +4384,7 @@ window.SONG_LINES = {
   },
   "line-62": {
     "source": "ਮਹਾ ਮੂੜ੍ਹ ਕਛੁ ਭੇਦ ਨ ਜਾਨਤ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਮਹਾ",
@@ -4466,7 +4467,7 @@ window.SONG_LINES = {
   },
   "line-63": {
     "source": "ਮਹਾਦੇਵ ਕੌ ਕਹਤ ਸਦਾ ਸਿਵ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਮਹਾਦੇਵ",
@@ -4537,7 +4538,7 @@ window.SONG_LINES = {
   },
   "line-64": {
     "source": "ਨਿਰੰਕਾਰ ਕਾ ਚੀਨਤ ਨਹਿ ਭਿਵ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਨਿਰੰਕਾਰ",
@@ -4608,7 +4609,7 @@ window.SONG_LINES = {
   },
   "line-65": {
     "source": "ਆਪੁ ਆਪੁਨੀ ਬੁਧਿ ਹੈ ਜੇਤੀ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਆਪੁ",
@@ -4679,7 +4680,7 @@ window.SONG_LINES = {
   },
   "line-66": {
     "source": "ਬਰਨਤ ਭਿੰਨ ਭਿੰਨ ਤੁਹਿ ਤੇਤੀ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਬਰਨਤ",
@@ -4750,7 +4751,7 @@ window.SONG_LINES = {
   },
   "line-67": {
     "source": "ਤੁਮਰਾ ਲਖਾ ਨ ਜਾਇ ਪਸਾਰਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਤੁਮਰਾ",
@@ -4821,7 +4822,7 @@ window.SONG_LINES = {
   },
   "line-68": {
     "source": "ਕਿਹ ਬਿਧਿ ਸਜਾ ਪ੍ਰਥਮ ਸੰਸਾਰਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਕਿਹ",
@@ -4892,7 +4893,7 @@ window.SONG_LINES = {
   },
   "line-69": {
     "source": "ਏਕੈ ਰੂਪ ਅਨੂਪ ਸਰੂਪਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਏਕੈ",
@@ -4951,7 +4952,7 @@ window.SONG_LINES = {
   },
   "line-70": {
     "source": "ਰੰਕ ਭਯੋ ਰਾਵ ਕਹੀ ਭੂਪਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਰੰਕ",
@@ -5022,7 +5023,7 @@ window.SONG_LINES = {
   },
   "line-71": {
     "source": "ਅੰਡਜ ਜੇਰਜ ਸੇਤਜ ਕੀਨੀ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਅੰਡਜ",
@@ -5081,7 +5082,7 @@ window.SONG_LINES = {
   },
   "line-72": {
     "source": "ਉਤਭੁਜ ਖਾਨਿ ਬਹੁਰਿ ਰਚਿ ਦੀਨੀ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਉਤਭੁਜ",
@@ -5152,7 +5153,7 @@ window.SONG_LINES = {
   },
   "line-73": {
     "source": "ਕਹੂੰ ਫੂਲਿ ਰਾਜਾ ਹ੍ਵੈ ਬੈਠਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਕਹੂੰ",
@@ -5223,7 +5224,7 @@ window.SONG_LINES = {
   },
   "line-74": {
     "source": "ਕਹੂੰ ਸਿਮਟਿ ਭਯੋ ਸੰਕਰ ਇਕੈਠਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਕਹੂੰ",
@@ -5288,7 +5289,7 @@ window.SONG_LINES = {
   },
   "line-75": {
     "source": "ਸਗਰੀ ਸ੍ਰਿਸਟਿ ਦਿਖਾਇ ਅਚੰਭਵ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸਗਰੀ",
@@ -5347,7 +5348,7 @@ window.SONG_LINES = {
   },
   "line-76": {
     "source": "ਆਦਿ ਜੁਗਾਦਿ ਸਰੂਪ ਸੁਯੰਭਵ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਆਦਿ",
@@ -5406,7 +5407,7 @@ window.SONG_LINES = {
   },
   "line-77": {
     "source": "ਅਬ ਰੱਛਾ ਮੇਰੀ ਤੁਮ ਕਰੋ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਅਬ",
@@ -5477,7 +5478,7 @@ window.SONG_LINES = {
   },
   "line-78": {
     "source": "ਸਿੱਖ ਉਬਾਰਿ ਅਸਿੱਖ ਸੰਘਰੋ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸਿੱਖ",
@@ -5536,7 +5537,7 @@ window.SONG_LINES = {
   },
   "line-79": {
     "source": "ਦੁਸਟ ਜਿਤੇ ਉਠਵਤ ਉਤਪਾਤਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਦੁਸਟ",
@@ -5595,7 +5596,7 @@ window.SONG_LINES = {
   },
   "line-80": {
     "source": "ਸਕਲ ਮਲੇਛ ਕਰੋ ਰਣ ਘਾਤਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸਕਲ",
@@ -5666,7 +5667,7 @@ window.SONG_LINES = {
   },
   "line-81": {
     "source": "ਜੇ ਅਸਿਧੁਜ ਤਵ ਸਰਨੀ ਪਰੇ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਜੇ",
@@ -5737,7 +5738,7 @@ window.SONG_LINES = {
   },
   "line-82": {
     "source": "ਤਿਨ ਕੇ ਦੁਸਟ ਦੁਖਿਤ ਹ੍ਵੈ ਮਰੇ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਤਿਨ",
@@ -5820,7 +5821,7 @@ window.SONG_LINES = {
   },
   "line-83": {
     "source": "ਪੁਰਖ ਜਵਨ ਪਗੁ ਪਰੇ ਤਿਹਾਰੇ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਪੁਰਖ",
@@ -5891,7 +5892,7 @@ window.SONG_LINES = {
   },
   "line-84": {
     "source": "ਤਿਨ ਕੇ ਤੁਮ ਸੰਕਟ ਸਭ ਟਾਰੇ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਤਿਨ",
@@ -5974,7 +5975,7 @@ window.SONG_LINES = {
   },
   "line-85": {
     "source": "ਜੋ ਕਲਿ ਕੌ ਇਕ ਬਾਰ ਧਿਐਹੈ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਜੋ",
@@ -6057,7 +6058,7 @@ window.SONG_LINES = {
   },
   "line-86": {
     "source": "ਤਾ ਕੇ ਕਾਲ ਨਿਕਟਿ ਨਹਿ ਐਹੈ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਤਾ",
@@ -6140,7 +6141,7 @@ window.SONG_LINES = {
   },
   "line-87": {
     "source": "ਰੱਛਾ ਹੋਇ ਤਾਹਿ ਸਭ ਕਾਲਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਰੱਛਾ",
@@ -6211,7 +6212,7 @@ window.SONG_LINES = {
   },
   "line-88": {
     "source": "ਦੁਸਟ ਅਰਿਸਟ ਟਰੈਂ ਤਤਕਾਲਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਦੁਸਟ",
@@ -6270,7 +6271,7 @@ window.SONG_LINES = {
   },
   "line-89": {
     "source": "ਕ੍ਰਿਪਾ ਦ੍ਰਿਸਟਿ ਤਨ ਜਾਹਿ ਨਿਹਰਿਹੋ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਕ੍ਰਿਪਾ",
@@ -6341,7 +6342,7 @@ window.SONG_LINES = {
   },
   "line-90": {
     "source": "ਤਾ ਕੇ ਤਾਪ ਤਨਕ ਮੋ ਹਰਿਹੋ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਤਾ",
@@ -6424,7 +6425,7 @@ window.SONG_LINES = {
   },
   "line-91": {
     "source": "ਰਿੱਧਿ ਸਿੱਧਿ ਘਰ ਮੋ ਸਭ ਹੋਈ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਰਿੱਧਿ",
@@ -6507,7 +6508,7 @@ window.SONG_LINES = {
   },
   "line-92": {
     "source": "ਦੁਸਟ ਛਾਹ ਛ੍ਵੈ ਸਕੈ ਨ ਕੋਈ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਦੁਸਟ",
@@ -6590,7 +6591,7 @@ window.SONG_LINES = {
   },
   "line-93": {
     "source": "ਏਕ ਬਾਰ ਜਿਨ ਤੁਮੈ ਸੰਭਾਰਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਏਕ",
@@ -6661,7 +6662,7 @@ window.SONG_LINES = {
   },
   "line-94": {
     "source": "ਕਾਲ ਫਾਸ ਤੇ ਤਾਹਿ ਉਬਾਰਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਕਾਲ",
@@ -6732,7 +6733,7 @@ window.SONG_LINES = {
   },
   "line-95": {
     "source": "ਜਿਨ ਨਰ ਨਾਮ ਤਿਹਾਰੋ ਕਹਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਜਿਨ",
@@ -6803,7 +6804,7 @@ window.SONG_LINES = {
   },
   "line-96": {
     "source": "ਦਾਰਿਦ ਦੁਸਟ ਦੋਖ ਤੇ ਰਹਾ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਦਾਰਿਦ",
@@ -6874,7 +6875,7 @@ window.SONG_LINES = {
   },
   "line-97": {
     "source": "ਖੜਗ ਕੇਤ ਮੈ ਸਰਣਿ ਤਿਹਾਰੀ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਖੜਗ",
@@ -6945,7 +6946,7 @@ window.SONG_LINES = {
   },
   "line-98": {
     "source": "ਆਪੁ ਹਾਥ ਦੈ ਲੇਹੁ ਉਬਾਰੀ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਆਪੁ",
@@ -7016,7 +7017,7 @@ window.SONG_LINES = {
   },
   "line-99": {
     "source": "ਸਰਬ ਠੌਰ ਮੋ ਹੋਹੁ ਸਹਾਈ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਸਰਬ",
@@ -7087,7 +7088,7 @@ window.SONG_LINES = {
   },
   "line-100": {
     "source": "ਦੁਸਟ ਦੋਖ ਤੇ ਲੇਹੁ ਬਚਾਈ ॥",
-    "sourceLanguage": "pa",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "ਦੁਸਟ",

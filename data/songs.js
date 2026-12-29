@@ -4456,7 +4456,7 @@ window.BHAKTI_SONGS = [
     "title": "Jin Prem Kīo",
     "credit": "Gurū Gobind Siṅgh · Bhai Harjinder Singh (Srinagar Wale)",
     "languageTags": [
-      "Punjabi"
+      "Braj"
     ],
     "subjectTags": [
       "Gurbāṇī"
@@ -10067,7 +10067,7 @@ window.BHAKTI_SONGS = [
     "title": "Saṅkaṭamocana Nāma Tihāro",
     "credit": "Tulsīdās · Hari Om Sharan · Murli Manohar Swarup",
     "languageTags": [
-      "Awadhi"
+      "Braj"
     ],
     "subjectTags": [
       "Hanumān"
@@ -10159,35 +10159,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 126
   },
   {
-    "slug": "hanuman",
-    "queueId": "a5146764",
-    "title": "Maṅgala Mūrati Rāma Dulāre",
-    "credit": "Hari Om Sharan · Murli Manohar Swarup",
-    "languageTags": [
-      "Hindi"
-    ],
-    "subjectTags": [
-      "Hanumān"
-    ],
-    "searchAliases": [
-      "Rama",
-      "Hari Om Sharan",
-      "Murli Manohar Swarup",
-      "Hanuman"
-    ],
-    "writer": "Hari Om Sharan",
-    "singer": "Hari Om Sharan",
-    "composer": "Murli Manohar Swarup",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/hanuman.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Hanumān",
-    "queueNumber": 58
-  },
-  {
     "slug": "aarti-kijai-hanuman-lala-ki-hari-om-sharan",
     "queueId": "f73d84c2",
     "title": "Āratī Kījai Hanumān Lalā Kī",
@@ -10256,6 +10227,36 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Hanumān",
     "queueNumber": 2
+  },
+  {
+    "slug": "hanuman",
+    "queueId": "a5146764",
+    "title": "Maṅgala Mūrati Rāma Dulāre",
+    "credit": "Hari Om Sharan · Murli Manohar Swarup",
+    "languageTags": [
+      "Hindi",
+      "Awadhi"
+    ],
+    "subjectTags": [
+      "Hanumān"
+    ],
+    "searchAliases": [
+      "Rama",
+      "Hari Om Sharan",
+      "Murli Manohar Swarup",
+      "Hanuman"
+    ],
+    "writer": "Hari Om Sharan",
+    "singer": "Hari Om Sharan",
+    "composer": "Murli Manohar Swarup",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/hanuman.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Hanumān",
+    "queueNumber": 58
   },
   {
     "slug": "hanuman-chalisa",
@@ -16226,7 +16227,8 @@ window.BHAKTI_SONGS = [
     "title": "Calo Bulāvā Āyā Hai",
     "credit": "Anand Bakshi · Mahendra Kapoor & Asha Bhosle & Narendra Chanchal · Laxmikant–Pyarelal",
     "languageTags": [
-      "Hindi"
+      "Hindi",
+      "Punjabi"
     ],
     "subjectTags": [
       "Śakti",
@@ -16429,7 +16431,8 @@ window.BHAKTI_SONGS = [
     "title": "Mujhe Apanī Śaraṇ Mẽ Le Lo Mā̃",
     "credit": "Narendra Chanchal · Maninder Ji",
     "languageTags": [
-      "Hindi"
+      "Hindi",
+      "Punjabi"
     ],
     "subjectTags": [
       "Vaiṣṇo Devī",
@@ -22835,7 +22838,8 @@ window.BHAKTI_SONGS = [
     "title": "Bentī Caupaī",
     "credit": "Gurū Gobind Siṅgh · Rajinder Singh",
     "languageTags": [
-      "Punjabi"
+      "Punjabi",
+      "Braj"
     ],
     "subjectTags": [
       "Nirguṇa",
@@ -28117,7 +28121,7 @@ window.BHAKTI_SONGS = [
     "title": "Jaya Gaṇeśa Jaya Gaṇeśa Pyāre",
     "credit": "Tulsīdās · Shruti Sadolikar",
     "languageTags": [
-      "Hindi"
+      "Braj"
     ],
     "subjectTags": [
       "Gaṇeśa"
@@ -34974,4 +34978,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "b04e546ecda45251a81d3492a9ccdc2ba4457db9f47209d6d7741b5feb2542ea";
+window.BHAKTI_SHUFFLE_REVISION = "082a775b9dc90d030a719d826bfc1c439d6daa52e6d087e9f28ea1a6fa57a5e4";

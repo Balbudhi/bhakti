@@ -7,7 +7,7 @@ window.SONG_META = {
   "singer": "Shruti Sadolikar",
   "composer": "",
   "languages": [
-    "Hindi"
+    "Braj"
   ],
   "subjectTags": [
     "Gaṇeśa"
@@ -33,7 +33,7 @@ window.SONG_META = {
 window.SONG_LINES = {
   "refrain-1": {
     "source": "जय गणेश जय गणेश जय गणेश प्यारे",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "जय",
@@ -128,7 +128,7 @@ window.SONG_LINES = {
   },
   "verse-1a": {
     "source": "एकदन्त अति विशाल शोभित सिन्दूर भाल",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "एकदन्त",
@@ -211,7 +211,7 @@ window.SONG_LINES = {
   },
   "alap-1": {
     "source": "एकदन्त अति विशाल... आ...",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "एकदन्त",
@@ -270,7 +270,7 @@ window.SONG_LINES = {
   },
   "verse-1b": {
     "source": "मोतियन की कण्ठ माल मोतियन की कण्ठ माल नैना रतनारे",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "मोतियन",
@@ -401,7 +401,7 @@ window.SONG_LINES = {
   },
   "verse-2a": {
     "source": "केशर को तिलक भाल कुण्डल दोउ लाल लाल",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "केशर",
@@ -508,7 +508,7 @@ window.SONG_LINES = {
   },
   "verse-2b": {
     "source": "रत्न जड़ित कङ्कण कर रत्न जड़ित कङ्कण कर सोहत हैं न्यारे",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "रत्न",
@@ -651,7 +651,7 @@ window.SONG_LINES = {
   },
   "verse-3a": {
     "source": "तुमको जो धरत ध्यान वाको तुम देत मान",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "तुमको",
@@ -758,7 +758,7 @@ window.SONG_LINES = {
   },
   "verse-3b": {
     "source": "दुष्टन को करत नाश दुष्टन को करत नाश भक्तन रखवारे",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "दुष्टन",
@@ -889,7 +889,7 @@ window.SONG_LINES = {
   },
   "verse-4a": {
     "source": "सुर नर सब लेत नाम पावत वैकुण्ठ धाम",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "सुर",
@@ -996,7 +996,7 @@ window.SONG_LINES = {
   },
   "alap-2": {
     "source": "सुर नर सब लेत नाम... आ...",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "सुर",
@@ -1079,7 +1079,7 @@ window.SONG_LINES = {
   },
   "verse-4b": {
     "source": "तुलसीदास करत मान तुलसीदास करत मान चरण में तिहारे",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "तुलसीदास",
@@ -1198,7 +1198,7 @@ window.SONG_LINES = {
   },
   "alap-chorus": {
     "source": "जय गणेश जय गणेश... आ...",
-    "sourceLanguage": "hi",
+    "sourceLanguage": "bra",
     "sourceWords": [
       {
         "text": "जय",
