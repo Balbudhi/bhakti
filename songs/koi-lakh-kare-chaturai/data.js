@@ -1012,7 +1012,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kare",
-        "gloss": "may use",
+        "gloss": "does, decrees",
         "concept_key": "",
         "preserve_in_english": false
       },

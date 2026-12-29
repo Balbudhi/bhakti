@@ -434,7 +434,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jī rahā hū̃ maĩ tere sumiran mẽ",
-    "english": "{3:I }{1,2:am }{0:living }{6:on }{5:the memory }{4:of you.}",
+    "english": "{3:I }{0,1,2:live }{6:in }{5:remembrance }{4:of you.}",
     "words": [
       {
         "roman": "Jī",
@@ -462,13 +462,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "tere",
-        "gloss": "your",
+        "gloss": "of you",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sumiran",
-        "gloss": "remembrance",
+        "gloss": "devotional remembrance",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1079,7 +1079,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tum hī uddhār karo",
-    "english": "{0:you }{1:alone }{2,3:can rescue me.}",
+    "english": "{0:you }{1:alone, }{2,3:deliver me!}",
     "words": [
       {
         "roman": "Tum",
@@ -1095,13 +1095,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "uddhār",
-        "gloss": "rescue, lifting out",
+        "gloss": "deliverance, rescue",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "karo",
-        "gloss": "do",
+        "gloss": "please grant",
         "concept_key": "",
         "preserve_in_english": false
       }

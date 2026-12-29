@@ -429,6 +429,45 @@ A changed input, witness, or cited sense requires a fresh template and reading.
 A held or stale decision stops the build. Release checks the batch before any
 audio upload and again after assembly. Neither command approves a translation.
 
+### Amending an assessed translation
+
+Edit only the published reader's translation, links, glosses, grammar notes
+or word annotations (`concept_key`, `preserve_in_english`). Compare with HEAD
+before staging. Leave owner-protected readers, spoken passages, source,
+IAST, word divisions, languages, tags and timings to separate review.
+
+```sh
+python3 scripts/song.py amend --inspect SLUG
+python3 scripts/song.py amend /private/review.json
+python3 scripts/song.py amend --apply /private/review.json
+```
+
+Several slugs or files can go together. Every mode checks the selected
+readers against the song contract. A popup must explain its word. For
+example, “Hindu” alone only repeats *hindū*. Inspection and dry runs
+write nothing.
+Keep the JSON file outside the repository. Key it by slug. Each value needs
+the inspection's `binding`, a written `reason` and `lineEvidence` mapping
+every changed line ID to its witness and reason, even for link changes.
+
+Recheck every original feature. Give a `featureDispositions` array, for example
+`{"facet":"themes","id":"theme.grace","factor":1,"disposition":"retain","sourceLineIds":["plea"],"reason":"The singer asks for mercy in the refrain."}`
+as one row. Include the original role for subjects. For a reduction use
+`reduce` with a factor from zero to below one. Keep earlier reductions or lower them further. Use `confirmFeatures` to
+reaffirm still-correct prior rows by unique ID, or `emptyFeatureDisposition`
+with a reason when the assessment has no features. For every subject candidate
+recheck the whole song, then use `confirmDismissals` for still-correct reasons
+(a list of tag names), or `dismiss` mapping tags to fresh reasons. If the tag
+belongs, stop and review it separately. Supply `languageReason` only when
+inspection flags the language review.
+
+Apply checks the whole batch before writing. It updates only the listed
+repair, profile, subject and language records. Their reasons go into Git,
+so keep private paths, working notes and raw evidence out. Check the diff
+and include those paths explicitly when staging. Complete `song.py review`
+and `song.py release` separately. An amendment never supplies passage
+approval or changes the reader, draft, timing or audio.
+
 ## 3. The credits
 
 Resolve poet, singer and composer separately. For each role, use this order and stop

@@ -197,7 +197,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śirḍī vāle Sāī̃ Bābā tumko lākhõ praṇām ho, tumko lākhõ praṇām ho",
-    "english": "{2:O Sāī }{3:Bābā }{0,1:of Śirḍī, }{5:a hundred thousand }{6,7:bows }{4:to you, }{9:a hundred thousand }{10,11:bows }{8:to you!}",
+    "english": "{2:O Sāī }{3:Bābā }{0,1:of Śirḍī, }{5:hundreds of thousands of }{6,7:bows }{4:to you, }{9:hundreds of thousands of }{10,11:bows }{8:to you!}",
     "words": [
       {
         "roman": "Śirḍī",
@@ -322,7 +322,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumko lākhõ praṇām Bābā tumko lākhõ praṇām,",
-    "english": "{1:A hundred thousand }{2:bows }{0:to you, }{3:Bābā, }{5:a hundred thousand }{6:bows }{4:to you!}",
+    "english": "{1:Hundreds of thousands of }{2:bows }{0:to you, }{3:Bābā, }{5:hundreds of thousands of }{6:bows }{4:to you!}",
     "words": [
       {
         "roman": "Tumko",
@@ -2673,7 +2673,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumko lākhõ praṇām Bābā tumko lākhõ praṇām",
-    "english": "{1:A hundred thousand }{2:bows }{0:to you, }{3:Bābā, }{5:a hundred thousand }{6:bows }{4:to you!}",
+    "english": "{1:Hundreds of thousands of }{2:bows }{0:to you, }{3:Bābā, }{5:hundreds of thousands of }{6:bows }{4:to you!}",
     "words": [
       {
         "roman": "Tumko",

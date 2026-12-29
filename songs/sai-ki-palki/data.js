@@ -748,7 +748,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rośanī hai lāla-pīlī, rośanī hai lāla-pīlī, jhūmatā hai bājevālā, phūlamālā koī ḍāle re",
-    "english": "{0:The lights }{1:are }{2:red and yellow, }{3:the lights }{4:are }{5:red and yellow, }{8:the bandsman }{6,7:sways, }{10:someone }{11:throws }{9:garlands of flowers, }{12:oh!}",
+    "english": "{0:The lights }{1:are }{2:red and yellow, }{3:the lights }{4:are }{5:red and yellow, }{8:the bandsman }{6,7:sways, }{10:someone }{11:lays }{9:a garland of flowers, }{12:oh!}",
     "words": [
       {
         "roman": "rośanī",
@@ -818,7 +818,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍāle",
-        "gloss": "puts on",
+        "gloss": "lays",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -939,7 +939,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rośanī hai lāla-pīlī, rośanī hai lāla-pīlī, jhūmatā hai bājevālā, phūlamālā koī ḍāle re, phūlamālā koī ḍāle re",
-    "english": "{0:The lights }{1:are }{2:red and yellow, }{3:the lights }{4:are }{5:red and yellow, }{8:the bandsman }{6,7:sways, }{10:someone }{11:throws }{9:garlands of flowers, }{12:oh, }{14:someone }{15:throws }{13:garlands of flowers, }{16:oh!}",
+    "english": "{0:The lights }{1:are }{2:red and yellow, }{3:the lights }{4:are }{5:red and yellow, }{8:the bandsman }{6,7:sways, }{10:someone }{11:lays }{9:a garland of flowers, }{12:oh, }{14:someone }{15:lays }{13:a garland of flowers, }{16:oh!}",
     "words": [
       {
         "roman": "rośanī",
@@ -1009,7 +1009,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍāle",
-        "gloss": "puts on",
+        "gloss": "lays",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1033,7 +1033,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ḍāle",
-        "gloss": "puts on",
+        "gloss": "lays",
         "concept_key": "",
         "preserve_in_english": false
       },

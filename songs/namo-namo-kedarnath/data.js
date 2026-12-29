@@ -993,13 +993,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mahe",
-        "gloss": "great",
+        "gloss": "great, mahā in Maheśvarā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "śvarā",
-        "gloss": "Lord; Śiva",
+        "gloss": "Lord, īśvara in Maheśvarā; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2943,13 +2943,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "viṣā",
-        "gloss": "poison",
+        "gloss": "poison, viṣa in viṣāmṛt",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mṛt",
-        "gloss": "nectar of immortality",
+        "gloss": "nectar of immortality, amṛt in viṣāmṛt",
         "concept_key": "",
         "preserve_in_english": false
       },

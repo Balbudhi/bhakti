@@ -605,7 +605,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -706,7 +706,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "father",
+        "gloss": "father; affectionate title of Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1122,7 +1122,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "father",
+        "gloss": "father; affectionate title of Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1241,7 +1241,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sāīṁ",
-        "gloss": "holy master",
+        "gloss": "holy master; Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1449,7 +1449,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bābā",
-        "gloss": "father",
+        "gloss": "father; affectionate title of Śirḍī Sāī Bābā",
         "concept_key": "",
         "preserve_in_english": false
       },

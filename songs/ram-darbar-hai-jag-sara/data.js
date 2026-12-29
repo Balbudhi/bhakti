@@ -710,7 +710,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya rāma ramāramanaṃ samanaṃ",
-    "english": "{0:Glory to you, }{1:Rāma, }{3:beloved of }{2:Ramā, }{4:who quell affliction!}",
+    "english": "{0:Glory to you, }{1:Rāma, }{3:beloved of }{2:Ramā, }{4:you who quell}",
     "words": [
       {
         "roman": "jaya",
@@ -738,7 +738,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "samanaṃ",
-        "gloss": "One Who Quells Affliction; Rāma",
+        "gloss": "one who quells the burning pain of birth and death; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -782,7 +782,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhava tāpa bhayākula pāhi janaṃ",
-    "english": "{3:Protect }{4:this servant, }{2:distraught with fear }{1:and the burning pain }{0:of birth and death.}",
+    "english": "{1:the burning pain }{0:of birth and death! }{3:Protect }{4:this servant, }{2:distraught with fear.}",
     "words": [
       {
         "roman": "bhava",

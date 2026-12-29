@@ -188,11 +188,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṃsār hai viṣay nagarī",
-    "english": "{0:The world }{1:is }{3:a city }{2:of delights for the senses.}",
+    "english": "{0:Worldly life }{1:is }{3:a city }{2:of pleasures for the senses.}",
     "words": [
       {
         "roman": "saṃsār",
-        "gloss": "world",
+        "gloss": "worldly life with its entanglements and repeated births",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -204,7 +204,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "viṣay",
-        "gloss": "objects of the senses",
+        "gloss": "pleasures of the senses",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -1146,7 +1146,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum hī gagan ho tum hī agan ho",
-    "english": "{0,1:You }{3:are }{2:the sky, }{4,5:you }{7:are }{6:the fire,}",
+    "english": "{0:You }{1:alone }{3:are }{2:the sky, }{4:you }{5:alone }{7:are }{6:the fire,}",
     "words": [
       {
         "roman": "tum",
@@ -1702,7 +1702,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tum bhav-bhañjan śubhkārī ho",
-    "english": "{0:You }{3:are }{1:the breaker of this world’s bonds, }{2:the bringer of good;}",
+    "english": "{0:You }{1,3:break the bonds of birth and death }{2:and bring us good.}",
     "words": [
       {
         "roman": "tum",
@@ -1712,7 +1712,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhav-bhañjan",
-        "gloss": "breaker of the bonds of this world",
+        "gloss": "breaker of the bonds of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1761,11 +1761,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhav-sāgar tum pār karāvo",
-    "english": "{1,3:carry us }{2:across }{0:the ocean of this world.}",
+    "english": "{1,3:Carry us }{2:across }{0:the ocean of birth and death.}",
     "words": [
       {
         "roman": "bhav-sāgar",
-        "gloss": "ocean of this world",
+        "gloss": "ocean of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1783,7 +1783,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karāvo",
-        "gloss": "take",
+        "gloss": "carry us",
         "concept_key": "",
         "preserve_in_english": false
       }

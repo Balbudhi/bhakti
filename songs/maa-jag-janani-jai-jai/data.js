@@ -283,7 +283,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhayahāriṇi bhavatāriṇi bhayahāriṇi bhavatāriṇi bhavabhāmini jaya jaya",
-    "english": "{0:You who take away fear, }{1:who carry us across this world, }{2:who take away fear, }{3:who carry us across this world, }{4:radiant wife of Bhava, }{5:victory, }{6:victory!}",
+    "english": "{0:You who take away fear, }{1:who carry us beyond birth and death, }{2:who take away fear, }{3:who carry us beyond birth and death, }{4:radiant wife of Bhava, }{5:victory, }{6:victory!}",
     "words": [
       {
         "roman": "Bhayahāriṇi",
@@ -293,7 +293,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavatāriṇi",
-        "gloss": "one who carries across worldly life",
+        "gloss": "one who carries us beyond birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -305,7 +305,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavatāriṇi",
-        "gloss": "one who carries across worldly life",
+        "gloss": "one who carries us beyond birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2229,7 +2229,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sura muni mohinī saumyā tū śobhā dhārā",
-    "english": "{2:Enchantress }{0:of gods }{1:and sages, }{3:gentle, }{4:you are }{6:a stream }{5:of beauty;}",
+    "english": "{2:Enchantress }{0:of gods }{1:and sages, }{3:gentle, }{4:you are }{6:the very ground }{5:of beauty;}",
     "words": [
       {
         "roman": "Sura",
@@ -2269,7 +2269,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhārā",
-        "gloss": "stream",
+        "gloss": "foundation, ādhārā in śobhādhārā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2306,7 +2306,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Maiyā tū śobhā dhārā",
-    "english": "{0:Mother, }{1:you are }{3:a stream }{2:of beauty;}",
+    "english": "{0:Mother, }{1:you are }{3:the very ground }{2:of beauty;}",
     "words": [
       {
         "roman": "Maiyā",
@@ -2328,7 +2328,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhārā",
-        "gloss": "stream",
+        "gloss": "foundation, ādhārā in śobhādhārā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3764,7 +3764,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Karuṇākara",
-        "gloss": "showing mercy",
+        "gloss": "have mercy, karuṇā kar",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3776,7 +3776,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karuṇākara",
-        "gloss": "showing mercy",
+        "gloss": "have mercy, karuṇā kar",
         "concept_key": "",
         "preserve_in_english": false
       },

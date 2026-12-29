@@ -709,7 +709,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tan par pahnā hai jholā",
-    "english": "{3:You have }{2:worn }{4:a bag }{1:on }{0:your body.}",
+    "english": "{3:You have }{2:put on }{4:a loose tunic }{1:on }{0:your body.}",
     "words": [
       {
         "roman": "tan",
@@ -725,7 +725,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pahnā",
-        "gloss": "worn",
+        "gloss": "put on, worn",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -737,7 +737,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jholā",
-        "gloss": "cloth bag",
+        "gloss": "a mendicant’s loose tunic",
         "concept_key": "",
         "preserve_in_english": false
       }

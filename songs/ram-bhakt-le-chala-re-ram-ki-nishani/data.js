@@ -1450,7 +1450,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhurandhar",
-        "gloss": "foremost among them",
+        "gloss": "foremost among them; Rāma",
         "concept_key": "",
         "preserve_in_english": false
       },

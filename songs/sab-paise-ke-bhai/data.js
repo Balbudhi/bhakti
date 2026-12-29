@@ -404,7 +404,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ke",
-        "gloss": "of"
+        "gloss": "after turning round"
       },
       {
         "roman": "javāb",

@@ -1625,7 +1625,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "janam",
-        "gloss": "birth",
+        "gloss": "lifetime",
         "concept_key": "",
         "preserve_in_english": false
       },

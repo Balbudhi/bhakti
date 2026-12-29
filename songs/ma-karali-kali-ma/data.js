@@ -368,7 +368,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya mā̃ bhavatāriṇī",
-    "english": "{0:hail, }{1:Mother }{2:who carries us across this world,}",
+    "english": "{0:hail, }{1:Mother }{2:Bhavatāriṇī!}",
     "words": [
       {
         "roman": "Jaya",
@@ -384,7 +384,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavatāriṇī",
-        "gloss": "she who carries us across this world; Kālī",
+        "gloss": "she who carries us across the round of birth and death; Kālī",
         "concept_key": "",
         "preserve_in_english": false
       }

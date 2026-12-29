@@ -1332,7 +1332,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ab darśan dō sākār, Bābā ā jāō ik bār",
-    "english": "{0:now }{2:let me }{1:see you }{3:in the flesh; }{4:Bābā, }{5,6:come }{7,8:just once.}",
+    "english": "{0:now }{2:let me }{1:see you }{3:in visible form. }{4:Bābā, }{5,6:come }{7,8:just once.}",
     "words": [
       {
         "roman": "Ab",

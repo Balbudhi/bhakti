@@ -97,7 +97,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rāma sumira ke rahama kare nā, phira kaise sukha pāegā",
-    "english": "{1,2:You call on }{0:Rāma }{4,5:and show no }{3:mercy: }{6:then }{7,9:how will you ever find }{8:happiness?}",
+    "english": "{1,2:You remember }{0:Rāma }{4,5:but show no }{3:mercy. }{6:Then }{7,9:how will you ever find }{8:happiness?}",
     "words": [
       {
         "roman": "Rāma",
@@ -234,7 +234,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kṛṣṇa sumira ke karma kare nā, yūm̐ hī jaga se jāegā",
-    "english": "{1,2:You call on }{0:Kṛṣṇa }{4,5:and leave undone }{3:your deeds: }{6,7:just like that, for nothing, }{10:you will go }{9:from }{8:this world.}",
+    "english": "{1,2:You remember }{0:Kṛṣṇa }{4:but do }{3,5:nothing. }{6,7:Just like that, for nothing, }{9,10:you will leave }{8:this world.}",
     "words": [
       {
         "roman": "Kṛṣṇa",
@@ -256,7 +256,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karma",
-        "gloss": "deeds",
+        "gloss": "action, what you ought to do",
         "concept_key": "karma",
         "preserve_in_english": false
       },
@@ -821,7 +821,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṁsāra",
-        "gloss": "world",
+        "gloss": "the world where deeds bear fruit",
         "concept_key": "samsara",
         "preserve_in_english": false
       },

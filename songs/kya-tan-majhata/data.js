@@ -1375,11 +1375,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Janam-janam terī mātā roye o",
-    "english": "{0:Her whole life long }{1:your }{2:mother }{3:weeps, }{4:oh.}",
+    "english": "{0:Life after life }{1:your }{2:mother }{3:weeps, }{4:oh.}",
     "words": [
       {
         "roman": "Janam-janam",
-        "gloss": "all life through",
+        "gloss": "life after life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1488,11 +1488,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Janam-janam terī mātā roye koī na āye āsā, koī na āye ā...",
-    "english": "{0:Her whole life long }{1:your }{2:mother }{3:weeps, }{4,5:and no }{7:hope }{6:comes, }{8,9:and no }{11:hope }{10:comes…}",
+    "english": "{0:Life after life }{1:your }{2:mother }{3:weeps, }{4,5:and no }{7:hope }{6:comes, }{8,9:and no }{11:hope }{10:comes…}",
     "words": [
       {
         "roman": "Janam-janam",
-        "gloss": "all life through",
+        "gloss": "life after life",
         "concept_key": "",
         "preserve_in_english": false
       },

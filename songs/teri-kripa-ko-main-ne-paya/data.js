@@ -1146,7 +1146,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavsāgar kī laharoṃ ne",
-    "english": "{2,3:The waves }{1:of }{0:the ocean of existence}",
+    "english": "{2,3:The waves }{1:of }{0:the ocean of worldly existence}",
     "words": [
       {
         "roman": "bhavsāgar",

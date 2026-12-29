@@ -166,7 +166,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "to",
+        "gloss": "marks what I wasted",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1783,11 +1783,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "terī bhakti terī pūjā meṁ hī mana ho ḍūbā",
-    "english": "{4,5:Only in }{0:Your }{1:love, }{4,5:only in }{2:Your }{3:worship, }{7:let }{6:my heart }{7:be }{8:drowned,}",
+    "english": "{7:Let }{6:my heart }{7:be }{8:drowned }{4:in }{1:devotion }{0:to You, }{4:in }{3:worship }{2:of You }{5:alone,}",
     "words": [
       {
         "roman": "terī",
-        "gloss": "Your",
+        "gloss": "to You",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1799,7 +1799,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "terī",
-        "gloss": "Your",
+        "gloss": "of You",
         "concept_key": "",
         "preserve_in_english": false
       },

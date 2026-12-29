@@ -2348,7 +2348,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "to",
+        "gloss": "marks what I left behind",
         "concept_key": "",
         "preserve_in_english": false
       },

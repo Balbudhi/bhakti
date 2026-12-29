@@ -39,6 +39,7 @@ python3 scripts/test_dictionary_languages.py
 python3 scripts/test_reader_languages.py
 python3 scripts/test_language_codes.py
 python3 scripts/test_passage_review.py
+python3 scripts/test_translation_amendment.py
 python3 scripts/test_sensebank.py
 python3 scripts/test_meaning_lookup.py
 python3 scripts/test_song_review.py

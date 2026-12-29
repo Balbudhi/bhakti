@@ -1486,7 +1486,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Lākhoṁ karoḍoṁ hāthoṁ vāle merī lāja bacānā",
-    "english": "{3:You with }{0:a hundred thousand, }{1:ten million }{2:hands, }{6:save }{4:my }{5:honor.}",
+    "english": "{3:You with }{0:hundreds of thousands, }{1:tens of millions of }{2:hands, }{6:save }{4:my }{5:honor.}",
     "words": [
       {
         "roman": "Lākhoṁ",

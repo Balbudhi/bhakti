@@ -5447,13 +5447,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaga",
-        "gloss": "world",
+        "gloss": "world, jagad in Jagadambe",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dambe",
-        "gloss": "Mother of the universe; Goddess",
+        "gloss": "O Mother, ambe in Jagadambe; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },

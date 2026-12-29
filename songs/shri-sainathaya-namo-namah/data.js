@@ -1058,7 +1058,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī sāīnāthāya namaḥ namaḥ",
-    "english": "{0:To glorious }{1,2:Sāīnātha, }{3:homage, }{4:homage;}",
+    "english": "{2:To }{0:glorious }{1,2:Sāīnātha, }{3:homage, }{4:homage;}",
     "words": [
       {
         "roman": "śrī",
@@ -1136,7 +1136,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī saccidānandāya namaḥ namaḥ",
-    "english": "{0:to glorious }{1:Being, }{2:Consciousness }{3:and Bliss, }{4:homage, }{5:homage;}",
+    "english": "{3:to }{0:glorious }{1:Being, }{2:Consciousness }{3:and Bliss, }{4:homage, }{5:homage;}",
     "words": [
       {
         "roman": "śrī",
@@ -1214,11 +1214,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrī maṅgalamūrtaye namaḥ namaḥ",
-    "english": "{0:to the glorious one }{2:whose form }{1:is blessing, }{3:homage, }{4:homage;}",
+    "english": "{2:to }{0:the glorious one }{2:whose form }{1:is blessing, }{3:homage, }{4:homage;}",
     "words": [
       {
         "roman": "śrī",
-        "gloss": "glorious, holy: to the glorious one",
+        "gloss": "glorious, holy",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -2116,13 +2116,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "danta",
-        "gloss": "the Goddess of the tooth; Dantēśvarī",
+        "gloss": "the Mother invoked as Dantā; Vindhyeśvarī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kumārī",
-        "gloss": "the maiden; the Goddess at Kanyākumārī",
+        "gloss": "the Maiden; the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3374,7 +3374,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "astuti jo nara paṛhai paṛhāvai | yā jaga meṁ so bahu sukha pāvai ||",
-    "english": "{1,2:Whoever }{3:reads }{0:this hymn of praise, }{4:or teaches it, }{8:will }{11:find }{9:great }{10:happiness }{7:in }{5:this }{6:world.}",
+    "english": "{1,2:Whoever }{3:recites }{0:this hymn of praise }{4:or has it recited }{8:will }{11:find }{9:great }{10:happiness }{7:in }{5:this }{6:world.}",
     "words": [
       {
         "roman": "astuti",
@@ -3396,13 +3396,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "paṛhai",
-        "gloss": "reads",
+        "gloss": "recites",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "paṛhāvai",
-        "gloss": "teaches",
+        "gloss": "has it recited",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -2854,7 +2854,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he chū ke rastā ban gaī jamunā jī kī dhār",
-    "english": "{0:Oh, }{2,1:at their touch, }{7:revered }{6,8:Yamunā’s }{9:current }{4,5:became }{3:a path.}",
+    "english": "{0:Oh, }{7:revered }{6,8:Yamunā’s }{9:current }{1:touched your feet }{2:and then }{4,5:became }{3:a path.}",
     "words": [
       {
         "roman": "he",
@@ -2864,7 +2864,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "chū",
-        "gloss": "touching",
+        "gloss": "touching your feet",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3482,7 +3482,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jo",
-        "gloss": "whoever",
+        "gloss": "whatever",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3494,7 +3494,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vahī",
-        "gloss": "that very one",
+        "gloss": "that alone",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3602,7 +3602,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jo",
-        "gloss": "whoever",
+        "gloss": "whatever",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3614,7 +3614,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vahī",
-        "gloss": "that very one",
+        "gloss": "that alone",
         "concept_key": "",
         "preserve_in_english": false
       },

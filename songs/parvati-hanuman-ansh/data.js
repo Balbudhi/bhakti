@@ -667,11 +667,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bholenāth",
-        "gloss": "lord of the guileless; the groom in question; Śiva"
+        "gloss": "Guileless Lord; the groom; Śiva"
       },
       {
         "roman": "bholenāth",
-        "gloss": "lord of the guileless; the groom in question; Śiva"
+        "gloss": "Guileless Lord; the groom; Śiva"
       }
     ],
     "sourceWords": [
@@ -923,7 +923,7 @@ window.SONG_LINES = {
   "l15": {
     "source": "भेस धरें अवधूत फिरें अब तुमसे का कहें बिन्नू",
     "roman": "bhes dhareṃ avadhūt phireṃ ab tumse kā kaheṃ binnū",
-    "english": "{1:In }{2:an avadhūt’s }{0:garb }{3:he wanders. }{4:Now, }{8:dear girl, }{6:what }{7:are we to say }{5:to you?}",
+    "english": "{3:He wanders }{1:wearing }{2:a renunciant’s }{0:garb. }{4:Now, }{8:dear girl, }{6:what }{7:are we to say }{5:to you?}",
     "words": [
       {
         "roman": "bhes",
@@ -935,7 +935,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "avadhūt",
-        "gloss": "one who has shaken off the world"
+        "gloss": "a renunciant who has shaken off worldly ties"
       },
       {
         "roman": "phireṃ",

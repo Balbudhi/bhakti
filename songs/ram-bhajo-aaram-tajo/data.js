@@ -1149,7 +1149,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rām hī yog aur dhāraṇā",
-    "english": "{0:Rāma }{1:alone is }{2:yoga }{3:and }{4:concentration.}",
+    "english": "{0:Rāma }{1:alone is }{2:meditative discipline }{3:and }{4:concentration.}",
     "words": [
       {
         "roman": "rām",
@@ -1165,7 +1165,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yog",
-        "gloss": "yoga, discipline of union",
+        "gloss": "meditative discipline",
         "concept_key": "",
         "preserve_in_english": false
       },

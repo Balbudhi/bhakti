@@ -3178,7 +3178,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kathā kīrtan kali vikhai bhavsāgar kī nāv",
-    "english": "{3:In }{2:the age of Kali, }{0:sacred storytelling }{1:and songs of praise }{7:are a boat }{6:on }{5:the ocean }{4:of worldly existence.}",
+    "english": "{3:In }{2:the age of Kali, }{0:sacred storytelling }{1:and songs of praise }{7:are a boat }{6:on }{5:the ocean }{4:of birth and death.}",
     "words": [
       {
         "roman": "kathā",
@@ -3206,7 +3206,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhav",
-        "gloss": "worldly existence",
+        "gloss": "the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3286,7 +3286,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kahe kabīr bhav taran ko nāhīṃ aur upāv",
-    "english": "{1:Kabīr }{0:says }{5:there is no }{6:other }{7:way }{4,3:to cross }{2:this world.}",
+    "english": "{1:Kabīr }{0:says }{5:there is no }{6:other }{7:way }{4,3:to cross }{2:that ocean.}",
     "words": [
       {
         "roman": "kahe",
@@ -3302,13 +3302,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhav",
-        "gloss": "worldly existence",
+        "gloss": "the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "taran",
-        "gloss": "crossing",
+        "gloss": "crossing over",
         "concept_key": "",
         "preserve_in_english": false
       },

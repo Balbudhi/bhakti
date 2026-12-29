@@ -319,13 +319,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuch",
-        "gloss": "anything",
+        "gloss": "things, everything with sab",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "do",
+        "gloss": "with jāntī, “you know”",
         "concept_key": "",
         "preserve_in_english": false
       },

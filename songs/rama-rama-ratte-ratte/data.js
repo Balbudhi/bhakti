@@ -789,7 +789,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāo",
-        "gloss": "go",
+        "gloss": "with ā, come",
         "concept_key": "",
         "preserve_in_english": false
       },

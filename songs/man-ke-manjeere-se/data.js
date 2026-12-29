@@ -1081,7 +1081,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vo",
-        "gloss": "he",
+        "gloss": "that, the other",
         "concept_key": "",
         "preserve_in_english": false
       },

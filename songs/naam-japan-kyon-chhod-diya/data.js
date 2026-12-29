@@ -541,7 +541,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "to",
+        "gloss": "marks what you looked after",
         "concept_key": "",
         "preserve_in_english": false
       },

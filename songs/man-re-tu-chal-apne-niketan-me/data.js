@@ -171,11 +171,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṁsār videś videśī ke veś",
-    "english": "{0:The world }{1:is a foreign land; }{4:dressed }{2,3:as a foreigner,}",
+    "english": "{0:Worldly life }{1:is a foreign land. }{4:Dressed }{2,3:as a foreigner,}",
     "words": [
       {
         "roman": "saṁsār",
-        "gloss": "world",
+        "gloss": "worldly life, away from one’s true home",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -354,7 +354,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hai ajīb ye māyā",
-    "english": "{2:this }{3:māyā }{0:is }{1:a strange thing;}",
+    "english": "{1:and how strange }{2:this }{3:spell }{0:is—}",
     "words": [
       {
         "roman": "hai",
@@ -376,7 +376,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māyā",
-        "gloss": "the power by which the world appears",
+        "gloss": "the power that makes the world appear and beguiles us",
         "concept_key": "maya",
         "preserve_in_english": false
       }

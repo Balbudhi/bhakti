@@ -157,7 +157,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vatāraṃ",
-        "gloss": "embodiment",
+        "gloss": "embodiment; avatāram, accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -271,13 +271,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hṛdayā",
-        "gloss": "heart",
+        "gloss": "heart; hṛdaya",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ravinde",
-        "gloss": "in the lotus",
+        "gloss": "in the lotus; aravinde, locative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2331,7 +2331,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kabhī bujhā agan sārā sāgar jal sokh ke",
-    "english": "{0:Once }{1:he quenched }{2:the fire }{6,7:by drinking up }{3:all }{5:the water of }{4:the ocean.}",
+    "english": "{0:Once }{1:he quenched }{2:the fire }{6,7:by soaking up }{3:all }{5:the water of }{4:the ocean.}",
     "words": [
       {
         "roman": "kabhī",
@@ -2439,7 +2439,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "garal kuṃbh viṣ svayaṃ kaṃṭh meṃ rok ke",
-    "english": "{3:He himself }{6,7:held }{1:a vessel }{0:of venom, }{2:the poison, }{5:in his }{4:throat.}",
+    "english": "{3:He himself }{6,7:held back }{1:a potful }{0:of venom, }{2:the poison, }{5:in his }{4:throat.}",
     "words": [
       {
         "roman": "garal",
@@ -2449,7 +2449,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuṃbh",
-        "gloss": "pot, vessel",
+        "gloss": "a potful",
         "concept_key": "",
         "preserve_in_english": false
       },

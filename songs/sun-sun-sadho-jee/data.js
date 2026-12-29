@@ -522,7 +522,7 @@ window.SONG_LINES = {
     "source": "जोग जुगत नहिं पावे",
     "sourceLanguage": "hi",
     "roman": "joga jugata nahiṁ pāve",
-    "english": "{0:Yoga }{1:and clever ways }{2:do not }{3:reach Him.}",
+    "english": "{2:You cannot }{3:reach Him }{1:by the methods }{0:of yoga.}",
     "words": [
       {
         "roman": "joga",
@@ -530,7 +530,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jugata",
-        "gloss": "method; clever means"
+        "gloss": "methods, ways of practising"
       },
       {
         "roman": "nahiṁ",
@@ -538,7 +538,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāve",
-        "gloss": "reaches"
+        "gloss": "reach him"
       }
     ],
     "grammarNote": "Alliterative paired nominals 'joga jugata' functioning as instrumental means or topic; transitive verb 'pāve' negated by 'nahiṁ' with elided divine object.",

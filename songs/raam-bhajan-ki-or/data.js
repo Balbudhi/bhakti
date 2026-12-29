@@ -253,7 +253,7 @@ window.SONG_LINES = {
   "l05": {
     "source": "राम धराये जोग",
     "roman": "rām dharāye jog",
-    "english": "{0:Rāma }{1:turns us }{2:into yogis.}",
+    "english": "{0:Rāma }{1:makes us take up }{2:a yogi’s discipline.}",
     "words": [
       {
         "roman": "rām",
@@ -265,7 +265,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jog",
-        "gloss": "yoga"
+        "gloss": "a yogi’s discipline"
       }
     ],
     "sourceWords": [

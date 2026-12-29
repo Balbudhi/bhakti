@@ -218,7 +218,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiyā tumhī dayā karo tum bin hamārā kaun hai",
-    "english": "{0:Mother, }{1:you alone }{3:can show us }{2:mercy. }{5:Without }{4:you }{7:who }{8:is there }{6:for us?}",
+    "english": "{0:Mother, }{3:may }{1:you alone }{3:show us }{2:mercy. }{5:Without }{4:you }{7:who }{8:is there }{6:for us?}",
     "words": [
       {
         "roman": "maiyā",
@@ -240,7 +240,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karo",
-        "gloss": "show",
+        "gloss": "please show",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -344,7 +344,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃ maiyā tumhī dayā karo tum bin hamārā kaun hai",
-    "english": "{0:Mother, }{1:Mother, }{2:you alone }{4:can show us }{3:mercy. }{6:Without }{5:you }{8:who }{9:is there }{7:for us?}",
+    "english": "{0:Mother, }{1:Mother, }{4:may }{2:you alone }{4:show us }{3:mercy. }{6:Without }{5:you }{8:who }{9:is there }{7:for us?}",
     "words": [
       {
         "roman": "mā̃",
@@ -372,7 +372,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "karo",
-        "gloss": "show",
+        "gloss": "please show",
         "concept_key": "",
         "preserve_in_english": false
       },

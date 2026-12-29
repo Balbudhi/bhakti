@@ -346,7 +346,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "take me in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -364,7 +364,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "take me in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -478,7 +478,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "take me in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -496,7 +496,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "take me in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -622,7 +622,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "take me in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -640,7 +640,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "take me in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -748,7 +748,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "please do so",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -844,7 +844,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "please do so",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -940,7 +940,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "please do so",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1024,7 +1024,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "please do so",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1150,7 +1150,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "take me in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1168,7 +1168,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "take me in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2338,7 +2338,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "take me in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2356,7 +2356,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "take me in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3574,7 +3574,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "take me in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3592,7 +3592,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "take me in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6070,7 +6070,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "take me in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6088,7 +6088,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "take me in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6238,7 +6238,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "take me in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6256,7 +6256,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "take me in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6352,7 +6352,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "take me in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6502,7 +6502,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "take me in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6520,7 +6520,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "take me in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6568,7 +6568,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lō",
-        "gloss": "and accept",
+        "gloss": "take me in",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -708,7 +708,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "koī",
-        "gloss": "anyone",
+        "gloss": "a, some",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1628,11 +1628,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "majhdhār dahlāe",
-    "english": "{0:Midstream, }{1:I tremble,}",
+    "english": "{0:The current midstream }{1:makes me tremble,}",
     "words": [
       {
         "roman": "majhdhār",
-        "gloss": "midstream",
+        "gloss": "the current in the middle of the river",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1676,11 +1676,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "to tumharī śaraṇ āe",
-    "english": "{0:so }{3:I come }{2:for }{1:your shelter.}",
+    "english": "{0:so }{3:I come }{1,2:to you for refuge.}",
     "words": [
       {
         "roman": "to",
-        "gloss": "then",
+        "gloss": "so",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1692,7 +1692,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇ",
-        "gloss": "shelter",
+        "gloss": "refuge",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1736,7 +1736,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ham tumharī śaraṇ āe",
-    "english": "{0:I }{3:come }{2:for }{1:your shelter.}",
+    "english": "{0:I }{3:come }{1,2:to you for refuge.}",
     "words": [
       {
         "roman": "ham",
@@ -1752,7 +1752,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇ",
-        "gloss": "shelter",
+        "gloss": "refuge",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1956,7 +1956,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "koī",
-        "gloss": "anyone",
+        "gloss": "a, any",
         "concept_key": "",
         "preserve_in_english": false
       },

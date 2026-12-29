@@ -979,7 +979,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "niḥsāra isa saṁsāra meṁ śiva nāma kevala sāra hai",
-    "english": "{3:In }{1:this }{2:world }{0:without substance, }{4:Śiva’s }{5:name }{6:alone }{8:is }{7:substance.}",
+    "english": "{3:In }{1:this }{2:world of birth and death, }{0:empty of substance, }{4:Śiva’s }{5:name }{6:alone }{8:is }{7:substance.}",
     "words": [
       {
         "roman": "niḥsāra",

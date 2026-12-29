@@ -1709,7 +1709,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tej pratāp mahā jag bandan",
-    "english": "{4:the homage }{3:of the world }{2:to your great }{0:radiance }{1:and majesty!}",
+    "english": "{2:great in }{0:radiance }{1:and majesty, }{4:revered }{3:by all the world!}",
     "words": [
       {
         "roman": "tej",
@@ -1737,7 +1737,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bandan",
-        "gloss": "homage",
+        "gloss": "worthy of homage, revered",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -553,7 +553,7 @@ window.SONG_LINES = {
     "source": "बे तू क्यों छेदे मुझको",
     "sourceLanguage": "hi",
     "roman": "Be tū kyoṁ chede mujhko",
-    "english": "{0:“Hey, }{1:you, }{2:why }{3,4:saw me through?}",
+    "english": "{0:“Hey, }{1:you, }{2:why }{3:bore into }{4:me?}",
     "words": [
       {
         "roman": "Be",
@@ -575,7 +575,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "chede",
-        "gloss": "pierce; saw into",
+        "gloss": "bore into, pierce",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -930,7 +930,7 @@ window.SONG_LINES = {
     "source": "भाव भगत से पार उतारो",
     "sourceLanguage": "hi",
     "roman": "Bhāva bhagata se pāra utāro",
-    "english": "{4:cross }{3:over }{2:by }{0:love }{1:and devotion,}",
+    "english": "{4:ferry }{3:across }{2:by }{0:heartfelt }{1:devotion,}",
     "words": [
       {
         "roman": "Bhāva",

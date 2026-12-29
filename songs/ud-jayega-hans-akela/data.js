@@ -1055,7 +1055,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "to",
+        "gloss": "of",
         "concept_key": "",
         "preserve_in_english": false
       },

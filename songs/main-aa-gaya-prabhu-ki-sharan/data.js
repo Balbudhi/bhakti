@@ -2567,7 +2567,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lūṭ lo man buddhi ko ho dās kā bhav bhay haraṇ",
-    "english": "{0,1:Carry off }{2:my mind }{3,4:and intellect! }{5:May }{6,7:your servant’s }{9:fear }{8:of worldly existence }{10:be taken away.}",
+    "english": "{0,1:Carry off }{2:my mind }{3,4:and intellect! }{5:May }{6,7:your servant’s }{9:fear }{8:of repeated birth and death }{10:be taken away.}",
     "words": [
       {
         "roman": "lūṭ",
@@ -2619,7 +2619,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhav",
-        "gloss": "worldly existence, becoming",
+        "gloss": "worldly existence through repeated birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },

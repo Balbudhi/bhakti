@@ -322,11 +322,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhavatāraṇa prabhu nāma",
-    "english": "{1:the Lord’s }{2:name }{0:carries us across this world.}",
+    "english": "{1:the Lord’s }{2:name }{0:carries us across the sea of birth and death.}",
     "words": [
       {
         "roman": "Bhavatāraṇa",
-        "gloss": "carrying across this world of birth and death",
+        "gloss": "carrying across the sea of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },

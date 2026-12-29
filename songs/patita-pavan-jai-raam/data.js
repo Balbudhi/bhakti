@@ -126,11 +126,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Saguṇa svarūpa sāīṁ rāma",
-    "english": "{0:Visible }{1:in form, }{2:Sāī }{3:Rām!}",
+    "english": "{2:Sāī }{3:Rām, }{1:in a form }{0:endowed with qualities!}",
     "words": [
       {
         "roman": "Saguṇa",
-        "gloss": "with visible qualities",
+        "gloss": "endowed with qualities",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -197,7 +197,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya saguṇa svarūpa sāīṁ rāma",
-    "english": "{0:Hail, }{1:hail, }{2:visible }{3:in form, }{4:Sāī }{5:Rām!}",
+    "english": "{0:Hail, }{1:hail, }{4:Sāī }{5:Rām, }{3:in a form }{2:endowed with qualities!}",
     "words": [
       {
         "roman": "Jaya",
@@ -213,7 +213,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saguṇa",
-        "gloss": "with visible qualities",
+        "gloss": "endowed with qualities",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -408,13 +408,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Ahily",
-        "gloss": "Gautama’s wife, freed from stone by Rāma’s foot; Ahalyā",
+        "gloss": "Ahilyā in Ahilyoddhāraka; Gautama’s wife, freed from stone by Rāma’s foot; Ahalyā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "oddhāraka",
-        "gloss": "rescuer",
+        "gloss": "rescuer, uddhāraka in Ahilyoddhāraka",
         "concept_key": "",
         "preserve_in_english": false
       },

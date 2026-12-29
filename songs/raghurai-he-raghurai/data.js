@@ -1930,11 +1930,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavasāgar ke khivaiyā",
-    "english": "{2:the Ferryman }{1:of }{0:the ocean of worldly existence.}",
+    "english": "{2:the Ferryman }{1:of }{0:the ocean of birth and death.}",
     "words": [
       {
         "roman": "bhavasāgar",
-        "gloss": "ocean of worldly existence",
+        "gloss": "ocean of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2314,7 +2314,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o kar dījo bhav pār prabhu mohe",
-    "english": "{0:Oh, }{5:Lord, }{1,2:take }{6:me }{4:across }{3:this worldly existence.}",
+    "english": "{0:Oh, }{5:Lord, }{1,2:ferry }{6:me }{4:beyond }{3:birth and death.}",
     "words": [
       {
         "roman": "o",
@@ -2336,13 +2336,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhav",
-        "gloss": "worldly existence",
+        "gloss": "the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pār",
-        "gloss": "across",
+        "gloss": "to the other side, beyond",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2404,7 +2404,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kar dījo bhav pār prabhu jab",
-    "english": "{0,1:Take me }{3:across }{2:this worldly existence, }{4:Lord, }{5:when}",
+    "english": "{0,1:Ferry me }{3:beyond }{2:birth and death, }{4:Lord, }{5:when}",
     "words": [
       {
         "roman": "kar",
@@ -2420,13 +2420,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhav",
-        "gloss": "worldly existence",
+        "gloss": "the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "pār",
-        "gloss": "across",
+        "gloss": "to the other side, beyond",
         "concept_key": "",
         "preserve_in_english": false
       },

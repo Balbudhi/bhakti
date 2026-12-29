@@ -670,7 +670,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "are te mandir khālī paṛe",
-    "english": "{0:Oh, }{1:those }{2:temples }{4:lie }{3:empty,}",
+    "english": "{0:Oh, }{1:those }{2:mansions }{4:lie }{3:empty,}",
     "words": [
       {
         "roman": "are",
@@ -686,7 +686,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mandir",
-        "gloss": "temples",
+        "gloss": "dwellings, mansions",
         "concept_key": "",
         "preserve_in_english": false
       },

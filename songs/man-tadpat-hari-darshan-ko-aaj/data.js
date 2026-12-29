@@ -89,7 +89,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hari",
-        "gloss": "remover of evil and suffering; Viṣṇu as Kṛṣṇa",
+        "gloss": "remover of evil and suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -161,7 +161,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "remover of evil and suffering; Viṣṇu as Kṛṣṇa",
+        "gloss": "remover of evil and suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -689,7 +689,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "remover of evil and suffering; Viṣṇu as Kṛṣṇa",
+        "gloss": "remover of evil and suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -923,7 +923,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hari",
-        "gloss": "remover of evil and suffering; Viṣṇu as Kṛṣṇa",
+        "gloss": "remover of evil and suffering; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },

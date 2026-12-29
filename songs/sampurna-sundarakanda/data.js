@@ -42893,7 +42893,7 @@ window.SONG_LINES = {
         ]
       }
     ],
-    "roman": "kahahu tāta kehi bhāomti jānakī. rahati karati racchā svaprāna kī ॥",
+    "roman": "kahahu tāta kehi bhām̐ti jānakī. rahati karati racchā svaprāna kī ॥",
     "english": "{0:“Tell me, }{1:my son, }{2,3:how }{5:does }{4:Jānakī }{5:live? }{6,7:How does she guard }{8,9:her own life?”}",
     "words": [
       {
@@ -42915,7 +42915,7 @@ window.SONG_LINES = {
         "preserve_in_english": false
       },
       {
-        "roman": "bhāomti",
+        "roman": "bhām̐ti",
         "gloss": "manner",
         "concept_key": "",
         "preserve_in_english": false
@@ -42957,7 +42957,7 @@ window.SONG_LINES = {
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "'kahahu' is 2nd person honorific imperative. 'kehi bhāomti' is an interrogative adverbial phrase. 'rahati' and 'karati' are feminine imperfective habitual verbs agreeing with 'jānakī'."
+    "grammarNote": "'kahahu' is 2nd person honorific imperative. 'kehi bhām̐ti' is an interrogative adverbial phrase. 'rahati' and 'karati' are feminine imperfective habitual verbs agreeing with 'jānakī'."
   },
   "line-350": {
     "source": "नाम पाहरु दिवस निसि ध्यान तुम्हार कपाट।",

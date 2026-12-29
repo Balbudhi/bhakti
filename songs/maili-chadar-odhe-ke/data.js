@@ -499,7 +499,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ākar ke saṁsār mẽ maine isko dāg lagāyā",
-    "english": "{0,1:I came }{3:into }{2:this world }{4:and }{6,7:stained }{5:it.}",
+    "english": "{0,1:Having come }{3:into }{2:this world, }{4:I }{6,7:stained }{5:that body.}",
     "words": [
       {
         "roman": "Ākar",
@@ -515,7 +515,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṁsār",
-        "gloss": "world",
+        "gloss": "this world, entered birth after birth",
         "concept_key": "samsara",
         "preserve_in_english": false
       },

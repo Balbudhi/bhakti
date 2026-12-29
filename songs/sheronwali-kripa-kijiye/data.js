@@ -1475,7 +1475,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kē ā̃cal mēṁ chupā lījiē",
-    "english": "{0:Oh, }{3,4:hide me }{2:in }{1:the folds of your veil}",
+    "english": "{0:So }{3,4:hide me }{2:in }{1:the folds of your sari}",
     "words": [
       {
         "roman": "kē",
@@ -1546,7 +1546,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ā̃cal mēṁ chupā lījiē mā̃",
-    "english": "{2,3:Hide me }{1:in }{0:the folds of your veil, }{4:Mother}",
+    "english": "{2,3:Hide me }{1:in }{0:the folds of your sari, }{4:Mother}",
     "words": [
       {
         "roman": "ā̃cal",
@@ -1623,7 +1623,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hā̃ ā̃cal mēṁ chupā lījiē mā̃",
-    "english": "{0:Yes, }{3,4:hide me }{2:in }{1:the folds of your veil, }{5:Mother}",
+    "english": "{0:Yes, }{3,4:hide me }{2:in }{1:the folds of your sari, }{5:Mother}",
     "words": [
       {
         "roman": "hā̃",
@@ -1694,7 +1694,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ā̃cal mēṁ chupā lījiē",
-    "english": "{2,3:Hide me }{1:in }{0:the folds of your veil}",
+    "english": "{2,3:Hide me }{1:in }{0:the folds of your sari}",
     "words": [
       {
         "roman": "ā̃cal",
@@ -3223,7 +3223,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hō",
-        "gloss": "may be",
+        "gloss": "oh, a sung call",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3727,7 +3727,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hō",
-        "gloss": "may be",
+        "gloss": "oh, a sung call",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4078,7 +4078,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rahā",
-        "gloss": "continuing",
+        "gloss": "stay, dwell",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4264,11 +4264,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hō maiṁ tōṛ nahīṁ pāyā mōh māyā kē bandhan",
-    "english": "{0:Oh, }{1:I }{4:could }{3:not }{2:break }{8:the bonds }{7:of }{5:infatuation and }{6:illusion.}",
+    "english": "{0:Oh, }{1:I }{4:could }{3:not }{2:break }{8:the bonds }{7:of }{5:deluded attachment and }{6:illusion.}",
     "words": [
       {
         "roman": "hō",
-        "gloss": "may be",
+        "gloss": "oh, a sung call",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4298,7 +4298,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mōh",
-        "gloss": "infatuation",
+        "gloss": "deluded attachment",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4383,7 +4383,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hā̃ maiṁ tōṛ nahīṁ pāyā mōh māyā kē bandhan",
-    "english": "{0:Yes, }{1:I }{4:could }{3:not }{2:break }{8:the bonds }{7:of }{5:infatuation and }{6:illusion.}",
+    "english": "{0:Yes, }{1:I }{4:could }{3:not }{2:break }{8:the bonds }{7:of }{5:deluded attachment and }{6:illusion.}",
     "words": [
       {
         "roman": "hā̃",
@@ -4417,7 +4417,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mōh",
-        "gloss": "infatuation",
+        "gloss": "deluded attachment",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5599,7 +5599,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hō",
-        "gloss": "may be",
+        "gloss": "oh, a sung call",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6224,7 +6224,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hō",
-        "gloss": "may be",
+        "gloss": "oh, a sung call",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6997,7 +6997,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hō",
-        "gloss": "may be",
+        "gloss": "oh, a sung call",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7706,7 +7706,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiṁ tōṛ nahīṁ pāyā mōh māyā kē bandhan",
-    "english": "{0:I }{3:could }{2:not }{1:break }{7:the bonds }{6:of }{4:infatuation and }{5:illusion.}",
+    "english": "{0:I }{3:could }{2:not }{1:break }{7:the bonds }{6:of }{4:deluded attachment and }{5:illusion.}",
     "words": [
       {
         "roman": "maiṁ",
@@ -7734,7 +7734,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mōh",
-        "gloss": "infatuation",
+        "gloss": "deluded attachment",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7829,7 +7829,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "hō",
-        "gloss": "may be",
+        "gloss": "oh, a sung call",
         "concept_key": "",
         "preserve_in_english": false
       },

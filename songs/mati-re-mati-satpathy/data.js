@@ -624,7 +624,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "na",
-        "gloss": "neither … nor: one negative serving both halves",
+        "gloss": "neither … nor",
         "concept_key": "",
         "preserve_in_english": false
       },

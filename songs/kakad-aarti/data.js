@@ -387,11 +387,11 @@ window.SONG_LINES = {
     "source": "तथापि कर जोड़े करु अब गुरु प्रार्थना",
     "sourceLanguage": "hi",
     "roman": "Tathāpi kar joṛe karu ab guru prārthanā",
-    "english": "{0:And so, }{2:joining }{1:my hands, }{3:I }{4:now }{6:pray }{5:to the Guru:}",
+    "english": "{0:Even so, }{2:joining }{1:my hands, }{3:I }{4:now }{6:pray }{5:to the Guru:}",
     "words": [
       {
         "roman": "Tathāpi",
-        "gloss": "even so, therefore"
+        "gloss": "even so"
       },
       {
         "roman": "kar",
@@ -4559,7 +4559,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Madhyāhna",
-        "gloss": "the middle point, here of the night"
+        "gloss": "ordinarily midday, here apparently midnight with rātra"
       },
       {
         "roman": "rātra",
@@ -6550,7 +6550,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śrīraṅga",
-        "gloss": "Lord of Śrīraṅgam; reclining Viṣṇu"
+        "gloss": "the Lord who shows the way to liberation; Viṣṇu"
       }
     ],
     "grammarNote": "Mōkṣa mārgī kō is the indirect object, rāha the direct object, dṛṣṭi sē the instrumental modifier, and Śrīraṅga the subject.",
@@ -6621,7 +6621,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śrīraṅga",
-        "gloss": "Lord of Śrīraṅgam; reclining Viṣṇu"
+        "gloss": "the Lord who shows the way to liberation; Viṣṇu"
       },
       {
         "roman": "āratī",
@@ -8942,11 +8942,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "hindū",
-        "gloss": "follower of the dharma"
+        "gloss": "a person of the Hindu tradition"
       },
       {
         "roman": "yavana",
-        "gloss": "Muslim"
+        "gloss": "a person of the Muslim tradition"
       },
       {
         "roman": "kā",
@@ -9110,11 +9110,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "hindū",
-        "gloss": "follower of the dharma"
+        "gloss": "a person of the Hindu tradition"
       },
       {
         "roman": "yavana",
-        "gloss": "Muslim"
+        "gloss": "a person of the Muslim tradition"
       },
       {
         "roman": "yā",
@@ -9125,7 +9125,7 @@ window.SONG_LINES = {
         "gloss": "anyone"
       }
     ],
-    "grammarNote": "Subjunctive/present conditional sense: whether a Hindu, Muslim, or anyone beholds with love ('prema se dekhe').",
+    "grammarNote": "Sāī is understood as the subject of dekhe and of dikhalāte haiṁ in the next line.",
     "sourceWords": [
       {
         "text": "प्रेम",
@@ -14887,7 +14887,7 @@ window.SONG_LINES = {
     "source": "सुखकारी देते हो मुक्ति चारी ऐसे आओ बाबा",
     "sourceLanguage": "hi",
     "roman": "sukhakārī dete ho mukti cārī aise āo bābā",
-    "english": "{0:bringing joy, }{1,2:granting }{4:the four }{3:freedoms: }{6:come }{5:like this, }{7:Bābā!}",
+    "english": "{0:bringing joy, }{1,2:granting }{4:the four }{3:forms of liberation. }{6:Come }{5:like this, }{7:Bābā!}",
     "words": [
       {
         "roman": "sukhakārī",
@@ -15465,7 +15465,7 @@ window.SONG_LINES = {
     "source": "दर्शन नैनों ने पाया पूर्णानंदित है",
     "sourceLanguage": "hi",
     "roman": "darśana nainoṁ ne pāyā pūrṇānandita hai",
-    "english": "{1,2:my eyes }{3:have found }{0:the sight of you }{4,5:and are full of perfect joy;}",
+    "english": "{1,2:my eyes }{0,3:have seen you. }{4:Full of joy }{5:is}",
     "words": [
       {
         "roman": "darśana",
@@ -15485,7 +15485,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūrṇānandita",
-        "gloss": "filled with perfect joy"
+        "gloss": "full of joy"
       },
       {
         "roman": "hai",
@@ -15536,7 +15536,7 @@ window.SONG_LINES = {
     "source": "यह काया हरि गुण गाने लगाया ऐसे आओ बाबा",
     "sourceLanguage": "hi",
     "roman": "yaha kāyā hari guṇa gāne lagāyā aise āo bābā",
-    "english": "{0:this }{1:body }{5:is set }{4:to singing }{2:Hari’s }{3:praises: }{7:come }{6:like this, }{8:Bābā!}",
+    "english": "{0:this }{1:body }{5:you have set }{4:to singing }{2:Hari’s }{3:praises. }{7:Come }{6:like this, }{8:Bābā!}",
     "words": [
       {
         "roman": "yaha",
@@ -15560,7 +15560,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagāyā",
-        "gloss": "set to"
+        "gloss": "you set to"
       },
       {
         "roman": "aise",
@@ -17770,7 +17770,7 @@ window.SONG_LINES = {
     "source": "सद्भक्त्या शरणं कृताञ्जलिपुटः सम्प्रापितोऽस्मि प्रभो",
     "sourceLanguage": "sa",
     "roman": "sadbhaktyā śaraṇaṃ kṛtāñjalipuṭaḥ samprāpito'smi prabho",
-    "english": "{0:With true }{1:devotion, }{3:cupping }{5:the hollow }{4:of my joined palms, }{6,7:I have come }{2:for refuge, }{8:O Lord;}",
+    "english": "{0:With true }{1:devotion, }{4:my palms }{3:joined }{5:and cupped, }{7:I have }{6:been brought }{2:to refuge, }{8:O Lord;}",
     "words": [
       {
         "roman": "sad",
@@ -17786,7 +17786,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇaṃ",
-        "gloss": "for refuge: accusative",
+        "gloss": "to refuge; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17810,7 +17810,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "samprāpito",
-        "gloss": "come, arrived; samprāpitaḥ",
+        "gloss": "brought, led; samprāpitaḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -19451,7 +19451,7 @@ window.SONG_LINES = {
     "source": "यो नरस्तन्मनाः सदा",
     "sourceLanguage": "sa",
     "roman": "yo narastanmanāḥ sadā",
-    "english": "{0:any }{1:person }{3:whose mind }{4:is always }{2:on him,}",
+    "english": "{0,1:with their }{3:mind }{4:always }{2:on him—}",
     "words": [
       {
         "roman": "yo",
@@ -19522,7 +19522,7 @@ window.SONG_LINES = {
     "source": "सद्गुरोः साईनाथस्य",
     "sourceLanguage": "sa",
     "roman": "sadguroḥ sāīnāthasya",
-    "english": "{0:the true }{1:Guru }{2:Sāīnātha,}",
+    "english": "{0:the true }{1:Guru }{2:Sāīnātha—}",
     "words": [
       {
         "roman": "sad",

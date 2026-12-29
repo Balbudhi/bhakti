@@ -233,7 +233,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karate to tum ho bābā merā nām ho rahā hai",
-    "english": "{1,2:it is you }{0,3:who do it, }{4:Bābā, }{5:and I }{7,8,9:who get }{6:the name.}",
+    "english": "{1,2:you }{0,3:do the work, }{4:Bābā, }{5:and I }{7,8,9:get }{6:the credit.}",
     "words": [
       {
         "roman": "karate",
@@ -273,13 +273,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "nām",
-        "gloss": "name, good name",
+        "gloss": "credit, renown",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "happening",
+        "gloss": "comes to me",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1405,7 +1405,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tere sāth se gulām ab gulfām ho rahā hai",
-    "english": "{2:By }{0:your }{1:company }{3:this slave }{4:is now }{6,7,8:turning into }{5:a rose.}",
+    "english": "{2:In }{0:your }{1:company }{3:this slave }{4:now }{6,7,8:takes on }{5:the glow of a rose.}",
     "words": [
       {
         "roman": "tere",
@@ -1439,13 +1439,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gulfām",
-        "gloss": "rose-coloured",
+        "gloss": "rose-coloured, rosy",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "happening",
+        "gloss": "becoming",
         "concept_key": "",
         "preserve_in_english": false
       },

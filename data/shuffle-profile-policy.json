@@ -135,6 +135,11 @@
             "kind": "assistant-source-review",
             "verdict": "accept-exact-input",
             "reason": "The 61-line performance includes the spoken explanation of the common landing and human divisions. The empty palaces, the mirror within, the formless King and questions about ringing bells support the secondary themes. The swan is invited to enter. The signature belongs to the poet."
+          },
+          "textReview": {
+            "inputHash": "3dd431f084f0e2108a324ec67845b7996812f4ca7d8032f99f5dadbbac24d952",
+            "evidenceHash": "26a853519f17a12fb29c855254a5cb8a074ed658bb1aa2e246533217ab1188dc",
+            "reason": "The Hindi couplet pairs ऊंचे महल with ते मंदिर. The later Malvi lines have थारा रंग महल and ऊणा मंदरिया, with the deity and bell identifying an actual shrine there. The spoken Hindi explanation of the landing and its English interpretation remain distinct. No language boundaries change."
           }
         },
         "1564b8a49472cff9a71f3613849d939b361c13b40449d16b91595a7a540f2b68": {

@@ -438,7 +438,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaṛ kāyā ko nij māyā se tū kar detā caltā phirtā",
-    "english": "{6:You }{7,8:make }{0:this inert }{1,2:body }{9:walk }{10:and move about }{5:by }{3:your own }{4:power of illusion.}",
+    "english": "{5:By }{3:your own }{4:wondrous power }{6:you }{7,8:make }{0:this inert }{1,2:body }{9:walk }{10:and move about.}",
     "words": [
       {
         "roman": "jaṛ",
@@ -466,7 +466,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māyā",
-        "gloss": "power of illusion",
+        "gloss": "divine power at work in creation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -706,7 +706,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "bhav",
-        "gloss": "worldly existence",
+        "gloss": "worldly existence through birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -814,7 +814,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhav",
-        "gloss": "worldly existence",
+        "gloss": "worldly existence through birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },

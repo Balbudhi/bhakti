@@ -889,7 +889,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ko",
-        "gloss": "to",
+        "gloss": "marks what he will burn away",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1157,7 +1157,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ye bhav tar jāoge",
-    "english": "{2,3:will cross over }{0:this }{1:ocean of the world.}",
+    "english": "{2,3:will cross beyond }{0:this }{1:round of birth and death.}",
     "words": [
       {
         "roman": "ye",
@@ -1167,7 +1167,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhav",
-        "gloss": "ocean of this world, of birth and death",
+        "gloss": "worldly existence through birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1453,7 +1453,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "muniyoṁ ne ṛṣiyoṁ ne guru śiṣya mahimā kā",
-    "english": "{0,1:Sages }{2,3:and seers }{6:of the greatness }{7:of }{4:guru }{5:and disciple}",
+    "english": "{6:It is the greatness }{4:of guru }{5:and disciple }{7:that }{0,1:sages }{2,3:and seers}",
     "words": [
       {
         "roman": "muniyoṁ",
@@ -1499,7 +1499,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kā",
-        "gloss": "of",
+        "gloss": "of, linking greatness to the praise sung",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1530,7 +1530,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kiyā guṇgān hai",
-    "english": "{0,2:have sung }{1:the praise.}",
+    "english": "{0,2:have }{1:praised in song.}",
     "words": [
       {
         "roman": "kiyā",

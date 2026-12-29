@@ -405,11 +405,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhav samudra sukhad nāv",
-    "english": "{3:A boat }{2:of comfort }{1:on the ocean }{0:of worldly existence…}",
+    "english": "{3:A boat }{2:of comfort }{1:on the ocean }{0:of birth and death…}",
     "words": [
       {
         "roman": "bhav",
-        "gloss": "worldly existence",
+        "gloss": "the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -483,11 +483,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhav samudra sukhad nāv ek rām nām",
-    "english": "{5:Rāma’s }{6:Name }{4:alone }{3:is a boat }{2:of comfort }{1:on the ocean }{0:of worldly existence.}",
+    "english": "{5:Rāma’s }{6:Name }{4:alone }{3:is a boat }{2:of comfort }{1:on the ocean }{0:of birth and death.}",
     "words": [
       {
         "roman": "bhav",
-        "gloss": "worldly existence",
+        "gloss": "the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },

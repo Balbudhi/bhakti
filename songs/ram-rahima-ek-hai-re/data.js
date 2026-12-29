@@ -410,7 +410,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kahe kabīrā dhyān bhajan se",
-    "english": "{1:Kabīr }{0:says, }{4:through }{2:meditation }{3:and songs of praise}",
+    "english": "{1:Kabīr }{0:says, }{4:through }{2:meditation }{3:and worship}",
     "words": [
       {
         "roman": "kahe",
@@ -432,7 +432,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhajan",
-        "gloss": "singing God’s praise",
+        "gloss": "worship, remembering the divine Name",
         "concept_key": "",
         "preserve_in_english": false
       },

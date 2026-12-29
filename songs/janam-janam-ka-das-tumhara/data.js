@@ -1978,7 +1978,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karē jō bhakti dētā tū mukti",
-    "english": "{1:whoever }{0:gives you }{2:devotion, }{4:you }{3:give }{5:freedom.}",
+    "english": "{4:you }{3:grant }{5:liberation }{1:to whoever }{0:offers you }{2:devotion.}",
     "words": [
       {
         "roman": "karē",
@@ -2012,7 +2012,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mukti",
-        "gloss": "freedom, liberation",
+        "gloss": "liberation from rebirth",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2126,7 +2126,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavsāgar tū pār karā dē",
-    "english": "{1,3,4:take me }{2:across }{0:the ocean of this world.}",
+    "english": "{1,3,4:take me }{2:across }{0:the ocean of birth and death.}",
     "words": [
       {
         "roman": "bhavsāgar",

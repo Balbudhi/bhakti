@@ -90,7 +90,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kaivalya",
-        "gloss": "final freedom, the Self standing alone",
+        "gloss": "final liberation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -789,11 +789,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māyā machindara gorakṣanāthā",
-    "english": "{1:Matsyendra }{0:of the Māyā tale, }{2:Gorakṣanātha,}",
+    "english": "{0:Māyā }{1:Machindara, }{2:Gorakṣanātha,}",
     "words": [
       {
         "roman": "māyā",
-        "gloss": "enchantment; from the tale that made Matsyendra famous",
+        "gloss": "Māyā Machindara; Gorakṣanātha’s teacher; Matsyendranātha",
         "concept_key": "maya",
         "preserve_in_english": true
       },

@@ -1733,7 +1733,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "icchita dīna cātaka, nirmala jala sā nija sukha",
-    "english": "{5:As }{1:the poor }{2:cātaka bird }{0:longs for }{3:pure }{4:water, }{6:so for his own }{7:joy}",
+    "english": "{1:The poor }{2:cātaka bird }{0:longs for }{6:inner }{7:joy }{5:like }{3:pure }{4:water.}",
     "words": [
       {
         "roman": "icchita",
@@ -1858,17 +1858,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pilā deve mādhava ko, rakhe vacanoṁ kī lāja, vacanoṁ kī lāja",
-    "english": "{2,3:Mādhava longs: }{1:may he give it }{0:to drink }{4:and keep }{7:the honor }{5,6:of his word, }{10:the honor }{8,9:of his word.}",
+    "english": "{1:May he give it }{3:to }{2:Mādhava }{0:to drink }{4:and keep }{7:the honor }{5,6:of his word, }{10:the honor }{8,9:of his word.}",
     "words": [
       {
         "roman": "pilā",
-        "gloss": "let drink",
+        "gloss": "give to drink",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "deve",
-        "gloss": "may he",
+        "gloss": "may he give",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2163,7 +2163,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīsāīśa kṛpānidhe'khilanṛṇāṃ sarvārthasiddhiprada yuṣmatpādarajaḥprabhāvamatulaṃ dhātāpi vaktā'kṣamaḥ sadbhaktyā śaraṇaṃ kṛtāñjalipuṭaḥ samprāpito'smi prabho śrīmatsāīpareśapādakamalānnānyaccharaṇyaṃ mama",
-    "english": "{0:O holy }{2:Lord }{1:Sāī, }{4:treasure }{3:of grace, }{10:who grant }{5:all }{6:people }{9:the fulfilment }{7:of every }{8:aim, }{17:even }{16:the Creator }{19:has no power }{18:to tell }{15:the matchless }{14:greatness }{13:of the dust }{11:of your }{12:feet. }{20:With true }{21:devotion, }{23:folding }{25:the cup }{24:of my palms, }{27:I have }{26:come }{22:for refuge, }{28:O Lord; }{33:apart from the lotus }{32:feet }{29:of glorious }{30:Sāī, }{31:the Supreme Lord, }{37:for me }{34:there is no }{35:other }{36:refuge.}",
+    "english": "{0:O holy }{2:Lord }{1:Sāī, }{4:treasure }{3:of grace, }{10:who grant }{5:all }{6:people }{9:the fulfilment }{7:of every }{8:aim, }{17:even }{16:the Creator }{19:has no power }{18:to tell }{15:the matchless }{14:greatness }{13:of the dust }{11:of your }{12:feet. }{20:With true }{21:devotion, }{24:my palms }{23:joined }{25:and cupped, }{27:I have }{26:been brought }{22:to refuge, }{28:O Lord; }{33:apart from the lotus }{32:feet }{29:of glorious }{30:Sāī, }{31:the Supreme Lord, }{37:for me }{34:there is no }{35:other }{36:refuge.}",
     "words": [
       {
         "roman": "śrī",
@@ -2299,13 +2299,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇaṃ",
-        "gloss": "for refuge: accusative",
+        "gloss": "to refuge; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kṛt",
-        "gloss": "folded; kṛta",
+        "gloss": "made, folded; kṛta",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2323,13 +2323,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "samprāpito",
-        "gloss": "come; samprāpitaḥ",
+        "gloss": "brought, led; samprāpitaḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "'smi",
-        "gloss": "I have; asmi",
+        "gloss": "I am, I have; asmi",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3717,7 +3717,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "stotrametatpaṭhedbhaktyā yo narastanmanāḥ sadā sadguroḥ sāīnāthasya kṛpāpātraṃ bhaveddhruvam",
-    "english": "{2:One who recites }{1:this }{0:hymn }{3:with devotion, }{4:any }{5:person }{7:whose mind }{8:is always }{6:on him, }{9:the true }{10:Guru }{11:Sāīnātha, }{15:shall surely }{14:become }{13:a vessel }{12:of his grace.}",
+    "english": "{4,5:Whoever }{2:recites }{1:this }{0:hymn }{3:with devotion, }{7:their mind }{8:always }{6:on him, }{15:will surely }{14:become }{13:a vessel }{9:of the true }{10:Guru }{11:Sāīnātha’s }{12:grace.}",
     "words": [
       {
         "roman": "stotram",

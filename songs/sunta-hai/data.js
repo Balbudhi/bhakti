@@ -599,7 +599,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sab ghaṭ pūran pūru rahyā hai alakh puruṣa nirbānī ho jī bānī ho jī",
-    "english": "{0:In every }{1:vessel }{2,3:he is full, }{4,5:he lives, }{6:the unseen }{7:Being }{8:beyond speech, }{9:O }{10:friend, }{11:beyond speech, }{12:O }{13:friend.}",
+    "english": "{2:Full }{0:in every }{1:vessel, }{3,4,5:he fills them all, }{6:the unseen }{7:Being }{8:beyond speech, }{9:O }{10:friend, }{11:beyond speech, }{12:O }{13:friend.}",
     "words": [
       {
         "roman": "Sab",
@@ -621,19 +621,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "pūru",
-        "gloss": "filling",
+        "gloss": "filling, pervading",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rahyā",
-        "gloss": "has stayed",
+        "gloss": "continuing to",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hai",
-        "gloss": "is",
+        "gloss": "is, with rahyā",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -849,7 +849,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jogī",
-        "gloss": "yogīs",
+        "gloss": "ascetics who practise yoga",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -938,7 +938,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jogī",
-        "gloss": "yogīs",
+        "gloss": "ascetics who practise yoga",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -51,6 +51,15 @@ class Senses(unittest.TestCase):
             ("hi", "करम", {"hi.karam.deeds", "hi.karam.fate"}),
             ("hi", "आवागमन", {"hi.avagaman.travel", "hi.avagaman.cycle"}),
             ("hi", "जाये", {"hi.jana.motion", "hi.jana.completion"}),
+            ("hi", "मंदिर", {"hi.mandir.dwelling", "hi.mandir.temple"}),
+            ("hi", "माया", {"hi.maya.power", "hi.maya.illusion"}),
+            ("hi", "भजन", {"hi.bhajan.song", "hi.bhajan.worship"}),
+            ("hi", "झोला", {"hi.jhola.tunic", "hi.jhola.bag"}),
+            ("hi", "हो", {"hi.ho.call", "hi.ho.verb"}),
+            ("hi", "मोह", {"hi.moh.delusion", "hi.moh.affection"}),
+            ("hi", "नाम", {"hi.nam.credit", "hi.nam.devotion"}),
+            ("hi", "को", {"hi.ko.object", "hi.ko.recipient"}),
+            ("awa", "बंदन", {"awa.bandan.revered", "awa.bandan.homage"}),
             ("pa", "ਭਵ", {"pa.bhav.births", "pa.bhav.ocean"}),
             ("awa", "जुग", {"awa.juga.age", "awa.juga.many"}),
             ("awa", "निदाना", {"awa.nidana.cause", "awa.nidana.result"}),
@@ -66,6 +75,12 @@ class Senses(unittest.TestCase):
 
     def test_script_length_compounds_and_vernacular_meanings(self):
         for lang, form, expected, wrong in [
+            ("hi", "जनम-जनम", "hi.janam.successive", "hi.janam.duration"),
+            ("hi", "जनम भर", "hi.janam.duration", "hi.janam.successive"),
+            ("hi", "भव भय", "hi.bhav.fear", "hi.bhav.crossing"),
+            ("hi", "भवतारिणि", "hi.bhav.crossing", "hi.bhav.fear"),
+            ("hi", "सगुण रूप", "hi.sagun.form", "sa.guna.mode"),
+            ("hi", "योग", "hi.yog.practice", "mr.yoga.occasion"),
             ("bn", "ভব", "bn.bhaba.crossing", "bn.bhab.feeling"),
             ("bn", "ভাব", "bn.bhab.feeling", "bn.bhaba.existence"),
             ("bn", "ভবের খেলা", "bn.bhaber.play", "bn.bhab.feeling"),

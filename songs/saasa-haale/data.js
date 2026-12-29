@@ -336,7 +336,7 @@ window.SONG_LINES = {
   "l05": {
     "source": "अलख लखावै, जोग जगावै।",
     "roman": "alakh lakhāvai jog jagāvai",
-    "english": "{1:Who makes }{0:the unseen }{1:seen, }{3:who wakes }{2:the yoga,}",
+    "english": "{1:Who makes }{0:the unseen }{1:seen, }{3:who awakens }{2:yoga,}",
     "words": [
       {
         "roman": "alakh",
@@ -348,7 +348,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jog",
-        "gloss": "yoga"
+        "gloss": "yoga, the inner discipline of the Nāths"
       },
       {
         "roman": "jagāvai",
@@ -516,7 +516,7 @@ window.SONG_LINES = {
   "l08": {
     "source": "कूपै शोधे ताही प्रबोधे तो अमृत रस प्यावै।",
     "roman": "kūpai śodhe tāhī prabodhe to amṛt ras pyāvai",
-    "english": "{1:He searches }{0:the well, }{3:he wakes }{2:her, }{4:and then }{7:he pours out }{6:the juice }{5:of immortality.}",
+    "english": "{1:He searches }{0:the well, }{3:he wakes }{2:her, }{4:and then }{7:he gives }{6:the juice }{5:of immortality }{7:to drink.}",
     "words": [
       {
         "roman": "kūpai",

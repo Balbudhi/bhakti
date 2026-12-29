@@ -1815,7 +1815,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāē",
-        "gloss": "go",
+        "gloss": "with ā, you come",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1833,7 +1833,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāē",
-        "gloss": "go",
+        "gloss": "with chhup, you hide",
         "concept_key": "",
         "preserve_in_english": false
       },

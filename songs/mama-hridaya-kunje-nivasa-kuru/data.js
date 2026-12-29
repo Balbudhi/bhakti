@@ -1687,7 +1687,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māṃ",
-        "gloss": "to me",
+        "gloss": "me, accusative, here the recipient",
         "concept_key": "",
         "preserve_in_english": false
       },

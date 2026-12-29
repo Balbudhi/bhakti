@@ -629,7 +629,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jā,",
-        "gloss": "go",
+        "gloss": "with kho, lose yourself",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -665,7 +665,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jā",
-        "gloss": "go",
+        "gloss": "with ho, become",
         "concept_key": "",
         "preserve_in_english": false
       }

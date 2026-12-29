@@ -1741,11 +1741,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhav se pār lagāogī tum",
-    "english": "{4:You }{3:will bring us }{2:to the far shore, }{1:beyond }{0:worldly life.}",
+    "english": "{4:You }{3:will bring us }{2:to the far shore, }{1:beyond }{0:birth and death.}",
     "words": [
       {
         "roman": "Bhav",
-        "gloss": "worldly existence; worldly life",
+        "gloss": "worldly existence through birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1819,7 +1819,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "O bhav se pār lagāogī tum",
-    "english": "{0:Oh, }{5:you }{4:will bring us }{3:to the far shore, }{2:beyond }{1:worldly life.}",
+    "english": "{0:Oh, }{5:you }{4:will bring us }{3:to the far shore, }{2:beyond }{1:birth and death.}",
     "words": [
       {
         "roman": "O",
@@ -1829,7 +1829,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhav",
-        "gloss": "worldly existence; worldly life",
+        "gloss": "worldly existence through birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },

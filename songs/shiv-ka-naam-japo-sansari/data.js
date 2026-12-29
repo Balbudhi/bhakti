@@ -638,7 +638,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaṅkara kē mana kāma samāē",
-    "english": "{3:and desire }{4:slipped }{1:into }{0:Śaṅkara’s }{2:mind;}",
+    "english": "{3:and Desire }{4:entered }{0,1:Śaṅkara’s }{2:mind;}",
     "words": [
       {
         "roman": "śaṅkara",
@@ -660,7 +660,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāma",
-        "gloss": "desire",
+        "gloss": "desire personified as Kāma, the god who loosed the arrows",
         "concept_key": "kama",
         "preserve_in_english": false
       },

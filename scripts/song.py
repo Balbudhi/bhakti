@@ -7,6 +7,8 @@
   meaning --lang CODE WORD ...   check senses and dictionaries, --compare for earlier usage
   meaning --song SLUG --line REF [--draft] [WORD ...]   read a word in its passage
   review SLUG [--draft] [--template | --record FILE]   check or record a private passage review
+  amend --inspect SLUG ...       inspect existing reader translation changes against HEAD
+  amend [--apply] REVIEW.json ...   check or install reviewed translation amendments
   align SLUG               line starts from the recording, with a score per line
   build SLUG               check song.txt and write songs/SLUG
   assess SLUG              shuffle assessment (about $0.03, capped at $0.50 and four calls per input)
@@ -1222,6 +1224,9 @@ def main(arguments):
         draft(arguments[1:])
     elif arguments[:1] == ["meaning"] and len(arguments) > 1:
         meaning(arguments[1:])
+    elif arguments[:1] == ["amend"]:
+        import translation_amendment
+        translation_amendment.main(arguments[1:])
     elif arguments[:1] == ["review"]:
         review(arguments[1:])
     elif arguments[:1] == ["release"] and len(arguments) > 1:

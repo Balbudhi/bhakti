@@ -889,11 +889,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavasāgara mēṁ jīvana naiyā ḍōla rahī hai ō rakhavaiyā",
-    "english": "{0,1:On the ocean of this world }{3:the boat }{2:of my life }{4,5,6:is rocking, }{7:O }{8:Protector!}",
+    "english": "{3:The boat }{2:of my life }{4,5,6:is rocking }{1:on }{0:the ocean of birth and death, }{7:O }{8:Protector!}",
     "words": [
       {
         "roman": "bhavasāgara",
-        "gloss": "ocean of this world, of birth and death",
+        "gloss": "ocean of worldly existence, of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1317,13 +1317,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lē",
-        "gloss": "do",
+        "gloss": "take",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lō",
-        "gloss": "do take",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1490,13 +1490,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "lē",
-        "gloss": "do",
+        "gloss": "take",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "lō",
-        "gloss": "do take",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1514,7 +1514,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kō",
-        "gloss": "to",
+        "gloss": "marks the one to be taken in",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1532,7 +1532,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lē",
-        "gloss": "do",
+        "gloss": "please do",
         "concept_key": "",
         "preserve_in_english": false
       },

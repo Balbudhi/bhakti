@@ -679,7 +679,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "trividha",
-        "gloss": "threefold: from oneself, from others, from fate",
+        "gloss": "threefold, arising in the body, from the world around us or from calamities",
         "concept_key": "",
         "preserve_in_english": false
       },

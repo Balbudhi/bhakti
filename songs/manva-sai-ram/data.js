@@ -849,7 +849,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "away from",
+        "gloss": "with, by means of",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -939,7 +939,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "se",
-        "gloss": "away from",
+        "gloss": "with, from",
         "concept_key": "",
         "preserve_in_english": false
       },

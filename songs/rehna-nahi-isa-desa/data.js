@@ -386,7 +386,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sansāra",
-        "gloss": "world",
+        "gloss": "passing world",
         "concept_key": "samsara",
         "preserve_in_english": false
       },
@@ -522,7 +522,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sansāra",
-        "gloss": "world",
+        "gloss": "passing world",
         "concept_key": "samsara",
         "preserve_in_english": false
       },

@@ -675,7 +675,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "unakī miṭatī bhava bhaya cintā",
-    "english": "{3:the fear }{4:and worry }{0:they have }{2:of this world }{1:are wiped away;}",
+    "english": "{0:their }{3:fear }{4:and worry }{2:over repeated birth and death }{1:are wiped away;}",
     "words": [
       {
         "roman": "unakī",
@@ -691,7 +691,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "this world of birth and death",
+        "gloss": "the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
