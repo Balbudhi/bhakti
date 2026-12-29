@@ -6,27 +6,16 @@ from __future__ import annotations
 import argparse, hashlib, json, math, os, sqlite3, time, unicodedata
 from pathlib import Path
 from bhakti_embedding_client import EmbeddingClient, MODEL, DIMENSIONS, MAX_INPUT_BYTES, validate_vector, file_lock
+from reader_languages import ALIASES as LANGUAGES, language as resolve_language, line_language
 import source_word_map
 
 DEFAULT_SPACE={'model':MODEL,'dimensions':DIMENSIONS,'provider':'google-vertex','task':'default','format_version':1}
-LANGUAGES={'hindi':'hi','hindustani':'hi','classical hindi':'hi','punjabi':'pa','sanskrit':'sa','marathi':'mr','kannada':'kn','tamil':'ta','telugu':'te','odia':'or','bengali':'bn','malayalam':'ml','urdu':'ur','persian':'fa','awadhi':'awa','braj':'bra','rajasthani':'raj'}
 
 def canonical(value): return json.dumps(value,ensure_ascii=False,sort_keys=True,separators=(',',':'))
 def digest(value): return hashlib.sha256(canonical(value).encode()).hexdigest()
 def token(value): return unicodedata.normalize('NFC',value).casefold().strip().strip('.,;:!?।॥()[]{}"\'“”‘’')
 def language(value):
-    key=str(value or '').strip().casefold()
-    return key if key in LANGUAGES.values() else LANGUAGES.get(key,'')
-
-def line_language(line, languages):
-    explicit = line.get('sourceLanguage')
-    # Blank generated fields carry no language decision; unknown nonblank ones do.
-    if explicit is not None and (not isinstance(explicit, str) or explicit.strip()):
-        return language(explicit)
-    if not isinstance(languages, list):
-        return ''
-    codes={language(item) for item in languages}
-    return next(iter(codes)) if len(codes)==1 and '' not in codes else ''
+    return resolve_language(value) or ''
 
 def validate_lexicon(lexicon):
     if not isinstance(lexicon,dict) or not isinstance(lexicon.get('entries'),list): raise ValueError('lexicon entries missing')

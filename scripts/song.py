@@ -4,8 +4,9 @@
   todo                     local bhajans that are not on the site yet
   new SLUG AUDIO           bring in audio, print credit evidence, write song.txt
   draft SLUG [SLUG ...]    transcribe through OpenRouter, in parallel (about $0.01 a minute)
-  meaning [LANGUAGE] WORD ...  how the library explains a word, then the dictionaries of that
-                           language (Hindi, Awadhi, Braj, Marathi, Bengali, Odia, Tamil ...); Sanskrit if none
+  meaning --lang CODE WORD ...   check senses and dictionaries, --compare for earlier usage
+  meaning --song SLUG --line REF [--draft] [WORD ...]   read a word in its passage
+  review SLUG [--draft] [--template | --record FILE]   check or record a private passage review
   align SLUG               line starts from the recording, with a score per line
   build SLUG               check song.txt and write songs/SLUG
   assess SLUG              shuffle assessment (about $0.03, capped at $0.50 and four calls per input)
@@ -42,7 +43,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import song_moves
-from reader_languages import CODES
+from reader_languages import CODES, LABELS, line_language
+from editorial_baselines import assert_english_preserved
 
 MAIN = Path(subprocess.run(["git", "-C", str(ROOT), "rev-parse", "--path-format=absolute", "--git-common-dir"],
                            capture_output=True, text=True).stdout.strip() or ROOT / ".git").parent
@@ -213,7 +215,7 @@ def parse(slug):
         row = raw.strip()
         if not row or row.startswith("#"):
             continue
-        head = re.fullmatch(r"\[([a-z0-9-]+)(?:\s+([a-z]+))?(?:\s+lang=(\w+))?\]", row)
+        head = re.fullmatch(r"\[([a-z0-9-]+)(?:\s+([a-z]+))?(?:\s+lang=([\w-]+))?\]", row)
         if head:
             current = head[1]
             if current in lines:
@@ -303,7 +305,7 @@ def compile_song(slug):
             if len(set(s.split(","))) > 3:
                 bad(f"en: one link covers {len(set(s.split(',')))} words ({text.strip()}); link word by word")
         code = line["lang"] or (CODES.get(languages[0]) if languages else None)
-        if not code:
+        if code not in LABELS:
             bad("unknown language; add lang=xx to the line head")
         readers[key] = {"source": source, "sourceLanguage": code, "sourceWords": mapped, "roman": roman,
                         "english": line["en"].rstrip(), "words": words, "nameTable": False, "grammarNote": line["note"]}
@@ -587,42 +589,20 @@ def draft(slugs):
 PRAKRIYA = Path.home() / ".config" / "bhakti" / "prakriya"
 
 
-def plain(word):
-    word = unicodedata.normalize("NFKD", unicodedata.normalize("NFC", word.lower()).replace("ṃ", "m").replace("ṁ", "m"))
-    return re.sub(r"[^a-z]", "", "".join(c for c in word if not unicodedata.combining(c)))
-
-
 def meaning(words):
-    """Print reviewed meanings from published readers and dictionary entries; both are evidence, not replacements."""
-    import kosha
-    import lexicon
-    language = kosha.language(words[0])
-    words = words[1:] if language else words
-    if not words:
-        fail("give at least one word after the language")
-    pair = re.compile(r'"roman":\s*"([^"]*)",\s*"gloss":\s*"([^"]*)"')
-    if not all(map(plain, words)):
-        fail("give each word in IAST or plain Roman letters")
-    seen = {plain(word): {} for word in words}
-    for path in sorted((ROOT / "songs").glob("*/data.js")):
-        for roman, gloss in pair.findall(path.read_text()):
-            if plain(roman) in seen:
-                seen[plain(roman)].setdefault((roman.strip(" ,.!?|"), gloss), []).append(path.parent.name)
-    for word in words:
-        print(f"== {word}")
-        print("".join(line + "\n" for line in lexicon.describe(word, language)), end="")
-        for (roman, gloss), slugs in sorted(seen[plain(word)].items(), key=lambda item: -len(item[1]))[:12]:
-            print(f"  library  {roman}: {gloss}  [{len(slugs)}x, {slugs[0]}]")
-        if language and language != "sa":
-            if not kosha.INDEX.exists():
-                fail(f"no dictionary index; run scripts/kosha.py build ({kosha.HOME})")
-            for name, head, body, exact in kosha.entries(word, language):
-                print(f"  {name:11} {head}{'' if exact else ' (base form)'}: {body[:420]}")
-        elif (PRAKRIYA / "scripts/lookup/lookup.py").exists():
-            found = subprocess.run([sys.executable, "scripts/lookup/lookup.py", "kosha", word, "--dict", "skd,vcp,ap90"],
-                                   cwd=PRAKRIYA, capture_output=True, text=True).stdout
-            for entry in json.loads(found or "[]")[:6]:
-                print(f"  {entry['dict']:7}  {entry['headword_iast']}: {' '.join(entry['text'].split())[:420]}")
+    import meaning_lookup
+    try:
+        meaning_lookup.run(words, ROOT, WORK, PRAKRIYA)
+    except (ValueError, OSError) as error:
+        fail(str(error))
+
+
+def review(args):
+    import passage_review
+    try:
+        passage_review.run(args, ROOT, WORK)
+    except (ValueError, OSError) as error:
+        fail(str(error))
 
 
 def alignment_input(slug, lines, order):
@@ -666,6 +646,15 @@ def build(slug):
     import bhakti_shuffle_profiles as profiles
     meta, lines, sequence = compile_song(slug)
     profiles.apply_reviewed_languages(ROOT, slug, meta, lines, sequence)
+    try:
+        assert_english_preserved(slug, lines, root=ROOT)
+    except RuntimeError as error:
+        fail(str(error))
+    import passage_review
+    reader = dict(SONG_META=meta, SONG_LINES=lines, SONG_SEQUENCE=sequence)
+    issues = passage_review.check(slug, reader, WORK)
+    if issues:
+        fail("\n".join(issues))
     stored = WORK / slug / "align.json"
     if not stored.is_file():
         fail("run align first")
@@ -1069,7 +1058,54 @@ def hosted_media():
     readers.pipeline.write_catalogue()
 
 
+def preflight_reviews(slugs):
+    """Check the actual release inputs, including local commits, before sending audio."""
+    import passage_review
+    from bhakti_shuffle_profiles import parse_javascript_sources
+
+    def git(*args):
+        return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True)
+
+    base = git("merge-base", "HEAD", "refs/remotes/origin/main").stdout.strip()
+    problems = []
+    for slug in slugs:
+        if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", slug):
+            fail(f"invalid song slug: {slug}")
+        path = f"songs/{slug}/data.js"
+        published = git("cat-file", "-e", f"HEAD:{path}").returncode == 0
+        draft = not published and (WORK / slug / "song.txt").is_file()
+        try:
+            if draft:
+                meta, lines, _ = parse(slug)
+                if "," in meta.get("languages", ""):
+                    for ref, line in lines.items():
+                        if line["tokens"] and not line["lang"]:
+                            problems.append(f"{slug}/{ref}: specify lang= in a multilingual draft")
+            reader = passage_review.load_reader(slug, ROOT, draft=draft)
+            assert_english_preserved(slug, reader["SONG_LINES"], root=ROOT)
+            if draft and (ROOT / path).is_file():
+                existing = passage_review.load_reader(slug, ROOT)
+                if passage_review.reader_hash(existing) != passage_review.reader_hash(reader):
+                    problems.append(f"{slug}: generated reader differs from draft. Reconcile edits and rebuild.")
+            previous = git("show", f"{base}:{path}") if base else None
+            changed = True
+            if previous and previous.returncode == 0:
+                old = parse_javascript_sources({slug: previous.stdout})[slug]
+                changed = passage_review.reader_hash(reader) != passage_review.reader_hash(old)
+            if changed and not draft:
+                languages = reader["SONG_META"].get("languages", [])
+                for ref, line in reader["SONG_LINES"].items():
+                    if line.get("words") and not line_language(line, languages):
+                        problems.append(f"{slug}/{ref}: confirm the line language before release")
+            problems.extend(passage_review.check(slug, reader, WORK, required=changed or draft))
+        except (ValueError, OSError, KeyError, RuntimeError, subprocess.CalledProcessError) as error:
+            problems.append(f"{slug}: cannot check text: {error}")
+    if problems:
+        fail("\n".join(problems) + "\nUse song.py review SLUG [--draft] --template to begin.")
+
+
 def release(slugs):
+    preflight_reviews(slugs)
     import bhakti_pipeline as pipeline
     known = json.loads((ROOT / "data" / "media.json").read_text())["songs"]
     fresh = [s for s in slugs if s not in known]
@@ -1107,6 +1143,7 @@ def release(slugs):
     # Publication mechanics do not establish or renew a translation review.
     # Keep its reviewed hash intact so changed text remains visibly unreviewed.
     check()
+    preflight_reviews(slugs)
     if (ROOT / ".git").exists():
         import shlex
         files = shlex.join(release_paths(ROOT, slugs))
@@ -1179,6 +1216,8 @@ def main(arguments):
         draft(arguments[1:])
     elif arguments[:1] == ["meaning"] and len(arguments) > 1:
         meaning(arguments[1:])
+    elif arguments[:1] == ["review"]:
+        review(arguments[1:])
     elif arguments[:1] == ["release"] and len(arguments) > 1:
         release(arguments[1:])
     elif arguments[:1] == ["retag"] and len(arguments) > 1:

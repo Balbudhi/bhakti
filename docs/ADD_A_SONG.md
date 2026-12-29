@@ -42,7 +42,8 @@ git fetch origin && git worktree add -b work/NAME ../bhakti-NAME origin/main && 
 python3 scripts/song.py todo                       # scans ~/Music: bhajans still not on the site
 python3 scripts/song.py new SLUG /path/audio.m4a   # audio, duplicates, credit evidence, song.txt
 python3 scripts/song.py draft SLUG [SLUG …]        # OpenRouter transcription, in parallel
-python3 scripts/song.py meaning LANGUAGE WORD …    # how the library explains a word; that language's dictionaries
+python3 scripts/song.py meaning --lang CODE WORD … # dictionary and contextual senses
+python3 scripts/song.py review SLUG --draft --template # private translation review
 #   write song.txt (sections 1–4)
 python3 scripts/song.py align SLUG                 # line starts and a score per line
 python3 scripts/song.py build SLUG                 # names every mistake in song.txt; shows the search result
@@ -244,14 +245,14 @@ English can mislead (*Kena and Other Upanishads*, CWSA 18, pp. 167–170). These
 not a list of words to keep or a style to imitate.
 
 Look things up when a word is uncertain, rare, regional or doctrinally loaded.
-`song.py meaning LANGUAGE WORD …` prints how this library already explains the word, then the
-dictionaries of the sung language, in native script or IAST, with common endings removed:
+`song.py meaning --lang CODE WORD …` checks marked spellings and labels possible stems.
+The local sources include
 Hindī Śabdasāgara and Platts; the Tulsīdās and Awadhi dictionaries for Awadhi and Braj; Lāḷas for
 Rajasthani; Molesworth, Dāte and Tulpule's Old Marathi; Biśvās and Dās for Bengali; Maya Singh for
 Punjabi; Praharāj for Odia; Bhagavadgomaṇḍal for Gujarati; Kittel and Alar; Brown; the Madras Tamil
 Lexicon. With no language it uses the Sanskrit dictionaries (Śabdakalpadruma, Vācaspatya, Apte).
-Use the language of the line, not the word's Sanskrit cousin: Marathi has two words *māyā*, and in
-“tujabhavatī vaibhava, māyā” it is the Persian one, “wealth”.
+Check the sung language first. In Marathi *māyā* can mean affection or wealth.
+The bird’s golden cage alone cannot settle which the singer means.
 
 For offline lookup, keep dictionary files outside Git. Under `~/.config/bhakti/`, link
 `kosha` to the dictionary collection containing `sources.tsv` and `babylon/`, and
@@ -291,19 +292,56 @@ eva”, “with the mind; manasā, instrumental”). In other languages leave su
 
 ### The project dictionary
 
-`song.py meaning LANGUAGE WORD …` answers in three layers and never merges them into one answer:
+Start with the word in the song. Omit the final word to see a whole line. Use
+`--draft` for unfinished song.txt and `--edition KEY` for another published reading.
 
-1. **Names and homonyms** ([`data/names.json`](../data/names.json)): every person a spelling can be, and
-   the look-alikes that are someone else. Vasudeva is Kṛṣṇa's father and Vāsudeva is Kṛṣṇa; Śyāma is
-   Kṛṣṇa and Śyāmā is Kālī or Rādhā; Kālī is the Goddess and Kali the dark age.
-2. **The published songs**, read live: every meaning already written for the word, with how often.
-3. **The dictionaries** of that language.
+```sh
+python3 scripts/song.py meaning --song beet-gaya-mera-aur-ek-din --line birth saṃsār
+python3 scripts/song.py meaning --lang hi भव भाव
+python3 scripts/song.py meaning --song dhoop-aarti --line line-114 augha
+python3 scripts/song.py meaning --lang sa ogha --full
+```
 
-`build` and the release checks compare each English name with the sung word it opens. They stop a name
-that is another person, and a name that lost its marks (Sai, Rama). Add an identity, a look-alike or a
-homonym to `names.json` when a song teaches one, with a song that shows it. Do not add ordinary
-meanings there: they belong in the song, and the next lookup finds them. Where the sound cannot tell
-two names apart (*brahma*: Brahman or Brahmā), the popup says which.
+1. Read the native text, IAST, word numbers, neighbors and each return. Check the
+   language of the construction. Supply `--lang CODE` explicitly for a switch.
+   A piece highlighted for display may have no dictionary meaning on its own.
+   In *duritaugha* recover *durita* + *ogha*. The *augha* tap gives “flood, ogha”.
+2. Compare the senses, name identities, and actual dictionary entries. Use
+   `--full` for omitted results, variant spellings and complete definitions.
+   A folded or proposed stem match is a lead. A native headword can have several
+   meanings even on an exact match. Check the grammar and the edition or
+   commentary in the relevant tradition before settling an interpretation.
+3. Only then add `--compare` to check earlier decisions and examples in local
+   readers. It reveals existing English, so a draft now needs a complete word map.
+   An earlier decision can apply to a different return, text or speaker. Check
+   its evidence again. `--loose --compare` broadens discovery. Examples omit
+   unresolved languages and use default editions. Missing evidence calls for
+   a direct witness. Keep a consequential change on hold if it remains uncertain.
+
+**What to keep.** Test the whole English stanza with the popups closed. In the
+Rāmakṛṣṇa plea, “my coming and going in saṃsāra, life after life” keeps both the
+motion and recurrence. “In this world” could mean everyday travel and would
+obscure the contrast with *duniyā* in the next stanza. When guests bring wedding
+gifts, *saṃsār basānā* can mean setting up house. The choice follows the phrase.
+If the source repeats a root or turns an image, try an English word family or
+a transparent compound such as “night-roamers”. Discard it if it obscures who
+acts or adds a meaning. A scholarly glossary, an author's rendering, and a
+secondary study can suggest a distinction to test. None decides the song.
+
+**How the next song benefits.** Every new word map becomes searchable. Add
+a reusable distinction to [contextual_senses.tsv](../data/contextual_senses.tsv)
+when the source supports it. Use a unique language-prefixed ID, language code,
+lemma, pipe-separated attested forms, short meaning, clue distinguishing
+the construction, and checkable source locator. Include the rival where attested.
+Use marked IAST and the native spelling. Add a positive and a contrasting test in
+`test_sensebank.py`. Changing a cited row reopens affected private reviews.
+Keep private reading prompts outside the repository in `~/.config/bhakti/senses/*.tsv`
+or the directory named by `BHAKTI_SENSES`. Same header, IDs beginning with
+`lead.`. A lead cannot serve as the evidence for a decision.
+
+Names and homonyms belong in [names.json](../data/names.json). Preserve Vasudeva
+and Vāsudeva, Śyāma and Śyāmā, Kali and Kālī as distinct. Give the identity
+the passage supports when sound alone cannot decide. Check linked names at build.
 
 ### Sanskrit: how a meaning is derived
 
@@ -347,6 +385,46 @@ For a correction, read the whole passage with its neighbors, source and word map
 agency, negation, command versus description, compounds, names and concrete objects before
 changing English. Translation, tags, timing and shuffle are separate reviews; `release` creates
 none of these marks and renews none.
+
+For each new or revised translation record one private reading before release.
+Use `--draft` on each command for a new song from song.txt. For an existing
+song the public data.js is authoritative. Reconcile any private draft before
+rebuilding it. Run the following with the working file outside the public tree.
+
+```sh
+python3 scripts/song.py review SLUG --template > /tmp/SLUG-review.json
+# Fill in reviewer, reading, status and any consequential passages.
+python3 scripts/song.py review SLUG --record /tmp/SLUG-review.json
+python3 scripts/song.py review SLUG
+```
+
+Leave the generated identifiers intact. Use `reviewed` or `hold` and give the
+concrete reason in `reading`. Ordinary clear lines share this reading. Add a
+passage for each consequential decision. For instance, the Hindi refrain uses
+
+```json
+{"words":[["birth",[4,5,6,7]]],"mode":"retain",
+ "senses":["hi.samsar.return","hi.samsar.cycle"],
+ "reason":"The singer asks to end repeated coming and going. The next stanza uses duniyā for the world.",
+ "alternative":"This world alone could suggest ordinary travel.",
+ "checkedBy":"Independent Hindi reviewer"}
+```
+
+Use actual reviewer identities. Select zero-based word numbers, one list per
+consecutive line. Give one code per word in `languages` for mixed songs. Record
+a switch against a declared language in `codeSwitch` with a witness. For an
+unlisted form, give the grammatical analysis in `analysis` keyed by sense ID.
+Cite checked senses or provide `evidence` as a list of absolute private witness
+paths. Use `senses: []` with a witness when there is no matching sense. Modes
+are `translate`, `form`, `name` or `retain`. For the last, get an independent
+check of the best English rival and name that reviewer in `checkedBy`.
+
+By default the decision covers all returns in the default edition. Specify
+`edition` and one-based sequence starts in `positions` where needed. Split
+genuinely different readings into separate lines with their real occurrences.
+A changed input, witness, or cited sense requires a fresh template and reading.
+A held or stale decision stops the build. Release checks the batch before any
+audio upload and again after assembly. Neither command approves a translation.
 
 ## 3. The credits
 
@@ -630,10 +708,9 @@ order: v1-a v1-b refrain v2-a*2 refrain
 - `src:`/`rom:` only when punctuation or spacing differs from the joined words.
 - Sections: `invocation`, `refrain`, `verse`, `bridge`, `closing`, `spoken`, and
   `instrumental`, which has no words, source or English.
-- `lang=xx` on a line head marks a line in another language
-  (`hi sa mr pa bra kn te ta or gu awa bn raj ur mai pi pra doi mup en bgc bho fa`); the first
-  `languages:` label supplies the default. Hindavi (`hi`) is only for an identified historical
-  passage; a bare `hi` means Hindi.
+- In a multilingual draft put `lang=xx` on every sung line head. Use a code
+  from [reader_languages.py](../scripts/reader_languages.py). A single-language
+  draft may inherit its label. Hindavi requires independent identification.
 - `subjects: []` only after reviewing a performance with no qualifying subject. A blank field
   means the review is missing.
 - `sectionNotices` is a JSON array on one line above the first lyric. `sequenceIndex` counts

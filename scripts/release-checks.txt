@@ -35,6 +35,12 @@ python3 scripts/test_editorial_text_revision.py
 python3 scripts/test_shuffle_profile_integration.py
 python3 scripts/test_hosted_public_assembly.py
 python3 scripts/test_song.py
+python3 scripts/test_dictionary_languages.py
+python3 scripts/test_reader_languages.py
+python3 scripts/test_passage_review.py
+python3 scripts/test_sensebank.py
+python3 scripts/test_meaning_lookup.py
+python3 scripts/test_song_review.py
 python3 scripts/test_song_moves.py
 python3 scripts/test_song_check.py
 python3 scripts/test_kosha.py

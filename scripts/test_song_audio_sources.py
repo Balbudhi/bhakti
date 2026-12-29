@@ -40,6 +40,7 @@ class SongAudioSourcesTest(unittest.TestCase):
             'jaya | victory | जय\nmātā | Mother | माता\nen: {0:Victory, }{1:Mother.}\n\norder: a\n')
         (self.work/'test-song/align.json').write_text('{"order":["a*1"],"starts":[0.02]}')
         (self.root/'data').mkdir()
+        (self.root/'data/editorial_baselines.json').write_text('{"version":1,"songs":{}}')
         (self.root/'data/media.json').write_text('{"songs":{}}')
         (self.root/'data/subject-tag-review.json').write_text('{"schemaVersion":1,"decisions":{}}')
         (self.root/'data/song_tag_overrides.json').write_text('{"version":1,"songs":{}}')

@@ -128,6 +128,7 @@ order: clothes
 
     def test_compile_applies_source_bound_tags_used_by_legacy_generation(self):
         (song.WORK / "data").mkdir()
+        (song.WORK / "data/editorial_baselines.json").write_text('{"version":1,"songs":{}}')
         (song.WORK / "data/song_tag_overrides.json").write_text(json.dumps({"version": 1, "songs": {
             "x": {"addTags": ["Śiva"], "evidence": [{"tag": "Śiva", "lineId": "r-1",
             "source": "शिवनाम जप", "reason": "The performed compound invokes Śiva's name."}]}}}))
@@ -183,6 +184,7 @@ order: a
     def test_alignment_refuses_changed_recording_or_sung_words_with_same_order(self):
         self.compile(GOOD)
         (song.WORK / "data").mkdir()
+        (song.WORK / "data/editorial_baselines.json").write_text('{"version":1,"songs":{}}')
         (song.WORK / "data/song_tag_overrides.json").write_text('{"version":1,"songs":{}}')
         (song.WORK / "data/media.json").write_text('{"songs":{"x":[]}}')
         audio = song.WORK / "test-audio"
@@ -209,6 +211,12 @@ order: a
 
 
 class ReleaseReviewStatus(unittest.TestCase):
+    def setUp(self):
+        # These transport fixtures have no valid reader. test_song_review uses real revisions.
+        preflight = patch.object(song, "preflight_reviews")
+        preflight.start()
+        self.addCleanup(preflight.stop)
+
     def test_release_refreshes_audio_sources_and_preserves_other_page_and_reader_bytes(self):
         import bhakti_pipeline
         with tempfile.TemporaryDirectory() as folder:

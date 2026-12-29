@@ -27,8 +27,8 @@ class ReaderLanguages(unittest.TestCase):
 languages: {label}, Sanskrit
 subjects: []
 [a verse]
-om | sacred sound | ॐ
-en: {{0:Om}}
+oṃ | sacred sound | ॐ
+en: {{0:Oṃ}}
 [b instrumental]
 [c verse lang=sa]
 namaḥ | homage | नमः

@@ -15,6 +15,9 @@ import unicodedata
 from difflib import SequenceMatcher
 from functools import lru_cache
 from pathlib import Path
+from typing import NamedTuple
+
+from reader_languages import ALIASES as NAMES, language
 
 HOME = Path.home() / ".config" / "bhakti" / "kosha"
 INDEX = HOME / "index.sqlite"
@@ -27,9 +30,6 @@ LANGUAGES = {
     "or": ("praharaj",), "gu": ("bgm1", "bgm2"), "kn": ("kittel", "alar"), "te": ("brown", "janapada"),
     "ta": ("madras", "fabricius"),
 }
-NAMES = {"hindi": "hi", "awadhi": "awa", "avadhi": "awa", "braj": "bra", "bhojpuri": "bho", "rajasthani": "raj", "marwari": "mwr",
-         "urdu": "ur", "marathi": "mr", "bengali": "bn", "bangla": "bn", "punjabi": "pa", "panjabi": "pa", "odia": "or", "oriya": "or",
-         "gujarati": "gu", "kannada": "kn", "telugu": "te", "tamil": "ta", "sanskrit": "sa"}
 ENGLISH = {"platts", "bahri", "caturvedi", "molesworth", "biswas", "singh", "praharaj", "kittel", "alar", "brown", "madras", "fabricius", "janapada"}
 CONSONANTS = dict(zip("कखगघङचछजझञटठडढणतथदधनपफबभमयरलवशषसहळऱऴऩ",
     "k kh g gh ṅ c ch j jh ñ ṭ ṭh ḍ ḍh ṇ t th d dh n p ph b bh m y r l v ś ṣ s h ḷ ṟ ḻ ṉ".split()))
@@ -46,9 +46,16 @@ def devanagari(text: str) -> str:
 
 
 def roman(text: str) -> str:
+    # Southern scripts distinguish short and long e/o. Preserve these in the
+    # comparison form even though key() strips their macrons for index lookup.
+    southern = re.search(r"[\u0b80-\u0d7f]", text)
     out, inherent = [], False
     for c in devanagari(text):
-        if c in CONSONANTS:
+        if southern and c in "ेो":
+            out.append("ē" if c == "े" else "ō"); inherent = False
+        elif southern and c in "एओ":
+            out.append(("a" if inherent else "") + ("ē" if c == "ए" else "ō")); inherent = False
+        elif c in CONSONANTS:
             out.append(("a" if inherent else "") + CONSONANTS[c]); inherent = True
         elif c in SIGNS:
             out.append(SIGNS[c]); inherent = False
@@ -66,7 +73,7 @@ def roman(text: str) -> str:
 def key(text: str) -> str:
     """One spelling for a word in any script: short a only where it begins the word, and no
     distinction between nasals before a consonant or between long and short e and o."""
-    text = roman(text) if re.search(r"[ऀ-ൿ]", text) else text
+    text = roman(text) if re.search(r"[\u0900-\u0d7f]", text) else text
     text = unicodedata.normalize("NFD", text.casefold())
     for a, b in (("ā", "A"), ("ī", "I"), ("ū", "U"), ("m̐", "n"), ("ṃ", "n"), ("ṁ", "n"), ("̃", "n")):
         text = text.replace(a, b)
@@ -77,12 +84,6 @@ def key(text: str) -> str:
 
 def clean(text: str) -> str:
     return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", text)).split())
-
-
-def language(value: str) -> str | None:
-    """The code for a language name or code, or None when the value is an ordinary word."""
-    value = value.casefold()
-    return NAMES.get(value) or (value if value in {"hi", "awa", "bra", "bho", "raj", "mwr", "ur", "mr", "bn", "pa", "or", "gu", "kn", "te", "ta", "sa"} else None)
 
 
 def build() -> None:
@@ -126,43 +127,111 @@ ENDINGS = {
 }
 
 
-def entries(word: str, language: str, limit: int = 2) -> list[tuple[str, str, str, bool]]:
-    """(dictionary, headword, entry, exact) for a sung word; exact is False when an ending was removed."""
-    db = _db()
-    if not db:
-        return []
-    names = LANGUAGES.get(language, ())
-    wanted = key(word); family = language if language in ENDINGS else "hi"
-    endings, citations = ENDINGS[family]
-    exact_form = unicodedata.normalize("NFC", roman(word) if re.search(r"[\u0900-\u0d7f]", word) else word).casefold()
-    def rows(form, name):
-        found = db.execute("SELECT head, body FROM entry WHERE key=? AND dict=? LIMIT 200", (form, name)).fetchall()
-        # The nearest spelling first, one row per entry, whole words before phrases.
-        near = lambda head: SequenceMatcher(None, roman(head).casefold(), exact_form).ratio()
-        ranked = sorted(found, key=lambda r: (" " in r[0], -near(r[0])))
-        return list({body: (head, body) for head, body in reversed(ranked)}.values())[::-1]
+class Hit(NamedTuple):
+    dictionary: str
+    head: str
+    body: str
+    match: str
+
+
+_MATCH_ORDER = {"exact": 0, "transliterated": 1, "folded": 2, "stem": 3}
+
+
+def _spelling(surface: str) -> str:
+    return unicodedata.normalize("NFC", surface).casefold()
+
+
+def _clear_script_pair(one: str, other: str) -> bool:
+    """Check that just one side was converted and no distinctive marks were dropped."""
+    native = [value for value in (one, other) if re.search(r"[\u0900-\u0d7f]", value)]
+    if len(native) != 1:
+        return False
+    # The loose key converter ignores nukta, addak and some nasal distinctions.
+    return not re.search(r"[ৰੱੰୟୱ]", native[0]) and not re.search(r"[़ँॲऑॅॉ]", devanagari(native[0]))
+
+
+def lookup(word: str, language: str, limit: int | None = 2) -> tuple[list[Hit], int]:
+    """Return ranked evidence and omitted count. Limit is per source, None expands all.
+
+    The loose SQLite key retrieves candidates. Only actual headwords decide
+    literal matches. Alternate forms of one entry share its dictionary body.
+    """
+    if limit is not None and limit < 0:
+        raise ValueError("limit must be nonnegative")
+    sources = LANGUAGES.get(language, ())
+    wanted = key(word)
+    if not wanted or not sources or (db := _db()) is None:
+        return [], 0
+    surface = _spelling(word)
+    marked = roman(surface)
+    endings, citations = ENDINGS.get(language, ((), ()))
     out = []
-    for name in names:
-        found = [(name, h, b, True) for h, b in rows(wanted, name)]
-        if not found and len(wanted) > 1:
+    omitted = 0
+    for source in sources:
+        def rows(form):
+            return db.execute("SELECT head, body FROM entry WHERE key=? AND dict=? ORDER BY rowid",
+                              (form, source)).fetchall()
+
+        matches = rows(wanted)
+        stemmed = False
+        if not matches:
             for ending in sorted(endings, key=len, reverse=True):
-                ending = ending.replace("N", "n")
+                if not wanted.endswith(ending.replace("N", "n")) or len(wanted) - len(ending) < 2:
+                    continue
                 stem = wanted[:-len(ending)]
-                if wanted.endswith(ending) and len(stem) > 1:
-                    found = [(name, h, b, False) for c in citations for h, b in rows(stem + c, name)]
-                    if found:
-                        break
-        out += found[:limit]
-    return out
+                matches = [row for citation in citations for row in rows(stem + citation)]
+                if matches:
+                    stemmed = True
+                    break
+
+        ranked = []
+        for head, body in matches:
+            spelling = _spelling(head)
+            normalized = roman(spelling)
+            if stemmed:
+                match = "stem"
+            elif spelling == surface:
+                match = "exact"
+            elif normalized == marked and _clear_script_pair(surface, spelling):
+                match = "transliterated"
+            else:
+                match = "folded"
+            similarity = 1.0 if normalized == marked else SequenceMatcher(None, normalized, marked).ratio()
+            rank = (_MATCH_ORDER[match], " " in head, -similarity)
+            ranked.append((rank, Hit(source, head, body, match)))
+
+        unique = {}
+        for _, hit in sorted(ranked, key=lambda pair: pair[0]):
+            unique.setdefault(hit.body, hit)
+        selected = list(unique.values())[:limit]
+        out.extend(selected)
+        omitted += len(unique) - len(selected)
+    # Each source keeps its quota. Stronger matches lead even from later sources.
+    out.sort(key=lambda hit: _MATCH_ORDER[hit.match])
+    return out, omitted
+
+
+def entries(word: str, language: str, limit: int = 2) -> list[tuple[str, str, str, bool]]:
+    """Legacy projection. Folded and stem guesses never count as spelling matches."""
+    hits, _ = lookup(word, language, limit)
+    return [(hit.dictionary, hit.head, hit.body, hit.match in {"exact", "transliterated"})
+            for hit in hits]
 
 
 if __name__ == "__main__":
     if sys.argv[1:] == ["build"]:
         build()
-    elif len(sys.argv) > 2 and language(sys.argv[1]):
+    elif len(sys.argv) > 2 and (code := language(sys.argv[1])):
+        if code not in LANGUAGES:
+            sys.exit(f"No local kosha route for {code}.")
+        if _db() is None:
+            sys.exit("Local dictionary index missing.")
         for w in sys.argv[2:]:
             print(f"== {w}")
-            for name, head, body, exact in entries(w, language(sys.argv[1]), 3):
-                print(f"  {name:11} {head}{'' if exact else ' (stem)'}: {body[:420]}")
+            hits, omitted = lookup(w, code, 3)
+            for hit in hits:
+                print(f"  {hit.dictionary:11} {hit.head} ({hit.match}): {hit.body[:420]}")
+            if omitted:
+                print(f"  {omitted} additional entries omitted")
     else:
         sys.exit("kosha.py build | kosha.py LANGUAGE WORD …")
