@@ -405,13 +405,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "sadā",
-        "gloss": "good",
+        "gloss": "good conduct (sadācār)",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cār",
-        "gloss": "conduct",
+        "gloss": "good conduct (sadācār)",
         "concept_key": "",
         "preserve_in_english": false
       },

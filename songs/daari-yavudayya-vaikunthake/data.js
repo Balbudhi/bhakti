@@ -197,7 +197,7 @@ window.SONG_LINES = {
   "l004": {
     "source": "ಬಲು ಭವದನುಭವದಿ ಕತ್ತಲೆಯೊಳು ಬಲು ಅಂಜುತೆ ನಡುಗಿ",
     "roman": "balu bhavadanubhavadi kattaleyoḷu balu añjute naḍugi",
-    "english": "{0:Deep}{3: in the darkness}{2: of life}{1: in this world,}{4,5: terrified,}{6: trembling…}",
+    "english": "{0:Deep}{3: in darkness}{2: as I live through}{1: birth after birth,}{4,5: terrified,}{6: trembling…}",
     "words": [
       {
         "roman": "balu",
@@ -205,11 +205,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavad",
-        "gloss": "of this world of birth and death"
+        "gloss": "of life, birth after birth"
       },
       {
         "roman": "anubhavadi",
-        "gloss": "in the experience, the living"
+        "gloss": "in experiencing, in living through"
       },
       {
         "roman": "kattaleyoḷu",

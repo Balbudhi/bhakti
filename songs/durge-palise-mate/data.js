@@ -182,7 +182,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "durgama bhavadinda nirgamagaisuhe",
-    "english": "{3:Lead me }{2:out}{1: of this world,}{0: so hard to cross,}{4: O…}",
+    "english": "{3:Lead me }{2:out}{1: of the round of birth and death,}{0: so hard to cross,}{4: O…}",
     "words": [
       {
         "roman": "durgama",
@@ -190,7 +190,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavadinda",
-        "gloss": "from this world of birth and death"
+        "gloss": "from the round of birth and death"
       },
       {
         "roman": "nirgama",

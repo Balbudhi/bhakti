@@ -1038,7 +1038,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nar te sur hoi jāt nimakh mai",
-    "english": "{1:From }{0:a human, }{3,4:one becomes }{2:a god }{6:in }{5:the blink of an eye:}",
+    "english": "{6:In }{5:the blink of an eye }{0:a human }{1,3,4:becomes }{2:a god}",
     "words": [
       {
         "roman": "Nar",
@@ -1058,7 +1058,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāt",
-        "gloss": "goes, one becomes"
+        "gloss": "comes to be"
       },
       {
         "roman": "nimakh",
@@ -1096,7 +1096,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "satigur budh sikhalāī",
-    "english": "{0:the true Guru }{2:taught me }{1:this wisdom.}",
+    "english": "{1:through the wisdom }{2:taught by }{0:the true Guru.}",
     "words": [
       {
         "roman": "satigur",
@@ -1104,7 +1104,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "budh",
-        "gloss": "understanding"
+        "gloss": "wisdom"
       },
       {
         "roman": "sikhalāī",
@@ -1156,7 +1156,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nar te upaj surag kau jītio",
-    "english": "{2:Born }{1:of }{0:humans, }{5:I have won }{3,4:heaven:}",
+    "english": "{2:Born }{1:of }{0:humans, }{5:one can conquer }{3,4:heaven.}",
     "words": [
       {
         "roman": "Nar",
@@ -1176,11 +1176,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "to"
+        "gloss": "marks heaven as what is conquered"
       },
       {
         "roman": "jītio",
-        "gloss": "won"
+        "gloss": "conquered"
       }
     ],
     "nameTable": false,
@@ -1216,7 +1216,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "so avakhadh mai pāī",
-    "english": "{0:that }{1:medicine }{2:I }{3:have found.}",
+    "english": "{3:May }{2:I }{3:obtain }{0:that }{1:medicine!}",
     "words": [
       {
         "roman": "so",
@@ -1232,7 +1232,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāī",
-        "gloss": "found"
+        "gloss": "may I obtain"
       }
     ],
     "nameTable": false,
@@ -1548,7 +1548,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nar te sur hoi jāt nimakh mai satigur budh sikhalāī",
-    "english": "{1:From }{0:a human, }{3,4:one becomes }{2:a god }{6:in }{5:the blink of an eye: }{7:the true Guru }{9:taught me }{8:this wisdom.}",
+    "english": "{6:In }{5:the blink of an eye }{0:a human }{1,3,4:becomes }{2:a god }{8:through the wisdom }{9:taught by }{7:the true Guru.}",
     "words": [
       {
         "roman": "Nar",
@@ -1568,7 +1568,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāt",
-        "gloss": "goes, one becomes"
+        "gloss": "comes to be"
       },
       {
         "roman": "nimakh",
@@ -1584,7 +1584,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "budh",
-        "gloss": "understanding"
+        "gloss": "wisdom"
       },
       {
         "roman": "sikhalāī",
@@ -1660,7 +1660,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nar te upaj surag kau jītio so avakhadh mai pāī",
-    "english": "{2:Born }{1:of }{0:humans, }{5:I have won }{3,4:heaven: }{6:that }{7:medicine }{8:I }{9:have found.}",
+    "english": "{2:Born }{1:of }{0:humans, }{5:one can conquer }{3,4:heaven. }{9:May }{8:I }{9:obtain }{6:that }{7:medicine!}",
     "words": [
       {
         "roman": "Nar",
@@ -1680,11 +1680,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "kau",
-        "gloss": "to"
+        "gloss": "marks heaven as what is conquered"
       },
       {
         "roman": "jītio",
-        "gloss": "won"
+        "gloss": "conquered"
       },
       {
         "roman": "so",
@@ -1700,7 +1700,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāī",
-        "gloss": "found"
+        "gloss": "may I obtain"
       }
     ],
     "nameTable": false,

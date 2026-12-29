@@ -414,11 +414,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nirguṇāce sthitī kaisī ākārā ālī bābā ākārā ālī",
-    "english": "{2:How did }{0:the formless one’s }{1:being }{4:come }{3:into form, }{5:Bābā, }{7:come }{6:into form?}",
+    "english": "{2:How did }{1:the state }{0:beyond all qualities }{4:take }{3:form, }{5:Bābā, }{7:take }{6:form?}",
     "words": [
       {
         "roman": "Nirguṇāce",
-        "gloss": "of the one without qualities",
+        "gloss": "of the One beyond all qualities",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3632,11 +3632,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jāto ātā yeu punarapī tava caraṇāṁce pāśī ho",
-    "english": "{0:I go }{1:now; }{2:we will come }{3:back again, }{6,7:close to }{4:your }{5:feet.}",
+    "english": "{0:We go }{1:now; }{2:we will come }{3:back again, }{6,7:close to }{4:your }{5:feet.}",
     "words": [
       {
         "roman": "jāto",
-        "gloss": "I go",
+        "gloss": "we go",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3683,7 +3683,7 @@ window.SONG_LINES = {
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "jāto is first-person singular present; yeu is first-person plural/hortative future. caraṇāṁce pāśī uses genitive with locative postposition pāśī."
+    "grammarNote": "Jāto takes the same first-person plural subject as yeu, “we will come”. Caraṇāṁce pāśī combines a genitive with the postposition pāśī."
   },
   "line-050": {
     "source": "जातो आता येउ पुनरपी त्वच्चरणांचे पाशी हो",
@@ -3733,11 +3733,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jāto ātā yeu punarapī tvaccaraṇāṁce pāśī ho",
-    "english": "{0:I go }{1:now; }{2:we will come }{3:back again, }{5,6:close to }{4:your feet.}",
+    "english": "{0:We go }{1:now; }{2:we will come }{3:back again, }{5,6:close to }{4:your feet.}",
     "words": [
       {
         "roman": "jāto",
-        "gloss": "I go",
+        "gloss": "we go",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4635,7 +4635,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "manāce sumane karunī kele śejelā",
-    "english": "{0:The mind’s }{1:flowers }{2:were gathered }{3:and made ready }{4:for the bed.}",
+    "english": "{0:The mind }{2,3:was made into }{1:flowers }{4:for the bed.}",
     "words": [
       {
         "roman": "manāce",
@@ -4645,7 +4645,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sumane",
-        "gloss": "flowers, also good thoughts",
+        "gloss": "flowers, also a pure mind",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4663,7 +4663,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śejelā",
-        "gloss": "to the bed",
+        "gloss": "for the bed",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6343,7 +6343,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāhī nivaḍile āmhā āpulyā bhinna",
-    "english": "{0:He did not }{1:set }{2:us }{1:apart }{4:as other }{3:than his own.}",
+    "english": "{0:He did not }{1:count }{2:us }{4:as separate }{3:from himself.}",
     "words": [
       {
         "roman": "nāhī",
@@ -6353,7 +6353,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nivaḍile",
-        "gloss": "sorted out, set apart",
+        "gloss": "distinguish, set apart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6371,7 +6371,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhinna",
-        "gloss": "different",
+        "gloss": "separate",
         "concept_key": "",
         "preserve_in_english": false
       }

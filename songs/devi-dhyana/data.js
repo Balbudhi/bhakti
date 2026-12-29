@@ -393,7 +393,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nīlāśmadyutimāsyapādadaśakāṁ seve mahākālikāṁ yāmastautsvapite harau kamalajo hantuṁ madhuṁ kaiṭabham ||",
-    "english": "{1:glowing }{0:like sapphire, }{4:with ten }{2:faces }{4:and ten }{3:feet: }{5:I worship }{6:Mahākālikā, }{7:whom }{11:the lotus-}{12:born Brahmā }{8:praised }{9:while }{10:Hari }{9:slept, }{13:that she might slay }{14:Madhu }{15:and Kaiṭabha.}",
+    "english": "{1:glowing }{0:like sapphire, }{4:with ten }{2:faces }{4:and ten }{3:feet: }{5:I worship }{6:Mahākālikā, }{7:whom }{11:the lotus-}{12:born Brahmā }{8:praised }{9:while }{10:Hari }{9:slept, }{13:for the slaying of }{14:Madhu }{15:and Kaiṭabha.}",
     "words": [
       {
         "roman": "nīlāśma",

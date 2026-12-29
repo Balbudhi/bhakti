@@ -226,7 +226,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lakṣmīpatī ye śrīnivāsā svāmī puṣkaraṇī tīravāsā",
-    "english": "{1:Come, }{0:Husband of Lakṣmī, }{2:Śrīnivāsa, }{3:Lord }{5:who dwells beside }{4:the sacred pool!}",
+    "english": "{1:Come, }{0:Husband of Lakṣmī, }{2:Śrīnivāsa, }{5:dweller on the shore of }{3,4:Svāmi Puṣkariṇī!}",
     "words": [
       {
         "roman": "lakṣmīpatī",
@@ -248,13 +248,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "svāmī",
-        "gloss": "Lord",
+        "gloss": "the Lord’s sacred pool on Mount Śeṣa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "puṣkaraṇī",
-        "gloss": "sacred temple tank",
+        "gloss": "the Lord’s sacred pool on Mount Śeṣa",
         "concept_key": "",
         "preserve_in_english": false
       },

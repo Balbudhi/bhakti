@@ -142,7 +142,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mohamāyā",
-        "gloss": "delusion and the bonds of illusion",
+        "gloss": "delusion and the attachments that bind",
         "concept_key": "",
         "preserve_in_english": false
       }

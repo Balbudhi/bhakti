@@ -516,7 +516,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Saṁsāra lāgenā bhala tumaku jhure mo mana",
-    "english": "{0:this world }{1,2:does not please me; }{5:my }{6:heart }{4:pines }{3:for you,}",
+    "english": "{0:worldly life }{1,2:lost its appeal for me. }{5:My }{6:heart }{4:pines }{3:for you,}",
     "words": [
       {
         "roman": "Saṁsāra",

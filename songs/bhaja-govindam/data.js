@@ -3390,23 +3390,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavati bhavārṇavataraṇe naukā",
-    "english": "{0:is }{4:the boat }{3:for crossing }{1:becoming’s }{2:ocean.}",
+    "english": "{0:is }{4:the boat }{3:for crossing }{2:the ocean }{1:of birth and death.}",
     "words": [
       {
         "roman": "bhavati",
-        "gloss": "becomes, is",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhav",
-        "gloss": "becoming, the round of birth and death",
+        "gloss": "the round of birth and death (bhava)",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ārṇava",
-        "gloss": "ocean",
+        "gloss": "ocean (arṇava)",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5692,19 +5692,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "yogī",
-        "gloss": "one who is yoked",
+        "gloss": "one who practises yoga",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yoga",
-        "gloss": "the yoking of the mind",
+        "gloss": "the discipline of steadying the mind",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "niyojita",
-        "gloss": "yoked, harnessed",
+        "gloss": "yoked, directed",
         "concept_key": "",
         "preserve_in_english": false
       },

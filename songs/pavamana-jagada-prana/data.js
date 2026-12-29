@@ -144,7 +144,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṃkaruṣaṇa bhavabhayāraṇya dahana pavana",
-    "english": "{0:Saṃkaruṣaṇa,}{4: fire}{3: to the forest}{2: of fears}{1: in this world,}{5: O Wind!}",
+    "english": "{0:Saṃkaruṣaṇa,}{5: O Wind,}{4: you burn down}{3: the forest}{2: of fear}{1: of birth and death!}",
     "words": [
       {
         "roman": "saṃkaruṣaṇa",
@@ -152,11 +152,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "life in this world, birth after birth"
+        "gloss": "the round of birth and death"
       },
       {
         "roman": "bhay",
-        "gloss": "fear"
+        "gloss": "fear of it"
       },
       {
         "roman": "āraṇya",
@@ -164,7 +164,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dahana",
-        "gloss": "one who burns"
+        "gloss": "you who burn away"
       },
       {
         "roman": "pavana",
@@ -824,7 +824,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nirjara maṇi dayāpāra vāra udāra",
-    "english": "{1:jewel}{0: of the immortals,}{2,3: shoreless sea of mercy,}{4: generous one,}",
+    "english": "{1:jewel}{0: of the immortals,}{2,3: ocean of mercy,}{4: generous one,}",
     "words": [
       {
         "roman": "nirjara",
@@ -836,11 +836,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "dayāpāra",
-        "gloss": "of mercy without a farther shore"
+        "gloss": "dayā, mercy, in “ocean of mercy”"
       },
       {
         "roman": "vāra",
-        "gloss": "ocean; the second half of the word"
+        "gloss": "completes pāravāra, ocean"
       },
       {
         "roman": "udāra",
@@ -1116,23 +1116,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "majjanadali bhavavarjitanenisō",
-    "english": "{0:bathe me in it}{3: and set me}{2: free}{1: of this world.}",
+    "english": "{0:as I bathe in it,}{3: let me be known as one}{2: free from}{1: the round of birth and death.}",
     "words": [
       {
         "roman": "majjanadali",
-        "gloss": "by bathing"
+        "gloss": "in bathing in that dust"
       },
       {
         "roman": "bhava",
-        "gloss": "life in this world, birth after birth"
+        "gloss": "the round of birth and death"
       },
       {
         "roman": "varjitan",
-        "gloss": "free of; varjita"
+        "gloss": "one free from"
       },
       {
         "roman": "enisō",
-        "gloss": "make me be; enisu"
+        "gloss": "let me be known as"
       }
     ],
     "nameTable": false,

@@ -659,7 +659,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ulhāsale man pāhonī svarūp",
-    "english": "{1:My heart }{0:rejoiced }{2:at the sight of }{3:my true form.}",
+    "english": "{1:My heart }{0:rejoiced }{2:at the sight of }{3:the true form.}",
     "words": [
       {
         "roman": "ulhāsale",
@@ -681,7 +681,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "svarūp",
-        "gloss": "one’s own true form",
+        "gloss": "true form, essential nature",
         "concept_key": "",
         "preserve_in_english": false
       }

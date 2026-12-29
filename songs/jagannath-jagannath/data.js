@@ -531,17 +531,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhabakaṣaṇa muktira tume śeṣa ṭhāba",
-    "english": "{1:For freedom from}{0: the pain of this world}{2: You}{3: are the last}{4: haven;}",
+    "english": "{2:You }{3:are the last }{4:refuge }{1:for release from }{0:the suffering of life after life—}",
     "words": [
       {
         "roman": "Bhabakaṣaṇa",
-        "gloss": "the pain of this world",
+        "gloss": "the suffering of life after life",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "muktira",
-        "gloss": "of liberation",
+        "gloss": "for release from",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -559,7 +559,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ṭhāba",
-        "gloss": "haven",
+        "gloss": "refuge",
         "concept_key": "",
         "preserve_in_english": false
       }

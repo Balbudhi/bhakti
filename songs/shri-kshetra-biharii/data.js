@@ -1224,7 +1224,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nīḷasundara he Kamaḷākara",
-    "english": "{0:beautiful blue one, }{1:O }{2:Lord of Kamalā,}",
+    "english": "{0:beautiful blue one, }{1:O }{2:Kamaḷākara,}",
     "words": [
       {
         "roman": "Nīḷasundara",
@@ -1240,12 +1240,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "Kamaḷākara",
-        "gloss": "Lord of Kamalā, who is Lakṣmī",
+        "gloss": "Lord of Purī; Jagannātha",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Vocative compounds: 'Nīḷasundara' = nīḷa + sundara; 'Kamaḷākara' = Kamaḷā + kara (or ākara, mine/treasure)."
+    "grammarNote": "Both calls address Jagannātha, named again as Nīḷamādhaba in the next line."
   },
   "v3-7": {
     "source": "ନୀଳମାଧବ ହେ ଶ୍ରୀବାସୁଦେବ",

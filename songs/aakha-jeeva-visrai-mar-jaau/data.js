@@ -271,11 +271,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ut bhūkhai khāi calīahi dūkh",
-    "english": "{0:that very }{1:hunger }{2:feeds, }{4:and sorrows }{3:go.}",
+    "english": "{0:with that }{1:hunger }{2:I feed on the Name, }{4:and my sorrows }{3:depart.}",
     "words": [
       {
         "roman": "Ut",
-        "gloss": "by that"
+        "gloss": "with that"
       },
       {
         "roman": "bhūkhai",
@@ -283,7 +283,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "khāi",
-        "gloss": "having eaten; once fed on the Name"
+        "gloss": "having fed on the Name"
       },
       {
         "roman": "calīahi",
@@ -389,7 +389,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sācā sāhib sācai nāi",
-    "english": "{0:True }{1:is the Master, }{3:and by his Name }{2:is he true.}",
+    "english": "{0:True }{1:is the Master, }{2,3:known through the true Name.}",
     "words": [
       {
         "roman": "Sācā",
@@ -405,7 +405,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nāi",
-        "gloss": "by his Name"
+        "gloss": "through the Name"
       }
     ],
     "nameTable": false,

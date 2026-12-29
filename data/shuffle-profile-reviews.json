@@ -7213,9 +7213,9 @@
             }
           },
           "originalInputHash": "4ac3d2f0eb3a439e9077655b62cb9aa3dfbca6d3342b14235bab94bf43330275",
-          "inputHash": "f320fd3e381d4dabba3edfccbd0c09b3424059f4a1b87d60502bb0e22d9e977b",
           "baseFeaturesHash": "99e5345cb9235bc36c76a7026102b062d6f487b43864c039f521061e2043218d",
-          "evidenceHash": "796abd9046e744909acdde6da99b06b056199ddb6b6ef29daa3f5f89888d554b"
+          "inputHash": "79a5d653a8614461a3aba208491464753ee70bdaab48ed6f73a7b475128b3503",
+          "evidenceHash": "832fc26c3cc91eb9d2bd9afe87febd9f45983f2ae330689c39193f8f3db74c30"
         },
         "subjectTagRevision": {
           "version": 1,
@@ -9680,9 +9680,9 @@
             }
           },
           "originalInputHash": "c3a2443659b839b5f7a5775da20b4a4ab2aa2b8db46b33fd17d3ef581c4bb917",
-          "inputHash": "c549897e1be1f2f037b0f3051f8c0d50f991f9cbf8d6390413fa400ded4869aa",
           "baseFeaturesHash": "e235e0291f291526fc3a7f727031b9a5a99acaf8ace0ba9dafc1edcd5111081e",
-          "evidenceHash": "ef8469eebe29d7d544610cdfd1c5bfea918d4f530e5ed94e0d1ff96a51beae36"
+          "inputHash": "6dc1969fbc0163abdcb1ceebb0c4f6ae009f8f7a9617b07747fcae8a5e10a2ca",
+          "evidenceHash": "422fb09e8537af97e05f9ac14ccd9258cf5d5949c95651d408de14d5c1098968"
         }
       }
     },
@@ -41334,9 +41334,9 @@
             }
           },
           "originalInputHash": "98b4a484f740d65097a1360fdb2c4925a1d03311c6f43dd1327f8f99dfc901f4",
-          "inputHash": "659a2a300ca8e1c0803a3089425a744647a1831fe626fe64cd15f3758708b4e4",
           "baseFeaturesHash": "c33b0d5d7ce41e48124ab30e37f3f184c93637766c0ca8ce0724ae6881675fe5",
-          "evidenceHash": "48c4254550b520d95dbd24f08a644441cd8322a522bc1587190402d893adf59f"
+          "inputHash": "c5176a825ad325c4c9984c3555e8a8f76f11e9294230fd001fbc43f2d5d9ef1e",
+          "evidenceHash": "993781c72684224b58f8a25ca80d12cf191a2d39c100db9d9eb1d2c38ba1e2bc"
         },
         "subjectTagRevision": {
           "version": 1,
@@ -54290,9 +54290,9 @@
             }
           },
           "originalInputHash": "9a5b70b3a151e2e1ffcb3f81fcb4ee4315933302c4a4bab1a204d453f52b3432",
-          "inputHash": "78d0d361f9c7d9cb4434d3649f7f0837ff0e460004d252e7cd0027da76e32474",
           "baseFeaturesHash": "6323bb2d25f22c6d5cdf63bdd0040ace0a6a98ff3c7d3bff6a9b4f50cf8d2b7c",
-          "evidenceHash": "f282e306df9a8fc539f2962fb5c5dcf056cb87afafb5b8c470e551f767003a64"
+          "inputHash": "78a1f64ed0b7a1c3c82b59eb6bdfcfc21c49aeacb0a7e95e81d956ae9e399664",
+          "evidenceHash": "c7c889c7d66bd1cf30734688a80be42540892207afdc53fc7f7a23326549056e"
         },
         "subjectTagRevision": {
           "version": 1,
@@ -57688,9 +57688,9 @@
             }
           },
           "originalInputHash": "7fa13a37d7e9c46530048410dddd6c3db4cb9cb9d94948436f21b4b8c323b402",
-          "inputHash": "f849c4109bc270121a3b45f48aee80ddb6001c3f86e6ea0ea09ab28bf35357c2",
           "baseFeaturesHash": "6e501a92f5ab21975b068045213e7473a4a584cdde65a1d15462b30d199c270f",
-          "evidenceHash": "19eda2bfc0d8c1abd83971435bd9eda4b3dde8115dfbf785694a56a8887e0ff8"
+          "inputHash": "3d7a49699b3867d33a523ae89b35675eb578342098f2c0c9d9a82176753087ca",
+          "evidenceHash": "f3549a232f76d8aaf0fd079a129d583410330f6bd9e095605e54415edc5b8c30"
         }
       }
     },
@@ -59478,9 +59478,9 @@
             }
           },
           "originalInputHash": "ef112b1c202154618a68cd5023d8a9830d233512e498b96814fd8fe9fc70911e",
-          "inputHash": "dd41795cb90fc55e336e509e44df57563f45a701882d9c4d1b010d7ea09818d2",
           "baseFeaturesHash": "7c485a30777cd00ba53fdb0c90af0db53fee62af78638296645455517a9ef15c",
-          "evidenceHash": "de7fdfe47e17036908566c2cfdb4fe6b271321332ec5f569f55eb4472a214457"
+          "inputHash": "7c121857cfec96f76c66051e63b5ce0835f3487b27c556e673f59668ef3a5130",
+          "evidenceHash": "783acd22a57dfc22512e3f812513cc22937f6921bc6fafecadc70405208f636e"
         },
         "subjectTagRevision": {
           "version": 1,
@@ -333693,9 +333693,9 @@
             }
           },
           "originalInputHash": "3c3992084ba262c18b6722be7a6d858d498478003a9c91c9574aaac00c7bc7ca",
-          "inputHash": "2f4766a815af2f389904b35c6e629d074bec8edf9c32a018c648083849f63d9c",
           "baseFeaturesHash": "efd31b5d3358a9d4af42172fc03fbecc0e9529a54dc78a7cf0d287d82e4134e3",
-          "evidenceHash": "65aac8e2b28ebe28cb2b4b637692873ca32b32f6167ebefcc836de36ac7d8962"
+          "inputHash": "754c74465b7bdbee04312f2cdb9cc57d16f00045031bb53536a99b8fbd314822",
+          "evidenceHash": "a56b129e045b5c7e3518d63bf0459d95d020bc412482c073eb122ecdb8e0a691"
         }
       }
     },
@@ -366669,8 +366669,8 @@
           },
           "originalInputHash": "55db1ec3df330b20bc1321b726c6b0d6f752ea2206d04c59c6297c13cf8cbece",
           "baseFeaturesHash": "60767dfbf1013289af48faa8517fe65e85156e24e346d86add351ac884dc57df",
-          "inputHash": "57cd588175e1f683c23c644cfd53c6db172339f9326d4812a09762a84c933e07",
-          "evidenceHash": "458616f30376ea3a1d0fcda5836ad2981b12dc6ac3d0d23e3dc5f26832aa08df"
+          "inputHash": "c68fb097bc13caa8aaa759208c89325414bd9deea305abc849b75bbe408bfb98",
+          "evidenceHash": "ea53ce83ccf0b6855c9954fb9042d6354583a40caad1880ed5cbccd6891ab61e"
         }
       }
     },
@@ -381985,8 +381985,8 @@
           },
           "originalInputHash": "2e9408cbc5607848348dad39caea77d2af474255b342b6af7a4d0d5c6a05890c",
           "baseFeaturesHash": "29bfdc3848dbe2647f97e08fa8e6ebcf3c7ef4c4e308bfa64fc8aa6f96cd1fd7",
-          "inputHash": "682e1ca8c5e999334439f8e4c35ecbbe51a06399117b167da810097a2d3c56cf",
-          "evidenceHash": "97d005b0c3fee04134ad47f1b5cc46e469b1356a6c54dc95800c500d1477d0c4"
+          "inputHash": "7a7921fb36125228baf2ff28d3fbe3dcd5be8af7796b36d92acffc34110282cb",
+          "evidenceHash": "9eaf98bb585f7da2a0325a7a12a75e8801f747f1bf23938da6ff0477eb9807d9"
         }
       },
       "audio": {
@@ -385663,9 +385663,9 @@
             }
           },
           "originalInputHash": "9f908b8dfb9494f55c2e6471d02b7372e6dbc515ec2f0288eb44384c478d217c",
-          "inputHash": "55bcd994ccd29fdfba6f9b4a835f6db363762acb453f337b26160e6d066c282d",
           "baseFeaturesHash": "866e6dca1bb3d4252ae0d502ea7bb95e6817984065c2a937162c67326fb32a6b",
-          "evidenceHash": "6a04c1ba3d3b45cb0f53219cd7bbe1229e90b1adf81874132d3190126c4ae872"
+          "inputHash": "a57eebba64e9375a4ca679b66e8e71b52e98998ac566f0545cc98e0506c12a8d",
+          "evidenceHash": "aa48d177ea1d7555777f5b304d8d6c2adf5620d8b8926593e8242070301df53a"
         }
       },
       "audio": {
@@ -506347,9 +506347,9 @@
             }
           },
           "originalInputHash": "6e9f1724c14491d0cea06b8b130f41dba479d9ee3e5ec0c3fdaa15be56fa1151",
-          "inputHash": "146ee1e98b3018c0b08e89c8b3def33af510fc6706f4d25686feb9b6e992875e",
           "baseFeaturesHash": "2301f2c680d4a01ca5975ecb1f31ddc2dbd1d23ecd079b57967054563e731dc8",
-          "evidenceHash": "b003622d35cdecd87f9dd6f1ed9e131e3213ea0924071885539930356038de4c"
+          "inputHash": "67518ce862cfa28e55a0062cbbcdfdbd9b1038b993c4a12046d2f988ffe9f6bd",
+          "evidenceHash": "588d7eeb99e784e748584502be5ff2192909c6cabf21414ea5811b939c8e02ac"
         }
       }
     },
@@ -509014,9 +509014,9 @@
             }
           },
           "originalInputHash": "65da0b95b6a4ed17cef219cfd1f4d7570101a24699137664df4992e0b54376a7",
-          "inputHash": "c89ece247c87fe516295c8f2952c8d1f12f06c671acfeebdfd73fd6a3c698483",
           "baseFeaturesHash": "ce1110f50fff0679a80b8b77768970400560bf4103b71d5d37d540ffc8ffa828",
-          "evidenceHash": "64c14dfb54c9fd280aca0a4f696980240d5b14e724ab55d1ddf26998334fb55f"
+          "inputHash": "8e785abbc1b236dea5deb12e2a369497df1a4b909aef6cef85d233fd652e56ed",
+          "evidenceHash": "a5698ebfeae5133bf0513c44e557c9ebf45d491cc43c79ca843f32afa5a01e62"
         }
       }
     },
@@ -510671,9 +510671,9 @@
             }
           },
           "originalInputHash": "192bfda16b008556fc9026048d16426663ef3afbc3e734775a826b2d1d26a28b",
-          "inputHash": "84381353daf2c875af517da53204d51b007e42f6ff42edf8f41e3aa2c3abda25",
           "baseFeaturesHash": "d8d85570bfa6817992725bdbc5f537cd08a3a273e7a4e94a5ab031051c3326be",
-          "evidenceHash": "eaef7b0555bcfbf2a154e2efdd12222a0f92eedc9a44879ff8af4b49ac4974ca"
+          "inputHash": "334f83e3054e34e869b14a64cee63d61debf1396cb17c722cb3023ceb6fd9137",
+          "evidenceHash": "ac20ed54f60beb8dd8e0c7e4f10c9e41a08dc07f3b5ccfff0ca3aed7a22e2af3"
         }
       }
     },
@@ -515912,9 +515912,9 @@
             }
           },
           "originalInputHash": "49161a5cbc5cbf2f0da41fdfcae92b2bf1d37bab926ff2d3f1f0476d902fe2da",
-          "inputHash": "1ec1d24d4c73a3b0e6bdee771081d5849bae0435edb970834015249918847622",
           "baseFeaturesHash": "11c08382db981184135ee1af6d5450de5ba5655fd79b40b84fa2b3797c225785",
-          "evidenceHash": "a48e76d0f92d47aa9914eed33e730141bc499ae74a32b7074d9d42722eda2b6f"
+          "inputHash": "68a1ef98c5d8372b208a527f9e77deb78dc89ea9c9672ffc7d55bfd9e29ab5d6",
+          "evidenceHash": "39ad5d3f6f14d2b10046cf320e5c93217d57304ee7149b26d42baf6a7e933245"
         }
       }
     },
@@ -527152,9 +527152,9 @@
             }
           },
           "originalInputHash": "b546df3d8a505a0f9ff3067dffcd3f478e84e5fb72ba920a2241002bd2eeaa70",
-          "inputHash": "648eb8da43fde43ddf11b8f2134d9ebe456f9b31588934bca2c1241948984074",
           "baseFeaturesHash": "edd36cd2de686f04844f9b34ee900e2432cb0c1ae0e01a32fbdc12c194551491",
-          "evidenceHash": "a075533d2e807be4046602bff9bcc03231021895dcac2e73049faba68fbc859f"
+          "inputHash": "05501935c889076dc1653bfd118a7b6d1cd0ec591b73bcb4f27d4d0457d5433e",
+          "evidenceHash": "246c148c1df8e29584f292c9e2d01be85fe3c4244ac23e5448c780cf896fd9c1"
         },
         "subjectTagRevision": {
           "version": 1,
@@ -531134,9 +531134,9 @@
             }
           },
           "originalInputHash": "dac293a03b5437785aa2d3a8bd31f5ac17c7c9f32c5a8346cb7ed582e49b9c10",
-          "inputHash": "dc678d7e2ba22ab0f8eaddcd91b5475c649d7c9b5f98c4822384e9e0ea833679",
           "baseFeaturesHash": "d355431cab55038f6763bc67ba82d0ba924f0abae6aea1b040c9df9c4fe24bbe",
-          "evidenceHash": "18355778c212964cb07580d5e5b0ecf6bf745b8d857a6eece786277378743e78"
+          "inputHash": "ef4ab64319bde90b0710dd48942bd7e6ca2e5726e12e88ca6e2ea49e3a10ec05",
+          "evidenceHash": "46c0cfebc1c1d573d3d42d1b5f57fa03e0f0cb79ee1b15956d87f83dfe1b0589"
         },
         "subjectTagRevision": {
           "version": 1,
@@ -533229,9 +533229,9 @@
             }
           },
           "originalInputHash": "7fd8fd2b3df59108f11db82ebc84117eedf2be17d2a74ea3324ea2f12cdb87c0",
-          "inputHash": "83b8ab4c6bb2a3165dffbbb15905a54b6b42e43bac132de5f9cdf540bcb5a0e8",
           "baseFeaturesHash": "edbf231e79173882fbb5e5651b585267ed32344162b4f54cc8cf047d789dbafe",
-          "evidenceHash": "62c144741e8c1b1915823bef98ba3d095cbf6b62253cd38d50ed2af157fd7c26"
+          "inputHash": "52d76cf24fe329087465a92f3e37468720cc391af13aa00cdc07122b2d60a377",
+          "evidenceHash": "7229579966891df84dadb1986cb7f40b15be25034df9dd8b510398c8f14d08dd"
         }
       }
     },
@@ -539147,9 +539147,9 @@
             }
           },
           "originalInputHash": "8683495642c8a33956d23a22c8c11c57dd70b0f05f27988c051586195c7e29ae",
-          "inputHash": "4969f5efe81fbac8584bea78d9b6d88bf69e2ab9055a81cfaaa08d593a87fb8e",
           "baseFeaturesHash": "f540e587dcbe13d958bf8ee36ad9e18f34e38fa4a089513e826b4b8452adafe4",
-          "evidenceHash": "e9beeebe24d37ab650d979ccc0097cb1972d9e65efddde074261f4ab81aeb0fb"
+          "inputHash": "646664b016cc81f6ff1dec250ff9a70bacd7aed74a87c8a901f530105565d493",
+          "evidenceHash": "0cdb130ccec04bde4125bf7af52e1738b8082ef700a4a77937916a93806e4cd0"
         },
         "subjectTagRevision": {
           "version": 1,
@@ -562898,9 +562898,9 @@
             }
           },
           "originalInputHash": "d24963f907237b945fc020a64f1fceb31979001a9815a0653a0358ce890af9c9",
-          "inputHash": "5e27e56c5bd56191da7da7cb41a1a10ee3ea3d0b8f9d7415ff8950e2a0507c94",
           "baseFeaturesHash": "4e139594bfdfe5638330226f9467a8cafb718ce525c15d0ad73b8b13b6e16f22",
-          "evidenceHash": "baadf8b34a159a346fd1b4e9a9362a7eb4e5590898357dc85b34c75aa7fa52da"
+          "inputHash": "25544c62106b22ab38850dd9631ee44d0c80ee0d98c58ac27338864f15dfb945",
+          "evidenceHash": "bf7aa24c5b7b9b596a0cba05f288be0c81a0493caf4e66ed0e78625ce70fa549"
         }
       },
       "audio": {
@@ -582199,9 +582199,9 @@
             }
           },
           "originalInputHash": "fa5ffc12e656d4ce0c404e81b61e30adf9c7614855a00e5e39144977428f80ec",
-          "inputHash": "b2ba44408dc901d2434437e411a93f76d570b7c4fc78dbaab2376ed0280ce0eb",
           "baseFeaturesHash": "f29f8daa59d52e1140085184238d2db2099a119eec6be8b3626d83f965fa1bac",
-          "evidenceHash": "4309ca1084f8d636dc511c8461bd80ff2251e180a3e2054e2bff11ab289032ec"
+          "inputHash": "e398453d7c3c80ffee6065687f204c767696bfdbd2001d161395c6f71076804e",
+          "evidenceHash": "ba41f5ca46e3380b7a1bad2878f1899840e649498d12d270b1ec6425f968bc83"
         }
       }
     },
@@ -634040,9 +634040,9 @@
             }
           },
           "originalInputHash": "c9cb4cea72f6aeb74bf386790ad8adf6451e608c51356e8c4cfad349ce81628a",
-          "inputHash": "e8b0e905403b74bc7152893fdaedccde01d2ff66a0e3d97b1557d334a35d430d",
           "baseFeaturesHash": "7af52a2fd9d27268d370c8693ce40f86a6dbd996cd9a979c97d2705a13223d3e",
-          "evidenceHash": "cacd5a7951fda5914ae65840ec21f7346847d328975614131d5f9e33702c534b"
+          "inputHash": "90a00097f337095d66785b0bcd77b07b7ea83a4ed510287888adaab09f234f23",
+          "evidenceHash": "0b263572507234fb4e8a71d2a0d83ca96bb306becc9457138c500d29075566f8"
         }
       }
     },
@@ -635933,9 +635933,9 @@
             }
           },
           "originalInputHash": "9824726e859229fd496e3005a6f5682c02311262503da626c78ceacdc80c1cd2",
-          "inputHash": "22126f91ad08b87911b5b230a3bf1baae0a9422a14587a9b809cc8e129eb9864",
           "baseFeaturesHash": "533c47620234397f38db642dc4a32e1f3226dcfc52bd5408048d51401d09cefd",
-          "evidenceHash": "b28f17ca8ae7a39c5198fa40c0896689af3b0c5b270cdd8646da7459c7d02174"
+          "inputHash": "b989989d13cb44c301c8af8831d72989a3b749c8bf493d5477936a8f324912eb",
+          "evidenceHash": "7a4f64ca1b1c0128557ba6c0e4fe055b7c7235c629db6a0d51ff8098ff3e92b1"
         }
       }
     },
@@ -672560,9 +672560,9 @@
             }
           },
           "originalInputHash": "0973f9c3a670add713a30aa8702c04fa67ebb6d44432fc85cf18f0e524f186be",
-          "inputHash": "ef5c7b81d274407ef66e00220bf79a25e75ee6a2d2c806103363304774342a31",
           "baseFeaturesHash": "33921af7490eca4ab1f4c80c1de5bc7271f9e3e524f47e66472ab56b00d387b7",
-          "evidenceHash": "f25f7842972ae35a8560405e1c96607fbc6314cc904592a612f59e3a0c2f8833"
+          "inputHash": "f3600fb7154318208b6e9b6e93bde9c54aa5c7531b8e3a9b8345b4d0d8228f4e",
+          "evidenceHash": "e0bee51984f4ce72cd450a21debf8530e62de239d5d379dd56db0579b2528a8f"
         }
       },
       "audio": {
@@ -690248,9 +690248,9 @@
             }
           },
           "originalInputHash": "8eace2c3605d2a17b21124ee13813e5ed8734b08fd44794b4b3642f681944eeb",
-          "inputHash": "2773ab05e5d23b0cba50ea32bb9af5c08fefa2e1ecbe15f058a592d63fb8d1e6",
           "baseFeaturesHash": "d20b7e1681231859b7fbcc8eff3c8faac40b65b5eccba4ce2fe619ff085459e7",
-          "evidenceHash": "440fe229f10389383e88367e7272fe00d1ebee92905a7b56258b2d67c9541ce8"
+          "inputHash": "2541cc9c8cecc9373ca6f402066771da1587c6f1547a5463bfdda6da6e45df66",
+          "evidenceHash": "4669de84021283ddb11416fe1d37184aaa7df3772de7deed9b9d0b91032b4fda"
         }
       }
     },
@@ -693193,9 +693193,9 @@
             }
           },
           "originalInputHash": "fa8b1a651b00e31bcc53b095d7f48d90db54c504672a7cd116269d155011d9c5",
-          "inputHash": "f1fa75b2adf18359d2737e9b8b94f4bf8e8716d69b650453a4d721298ff47ca1",
           "baseFeaturesHash": "869abd92700a89871570b164a61616385b8b9e05b3ccacb18bd8fa531a014018",
-          "evidenceHash": "7bff3f50f8a9bec034f8952727be48d432f14ca209dbff013de25a9a60b789f8"
+          "inputHash": "baf939b7975e7477ba6c15cebe3b2431b118404a2faff0fd825277dcff6a287b",
+          "evidenceHash": "f8c46d74b787378fc24243f384dc3f4e591343abeb56f84869549835fb6024bb"
         }
       },
       "audio": {
@@ -716772,9 +716772,9 @@
             }
           },
           "originalInputHash": "3b8da071588cce7cb3c06cf6b8f0c25dfc7029b036ae073f74746a74d0d8d25b",
-          "inputHash": "a34c60b9a56807f696a3f056b9605031f4b245fb9c6b8bc8d503735aff2073f5",
           "baseFeaturesHash": "d13ccd8bbbd494082e17c84f65ff9bd1f2fd325267859638764a9ac4a75c1fe9",
-          "evidenceHash": "1ff8dfd9d57a7c852ade096015625a74ffda4ac1df7224d2ddbc2dda8c655ba3"
+          "inputHash": "bbee76206d82e0bb27fd7d71a081c77594d025ab00abe79973b4614a1f919978",
+          "evidenceHash": "4a6d9abbcef9d1c3dce03982262cf0d343b5e76fc18bd7e50caf4eab696113f9"
         }
       }
     },
@@ -724320,9 +724320,9 @@
             }
           },
           "originalInputHash": "1cdc87008d5b551d86658ef86e5a3a937588e3e99544e406a82b2b527e96a860",
-          "inputHash": "a25da5afdd0f5d994cf81422f99d958c6a51a7ab75fc5632c4b86774e3bf18f6",
           "baseFeaturesHash": "f7409e95f6518c340adbd8768afbf19c09f1950feeb15c3bc8b055127e25cc47",
-          "evidenceHash": "2d681e70bbfd17d870346b38484d5eb0eb1d0ef37e0d7ef6dedb72d3873cdf7f"
+          "inputHash": "70788598dafb56574e0b482bfc938ec52bb7efb7c4524f7936994c74d2faf7b1",
+          "evidenceHash": "f48b8bf19406caec834aaea68cfdecd93c2893830bb8b0ffa52226d560200958"
         }
       }
     },
@@ -735726,9 +735726,9 @@
             }
           },
           "originalInputHash": "b9b21d7a9a893f6c6bf787afe46d12f9498961c9887ab832356230d838820c34",
-          "inputHash": "b108ca63e8dcb5f5133507df8c19b0d817eea36fa3d0bb9fd8d30356e3e66d6e",
           "baseFeaturesHash": "b031212617c290c4c437cc92e07db10bb91d86db3a3f3890c248fcd475980bf5",
-          "evidenceHash": "19fc1d906882255d5defa49cb12e54b4cb0f5f28c8a578e0eb0e8993a728fad9"
+          "inputHash": "d4bed5ed18c3d7c4282671cfa37d5b251755e4937d79aedd51b5dd1bf166d309",
+          "evidenceHash": "f62cddc0f59f5029b57b06fc4cf6e660ad43869b53b9708ae98d875fd957c9fa"
         }
       },
       "audio": {
@@ -762361,9 +762361,9 @@
             }
           },
           "originalInputHash": "763d1100031a372a8660535fb3ac9ba5d3ece5e61d7a16301e1039793ad44815",
-          "inputHash": "e600ea7d9f16a32eb795b275045af4dd0f56d2204a73631fd7f0bf1b99f79e16",
           "baseFeaturesHash": "ff67feec35bf9ce7c445e29b62b0584d24521e8b4438973f12e977146b72137b",
-          "evidenceHash": "8e5b19f389d421821864c5ea03b246590af603007b749d7a5505220136b634d8"
+          "inputHash": "62402cccb471b99dafcf7b2dd95f8aca7618da024c80229ca5e5bfbba5962fa7",
+          "evidenceHash": "65583c7c49a4a909116ffe6bc214079ca719c56945ec299bbba9d6c143756d8b"
         },
         "subjectTagRevision": {
           "version": 1,
@@ -763252,9 +763252,9 @@
             }
           },
           "originalInputHash": "880976900bff25fdc16a301e4576b324fce53ee5867e199201f44e3bfc12c6c2",
-          "inputHash": "bfd6fe7071958a0cbbd9e89ac88db86c1957dacb144a81eadabea14b2f937510",
           "baseFeaturesHash": "48194521777c4a78d5861318b9a7ddfe781f8a64416615142118ff56293d3c11",
-          "evidenceHash": "cd2ca74c704406dfb73a890380aaff1c000225ac8c260034826ca12d91f6b35f"
+          "inputHash": "f3c41c03111a7cd990e28d22a0271b3bcc9ef7c0752f3fa16dcbea47ccc2c14b",
+          "evidenceHash": "baa85e2139f6806d869b846362fa2a757fe7eb589ba65a10b0ef3d6436f24fc4"
         }
       },
       "audio": {
@@ -767023,9 +767023,9 @@
             }
           },
           "originalInputHash": "caeee49a6154ef441a35bec5a58c56d94d955e3d6d5dae8699851e1b670cab7b",
-          "inputHash": "b8afd07f74380fc3dd5b7875f4823b9e82498e6fd698f265b2a00271fe98b610",
           "baseFeaturesHash": "f791bc33dce12389ed470ce7701f5af09f1c2f1293c355ff488a127ee34cc33f",
-          "evidenceHash": "08437af18d63328e05fc50cee554eaf34b4e397c013cf8573d2c3be5f3a09611"
+          "inputHash": "ca8fa4a4d8370b3e702218bd3b88bf65f7630ed04bd4a401f990f33a128e2f13",
+          "evidenceHash": "e862311bbcb734e0b4999f55e373cd5a1c3fa6ff24a129111c5d6933b0cb7c9e"
         }
       },
       "audio": {
@@ -772300,9 +772300,9 @@
             }
           },
           "originalInputHash": "cb8dc2f32597459669072f96f8f1fa6e5ec17f5c9061bff6450c5a7668bfb705",
-          "inputHash": "5e3792af6e56306fd87780c6b9da0ec7b1db2549aacbc9e01861c8ac8cec96ce",
           "baseFeaturesHash": "6a95829b2a467b77615641a9b24098a2b7d447508a067e1502bfcd43668383fe",
-          "evidenceHash": "d749dd79bd6335958795d547507136a0fec6276a618fdbedeacb40b806d7b693"
+          "inputHash": "54fac3c78164001c03ba347cbc784edf7dd8271b95289761bdc15cddf82a98af",
+          "evidenceHash": "e4ef16aa56e40c10a0a5798047c70ca806632837c75a0593375549a7f7caea09"
         }
       },
       "audio": {
@@ -818722,9 +818722,9 @@
             }
           },
           "originalInputHash": "d023b2a6b782003ad12d946ef31a708a4b6623a55e6f8a620d9e9e6a3c149438",
-          "inputHash": "6e726e9816b8528e9dae060e72a0e6fd3f2b7e3dfac48d47430ec3f26cb9b09a",
           "baseFeaturesHash": "7b90ecc1f7c21d5da270643428d9671866ff9cbf14b03b575fc2c25be976981d",
-          "evidenceHash": "3cc15bc884d230fe6d63fe2f7afffceca203c9a4b513d2cb5528b5cb1527d188"
+          "inputHash": "d0f92fbb6d313b3052d9e104219c9bcb992c7fbf69afe10fe1d8882267df6028",
+          "evidenceHash": "d540161215301f4775cc6fb36517df7ec701d8f64aa64ad43e0c1c615c277bbb"
         }
       },
       "audio": {
@@ -844699,7 +844699,100 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "lake": {
+              "source": "लक्ष्मीपती ये श्रीनिवासा स्वामी पुष्करणी तीरवासा",
+              "sourceLanguage": "mr",
+              "sourceWords": [
+                {
+                  "text": "लक्ष्मीपती",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ये",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "श्रीनिवासा",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "स्वामी",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "पुष्करणी",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "तीरवासा",
+                  "wordIndices": [
+                    5
+                  ]
+                }
+              ],
+              "roman": "lakṣmīpatī ye śrīnivāsā svāmī puṣkaraṇī tīravāsā",
+              "english": "{1:Come, }{0:Husband of Lakṣmī, }{2:Śrīnivāsa, }{3:Lord }{5:who dwells beside }{4:the sacred pool!}",
+              "words": [
+                {
+                  "roman": "lakṣmīpatī",
+                  "gloss": "Husband of Lakṣmī; Veṅkaṭeśa",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ye",
+                  "gloss": "come",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "śrīnivāsā",
+                  "gloss": "Abode of Śrī; Veṅkaṭeśa",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "svāmī",
+                  "gloss": "Lord",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "puṣkaraṇī",
+                  "gloss": "sacred temple tank",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tīravāsā",
+                  "gloss": "dweller on the shore",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "e51cd20bde7bb903f9e4bf99c0436b42effd7ce0ea43c068a34608f502a26be1",
+          "baseFeaturesHash": "9d4d56547d449ca7f8567a1435ebc539f72d5895d21d37b0ff3914cec4934c2d",
+          "inputHash": "b75388b51fc1f6d204937155b5741072d0969f0b5f735b422b3326c01d5a1b07",
+          "evidenceHash": "85c2b13271f38cbe511bc50143f3103008833fd27be0b3e067f2984621f207ad"
+        }
       },
       "audio": {
         "inputHash": "6b876c3ee925942e4df64580b6f6a6444c35b825a153a28c040d01497de41823",
@@ -847018,7 +847111,100 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "l1": {
+              "source": "ਸੰਸਾਰ ਸਮੁੰਦੇ ਤਾਰਿ ਗੋਬਿੰਦੇ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਸੰਸਾਰ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਸਮੁੰਦੇ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਤਾਰਿ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਗੋਬਿੰਦੇ",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "saṃsār samuṃde tāri gobinde",
+              "english": "{3:Gobinde, }{2:carry me across }{1:the ocean }{0:of this world.}",
+              "words": [
+                {
+                  "roman": "saṃsār",
+                  "gloss": "worldly existence",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "samuṃde",
+                  "gloss": "ocean",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tāri",
+                  "gloss": "carry me across",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "gobinde",
+                  "gloss": "protector of cows; Viṭṭhala as Govinda",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "l2": {
+              "source": "ਸੰਸਾਰ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਸੰਸਾਰ",
+                  "wordIndices": [
+                    0
+                  ]
+                }
+              ],
+              "roman": "saṃsār",
+              "english": "{0:This world…}",
+              "words": [
+                {
+                  "roman": "saṃsār",
+                  "gloss": "worldly existence",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "d3baf77127ed352816f360874aa17ddcdb30c42e087606f5298fe0f444fd45a5",
+          "baseFeaturesHash": "6d035e6f0c6219a9114c2885b7501d42c9f97c663107b0276d9c61632c08964e",
+          "inputHash": "646e1c021996920b158e7722906217f2c4f60fd759bd714162e9b421bcc63aea",
+          "evidenceHash": "3fc1fc6833ad2f7617a8b8a384a00e73d39da72f19bbe2d59b7330e3bd7f186f"
+        }
       },
       "audio": {
         "inputHash": "c1aa2d8eda2a32198cf5d00636b40864687abe6cfd5d2fae481f0e7a3db9e164",
@@ -851594,7 +851780,52 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "gardener": {
+              "source": "मारियला जंबुमाळी",
+              "sourceLanguage": "mr",
+              "sourceWords": [
+                {
+                  "text": "मारियला",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "जंबुमाळी",
+                  "wordIndices": [
+                    1
+                  ]
+                }
+              ],
+              "roman": "māriyalā jaṃbumāḷī",
+              "english": "{0:He struck down }{1:Jambu the gardener}",
+              "words": [
+                {
+                  "roman": "māriyalā",
+                  "gloss": "struck down",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jaṃbumāḷī",
+                  "gloss": "Jambu, the garden keeper in this telling",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "42c7dadcbe64723c47f3d4cc16aa88a9c37ab3acd69f864d065e59a6f85f27da",
+          "baseFeaturesHash": "06bb82c4144b1647a46b4278d92f503b147e5bcc98832a2140cc1e304880f596",
+          "inputHash": "f3ead0466625b1d16acac9a5219639bf4d07fcd97804b96b99337c9d7b2fd5c7",
+          "evidenceHash": "7338b6bd564ae62c39d5d26effe61d95dedb4395bb48f7c209db7d47267501ee"
+        }
       },
       "audio": {
         "inputHash": "5965d874ab36e745d8a017d734e0961150250203c32e3316772c448e0385fec5",
@@ -861287,12 +861518,72 @@
               ],
               "nameTable": false,
               "grammarNote": ""
+            },
+            "true": {
+              "source": "उल्हासले मन पाहोनी स्वरूप",
+              "sourceLanguage": "mr",
+              "sourceWords": [
+                {
+                  "text": "उल्हासले",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "मन",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "पाहोनी",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "स्वरूप",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "ulhāsale man pāhonī svarūp",
+              "english": "{1:My heart }{0:rejoiced }{2:at the sight of }{3:my true form.}",
+              "words": [
+                {
+                  "roman": "ulhāsale",
+                  "gloss": "rejoiced",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "man",
+                  "gloss": "mind, heart",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pāhonī",
+                  "gloss": "on seeing",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "svarūp",
+                  "gloss": "one’s own true form",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "ced8eeae6ae47e23c1f2977329c5e1b5d4b6eea8ebd4d96ea8a027acacdf050a",
-          "inputHash": "210413194c7d4802040cc95496a508b678b7bbf8b442f56cd9f2eb5f409dcbb9",
           "baseFeaturesHash": "10975b8eff2b071d7a531756f1e317fddbcae01d71bd0a259ef3aaaf38522c4c",
-          "evidenceHash": "73c8344554382efdd795e43dc2b45d7626f36a0e08242196bed880efde6efd9f"
+          "inputHash": "9959bff6ab7e15ef8ad299aab5c8fbfa8afb010d40d3c29dc2d1d3e673b0260f",
+          "evidenceHash": "125ce58fce07c95eaec74c29b8fc75cb0924996d1ae20e9a3d077fd25e55e86c"
         }
       },
       "audio": {
@@ -866041,12 +866332,60 @@
               ],
               "nameTable": false,
               "grammarNote": ""
+            },
+            "pity": {
+              "source": "परमदीनदयाळा निरसी मोहमाया",
+              "sourceLanguage": "mr",
+              "sourceWords": [
+                {
+                  "text": "परमदीनदयाळा",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "निरसी",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "मोहमाया",
+                  "wordIndices": [
+                    2
+                  ]
+                }
+              ],
+              "roman": "paramadīnadayāḷā nirasī mohamāyā",
+              "english": "{0:Most tender to the lowly, }{1:dispel }{2:my delusion and attachment.}",
+              "words": [
+                {
+                  "roman": "paramadīnadayāḷā",
+                  "gloss": "most compassionate to the lowly",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nirasī",
+                  "gloss": "dispel",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mohamāyā",
+                  "gloss": "delusion and the bonds of illusion",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "a3f3090147deb0bd3d44e6948aa9900421ed0ed0699544d2527d9eff2e22668a",
-          "inputHash": "31942a9d54d32c28bc027bf6d6fe4e2d35b98f4eaa74f4c75992f08c4f3f9711",
           "baseFeaturesHash": "8184c0fc4988c577f108dcaba2a8db63f0732b42c51aca38d113a398f0fd77db",
-          "evidenceHash": "871cfd17b8a739e593ce968180e0beb8999133999a8e14b740ed56d4af90c7c2"
+          "inputHash": "2c7c7bf4bb038725bce8c14ae6dd5eaad33ca984da3dd0680fff3bb6964cab50",
+          "evidenceHash": "10df7d9aff445934ecc56275a4e4968184545ffde274d1bae5b28cffb7ed4d51"
         }
       },
       "audio": {
@@ -866997,7 +867336,172 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "tender": {
+              "source": "काय तुझी माया सांगू श्रीरंगा",
+              "sourceLanguage": "mr",
+              "sourceWords": [
+                {
+                  "text": "काय",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "तुझी",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "माया",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "सांगू",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "श्री",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "रंगा",
+                  "wordIndices": [
+                    5
+                  ]
+                }
+              ],
+              "roman": "kāy tujhī māyā sāṅgū śrīraṅgā",
+              "english": "{0:How }{3:can I describe }{1:Your }{2:tenderness, }{4,5:Śrīraṅgā?}",
+              "words": [
+                {
+                  "roman": "kāy",
+                  "gloss": "how",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tujhī",
+                  "gloss": "Your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "māyā",
+                  "gloss": "tender love",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sāṅgū",
+                  "gloss": "can I describe",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "śrī",
+                  "gloss": "auspiciousness",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "raṅgā",
+                  "gloss": "Śrīraṅga; Viṭṭhala",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "river": {
+              "source": "डोळ्यांतून वाहे माय चंद्रभागा",
+              "sourceLanguage": "mr",
+              "sourceWords": [
+                {
+                  "text": "डोळ्यांतून",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "वाहे",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "माय",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "चंद्र",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "भागा",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "ḍoḷyāntūn vāhe māy candrabhāgā",
+              "english": "{2:Mother }{3,4:Candrabhāgā }{1:flows }{0:from my eyes.}",
+              "words": [
+                {
+                  "roman": "ḍoḷyāntūn",
+                  "gloss": "from the eyes",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vāhe",
+                  "gloss": "flows",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "māy",
+                  "gloss": "Mother",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "candra",
+                  "gloss": "moon",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhāgā",
+                  "gloss": "Candrabhāgā, the river at Paṇḍharpur",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "7e55263c83f27626705ac690e8cf4e1f0442889a550b50d64536f7cfe416f216",
+          "baseFeaturesHash": "b4ac17882782ffdbd94535b719dbf2e322ed77d65abe97c65c7b8728412985e1",
+          "inputHash": "30329ab9606b832d629cbfd539a4ecb9adead4e848fe7b6b4a4427d04abc1dee",
+          "evidenceHash": "c200c69596a964b34e9de61e54901ad1b8ca65e32bd7da9c25402f40b374a30f"
+        }
       },
       "audio": {
         "inputHash": "0c159b00477b45af5f87a0fd56ec424824de6d1580624ceb7c277167fff470ca",
@@ -876876,7 +877380,112 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "law": {
+              "source": "सदाचार नीतीहुनी आगळा न धर्म",
+              "sourceLanguage": "mr",
+              "sourceWords": [
+                {
+                  "text": "सदा",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "चार",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "नीती",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "हुनी",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "आगळा",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "न",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "धर्म",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "sadācār nītīhunī āgaḷā na dharm",
+              "english": "{5:There is no }{6:religious duty }{4:higher }{3:than }{0,1:good conduct }{2:and integrity.}",
+              "words": [
+                {
+                  "roman": "sadā",
+                  "gloss": "good",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "cār",
+                  "gloss": "conduct",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nītī",
+                  "gloss": "moral principle",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "hunī",
+                  "gloss": "than",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "āgaḷā",
+                  "gloss": "higher",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "na",
+                  "gloss": "no",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dharm",
+                  "gloss": "religious duty",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "50200427e29c6a573268848823e4048d153ec2a3048580c866cf8b5f71e4abbe",
+          "baseFeaturesHash": "df9d327c4631e09c7c7cedf355ba27e003793c440872ea7819ac1e0ad791fab7",
+          "inputHash": "a4b9f82e14a3bccbc36b02b66d80fa02a3e9d3b074f86ac7ff0b7225d364c769",
+          "evidenceHash": "560a8eaa665898261a49e1187328993e49b6fb3b8d232c3b6abc545cf1fb9d19"
+        }
       },
       "audio": {
         "inputHash": "ae5a77c73dc122d3c846872ffc11dd1b4e1acb244604a3c4ae24b12a36a29566",
@@ -885259,7 +885868,484 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "v2-b": {
+              "source": "क्षीरसमुद्भव मङ्गलरूपिणि मन्त्रनिवासिनि मन्त्रनुते",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "क्षीर",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "समुद्भव",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "मङ्गल",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "रूपिणि",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "मन्त्र",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "निवासिनि",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "मन्त्र",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "नुते",
+                  "wordIndices": [
+                    7
+                  ]
+                }
+              ],
+              "roman": "kṣīrasamudbhava maṅgalarūpiṇi mantranivāsini mantranute",
+              "english": "{1:arisen }{0:from the milk, }{2:auspicious }{3:in form, }{5:dwelling }{4:in mantras, }{7:praised }{6:in mantras,}",
+              "words": [
+                {
+                  "roman": "kṣīra",
+                  "gloss": "milk, the ocean of milk",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "samudbhava",
+                  "gloss": "arisen from",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "maṅgala",
+                  "gloss": "auspicious, blessed",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rūpiṇi",
+                  "gloss": "whose form (is): vocative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mantra",
+                  "gloss": "sacred formula; mantra",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nivāsini",
+                  "gloss": "who dwells in: vocative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mantra",
+                  "gloss": "sacred formula; mantra",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nute",
+                  "gloss": "praised: vocative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v3-c": {
+              "source": "भवभयहारिणि पापविमोचनि साधुजनाश्रित पादयुते",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "भव",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "भय",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "हारिणि",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "पाप",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "विमोचनि",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "साधु",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "जना",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "श्रित",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "पाद",
+                  "wordIndices": [
+                    8
+                  ]
+                },
+                {
+                  "text": "युते",
+                  "wordIndices": [
+                    9
+                  ]
+                }
+              ],
+              "roman": "bhavabhayahāriṇi pāpavimocani sādhujanāśrita pādayute",
+              "english": "{2:who takes away }{1:the fear }{0:of becoming, }{4:who sets free }{3:from sin, }{9:at whose }{8:feet }{5:the holy }{6:people }{7:take refuge,}",
+              "words": [
+                {
+                  "roman": "bhava",
+                  "gloss": "becoming; the round of birth and death",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhaya",
+                  "gloss": "fear",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "hāriṇi",
+                  "gloss": "who takes away: vocative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pāpa",
+                  "gloss": "sin, evil",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vimocani",
+                  "gloss": "who sets free from: vocative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sādhu",
+                  "gloss": "good, holy",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jan",
+                  "gloss": "people",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "āśrita",
+                  "gloss": "resorted to for refuge",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pāda",
+                  "gloss": "feet",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "yute",
+                  "gloss": "having: vocative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v6-c": {
+              "source": "कनकधरास्तुतिवैभववन्दित शङ्करदेशिकमान्यपदे",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "कनक",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "धरा",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "स्तुति",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "वैभव",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "वन्दित",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "शङ्कर",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "देशिक",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "मान्य",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "पदे",
+                  "wordIndices": [
+                    8
+                  ]
+                }
+              ],
+              "roman": "kanakadharāstutivaibhavavandita śaṅkaradeśikamānyapade",
+              "english": "{4:revered }{3:in the glory }{2:of the hymn }{1:of the stream }{0:of gold, }{8:whose feet }{7:are honoured }{6:by the teacher }{5:Śaṅkara,}",
+              "words": [
+                {
+                  "roman": "kanaka",
+                  "gloss": "gold",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dharā",
+                  "gloss": "stream",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "stuti",
+                  "gloss": "hymn; the Kanakadhārā, whose praise brought a rain of gold",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vaibhava",
+                  "gloss": "glory, power",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vandita",
+                  "gloss": "revered",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "śaṅkara",
+                  "gloss": "giver of well-being; Ādi Śaṅkarācārya",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "deśika",
+                  "gloss": "teacher, guide",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mānya",
+                  "gloss": "to be honoured by",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pade",
+                  "gloss": "whose feet (are): vocative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v8-c": {
+              "source": "वेदपुराणेतिहाससुपूजित वैदिकमार्गप्रदर्शयुते",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "वेद",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "पुराणे",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "तिहास",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "सुपूजित",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "वैदिक",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "मार्ग",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "प्रदर्श",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "युते",
+                  "wordIndices": [
+                    7
+                  ]
+                }
+              ],
+              "roman": "vedapurāṇetihāsasupūjita vaidikamārgapradarśayute",
+              "english": "{3:well worshipped }{0:by Veda, }{1:Purāṇa, }{2:and epic, }{7:joined }{6:with the showing }{4:of the Vedic }{5:path,}",
+              "words": [
+                {
+                  "roman": "veda",
+                  "gloss": "sacred knowledge; Veda",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "purāṇ",
+                  "gloss": "ancient lore; Purāṇas",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "etihāsa",
+                  "gloss": "epic histories; Itihāsas",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "supūjita",
+                  "gloss": "well worshipped",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vaidika",
+                  "gloss": "Vedic, of the Vedas",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mārga",
+                  "gloss": "path",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pradarśa",
+                  "gloss": "showing",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "yute",
+                  "gloss": "joined with: vocative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "9200ff843a7da9340dda7292121b5bf257dcbd5e8647a1ad1cd2a292ee88fadc",
+          "baseFeaturesHash": "05544be5030e2d9197655423072b80cbee8dc159188aab5a8802e9a77848cef8",
+          "inputHash": "e18d1b698069a4268a56de0d38b94bd81cbf953a28a8d11e3f7f0000c49317a2",
+          "evidenceHash": "a1535c5956bb67ef6bdbb9630231b08a82740b9932616be4a55c5461b0dab3dc"
+        }
       },
       "audio": {
         "inputHash": "4574c79adc475483057888b8e0ee03cc9596a0320e3f844805911bc7264677c1",
@@ -885388,7 +886474,148 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "v13-d": {
+              "source": "भवति भवार्णवतरणे नौका",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "भवति",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "भवा",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "र्णव",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "तरणे",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "नौका",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "bhavati bhavārṇavataraṇe naukā",
+              "english": "{0:is }{4:the boat }{3:for crossing }{1:becoming’s }{2:ocean.}",
+              "words": [
+                {
+                  "roman": "bhavati",
+                  "gloss": "becomes, is",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhav",
+                  "gloss": "becoming, the round of birth and death",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ārṇava",
+                  "gloss": "ocean",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "taraṇe",
+                  "gloss": "for crossing: locative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "naukā",
+                  "gloss": "boat",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v22-c": {
+              "source": "योगी योगनियोजितचित्तः",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "योगी",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "योग",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "नियोजित",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "चित्तः",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "yogī yoganiyojitacittaḥ",
+              "english": "{0:the yogī, }{3:his heart }{2:yoked }{1:in yoga,}",
+              "words": [
+                {
+                  "roman": "yogī",
+                  "gloss": "one who is yoked",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "yoga",
+                  "gloss": "the yoking of the mind",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "niyojita",
+                  "gloss": "yoked, harnessed",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "cittaḥ",
+                  "gloss": "he whose heart (is)",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "9a9c8f7f82805400b57a2bee4fac11b4a1d91fe046552b9ec2d54695406078a7",
+          "baseFeaturesHash": "a27e3e871aa35ecdedb3b9c78f9aa04c2e76dee9600cc047d5ce1b837e4bfe7e",
+          "inputHash": "03c9ecd98cbf3317f74650c8e4f0891ff11d359881fb92d7ab0d88f8b56b6312",
+          "evidenceHash": "89d566b0733c4471899f36321603dd57049d4787b71dd510ee530341ad983264"
+        }
       },
       "audio": {
         "inputHash": "298bd0a62e19c86dffe222750f8d88d60abf3ec83334ba2462831045f01aad6b",
@@ -885499,7 +886726,100 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "v2-a": {
+              "source": "भवाब्धावपारे महादुःखभीरुः",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "भवा",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ब्धाव",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "पारे",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "महा",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "दुःख",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "भीरुः",
+                  "wordIndices": [
+                    5
+                  ]
+                }
+              ],
+              "roman": "bhavābdhāv apāre mahāduḥkhabhīruḥ",
+              "english": "{2:Into the shoreless }{1:ocean }{0:of becoming, }{5:terrified }{3:of great }{4:sorrow,}",
+              "words": [
+                {
+                  "roman": "bhav",
+                  "gloss": "becoming; the round of birth and death",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ābdhāv",
+                  "gloss": "in the ocean: locative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "apāre",
+                  "gloss": "shoreless: locative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mahā",
+                  "gloss": "great",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "duḥkha",
+                  "gloss": "sorrow",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhīruḥ",
+                  "gloss": "terrified of",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "9909b6cb2574d27f19ff087bb1d5d0db62f4e92652ceadd79cfea826b690ea08",
+          "baseFeaturesHash": "0ea59929a27d635261530e3977a5dc129b7b799b3a1fa4b79da7f7ae02898bc2",
+          "inputHash": "3d1b30b7102abe9de5ac71cabcb700851e9334b737fa9a7dfdcff4394af2d54e",
+          "evidenceHash": "8e0ce1e6cc8242e5f2e805e8246f897c01ba3570b9252e027f377d8237be0450"
+        }
       },
       "audio": {
         "inputHash": "a094817c3fe146ec060c9436154665d5e4bc68da5d0be0d5241be3aa22c9c08e",
@@ -886891,7 +888211,424 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "v3-c": {
+              "source": "पूश्च पृथ्वी बहुला न उर्वी",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "पू",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "श्च",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "पृथ्वी",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "बहुला",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "न",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "उर्वी",
+                  "wordIndices": [
+                    5
+                  ]
+                }
+              ],
+              "roman": "pūś ca pṛthvī bahulā na urvī",
+              "english": "{1:and }{0:as a stronghold }{2:broad, }{3:ample, }{5:wide, }{4:for us}",
+              "words": [
+                {
+                  "roman": "pūś",
+                  "gloss": "a fortified town, a stronghold",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ca",
+                  "gloss": "and",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pṛthvī",
+                  "gloss": "broad",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bahulā",
+                  "gloss": "ample",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "na",
+                  "gloss": "for us",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "urvī",
+                  "gloss": "wide",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v3-d": {
+              "source": "भवा तोकाय तनयाय शं योः",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "भवा",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "तोकाय",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "तनयाय",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "शं",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "योः",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "bhavā tokāya tanayāya śaṃ yoḥ",
+              "english": "{0:be }{3:healing }{4:and safety }{1:for children }{2:and children’s children.}",
+              "words": [
+                {
+                  "roman": "bhavā",
+                  "gloss": "be!",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tokāya",
+                  "gloss": "for children, offspring",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tanayāya",
+                  "gloss": "for those who carry on the line, children’s children",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "śaṃ",
+                  "gloss": "well-being, the quelling of ills",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "yoḥ",
+                  "gloss": "safety, the warding off of dangers",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v4-a": {
+              "source": "विश्वानि नो दुर्गहा जातवेदः सिन्धुं न नावा दुरितातिपर्षि",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "विश्वानि",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "नो",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "दुर्गहा",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "जातवेदः",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "सिन्धुं",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "न",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "नावा",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "दुरिता",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "ति",
+                  "wordIndices": [
+                    8
+                  ]
+                },
+                {
+                  "text": "पर्षि",
+                  "wordIndices": [
+                    9
+                  ]
+                }
+              ],
+              "roman": "viśvāni no durgahā jātavedaḥ sindhuṃ na nāvā duritātiparṣi",
+              "english": "{3:Jātavedas, }{9:carry }{1:us }{8:beyond }{0:all }{2:unfordable depths, }{0:all }{7:wrongs, }{5:as }{6:by boat }{4:over a river;}",
+              "words": [
+                {
+                  "roman": "viśvāni",
+                  "gloss": "all",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "no",
+                  "gloss": "us",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "durgahā",
+                  "gloss": "waters hard to plunge through",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jātavedaḥ",
+                  "gloss": "knower of all that is born; Fire; Agni: vocative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sindhuṃ",
+                  "gloss": "a river, the sea",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "na",
+                  "gloss": "as, like",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nāvā",
+                  "gloss": "by boat",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "durit",
+                  "gloss": "wrongs, evil courses",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "āti",
+                  "gloss": "beyond",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "parṣi",
+                  "gloss": "carry across!",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v7-c": {
+              "source": "नाकस्य पृष्ठमभि संवसानो",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "नाकस्य",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "पृष्ठ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "मभि",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "संवसानो",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "nākasya pṛṣṭham abhi saṃvasāno",
+              "english": "{3:Dwelling together }{2:upon }{0:heaven’s }{1:height,}",
+              "words": [
+                {
+                  "roman": "nākasya",
+                  "gloss": "of heaven, where there is no sorrow",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pṛṣṭham",
+                  "gloss": "the ridge, the height",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "abhi",
+                  "gloss": "upon",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "saṃvasāno",
+                  "gloss": "dwelling together; the Gods",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v7-d": {
+              "source": "वैष्णवीं लोक इह मादयन्ताम्",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "वैष्णवीं",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "लोक",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "इह",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "मादयन्ताम्",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "vaiṣṇavīṃ loka iha mādayantām",
+              "english": "{3:may they gladden }{0:devotion to Viṣṇu }{2:here }{1:in the world.}",
+              "words": [
+                {
+                  "roman": "vaiṣṇavīṃ",
+                  "gloss": "devotion to Viṣṇu: accusative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "loka",
+                  "gloss": "in the world: locative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "iha",
+                  "gloss": "here",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mādayantām",
+                  "gloss": "may they gladden",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": "“They” are the Gods, who dwell together on heaven’s height."
+            }
+          },
+          "originalInputHash": "3898dc0eb9d74535d2d5c320ffaf3eb0849659b1fa010780efbb3e0c0d82536f",
+          "baseFeaturesHash": "ca75baec894b62721b93aba851aaab114775ebe91a7182995e49430803106c4d",
+          "inputHash": "b55b7b94656e7dc7ba7f92f5459c6a5bb45c96c21950f88ea4766553e08f7ef5",
+          "evidenceHash": "caf4b79c13ac14843ec86ef1ffbda60cf40f108ee9a0708879aa0f8e91322197"
+        }
       },
       "audio": {
         "inputHash": "66637e59f01564a3b7957c1445eecf9064ae22685f6a749eb81e439dbf149254",
@@ -908375,6 +910112,135 @@
           "originalInputHash": "fe74618584ea4a848ef02148e311a417a38c8a52f5fbcb7137f42e037525891d",
           "inputHash": "74efb4d0905ae2972133c50c7f5d144728d2507045a945adf732545495c7247c",
           "evidenceHash": "6b53fb47c36b3a43feb74abda6d523b3e796922e45aa4de6a0ca6569c0f0681c"
+        },
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "v1-a": {
+              "source": "असतो मा सद्गमय",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "असतो",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "मा",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "सद्",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "गमय",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "asato mā sad gamaya",
+              "english": "{0:From what is not }{3:lead }{1:me }{2:to what is;}",
+              "words": [
+                {
+                  "roman": "asato",
+                  "gloss": "from what is not; the unreal, untruth: ablative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mā",
+                  "gloss": "me",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sad",
+                  "gloss": "what truly is; the real, the true: accusative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "gamaya",
+                  "gloss": "lead!, make go: causative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v1-b": {
+              "source": "तमसो मा ज्योतिर्गमय",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "तमसो",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "मा",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ज्योतिर्",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "गमय",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "tamaso mā jyotir gamaya",
+              "english": "{0:from darkness }{3:lead }{1:me }{2:to light;}",
+              "words": [
+                {
+                  "roman": "tamaso",
+                  "gloss": "from darkness, the covering dark of not knowing: ablative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mā",
+                  "gloss": "me",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jyotir",
+                  "gloss": "light, knowledge that shines: accusative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "gamaya",
+                  "gloss": "lead!, make go: causative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "fe74618584ea4a848ef02148e311a417a38c8a52f5fbcb7137f42e037525891d",
+          "baseFeaturesHash": "fef23015f2516fda06fdf5f109ad5a45d305775194b4ff926d8d3afff45b5cf3",
+          "inputHash": "a9458e0f16cca06c464e3ed85756068fa95c4073c9801e5a6fac3fefa54d0535",
+          "evidenceHash": "56e2b8a875d4df268ff4ba1b811fcfcd9ee2cad1aca95de79ae42254cdb2471b"
         }
       },
       "audio": {
@@ -926412,9 +928278,9 @@
             }
           },
           "originalInputHash": "621008f086cacabd050a0d27835bae692d1a7432eff4cac3f4dde94204f31936",
-          "inputHash": "273fafd96e42b4341fa819cbc5073592b0ed4fc4577c809e3f83d84e998819d5",
           "baseFeaturesHash": "6277d22b417430b87fc5660678fc470723cbb81f54977e5e58b4d2c1735b31c2",
-          "evidenceHash": "054e4c4c78af49ee3d7456af0112cec311383d60cac8d143812e44ce4a90d86a"
+          "inputHash": "60c82ddc04e1f7eec7822a7c5cde4d0dd6d4d179d0346b7a947a0a644cbfcedd",
+          "evidenceHash": "d1342f2894c333895f4c3ed97db680e25bde5c499ab3186e8b3fd798feb83762"
         }
       },
       "audio": {
@@ -932502,12 +934368,900 @@
               ],
               "nameTable": false,
               "grammarNote": ""
+            },
+            "v17-a": {
+              "source": "ऊर्ध्वं ब्रह्माणि मे रक्षेदधस्ताद्वैष्णवी तथा",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "ऊर्ध्वं",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ब्रह्माणि",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "मे",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "रक्षे",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "दधस्ता",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "द्वैष्णवी",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "तथा",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "ūrdhvaṃ brahmāṇi me rakṣed adhastād vaiṣṇavī tathā",
+              "english": "{0:Above, }{1:O Brahmāṇī, }{3:may you guard }{2:me, }{6:and so too }{5:Vaiṣṇavī }{4:below.}",
+              "words": [
+                {
+                  "roman": "ūrdhvaṃ",
+                  "gloss": "above",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "brahmāṇi",
+                  "gloss": "power of Brahmā; Brahmāṇī: vocative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "me",
+                  "gloss": "my, for me",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rakṣed",
+                  "gloss": "may you guard: optative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "adhastād",
+                  "gloss": "below",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vaiṣṇavī",
+                  "gloss": "power of Viṣṇu; Vaiṣṇavī",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tathā",
+                  "gloss": "and likewise",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v21-b": {
+              "source": "नासिकायां सुगन्धा च उत्तरोष्ठे च चर्चिका",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "नासिकायां",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "सुगन्धा",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "च",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "उत्तरो",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ष्ठे",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "च",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "चर्चिका",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "nāsikāyāṃ sugandhā ca uttaroṣṭhe ca carcikā",
+              "english": "{2:and }{0:in my nose, }{1:the Fragrant One; }{5:and }{4:on my lip }{3:above, }{6:Carcikā;}",
+              "words": [
+                {
+                  "roman": "nāsikāyāṃ",
+                  "gloss": "in the nose: locative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sugandhā",
+                  "gloss": "the fragrant one; Sugandhā",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ca",
+                  "gloss": "and",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "uttar",
+                  "gloss": "upper",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "oṣṭhe",
+                  "gloss": "on the lip: locative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ca",
+                  "gloss": "and",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "carcikā",
+                  "gloss": "she of the hymn repeated and pondered; Durgā; Carcikā",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v24-b": {
+              "source": "नीलग्रीवा बहिःकण्ठे नलिकां नलकूबरी",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "नील",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ग्रीवा",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "बहिः",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "कण्ठे",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "नलिकां",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "नल",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "कूबरी",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "nīlagrīvā bahiḥkaṇṭhe nalikāṃ nalakūbarī",
+              "english": "{0:the Blue-}{1:Necked, }{2:outside }{3:my throat; }{4:my windpipe’s reed, }{5:Nala}{6:kūbarī;}",
+              "words": [
+                {
+                  "roman": "nīla",
+                  "gloss": "blue",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "grīvā",
+                  "gloss": "she whose neck (is)",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bahiḥ",
+                  "gloss": "outer",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kaṇṭhe",
+                  "gloss": "on the throat: locative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nalikāṃ",
+                  "gloss": "the windpipe, the reed of the throat: accusative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nala",
+                  "gloss": "reed",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kūbarī",
+                  "gloss": "power of Kubera’s son Nalakūbara; Nalakūbarī",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v26-b": {
+              "source": "स्तनौ रक्षेन्महालक्ष्मीर्मनःशोकविनाशिनी",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "स्तनौ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "रक्षे",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "न्महा",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "लक्ष्मी",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "र्मनः",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "शोक",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "विनाशिनी",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "stanau rakṣen mahālakṣmīr manaḥśokavināśinī",
+              "english": "{1:may }{2:Mahā}{3:lakṣmī }{1:guard }{0:my breasts, }{6:she who destroys }{5:the grief }{4:of the mind;}",
+              "words": [
+                {
+                  "roman": "stanau",
+                  "gloss": "the two breasts: accusative dual",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rakṣen",
+                  "gloss": "may she guard: optative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mahā",
+                  "gloss": "great",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "lakṣmīr",
+                  "gloss": "the Goddess of fortune; Mahālakṣmī",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "manaḥ",
+                  "gloss": "of the mind",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "śoka",
+                  "gloss": "grief",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vināśinī",
+                  "gloss": "she who destroys",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v31-b": {
+              "source": "रक्तमज्जावसामांसान्यस्थिमेदांसि पार्वती",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "रक्त",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "मज्जा",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "वसा",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "मांसान्य",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "स्थि",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "मेदांसि",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "पार्वती",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "raktamajjāvasāmāṃsāny asthimedāṃsi pārvatī",
+              "english": "{0:blood, }{1:marrow, }{2:fat }{3:and flesh, }{4:bone }{5:and its tissue, }{6:Pārvatī;}",
+              "words": [
+                {
+                  "roman": "rakta",
+                  "gloss": "blood",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "majjā",
+                  "gloss": "marrow",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vasā",
+                  "gloss": "fat, suet",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "māṃsāny",
+                  "gloss": "flesh: accusative plural",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "asthi",
+                  "gloss": "bone",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "medāṃsi",
+                  "gloss": "fatty tissue: accusative plural",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pārvatī",
+                  "gloss": "daughter of the mountain; Śiva’s consort; Pārvatī",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v33-b": {
+              "source": "शुक्रं ब्रह्माणि मे रक्षेच्छायां छत्रेश्वरी तथा",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "शुक्रं",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ब्रह्माणि",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "मे",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "रक्षे",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "च्छायां",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "छत्रे",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "श्वरी",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "तथा",
+                  "wordIndices": [
+                    7
+                  ]
+                }
+              ],
+              "roman": "śukraṃ brahmāṇi me rakṣec chāyāṃ chatreśvarī tathā",
+              "english": "{1:O Brahmāṇī, }{3:may you guard }{2:my }{0:seed; }{7:likewise }{6:the Sovereign }{5:of the Parasol, }{4:my shadow.}",
+              "words": [
+                {
+                  "roman": "śukraṃ",
+                  "gloss": "seed: accusative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "brahmāṇi",
+                  "gloss": "power of Brahmā; Brahmāṇī: vocative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "me",
+                  "gloss": "my",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rakṣec",
+                  "gloss": "may you guard: optative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "chāyāṃ",
+                  "gloss": "the shadow: accusative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "chatr",
+                  "gloss": "of the parasol",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "eśvarī",
+                  "gloss": "the sovereign",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tathā",
+                  "gloss": "likewise",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v34-a": {
+              "source": "अहङ्कारं मनो बुद्धिं रक्ष मे धर्मचारिणी",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "अहङ्कारं",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "मनो",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "बुद्धिं",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "रक्ष",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "मे",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "धर्म",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "चारिणी",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "ahaṅkāraṃ mano buddhiṃ rakṣa me dharmacāriṇī",
+              "english": "{4:My }{0:sense of “I”, }{1:my mind, }{2:my understanding, }{3:guard, }{6:you who walk }{5:in dharma;}",
+              "words": [
+                {
+                  "roman": "ahaṅkāraṃ",
+                  "gloss": "the sense of “I”, ego: accusative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mano",
+                  "gloss": "the mind: accusative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "buddhiṃ",
+                  "gloss": "understanding, the intellect: accusative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rakṣa",
+                  "gloss": "guard: imperative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "me",
+                  "gloss": "my",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dharma",
+                  "gloss": "in dharma, what is right",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "cāriṇī",
+                  "gloss": "she who walks",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v35-b": {
+              "source": "गोत्रमिन्द्राणि मे रक्षेत् पशून् मे रक्ष चण्डिके",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "गोत्र",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "मिन्द्राणि",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "मे",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "रक्षेत्",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "पशून्",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "मे",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "रक्ष",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "चण्डिके",
+                  "wordIndices": [
+                    7
+                  ]
+                }
+              ],
+              "roman": "gotram indrāṇi me rakṣet paśūn me rakṣa caṇḍike",
+              "english": "{1:O Indrāṇī, }{3:may you guard }{2:my }{0:lineage; }{6:guard }{5:my }{4:cattle, }{7:O Caṇḍikā;}",
+              "words": [
+                {
+                  "roman": "gotram",
+                  "gloss": "lineage: accusative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "indrāṇi",
+                  "gloss": "power and consort of Indra; Indrāṇī: vocative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "me",
+                  "gloss": "my",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rakṣet",
+                  "gloss": "may you guard: optative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "paśūn",
+                  "gloss": "cattle: accusative plural",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "me",
+                  "gloss": "my",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rakṣa",
+                  "gloss": "guard: imperative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "caṇḍike",
+                  "gloss": "the wrathful one; the Goddess as slayer of demons; Caṇḍikā: vocative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v42-b": {
+              "source": "दैवी कला भवेत्तस्य त्रैलोक्येऽप्यपराजितः",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "दैवी",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "कला",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "भवे",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "त्तस्य",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "त्रैलोक्ये",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ऽप्य",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "पराजितः",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "daivī kalā bhavet tasya trailokye 'py aparājitaḥ",
+              "english": "{1:a power }{0:divine }{2:would be }{3:his, }{6:undefeated }{5:in all }{4:the three worlds.}",
+              "words": [
+                {
+                  "roman": "daivī",
+                  "gloss": "divine: feminine",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kalā",
+                  "gloss": "a portion, a power, as of the moon’s light",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhavet",
+                  "gloss": "would be: optative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tasya",
+                  "gloss": "his: genitive",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "trailokye",
+                  "gloss": "in the three worlds: locative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "'py",
+                  "gloss": "even, all",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "aparājitaḥ",
+                  "gloss": "undefeated",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "bbc1afe7ccc0c931738d4123da41315210f24bd016364628261b626ad05dc7a8",
-          "inputHash": "2d3678e33c2372338bc1ec67ef5ce07f9a3f7ff65036d70d01829b56c5f885e5",
           "baseFeaturesHash": "446b3f1277b4f14adbb6a9ded1366ca0ad264420c8a03dd6156c265c5b5c29c3",
-          "evidenceHash": "b35cb13fdeb77aaafe60b63d065cb0bd3cc89c9e91895eedde5654adc91fcf00"
+          "inputHash": "2d07f964f25097cceb24f57fcdcbfaa1968e94c8fed2daa92a661056c9c4bc87",
+          "evidenceHash": "77b0f94013b5ddea2929393659af5c5a02d00f04ccb5d2e66908c188355a8c3f"
         }
       },
       "audio": {
@@ -941043,7 +943797,676 @@
           "subjects": []
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "warp": {
+              "source": "अरे इंगला पिंगला ताना कीनो सुखमणिया भर दीनी",
+              "sourceLanguage": "mup",
+              "sourceWords": [
+                {
+                  "text": "अरे",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "इंगला",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "पिंगला",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ताना",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "कीनो",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "सुखमणिया",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "भर",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "दीनी",
+                  "wordIndices": [
+                    7
+                  ]
+                }
+              ],
+              "roman": "are iṅgalā piṅgalā tānā kīno sukhmaṇiyā bhar dīnī",
+              "english": "{0:Oh, }{1:Iṅgalā and }{2:Piṅgalā }{4:formed }{3:the warp. }{5:The central channel }{6,7:was filled to the brim.}",
+              "words": [
+                {
+                  "roman": "are",
+                  "gloss": "oh",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "iṅgalā",
+                  "gloss": "left channel of breath; Iḍā",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "piṅgalā",
+                  "gloss": "tawny; right channel of breath",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tānā",
+                  "gloss": "warp threads",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kīno",
+                  "gloss": "made",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sukhmaṇiyā",
+                  "gloss": "central channel of breath; Suṣumnā",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhar",
+                  "gloss": "filled",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dīnī",
+                  "gloss": "completely",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "saints": {
+              "source": "अरे या चादर संतों ने ओढ़ी ने दाग दगीली कीनी",
+              "sourceLanguage": "mup",
+              "sourceWords": [
+                {
+                  "text": "अरे",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "या",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "चादर",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "संतों",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ने",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ओढ़ी",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "ने",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "दाग",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "दगीली",
+                  "wordIndices": [
+                    8
+                  ]
+                },
+                {
+                  "text": "कीनी",
+                  "wordIndices": [
+                    9
+                  ]
+                }
+              ],
+              "roman": "are yā cādar santoṃ ne oṛhī ne dāg dagīlī kīnī",
+              "english": "{0:Oh, }{3,4:the saints }{5:wore }{1,2:this cloth }{6:and }{9:covered it }{7:in stains }{8:and spots.}",
+              "words": [
+                {
+                  "roman": "are",
+                  "gloss": "oh",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "yā",
+                  "gloss": "this",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "cādar",
+                  "gloss": "cloth",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "santoṃ",
+                  "gloss": "saints",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ne",
+                  "gloss": "they",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "oṛhī",
+                  "gloss": "wore",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ne",
+                  "gloss": "and",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dāg",
+                  "gloss": "stains",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dagīlī",
+                  "gloss": "covered in spots",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kīnī",
+                  "gloss": "made",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "dhruva": {
+              "source": "अरे ध्रुव ओढ़ी प्रहलाद ने ओढ़ी सुखदेव निर्मल कीनी",
+              "sourceLanguage": "mup",
+              "sourceWords": [
+                {
+                  "text": "अरे",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ध्रुव",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ओढ़ी",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "प्रहलाद",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ने",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ओढ़ी",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "सुखदेव",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "निर्मल",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "कीनी",
+                  "wordIndices": [
+                    8
+                  ]
+                }
+              ],
+              "roman": "are dhruv oṛhī prahlād ne oṛhī sukhdev nirmal kīnī",
+              "english": "{0:Oh, }{1:Dhruva }{2:wore it, }{3,4:Prahlāda }{5:wore it. }{6:Śukadeva }{8:made it }{7:spotless.}",
+              "words": [
+                {
+                  "roman": "are",
+                  "gloss": "oh",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dhruv",
+                  "gloss": "steadfast; child devotee of Viṣṇu; Dhruva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "oṛhī",
+                  "gloss": "wore it",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "prahlād",
+                  "gloss": "great joy; child devotee of Viṣṇu; Prahlāda",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ne",
+                  "gloss": "he",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "oṛhī",
+                  "gloss": "wore it",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sukhdev",
+                  "gloss": "sage who recited the Bhāgavata; Śukadeva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nirmal",
+                  "gloss": "spotless",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kīnī",
+                  "gloss": "made it",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "dhruvb": {
+              "source": "आ ध्रुव ओढ़ी प्रहलाद ने ओढ़ी सुखदेव निर्मल कीनी",
+              "sourceLanguage": "mup",
+              "sourceWords": [
+                {
+                  "text": "आ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ध्रुव",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ओढ़ी",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "प्रहलाद",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ने",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ओढ़ी",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "सुखदेव",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "निर्मल",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "कीनी",
+                  "wordIndices": [
+                    8
+                  ]
+                }
+              ],
+              "roman": "ā dhruv oṛhī prahlād ne oṛhī sukhdev nirmal kīnī",
+              "english": "{0:Ah, }{1:Dhruva }{2:wore it, }{3,4:Prahlāda }{5:wore it. }{6:Śukadeva }{8:made it }{7:spotless.}",
+              "words": [
+                {
+                  "roman": "ā",
+                  "gloss": "ah",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dhruv",
+                  "gloss": "steadfast; child devotee of Viṣṇu; Dhruva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "oṛhī",
+                  "gloss": "wore it",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "prahlād",
+                  "gloss": "great joy; child devotee of Viṣṇu; Prahlāda",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ne",
+                  "gloss": "he",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "oṛhī",
+                  "gloss": "wore it",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sukhdev",
+                  "gloss": "sage who recited the Bhāgavata; Śukadeva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nirmal",
+                  "gloss": "spotless",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kīnī",
+                  "gloss": "made it",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "kabir": {
+              "source": "ए साहब कबीर ने जुगत से ओढ़ी",
+              "sourceLanguage": "mup",
+              "sourceWords": [
+                {
+                  "text": "ए",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "साहब",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "कबीर",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ने",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "जुगत",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "से",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "ओढ़ी",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "e sāhab kabīr ne jugat se oṛhī",
+              "english": "{0:Oh, }{1:Master }{2,3:Kabīr }{6:wore it }{5,4:with skill.}",
+              "words": [
+                {
+                  "roman": "e",
+                  "gloss": "oh",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sāhab",
+                  "gloss": "Master",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kabīr",
+                  "gloss": "great; weaver and poet; Kabīr",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ne",
+                  "gloss": "he",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jugat",
+                  "gloss": "skill",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "se",
+                  "gloss": "with",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "oṛhī",
+                  "gloss": "wore it",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "kabirb": {
+              "source": "साहब कबीर ने युक्ति से ओढ़ी",
+              "sourceLanguage": "mup",
+              "sourceWords": [
+                {
+                  "text": "साहब",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "कबीर",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ने",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "युक्ति",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "से",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ओढ़ी",
+                  "wordIndices": [
+                    5
+                  ]
+                }
+              ],
+              "roman": "sāhab kabīr ne yukti se oṛhī",
+              "english": "{0:Master }{1,2:Kabīr }{5:wore it }{4,3:with discernment.}",
+              "words": [
+                {
+                  "roman": "sāhab",
+                  "gloss": "Master",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kabīr",
+                  "gloss": "great; weaver and poet; Kabīr",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ne",
+                  "gloss": "he",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "yukti",
+                  "gloss": "discernment",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "se",
+                  "gloss": "with",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "oṛhī",
+                  "gloss": "wore it",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "bbf473388acf2bd1bffc69c4b0429945d08d4b589ba3cc00fdf8877099931575",
+          "baseFeaturesHash": "bfbb1dd5bba01ccb3a1573378889d13d296e64f5e7134a9c37ee077e390f8390",
+          "inputHash": "adcfb01974a82c7f369bd228c528b473b4e361174448c0eb0c9055f074ff0bd6",
+          "evidenceHash": "d7c8d9c91db45703bcd788fd533d2e11ea1b19d888203fa298cd02fd5e406520"
+        }
       },
       "audio": {
         "inputHash": "4df6ca24e0d5d2d7ec169f11441849ed93b8a433f1727572c80a98d6e0d0affe",

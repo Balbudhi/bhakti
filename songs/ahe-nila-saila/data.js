@@ -672,11 +672,11 @@ window.SONG_LINES = {
   "l011": {
     "source": "ଶ୍ରୀରଙ୍ଗା ଚରଣ ତଳେ କରୁଅଛି ଜଣାଣ",
     "roman": "śrīraṅgā caraṇa taḷe karuachi jaṇāṇa",
-    "english": "{2:at}{0: Śrīraṅga’s}{1: feet}{3: I make}{4: my plea.}",
+    "english": "{2:beneath }{0:your lovely crimson }{1:feet }{3:I make }{4:my plea.}",
     "words": [
       {
         "roman": "śrīraṅgā",
-        "gloss": "Lord of Śrīraṅgam; Jagannātha; Viṣṇu"
+        "gloss": "lovely and red"
       },
       {
         "roman": "caraṇa",

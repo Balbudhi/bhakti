@@ -452,7 +452,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dei",
-        "gloss": "having given",
+        "gloss": "with jāḷi, having lit",
         "concept_key": "",
         "preserve_in_english": false
       },

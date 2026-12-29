@@ -149,7 +149,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māyā",
-        "gloss": "wealth, property; this is the Marathi word for riches, not māyā, illusion",
+        "gloss": "wealth, possessions",
         "concept_key": "maya",
         "preserve_in_english": false
       }

@@ -777,7 +777,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kūṣm",
-        "gloss": "slight heat; the threefold suffering of the world",
+        "gloss": "the threefold torment of worldly existence, in this reading of Kūṣmāṇḍā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3381,7 +3381,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rakṣed",
-        "gloss": "may you guard: optative",
+        "gloss": "may she guard, here addressed to her directly: optative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4247,7 +4247,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nāsikāyāṃ sugandhā ca uttaroṣṭhe ca carcikā",
-    "english": "{2:and }{0:in my nose, }{1:the Fragrant One; }{5:and }{4:on my lip }{3:above, }{6:Carcikā;}",
+    "english": "{2:and }{0:in my nose, }{1:the Fragrant One; }{5:and }{4:on my }{3:upper }{4:lip, }{6:Carcikā;}",
     "words": [
       {
         "roman": "nāsikāyāṃ",
@@ -4287,7 +4287,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "carcikā",
-        "gloss": "she of the hymn repeated and pondered; Durgā; Carcikā",
+        "gloss": "guardian of the upper lip; Durgā; Carcikā",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4859,7 +4859,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nīlagrīvā bahiḥkaṇṭhe nalikāṃ nalakūbarī",
-    "english": "{0:the Blue-}{1:Necked, }{2:outside }{3:my throat; }{4:my windpipe’s reed, }{5:Nala}{6:kūbarī;}",
+    "english": "{0:the Blue-}{1:Necked, }{2:outside }{3:my throat; }{4:my reed-like windpipe, }{5,6:Nalakūbarī;}",
     "words": [
       {
         "roman": "nīla",
@@ -4887,19 +4887,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "nalikāṃ",
-        "gloss": "the windpipe, the reed of the throat: accusative",
+        "gloss": "the windpipe, like a reed: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "nala",
-        "gloss": "reed",
+        "gloss": "reed, echoed in the name Nalakūbarī",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kūbarī",
-        "gloss": "power of Kubera’s son Nalakūbara; Nalakūbarī",
+        "gloss": "guardian of the windpipe; Nalakūbarī",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5267,7 +5267,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "stanau rakṣen mahālakṣmīr manaḥśokavināśinī",
-    "english": "{1:may }{2:Mahā}{3:lakṣmī }{1:guard }{0:my breasts, }{6:she who destroys }{5:the grief }{4:of the mind;}",
+    "english": "{1:may }{2:Mahā}{3:lakṣmī }{1:guard }{0:my breasts, }{6:and the Destroyer }{5:of Grief }{4:my mind;}",
     "words": [
       {
         "roman": "stanau",
@@ -5295,7 +5295,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "manaḥ",
-        "gloss": "of the mind",
+        "gloss": "the mind: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6275,7 +6275,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raktamajjāvasāmāṃsāny asthimedāṃsi pārvatī",
-    "english": "{0:blood, }{1:marrow, }{2:fat }{3:and flesh, }{4:bone }{5:and its tissue, }{6:Pārvatī;}",
+    "english": "{0:blood, }{1:marrow, }{2:fat }{3:and flesh, }{4:bone }{5:and fatty tissue, }{6:Pārvatī;}",
     "words": [
       {
         "roman": "rakta",
@@ -6699,7 +6699,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rakṣec",
-        "gloss": "may you guard: optative",
+        "gloss": "may she guard, here addressed to her directly: optative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6779,7 +6779,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ahaṅkāraṃ mano buddhiṃ rakṣa me dharmacāriṇī",
-    "english": "{4:My }{0:sense of “I”, }{1:my mind, }{2:my understanding, }{3:guard, }{6:you who walk }{5:in dharma;}",
+    "english": "{3:Guard }{4:my }{0:sense of “I”, }{1:my mind }{2:and my understanding, }{6:you who walk the path }{5:of right conduct;}",
     "words": [
       {
         "roman": "ahaṅkāraṃ",
@@ -6813,13 +6813,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharma",
-        "gloss": "in dharma, what is right",
+        "gloss": "right conduct, doing what is right",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cāriṇī",
-        "gloss": "she who walks",
+        "gloss": "she who walks, who lives by it",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -7119,7 +7119,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rakṣet",
-        "gloss": "may you guard: optative",
+        "gloss": "may she guard, here addressed to her directly: optative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8495,7 +8495,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "daivī kalā bhavet tasya trailokye 'py aparājitaḥ",
-    "english": "{1:a power }{0:divine }{2:would be }{3:his, }{6:undefeated }{5:in all }{4:the three worlds.}",
+    "english": "{0:divine }{1:power }{2:would be }{3:his, }{5:and }{6:he would be undefeated }{4:in all three worlds.}",
     "words": [
       {
         "roman": "daivī",
@@ -8529,13 +8529,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "'py",
-        "gloss": "even, all",
+        "gloss": "even, also; api",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aparājitaḥ",
-        "gloss": "undefeated",
+        "gloss": "undefeated, describing the reciter: masculine nominative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -10181,7 +10181,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prāpnoti puruṣo nityaṃ mahāmāyāprasādataḥ",
-    "english": "{1:that person }{0:attains, }{2:eternal, }{5:by the grace }{3,4:of Mahāmāyā.”}",
+    "english": "{1:that person }{0:attains }{2:as an eternal abode }{5:by the grace }{3,4:of Mahāmāyā.”}",
     "words": [
       {
         "roman": "prāpnoti",
@@ -10197,7 +10197,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nityaṃ",
-        "gloss": "eternal: accusative",
+        "gloss": "eternal, describing the highest place: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },

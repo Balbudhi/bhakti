@@ -243,7 +243,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "eka-ekāṁ lāgatīla pāyīṁ re",
-    "english": "{1:they fall}{0: at one another’s}{2: feet,}{3: oh!}",
+    "english": "{1:they will fall}{0: at one another’s}{2: feet,}{3: oh!}",
     "words": [
       {
         "roman": "eka-ekāṁ",
@@ -253,7 +253,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāgatīla",
-        "gloss": "they fall at",
+        "gloss": "they will fall at",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -270,7 +270,7 @@ window.SONG_LINES = {
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "eka-ekāṁ is a reciprocal compound pronoun in the oblique/dative plural; lāgatīla is 3rd person plural habitual/future form of lāgaṇe; pāyīṁ is locative of pāya (foot)."
+    "grammarNote": "Eka-ekāṁ is reciprocal, “to one another”. Lāgatīla is third person plural future of lāgaṇe. Pāyīṁ is the locative of pāya, “foot”."
   },
   "gopichandan-uti": {
     "source": "गोपीचंदन उटी तुळसीच्या माळा",
@@ -1004,7 +1004,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "utarāvayā bhavasāgara re",
-    "english": "{0:for crossing}{1: the ocean of this world,}{2: oh!}",
+    "english": "{0:for crossing}{1: the ocean of worldly existence,}{2: oh!}",
     "words": [
       {
         "roman": "utarāvayā",
@@ -1014,7 +1014,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavasāgara",
-        "gloss": "ocean of this world",
+        "gloss": "the ocean of worldly existence, of birth after birth",
         "concept_key": "",
         "preserve_in_english": false
       },

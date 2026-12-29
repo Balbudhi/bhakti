@@ -290,7 +290,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cātrika",
-        "gloss": "rainbird; the pied cuckoo that drinks only rain",
+        "gloss": "rainbird, the pied cuckoo said to drink only raindrops",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1190,7 +1190,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "cātrika",
-        "gloss": "rainbird; the pied cuckoo that drinks only rain",
+        "gloss": "rainbird, the pied cuckoo said to drink only raindrops",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3628,11 +3628,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nānaka hari saṅgi mīta",
-    "english": "{2:with }{1:Hari, }{3:my Friend, }{0:says Nānak.}",
+    "english": "{2:with }{1:Hari, }{3:my Friend, }{0:O Nānak.}",
     "words": [
       {
         "roman": "nānaka",
-        "gloss": "the poet’s signature",
+        "gloss": "shared poetic signature; Gurū Arjan",
         "concept_key": "",
         "preserve_in_english": false
       },

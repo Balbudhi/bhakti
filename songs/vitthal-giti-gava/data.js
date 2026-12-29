@@ -415,7 +415,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viṭṭhal jyā santāṃsamāgameṃ",
-    "english": "{0:Viṭṭhal }{1:who is }{3:in the company }{2:of the saints.}",
+    "english": "{0:Viṭṭhal }{3:in }{1:whatever }{3:company }{2:of saints.}",
     "words": [
       {
         "roman": "viṭṭhal",
@@ -423,7 +423,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jyā",
-        "gloss": "who"
+        "gloss": "whatever, qualifying the company"
       },
       {
         "roman": "santāṃ",
@@ -649,7 +649,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lāgalī samādhī viṭṭhalnāme",
-    "english": "{2:In Viṭṭhal’s name }{0:I have sunk }{1:into deep stillness.}",
+    "english": "{2:Through Viṭṭhal’s name }{0:I have entered }{1:deep absorption.}",
     "words": [
       {
         "roman": "lāgalī",
@@ -657,11 +657,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "samādhī",
-        "gloss": "samādhi; complete absorption"
+        "gloss": "complete absorption in meditation"
       },
       {
         "roman": "viṭṭhalnāme",
-        "gloss": "in the name of Viṭṭhal"
+        "gloss": "through Viṭṭhal’s name"
       }
     ],
     "nameTable": false,

@@ -5816,7 +5816,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "painde",
-        "gloss": "fall",
+        "gloss": "have to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6032,7 +6032,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ohnā̃ kī is dunīyā tõ laiṇā, jehdā Maiyā te aitabār hove",
-    "english": "{1:What }{0:has he }{5:to gain }{4:from }{2:this }{3:world, }{6:he whose }{9:trust }{10:is }{7,8:in Mother?}",
+    "english": "{1:What }{0:do they have }{5:to gain }{4:from }{2:this }{3:world, }{6:those whose }{9:trust }{10:is }{7,8:in Mother?}",
     "words": [
       {
         "roman": "Ohnā̃",
@@ -6096,7 +6096,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hove",
-        "gloss": "should be",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6175,7 +6175,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ohnā̃ kī is dunīyā tõ laiṇā, jehdā Maiyā te aitabār hove",
-    "english": "{1:What }{0:has he }{5:to gain }{4:from }{2:this }{3:world, }{6:he whose }{9:trust }{10:is }{7,8:in Mother?}",
+    "english": "{1:What }{0:do they have }{5:to gain }{4:from }{2:this }{3:world, }{6:those whose }{9:trust }{10:is }{7,8:in Mother?}",
     "words": [
       {
         "roman": "Ohnā̃",
@@ -6239,7 +6239,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hove",
-        "gloss": "should be",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6406,7 +6406,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hove",
-        "gloss": "should be",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -6555,7 +6555,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hove,",
-        "gloss": "should be",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6597,7 +6597,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hove",
-        "gloss": "should be",
+        "gloss": "is",
         "concept_key": "",
         "preserve_in_english": false
       }

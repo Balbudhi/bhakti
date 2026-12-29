@@ -1183,7 +1183,7 @@ window.SONG_LINES = {
   "l020": {
     "source": "ਹੇ ਸੰਸਾਰ ਤਾਪ ਹਰਣਹ ਕਰੁਣਾ ਮੈ ਸਭ ਦੁਖ ਹਰੋ",
     "roman": "He saṃsār tāp haraṇah karuṇā mai sabh dukh haro",
-    "english": "{0:O you }{3:who take away }{1:the world’s }{2:burning, }{5:full }{4:of compassion, }{8:take away }{6:every }{7:sorrow.}",
+    "english": "{0:O you }{3:who take away }{2:the burning pain }{1:of worldly life, }{5:full }{4:of compassion, }{8:take away }{6:every }{7:sorrow.}",
     "words": [
       {
         "roman": "He",
@@ -1191,7 +1191,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃsār",
-        "gloss": "world"
+        "gloss": "worldly life"
       },
       {
         "roman": "tāp",
@@ -1583,11 +1583,11 @@ window.SONG_LINES = {
   "l026": {
     "source": "ਸਿਮਰੰਤਿ ਨਾਨਕ ਰਾਮ ਦਾਮੋਦਰ ਮਾਧਵਹ",
     "roman": "Simaranti Nānak rām dāmodar mādhavah",
-    "english": "{1:Nānak }{0:remembers }{2:Rām, }{3:Dāmodar, }{4:Mādhav.}",
+    "english": "{0:may }{1:Nānak }{0:keep remembering you, }{2:Rām, }{3:Dāmodar, }{4:Mādhav.}",
     "words": [
       {
         "roman": "Simaranti",
-        "gloss": "remembers"
+        "gloss": "may he keep remembering"
       },
       {
         "roman": "Nānak",

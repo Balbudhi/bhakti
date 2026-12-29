@@ -146,7 +146,7 @@ window.SONG_LINES = {
     ]
   },
   "line-002": {
-    "english": "{2:You will live }{0:in your own }{1:home }{4:and drink }{3:the nectar of deathlessness,}",
+    "english": "{2:One lives }{1:in }{0:one’s own }{1:home }{4:and drinks }{3:the nectar of deathlessness,}",
     "grammarNote": "The accepted performance has vāsai and pīvai, third-person singular, rather than the canonical second-person vasahi/pīvahi. An implicit generic subject is supplied as one; no silent substitution of canonical you/future. Ghari is locative. Own home remains a concrete image whose inward sense belongs in the popup.",
     "nameTable": false,
     "roman": "nij ghari vāsai amritu pīvai",
@@ -218,7 +218,7 @@ window.SONG_LINES = {
     ]
   },
   "line-003": {
-    "english": "{0:and so }{2:you will find }{3:the palace }{1:of peace.}",
+    "english": "{0:and so }{2:finds }{3:the abode }{1:of peace.}",
     "grammarNote": "The performance has lahai (third-person singular). Sukhu … mahalu forms the abode-of-peace image despite intervening verb; Darpan explicitly explains sukh mahalu as sukh dā ṭikāṇā. Do not coordinate peace and a separate mansion. The heard final u is preserved in source and Roman.",
     "nameTable": false,
     "roman": "tā sukhu lahai mahalu",
@@ -271,7 +271,7 @@ window.SONG_LINES = {
       },
       {
         "concept_key": "",
-        "gloss": "palace; the Lord’s dwelling",
+        "gloss": "abode, dwelling place",
         "preserve_in_english": false,
         "roman": "mahalu"
       }
@@ -926,7 +926,7 @@ window.SONG_LINES = {
     ]
   },
   "line-011": {
-    "english": "{0:Those who }{2:have known }{1:the True One }{4:are dyed }{3:in Truth }{5:through and through.}",
+    "english": "{0:Those who }{2:have recognized }{5:the all-pervading }{1:True One }{4:are dyed }{3:in Truth.}",
     "grammarNote": "Selected native-commentary reading takes bharpūri, all-pervading, with the recognized True One, while rate says those recognizing are dyed in Truth. Darpan37 explicitly interprets recognizing the eternally true God dwelling everywhere; the same M3 context on27 corroborates this. Fully/brimful is a lexical alternative preserved in the prior review, not the selected attachment.",
     "nameTable": false,
     "roman": "jinī sacu pachāṇiā saci rate bharpūri",
@@ -991,7 +991,7 @@ window.SONG_LINES = {
       },
       {
         "concept_key": "",
-        "gloss": "in the True One",
+        "gloss": "in Truth, the True One",
         "preserve_in_english": false,
         "roman": "saci"
       },
@@ -1003,7 +1003,7 @@ window.SONG_LINES = {
       },
       {
         "concept_key": "",
-        "gloss": "fully; to the brim",
+        "gloss": "present everywhere",
         "preserve_in_english": false,
         "roman": "bharpūri"
       }
@@ -1538,7 +1538,7 @@ window.SONG_LINES = {
     ]
   },
   "line-018": {
-    "english": "{2:Making }{1:so many }{0:friends }{3:I have worn myself out: }{7:will someone }{6:cut away }{4:my }{5:pain?}",
+    "english": "{3:I grew weary }{2:making }{1:so many }{0:friends, }{6,7:hoping }{7:someone }{6:might cut away }{4:my }{5:pain.}",
     "grammarNote": "Thakī is feminine, continuing the soul-bride’s voice. Making many friends carries the expectation that someone might cut away her pain, explicitly explained in Darpan; retain that purpose reading and the concrete cutting image. Actual ghanere has dental n rather than the older retroflex spelling.",
     "nameTable": false,
     "roman": "mitra ghanere kari thakī merā dukhu kāṭai koi",
@@ -1958,7 +1958,7 @@ window.SONG_LINES = {
     ]
   },
   "line-023": {
-    "english": "{2:you will live }{0:in your own }{1:home }{4:and drink }{3:the nectar of deathlessness, }{5:and so }{7:you will find }{8:the palace }{6:of peace.}",
+    "english": "{2:One lives }{1:in }{0:one’s own }{1:home }{4:and drinks }{3:the nectar of deathlessness, }{5:and so }{7:finds }{8:the abode }{6:of peace.}",
     "grammarNote": "Combined performed return of units002 and003. Retain accepted third-person vāsai/pīvai/lahai rather than canonical second-person forms; the implicit generic subject is one. The final object is the abode of peace, not two coordinated objects.",
     "nameTable": false,
     "roman": "nij ghari vāsai amritu pīvai tā sukhu lahai mahalu",
@@ -2071,7 +2071,7 @@ window.SONG_LINES = {
       },
       {
         "concept_key": "",
-        "gloss": "palace; the Lord’s dwelling",
+        "gloss": "abode, dwelling place",
         "preserve_in_english": false,
         "roman": "mahalu"
       }

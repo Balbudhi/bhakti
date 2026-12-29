@@ -856,7 +856,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mithiā bharamu aru supan manorath",
-    "english": "{0:False }{1:notions }{2:and }{3:the dreams }{4:we longed for:}",
+    "english": "{0:False }{1:notions }{2:and }{4:the things we long for }{3:in dreams}",
     "words": [
       {
         "roman": "mithiā",
@@ -878,13 +878,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "supan",
-        "gloss": "dream",
+        "gloss": "in dreams",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "manorath",
-        "gloss": "things desired; objects of longing",
+        "gloss": "the things we long for",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -916,7 +916,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sati padārathu jāniā",
-    "english": "{2:we took them for }{0:lasting }{1:things.}",
+    "english": "{2:we took for }{0:lasting }{1:things.}",
     "words": [
       {
         "roman": "sati",
@@ -932,7 +932,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jāniā",
-        "gloss": "was deemed; was considered",
+        "gloss": "took to be",
         "concept_key": "",
         "preserve_in_english": false
       }

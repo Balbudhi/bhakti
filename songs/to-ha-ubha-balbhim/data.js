@@ -361,7 +361,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "māriyalā jaṃbumāḷī",
-    "english": "{0:He struck down }{1:Jambu the gardener}",
+    "english": "{0:He struck down }{1:Jambumāḷī}",
     "words": [
       {
         "roman": "māriyalā",
@@ -371,7 +371,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaṃbumāḷī",
-        "gloss": "Jambu, the garden keeper in this telling",
+        "gloss": "keeper of the Aśoka grove in Laṅkā",
         "concept_key": "",
         "preserve_in_english": false
       }

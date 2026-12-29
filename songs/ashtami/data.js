@@ -268,13 +268,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kūṣm",
-        "gloss": "heat, the threefold suffering of the world",
+        "gloss": "in one traditional reading, kūṣmā, the world under the heat of three kinds of suffering",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āṇḍeti",
-        "gloss": "egg, womb; aṇḍā + iti, so called; fourth form of Durgā, who bears the suffering world in her womb",
+        "gloss": "aṇḍa, egg or womb, in Kūṣmāṇḍā + iti, “so called”. The fourth Durgā bears the suffering world in her womb.",
         "concept_key": "",
         "preserve_in_english": false
       },

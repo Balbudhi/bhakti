@@ -777,11 +777,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kṣīrasamudbhava maṅgalarūpiṇi mantranivāsini mantranute",
-    "english": "{1:arisen }{0:from the milk, }{2:auspicious }{3:in form, }{5:dwelling }{4:in mantras, }{7:praised }{6:in mantras,}",
+    "english": "{1:arisen }{0:from the Ocean of Milk, }{2:auspicious }{3:in form, }{5:dwelling }{4:in mantras, }{7:praised }{6:in mantras,}",
     "words": [
       {
         "roman": "kṣīra",
-        "gloss": "milk, the ocean of milk",
+        "gloss": "milk, here the Ocean of Milk",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1401,11 +1401,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavabhayahāriṇi pāpavimocani sādhujanāśrita pādayute",
-    "english": "{2:who takes away }{1:the fear }{0:of becoming, }{4:who sets free }{3:from sin, }{9:at whose }{8:feet }{5:the holy }{6:people }{7:take refuge,}",
+    "english": "{2:who takes away }{1:the fear }{0:of birth and death, }{4:who sets free }{3:from sin, }{9:at whose }{8:feet }{5:the holy }{6:people }{7:take refuge,}",
     "words": [
       {
         "roman": "bhava",
-        "gloss": "becoming; the round of birth and death",
+        "gloss": "the round of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2895,7 +2895,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kanakadharāstutivaibhavavandita śaṅkaradeśikamānyapade",
-    "english": "{4:revered }{3:in the glory }{2:of the hymn }{1:of the stream }{0:of gold, }{8:whose feet }{7:are honoured }{6:by the teacher }{5:Śaṅkara,}",
+    "english": "{4:revered }{3:in the glory }{2:of the }{0,1:Kanakadhārā }{2:hymn, }{8:whose feet }{7:are honoured }{6:by the teacher }{5:Śaṅkara,}",
     "words": [
       {
         "roman": "kanaka",
@@ -2905,7 +2905,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharā",
-        "gloss": "stream",
+        "gloss": "stream (dhārā in the title Kanakadhārā)",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3873,7 +3873,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vedapurāṇetihāsasupūjita vaidikamārgapradarśayute",
-    "english": "{3:well worshipped }{0:by Veda, }{1:Purāṇa, }{2:and epic, }{7:joined }{6:with the showing }{4:of the Vedic }{5:path,}",
+    "english": "{3:well worshipped }{0:by Veda, }{1:Purāṇa, }{2:and epic, }{7:you who }{6:point out }{4:the Vedic }{5:path,}",
     "words": [
       {
         "roman": "veda",
@@ -3913,13 +3913,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pradarśa",
-        "gloss": "showing",
+        "gloss": "pointing out, guidance",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yute",
-        "gloss": "joined with: vocative",
+        "gloss": "you who are endowed with (vocative)",
         "concept_key": "",
         "preserve_in_english": false
       }

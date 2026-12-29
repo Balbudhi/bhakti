@@ -939,7 +939,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṁsāra",
-        "gloss": "worldly life",
+        "gloss": "the world under the spell of illusion",
         "concept_key": "samsara",
         "preserve_in_english": false
       }

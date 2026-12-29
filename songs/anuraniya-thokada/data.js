@@ -197,11 +197,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhavabhramācā ākāra",
-    "english": "{1:the shape}{0: that this world’s delusion takes.}",
+    "english": "{1:the form}{0: taken by the delusion of embodied existence.}",
     "words": [
       {
         "roman": "Bhavabhramācā",
-        "gloss": "of the delusion of this world",
+        "gloss": "of the delusion of embodied existence",
         "concept_key": "",
         "preserve_in_english": false
       },

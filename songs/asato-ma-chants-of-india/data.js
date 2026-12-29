@@ -126,7 +126,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "asato",
-        "gloss": "from what is not; the unreal, untruth: ablative",
+        "gloss": "from what is not, here death (asataḥ, ablative)",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -138,7 +138,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sad",
-        "gloss": "what truly is; the real, the true: accusative",
+        "gloss": "to what is, here immortality (sat, accusative)",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -186,7 +186,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "tamaso",
-        "gloss": "from darkness, the covering dark of not knowing: ablative",
+        "gloss": "from the darkness of ignorance, here death (tamasaḥ, ablative)",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -198,7 +198,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jyotir",
-        "gloss": "light, knowledge that shines: accusative",
+        "gloss": "to the light of knowledge, here immortality (jyotiḥ, accusative)",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -1753,7 +1753,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "are iṅgalā piṅgalā tānā kīno sukhmaṇiyā bhar dīnī",
-    "english": "{0:Oh, }{1:Iṅgalā and }{2:Piṅgalā }{4:formed }{3:the warp. }{5:The central channel }{6,7:was filled to the brim.}",
+    "english": "{0:Oh, }{1:Iṅgalā and }{2:Piṅgalā }{4:formed }{3:the warp, }{5:and the central channel }{6,7:was woven in.}",
     "words": [
       {
         "roman": "are",
@@ -1793,13 +1793,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhar",
-        "gloss": "filled",
+        "gloss": "filled in among the warp threads",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dīnī",
-        "gloss": "completely",
+        "gloss": "with bhar, woven in",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4457,7 +4457,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "they",
+        "gloss": "marks the saints as the wearers",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5135,7 +5135,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "he",
+        "gloss": "marks Prahlāda as the wearer",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5255,7 +5255,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "he",
+        "gloss": "marks Prahlāda as the wearer",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5357,7 +5357,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "he",
+        "gloss": "marks Kabīr as the wearer",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5441,7 +5441,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ne",
-        "gloss": "he",
+        "gloss": "marks Kabīr as the wearer",
         "concept_key": "",
         "preserve_in_english": false
       },

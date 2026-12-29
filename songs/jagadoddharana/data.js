@@ -45,7 +45,7 @@ window.SONG_LINES = {
   "l001": {
     "source": "ಜಗದೋದ್ಧಾರನ",
     "roman": "jagadōddhārana",
-    "english": "{1:With him who lifts up}{0: the world}",
+    "english": "{1:The one who lifts up}{0: the world—}",
     "words": [
       {
         "roman": "jagad",
@@ -75,11 +75,11 @@ window.SONG_LINES = {
   "l002": {
     "source": "ಆಡಿಸಿದಳೆಶೋದಾ",
     "roman": "āḍisidaḷeśōdā",
-    "english": "{0:Yaśodā played.}",
+    "english": "{0:Yaśodā drew him into play.}",
     "words": [
       {
         "roman": "āḍisidaḷeśōdā",
-        "gloss": "Yaśodā played with him"
+        "gloss": "Yaśodā, Kṛṣṇa’s foster mother, drew him into play"
       }
     ],
     "sourceWords": [
@@ -155,7 +155,7 @@ window.SONG_LINES = {
   "l004": {
     "source": "ಮಗುಗಳ ಮಾಣಿಕ್ಯನ ಆಡಿಸಿದಳೆಶೋದಾ",
     "roman": "magugaḷa māṇikyana āḍisidaḷeśōdā",
-    "english": "{2:Yaśodā played with}{1: the jewel}{0: of children.}",
+    "english": "{2:Yaśodā drew}{1: the jewel}{0: of children}{2: into play.}",
     "words": [
       {
         "roman": "magugaḷa",
@@ -167,7 +167,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āḍisidaḷeśōdā",
-        "gloss": "Yaśodā played with him"
+        "gloss": "Yaśodā, Kṛṣṇa’s foster mother, drew him into play"
       }
     ],
     "sourceWords": [
@@ -195,7 +195,7 @@ window.SONG_LINES = {
   "l005": {
     "source": "ಅಣೋರಣೀಯನ ಮಹತೋಮಹೀಯನ",
     "roman": "aṇōraṇīyana mahatōmahīyana",
-    "english": "{1:With one smaller}{0: than the small,}{3: greater}{2: than the great,}",
+    "english": "{1:The one smaller}{0: than the small,}{3: greater}{2: than the great,}",
     "words": [
       {
         "roman": "aṇōr",
@@ -245,7 +245,7 @@ window.SONG_LINES = {
   "l006": {
     "source": "ಅಪ್ರಮೇಯನ ಆಡಿಸಿದಳೆಶೋದಾ",
     "roman": "apramēyana āḍisidaḷeśōdā",
-    "english": "{0:one beyond all measure,}{1: Yaśodā played.}",
+    "english": "{0:beyond all measure—}{1: Yaśodā drew him into play.}",
     "words": [
       {
         "roman": "apramēyana",
@@ -253,7 +253,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āḍisidaḷeśōdā",
-        "gloss": "Yaśodā played with him"
+        "gloss": "Yaśodā, Kṛṣṇa’s foster mother, drew him into play"
       }
     ],
     "sourceWords": [
@@ -275,7 +275,7 @@ window.SONG_LINES = {
   "l007": {
     "source": "ಪರಮ ಪುರುಷನ ಪರವಾಸುದೇವನ",
     "roman": "parama puruṣana paravāsudēvana",
-    "english": "{0:With the supreme}{1: Person,}{2: the transcendent}{3: Vāsudeva,}",
+    "english": "{0:The supreme}{1: Person,}{2: the transcendent}{3: Vāsudeva,}",
     "words": [
       {
         "roman": "parama",
@@ -325,7 +325,7 @@ window.SONG_LINES = {
   "l008": {
     "source": "ಪುರಂದರ ವಿಠ್ಠಲನ ಆಡಿಸಿದಳೆಶೋದಾ",
     "roman": "purandara viṭhṭhalana āḍisidaḷeśōdā",
-    "english": "{0:with Purandara}{1: Viṭṭhala,}{2: Yaśodā played.}",
+    "english": "{0:Purandara}{1: Viṭṭhala—}{2: Yaśodā drew him into play.}",
     "words": [
       {
         "roman": "purandara",
@@ -337,7 +337,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āḍisidaḷeśōdā",
-        "gloss": "Yaśodā played with him"
+        "gloss": "Yaśodā, Kṛṣṇa’s foster mother, drew him into play"
       }
     ],
     "sourceWords": [

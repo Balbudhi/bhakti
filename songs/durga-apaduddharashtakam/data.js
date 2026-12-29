@@ -1170,7 +1170,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śatroḥ",
-        "gloss": "of the enemies: genitive",
+        "gloss": "enemy, foe; with aśeṣa, all the enemies",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1380,7 +1380,7 @@ window.SONG_LINES = {
       }
     ],
     "nameTable": false,
-    "grammarNote": "Across the line break, satyavādinī + anekā + akhilā + akrodhanā are feminine nominatives describing the Goddess, followed by krodhaniṣṭhā. She is one (ekā) and manifold (anekā), free of wrath (akrodhanā) and abiding in wrath (krodhaniṣṭhā)."
+    "grammarNote": "The opening ny completes satyavādinī before anekā. The Goddess is one (ekā) and manifold (anekā). Here akhilā, “whole,” is followed by krodhanā, “wrathful,” echoed in krodhaniṣṭhā, “standing firm in wrath.”"
   },
   "ida-pingala-tvam-sushumna-ca-nadi": {
     "source": "इडा पिङ्गला त्वं सुषुम्ना च नाडी",
@@ -1428,7 +1428,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "iḍā",
-        "gloss": "libation, refreshing draught; the subtle channel to the left of the spine; Iḍā",
+        "gloss": "the moon’s subtle channel to the left of the spine; Iḍā",
         "concept_key": "",
         "preserve_in_english": false
       },

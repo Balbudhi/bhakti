@@ -974,7 +974,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāi cālichanti bhagati āmāne jaya jaya sāi kahi",
-    "english": "{3:and we }{1:walk on }{0:singing }{2:our devotion, }{7:crying }{4:“Victory, }{5:victory }{6:to Sāī!”}",
+    "english": "{2,3:and the devotees }{1:keep }{0:singing, }{7:crying }{4:“Victory, }{5:victory }{6:to Sāī!”}",
     "words": [
       {
         "roman": "gāi",
@@ -984,19 +984,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "cālichanti",
-        "gloss": "keep walking on",
+        "gloss": "keep on",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bhagati",
-        "gloss": "devotion; songs of devotion",
+        "gloss": "devotees (bhagatiāmāne)",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āmāne",
-        "gloss": "we",
+        "gloss": "devotees (bhagatiāmāne)",
         "concept_key": "",
         "preserve_in_english": false
       },

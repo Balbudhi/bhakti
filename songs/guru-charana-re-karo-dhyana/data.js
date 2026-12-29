@@ -195,7 +195,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sansāra asāra guru hĩ ta sāra",
-    "english": "{0:This world }{1:is without substance; }{2:the Guru }{3:alone, }{4:truly, }{5:is substance.}",
+    "english": "{0:This world of birth and death }{1:is without substance. }{2:The Guru }{3:alone, }{4:truly, }{5:is substance.}",
     "words": [
       {
         "roman": "Sansāra",

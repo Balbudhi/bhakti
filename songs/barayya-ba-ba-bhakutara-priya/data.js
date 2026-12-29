@@ -502,7 +502,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅga",
-        "gloss": "son of Nanda; Kṛṣṇa"
+        "gloss": "Lord Raṅga, Kṛṣṇa"
       },
       {
         "roman": "dēvōttuṅga",

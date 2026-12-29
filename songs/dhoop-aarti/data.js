@@ -596,7 +596,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śrīraṅga",
-        "gloss": "Lord of Śrīraṅgam; reclining Viṣṇu",
+        "gloss": "the Lord whom Sāī reveals to seekers of liberation; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -631,7 +631,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Śrīraṅga",
-        "gloss": "Lord of Śrīraṅgam; reclining Viṣṇu",
+        "gloss": "the Lord whom Sāī reveals to seekers of liberation; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1653,7 +1653,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Icchita",
-        "gloss": "longed for",
+        "gloss": "longs for",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4276,7 +4276,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "parī antarī jñānakaivalyadātā",
-    "english": "{0:yet }{1:within }{2:is wisdom, }{4:the giver }{3:of final freedom.}",
+    "english": "{0:yet }{1:inwardly }{4:is the giver }{2:of wisdom }{3:and final freedom.}",
     "words": [
       {
         "roman": "parī",
@@ -5963,7 +5963,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sukhakārī deśī muktī cārī aisā yeī bā",
-    "english": "{0:bringing joy, }{1:granting }{3:the four }{2:freedoms: }{5:come }{4:like this, }{6:dear Father!}",
+    "english": "{0:bringing joy, }{1:granting }{3:the four }{2:forms of liberation. }{5:Come }{4:like this, }{6:dear Father!}",
     "words": [
       {
         "roman": "sukhakārī",
@@ -5979,7 +5979,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "muktī",
-        "gloss": "liberations",
+        "gloss": "forms of liberation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8835,7 +8835,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadbhaktyā śaraṇaṃ kṛtāñjalipuṭaḥ samprāpito'smi prabho śrīmatsāīpareśapādakamalānnānyaccharaṇyaṃ mama",
-    "english": "{0:With true }{1:devotion, }{3:cupping }{5:the hollow }{4:of my joined palms, }{6,7:I have come }{2:for refuge, }{8:O Lord; }{13:but for the lotus }{12:feet }{9:of glorious }{10:Sāī, }{11:the Supreme Lord, }{14:there is no }{15:other }{16:refuge }{17:for me.}",
+    "english": "{0:With true }{1:devotion, }{4:my palms }{3:joined }{5:and cupped, }{7:I have }{6:been brought }{2:to refuge, }{8:O Lord; }{13:but for the lotus }{12:feet }{9:of glorious }{10:Sāī, }{11:the Supreme Lord, }{14:there is no }{15:other }{16:refuge }{17:for me.}",
     "words": [
       {
         "roman": "sad",
@@ -8851,7 +8851,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇaṃ",
-        "gloss": "for refuge: accusative",
+        "gloss": "to refuge; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8875,7 +8875,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "samprāpito",
-        "gloss": "come, arrived; samprāpitaḥ",
+        "gloss": "brought, led; samprāpitaḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10282,7 +10282,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "stotrametatpaṭhedbhaktyā yo narastanmanāḥ sadā",
-    "english": "{2:Whoever recites }{1:this }{0:hymn }{3:with devotion, }{4:any }{5:person }{7:whose mind }{8:is always }{6:on him,}",
+    "english": "{4,5:Whoever }{2:recites }{1:this }{0:hymn }{3:with devotion, }{7:their mind }{8:always }{6:on him,}",
     "words": [
       {
         "roman": "stotram",
@@ -10389,7 +10389,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadguroḥ sāīnāthasya kṛpāpātraṃ bhaveddhruvam",
-    "english": "{0:the true }{1:Guru }{2:Sāīnātha, }{6:will surely }{5:become }{4:a vessel }{3:of his grace.}",
+    "english": "{6:will surely }{5:become }{4:a vessel }{0:of the true }{1:Guru }{2:Sāīnātha’s }{3:grace.}",
     "words": [
       {
         "roman": "sad",
@@ -12051,7 +12051,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yogī",
-        "gloss": "yogīs",
+        "gloss": "those devoted to yogic meditation",
         "concept_key": "",
         "preserve_in_english": false
       },

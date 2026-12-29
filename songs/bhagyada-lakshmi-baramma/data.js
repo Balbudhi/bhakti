@@ -1578,7 +1578,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "raṅgana",
-        "gloss": "Raṅga, the Lord of Śrīraṅgam; Viṣṇu",
+        "gloss": "of Raṅga of Aḷagiri, Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },

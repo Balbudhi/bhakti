@@ -329,6 +329,11 @@
             "kind": "assistant-source-review",
             "verdict": "accept-exact-input",
             "reason": "The five-element puppet falls apart. The mind, heart and body become sacred cities and the light is within. The repeated nectar of Rāma defines the cloth throughout, without a direct address or action by Rāma. The washing and dyeing exchanges elaborate awareness and love. The weaver’s skill and the stone of awareness do not themselves describe an awakening."
+          },
+          "textReview": {
+            "inputHash": "adcfb01974a82c7f369bd228c528b473b4e361174448c0eb0c9055f074ff0bd6",
+            "evidenceHash": "d7c8d9c91db45703bcd788fd533d2e11ea1b19d888203fa298cd02fd5e406520",
+            "reason": "The woven cloth and its wearers belong to the Malvi verses, with forms such as म्हारी, या, कीनो and दीनी. I compared the two uses of ने in these sung lines. The Hindi and English spoken explanations of washing and colour remain separate and unchanged."
           }
         }
       },

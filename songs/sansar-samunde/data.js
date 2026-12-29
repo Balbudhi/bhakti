@@ -72,11 +72,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṃsār samuṃde tāri gobinde",
-    "english": "{3:Gobinde, }{2:carry me across }{1:the ocean }{0:of this world.}",
+    "english": "{3:Gobinde, }{2:carry me across }{1:the ocean }{0:of worldly life.}",
     "words": [
       {
         "roman": "saṃsār",
-        "gloss": "worldly existence",
+        "gloss": "worldly life, with its pull of greed",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -114,11 +114,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṃsār",
-    "english": "{0:This world…}",
+    "english": "{0:Worldly life…}",
     "words": [
       {
         "roman": "saṃsār",
-        "gloss": "worldly existence",
+        "gloss": "worldly life, with its pull of greed",
         "concept_key": "",
         "preserve_in_english": false
       }

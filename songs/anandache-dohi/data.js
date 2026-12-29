@@ -592,7 +592,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tukā mhaṇe taisā otalāse ṭhasā",
-    "english": "{0:Tukā}{1: says:}{2: just so}{4: the mould}{3: has been cast;}",
+    "english": "{0:Tukā}{1: says,}{2: just so}{4: an imprint}{3: was cast.}",
     "words": [
       {
         "roman": "Tukā",
@@ -608,19 +608,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "taisā",
-        "gloss": "in that manner; so; likewise",
+        "gloss": "just so, in the same way",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "otalāse",
-        "gloss": "is poured; is cast",
+        "gloss": "was cast, as in a mould",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ṭhasā",
-        "gloss": "a mould, a stamp",
+        "gloss": "an imprint, an impression",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -645,17 +645,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Anubhavā sarisā",
-    "english": "{1:the very same}{0: experience…}",
+    "english": "{1:True to}{0: what I experienced…}",
     "words": [
       {
         "roman": "Anubhavā",
-        "gloss": "experience",
+        "gloss": "the experience",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarisā",
-        "gloss": "the very same",
+        "gloss": "matching, true to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -692,17 +692,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Anubhavā sarisā mukhā ālā",
-    "english": "{1:the very same}{0: experience}{3: has come}{2: to my lips.}",
+    "english": "{1:True to}{0: what I experienced,}{3: it came}{2: to my lips.}",
     "words": [
       {
         "roman": "Anubhavā",
-        "gloss": "experience",
+        "gloss": "the experience",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sarisā",
-        "gloss": "the very same",
+        "gloss": "matching, true to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -714,7 +714,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ālā",
-        "gloss": "has come",
+        "gloss": "it came, the imprint came",
         "concept_key": "",
         "preserve_in_english": false
       }

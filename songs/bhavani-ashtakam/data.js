@@ -503,17 +503,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavābdhāv apāre mahāduḥkhabhīruḥ",
-    "english": "{2:Into the shoreless }{1:ocean }{0:of becoming, }{5:terrified }{3:of great }{4:sorrow,}",
+    "english": "{1:Into the }{2:shoreless }{1:ocean }{0:of birth and death, }{5:terrified }{3:of great }{4:sorrow,}",
     "words": [
       {
         "roman": "bhav",
-        "gloss": "becoming; the round of birth and death",
+        "gloss": "the round of birth and death (bhava)",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ābdhāv",
-        "gloss": "in the ocean: locative",
+        "gloss": "in the ocean (abdhau, locative)",
         "concept_key": "",
         "preserve_in_english": false
       },

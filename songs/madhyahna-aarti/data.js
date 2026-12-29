@@ -635,7 +635,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Karūniyā sthira mana pāhū gambhīra he dhyāna",
-    "english": "{0:Making }{2:the mind }{1:still, }{3:let us gaze on }{5:him, }{4:deep }{6:in meditation;}",
+    "english": "{0:Let us make }{2:the mind }{1:still }{3:and gaze on }{5:this }{4:solemn }{6:form,}",
     "words": [
       {
         "roman": "Karūniyā",
@@ -663,7 +663,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gambhīra",
-        "gloss": "deep, grave",
+        "gloss": "solemn",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -675,7 +675,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhyāna",
-        "gloss": "meditation",
+        "gloss": "form contemplated in meditation",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -730,7 +730,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāīñce he dhyāna pāhū gambhīra he dhyāna",
-    "english": "{1:this }{0:is Sāī }{2:in meditation; }{3:let us gaze on }{5:him, }{4:deep }{6:in meditation!}",
+    "english": "{1:this }{2:form }{0:of Sāī. }{3:Let us gaze on }{5:this }{4:solemn }{6:form!}",
     "words": [
       {
         "roman": "Sāīñce",
@@ -746,7 +746,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhyāna",
-        "gloss": "meditation",
+        "gloss": "form contemplated in meditation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -758,7 +758,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gambhīra",
-        "gloss": "deep, grave",
+        "gloss": "solemn",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -770,7 +770,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhyāna",
-        "gloss": "meditation",
+        "gloss": "form contemplated in meditation",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1315,7 +1315,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīraṅga,",
-        "gloss": "Lord of Śrīraṅgam; reclining Viṣṇu",
+        "gloss": "the Lord whom Sāī reveals to seekers of liberation; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1327,7 +1327,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrīraṅga",
-        "gloss": "Lord of Śrīraṅgam; reclining Viṣṇu",
+        "gloss": "the Lord whom Sāī reveals to seekers of liberation; Viṣṇu",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2294,7 +2294,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "Icchita",
-        "gloss": "longed for",
+        "gloss": "longs for",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3260,7 +3260,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hindū",
-        "gloss": "follower of the dharma",
+        "gloss": "a person of the Hindu tradition",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3396,7 +3396,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hindū",
-        "gloss": "follower of the dharma",
+        "gloss": "a person of the Hindu tradition",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7064,7 +7064,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "marutaḥ pariveṣṭāro maruttasyāvasan gṛhe",
-    "english": "{0:“The Maruts }{1:served the food }{3:and lived }{4:in the house }{2:of Marutta,}",
+    "english": "{0:“The Maruts }{1:served the food }{3:and lived }{4:in the house }{2:of Marutta.”}",
     "words": [
       {
         "roman": "marutaḥ",
@@ -7887,7 +7887,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "parī antarī jñāna kaivalyadātā",
-    "english": "{0:yet }{1:within }{2:is wisdom, }{3:the giver of final freedom.}",
+    "english": "{0:yet }{1:inwardly }{3:is the giver of }{2:wisdom }{3:and final freedom.}",
     "words": [
       {
         "roman": "parī",
@@ -9561,7 +9561,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sukhakārī deśī muktī cārī aisā yeī bā",
-    "english": "{0:bringing joy, }{1:granting }{3:the four }{2:freedoms: }{5:come }{4:like this, }{6:dear Father!}",
+    "english": "{0:bringing joy, }{1:granting }{3:the four }{2:forms of liberation. }{5:Come }{4:like this, }{6:dear Father!}",
     "words": [
       {
         "roman": "sukhakārī",
@@ -9577,7 +9577,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "muktī",
-        "gloss": "liberations",
+        "gloss": "forms of liberation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12447,7 +12447,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadbhaktyā śaraṇaṃ kṛtāñjalipuṭaḥ samprāpito'smi prabho",
-    "english": "{0:With true }{1:devotion, }{3:cupping }{5:the hollow }{4:of my joined palms, }{6,7:I have come }{2:for refuge, }{8:O Lord;}",
+    "english": "{0:With true }{1:devotion, }{4:my palms }{3:joined }{5:and cupped, }{7:I have }{6:been brought }{2:to refuge, }{8:O Lord;}",
     "words": [
       {
         "roman": "sad",
@@ -12463,7 +12463,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śaraṇaṃ",
-        "gloss": "for refuge: accusative",
+        "gloss": "to refuge; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -12487,7 +12487,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "samprāpito",
-        "gloss": "come, arrived; samprāpitaḥ",
+        "gloss": "brought, led; samprāpitaḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -13959,7 +13959,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "stotrametatpaṭhedbhaktyā yo narastanmanāḥ sadā",
-    "english": "{2:Whoever recites }{1:this }{0:hymn }{3:with devotion, }{4:any }{5:person }{7:whose mind }{8:is always }{6:on him,}",
+    "english": "{4,5:Whoever }{2:recites }{1:this }{0:hymn }{3:with devotion, }{7:their mind }{8:always }{6:on him,}",
     "words": [
       {
         "roman": "stotram",
@@ -14066,7 +14066,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sadguroḥ sāīnāthasya kṛpāpātraṃ bhaveddhruvam",
-    "english": "{0:the true }{1:Guru }{2:Sāīnātha, }{6:will surely }{5:become }{4:a vessel }{3:of his grace.}",
+    "english": "{6:will surely }{5:become }{4:a vessel }{0:of the true }{1:Guru }{2:Sāīnātha’s }{3:grace.}",
     "words": [
       {
         "roman": "sad",

@@ -277,13 +277,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrī",
-        "gloss": "auspiciousness",
+        "gloss": "Śrīraṅga, the beloved Lord Viṭṭhala",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "raṅgā",
-        "gloss": "Śrīraṅga; Viṭṭhala",
+        "gloss": "Śrīraṅga, the beloved Lord Viṭṭhala",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -421,7 +421,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "candra",
-        "gloss": "moon",
+        "gloss": "Candrabhāgā, the river at Paṇḍharpur",
         "concept_key": "",
         "preserve_in_english": false
       },

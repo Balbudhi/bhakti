@@ -948,11 +948,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhabapīḍāru rakṣā kara",
-    "english": "{1,2:guard me }{0:from the pain of this world.}",
+    "english": "{1,2:protect me }{0:from the pain of worldly existence.}",
     "words": [
       {
         "roman": "Bhabapīḍāru",
-        "gloss": "from the pain of worldly life",
+        "gloss": "from the pain of worldly existence",
         "concept_key": "",
         "preserve_in_english": false
       },

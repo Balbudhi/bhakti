@@ -787,11 +787,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pūś ca pṛthvī bahulā na urvī",
-    "english": "{1:and }{0:as a stronghold }{2:broad, }{3:ample, }{5:wide, }{4:for us}",
+    "english": "{1:and may }{4:our }{0:city }{2:be spacious }{1:and }{4:our }{5:land }{3:abundant.}",
     "words": [
       {
         "roman": "pūś",
-        "gloss": "a fortified town, a stronghold",
+        "gloss": "a fortified town, a city; pūḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -815,13 +815,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "na",
-        "gloss": "for us",
+        "gloss": "our; naḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "urvī",
-        "gloss": "wide",
+        "gloss": "land, earth",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -865,11 +865,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavā tokāya tanayāya śaṃ yoḥ",
-    "english": "{0:be }{3:healing }{4:and safety }{1:for children }{2:and children’s children.}",
+    "english": "{0:Bring }{3:health }{4:and safety }{1:to our children }{2:and grandchildren.}",
     "words": [
       {
         "roman": "bhavā",
-        "gloss": "be!",
+        "gloss": "be, here bring about: imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -967,7 +967,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viśvāni no durgahā jātavedaḥ sindhuṃ na nāvā duritātiparṣi",
-    "english": "{3:Jātavedas, }{9:carry }{1:us }{8:beyond }{0:all }{2:unfordable depths, }{0:all }{7:wrongs, }{5:as }{6:by boat }{4:over a river;}",
+    "english": "{3:Jātavedas, }{2:remover of dangers, }{9:you carry }{1:us }{8:beyond }{0:all }{7:wrongs, }{5:as }{6:by boat }{4:over a river;}",
     "words": [
       {
         "roman": "viśvāni",
@@ -983,7 +983,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "durgahā",
-        "gloss": "waters hard to plunge through",
+        "gloss": "remover of dangers, describing Agni",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1025,7 +1025,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "parṣi",
-        "gloss": "carry across!",
+        "gloss": "you carry across",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1807,7 +1807,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nākasya pṛṣṭham abhi saṃvasāno",
-    "english": "{3:Dwelling together }{2:upon }{0:heaven’s }{1:height,}",
+    "english": "{3:May the gods who dwell together }{2:upon }{0:heaven’s }{1:height}",
     "words": [
       {
         "roman": "nākasya",
@@ -1829,7 +1829,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃvasāno",
-        "gloss": "dwelling together; the Gods",
+        "gloss": "dwelling together, here understood of the gods",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1867,11 +1867,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vaiṣṇavīṃ loka iha mādayantām",
-    "english": "{3:may they gladden }{0:devotion to Viṣṇu }{2:here }{1:in the world.}",
+    "english": "{3:gladden me }{2:here }{1:in this world }{0:as I worship Viṣṇu.}",
     "words": [
       {
         "roman": "vaiṣṇavīṃ",
-        "gloss": "devotion to Viṣṇu: accusative",
+        "gloss": "devotion to Viṣṇu, here the worshipper’s: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1889,13 +1889,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mādayantām",
-        "gloss": "may they gladden",
+        "gloss": "may they gladden me: imperative plural",
         "concept_key": "",
         "preserve_in_english": false
       }
     ],
     "nameTable": false,
-    "grammarNote": "“They” are the Gods, who dwell together on heaven’s height."
+    "grammarNote": "Sāyaṇa understands “me” as the person the gods are asked to gladden. He supplies “devotion” with vaiṣṇavīm, “to Viṣṇu.”"
   },
   "g-a": {
     "source": "कात्यायनाय विद्महे कन्यकुमारि धीमहि",

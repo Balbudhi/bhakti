@@ -1052,7 +1052,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāvahi īsaru baramā devī sohani sadā savāre ॥",
-    "english": "{1:Śiva, }{2:Brahmā }{3:and the Goddess }{0:sing, }{4:radiant, }{5:forever }{6:adorned by You.}",
+    "english": "{1:Śiva, }{2:Brahmā }{3:and the goddesses }{0:sing, }{4:radiant, }{5:forever }{6:adorned by You.}",
     "words": [
       {
         "roman": "gāvahi",
@@ -1074,7 +1074,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "devī",
-        "gloss": "the Goddess",
+        "gloss": "goddesses",
         "concept_key": "",
         "preserve_in_english": false
       },
