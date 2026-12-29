@@ -240,6 +240,10 @@
       "reason": "The spoken Sanskrit title names the hymn and its poet immediately before the first verse.",
       "sha256": "7ef1b219fb87beffc8eebcd0b2c5f971973baa5bf7e0f1738831f664093e23ec"
     },
+    "shiva-manasa-puja-rameshbhai-oza": {
+      "reason": "The recited title introduces the worship. The closing Sanskrit colophon names Śaṅkarācārya and declares the worship complete.",
+      "sha256": "5fee4ed87fee713630df3afc63210db335553e9c9c2de33db115417b71b4ea04"
+    },
     "shiva-sahasranama": {
       "reason": "The spoken title names the hymn and Viṣṇu as its reciter before the thousand names begin.",
       "sha256": "6eac00e3fbcf6fa51de62ee613f13beb9dfb8b3a5ebbc5d8a82d9f25122c839b"

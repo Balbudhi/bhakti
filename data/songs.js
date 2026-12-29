@@ -3379,6 +3379,39 @@ window.BHAKTI_SONGS = [
     "queueNumber": 438
   },
   {
+    "slug": "shiva-mahimna-stotra",
+    "queueId": "db4d5d8a",
+    "title": "Śiva Mahimna Stotra",
+    "credit": "Puṣpadanta · Ashit Desai",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Shiv Mahimna Stotra",
+      "Shiva Mahimna Stotram",
+      "Shiv Mahimna Path",
+      "Mahimnah Param Te",
+      "Pushpadanta",
+      "Siva Mahimna Stotra",
+      "Puspadanta",
+      "Siva"
+    ],
+    "writer": "Puṣpadanta",
+    "singer": "Ashit Desai",
+    "composer": "Ashit Desai",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/27b0ad63da68fe410689b0c2fb8b7741afcc1a533913a9c7d75413e31b2d0130.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 945
+  },
+  {
     "slug": "shakradi-stuti",
     "queueId": "06cf26ea",
     "title": "Śakrādi Stuti",
@@ -6776,6 +6809,43 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Śakti",
     "queueNumber": 125
+  },
+  {
+    "slug": "kailasavasa-gaurisha-isha",
+    "queueId": "a4cbf4cb",
+    "title": "Kailāsavāsa Gaurīśa Īśa",
+    "credit": "Vijayadāsa · Bhimsen Joshi",
+    "languageTags": [
+      "Kannada"
+    ],
+    "subjectTags": [
+      "Śiva",
+      "Viṣṇu",
+      "Viṭṭhala"
+    ],
+    "searchAliases": [
+      "Kailasavaasa Gaurisha Isha",
+      "Kailasa Vasa Gowreesha Eesha",
+      "Sant Vijaydas",
+      "Vijaya Dasaru",
+      "Daaswani",
+      "Kailasavasa Gaurisa Isa",
+      "Vijayadasa",
+      "Siva",
+      "Visnu",
+      "Vitthala"
+    ],
+    "writer": "Vijayadāsa",
+    "singer": "Bhimsen Joshi",
+    "composer": "Bhimsen Joshi",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e93202354bf3670fc47ce3f1fe39dadeb295e3d667c604df5078dc23223fcd2e.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 944
   },
   {
     "slug": "chadar-ho-gayi-bahut-purani",
@@ -22985,6 +23055,44 @@ window.BHAKTI_SONGS = [
     "queueNumber": 291
   },
   {
+    "slug": "shiva-manasa-puja-rameshbhai-oza",
+    "queueId": "68106b2a",
+    "title": "Śiva Mānasa Pūjā",
+    "credit": "Ādi Śaṅkarācārya · Rameshbhai Oza",
+    "languageTags": [
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Śiva"
+    ],
+    "searchAliases": [
+      "Shiva Manasa Puja",
+      "Shree Shiv Manas Pooja",
+      "Shiv Manas Puja",
+      "Siva Manasa Pooja",
+      "Shivamanasapuja",
+      "Ratnaih Kalpitam Asanam",
+      "Kara Charana Kritam",
+      "Karacharanakritam",
+      "Atma Tvam Girija Matih",
+      "Pujya Bhaishree Rameshbhai Oza",
+      "Siva Manasa Puja",
+      "Adi Sankaracarya",
+      "Siva"
+    ],
+    "writer": "Ādi Śaṅkarācārya",
+    "singer": "Rameshbhai Oza",
+    "composer": "Rameshbhai Oza",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/822b26a9e15c91ca261039deab5813e3f30a5fab9cf72c9f1edc5e261fdfd1cd.m4a",
+        "type": "audio/mp4"
+      }
+    ],
+    "subtitle": "Śiva",
+    "queueNumber": 946
+  },
+  {
     "slug": "ram-ram-jai-raja-ram",
     "queueId": "21b9fbca",
     "title": "Rām Rām Jai Rājā Rām",
@@ -34906,4 +35014,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "e63f2cb23882455d2f1d6f59b92a6aec53a8349f878302a580fb91287c647aa3";
+window.BHAKTI_SHUFFLE_REVISION = "41f172f0926633b7a1b1ef64789d5dedc071b43ff951f85b7a40cf0243392a3f";

@@ -589,6 +589,13 @@
         "reason": "The whole passage centers on the Divine or its realization; the Guru’s instruction/grace is supporting context, not a separate abstract-guru devotional subject. No Guru tag from a passing teacher reference."
       }
     },
+    "kailasavasa-gaurisha-isha": {
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "201ab34d8eba05482f2d1a85760996a246f454e59320b6633c4a49158f0da936",
+        "reason": "Gaurīśa addresses Śiva as Gaurī’s lord. The singer asks him for devotion to Hari and the grace to worship Vijaya Viṭṭhala. Gaurī identifies the addressee and receives no separate prayer."
+      }
+    },
     "kanakadhara-stotram": {
       "Rāma": {
         "decision": "dismiss",
@@ -2479,6 +2486,30 @@
         "decision": "dismiss",
         "inputHash": "e667c8694c29bde1915a3e623bcf5a462f135ebce11e4af3c422770db471a300",
         "reason": "The repeated injunction is to chant Śiva’s name. Gaṅgā’s descent is one narrative demonstrating his power alongside poison/Kāma episodes, not separate river-Goddess devotion."
+      }
+    },
+    "shiva-mahimna-stotra": {
+      "Viṣṇu": {
+        "decision": "dismiss",
+        "inputHash": "ab92dc86460a26d2febeeabdf7bd89667dfb44d758ae88607ccfd239a282c7a0",
+        "reason": "Hari seeks the limits of Śiva, serves as his arrow and offers his eye at Śiva’s feet. These examples of worship and power all praise Śiva. There is no separate prayer to Hari."
+      },
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "dfc81a34a71ce3774616c82c9cd217c1c03248782723daa8af91b442d97afe2e",
+        "reason": "The Goddess shares half of Śiva’s body in verse 23. The poet uses the episode to praise Śiva’s self-mastery."
+      },
+      "Sarasvatī": {
+        "decision": "dismiss",
+        "inputHash": "976c6973e027676f0d636b2fe529d480ccbaef0c991665859dad8efb8a6bb87f",
+        "reason": "Śāradā writes for eternity in verse 32 as an image of the boundlessness of Śiva’s virtues. The prayer continues to address Śiva."
+      }
+    },
+    "shiva-manasa-puja-rameshbhai-oza": {
+      "Pārvatī": {
+        "decision": "dismiss",
+        "inputHash": "f4ac36843168db93e55e86bb2570b3f20a8caf3e9f4e022cf09395b06de2ca2c",
+        "reason": "Girijā represents the worshipper’s understanding as Śiva’s household becomes the inner worship. The prayer addresses Śiva throughout."
       }
     },
     "shiva-shiva-hoi-prasanna": {

@@ -4330,6 +4330,14 @@
         "sha256": "9dba7652c58fdc97372126480967442905bdd3b1570c80f2e46b70bbf883a501"
       }
     ],
+    "kailasavasa-gaurisha-isha": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/e93202354bf3670fc47ce3f1fe39dadeb295e3d667c604df5078dc23223fcd2e.m4a",
+        "type": "audio/mp4",
+        "sha256": "e93202354bf3670fc47ce3f1fe39dadeb295e3d667c604df5078dc23223fcd2e",
+        "masterSha256": "d46b661c5754bf224927423deb7569e25748149be353557b32509e1e1167c47e"
+      }
+    ],
     "kaise-lagaun-tumse-main-preet": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/kaise-lagaun-tumse-main-preet.webm",
@@ -8777,12 +8785,28 @@
         "sha256": "ef2a85df002925601fe0f7a626e4b2a8434ff400f7df50ed47c4bfd85decd76f"
       }
     ],
+    "shiva-mahimna-stotra": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/27b0ad63da68fe410689b0c2fb8b7741afcc1a533913a9c7d75413e31b2d0130.m4a",
+        "type": "audio/mp4",
+        "sha256": "27b0ad63da68fe410689b0c2fb8b7741afcc1a533913a9c7d75413e31b2d0130",
+        "masterSha256": "ebe97c957252b16d162c2a26a46de2f72472cd0df7b62603061a17bf609d8104"
+      }
+    ],
     "shiva-manasa-puja": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/302a591459791aab95eb1db8f828e542849f5a644bf9468b464ea774399264c8.m4a",
         "type": "audio/mp4",
         "sha256": "302a591459791aab95eb1db8f828e542849f5a644bf9468b464ea774399264c8",
         "masterSha256": "b48519e7a2e95813eafa51577c24d01c8f310186bfde189e3fb17efa18da2f5f"
+      }
+    ],
+    "shiva-manasa-puja-rameshbhai-oza": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/822b26a9e15c91ca261039deab5813e3f30a5fab9cf72c9f1edc5e261fdfd1cd.m4a",
+        "type": "audio/mp4",
+        "sha256": "822b26a9e15c91ca261039deab5813e3f30a5fab9cf72c9f1edc5e261fdfd1cd",
+        "masterSha256": "2c290a618502e894d865692b05c9cad462ff60cac83bff52d3f8a3d918943fe4"
       }
     ],
     "shiva-panchakshara-stotram-sid-sriram": [
