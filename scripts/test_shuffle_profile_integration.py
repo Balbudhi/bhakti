@@ -71,6 +71,60 @@ class GenerationProfileGateTests(unittest.TestCase):
                       'review': {'kind': 'human', 'recordHash': 'd' * 64, 'reason': 'No reliable descriptor'}}}
         self.save('shuffle-profile-reviews.json', {'schemaVersion': 1, 'profiles': {self.queue_id: record}})
 
+    def test_interpreted_speech_keeps_its_line_code_without_a_song_button(self):
+        meta = {'languages': ['Hindi', 'English']}
+        lines = {'a': {'source': 'मन', 'sourceLanguage': 'hi'},
+                 'b': {'source': 'mind', 'sourceLanguage': 'en'}}
+        sequence = [{'ref': 'a', 'section': 'verse'}, {'ref': 'b', 'section': 'spoken'},
+                    {'ref': 'b', 'section': 'spoken'}]
+        runs = [[0, 'hi'], [1, 'en']]
+        row = {'priorLanguages': meta['languages'], 'languages': ['Hindi'],
+               'priorStarts': runs, 'starts': runs, 'reason': 'The interpreter speaks between verses.',
+               'sourceHash': profiles.digest([['a', 'मन'], ['b', 'mind'], ['b', 'mind']])}
+        def apply():
+            self.save('song-language-revisions.json', {'version': 1, 'songs': {'sample-song': row}})
+            profiles.apply_reviewed_languages(self.root, 'sample-song', meta, lines, sequence)
+
+        apply()
+        self.assertEqual(meta['languages'], ['Hindi'])
+        self.assertEqual(lines['b']['sourceLanguage'], 'en')
+        row['languages'] = ['Hindi', 'Braj']
+        with self.assertRaisesRegex(ValueError, 'performed language'):
+            apply()
+        row['languages'] = ['Hindi']
+        sequence[-1]['section'] = 'refrain'
+        with self.assertRaisesRegex(ValueError, 'performed language'):
+            apply()
+
+    def test_spoken_language_stays_in_the_exact_assessment(self):
+        fixture = test_shuffle_profiles.ProfileContractTests()
+        fixture.setUp()
+        reader = fixture.reader
+        reader['SONG_LINES']['a']['sourceLanguage'] = 'doi'
+        reader['SONG_LINES']['b'] = dict(reader['SONG_LINES']['a'], source='चित्त', sourceLanguage='hi')
+        reader['SONG_SEQUENCE'].append({'ref': 'b', 'section': 'spoken', 'repeats': 1})
+        part = fixture.record['semantic']
+        part['review']['coveredLineCount'] = 2
+        case = fixture.install_language_case()
+        expected = fixture.project()
+        runs = [[0, 'doi'], [1, 'hi']]
+        row = {'priorLanguages': ['Hindi', 'Dogri'], 'languages': ['Dogri'],
+               'priorStarts': runs, 'starts': runs, 'reason': 'Hindi spoken commentary.',
+               'sourceHash': profiles.digest([['a', 'मन'], ['b', 'चित्त']])}
+        row['reviewHash'] = profiles.digest([row, part['inputHash'], part['features']])
+        self.save('song-language-revisions.json', {'version': 1, 'songs': {'example': row}})
+        reader['SONG_META']['languages'] = ['Dogri']
+
+        def project():
+            return profiles.project_song_profile('12345678', 'example', reader, fixture.taxonomy,
+                fixture.media_hash, fixture.record, required=True, qualification=fixture.qualification,
+                root=self.root)
+
+        self.assertEqual(project(), expected)
+        case['languages'] = ['Dogri']
+        with self.assertRaisesRegex(ValueError, 'qualification'):
+            project()
+
     def test_prepare_contains_final_overrides_without_public_writes(self):
         self.assertEqual(pipeline.publication_errors(self.audited, self.timing, self.glosses, self.translations, expected_review_task_version=0), [])
         reader = self.generate(prepare_only=True)

@@ -621,6 +621,10 @@ Languages describe the words actually sung, not the singer or the script. Review
 transition: a translated hymn can change language without changing poet, and a quotation can add
 one. Keep an ambiguous label when the evidence does not settle it.
 
+An interpreter’s explanation between verses does not add a language button. Keep the
+actual language on each spoken line. For a label-only correction, keep both runs of
+line codes identical and check every return of the line for a sung occurrence.
+
 For a song already assessed, record the change in `data/song-language-revisions.json`: both sets
 of languages, the old and new zero-based runs of line codes, and the reason. All occurrences of
 a line must agree. The entry is bound to the source text and to the original assessment

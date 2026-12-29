@@ -209,9 +209,17 @@ def _language_revision(root, slug, lines, sequence, registry_reader):
     if (not isinstance(names, list) or not names or len(set(names)) != len(names)
             or not isinstance(row['priorLanguages'], list) or not row['priorLanguages']
             or not all(language_code(name) for name in names)
-            or set(current.values()) != {language_code(name) for name in names}
             or (prior == current and row['priorLanguages'] == names)):
         raise ValueError(f'{slug}: language revision must match performed language codes')
+    # A label-only review may omit the interpreter without relabelling any
+    # lines. Check every occurrence, including a spoken line repeated in song.
+    labels = {language_code(name) for name in names}
+    performed = set(current.values())
+    if labels != performed:
+        sung = {current[event['ref']] for event in sequence if event.get('section') != 'spoken'}
+        if (current != prior or labels != sung
+                or performed != {language_code(name) for name in row['priorLanguages']}):
+            raise ValueError(f'{slug}: language revision must match performed language codes')
     return row, current, prior
 
 
@@ -248,6 +256,19 @@ def _before_language_revision(root, slug, reader, part, registry_reader=read_jso
     for key, code in prior.items():
         restored['SONG_LINES'][key]['sourceLanguage'] = code
     return restored
+
+
+def _qualified_reader(root, slug, reader, part, policy, *, taxonomy=None, registry_reader=read_json):
+    """Always qualify the full assessed performance, including interpreted speech."""
+    assessed = _before_language_revision(root, slug, reader, part, registry_reader)
+    _qualified(part, 'semantic', assessed, policy, slug=slug, taxonomy=taxonomy)
+    if assessed is not reader:
+        # Only a reviewed omission of spoken labels leaves the language scope intact.
+        labels_only = (set(reader['SONG_META']['languages']) < set(assessed['SONG_META']['languages'])
+                       and reader['SONG_LINES'] == assessed['SONG_LINES'])
+        if not labels_only:
+            _qualified(part, 'semantic', reader, policy, slug=slug, taxonomy=taxonomy)
+    return assessed
 
 
 def _subject_tag_revision(part, reader, taxonomy, *, root, slug, evidence_reader=None):
@@ -310,8 +331,7 @@ def reviewed_subject_tag_revision(root, slug, reader, record, *, prior_tags):
     part = copy.deepcopy(record.get('semantic'))
     if not isinstance(part, dict):
         raise ValueError('subject tag revision requires an existing semantic assessment')
-    _qualified(part, 'semantic', reader, policy)
-    reader = _before_language_revision(root, slug, reader, part)
+    reader = _qualified_reader(root, slug, reader, part, policy)
     if 'editorialTextRevision' in part:
         # An already-current combined amendment is an idempotent retag. New tag
         # changes need the combined text receipt reviewed, not an implicit rebase.
@@ -355,8 +375,7 @@ def reviewed_retag_semantic(root, slug, reader, record, *, prior_tags):
     part = copy.deepcopy(record.get('semantic'))
     if not isinstance(part, dict):
         raise ValueError('retag requires the original semantic assessment')
-    _qualified(part, 'semantic', reader, policy)
-    reader = _before_language_revision(root, slug, reader, part)
+    reader = _qualified_reader(root, slug, reader, part, policy)
     restored = copy.deepcopy(reader)
     text_revision = part.get('editorialTextRevision')
     if text_revision is not None:
@@ -493,8 +512,7 @@ def reviewed_editorial_text_revision(root, slug, reader, record):
     part = copy.deepcopy(record.get('semantic'))
     if not isinstance(part, dict):
         raise ValueError('text revision requires the original semantic assessment')
-    _qualified(part, 'semantic', reader, policy)
-    reader = _before_language_revision(root, slug, reader, part)
+    reader = _qualified_reader(root, slug, reader, part, policy)
     evidence = _text_repair_evidence(root, slug)
     revision = {'version': 1, 'priorLines': copy.deepcopy(evidence.get('beforeLines')),
                 'originalInputHash': part.get('inputHash'),
@@ -788,14 +806,13 @@ def project_song_profile(queue_id, slug, reader, taxonomy, media_hash, record, *
             part = record.get(key) if isinstance(record, dict) else None
             if not isinstance(part, dict):
                 raise ValueError(f'{key} profile missing')
-            _qualified(part, key, reader, qualification, slug=slug, taxonomy=taxonomy)
             if key == 'semantic':
-                assessed = _before_language_revision(root, slug, reader, part, registry_reader)
-                if assessed is not reader:
-                    _qualified(part, key, assessed, qualification, slug=slug, taxonomy=taxonomy)
+                assessed = _qualified_reader(root, slug, reader, part, qualification,
+                                             taxonomy=taxonomy, registry_reader=registry_reader)
                 output[key] = _semantic(part, assessed, taxonomy, root=root, slug=slug,
                                         registry_reader=registry_reader)
             else:
+                _qualified(part, key, reader, qualification, slug=slug, taxonomy=taxonomy)
                 output[key] = _audio(part, media_hash)
         except (ValueError, KeyError, TypeError) as exc:
             if required:

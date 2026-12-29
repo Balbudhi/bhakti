@@ -20652,8 +20652,7 @@ window.BHAKTI_SONGS = [
     "credit": "Kabīr · Prahlad Singh Tipanya · Ashok Tipanya & Ajay Tipanya & Devnarayan Saroliya",
     "languageTags": [
       "Malvi",
-      "Hindi",
-      "English"
+      "Hindi"
     ],
     "subjectTags": [
       "Nirguṇa"
@@ -20695,9 +20694,7 @@ window.BHAKTI_SONGS = [
     "title": "Cādar Jhīnī Raṅg Jhīnī",
     "credit": "Kabīr · Prahlad Singh Tipanya & Ashok Tipanya",
     "languageTags": [
-      "Malvi",
-      "Hindi",
-      "English"
+      "Malvi"
     ],
     "subjectTags": [
       "Nirguṇa",
@@ -35014,4 +35011,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "41f172f0926633b7a1b1ef64789d5dedc071b43ff951f85b7a40cf0243392a3f";
+window.BHAKTI_SHUFFLE_REVISION = "479bfb7ce6cafe84161e9cb08acb039f9e4ec2f84c4e425082349654f4f9f153";

@@ -864,6 +864,101 @@
       "reason": "The standalone Jay Mātā Dī responses, including the calls with O, use the Punjabi feminine genitive dī. The line with kahte jāo quotes the cry inside a Hindi instruction. The summons and pilgrimage to Vaiṣṇo Devī remain the subject.",
       "sourceHash": "e386b721d22dbdb3e8ff2388f82b041d2eb5e6182d622dc39dd4d0cfc3f22510",
       "reviewHash": "5acc78cb66439ca5129d5984ff965cac4e272c4cab8623812918559e211d5f9b"
+    },
+    "thara-rang-mahal-me": {
+      "priorLanguages": [
+        "Malvi",
+        "Hindi",
+        "English"
+      ],
+      "languages": [
+        "Malvi",
+        "Hindi"
+      ],
+      "priorStarts": [
+        [0, "hi"],
+        [22, "en"],
+        [25, "hi"],
+        [27, "en"],
+        [31, "hi"],
+        [32, "en"],
+        [34, "hi"],
+        [45, "mup"],
+        [77, "hi"],
+        [78, "mup"]
+      ],
+      "starts": [
+        [0, "hi"],
+        [22, "en"],
+        [25, "hi"],
+        [27, "en"],
+        [31, "hi"],
+        [32, "en"],
+        [34, "hi"],
+        [45, "mup"],
+        [77, "hi"],
+        [78, "mup"]
+      ],
+      "reason": "The opening Hindi couplets and Malvi song are sung. The English interpreter explains the divisions between people and the shared ghāṭ in speech. All nine English entries remain in the reader.",
+      "sourceHash": "77ade1e0f83b981961514f64d5ddbb3506eb2737a2390e5de3d9e6a80de8625e",
+      "reviewHash": "2be63d05251f7d7703f5fb9c457276e1d32cc5dff76fed8cd7830c4e88461c46"
+    },
+    "chaadar-jheeni-rang-jheeni": {
+      "priorLanguages": [
+        "Malvi",
+        "Hindi",
+        "English"
+      ],
+      "languages": [
+        "Malvi"
+      ],
+      "priorStarts": [
+        [0, "mup"],
+        [37, "hi"],
+        [38, "mup"],
+        [48, "hi"],
+        [50, "en"],
+        [51, "hi"],
+        [52, "en"],
+        [54, "hi"],
+        [55, "en"],
+        [56, "hi"],
+        [58, "en"],
+        [60, "mup"],
+        [70, "hi"],
+        [72, "en"],
+        [74, "hi"],
+        [75, "en"],
+        [76, "hi"],
+        [79, "mup"],
+        [84, "hi"],
+        [85, "mup"]
+      ],
+      "starts": [
+        [0, "mup"],
+        [37, "hi"],
+        [38, "mup"],
+        [48, "hi"],
+        [50, "en"],
+        [51, "hi"],
+        [52, "en"],
+        [54, "hi"],
+        [55, "en"],
+        [56, "hi"],
+        [58, "en"],
+        [60, "mup"],
+        [70, "hi"],
+        [72, "en"],
+        [74, "hi"],
+        [75, "en"],
+        [76, "hi"],
+        [79, "mup"],
+        [84, "hi"],
+        [85, "mup"]
+      ],
+      "reason": "The couplets, weaving verses and refrain are sung in Malvi. The Hindi questions and English interpretation about washing the cloth and the colour of love belong to the spoken exchange. Both remain in the reader.",
+      "sourceHash": "c77a718b69cd3e68c98205b9637776923743bb6b029d089a8ea0f05b15b3a5a8",
+      "reviewHash": "cf051897678c5e00a5931eea8b5ea57d16f4f0763cfcd430e4f2c30e1c4781b0"
     }
   }
 }

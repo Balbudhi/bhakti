@@ -8,8 +8,7 @@ window.SONG_META = {
   "composer": "",
   "languages": [
     "Malvi",
-    "Hindi",
-    "English"
+    "Hindi"
   ],
   "subjectTags": [
     "Nirguṇa"

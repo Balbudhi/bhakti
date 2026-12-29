@@ -7,9 +7,7 @@ window.SONG_META = {
   "singer": "Prahlad Singh Tipanya & Ashok Tipanya",
   "composer": "",
   "languages": [
-    "Malvi",
-    "Hindi",
-    "English"
+    "Malvi"
   ],
   "subjectTags": [
     "Nirguṇa",
