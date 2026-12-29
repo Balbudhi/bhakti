@@ -140,7 +140,7 @@ def prepare_release(staged: Path) -> None:
         html = re.sub(r'<(?:script|link)\b[^>]*>', integrity_tag, html)
         page.write_text(html)
 
-    for old, slug in song_moves.moves().items():
+    for old, slug in (song_moves.moves() | song_moves.merges(ROOT)).items():
         if (staged / 'songs' / slug / 'index.html').is_file():
             (staged / 'songs' / old).mkdir()
             (staged / 'songs' / old / 'index.html').write_text(song_moves.redirect_page(slug))

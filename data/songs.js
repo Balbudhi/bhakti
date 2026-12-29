@@ -2927,45 +2927,13 @@ window.BHAKTI_SONGS = [
     ],
     "writerAttribution": "Poet (Marathi original)",
     "subtitle": "Kṛṣṇa",
-    "queueNumber": 53
-  },
-  {
-    "slug": "ghanshyam-sundara",
-    "queueId": "f4f44a8b",
-    "title": "Ghanaśyāma Sundarā",
-    "credit": "Honājī Bāḷā · Anuradha Paudwal & Ravindra Sathe · Sudhanshu & Shank–Neel",
-    "languageTags": [
-      "Hindi"
-    ],
-    "subjectTags": [
-      "Kṛṣṇa"
-    ],
-    "searchAliases": [
-      "Ghanashyama Sundara",
-      "Ghanasyama Sundara",
-      "Shirdi Sai",
-      "Sirdi Sai",
-      "Anuradha Paudwal",
-      "Ravindra Sathe",
-      "Sudhanshu",
-      "Shank–Neel"
-    ],
-    "writer": "Honājī Bāḷā",
-    "singer": "Anuradha Paudwal & Ravindra Sathe",
-    "composer": "Sudhanshu & Shank–Neel",
-    "audioSources": [
+    "queueNumber": 53,
+    "queueAliases": [
       {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ghanshyam-sundara.m4a",
-        "type": "audio/mp4"
+        "queueId": "f4f44a8b",
+        "queueNumber": 54
       }
-    ],
-    "singers": [
-      "Anuradha Paudwal",
-      "Ravindra Sathe"
-    ],
-    "writerAttribution": "Poet (Marathi original)",
-    "subtitle": "Kṛṣṇa",
-    "queueNumber": 54
+    ]
   },
   {
     "slug": "sankat-sabke-door-karo-prabhu",
@@ -34978,4 +34946,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "082a775b9dc90d030a719d826bfc1c439d6daa52e6d087e9f28ea1a6fa57a5e4";
+window.BHAKTI_SHUFFLE_REVISION = "8472069e38470f3a7a8cbd6b9f532d390f6599fbc9484ba6667ddb66a7c02d0b";

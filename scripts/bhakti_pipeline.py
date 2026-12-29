@@ -6135,6 +6135,13 @@ def write_catalogue() -> None:
     queue_numbers = assign_queue_numbers([entry["slug"] for entry in catalogue])
     for entry in catalogue:
         entry["queueNumber"] = queue_numbers[entry["slug"]]
+    by_slug = {entry["slug"]: entry for entry in catalogue}
+    for old, new in song_moves.merges(ROOT).items():
+        if old in by_slug or new not in by_slug or song_moves.queue_id(old) in queue_ids:
+            raise ValueError(f"Invalid duplicate listing: {old} -> {new}")
+        by_slug[new].setdefault("queueAliases", []).append({
+            "queueId": song_moves.queue_id(old), "queueNumber": queue_numbers[old],
+        })
     catalogue.sort(key=catalogue_sort_key)
     bhakti_shuffle_profiles.publish_catalogue(ROOT, catalogue)
     write_sitemap(entry["slug"] for entry in catalogue)

@@ -14,6 +14,16 @@ def moves():
     return found
 
 
+def merges(root=MOVES.parents[1]):
+    """A duplicate listing has its own historical identity. Never rename the survivor."""
+    path = root / "data/song_merges.json"
+    found = json.loads(path.read_text()) if path.is_file() else {}
+    renamed = moves()
+    if set(found) & set(found.values()) or (set(found) | set(found.values())) & (set(renamed) | set(renamed.values())):
+        raise ValueError("song_merges.json: duplicate listings must point directly to independent songs")
+    return found
+
+
 def queue_id(slug):
     """The ID saved in queues and shared links, always derived from the song's first slug."""
     first = next((old for old, new in moves().items() if new == slug), slug)

@@ -317,4 +317,26 @@ global.window.BHAKTI_SONGS = [a, b, c, d];
 const unnumbered = Queue.encode(make([a, c], 1));
 assert.deepEqual(slugs(Queue.decode(unnumbered, catalogue, "legacy", 4)), ["alpha-song", "gamma-song"]);
 
+// A second listing of one take was retired. Old links can contain both
+// numbers, even on consecutive plays. Preserve each occurrence and cursor.
+{
+  const kept = {...numbered[42], queueAliases:[{queueNumber:128,queueId:numbered[128].queueId}]};
+  const receiving = numbered.filter(s => s.queueNumber !== 128).map(s => s.queueNumber === 42 ? kept : s);
+  const expected = [7,299,0,42,42].map(i => numbered[i].slug);
+  const map = numberedById(receiving);
+  for (const restored of [
+    Queue.decode(exactPayload, map, "merged"),
+    Queue.decode(v4Payload, receiving, "merged"),
+    Queue.restore(Queue.serialize(v4State), map),
+    Queue.fromRecipe({mode:"custom",currentIndex:3}, {numbers:[7,299,0,128,42]}, map, "merged"),
+  ]) {
+    assert.ok(restored);
+    assert.deepEqual(slugs(restored), expected);
+    assert.equal(restored.currentIndex, 3);
+    assert.equal(restored.items[3].queueId, kept.queueId);
+    assert.notEqual(restored.items[3].entryId, restored.items[4].entryId);
+  }
+  assert.equal(map.size, receiving.length);
+}
+
 process.stdout.write("queue state and sharing contract: ok\n");

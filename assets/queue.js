@@ -294,9 +294,16 @@
     ], state.currentIndex, state.mode, state.shuffleAll);
   };
 
-  const catalogueMap = catalogue => catalogue instanceof Map
-    ? catalogue
-    : new Map((catalogue || []).map(item => [item.queueId, item]));
+  // Only inbound lookups know retired identities. Shared queues keep their
+  // original occurrences, while new selections see one canonical song.
+  const catalogueMap = catalogue => {
+    const map = catalogue instanceof Map ? new Map(catalogue)
+      : new Map((catalogue || []).map(item => [item.queueId, item]));
+    for (const item of map.values()) {
+      for (const alias of item.queueAliases || []) map.set(alias.queueId, item);
+    }
+    return map;
+  };
 
   const activeCatalogue = catalogue => {
     if (catalogue instanceof Map) return [...catalogue.values()];
@@ -340,6 +347,7 @@
     for (const item of activeCatalogue(catalogue)) {
       const number = item?.queueNumber;
       if (Number.isInteger(number) && number >= 0) map.set(number, item);
+      for (const alias of item?.queueAliases || []) map.set(alias.queueNumber, item);
     }
     return map;
   };

@@ -33,6 +33,19 @@ class SongMoves(unittest.TestCase):
             with self.assertRaises(ValueError):
                 song_moves.moves()
 
+    def test_a_merge_retains_both_numbers_and_the_surviving_id(self):
+        source = ROOT / "data/songs.js"
+        rows, _ = json.JSONDecoder().raw_decode(source.read_text().split(" = ", 1)[1])
+        by_slug = {row["slug"]: row for row in rows}
+        numbers = json.loads((ROOT / "data/queue_numbers.json").read_text())["numbers"]
+        for old, new in song_moves.merges().items():
+            self.assertNotIn(old, by_slug)
+            self.assertTrue((ROOT / "archive" / old / "data.js").is_file())
+            self.assertEqual(by_slug[new]["queueId"], digest(new))
+            self.assertEqual(by_slug[new]["queueNumber"], numbers[new])
+            self.assertIn({"queueId": digest(old), "queueNumber": numbers[old]},
+                          by_slug[new]["queueAliases"])
+
     def test_the_old_address_keeps_a_shared_queue(self):
         page = song_moves.redirect_page("new-name")
         self.assertIn('location.replace("/songs/new-name/" + location.search + location.hash)', page)
