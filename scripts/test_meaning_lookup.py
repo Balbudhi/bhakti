@@ -248,6 +248,43 @@ class Meaning(unittest.TestCase):
         self.assertIn("END", self.lookup("hi", "bhāv", "--full"))
         self.assertIsNone(self.fetch.call_args.kwargs["limit"])
 
+    def test_real_compiled_and_reassigned_reader_comparisons(self):
+        import passage_review
+        from test_song import GOOD
+        folder = self.root/'sample'
+        folder.mkdir()
+        (folder/'song.txt').write_text(GOOD)
+        with patch.object(song, 'WORK', self.root), patch.object(meaning_lookup, 'sanskrit', return_value=[]):
+            reader = passage_review.load_reader('sample', self.root, draft=True)
+            record = passage_review.template('sample', reader, self.root)
+            record.update(status='reviewed', reviewer='editor', reading='complete',
+                          passages=[dict(words=[['r-1', [0]]], senses=[], mode='name',
+                                         reason='invocation', alternative='another reading',
+                                         evidence=[str(folder/'song.txt')])])
+            passage_review.record('sample', reader, self.root, record)
+            args = ['--compare', '--song', 'sample', '--line', 'r-1']
+            with self.subTest(mode='draft'):
+                self.assertIn('Passage choice', self.lookup(*args, '--draft'))
+            path = self.root/'songs/sample/data.js'
+            path.write_text(''.join(f'window.{key}={json.dumps(val)};\n' for key,val in reader.items())
+                            + "window.SONG_LINES['r-1'].english = 'revised';\n")
+            with self.assertRaisesRegex(ValueError, 'unsupported reader'):
+                self.lookup(*args)
+
+    def test_mixed_draft_comparison_preserves_instrumental_language(self):
+        import passage_review
+        from test_song import GOOD
+        folder = self.root/'sample'
+        folder.mkdir()
+        text = GOOD.replace('languages: Sanskrit', 'languages: Sanskrit, Hindi')
+        text = text.replace('r-1 refrain]', 'r-1 refrain lang=sa]')
+        text = text.replace('order: r-1*2', '[inter instrumental]\n\norder: r-1*2 inter r-1')
+        (folder/'song.txt').write_text(text)
+        with patch.object(song, 'WORK', self.root):
+            reader = passage_review.load_reader('sample', self.root, draft=True)
+            meta, lines, seq = meaning_lookup.draft('sample', True)
+            self.assertEqual(reader['SONG_LINES'], lines)
+
     def test_incomplete_draft(self):
         p = self.root / "draft"
         p.mkdir()

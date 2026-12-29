@@ -3197,11 +3197,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "brāhmaṇo'sya mukham āsīt",
-    "english": "{0:The brahmin }{3:was }{1:his }{2:mouth;}",
+    "english": "{0:The priestly order }{3:was }{1:his }{2:mouth;}",
     "words": [
       {
         "roman": "brāhmaṇo",
-        "gloss": "the brahmin, bearer of the Veda",
+        "gloss": "the priestly order, bearers of the Veda; Brāhmaṇas",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3251,7 +3251,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bāhū rājanyaḥ kṛtaḥ",
-    "english": "{1:the warrior }{2:was made }{0:his two arms;}",
+    "english": "{1:the order of rulers and warriors }{2:was made }{0:his two arms;}",
     "words": [
       {
         "roman": "bāhū",
@@ -3261,7 +3261,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rājanyaḥ",
-        "gloss": "the warrior, ruler",
+        "gloss": "the order of rulers and warriors; Rājanyas",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3311,7 +3311,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ūrū tad asya yad vaiśyaḥ",
-    "english": "{2:his }{0:two thighs }{1:were that }{3:which is }{4:the merchant;}",
+    "english": "{2:his }{0:two thighs }{1,3:were the }{4:order of farmers and traders;}",
     "words": [
       {
         "roman": "ūrū",
@@ -3321,7 +3321,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "tad",
-        "gloss": "that",
+        "gloss": "that; tad and yad equate the thighs with the Vaiśya order",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3333,13 +3333,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "yad",
-        "gloss": "which",
+        "gloss": "which; paired with tad to identify the two",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vaiśyaḥ",
-        "gloss": "the one of the people, who farms and trades",
+        "gloss": "the order of farmers and traders; Vaiśyas",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3371,7 +3371,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "padbhyāṃ śūdro ajāyata",
-    "english": "{0:from his two feet }{1:the servant }{2:was born.}",
+    "english": "{0:from his two feet }{2:was born }{1:the order of those who serve.}",
     "words": [
       {
         "roman": "padbhyāṃ",
@@ -3381,7 +3381,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śūdro",
-        "gloss": "the worker, who serves",
+        "gloss": "the order of those who serve; Śūdras",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5651,23 +5651,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yas tvaivaṃ brāhmaṇo vidyāt",
-    "english": "{1:But }{3:the brahmin }{0:who }{4:should know }{2:thus,}",
+    "english": "{0:Whichever }{3:brahmin }{4:should know }{1:you }{2:in this way,}",
     "words": [
       {
         "roman": "yas",
-        "gloss": "who",
+        "gloss": "whoever; yaḥ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "tv",
-        "gloss": "but, indeed",
+        "gloss": "you; tvā, object of “know”",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aivaṃ",
-        "gloss": "thus",
+        "gloss": "in this way; evam joined to tvā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5679,7 +5679,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vidyāt",
-        "gloss": "may know",
+        "gloss": "should know; optative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5789,11 +5789,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hrīś ca te lakṣmīś ca patnyau",
-    "english": "{0:Modesty }{1:and }{3:Lakṣmī }{4:both }{2:are your }{5:two wives;}",
+    "english": "{0:Hrī }{1,4:and }{3:Lakṣmī }{2:are your }{5:two wives;}",
     "words": [
       {
         "roman": "hrīś",
-        "gloss": "modesty, the grace of a sense of shame; Goddess Hrī",
+        "gloss": "modesty; one of the two divine wives; Hrī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5811,7 +5811,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lakṣmīś",
-        "gloss": "fortune, splendour; Goddess Lakṣmī",
+        "gloss": "fortune, splendour; one of the two divine wives; Lakṣmī",
         "concept_key": "",
         "preserve_in_english": false
       },

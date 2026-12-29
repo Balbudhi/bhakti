@@ -276,7 +276,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "endro",
-        "gloss": "the Lord, giver of every desire; Indra",
+        "gloss": "Lord of all desires; Oṃ as Indra",
         "concept_key": "",
         "preserve_in_english": false
       },

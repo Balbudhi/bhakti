@@ -3832,7 +3832,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gakāraḥ pūrvarūpam",
-    "english": "{1:The sound }{0:ga }{2:is the first }{3:form,}",
+    "english": "{1:The consonant }{0:g }{2:is the first }{3:form,}",
     "words": [
       {
         "roman": "ga",
@@ -3842,7 +3842,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāraḥ",
-        "gloss": "letter, sound",
+        "gloss": "letter, here a consonant: nominative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4684,7 +4684,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "radaṃ ca varadaṃ hastair bibhrāṇaṃ mūṣakadhvajam",
-    "english": "{5:holding }{0:a tusk }{1:and }{3:the gift }{2:of boons }{4:in his hands, }{7:whose banner }{6:is the mouse,}",
+    "english": "{5:holding }{0:a tusk }{1:and }{3:making the }{2:boon-}{3:granting gesture }{4:with his hands, }{7:whose banner }{6:is the mouse,}",
     "words": [
       {
         "roman": "radaṃ",
@@ -4706,13 +4706,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "daṃ",
-        "gloss": "the gesture that gives",
+        "gloss": "granting, in the gesture that gives boons: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "hastair",
-        "gloss": "with the hands",
+        "gloss": "with his hands: instrumental plural",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4888,7 +4888,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raktagandhānuliptāṅgaṃ raktapuṣpaiḥ supūjitam",
-    "english": "{3:his limbs }{2:anointed }{0:with red }{1:fragrance, }{6:duly }{7:worshipped }{4:with red }{5:flowers,}",
+    "english": "{3:his limbs }{2:anointed }{0:with red }{1:fragrant paste, }{6:duly }{7:worshipped }{4:with red }{5:flowers,}",
     "words": [
       {
         "roman": "rakta",
@@ -4898,7 +4898,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gandh",
-        "gloss": "fragrant sandal paste",
+        "gloss": "fragrant paste, such as ground sandalwood, gandha",
         "concept_key": "",
         "preserve_in_english": false
       },

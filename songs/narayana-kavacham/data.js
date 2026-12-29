@@ -576,7 +576,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sthaleṣu māyāvaṭuvāmano 'vyāt",
-    "english": "{0:on dry land }{4:may }{3:Vāmana }{4:protect me, }{2:in a student’s form }{1:by his māyā;}",
+    "english": "{0:on dry land }{4:may }{3:Vāmana, }{1:who by his wondrous power }{2:took a young student’s form, }{4:protect me;}",
     "words": [
       {
         "roman": "sthaleṣu",
@@ -586,7 +586,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māyā",
-        "gloss": "the Lord’s wondrous power of guise",
+        "gloss": "wondrous power to take on a form",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1344,7 +1344,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mām ugradharmād akhilāt pramādāt",
-    "english": "{0:Over me, }{1:against cruel }{2:rites, }{3:against all }{4:heedlessness,}",
+    "english": "{0:Over me, }{1:against harmful }{2:rites of sorcery, }{3:against all }{4:heedlessness,}",
     "words": [
       {
         "roman": "mām",
@@ -1494,7 +1494,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dattas tv ayogād atha yoganāthaḥ",
-    "english": "{1:and }{0:Datta, }{4:Yoga’s }{5:Lord, }{2:against the loss of yoga; }{3:then}",
+    "english": "{1:and }{0:Datta, }{5:Lord }{4:of spiritual discipline, }{2:against falling away from it; }{3:then}",
     "words": [
       {
         "roman": "dattas",
@@ -1510,7 +1510,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ayogād",
-        "gloss": "from falling away from yoga: ablative",
+        "gloss": "from falling away from spiritual discipline, ablative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1522,7 +1522,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yoga",
-        "gloss": "union, inner discipline",
+        "gloss": "spiritual discipline",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1578,7 +1578,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pāyād guṇeśaḥ kapilaḥ karmabandhāt",
-    "english": "{0:may }{3:Kapila, }{2:Lord }{1:of the strands of nature, }{5:protect from the bonds }{4:of karma.}",
+    "english": "{0:may }{3:Kapila, }{2:Lord }{1:of the strands of nature, }{0:protect me }{5:from the bonds }{4:my deeds have forged.}",
     "words": [
       {
         "roman": "pāyād",
@@ -1692,7 +1692,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sanatkumāro 'vatu kāmadevād dhayaśīrṣā māṃ pathi devahelanāt",
-    "english": "{0,1:May Sanatkumāra }{2:protect }{3,4:from Kāmadeva, }{5:the Horse}{6:-Headed One }{7:keep me }{8:on the path }{10:from slighting }{9:the gods,}",
+    "english": "{0,1:May Sanatkumāra }{2:protect }{7:me }{3,4:from Kāmadeva, }{5:the Horse}{6:-Headed One }{2:guard }{7:me }{10:from slighting }{9:the gods }{8:as I pass by,}",
     "words": [
       {
         "roman": "sanat",
@@ -1726,7 +1726,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhaya",
-        "gloss": "horse",
+        "gloss": "horse, haya after sandhi with kāmadevāt",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1744,7 +1744,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pathi",
-        "gloss": "on the path: locative",
+        "gloss": "on the way, as I pass by, locative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2178,7 +2178,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "balo gaṇāt krodhavaśād ahīndraḥ",
-    "english": "{0:Bala; }{1:from the horde }{3:ruled }{2:by rage, }{5:the King }{4:of serpents.}",
+    "english": "{0:Bala; }{1:from the host of serpents }{3:in the grip }{2:of rage, }{5:the King }{4:of serpents.}",
     "words": [
       {
         "roman": "balo",
@@ -2188,7 +2188,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇāt",
-        "gloss": "from the host: ablative",
+        "gloss": "from the host of serpents, ablative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2244,7 +2244,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dvaipāyano bhagavān aprabodhād",
-    "english": "{1:May Lord }{0:Dvaipāyana guard }{2:from unawakened sleep,}",
+    "english": "{1:May Lord }{0:Dvaipāyana guard }{2:against the sleep of ignorance,}",
     "words": [
       {
         "roman": "dvaipāyano",
@@ -2260,7 +2260,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "aprabodhād",
-        "gloss": "from unawakening, ignorance: ablative",
+        "gloss": "from failure to awaken or understand, ablative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2448,7 +2448,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dharmāvanāyorukṛtāvatāraḥ",
-    "english": "{4:whose }{2:great }{4:descent }{3:is made }{1:for the protection }{0:of dharma.}",
+    "english": "{4:whose }{2:great }{4:descent }{3:is made }{1:to protect }{0:the sacred order of the world.}",
     "words": [
       {
         "roman": "dharm",
@@ -2592,7 +2592,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "govinda āsaṅgavam āttaveṇuḥ",
-    "english": "{0:Govinda, }{4:flute }{3:in hand, }{1:until }{2:the cows are gathered,}",
+    "english": "{0:Govinda, }{4:flute }{3:in hand, }{1:through }{2:the morning hours when the cows gather for milking,}",
     "words": [
       {
         "roman": "govinda",
@@ -2602,7 +2602,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ā",
-        "gloss": "up to, through",
+        "gloss": "through, including",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2982,7 +2982,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "doṣe hṛṣīkeśa utārdharātre",
-    "english": "{0:at nightfall }{1,2:Hṛṣīkeśa; }{3:and }{4,5:at midnight,}",
+    "english": "{0:at nightfall }{1,2:Hṛṣīkeśa; }{3:then }{4,5:in the hours leading up to midnight}",
     "words": [
       {
         "roman": "doṣe",
@@ -3016,7 +3016,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "rātre",
-        "gloss": "of the night: locative",
+        "gloss": "of the night, here the time up to midnight, locative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3060,7 +3060,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "niśītha eko 'vatu padmanābhaḥ",
-    "english": "{0:in the dead of night, }{2:may }{3,4:Padmanābha }{1:alone }{2:protect me.}",
+    "english": "{0:and in the dead of night, }{2:may }{3,4:Padmanābha }{1:alone }{2:protect me.}",
     "words": [
       {
         "roman": "niśītha",
@@ -4002,7 +4002,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tvaṃ yātudhānapramathapretamātṛpiśācavipragrahaghoradṛṣṭīn",
-    "english": "{1:Sorcerers, }{2:tormentors, }{3:the restless dead, }{4:fierce mothers, }{5:ghouls, }{6:brahmin }{7:ghosts, }{8:all of dreadful }{9:glance: }{0:you,}",
+    "english": "{1:Demon sorcerers, }{2:tormentors, }{3:the restless dead, }{4:fierce mothers, }{5:ghouls, }{6:brahmin }{7:demons }{8,9:and all whose gaze strikes terror: }{0:you,}",
     "words": [
       {
         "roman": "tvaṃ",
@@ -4048,7 +4048,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "graha",
-        "gloss": "seizer: with “brahmin”, a brahmin’s ghost",
+        "gloss": "seizing spirit, with vipra a brahmin demon",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4114,7 +4114,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "endra",
-        "gloss": "king: with “bird”, Garuḍa",
+        "gloss": "king of conches; Kṛṣṇa’s Pāñcajanya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4282,7 +4282,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āsi",
-        "gloss": "you are",
+        "gloss": "sword, asi",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4294,7 +4294,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "āri",
-        "gloss": "discus, the spoked one",
+        "gloss": "enemy, ari",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5658,7 +5658,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhūṣaṇāyudhaliṅgākhyā dhatte śaktīḥ svamāyayā",
-    "english": "{4:puts on, }{6:by his own }{7:māyā, }{5:the powers }{3:we call }{0:ornaments, }{1:weapons, }{2:emblems,}",
+    "english": "{6:by his own }{7:wondrous power }{4:puts on }{5:the powers }{3:we call }{0:ornaments, }{1:weapons, }{2:emblems,}",
     "words": [
       {
         "roman": "bhūṣaṇ",
@@ -5704,7 +5704,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māyayā",
-        "gloss": "by the wondrous power of guise: instrumental",
+        "gloss": "by the wondrous power to manifest forms, instrumental",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -5908,7 +5908,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "naḥ",
-        "gloss": "our",
+        "gloss": "us, accusative plural",
         "concept_key": "",
         "preserve_in_english": false
       },

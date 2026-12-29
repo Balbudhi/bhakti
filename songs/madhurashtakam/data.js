@@ -1087,11 +1087,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vamitaṃ madhuraṃ śamitaṃ madhuraṃ",
-    "english": "{0:his pouring forth }{1:is sweet, }{2:his calm }{3:is sweet,}",
+    "english": "{0:what he spits out }{1:is sweet, }{2:his calm }{3:is sweet,}",
     "words": [
       {
         "roman": "vamitaṃ",
-        "gloss": "what is cast out from the mouth",
+        "gloss": "what he spits out of his mouth",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1103,7 +1103,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śamitaṃ",
-        "gloss": "calming, stillness",
+        "gloss": "his stillness after mischief",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1627,11 +1627,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dalitaṃ madhuraṃ phalitaṃ madhuraṃ",
-    "english": "{0:his breaking }{1:is sweet, }{2:his bringing to fruit }{3:is sweet,}",
+    "english": "{0:his blossoming }{1:is sweet, }{2:his bearing fruit }{3:is sweet,}",
     "words": [
       {
         "roman": "dalitaṃ",
-        "gloss": "splitting open, crushing",
+        "gloss": "opening into bloom, as a bud does",
         "concept_key": "",
         "preserve_in_english": false
       },

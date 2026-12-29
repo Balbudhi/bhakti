@@ -2484,7 +2484,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "etāny āyudhajālāni dhārayantaṃ bhajāmy aham",
-    "english": "{3:holding }{0:these }{2:arrays }{1:of weapons, }{5:I }{4:worship him,}",
+    "english": "{5:I }{4:worship him }{3:who holds }{0:these }{2:arrays }{1:of weapons,}",
     "words": [
       {
         "roman": "etāny",
@@ -2500,13 +2500,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jālāni",
-        "gloss": "array: accusative plural",
+        "gloss": "arrays; accusative plural",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dhārayantaṃ",
-        "gloss": "holding: accusative",
+        "gloss": "holding; accusative, describing Hanumān",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10734,11 +10734,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāmadāya pañcamukhavīrahanumate svāhā",
-    "english": "{1:granter }{0:of desires, }{4:to the hero }{5:Hanumān }{2:of five }{3:faces, }{6:svāhā.}",
+    "english": "{1:granter }{0:of wishes, }{4:to the hero }{5:Hanumān }{2:of five }{3:faces, }{6:svāhā.}",
     "words": [
       {
         "roman": "kāma",
-        "gloss": "desire",
+        "gloss": "what one wishes for",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10888,7 +10888,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "śākinī",
-        "gloss": "herb-witch in Durgā’s train",
+        "gloss": "female spirit in Durgā’s retinue",
         "concept_key": "",
         "preserve_in_english": false
       },

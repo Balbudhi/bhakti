@@ -3025,7 +3025,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śoṣaṇaṃ bhavasindhoś ca prāpaṇaṃ sārasampadaḥ",
-    "english": "{0:What dries }{2:the ocean }{1:of becoming }{3:and }{4:brings }{6:the wealth }{5:that is the essence}",
+    "english": "{0:What dries up }{2:the ocean }{1:of birth and death }{3:and }{4:brings }{6:the wealth }{5:that is the essence}",
     "words": [
       {
         "roman": "śoṣaṇaṃ",

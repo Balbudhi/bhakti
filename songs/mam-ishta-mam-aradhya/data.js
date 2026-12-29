@@ -165,7 +165,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nityaṃ dhyāyanti yoginaḥ",
-    "english": "{2:yogis }{0:always }{1:meditate;}",
+    "english": "{2:contemplatives }{0:always }{1:meditate;}",
     "words": [
       {
         "roman": "nityaṃ",
@@ -181,7 +181,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yoginaḥ",
-        "gloss": "yogis",
+        "gloss": "those who practise inner discipline, nominative plural",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -225,11 +225,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāmadaṃ mokṣadaṃ caiva",
-    "english": "{1:giver }{0:of desires }{4:and indeed }{3:giver }{2:of liberation:}",
+    "english": "{1:giver }{0:of what we desire }{4:and indeed }{3:giver }{2:of liberation:}",
     "words": [
       {
         "roman": "kāma",
-        "gloss": "desires",
+        "gloss": "what is desired",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -903,7 +903,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "saṃsārasāraṃ bhujagendrahāraṃ",
-    "english": "{1:essence of }{0:the world, }{3:wearing as a necklace }{2:the king of serpents,}",
+    "english": "{1:essence of }{0:the world of birth and death, }{3:wearing as a necklace }{2:the king of serpents,}",
     "words": [
       {
         "roman": "saṃsāra",

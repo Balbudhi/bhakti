@@ -1028,7 +1028,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvadharmagamyamūlasatyatattvadeśakam",
-    "english": "{6:Teacher }{3:of the root }{5:reality, }{4:the truth }{2:to be reached }{0:by every }{1:dharma;}",
+    "english": "{6:Teacher }{3:of the fundamental }{5:reality, }{4:the truth }{2:to be reached }{0:by every }{1:path of faith;}",
     "words": [
       {
         "roman": "sarva",
@@ -1038,7 +1038,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharma",
-        "gloss": "dharma, path of faith",
+        "gloss": "path of faith",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1050,7 +1050,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūla",
-        "gloss": "root",
+        "gloss": "root, foundation",
         "concept_key": "",
         "preserve_in_english": false
       },

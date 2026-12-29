@@ -284,7 +284,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "anuṣṭup",
-        "gloss": "anuṣṭubh (eight-syllable four-quarter meter)",
+        "gloss": "anuṣṭubh; four quarters of eight syllables each",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1050,13 +1050,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇ",
-        "gloss": "of the attendant hosts; gaṇa, the hosts whose lord is Gaṇeśa",
+        "gloss": "Śiva’s attendant hosts; gaṇa",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ādhīśa",
-        "gloss": "lord; adhīśa, here of Gaṇeśa",
+        "gloss": "lord; adhīśa, with gaṇa the Lord of the Hosts, Gaṇeśa",
         "concept_key": "",
         "preserve_in_english": false
       },

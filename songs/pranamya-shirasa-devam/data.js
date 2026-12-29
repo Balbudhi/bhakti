@@ -286,7 +286,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktāvāsaṃ smaren nityam āyuḥkāmārthasiddhaye",
-    "english": "{2:one should }{3:always }{2:remember him, }{1:the home }{0:of devotees, }{7:to attain }{4:long life, }{5:desire }{6:and wealth.}",
+    "english": "{2:one should }{3:always }{2:remember him, }{1:the home }{0:of devotees, }{7:to gain }{4:long life, }{5:what one wishes for }{6:and wealth.}",
     "words": [
       {
         "roman": "bhakt",
@@ -320,19 +320,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "kām",
-        "gloss": "desire, what one loves",
+        "gloss": "what one wishes for; kāma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ārtha",
-        "gloss": "wealth, worldly aims",
+        "gloss": "wealth; artha",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "siddhaye",
-        "gloss": "for the attainment of",
+        "gloss": "for the attainment or fulfilment of",
         "concept_key": "",
         "preserve_in_english": false
       }

@@ -95,6 +95,66 @@ class Release(unittest.TestCase):
             with self.assertRaisesRegex(SystemExit, 'owner-designated English'):
                 song.build(slug)
 
+    def test_edition_may_not_replace_locked_english_or_drop_language(self):
+        for slug in ('koi-hor-nahi', 'beet-gaya-mera-aur-ek-din'):
+            r = passage_review.load_reader(slug, self.project)
+            ref = next(iter(r['SONG_LINES']))
+            if slug == 'koi-hor-nahi':
+                override = {'english':r['SONG_LINES'][ref]['english'] + ' changed'}
+                message = 'owner-designated English'
+            else:
+                r['SONG_META']['languages'] = ['Hindi', 'Braj']
+                override = {'sourceLanguage':''}
+                message = 'confirm the line language'
+            r['SONG_META'].update(editionDefault='main', editionVariants={
+                'main': {}, 'alt': {'lines': {ref: override}}})
+            packet = passage_review.template(slug, r, self.work)
+            packet.update(status='reviewed', reviewer='fixture', reading='base and variant')
+            passage_review.record(slug, r, self.work, packet)
+            with self.subTest(slug=slug), patch.object(passage_review,'load_reader',return_value=r):
+                with self.assertRaisesRegex(SystemExit, message):
+                    song.preflight_reviews([slug])
+
+    def test_committed_outgoing_hold_outside_selection(self):
+        self.write('different', 'another song')
+        self.approve('different')
+        self.write('live', 'held reader')
+        self.commit()
+        self.write('live', 'name')  # Different content in worktree and HEAD.
+        self.approve('live')
+        with self.assertRaisesRegex(SystemExit, 'live'):
+            song.preflight_reviews(['different'])
+
+    def test_removing_tracked_owner_locks_does_not_disable_protection(self):
+        path = self.root / 'data/editorial_baselines.json'
+        baseline = path.read_text()
+        path.unlink()
+        path.write_text(baseline)
+        self.git('add', '--', 'data/editorial_baselines.json')
+        self.git('-c','user.name=Tester','-c','user.email=test@example.org','commit','-qm','baseline')
+        self.git('update-ref', 'refs/remotes/origin/main', 'HEAD')
+        path.write_text('{"version":1,"songs":{}}')
+        for committed in (False, True):
+            if committed:
+                self.git('-c','user.name=Tester','-c','user.email=test@example.org','commit','-am','drop')
+            with self.subTest(committed=committed), self.assertRaisesRegex(SystemExit, 'owner-designated'):
+                song.preflight_reviews(['live'])
+
+    def test_local_amendment_companions_are_reported(self):
+        paths = ['data/translation-repair-reviews.json', 'data/subject-tag-review.json',
+                 'data/shuffle-profile-policy.json']
+        for name in paths:
+            path = self.root/name
+            path.unlink(missing_ok=True)
+            path.write_text('{}')
+        self.git('add', '--', *paths)
+        self.assertTrue(set(paths) <= set(song.release_companions(self.root)))
+        # Hosted intake has its own selection policy. Keep it isolated.
+        for linked in (self.root/'data').glob('*.json'):
+            if linked.is_symlink():
+                linked.unlink()
+        self.assertFalse(set(song.release_paths(self.root)) & set(paths))
+
     def test_direct_mixed_and_missing_base(self):
         self.write('fresh','name')
         path = self.root/'songs/fresh/data.js'

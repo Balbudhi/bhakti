@@ -1349,7 +1349,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavatāraka pātakadāraka he",
-    "english": "{4:O }{1:ferrier }{0:across becoming, }{3:render }{2:of sins!}",
+    "english": "{4:O }{1:ferryman }{0:across becoming, }{3:you who tear }{2:sins }{3:apart!}",
     "words": [
       {
         "roman": "bhava",

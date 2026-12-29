@@ -1261,7 +1261,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mārkaṇḍeyakṛtaṃ stotraṃ yaḥ paṭhec chivasannidhau",
-    "english": "{3:Whoever }{4:recites }{2:the hymn }{0:Mārkaṇḍeya }{1:made }{6:in the presence }{5:of Śiva,}",
+    "english": "{3:Whoever, }{6:in the presence }{5:of Śiva, }{4:recites }{2:the hymn }{0:Mārkaṇḍeya }{1:composed,}",
     "words": [
       {
         "roman": "mārkaṇḍeya",
@@ -1777,7 +1777,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "janmamṛtyujarārogaiḥ pīḍitaṃ karmabandhanaiḥ",
-    "english": "{4:tormented }{0:by birth, }{1:death, }{2:old age, }{3:and diseases, }{6:by the bonds }{5:of karma.}",
+    "english": "{4:tormented }{0:by birth, }{1:death, }{2:old age, }{3:and diseases, }{6:by the bonds }{5:my deeds have forged.}",
     "words": [
       {
         "roman": "janma",

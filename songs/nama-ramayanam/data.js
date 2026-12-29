@@ -4704,7 +4704,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ahimahirāvaṇacāraṇa rām",
-    "english": "{3:who dispatched }{0:Ahi-}{1:and Mahi-}{2:rāvaṇa, }{4:Rāma;}",
+    "english": "{3:who dispatched }{0,2:Ahirāvaṇa }{1,2:and Mahirāvaṇa, }{4:Rāma;}",
     "words": [
       {
         "roman": "ahi",
@@ -6858,11 +6858,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dharmasthāpanatatpara rām",
-    "english": "{2:intent }{1:on establishing }{0:dharma, }{3:Rāma;}",
+    "english": "{2:intent }{1:on establishing }{0:the right order that upholds life, }{3:Rāma;}",
     "words": [
       {
         "roman": "dharma",
-        "gloss": "the right order that upholds life; dharma",
+        "gloss": "the right order that upholds life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -7068,7 +7068,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvabhavāmayavāraka rām",
-    "english": "{3:who wards off }{0:every }{2:sickness }{1:of worldly life, }{4:Rāma;}",
+    "english": "{3:who wards off }{0:every }{2:ill }{1:of birth after birth, }{4:Rāma;}",
     "words": [
       {
         "roman": "sarva",

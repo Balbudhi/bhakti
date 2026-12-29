@@ -12,12 +12,13 @@ import argparse
 import fcntl
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
 import sys
 
 from bhakti_translation_catalog import _atomic, _digest, _require, _text
-from reader_languages import LABELS, language
+from reader_languages import LABELS, language, line_language
 
 # Bump when an editorial rule changes what counts as an adequate review.
 POLICY = 1
@@ -29,7 +30,11 @@ CONTEXT = ('languages', 'tradition', 'imageNotes', 'sectionNotices', 'lineLabels
 def _path(slug, work):
     _require(isinstance(slug, str) and re.fullmatch(r'[a-z0-9]+(-[a-z0-9]+)*', slug),
              'invalid review slug')
-    return Path(work) / slug / 'passage-review.json'
+    directory = Path(work).resolve() / slug
+    _require(not directory.is_symlink(), 'redirected private song directory')
+    path = directory / 'passage-review.json'
+    _require(not path.is_symlink(), 'redirected review record')
+    return path
 
 
 def reader_hash(reader: dict) -> str:
@@ -119,7 +124,7 @@ def _locate(reader, use):
         # lineForEdition edits fields and individual words, never their count.
         _require(_indices(indices, len(line['words'])), f'invalid word indices for {ref}')
         refs.append(ref)
-        code = overrides.get(ref, {}).get('sourceLanguage', line.get('sourceLanguage'))
+        code = line_language({**line, **overrides.get(ref, {})}, meta.get('languages', []))
         codes.extend([code] * len(indices))
     _require(len(meta.get('languages', [])) <= 1 or 'languages' in use,
              'confirm selected word languages in a mixed song')
@@ -147,17 +152,15 @@ def _locate(reader, use):
 
 def _surfaces(reader, use, location):
     """Contiguous same-language spans in the selected edition, with no gap folding."""
-    variants = reader['SONG_META'].get('editionVariants', {})
-    overrides = variants.get(location['edition'], {}).get('lines', {})
+    from meaning_lookup import edition_lines, spellings
+    meta = reader['SONG_META']
+    edition = location['edition'] if meta.get('editionVariants') else None
+    lines, _ = edition_lines(meta, reader['SONG_LINES'], edition)
     languages = iter(location['languages'])
     code, roman, native = None, [], []
     for ref, indices in use['words']:
-        line = reader['SONG_LINES'][ref]
-        edit = overrides.get(ref, {})
-        source = edit.get('sourceWords', line.get('sourceWords', []))
-        # A split or joined source token needs its own analysis when IAST
-        # alone doesn't match. Never infer a part's lemma from the whole.
-        mapped = {s['wordIndices'][0]: s['text'] for s in source if len(s['wordIndices']) == 1}
+        line = lines[ref]
+        by_language = {}
         for i, word in enumerate(line['words']):
             current = next(languages) if i in indices else None
             if current != code:
@@ -165,8 +168,12 @@ def _surfaces(reader, use, location):
                     yield code, roman, native
                 code, roman, native = current, [], []
             if current:
-                roman.append(edit.get('wordEdits', {}).get(str(i), {}).get('roman', word['roman']))
-                native.append(mapped.get(i, '\0'))
+                # A display fragment is not independent native evidence.
+                if current not in by_language:
+                    by_language[current] = list(spellings(line, current))
+                pair = by_language[current][i]
+                roman.append(word['roman'])
+                native.append(pair[1] if len(pair) > 1 else '\0')
     if roman:
         yield code, roman, native
 
@@ -252,13 +259,18 @@ def record(slug, reader, work, decision) -> None:
     path = _path(slug, work)
     bindings = _bindings(slug, reader, decision)
     path.parent.mkdir(parents=True, exist_ok=True)
-    with path.with_suffix('.lock').open('a') as lock:
+    history = path.parent / 'passage-history'
+    lockfile = path.with_suffix('.lock')
+    _require(not history.is_symlink() and not lockfile.is_symlink(), 'redirected private review state')
+    with os.fdopen(os.open(lockfile, os.O_WRONLY | os.O_CREAT | os.O_NOFOLLOW, 0o600), 'w') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         current = _current(path)
         _require((current and current['id']) == decision['previous'],
                  'another review intervened, reopen the template')
         if current:
-            _atomic(path.parent / 'passage-history' / (current['id'] + '.json'), current)
+            archived = history / (current['id'] + '.json')
+            _require(not archived.is_symlink(), 'redirected review history')
+            _atomic(archived, current)
         _atomic(path, dict(id=_digest([decision, bindings]), decision=decision, bindings=bindings))
 
 

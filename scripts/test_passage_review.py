@@ -65,6 +65,47 @@ class PassageReview(unittest.TestCase):
     def check(self, reader=None):
         return review.check(SLUG, reader or self.reader, self.work, required=True)
 
+    def test_highlight_fragments_are_not_sense_evidence(self):
+        for slug, ref, index, sense in [
+                ('dhoop-aarti', 'line-099', 5, 'sa.bhava.name'),
+                ('kalabhairavashtakam', 'v5-a', 4, 'sa.dharma.order'),
+                ('lalita-sahasranama', 'v30-b', 2, 'sa.loka.people')]:
+            with self.subTest(slug=slug), patch.object(sensebank, 'CORE', ROOT/'data/contextual_senses.tsv'):
+                r = review.load_reader(slug, ROOT)
+                use = dict(self.use, words=[[ref, [index]]], languages=['sa'], senses=[sense])
+                packet = dict(self.packet, slug=slug, readerHash=review.reader_hash(r), passages=[use])
+                with self.assertRaisesRegex(ValueError, 'unmatched form'):
+                    review.record(slug, r, self.work, packet)
+
+    def test_monolingual_reading_inherits_only_blank_language(self):
+        reader = copy.deepcopy(self.reader)
+        reader['SONG_LINES']['birth']['sourceLanguage'] = ''
+        packet = dict(self.packet, readerHash=review.reader_hash(reader), passages=[self.use])
+        review.record(SLUG, reader, self.work, packet)
+        self.assertEqual(self.check(reader), [])
+        reader['SONG_LINES']['birth']['sourceLanguage'] = 'unknown'
+        packet = dict(packet, readerHash=review.reader_hash(reader),
+                      previous=review.template(SLUG, reader, self.work)['previous'])
+        with self.assertRaises(ValueError):
+            review.record(SLUG, reader, self.work, packet)
+
+    def test_private_review_rejects_redirected_destinations(self):
+        with tempfile.TemporaryDirectory() as other:
+            root = self.work / SLUG
+            victim = Path(other)
+            root.symlink_to(victim, target_is_directory=True)
+            with self.assertRaises(ValueError):
+                self.record(self.packet)
+            root.unlink()
+            root.mkdir()
+            for name in ('passage-review.json', 'passage-review.lock', 'passage-history'):
+                path = root / name
+                path.symlink_to(victim if name == 'passage-history' else victim/'other')
+                with self.subTest(name=name), self.assertRaises(ValueError):
+                    self.record(self.packet)
+                path.unlink()
+            self.assertFalse(list(victim.iterdir()))
+
     def test_no_implicit_approval(self):
         self.assertFalse(review.check(SLUG, self.reader, self.work))
         self.assertTrue(self.check())
@@ -281,8 +322,7 @@ class PassageReview(unittest.TestCase):
         if not r['SONG_LINES']['chaupai-06'].get('sourceLanguage'):
             missing = dict(use)
             del missing['languages']
-            with self.assertRaises(ValueError):
-                review.record(slug, r, self.work, dict(packet, passages=[missing]))
+            self.assertEqual(review._locate(r, missing)['languages'], ['awa'])
         review.record(slug, r, self.work, packet)
         self.assertEqual(review.check(slug, r, self.work, required=True), [])
         variant = r['SONG_META']['editionVariants']['rambhadracharya']['lines']['chaupai-06']

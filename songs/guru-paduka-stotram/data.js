@@ -143,7 +143,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "anantasaṃsārasamudratāra",
-    "english": "{3:Across }{1:saṃsāra’s }{0:endless }{2:ocean}",
+    "english": "{3:For crossing }{0:the endless }{2:ocean }{1:of birth and death}",
     "words": [
       {
         "roman": "ananta",
@@ -203,7 +203,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "naukāyitābhyāṃ gurubhaktidābhyām",
-    "english": "{0:they have become the boat, }{3:givers }{2:of devotion }{1:to the guru;}",
+    "english": "{0:these two have become a boat, }{3:givers }{2:of devotion }{1:to the guru;}",
     "words": [
       {
         "roman": "naukāyitābhyāṃ",

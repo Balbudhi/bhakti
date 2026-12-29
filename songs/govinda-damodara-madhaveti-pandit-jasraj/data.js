@@ -881,7 +881,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarve militvā samavāpya yogam",
-    "english": "{0:all }{1:having gathered, }{2:having come }{3:into union,}",
+    "english": "{0:all }{1:meeting }{2:and joining }{3:together,}",
     "words": [
       {
         "roman": "sarve",
@@ -897,13 +897,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "samavāpya",
-        "gloss": "having attained",
+        "gloss": "having come into, attained",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "yogam",
-        "gloss": "union, togetherness",
+        "gloss": "togetherness, fellowship: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }

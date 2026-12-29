@@ -461,11 +461,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kuśikātmajamakharakṣaṇa caritādbhuta rāma",
-    "english": "{2:Guardian }{1:of the sacrifice }{0:of Kuśika’s son, }{3:wondrous in deeds, }{4:Rāma!}",
+    "english": "{2:Guardian }{1:of the sacrifice }{0:of Kuśika’s scion, }{3:wondrous in deeds, }{4:Rāma!}",
     "words": [
       {
         "roman": "kuśikātmaja",
-        "gloss": "son (ātmaja) of Kuśika’s line; the sage Viśvāmitra",
+        "gloss": "son (ātmaja) of Kuśika’s line; the sage Viśvāmitra, son of Gādhi",
         "concept_key": "",
         "preserve_in_english": false
       },

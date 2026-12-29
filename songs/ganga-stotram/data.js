@@ -861,7 +861,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kuru kṛpayā bhavasāgarapāram",
-    "english": "{1:in compassion }{0:bring me }{4:to the far shore }{2:of becoming’s }{3:ocean.}",
+    "english": "{1:in your mercy }{0:bring me }{4:to the far shore }{3:of the ocean }{2:of birth and death.}",
     "words": [
       {
         "roman": "kuru",

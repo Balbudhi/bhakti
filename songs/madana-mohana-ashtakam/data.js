@@ -108,7 +108,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya śaṅkhagadādhara nīlakalevara pītapaṭāmbara dehi padam",
-    "english": "{0:Victory! }{3:Bearer }{1:of conch }{2:and mace, }{4:blue-}{5:bodied, }{8:garbed }{6:in yellow }{7:silk, }{9:grant }{10:your feet.}",
+    "english": "{0:Victory! }{3:Bearer }{1:of conch }{2:and mace, }{4:blue-}{5:bodied, }{8:garbed }{6:in yellow }{7:silk, }{9:grant me }{10:refuge at your feet.}",
     "words": [
       {
         "roman": "jaya",
@@ -166,13 +166,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dehi",
-        "gloss": "give! grant!",
+        "gloss": "grant me; imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padam",
-        "gloss": "foot; footing, place of refuge: accusative",
+        "gloss": "a place of refuge at your feet; accusative singular",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -240,7 +240,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya candanacarcita kuṇḍalamaṇḍita kaustubhaśobhita dehi padam",
-    "english": "{0:Victory! }{2:Anointed }{1:with sandal, }{4:adorned }{3:with earrings, }{6:radiant }{5:with the Kaustubha, }{7:grant }{8:your feet.}",
+    "english": "{0:Victory! }{2:Anointed }{1:with sandal, }{4:adorned }{3:with earrings, }{6:radiant }{5:with the Kaustubha, }{7:grant me }{8:refuge at your feet.}",
     "words": [
       {
         "roman": "jaya",
@@ -286,13 +286,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dehi",
-        "gloss": "give! grant!",
+        "gloss": "grant me; imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padam",
-        "gloss": "foot; footing, place of refuge: accusative",
+        "gloss": "a place of refuge at your feet; accusative singular",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -360,7 +360,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya paṅkajalocana māravimohana pāpavikhaṇḍana dehi padam",
-    "english": "{0:Victory! }{1:Lotus-}{2:eyed, }{4:bewilderer }{3:of the love-god, }{6:shatterer }{5:of sin, }{7:grant }{8:your feet.}",
+    "english": "{0:Victory! }{1:Lotus-}{2:eyed, }{4:bewilderer }{3:of the love-god, }{6:shatterer }{5:of sin, }{7:grant me }{8:refuge at your feet.}",
     "words": [
       {
         "roman": "jaya",
@@ -406,13 +406,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dehi",
-        "gloss": "give! grant!",
+        "gloss": "grant me; imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padam",
-        "gloss": "foot; footing, place of refuge: accusative",
+        "gloss": "a place of refuge at your feet; accusative singular",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -480,7 +480,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya veṇuninādaka rāsavihāraka vaṅkima sundara dehi padam",
-    "english": "{0:Victory! }{2:Sounding }{1:the flute, }{4:sporting }{3:in the rāsa dance, }{6:beautiful }{5:in your curving stance, }{7:grant }{8:your feet.}",
+    "english": "{0:Victory! }{2:Sounding }{1:the flute, }{4:sporting }{3:in the rāsa dance, }{6:beautiful }{5:in your curving stance, }{7:grant me }{8:refuge at your feet.}",
     "words": [
       {
         "roman": "jaya",
@@ -526,13 +526,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dehi",
-        "gloss": "give! grant!",
+        "gloss": "grant me; imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padam",
-        "gloss": "foot; footing, place of refuge: accusative",
+        "gloss": "a place of refuge at your feet; accusative singular",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -600,7 +600,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya dhīradhurandhara adbhutasundara daivatasevita dehi padam",
-    "english": "{0:Victory! }{2:Foremost }{1:of the steadfast, }{3:wondrously }{4:beautiful, }{6:served }{5:by the gods, }{7:grant }{8:your feet.}",
+    "english": "{0:Victory! }{2:Foremost }{1:of the steadfast, }{3:wondrously }{4:beautiful, }{6:served }{5:by the gods, }{7:grant me }{8:refuge at your feet.}",
     "words": [
       {
         "roman": "jaya",
@@ -646,13 +646,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dehi",
-        "gloss": "give! grant!",
+        "gloss": "grant me; imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padam",
-        "gloss": "foot; footing, place of refuge: accusative",
+        "gloss": "a place of refuge at your feet; accusative singular",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -720,7 +720,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya viśvavimohana mānasamohana saṃsthitikāraṇa dehi padam",
-    "english": "{0:Victory! }{2:Bewilderer }{1:of the universe, }{4:enchanter }{3:of the mind, }{6:cause }{5:of its abiding, }{7:grant }{8:your feet.}",
+    "english": "{0:Victory! }{2:Bewilderer }{1:of the universe, }{4:enchanter }{3:of the mind, }{6:cause }{5:of its abiding, }{7:grant me }{8:refuge at your feet.}",
     "words": [
       {
         "roman": "jaya",
@@ -766,13 +766,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dehi",
-        "gloss": "give! grant!",
+        "gloss": "grant me; imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padam",
-        "gloss": "foot; footing, place of refuge: accusative",
+        "gloss": "a place of refuge at your feet; accusative singular",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -852,7 +852,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya bhaktajanāśraya nityasukhālaya antimabāndhava dehi padam",
-    "english": "{0:Victory! }{3:Shelter }{1:of devoted }{2:people, }{6:dwelling }{4:of unending }{5:joy, }{8:kinsman }{7:at the last, }{9:grant }{10:your feet.}",
+    "english": "{0:Victory! }{3:Shelter }{1:of devoted }{2:people, }{6:dwelling }{4:of unending }{5:joy, }{8:kinsman }{7:at the last, }{9:grant me }{10:refuge at your feet.}",
     "words": [
       {
         "roman": "jaya",
@@ -910,13 +910,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dehi",
-        "gloss": "give! grant!",
+        "gloss": "grant me; imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padam",
-        "gloss": "foot; footing, place of refuge: accusative",
+        "gloss": "a place of refuge at your feet; accusative singular",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -984,7 +984,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya durjanaśāsana keliparāyaṇa kāliyamardana dehi padam",
-    "english": "{0:Victory! }{2:Chastiser }{1:of the wicked, }{4:wholly given }{3:to play, }{6:crusher }{5:of Kāliya, }{7:grant }{8:your feet.}",
+    "english": "{0:Victory! }{2:Chastiser }{1:of the wicked, }{4:wholly given }{3:to play, }{6:crusher }{5:of Kāliya, }{7:grant me }{8:refuge at your feet.}",
     "words": [
       {
         "roman": "jaya",
@@ -1030,13 +1030,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dehi",
-        "gloss": "give! grant!",
+        "gloss": "grant me; imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padam",
-        "gloss": "foot; footing, place of refuge: accusative",
+        "gloss": "a place of refuge at your feet; accusative singular",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1116,7 +1116,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya nityanirāmaya dīnadayāmaya cinmaya mādhava dehi padam",
-    "english": "{0:Victory! }{1:Ever }{2:free of affliction, }{5:made of }{4:compassion }{3:for the lowly, }{7:made of }{6:consciousness, }{8:Mādhava, }{9:grant }{10:your feet.}",
+    "english": "{0:Victory! }{1:Ever }{2:free of affliction, }{5:made of }{4:compassion }{3:for the lowly, }{7:made of }{6:consciousness, }{8:Mādhava, }{9:grant me }{10:refuge at your feet.}",
     "words": [
       {
         "roman": "jaya",
@@ -1174,13 +1174,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dehi",
-        "gloss": "give! grant!",
+        "gloss": "grant me; imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padam",
-        "gloss": "foot; footing, place of refuge: accusative",
+        "gloss": "a place of refuge at your feet; accusative singular",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1248,7 +1248,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya pāmarapāvana dharmaparāyaṇa dānavasūdana dehi padam",
-    "english": "{0:Victory! }{2:Purifier }{1:of the base, }{4:wholly given }{3:to dharma, }{6:slayer }{5:of the Dānavas, }{7:grant }{8:your feet.}",
+    "english": "{0:Victory! }{2:Purifier }{1:of the base, }{4:wholly given }{3:to the right order of life, }{6:slayer }{5:of the Dānavas, }{7:grant me }{8:refuge at your feet.}",
     "words": [
       {
         "roman": "jaya",
@@ -1270,7 +1270,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharma",
-        "gloss": "right living, sacred order; dharma",
+        "gloss": "the right order of life",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1294,13 +1294,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dehi",
-        "gloss": "give! grant!",
+        "gloss": "grant me; imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padam",
-        "gloss": "foot; footing, place of refuge: accusative",
+        "gloss": "a place of refuge at your feet; accusative singular",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1380,7 +1380,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya vedavidāṃvara gopavadhūpriya vṛndāvanadhana dehi padam",
-    "english": "{0:Victory! }{3:Best }{2:of those who know }{1:the Veda, }{6:beloved }{4:of the cowherds’ }{5:wives, }{8:treasure }{7:of Vṛndāvana, }{9:grant }{10:your feet.}",
+    "english": "{0:Victory! }{3:Best }{2:of those who know }{1:the Veda, }{6:beloved }{4:of the cowherds’ }{5:wives, }{8:treasure }{7:of Vṛndāvana, }{9:grant me }{10:refuge at your feet.}",
     "words": [
       {
         "roman": "jaya",
@@ -1438,13 +1438,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dehi",
-        "gloss": "give! grant!",
+        "gloss": "grant me; imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padam",
-        "gloss": "foot; footing, place of refuge: accusative",
+        "gloss": "a place of refuge at your feet; accusative singular",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1512,7 +1512,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya satyasanātana durgatibhañjana sajjanarañjana dehi padam",
-    "english": "{0:Victory! }{2:Eternal }{1:truth, }{4:breaker }{3:of evil plight, }{6:delight }{5:of the good, }{7:grant }{8:your feet.}",
+    "english": "{0:Victory! }{2:Eternal }{1:truth, }{4:breaker }{3:of evil plight, }{6:delight }{5:of the good, }{7:grant me }{8:refuge at your feet.}",
     "words": [
       {
         "roman": "jaya",
@@ -1558,13 +1558,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dehi",
-        "gloss": "give! grant!",
+        "gloss": "grant me; imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padam",
-        "gloss": "foot; footing, place of refuge: accusative",
+        "gloss": "a place of refuge at your feet; accusative singular",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1632,7 +1632,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya sevakavatsala karuṇāsāgara vāñchitapūraka dehi padam",
-    "english": "{0:Victory! }{2:Tender }{1:to those who serve, }{4:ocean }{3:of compassion, }{6:fulfiller }{5:of longings, }{7:grant }{8:your feet.}",
+    "english": "{0:Victory! }{2:Tender }{1:to those who serve, }{4:ocean }{3:of compassion, }{6:fulfiller }{5:of longings, }{7:grant me }{8:refuge at your feet.}",
     "words": [
       {
         "roman": "jaya",
@@ -1678,13 +1678,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dehi",
-        "gloss": "give! grant!",
+        "gloss": "grant me; imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padam",
-        "gloss": "foot; footing, place of refuge: accusative",
+        "gloss": "a place of refuge at your feet; accusative singular",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1770,7 +1770,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya pūtadharātala deva parātpara sattvaguṇākara dehi padam",
-    "english": "{0:Victory! }{1:Purifier }{3:of the face }{2:of the earth, }{4:God }{6:higher }{5:than the highest, }{9:deep mine }{7:of sattva’s }{8:virtue, }{10:grant }{11:your feet.}",
+    "english": "{0:Victory! }{1:Purifier }{3:of the face }{2:of the earth, }{4:God }{6:higher }{5:than the highest, }{9:mine }{7,8:of luminous goodness, }{10:grant me }{11:refuge at your feet.}",
     "words": [
       {
         "roman": "jaya",
@@ -1816,7 +1816,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "sattva",
-        "gloss": "goodness, luminous being; sattva",
+        "gloss": "goodness that brings clarity",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1834,13 +1834,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dehi",
-        "gloss": "give! grant!",
+        "gloss": "grant me; imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padam",
-        "gloss": "foot; footing, place of refuge: accusative",
+        "gloss": "a place of refuge at your feet; accusative singular",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1908,7 +1908,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya gokulabhūṣaṇa kaṃsaniṣūdana sātvatajīvana dehi padam",
-    "english": "{0:Victory! }{2:Ornament }{1:of Gokula, }{4:destroyer }{3:of Kaṃsa, }{6:life }{5:of the Sātvatas, }{7:grant }{8:your feet.}",
+    "english": "{0:Victory! }{2:Ornament }{1:of Gokula, }{4:destroyer }{3:of Kaṃsa, }{6:life }{5:of the Sātvatas, }{7:grant me }{8:refuge at your feet.}",
     "words": [
       {
         "roman": "jaya",
@@ -1954,13 +1954,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dehi",
-        "gloss": "give! grant!",
+        "gloss": "grant me; imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padam",
-        "gloss": "foot; footing, place of refuge: accusative",
+        "gloss": "a place of refuge at your feet; accusative singular",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2028,7 +2028,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya yogaparāyaṇa saṃsṛtivāraṇa brahmanirañjana dehi padam",
-    "english": "{0:Victory! }{2:Wholly given }{1:to yoga, }{4:warding off }{3:the round of rebirth, }{6:stainless }{5:Brahman, }{7:grant }{8:your feet.}",
+    "english": "{0:Victory! }{2:Wholly given }{1:to yoga, }{4:warding off }{3:the round of rebirth, }{6:stainless }{5:Brahman, }{7:grant me }{8:refuge at your feet.}",
     "words": [
       {
         "roman": "jaya",
@@ -2074,13 +2074,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dehi",
-        "gloss": "give! grant!",
+        "gloss": "grant me; imperative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "padam",
-        "gloss": "foot; footing, place of refuge: accusative",
+        "gloss": "a place of refuge at your feet; accusative singular",
         "concept_key": "",
         "preserve_in_english": false
       }

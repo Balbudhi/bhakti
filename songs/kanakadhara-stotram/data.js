@@ -574,7 +574,7 @@ window.SONG_LINES = {
   "l009": {
     "source": "आमीलिताक्षमधिगम्य मुदा मुकुन्दम्",
     "roman": "āmīlitākṣamadhigamya mudā mukundam",
-    "english": "{3:In joy }{2:they find }{4:Mukunda, }{1:his eyes }{0:closed,}",
+    "english": "{3:In joy }{2:her eye finds }{4:Mukunda, }{1:his eyes }{0:closed,}",
     "words": [
       {
         "roman": "āmīlit",
@@ -586,7 +586,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "adhigamya",
-        "gloss": "finding, reaching"
+        "gloss": "having reached; her eye comes upon him"
       },
       {
         "roman": "mudā",
@@ -634,7 +634,7 @@ window.SONG_LINES = {
   "l010": {
     "source": "आनन्दकन्दमनिमेषमनङ्गतन्त्रम्",
     "roman": "ānandakandamanimeṣamanaṅgatantram",
-    "english": "{1:the root }{0:of all bliss, }{2:and there, unblinking, }{4:they are ruled }{3:by the bodiless god of love,}",
+    "english": "{1:the root }{0:of bliss. }{2:Unblinking, }{4:ruled }{3:by the bodiless god of love,}",
     "words": [
       {
         "roman": "ānanda",
@@ -646,7 +646,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "animeṣam",
-        "gloss": "unblinking"
+        "gloss": "unblinking; describing her eye"
       },
       {
         "roman": "anaṅga",
@@ -694,7 +694,7 @@ window.SONG_LINES = {
   "l011": {
     "source": "आकेकरस्थितकनीनिकपक्ष्मनेत्रं",
     "roman": "ākekarasthitakanīnikapakṣmanetraṃ",
-    "english": "{2:the pupil }{3:and lashes }{1:held }{4:in her eye’s }{0:sidelong look.}",
+    "english": "{4:it }{1:rests }{0:half closed, }{2:pupil }{3:and lashes }{0:turned to one side.}",
     "words": [
       {
         "roman": "ākekara",
@@ -714,7 +714,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "netraṃ",
-        "gloss": "the eye"
+        "gloss": "her eye; nominative singular"
       }
     ],
     "sourceWords": [
@@ -754,7 +754,7 @@ window.SONG_LINES = {
   "l012": {
     "source": "भूत्यै भवेन्मम भुजङ्गशयाङ्गनायाः",
     "roman": "bhūtyai bhavenmama bhujaṅgaśayāṅganāyāḥ",
-    "english": "{1:May it bring }{2:me }{0:prosperity, }{5:that look from the wife }{4:of him who lies }{3:on the serpent.}",
+    "english": "{1:May }{5:the eye of the wife }{4:of him who lies }{3:on the serpent }{1:bring }{2:me }{0:prosperity.}",
     "words": [
       {
         "roman": "bhūtyai",
@@ -4408,7 +4408,7 @@ window.SONG_LINES = {
   "l071": {
     "source": "दिग्घस्तिभिः कनककुम्भमुखावसृष्ट स्वर्वाहिनीविमलचारुजलप्लुताङ्गीम्",
     "roman": "digghastibhiḥ kanakakumbhamukhāvasṛṣṭa svarvāhinīvimalacārujalaplutāṅgīm",
-    "english": "{12:Her limbs }{11:are bathed }{9:in the lovely }{8:clear }{10:water }{6:of heaven’s }{7:river, }{5:poured by }{1:the elephants }{0:of the four quarters }{4:from the mouths }{3:of pitchers }{2:of gold.}",
+    "english": "{12:Her limbs }{11:are bathed }{9:in the lovely }{8:clear }{10:water }{6:of heaven’s }{7:river, }{5:poured by }{1:the elephants }{0:of the quarters }{4:from the mouths }{3:of pitchers }{2:of gold.}",
     "words": [
       {
         "roman": "dig",

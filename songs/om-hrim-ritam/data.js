@@ -459,7 +459,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhaktir bhagaś ca bhajanaṃ bhavabhedakāri",
-    "english": "{0:Devotion, }{1:spiritual power }{2:and }{3:the worship }{6:that breaks }{4:worldly becoming }{5:apart}",
+    "english": "{0:Devotion, }{1:spiritual power }{2:and }{3:worship }{5,6:that breaks }{4:the cycle of birth and death}",
     "words": [
       {
         "roman": "bhaktir",
@@ -487,19 +487,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "worldly existence, the round of becoming",
+        "gloss": "the cycle of birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "bheda",
-        "gloss": "breaking apart",
+        "gloss": "breaking",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāri",
-        "gloss": "that brings about",
+        "gloss": "that brings about the break",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -543,17 +543,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gacchantyalaṃ suvipulaṃ gamanāya tattvam",
-    "english": "{0:go }{1:far enough }{3:to reach }{2:the vast, vast }{4:Truth.}",
+    "english": "{0:are }{1:enough }{3:to reach }{2:the vast, vast }{4:Truth.}",
     "words": [
       {
         "roman": "gacchanty",
-        "gloss": "they go",
+        "gloss": "they go; gacchanti, with alaṃ they suffice",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "alaṃ",
-        "gloss": "enough, far enough",
+        "gloss": "enough, sufficient",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -627,11 +627,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vaktroddhṛto’pi hṛdaye na me bhāti kiñcit",
-    "english": "{1:Though }{0:the mouth utters it, }{4:in my }{2:heart }{3,6:nothing at all }{5:shines—}",
+    "english": "{1:Though }{0:my lips say it, }{3,6:none of it }{5:dawns }{4:in my }{2:heart—}",
     "words": [
       {
         "roman": "vaktroddhṛto",
-        "gloss": "brought up (uddhṛta) by the mouth (vaktra), spoken",
+        "gloss": "uttered by the mouth; vaktra + uddhṛta",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -717,11 +717,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tejas taranti tarasā tvayi tṛptatṛṣṇāḥ",
-    "english": "{2:Swiftly }{1:they cross }{0:the blaze, }{5:their thirst }{4:quenched }{3:in you,}",
+    "english": "{2:Swiftly }{1:they pass beyond }{0:the fire of restless desire, }{5:their thirst }{4:quenched }{3:in you,}",
     "words": [
       {
         "roman": "tejas",
-        "gloss": "the blaze; rajas, the world’s restless fire",
+        "gloss": "fire; the restless passion of rajas",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -951,11 +951,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kṛtyaṃ karoti kaluṣaṃ kuhakāntakāri",
-    "english": "{1:It makes }{2:the stained }{0:deed, }{4:bringing }{3:deceit to its end,}",
+    "english": "{1:It turns }{2:sin }{1:into }{0:a worthy deed }{4:and puts }{3:an end to deceit—}",
     "words": [
       {
         "roman": "kṛtyaṃ",
-        "gloss": "deed, what one does",
+        "gloss": "a deed worth doing; what ought to be done",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -967,7 +967,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kaluṣaṃ",
-        "gloss": "stained, sinful",
+        "gloss": "sin, a moral stain",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -979,7 +979,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāri",
-        "gloss": "bringing about",
+        "gloss": "bringing about; describing the name",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1029,7 +1029,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ṣṇāntaṃ śivaṃ suvimalaṃ tava nāma nātha",
-    "english": "{1:auspicious }{2:and utterly spotless— }{3:your }{4:name }{0:that ends in “ṣṇa”, }{5:O Lord.}",
+    "english": "{3:your }{1:auspicious, }{2:utterly spotless }{4:name }{0:ending in “ṣṇa”, }{5:O Lord.}",
     "words": [
       {
         "roman": "ṣṇāntaṃ",
@@ -1197,7 +1197,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ sthāpakāya ca dharmasya",
-    "english": "{0:Oṃ! }{2:And }{1:to you who establish }{3:dharma,}",
+    "english": "{0:Oṃ! }{2:And }{1:to you who establish }{3:religion}",
     "words": [
       {
         "roman": "oṃ",
@@ -1219,7 +1219,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharmasya",
-        "gloss": "of dharma, the law that upholds right living",
+        "gloss": "of religion; spiritual life as a whole",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1251,7 +1251,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvadharmasvarūpiṇe",
-    "english": "{2:whose very form is }{0:every }{1:dharma,}",
+    "english": "{2:and embody }{0:every }{1:faith,}",
     "words": [
       {
         "roman": "sarva",
@@ -1261,13 +1261,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharma",
-        "gloss": "dharma, spiritual path",
+        "gloss": "faith, religious tradition",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "svarūpiṇe",
-        "gloss": "to him whose own form it is",
+        "gloss": "to you who embody it in your very being",
         "concept_key": "",
         "preserve_in_english": false
       }

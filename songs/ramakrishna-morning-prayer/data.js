@@ -1588,7 +1588,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvadharmagamyamūlasatyatattvadeśakam",
-    "english": "{6:Teacher }{3:of the root }{5:reality, }{4:the truth }{2:to be reached }{0:by every }{1:dharma;}",
+    "english": "{6:Teacher }{3:of the fundamental }{5:reality, }{4:the truth }{2:to be reached }{0:by every }{1:path of faith;}",
     "words": [
       {
         "roman": "sarva",
@@ -1598,7 +1598,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharma",
-        "gloss": "dharma, path of faith",
+        "gloss": "path of faith",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1610,7 +1610,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mūla",
-        "gloss": "root",
+        "gloss": "root, foundation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2446,7 +2446,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvalokarañjanaṃ bhavābdhisaṅgabhañjanam",
-    "english": "{2:he delights }{0:all }{1:the world }{5:and breaks }{4:the clinging }{3:to becoming’s ocean;}",
+    "english": "{2:he delights }{0:the whole }{1:world }{5:and breaks }{4:our attachment }{3:to the ocean of birth and death;}",
     "words": [
       {
         "roman": "sarva",
@@ -2468,7 +2468,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhavābdhi",
-        "gloss": "the ocean (abdhi) of worldly existence (bhava)",
+        "gloss": "the ocean (abdhi) of repeated birth and death (bhava)",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2716,7 +2716,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lokadharmacāraṇaṃ ca sarvadharmakovidam",
-    "english": "{2:he sets in motion }{0:the people’s }{1:dharma }{3:and }{6:is versed }{4:in every }{5:dharma;}",
+    "english": "{2:he leads }{0:people }{1:to live rightly }{3:and }{6:is versed }{4:in every }{5:path of faith;}",
     "words": [
       {
         "roman": "loka",
@@ -2726,13 +2726,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharma",
-        "gloss": "dharma, way of right living",
+        "gloss": "right conduct",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "cāraṇaṃ",
-        "gloss": "setting in motion, causing to be practised",
+        "gloss": "leading others to practise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2750,7 +2750,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharma",
-        "gloss": "dharma, path of faith",
+        "gloss": "path of faith",
         "concept_key": "",
         "preserve_in_english": false
       },

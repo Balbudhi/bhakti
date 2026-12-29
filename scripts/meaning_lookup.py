@@ -60,13 +60,23 @@ def reader(path):
     if not path.is_file():
         raise ValueError(f"no reader for {path.parent.name}")
     text = path.read_text(encoding="utf-8")
+    # Consume the assignment stream, including optional timings. A later JS
+    # assignment could invalidate the first set of words or their review.
+    decoder = json.JSONDecoder()
     objects = []
-    for field in ("META", "LINES", "SEQUENCE"):
-        match = re.search(rf"(?m)^(?:window\.)?SONG_{field}\s*=\s*", text)
+    pos = 0
+    for field in ("META", "LINES", "SEQUENCE", "TIMINGS"):
+        match = re.compile(rf"\s*(?:window\.)?SONG_{field}\s*=\s*").match(text, pos)
         if not match:
-            raise ValueError(f"{path.parent.name}: missing SONG_{field}")
-        objects.append(json.JSONDecoder().raw_decode(text, match.end())[0])
-    return objects
+            if field == "TIMINGS" and not text[pos:].strip():
+                break
+            raise ValueError(f"{path.parent.name}: unsupported reader at SONG_{field}")
+        value, pos = decoder.raw_decode(text, match.end())
+        pos = re.compile(r"\s*;?").match(text, pos).end()
+        objects.append(value)
+    if text[pos:].strip():
+        raise ValueError(f"{path.parent.name}: unsupported reader after assignments")
+    return objects[:3]
 
 
 def edition_lines(meta, lines, key):
@@ -90,8 +100,10 @@ def draft(slug, compare):
     meta, raw, order = song.parse(slug)
     if compare:
         compiled, lines, seq = song.compile_song(slug)
-        for ref, row in lines.items():
-            row["sourceLanguage"] = raw[ref]["lang"]  # don't trust an inferred first language
+        if len(compiled.get("languages", [])) > 1:
+            for ref, row in lines.items():
+                if row["words"] and not raw[ref]["lang"]:
+                    row["sourceLanguage"] = None  # don't guess among several languages
         return compiled, lines, seq
     lines = {}
     for ref, row in raw.items():

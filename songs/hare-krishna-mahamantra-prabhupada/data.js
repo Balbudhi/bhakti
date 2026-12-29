@@ -319,7 +319,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛṣṇa",
-        "gloss": "the Dark One; Kṛṣṇa",
+        "gloss": "the Dark One; part of Śrī Kṛṣṇa Caitanya’s name",
         "concept_key": "",
         "preserve_in_english": false
       },

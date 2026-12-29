@@ -196,7 +196,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhūtnāth ho mahākāl",
-    "english": "{2:you are }{1:the lord }{0:of beings, }{3:great }{4:Time;}",
+    "english": "{2:you are }{1:the Lord }{0:of beings, }{3,4:Mahākāla;}",
     "words": [
       {
         "roman": "bhūt",
@@ -256,7 +256,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "aghorāya abhayaṅkara",
-    "english": "{0:to the Unterrible One, }{2:maker }{1:of fearlessness,}",
+    "english": "{0:to Aghora, }{2:maker }{1:of fearlessness,}",
     "words": [
       {
         "roman": "aghorāya",
@@ -778,7 +778,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viśvakartā vāmadeva",
-    "english": "{1:Maker }{0:of the universe, }{2:lovely }{3:God,}",
+    "english": "{1:Maker }{0:of the universe, }{2,3:Vāmadeva,}",
     "words": [
       {
         "roman": "viśva",
@@ -1006,7 +1006,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dharmadhenu sāraśodhana",
-    "english": "{1:milk-giving cow }{0:of dharma, }{3:refiner }{2:of the essence,}",
+    "english": "{1:milk-giving cow }{0:of dharma, }{3:you who seek out }{2:the essence,}",
     "words": [
       {
         "roman": "dharma",
@@ -1028,7 +1028,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "śodhana",
-        "gloss": "he who searches out, refines",
+        "gloss": "he who seeks out",
         "concept_key": "",
         "preserve_in_english": false
       }

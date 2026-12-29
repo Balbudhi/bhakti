@@ -2140,7 +2140,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vedeṣu dharmavacaneṣu tathāgameṣu",
-    "english": "{0:In the Vedas, }{2:in the sayings }{1:of dharma, }{3:so too }{4:in the Āgamas,}",
+    "english": "{0:In the Vedas, }{2:in the teachings }{1:on sacred law, }{3:so too }{4:in the Āgamas,}",
     "words": [
       {
         "roman": "vedeṣu",
@@ -2156,7 +2156,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vacaneṣu",
-        "gloss": "in the words, sayings",
+        "gloss": "in the teachings, precepts: locative plural",
         "concept_key": "",
         "preserve_in_english": false
       },

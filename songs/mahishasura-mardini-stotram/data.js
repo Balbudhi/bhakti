@@ -2234,7 +2234,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tribhuvanamastakaśūlavirodhiśirodhikṛtāmalaśūlakare",
-    "english": "{9:whose hand }{6:plants }{7:a spotless }{8:trident }{5:in the necks }{4:of foes }{3:who stabbed }{2:the head }{0:of the three }{1:worlds,}",
+    "english": "{9:whose hand }{6:plants }{7:a spotless }{8:trident }{5:in the necks }{4:of foes }{3:who were a stabbing pain }{2:in the head }{0:of the three }{1:worlds,}",
     "words": [
       {
         "roman": "tri",

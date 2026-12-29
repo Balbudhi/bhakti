@@ -2431,7 +2431,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hṛdayaṃ yogisādhyaś ca nivāsaṃ pātu me hariḥ",
-    "english": "{3:and }{7:may Hari, }{2:whom only }{1:yogis reach, }{5:protect }{6:my }{0:heart, }{4:the dwelling;}",
+    "english": "{3:and }{7:may Hari, }{2:whom }{1:contemplatives }{2:can reach, }{5:protect }{6:my }{0:heart, }{4:the dwelling;}",
     "words": [
       {
         "roman": "hṛdayaṃ",
@@ -2441,7 +2441,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "yogi",
-        "gloss": "one yoked in inner discipline",
+        "gloss": "one devoted to the discipline of meditation",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5563,7 +5563,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "trivāraṃ japamānas tu dattaṃ vāry abhimantrya ca",
-    "english": "{3:And }{2:murmuring }{0:three }{1:times, }{7:and }{6:hallowing }{4:the offered }{5:water,}",
+    "english": "{3:Then, }{6:having consecrated }{4:the offered }{5:water }{7:and }{2:murmured }{0:three }{1:times}",
     "words": [
       {
         "roman": "tri",
@@ -5665,11 +5665,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "prāśayed yaṃ naraṃ mantraṃ nṛsiṃhadhyānam ācaret",
-    "english": "{3:this mantra, }{1:whatever }{2:person }{0:one gives it to drink, }{6:let one practise }{5:meditation }{4:on Nṛsiṃha:}",
+    "english": "{3:the sacred words, }{0:let one give }{1,2:someone }{0:that water to drink and }{6:practise }{5:meditation }{4:on Nṛsiṃha.}",
     "words": [
       {
         "roman": "prāśayed",
-        "gloss": "should make drink",
+        "gloss": "one should give the water to drink",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5687,7 +5687,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mantraṃ",
-        "gloss": "mantra: accusative, what is murmured",
+        "gloss": "the sacred words being murmured, accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5767,7 +5767,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tasya rogāḥ praṇaśyanti ye ca syuḥ kukṣisambhavāḥ",
-    "english": "{0:that person’s }{1:diseases }{2:perish, }{4:and }{3:whichever }{5:may be }{7:born }{6:in the belly.}",
+    "english": "{0:That person’s }{1:diseases }{2:vanish, }{4:including }{3:any that }{5:may }{7:arise }{6:in the belly.}",
     "words": [
       {
         "roman": "tasya",

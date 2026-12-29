@@ -2823,7 +2823,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "yamunājalakallolaṃ",
-    "english": "{2:whose joy is }{0:the Yamunā’s }{1:water:}",
+    "english": "{2:a wave of joy }{1:in the waters }{0:of the Yamunā:}",
     "words": [
       {
         "roman": "yamunā",
@@ -2839,7 +2839,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kallolaṃ",
-        "gloss": "whose joy, whose great waves of play, are in",
+        "gloss": "a great wave; a surge of joy",
         "concept_key": "",
         "preserve_in_english": false
       }

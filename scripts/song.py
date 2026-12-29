@@ -643,13 +643,46 @@ def align(slug):
 
 # -- build, assess, release ----------------------------------------------------------------------
 
+def verify_owner_locks(base=None):
+    """A working registry may add locks, never silently remove a tracked one."""
+    from editorial_baselines import load_baselines
+    current = load_baselines(ROOT)
+    filename = 'data/editorial_baselines.json'
+    if base is None:
+        base = subprocess.run(['git', 'merge-base', 'HEAD', 'refs/remotes/origin/main'],
+                              cwd=ROOT, text=True, capture_output=True).stdout.strip()
+    for rev in dict.fromkeys(['HEAD', base]):
+        if not rev:
+            continue
+        saved = subprocess.run(['git', 'show', f'{rev}:{filename}'], cwd=ROOT,
+                               text=True, capture_output=True)
+        if saved.returncode:
+            continue  # New project or pre-registry revision.
+        for name, entry in json.loads(saved.stdout)['songs'].items():
+            if current.get(name, {}).get('plainEnglishByLine') != entry['plainEnglishByLine']:
+                raise RuntimeError(f'{name}: owner-designated English registry differs from {rev}')
+
+
+def reviewed_editions(slug, meta, lines):
+    """Protect owner text in the base and every selectable reading."""
+    from meaning_lookup import edition_lines
+    assert_english_preserved(slug, lines, root=ROOT)
+    readings = [lines]
+    for key in meta.get("editionVariants", {}):
+        merged, _ = edition_lines(meta, lines, key)
+        assert_english_preserved(slug, merged, root=ROOT)
+        readings.append(merged)
+    return readings
+
+
 def build(slug):
     import bhakti_pipeline as pipeline
     import bhakti_shuffle_profiles as profiles
     meta, lines, sequence = compile_song(slug)
     profiles.apply_reviewed_languages(ROOT, slug, meta, lines, sequence)
     try:
-        assert_english_preserved(slug, lines, root=ROOT)
+        verify_owner_locks()
+        reviewed_editions(slug, meta, lines)
     except RuntimeError as error:
         fail(str(error))
     import passage_review
@@ -1006,6 +1039,18 @@ def credits():
     print(f"Refreshed {len(pages)} headers across {len(readers)} songs")
 
 
+def release_companions(root):
+    """Flag manual editorial changes without staging unrelated work in a shared registry."""
+    names = ["translation-repair-reviews.json", "subject-tag-review.json",
+             "shuffle-profile-policy.json", "song-language-revisions.json", "contextual_senses.tsv",
+             "spoken-passages.json", "editorial_baselines.json", "song_tag_overrides.json",
+             "song_language_overrides.json"]
+    status = subprocess.check_output(
+        ["git", "status", "--porcelain=v1", "-z", "--no-renames", "--",
+         *("data/" + name for name in names)], cwd=root)
+    return [os.fsdecode(row[3:]) for row in status.split(b"\0") if row]
+
+
 def release_paths(root, slugs=None):
     """List changed release files. Only a clean hosted intake selects all readers."""
     from build_shuffle_editions import ARCHIVES, MANIFEST, REGISTRY
@@ -1060,6 +1105,20 @@ def hosted_media():
     readers.pipeline.write_catalogue()
 
 
+def unresolved_languages(slug, reader, editions):
+    languages = reader["SONG_META"].get("languages", [])
+    sections = {}
+    for event in reader["SONG_SEQUENCE"]:
+        sections.setdefault(event["ref"], set()).add(event.get("section"))
+    for lines in editions:
+        for ref, line in lines.items():
+            # Some legacy instrumental rows display wordless vocalization.
+            if sections.get(ref) == {"instrumental"} and not line.get("source") and not line.get("sourceWords"):
+                continue
+            if line.get("words") and not line_language(line, languages):
+                yield f"{slug}/{ref}: confirm the line language before release"
+
+
 def preflight_reviews(slugs):
     """Check the actual release inputs, including local commits, before sending audio."""
     import passage_review
@@ -1070,6 +1129,34 @@ def preflight_reviews(slugs):
 
     base = git("merge-base", "HEAD", "refs/remotes/origin/main").stdout.strip()
     problems = []
+    try:
+        verify_owner_locks(base)
+    except (RuntimeError, KeyError, ValueError, OSError) as error:
+        fail(str(error))
+    if base:
+        # A push includes prior commits. Never substitute the working tree
+        # for an omitted committed reader with an unreviewed translation.
+        outgoing = git("diff", "--name-only", "--no-renames", "--diff-filter=AM", base, "HEAD",
+                       "--", "songs/*/data.js")
+        if outgoing.returncode:
+            fail("cannot inspect committed song changes")
+        for path in outgoing.stdout.splitlines():
+            slug = Path(path).parent.name
+            if slug in slugs:
+                continue
+            try:
+                committed = git("show", f"HEAD:{path}")
+                previous = git("show", f"{base}:{path}")
+                reader = parse_javascript_sources({slug: committed.stdout})[slug]
+                if previous.returncode == 0:
+                    old = parse_javascript_sources({slug: previous.stdout})[slug]
+                    if passage_review.reader_hash(reader) == passage_review.reader_hash(old):
+                        continue
+                editions = reviewed_editions(slug, reader["SONG_META"], reader["SONG_LINES"])
+                problems.extend(unresolved_languages(slug, reader, editions))
+                problems.extend(passage_review.check(slug, reader, WORK, required=True))
+            except (ValueError, OSError, KeyError, RuntimeError, subprocess.CalledProcessError) as error:
+                problems.append(f"{slug}: cannot check committed text: {error}")
     for slug in slugs:
         if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", slug):
             fail(f"invalid song slug: {slug}")
@@ -1084,7 +1171,7 @@ def preflight_reviews(slugs):
                         if line["tokens"] and not line["lang"]:
                             problems.append(f"{slug}/{ref}: specify lang= in a multilingual draft")
             reader = passage_review.load_reader(slug, ROOT, draft=draft)
-            assert_english_preserved(slug, reader["SONG_LINES"], root=ROOT)
+            editions = reviewed_editions(slug, reader["SONG_META"], reader["SONG_LINES"])
             if draft and (ROOT / path).is_file():
                 existing = passage_review.load_reader(slug, ROOT)
                 if passage_review.reader_hash(existing) != passage_review.reader_hash(reader):
@@ -1095,16 +1182,7 @@ def preflight_reviews(slugs):
                 old = parse_javascript_sources({slug: previous.stdout})[slug]
                 changed = passage_review.reader_hash(reader) != passage_review.reader_hash(old)
             if changed and not draft:
-                languages = reader["SONG_META"].get("languages", [])
-                sections = {}
-                for event in reader["SONG_SEQUENCE"]:
-                    sections.setdefault(event["ref"], set()).add(event.get("section"))
-                for ref, line in reader["SONG_LINES"].items():
-                    # Some legacy instrumental rows display wordless vocalization.
-                    if sections.get(ref) == {"instrumental"} and not line.get("source") and not line.get("sourceWords"):
-                        continue
-                    if line.get("words") and not line_language(line, languages):
-                        problems.append(f"{slug}/{ref}: confirm the line language before release")
+                problems.extend(unresolved_languages(slug, reader, editions))
             problems.extend(passage_review.check(slug, reader, WORK, required=changed or draft))
         except (ValueError, OSError, KeyError, RuntimeError, subprocess.CalledProcessError) as error:
             problems.append(f"{slug}: cannot check text: {error}")
@@ -1155,7 +1233,12 @@ def release(slugs):
     if (ROOT / ".git").exists():
         import shlex
         files = shlex.join(release_paths(ROOT, slugs))
-        if files:
+        companions = release_companions(ROOT)
+        if companions:
+            print("Review editorial records and include only the changes for these readers:",
+                  shlex.join(companions))
+            print("Review release files:", files)
+        elif files:
             print(f"\nReview before publishing:\n  git add -- {files}\n  git diff --cached"
                   f"\n  git commit -- {files} && git push origin HEAD:main")
         else:

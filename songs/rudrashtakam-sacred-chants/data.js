@@ -2206,7 +2206,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "na jānāmi yogaṃ japaṃ naiva pūjāṃ",
-    "english": "{0:I do not }{1:know }{2:spiritual discipline }{3:or sacred recitation, }{4:nor indeed }{5:ritual worship;}",
+    "english": "{0:I do not }{1:know }{2:yoga }{3:or the repetition of sacred words, }{4:nor even }{5:ritual worship;}",
     "words": [
       {
         "roman": "na",
@@ -2222,19 +2222,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "yogaṃ",
-        "gloss": "spiritual discipline; accusative",
+        "gloss": "yoga, the discipline of steadying the mind; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "japaṃ",
-        "gloss": "recitation of sacred words; accusative",
+        "gloss": "repetition of a mantra or divine name; accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "naiva",
-        "gloss": "nor indeed",
+        "gloss": "nor even; na + eva",
         "concept_key": "",
         "preserve_in_english": false
       },

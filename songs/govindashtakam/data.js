@@ -191,7 +191,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nirādhārādhāraṃ bhavajaladhipāraṃ paraguṇam",
-    "english": "{1:support }{0:of the unsupported, }{4:far shore }{3:of the ocean }{2:of becoming, }{6:whose qualities }{5:are supreme,}",
+    "english": "{1:support }{0:of the unsupported, }{4:far shore }{3:of the ocean }{2:of birth and death, }{6:whose qualities }{5:are supreme,}",
     "words": [
       {
         "roman": "nirādhār",
@@ -2135,7 +2135,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ramākāntaṃ kāntaṃ bhavabhayabhayāntaṃ bhavasukham",
-    "english": "{1:Beloved }{0:of Ramā, }{2:lovely, }{6:end }{5:of the fear }{3:of becoming’s }{4:perils, }{8:the happiness }{7:of becoming,}",
+    "english": "{1:Beloved }{0:of Ramā, }{2:lovely, }{6:who ends }{5:the fear }{4:of the perils }{3:of mortal life, }{8:joy }{7:of mortal life,}",
     "words": [
       {
         "roman": "ramā",
@@ -2157,7 +2157,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "becoming; the round of birth and death",
+        "gloss": "mortal life, subject to birth and death",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2181,7 +2181,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhava",
-        "gloss": "becoming, life in the world",
+        "gloss": "mortal life, life in this world",
         "concept_key": "",
         "preserve_in_english": false
       },

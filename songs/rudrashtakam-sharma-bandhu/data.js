@@ -232,7 +232,7 @@ window.SONG_LINES = {
   "l003": {
     "source": "निजं निर्गुणं निर्विकल्पं निरीहं चिदाकाशमाकाशवासं भजेऽहम्",
     "roman": "nijaṃ nirguṇaṃ nirvikalpaṃ nirīhaṃ cidākāśamākāśavāsaṃ bhaje’ham",
-    "english": "{9:I }{8:worship him }{0:as he is in himself, }{1:without qualities, }{2:without distinctions, }{3:without desire, }{5:the sky }{4:of consciousness, }{7:clothed }{6:in the sky.}",
+    "english": "{9:I }{8:worship him }{0:as he is in himself, }{1:without limiting qualities, }{2:without distinctions, }{3:without desire, }{5:the sky }{4:of consciousness, }{7:clothed }{6:in the sky.}",
     "words": [
       {
         "roman": "nijaṃ",
@@ -240,7 +240,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nirguṇaṃ",
-        "gloss": "without qualities"
+        "gloss": "free of the limiting qualities of nature; accusative"
       },
       {
         "roman": "nirvikalpaṃ",
@@ -1782,7 +1782,7 @@ window.SONG_LINES = {
   "l016": {
     "source": "न जानामि योगं जपं नैव पूजां नतोऽहं सदा सर्वदा शम्भु तुभ्यम्",
     "roman": "na jānāmi yogaṃ japaṃ naiva pūjāṃ nato’haṃ sadā sarvadā śambhu tubhyam",
-    "english": "{0:I do not }{1:know }{2:yoga }{3:or the chanting of prayers, }{4:nor even }{5:worship; }{6:I bow }{10:to you }{7:always, }{8:at every moment, }{9:Śambhu.}",
+    "english": "{0:I do not }{1:know }{2:yoga }{3:or the repetition of sacred words, }{4:nor even }{5:ritual worship; }{6:I bow }{10:to you }{7:always, }{8:at every moment, }{9:Śambhu.}",
     "words": [
       {
         "roman": "na",
@@ -1794,15 +1794,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "yogaṃ",
-        "gloss": "yoga, spiritual discipline"
+        "gloss": "yoga, the discipline of steadying the mind; accusative"
       },
       {
         "roman": "japaṃ",
-        "gloss": "chanting of sacred words"
+        "gloss": "repetition of a mantra or divine name; accusative"
       },
       {
         "roman": "naiva",
-        "gloss": "nor even"
+        "gloss": "nor even; na + eva"
       },
       {
         "roman": "pūjāṃ",
@@ -1902,7 +1902,7 @@ window.SONG_LINES = {
   "l017": {
     "source": "जराजन्मदुःखौघतातप्यमानं प्रभो पाहि आपन्नमामीशशम्भो",
     "roman": "jarājanmaduḥkhaughatātapyamānaṃ prabho pāhi āpannamāmīśaśambho",
-    "english": "{4:Burning and burning }{3:in the flood }{2:of the pains }{0:of old age }{1:and birth, }{8:I }{7:am in distress: }{5:Master, }{6:protect me, }{9:O Lord, }{10:Śambhu.}",
+    "english": "{4:Burning and burning }{3:in the flood }{2:of the pains }{0:of old age }{1:and birth, }{8:I }{7:am in distress: }{5:Master, }{6:protect }{8:me, }{9:O Lord, }{10:Śambhu.}",
     "words": [
       {
         "roman": "jarā",
@@ -1918,7 +1918,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "augha",
-        "gloss": "flood"
+        "gloss": "flood; ogha"
       },
       {
         "roman": "tātapyamānaṃ",
@@ -1938,7 +1938,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mām",
-        "gloss": "me"
+        "gloss": "me; accusative"
       },
       {
         "roman": "īśa",
@@ -2050,7 +2050,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "toṣaye",
-        "gloss": "to please; toṣi, dative of purpose"
+        "gloss": "to please"
       }
     ],
     "sourceWords": [

@@ -1659,13 +1659,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "āntak",
-        "gloss": "the ender",
+        "gloss": "ender of Death; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ātmajaṃ",
-        "gloss": "son, self-born",
+        "gloss": "son of Śiva; accusative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4163,7 +4163,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ramādhavādipūjitaṃ yamāntakātmasambhavam",
-    "english": "{3:worshipped }{0:by Ramā’s }{1:husband }{2:and the rest, }{7:son }{6:born of his very self }{5:to the ender }{4:of Yama,}",
+    "english": "{3:worshipped }{0:by Ramā’s }{1:husband }{2:and the rest, }{6,7:son }{5:of the one who put an end }{4:to Yama,}",
     "words": [
       {
         "roman": "ramā",
@@ -4203,13 +4203,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ātma",
-        "gloss": "oneself",
+        "gloss": "one’s own self; with sambhava, one’s own son",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "sambhavam",
-        "gloss": "born from; with “oneself”: son",
+        "gloss": "born of; with ātma, son of Śiva, who overcame Death",
         "concept_key": "",
         "preserve_in_english": false
       }

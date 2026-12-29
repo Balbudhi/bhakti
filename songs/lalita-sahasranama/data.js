@@ -2042,7 +2042,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śrīvidyāṃ śāntamūrtiṃ sakalasuranutāṃ sarvasampatpradātrīm",
-    "english": "{0:the auspicious }{1:Śrīvidyā, }{3:her form }{2:all peace, }{6:praised }{4:by all }{5:the gods, }{9:bestower }{7:of every }{8:fulfilment.}",
+    "english": "{0,1:Śrīvidyā, }{3:her form }{2:all peace, }{6:praised }{4:by all }{5:the gods, }{9:bestower }{7:of every }{8:fulfilment.}",
     "words": [
       {
         "roman": "śrī",
@@ -6702,7 +6702,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lāvaṇya",
-        "gloss": "beauty with the glow of salt-sea light, charm",
+        "gloss": "beauty, grace",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -10358,7 +10358,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavānī bhāvanāgamyā bhavāraṇyakuṭhārikā",
-    "english": "{0:Bhavānī, }{2:reached }{1:through contemplation, }{5:the axe }{4:to the forest }{3:of becoming,}",
+    "english": "{0:Bhavānī, }{2:reached }{1:through contemplation, }{5:the axe that fells }{4:the forest }{3:of rebirth,}",
     "words": [
       {
         "roman": "bhavānī",
@@ -10380,13 +10380,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhav",
-        "gloss": "worldly becoming, birth after birth",
+        "gloss": "birth after birth, bhava",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "āraṇya",
-        "gloss": "forest",
+        "gloss": "forest, araṇya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -11594,7 +11594,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "niḥsaṃśayā saṃśayaghnī nirbhavā bhavanāśinī",
-    "english": "{0:without doubt, }{2:killer }{1:of doubt, }{3:without becoming, }{5:destroyer }{4:of becoming.}",
+    "english": "{0:without doubt, }{2:killer }{1:of doubt, }{3:herself unborn, }{5:she ends }{4:the round of birth and death.}",
     "words": [
       {
         "roman": "niḥsaṃśayā",
@@ -11616,7 +11616,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nirbhavā",
-        "gloss": "without birth, without becoming",
+        "gloss": "free from birth, nir + bhava",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15710,11 +15710,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rājarājārcitā rājñī ramyā rājīvalocanā",
-    "english": "{1:Worshipped }{0:by kings’ kings, }{2:the queen, }{3:delightful, }{5:her eyes }{4:blue lotuses,}",
+    "english": "{1:Worshipped }{0:by the King of Kings, }{2:the queen, }{3:delightful, }{5:her eyes }{4:blue lotuses,}",
     "words": [
       {
         "roman": "rājarāj",
-        "gloss": "king of kings; Kubera, lord of wealth",
+        "gloss": "King of Kings, rājarāja; title of Manu and Kubera",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -17070,7 +17070,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "pāṣaṇḍā",
-        "gloss": "she by whom the heretics (are)",
+        "gloss": "she by whom heretical teachings are swept away",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -23900,7 +23900,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "nityatṛptā bhaktanidhir niyantrī nikhileśvarī",
-    "english": "{0:Forever }{1:satisfied, }{3:treasure }{2:of her devotees, }{4:governess, }{6:sovereign }{5:of the whole,}",
+    "english": "{0:Forever }{1:satisfied, }{3:treasure }{2:of her devotees, }{4:she who governs, }{6:sovereign }{5:of the whole,}",
     "words": [
       {
         "roman": "nitya",
@@ -24470,7 +24470,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ātmavidyā mahāvidyā śrīvidyā kāmasevitā",
-    "english": "{1:Knowledge }{0:of the Self, }{2:the great }{3:knowledge, }{4:the auspicious }{5:Śrīvidyā, }{7:served }{6:by Kāma,}",
+    "english": "{1:Knowledge }{0:of the Self, }{2:the great }{3:knowledge, }{4,5:Śrīvidyā, }{7:served }{6:by Kāma,}",
     "words": [
       {
         "roman": "ātma",
@@ -24498,19 +24498,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "śrī",
-        "gloss": "the auspicious; Lalitā’s own mantra",
+        "gloss": "auspicious",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "vidyā",
-        "gloss": "knowledge",
+        "gloss": "knowledge; with śrī, Lalitā’s own mantra",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāma",
-        "gloss": "desire, will",
+        "gloss": "Desire; her consort Mahākāmeśa; Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25376,23 +25376,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pratipanmukhyarākāntatithimaṇḍalapūjitā",
-    "english": "{6:worshipped }{5:through the circle }{4:of lunar days }{1:starting from }{0:the new }{3:and ending in }{2:the full moon.}",
+    "english": "{6:worshipped }{5:through the cycle }{4:of lunar days }{1:beginning }{0:with the first day of the waxing moon }{3:and ending }{2:with the full moon.}",
     "words": [
       {
         "roman": "pratipan",
-        "gloss": "first lunar day",
+        "gloss": "first lunar day, pratipad",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mukhya",
-        "gloss": "chief, foremost",
+        "gloss": "first in the series",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "rāk",
-        "gloss": "full-moon night",
+        "gloss": "full moon, rākā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -28418,7 +28418,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sampradāyeśvarī sādhvī gurumaṇḍalarūpiṇī",
-    "english": "{1:sovereign }{0:of living tradition, }{2:good and true, }{5:her form }{4:the circle }{3:of gurus.}",
+    "english": "{1:sovereign }{0:of living tradition, }{2:what is fitting, the vowel Ī, }{5:her form }{4:the circle }{3:of spiritual teachers.}",
     "words": [
       {
         "roman": "sampradāy",
@@ -28434,13 +28434,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sādhvī",
-        "gloss": "good and true; counted as two names, sādhu, “what is fitting”, and Ī, the vowel of desire’s creative power",
+        "gloss": "sādhu, what is fitting, and Ī, the vowel of desire’s creative power",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "guru",
-        "gloss": "the teacher",
+        "gloss": "spiritual teacher",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -29288,7 +29288,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavadāvasudhāvṛṣṭiḥ pāpāraṇyadavānalā",
-    "english": "{3:Rain }{2:of nectar }{1:on the wildfire }{0:of becoming, }{6:wildfire }{5:in the forest }{4:of sins,}",
+    "english": "{3:Rain }{2:of nectar }{1:on the wildfire }{0:of rebirth, }{6:wildfire }{5:in the forest }{4:of sins,}",
     "words": [
       {
         "roman": "bhava",
@@ -29850,13 +29850,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kṣar",
-        "gloss": "perishable; also syllable",
+        "gloss": "perishable, kṣara",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ākṣar",
-        "gloss": "imperishable; also syllable",
+        "gloss": "imperishable, akṣara",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -30932,17 +30932,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kapardinī kalāmālā kāmadhuk kāmarūpiṇī",
-    "english": "{0:the braided one, }{2:garland }{1:of arts, }{4:yielding }{3:every wish, }{6:taking any form }{5:she desires.}",
+    "english": "{0:she with coils of matted hair, }{2:garland }{1:of arts, }{4:yielding }{3:every wish, }{6:taking any form }{5:she desires.}",
     "words": [
       {
         "roman": "kapardinī",
-        "gloss": "wife of Śiva of the coiled matted hair; Kapardinī",
+        "gloss": "she with coiled, matted hair; also wife of the matted-haired Śiva",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kalā",
-        "gloss": "art; the moon’s digits",
+        "gloss": "art, skill",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -30966,7 +30966,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāma",
-        "gloss": "desire, wish",
+        "gloss": "at will, as she desires",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -32102,11 +32102,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhāvajñā bhavarogaghnī bhavacakrapravartinī",
-    "english": "{1:knower }{0:of hearts, }{4:killer }{3:of the disease }{2:of becoming, }{7:turning }{6:the wheel }{5:of becoming.}",
+    "english": "{1:knower }{0:of hearts, }{4:she cures }{3:the sickness }{2:of rebirth }{7:and sets }{6:the wheel }{5:of rebirth }{7:turning.}",
     "words": [
       {
         "roman": "bhāva",
-        "gloss": "feeling, state of being",
+        "gloss": "inner feeling, including devotion",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -32130,7 +32130,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ghnī",
-        "gloss": "she who kills",
+        "gloss": "she who destroys the disease",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -33014,7 +33014,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "antarmukhasamārādhyā bahirmukhasudurlabhā",
-    "english": "{2:adored }{1:by faces }{0:turned inward, }{5:never won }{4:by faces }{3:turned outward.}",
+    "english": "{2:fully worshipped }{1:by those who turn }{0:inward, }{5:very hard to win }{4:for those who turn }{3:outward.}",
     "words": [
       {
         "roman": "antar",
@@ -33024,13 +33024,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "mukha",
-        "gloss": "face",
+        "gloss": "face, the direction of one’s attention",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "samārādhyā",
-        "gloss": "fully adored",
+        "gloss": "to be worshipped fully",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -33042,7 +33042,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mukha",
-        "gloss": "face",
+        "gloss": "face, the direction of one’s attention",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -33452,11 +33452,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dharmādhārā dhanādhyakṣā dhanadhānyavivardhinī",
-    "english": "{1:Support }{0:of dharma, }{3:overseer }{2:of wealth, }{6:increasing }{4:wealth }{5:and grain,}",
+    "english": "{1:She upholds }{0:right conduct, }{3:oversees }{2:wealth, }{6:increases }{4:wealth }{5:and grain,}",
     "words": [
       {
         "roman": "dharm",
-        "gloss": "dharma: right, the order that upholds",
+        "gloss": "right conduct handed down in a community, dharma",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -33548,11 +33548,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viprapriyā viprarūpā viśvabhramaṇakāriṇī",
-    "english": "{1:lover }{0:of the learned, }{3:in the form }{2:of the learned, }{6:setting }{4:the universe }{5:whirling.}",
+    "english": "{1:holds }{0:learned brahmins }{1:dear, }{3:takes the form }{2:of learned brahmins }{6:and sets }{4:the universe }{5:whirling.}",
     "words": [
       {
         "roman": "vipra",
-        "gloss": "learned brahmin, inspired knower",
+        "gloss": "brahmin learned in the Vedas and sacred texts",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -33564,7 +33564,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vipra",
-        "gloss": "learned brahmin, inspired knower",
+        "gloss": "brahmin learned in the Vedas and sacred texts",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -35480,7 +35480,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dharā dharasutā dhanyā dharmiṇī dharmavardhinī",
-    "english": "{0:The bearing earth, }{2:daughter }{1:of the mountain, }{3:blessed, }{4:righteous, }{6:making }{5:dharma grow,}",
+    "english": "{0:The bearing earth, }{2:daughter }{1:of the mountain, }{3:blessed, }{4:righteous, }{6:fostering }{5:right conduct,}",
     "words": [
       {
         "roman": "dharā",
@@ -35508,13 +35508,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "dharmiṇī",
-        "gloss": "she who has dharma; bearer of attributes",
+        "gloss": "righteous, practising dharma",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dharma",
-        "gloss": "dharma: right, the order that upholds",
+        "gloss": "right conduct, including self-restraint and devotion",
         "concept_key": "",
         "preserve_in_english": false
       },

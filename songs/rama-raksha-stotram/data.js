@@ -3028,7 +3028,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sa cirāyuḥ sukhī putrī vijayī vinayī bhavet",
-    "english": "{0:that one }{7:will be }{1:long }{2:in life, }{3:happy, }{4:blessed with children, }{5:victorious }{6:and humble.}",
+    "english": "{0:that one }{7:will be }{1:long }{2:in life, }{3:happy, }{4:blessed with sons, }{5:victorious }{6:and humble.}",
     "words": [
       {
         "roman": "sa",
@@ -3056,7 +3056,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "putrī",
-        "gloss": "blessed with children",
+        "gloss": "having a son or sons; putrin, masculine nominative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4858,7 +4858,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āttasajjadhanuṣāv iṣuspṛśāv akṣayāśuganiṣaṅgasaṅginau",
-    "english": "{1:Strung }{2:bows }{0:in hand, }{4:fingers }{3:on their arrows, }{8:bound }{7:with quivers }{6:of shafts }{5:that never fail,}",
+    "english": "{1:Strung }{2:bows }{0:in hand, }{4:fingers }{3:on their arrows, }{8:wearing }{7:quivers }{6:whose arrows }{5:never run out,}",
     "words": [
       {
         "roman": "ātta",
@@ -4892,7 +4892,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "akṣay",
-        "gloss": "unfailing",
+        "gloss": "inexhaustible; akṣaya",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4910,7 +4910,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṅginau",
-        "gloss": "close-fastened with: dual",
+        "gloss": "wearing, having fastened on: dual",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4978,7 +4978,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rakṣaṇāya mama rāmalakṣmaṇāv agrataḥ pathi sadaiva gacchatām",
-    "english": "{8:may }{2:Rāma }{3:and Lakṣmaṇa go }{4:before me }{5:on the path, }{6:always, }{7:ever, }{0:for }{1:my protection.}",
+    "english": "{8:may }{2:Rāma }{3:and Lakṣmaṇa }{8:go }{4:before me }{5:on the path, }{6,7:always, }{0:for }{1:my }{0:protection.}",
     "words": [
       {
         "roman": "rakṣaṇāya",
@@ -5018,13 +5018,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "sad",
-        "gloss": "always",
+        "gloss": "always; sadā",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "aiva",
-        "gloss": "indeed, just",
+        "gloss": "indeed; eva, emphasizing “always”",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6148,7 +6148,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kākutsthaṃ karuṇārṇavaṃ guṇanidhiṃ viprapriyaṃ dhārmikam",
-    "english": "{0:Kākutstha, }{2:ocean }{1:of compassion, }{4:treasury }{3:of virtues, }{6:dear }{5:to the sages, }{7:true to dharma,}",
+    "english": "{0:Kākutstha, }{2:ocean }{1:of compassion, }{4:treasury }{3:of virtues, }{6:dear }{5:to the sages, }{7:righteous,}",
     "words": [
       {
         "roman": "kākutsthaṃ",
@@ -6194,7 +6194,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhārmikam",
-        "gloss": "who lives by dharma: accusative",
+        "gloss": "one who lives by what is right: accusative",
         "concept_key": "",
         "preserve_in_english": false
       }

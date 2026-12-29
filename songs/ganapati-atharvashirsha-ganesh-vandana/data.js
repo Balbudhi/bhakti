@@ -4148,7 +4148,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gakāraḥ pūrvarūpam",
-    "english": "{1:The sound }{0:ga }{2:is the first }{3:form,}",
+    "english": "{1:The consonant }{0:g }{2:is the first }{3:form,}",
     "words": [
       {
         "roman": "ga",
@@ -4158,7 +4158,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāraḥ",
-        "gloss": "letter, sound",
+        "gloss": "letter, here a consonant: nominative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5000,7 +5000,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "radaṃ ca varadaṃ haste bibhrāṇaṃ mūṣakadhvajam",
-    "english": "{5:holding }{0:a tusk }{1:and }{3:the gift }{2:of boons }{4:in his hand, }{7:whose banner }{6:is the mouse,}",
+    "english": "{5:holding }{0:a tusk }{4:in his hand }{1:and }{3:making the }{2:boon-}{3:granting gesture, }{7:whose banner }{6:is the mouse,}",
     "words": [
       {
         "roman": "radaṃ",
@@ -5022,13 +5022,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "daṃ",
-        "gloss": "the gesture that gives",
+        "gloss": "granting, in the gesture that gives boons: accusative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "haste",
-        "gloss": "in the hand",
+        "gloss": "in his hand: locative singular",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5204,7 +5204,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raktagandhānuliptāṅgaṃ raktapuṣpaiḥ supūjitam",
-    "english": "{3:his limbs }{2:anointed }{0:with red }{1:fragrance, }{6:duly }{7:worshipped }{4:with red }{5:flowers,}",
+    "english": "{3:his limbs }{2:anointed }{0:with red }{1:fragrant paste, }{6:duly }{7:worshipped }{4:with red }{5:flowers,}",
     "words": [
       {
         "roman": "rakta",
@@ -5214,7 +5214,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gandh",
-        "gloss": "fragrant sandal paste",
+        "gloss": "fragrant paste, such as ground sandalwood, gandha",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6572,7 +6572,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dharmārthakāmamokṣaṃ ca vindati",
-    "english": "{4:and }{5:he finds }{0:dharma, }{1:wealth, }{2:love }{3:and liberation.}",
+    "english": "{4:and }{5:he attains }{0:dharma, }{1:wealth, }{2:pleasure }{3:and liberation.}",
     "words": [
       {
         "roman": "dharm",
@@ -6582,13 +6582,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "ārtha",
-        "gloss": "wealth, one’s aims",
+        "gloss": "wealth, material prosperity",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "kāma",
-        "gloss": "desire, love",
+        "gloss": "pleasure, the enjoyment of what one desires",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -6606,7 +6606,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "vindati",
-        "gloss": "he finds",
+        "gloss": "he obtains, attains",
         "concept_key": "",
         "preserve_in_english": false
       }

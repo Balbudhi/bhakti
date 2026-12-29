@@ -1241,7 +1241,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sthūlasūkṣmamahāraudre mahāśaktimahodare",
-    "english": "{0:Gross }{1:and subtle, }{2:immensely }{3:fierce, }{4:great }{5:Power }{7:whose womb }{6:is vast,}",
+    "english": "{0:Gross }{1:and subtle, }{2:immensely }{3:fierce, }{4:great }{5:Power }{7:whose belly }{6:is vast,}",
     "words": [
       {
         "roman": "sthūla",
@@ -1287,7 +1287,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "odare",
-        "gloss": "O you whose belly, inner space (is)",
+        "gloss": "O you whose belly is vast, mahā + udara; vocative",
         "concept_key": "",
         "preserve_in_english": false
       }

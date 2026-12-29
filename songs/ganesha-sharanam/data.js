@@ -68,11 +68,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṇeśa śaraṇaṃ śaraṇaṃ gaṇeśa",
-    "english": "{0:Gaṇeśa }{1:is refuge, }{2:refuge }{3:is Gaṇeśa;}",
+    "english": "{0:Gaṇeśa, }{1:my refuge! }{2:My refuge, }{3:Gaṇeśa!}",
     "words": [
       {
         "roman": "gaṇeśa",
-        "gloss": "lord of the hosts; Śiva and Pārvatī’s son; Gaṇeśa",
+        "gloss": "lord of the hosts; Śiva and Pārvatī’s son; Gaṇeśa: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -90,7 +90,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "lord of the hosts; Śiva and Pārvatī’s son; Gaṇeśa",
+        "gloss": "lord of the hosts; Śiva and Pārvatī’s son; Gaṇeśa: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -116,7 +116,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaraṇaṃ gaṇeśa",
-    "english": "{0:refuge }{1:is Gaṇeśa.}",
+    "english": "{0:My refuge, }{1:Gaṇeśa!}",
     "words": [
       {
         "roman": "śaraṇaṃ",
@@ -126,7 +126,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gaṇeśa",
-        "gloss": "lord of the hosts; Śiva and Pārvatī’s son; Gaṇeśa",
+        "gloss": "lord of the hosts; Śiva and Pārvatī’s son; Gaṇeśa: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -176,7 +176,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vāgīśa śaraṇaṃ śaraṇaṃ vāgīśa",
-    "english": "{1:The lord }{0:of speech }{2:is refuge, }{3:refuge }{5:is the lord }{4:of speech;}",
+    "english": "{0,1:Vāgīśa, }{2:my refuge! }{3:My refuge, }{4,5:Vāgīśa!}",
     "words": [
       {
         "roman": "vāg",
@@ -186,7 +186,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśa",
-        "gloss": "lord; Gaṇeśa as lord of speech",
+        "gloss": "lord, īśa; Lord of Speech; Gaṇeśa: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -210,7 +210,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśa",
-        "gloss": "lord; Gaṇeśa as lord of speech",
+        "gloss": "lord, īśa; Lord of Speech; Gaṇeśa: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -242,7 +242,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaraṇaṃ vāgīśa",
-    "english": "{0:refuge }{2:is the lord }{1:of speech.}",
+    "english": "{0:My refuge, }{1,2:Vāgīśa!}",
     "words": [
       {
         "roman": "śaraṇaṃ",
@@ -258,7 +258,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "īśa",
-        "gloss": "lord; Gaṇeśa as lord of speech",
+        "gloss": "lord, īśa; Lord of Speech; Gaṇeśa: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -308,7 +308,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāreśa śaraṇaṃ śaraṇaṃ sāreśa",
-    "english": "{1:The lord }{0:of the essence }{2:is refuge, }{3:refuge }{5:is the lord }{4:of the essence;}",
+    "english": "{0,1:Sāreśa, }{2:my refuge! }{3:My refuge, }{4,5:Sāreśa!}",
     "words": [
       {
         "roman": "sār",
@@ -318,7 +318,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eśa",
-        "gloss": "lord; īśa; Gaṇeśa as lord of all essence",
+        "gloss": "lord, īśa; Lord of the Essence; Gaṇeśa: vocative",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -342,7 +342,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eśa",
-        "gloss": "lord; īśa; Gaṇeśa as lord of all essence",
+        "gloss": "lord, īśa; Lord of the Essence; Gaṇeśa: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -374,7 +374,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaraṇaṃ sāreśa",
-    "english": "{0:refuge }{2:is the lord }{1:of the essence.}",
+    "english": "{0:My refuge, }{1,2:Sāreśa!}",
     "words": [
       {
         "roman": "śaraṇaṃ",
@@ -390,7 +390,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "eśa",
-        "gloss": "lord; īśa; Gaṇeśa as lord of all essence",
+        "gloss": "lord, īśa; Lord of the Essence; Gaṇeśa: vocative",
         "concept_key": "",
         "preserve_in_english": false
       }

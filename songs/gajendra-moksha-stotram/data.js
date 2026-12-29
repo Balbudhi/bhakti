@@ -559,7 +559,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "puruṣāyādibījāya pareśāyābhidhīmahi",
-    "english": "{0:to the Person, }{1:the primal }{2:seed, }{3:the Lord supreme: }{4:we hold it in our thought.}",
+    "english": "{0:to the Person, }{1:the primal }{2:seed, }{3:the supreme Lord. }{4:May we bow to him in thought.}",
     "words": [
       {
         "roman": "puruṣāy",
@@ -581,13 +581,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "pareśāy",
-        "gloss": "to the Lord of the highest: dative",
+        "gloss": "to the supreme Lord, ruler even of the highest: dative",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ābhidhīmahi",
-        "gloss": "may we hold in thought, meditate on",
+        "gloss": "may we offer homage in thought, abhidhīmahi: optative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3125,7 +3125,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃsār",
-        "gloss": "the world, the round of birth and death",
+        "gloss": "the world, with its hold on us",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3185,7 +3185,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "saṃsār",
-        "gloss": "the world, the round of birth and death",
+        "gloss": "the world, in your power",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3661,7 +3661,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "namaḥ kaivalyanāthāya nirvāṇasukhasaṃvide",
-    "english": "{0:homage }{2:to the Lord }{1:of absolute freedom, }{5:to awareness itself }{4:of the joy }{3:of nirvāṇa.}",
+    "english": "{0:homage }{2:to the Lord }{1:of absolute freedom, }{5:to the very awareness }{4:of the joy }{3:of liberation.}",
     "words": [
       {
         "roman": "namaḥ",
@@ -3683,7 +3683,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nirvāṇa",
-        "gloss": "the blowing out of all craving, final peace",
+        "gloss": "liberation, final peace",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3695,7 +3695,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "saṃvide",
-        "gloss": "to the awareness: dative",
+        "gloss": "to awareness itself: dative",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -9553,7 +9553,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "brahmādayo vividhaliṅgabhidābhimānāḥ",
-    "english": "{0:Brahmā }{1:and the rest, }{5:each proud }{4:of a separate, }{2:different }{3:form,}",
+    "english": "{0:Brahmā }{1:and the rest, }{5:each identifying himself with }{2,4:his own distinct }{3:form,}",
     "words": [
       {
         "roman": "brahm",
@@ -9587,7 +9587,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ābhimānāḥ",
-        "gloss": "whose pride, self-regard (is in): plural",
+        "gloss": "who identify themselves with, abhimānāḥ: plural",
         "concept_key": "",
         "preserve_in_english": false
       }

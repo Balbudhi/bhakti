@@ -192,7 +192,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāmadaṃ mokṣadaṃ caiva",
-    "english": "{1:the giver }{0:of desires }{4:and also }{3:the giver }{2:of freedom:}",
+    "english": "{1:the giver }{0:of what we wish for }{4:and also }{3:the giver }{2:of liberation:}",
     "words": [
       {
         "roman": "kāma",

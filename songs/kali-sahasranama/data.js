@@ -2627,7 +2627,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "koṭarākṣī kulaśreṣṭhā mahatī bahubhāṣiṇī",
-    "english": "{0:Hollow-}{1:eyed, }{3:foremost }{2:of the Kula, }{4:the great, }{6:speaker }{5:in many tongues,}",
+    "english": "{0:Hollow-}{1:eyed, }{3:foremost }{2:of the Kula, }{4:the great, }{6:she who speaks }{5:in abundance,}",
     "words": [
       {
         "roman": "koṭar",
@@ -2661,7 +2661,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bahu",
-        "gloss": "much, in many ways",
+        "gloss": "much, abundantly",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4647,7 +4647,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gāndhārī",
-        "gloss": "woman of Gāndhāra, land of song; a power of magic knowledge; Gāndhārī",
+        "gloss": "woman of Gāndhāra; Gāndhārī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5279,7 +5279,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṅgā kāśī śacī sītā satī satyaparāyaṇā",
-    "english": "{0:Gaṅgā, }{1:Kāśī, }{2:Śacī, }{3:Sītā, }{4:Satī, }{6:she whose last resort }{5:is truth.}",
+    "english": "{0:Gaṅgā, }{1:Kāśī, }{2:Śacī, }{3:Sītā, }{4:Satī, }{6:wholly devoted }{5:to truth.}",
     "words": [
       {
         "roman": "gaṅgā",
@@ -8321,7 +8321,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pinākadhāriṇī dhūmrā śarabhī vanamālinī",
-    "english": "{1:holder }{0:of the Pināka bow, }{2:the smoke-dark, }{3:Śarabhī, }{5:garlanded }{4:with the forest.}",
+    "english": "{1:holder }{0:of the Pināka bow, }{2:the smoke-dark, }{3:Śarabhī, }{5:garlanded }{4:with forest flowers.}",
     "words": [
       {
         "roman": "pināka",
@@ -8349,13 +8349,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "vana",
-        "gloss": "forest",
+        "gloss": "forest; the flowers that grow there",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "mālinī",
-        "gloss": "she who wears a garland",
+        "gloss": "she who wears a garland of forest flowers",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -8873,7 +8873,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "raktapriyā māṃsarucirā savāsā raktamānasā",
-    "english": "{1:lover }{0:of the red, }{3:radiant }{2:with flesh, }{4:clad in }{5:her raiment, }{7:her heart }{6:impassioned.}",
+    "english": "{1:lover }{0:of blood, }{3:radiant }{2:with flesh, }{4:clad in }{5:her raiment, }{7:her heart }{6:impassioned.}",
     "words": [
       {
         "roman": "rakta",
@@ -14319,7 +14319,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gāndhārī",
-        "gloss": "woman of Gāndhāra, land of song; a channel to the left eye; Gāndhārī",
+        "gloss": "a channel to the left eye; Gāndhārī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15905,7 +15905,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "anaṅgakusumānaṅgamekhalānaṅgarūpiṇī",
-    "english": "{0:The Bodiless God’s }{1:blossom, }{2:the Bodiless God’s }{3:girdle, }{5:whose form }{4:is the Bodiless God’s,}",
+    "english": "{0,1:The Bodiless God’s blossom, }{2,3:the Bodiless God’s girdle, }{5:whose form }{4:is the Bodiless God’s,}",
     "words": [
       {
         "roman": "anaṅga",
@@ -15915,7 +15915,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kusum",
-        "gloss": "blossom",
+        "gloss": "blossom; a power of the Śrīcakra; Anaṅgakusumā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -15927,7 +15927,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mekhal",
-        "gloss": "girdle",
+        "gloss": "girdle; a power of the Śrīcakra; Anaṅgamekhalā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -21437,7 +21437,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāndhārī hastijihvā ca iḍā caiva śubhaṅkarī",
-    "english": "{0:Gāndhārī }{3:and }{1:the Elephant’s }{2:Tongue, }{5:and also }{4:Iḍā, }{7:maker }{6:of good,}",
+    "english": "{0:Gāndhārī }{3:and }{1,2:Hastijihvā, }{5:and also }{4:Iḍā, }{7:maker }{6:of good,}",
     "words": [
       {
         "roman": "gāndhārī",
@@ -21453,7 +21453,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jihvā",
-        "gloss": "tongue; a channel to the right eye; Hastijihvā",
+        "gloss": "tongue; Elephant’s Tongue, a channel to the right eye; Hastijihvā",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25397,7 +25397,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvakālodbhavaprītā sarvakālodbhavātmikā",
-    "english": "{3:pleased }{2:by what arises }{0:in every }{1:season, }{7:whose self }{6:is what arises }{4:in every }{5:season.}",
+    "english": "{3:pleased }{2:by the flow that arises }{0:every }{1:month, }{7:whose self }{6:is the flow that arises }{4:every }{5:month.}",
     "words": [
       {
         "roman": "sarva",
@@ -25407,13 +25407,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāl",
-        "gloss": "time, season",
+        "gloss": "time, here a monthly cycle; kāla",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "odbhava",
-        "gloss": "arising; the flow",
+        "gloss": "arising; the monthly menstrual flow; udbhava",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25431,13 +25431,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāl",
-        "gloss": "time, season",
+        "gloss": "time, here a monthly cycle; kāla",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "odbhav",
-        "gloss": "arising; the flow",
+        "gloss": "arising; the monthly menstrual flow; udbhava",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25505,7 +25505,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sarvakālodbhavodbhāvā sarvakālodbhavodbhavā",
-    "english": "{3:Bringer-forth }{2:of what arises }{0:in every }{1:season, }{7:source }{6:of what arises }{4:in every }{5:season,}",
+    "english": "{3:Bringer-forth }{2:of the flow that arises }{0:every }{1:month, }{7:source }{6:of the flow that arises }{4:every }{5:month,}",
     "words": [
       {
         "roman": "sarva",
@@ -25515,13 +25515,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāl",
-        "gloss": "time, season",
+        "gloss": "time, here a monthly cycle; kāla",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "odbhav",
-        "gloss": "arising; the flow",
+        "gloss": "arising; the monthly menstrual flow; udbhava",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25539,13 +25539,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāl",
-        "gloss": "time, season",
+        "gloss": "time, here a monthly cycle; kāla",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "odbhav",
-        "gloss": "arising; the flow",
+        "gloss": "arising; the monthly menstrual flow; udbhava",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25617,7 +25617,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kuṇḍa",
-        "gloss": "pool; a maiden born to a wife by another man, whose blood is offered in Kaula worship",
+        "gloss": "pool; in one Kaula account, a maiden born to a wife by another man, whose menstrual blood is offered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25641,7 +25641,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gola",
-        "gloss": "ball; a maiden born to a widow, whose blood is offered in Kaula worship",
+        "gloss": "ball; in one Kaula account, a maiden born to a widow by another man, whose menstrual blood is offered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25725,13 +25725,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "kuṇḍa",
-        "gloss": "pool; a maiden born to a wife by another man, whose blood is offered in Kaula worship",
+        "gloss": "pool; in one Kaula account, a maiden born to a wife by another man, whose menstrual blood is offered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gol",
-        "gloss": "ball; a maiden born to a widow, whose blood is offered in Kaula worship",
+        "gloss": "ball; in one Kaula account, a maiden born to a widow by another man, whose menstrual blood is offered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -25749,13 +25749,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "kuṇḍa",
-        "gloss": "pool; a maiden born to a wife by another man, whose blood is offered in Kaula worship",
+        "gloss": "pool; in one Kaula account, a maiden born to a wife by another man, whose menstrual blood is offered",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "gol",
-        "gloss": "ball; a maiden born to a widow, whose blood is offered in Kaula worship",
+        "gloss": "ball; in one Kaula account, a maiden born to a widow by another man, whose menstrual blood is offered",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -27839,7 +27839,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sādhakottamasarvasvā sādhakābhaktaraktapā",
-    "english": "{2:The all-in-all }{1:of the best }{0:of seekers, }{6:drinker }{5:of the blood }{4:of those hostile }{3:to the seeker,}",
+    "english": "{2:The all-in-all }{1:of the best }{0:of seekers, }{6:drinker }{5:of the blood }{4:of those without devotion }{3:to the seeker,}",
     "words": [
       {
         "roman": "sādhak",
@@ -27867,7 +27867,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "ābhakta",
-        "gloss": "one without devotion, hostile: a-bhakta",
+        "gloss": "one without devotion; abhakta",
         "concept_key": "",
         "preserve_in_english": false
       },

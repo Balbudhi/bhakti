@@ -1002,7 +1002,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vibhūṣaikabhūṣaṃ bhavadhvaṃsahetuṃ",
-    "english": "{1:the one }{2:adornment }{0:of every ornament, }{5:the cause by which }{3:worldly becoming }{4:falls to ruin,}",
+    "english": "{1:the one }{2:adornment }{0:of every ornament, }{5:through whom }{3:the round of birth and death }{4:comes to an end,}",
     "words": [
       {
         "roman": "vibhūṣ",
@@ -1030,7 +1030,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dhvaṃsa",
-        "gloss": "ruin, destruction",
+        "gloss": "destruction, an end",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2136,7 +2136,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "imaṃ saṃstavaṃ prātar utthāya bhaktyā",
-    "english": "{0:This }{1:hymn of praise, }{3:rising }{2:at dawn, }{4:with devotion,}",
+    "english": "{0:This }{1:hymn of praise—}{3:on rising }{2:at dawn, }{4:with devotion,}",
     "words": [
       {
         "roman": "imaṃ",
@@ -2220,7 +2220,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "paṭhed yas tu martyo labhet sarvakāmān",
-    "english": "{1,2:whichever }{3:mortal }{0:recites }{4:would gain }{5:all }{6:desires;}",
+    "english": "{1,2:any }{3:mortal }{1:who }{0:recites it }{4:would gain }{5:all }{6:they desire;}",
     "words": [
       {
         "roman": "paṭhed",
@@ -2260,7 +2260,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kāmān",
-        "gloss": "desires: accusative",
+        "gloss": "the things desired: accusative plural",
         "concept_key": "",
         "preserve_in_english": false
       }
