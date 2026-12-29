@@ -8018,46 +8018,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 305
   },
   {
-    "slug": "chamunda-devi-aarti",
-    "queueId": "2688acc9",
-    "title": "Durgā Āpaduddhārāṣṭakam",
-    "credit": "",
-    "languageTags": [
-      "Sanskrit"
-    ],
-    "subjectTags": [
-      "Durgā",
-      "Śakti"
-    ],
-    "searchAliases": [
-      "Chamunda Devi Aarti",
-      "Chamunda Devi Kangra Aarti",
-      "Durga Apaduddharashtakam",
-      "Durga Apaduddhara Stotram",
-      "Namaste Sharanye Shive Sanukampe",
-      "Namaste Jagattarini Trahi Durge",
-      "Sharanamasi Suranam",
-      "Durga Apaduddharastakam",
-      "Durga",
-      "Sakti"
-    ],
-    "writer": "",
-    "singer": "",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/ac5368d4f8f2d70bdfe8098f369fb9af6d7dd738bbb4f3de6195af11d9298cfa.webm",
-        "type": "audio/webm; codecs=opus"
-      },
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/761497a5a799ace8edfbca3b827c9b256ac25d96a4f0bbfb70a21b7aa5cfa68d.m4a",
-        "type": "audio/mp4"
-      }
-    ],
-    "subtitle": "Cāmuṇḍā Devī Āratī",
-    "queueNumber": 906
-  },
-  {
     "slug": "sai-ram-ram-jap-le",
     "queueId": "65039a8e",
     "title": "Sāī̃ Rām Rām Jap Le",
@@ -34946,4 +34906,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "8472069e38470f3a7a8cbd6b9f532d390f6599fbc9484ba6667ddb66a7c02d0b";
+window.BHAKTI_SHUFFLE_REVISION = "e63f2cb23882455d2f1d6f59b92a6aec53a8349f878302a580fb91287c647aa3";
