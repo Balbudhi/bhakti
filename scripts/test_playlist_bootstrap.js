@@ -171,10 +171,34 @@ function installNavigation(test) {
  // existing Back/Forward entries above keep local ownership.
  const pop=source.slice(source.indexOf('  window.addEventListener("popstate"'),source.indexOf('  document.addEventListener("visibilitychange"',source.indexOf('  window.addEventListener("popstate"')));
  let handler,loads=0,routes=0;
- vm.runInNewContext(pop,{window:{addEventListener:(name,fn)=>{handler=fn;}},
-   location:{hash:'#queue='+long,reload:()=>loads++},pathSlug:()=> 'a',showSong:()=>routes++});
- handler({state:null});handler({state:{bhaktiSessionId:'local'}});
- assert.equal(loads,1);assert.equal(routes,1);
+ const fragment=setup({sourceAudio:true});
+ const f=fragment.context;
+ f.window.addEventListener=(name,fn)=>{handler=fn;};
+ f.location={href,hash:'#queue='+long,reload:()=>loads++};
+ f.showSong=()=>routes++;
+ f.queueState=sharedState;f.currentSong=songs[0];f.audio.dataset.songSlug='a';
+ f.pathSlug=()=> 'a';f.Queue.encode=()=>long;
+ f.history={state:null};
+ f.closeQueue=()=>{};
+ vm.runInContext(pop,f);
+ handler({state:null});
+ assert.equal(loads,0,'a repeated fragment must never restart the page');
+ assert.equal(fragment.selected.length,0);
+ assert.equal(f.queueState,sharedState);
+ handler({state:{bhaktiSessionId:'local'}});
+ assert.equal(routes,1);
+ f.location=new URL('https://example.org/songs/a/#queue=different');
+ f.Queue.parseRecipe=()=>null;
+ f.Queue.decode=()=>null;
+ handler({state:null});
+ assert.equal(f.queueState,sharedState,'invalid fragments preserve the playing queue');
+ assert.equal(fragment.selected.length,0);
+ const other=RealQueue.create({...sharedState,currentIndex:2,sessionId:'other'});
+ f.Queue.decode=()=>other;
+ handler({state:null});
+ assert.equal(f.queueState,other,'pasted playlists load in place');
+ assert.equal(fragment.selected.at(-1).slug,'b');
+ assert.equal(loads,0);
  // A full playlist refuses additions before storage, URL or playback changes.
  const full=setup();
  full.context.queueState=RealQueue.create({mode:'custom',items:Array.from({length:RealQueue.MAX_SHARE_ENTRIES},()=>songs[0]),currentIndex:0,sessionId:'full'});

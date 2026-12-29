@@ -282,6 +282,16 @@
   queuePill.setAttribute("aria-controls", "queueSheet");
   player.append(queuePill);
 
+  // Give a tap above the mobile sheet an explicit target outside the reader.
+  // It stays in place through the exit so a second tap cannot reach a lyric.
+  const queueDismiss = document.createElement("button");
+  queueDismiss.type = "button";
+  queueDismiss.className = "queue-dismiss";
+  queueDismiss.setAttribute("aria-label", "Dismiss playlist");
+  queueDismiss.tabIndex = -1;
+  queueDismiss.hidden = true;
+  document.body.append(queueDismiss);
+
   const queueSheet = document.createElement("section");
   queueSheet.className = "queue-sheet";
   queueSheet.id = "queueSheet";
@@ -421,7 +431,7 @@
     renderQueuePill();
     updateViewToggle();
     replaceHistoryMarker();
-    if (!queueSheet.hidden) renderQueueSheet();
+    if (!queueSheet.hidden && !queueSheet.classList.contains("is-closing")) renderQueueSheet();
     systemMedia?.refresh();
   };
 
@@ -647,7 +657,12 @@
     const path = playlistUrl(nextView === "song" ? songPath(slug) : "/");
     const state = { bhaktiView: nextView };
     if (queueState) state.bhaktiSessionId = queueState.sessionId;
-    history[mode === "replace" ? "replaceState" : "pushState"](state, "", path);
+    try { history[mode === "replace" ? "replaceState" : "pushState"](state, "", path); }
+    catch (error) {
+      // A throttled History API must not abort a successful reader transition
+      // or offer to reload the already playing song.
+      if (error.name !== "SecurityError") throw error;
+    }
   };
 
   const showLibrary = async ({ historyMode = "push", filter = null } = {}) => {
@@ -926,7 +941,11 @@
     const page = contentScroller || appStage;
     const covered = document.body.classList.contains("queue-open") && !queueBesidePage();
     if (covered && page.contains(document.activeElement)) focusQueuePlay();
-    page.toggleAttribute("inert", covered);
+    // Keep the installed scroll container alive. Only its content leaves
+    // the tab order, without rebuilding scrolling or moving the player.
+    appStage.toggleAttribute("inert", covered);
+    if (contentScroller) contentScroller.tabIndex = covered ? -1 : 0;
+    queueDismiss.hidden = queueSheet.hidden || queueBesidePage();
   };
   window.addEventListener("resize", syncQueueAccess);
   const openQueue = () => {
@@ -935,7 +954,7 @@
     queueSheet.classList.remove("is-closing");
     renderQueueSheet();
     queueSheet.hidden = false;
-    queueSheet.removeAttribute("inert");
+    queueSheet.removeAttribute("aria-hidden");
     document.body.classList.add("queue-open");
     queuePill.setAttribute("aria-expanded", "true");
     renderQueuePill();
@@ -950,20 +969,27 @@
     document.body.classList.remove("queue-open");
     queuePill.setAttribute("aria-expanded", "false");
     renderQueuePill();
-    syncQueueAccess();
-    if (returnFocus || queueSheet.contains(document.activeElement)) queuePill.focus({ preventScroll: true });
-    queueSheet.setAttribute("inert", "");
-    const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (immediate || reduceMotion) {
-      queueSheet.hidden = true;
-      return;
+    if (returnFocus || queueSheet.contains(document.activeElement) || document.activeElement === queueDismiss) {
+      queuePill.focus({ preventScroll: true });
     }
-    queueSheet.classList.add("is-closing");
-    queueCloseTimer = setTimeout(() => {
+    // Do not toggle inert over a scrolling list of potentially thousands of
+    // controls. Pointer input is disabled during exit and focus stays outside.
+    queueSheet.setAttribute("aria-hidden", "true");
+    const finish = () => {
       queueSheet.hidden = true;
+      queueDismiss.hidden = true;
       queueSheet.classList.remove("is-closing");
-    }, 180);
+    };
+    if (immediate || matchMedia("(prefers-reduced-motion: reduce)").matches) finish();
+    else {
+      queueSheet.classList.add("is-closing");
+      queueCloseTimer = setTimeout(finish, 180);
+    }
+    syncQueueAccess();
   };
+  queueSheet.addEventListener("focusin", () => {
+    if (queueSheet.classList.contains("is-closing")) queuePill.focus({ preventScroll: true });
+  });
 
   const clearQueue = () => {
     if (!queueState) return;
@@ -1005,22 +1031,41 @@
     if (view === "song") showSong(currentSong.slug, { historyMode: "replace" });
   };
 
-  const initializeState = async () => {
+  const initializeState = async ({ fragment = false } = {}) => {
     // The existing reader can receive Play while its shared queue is loading.
     // Identify those sources before yielding so that action can own playback.
-    const initialAudioSlug = pathSlug();
+    const initialAudioSlug = fragment ? "" : pathSlug();
     if (bySlug.has(initialAudioSlug)) {
       const initialSong = bySlug.get(initialAudioSlug);
       if (audioMatchesSong(initialSong)) audio.dataset.songSlug = initialAudioSlug;
       else selectAudioSong(initialSong, { force: true });
     }
     let restored = null;
-    try { restored = Queue.restore(sessionStorage.getItem(SESSION_KEY), byQueueId); } catch (_) {}
+    if (!fragment) {
+      try { restored = Queue.restore(sessionStorage.getItem(SESSION_KEY), byQueueId); } catch (_) {}
+    }
     const url = new URL(location.href);
-    const shared = url.searchParams.get("queue") || (url.hash.startsWith("#queue=") && url.hash.slice(7));
+    const shared = (!fragment && url.searchParams.get("queue")) || (url.hash.startsWith("#queue=") && url.hash.slice(7));
+    if (fragment) {
+      if (queueState && Queue.encode(queueState) === shared) {
+        if (sharedReplayRequest) {
+          cancelShuffle();
+          hideStatus();
+        }
+        unresolvedPlaylist = null;
+        replaceHistoryMarker();
+        return;
+      }
+      cancelShuffle();
+      if (!shared) {
+        unresolvedPlaylist = null;
+        hideStatus();
+        return;
+      }
+    }
     let sharedLoaded = false;
     if (shared) {
-      unresolvedPlaylist = shared;
+      if (!fragment) unresolvedPlaylist = shared;
       let decoded = null;
       const plan = Queue.parseRecipe(shared);
       // A reload of this exact history entry already has the accepted order.
@@ -1046,6 +1091,17 @@
       } else {
         decoded = Queue.decode(shared, byQueueId, newSessionId());
       }
+      if (decoded && fragment) {
+        // A pasted link owns its queue only once it has decoded. Keep the
+        // current recording and position if it still names the same song.
+        closeQueue({ immediate: true });
+        setQueueState(decoded);
+        selectAudioSong(currentSong);
+        if (view === "song" && (pathSlug() !== currentSong.slug || visibleSongSlug !== currentSong.slug)) {
+          void showSong(currentSong.slug, { historyMode: "replace" });
+        } else hideStatus();
+        return;
+      }
       if (decoded) {
         sharedLoaded = true;
         unresolvedPlaylist = null;
@@ -1060,6 +1116,7 @@
       currentSong = restored.items[restored.currentIndex];
     }
 
+    if (fragment) return; // Failed links leave the previous player intact.
     const initialSlug = pathSlug();
     let alignCurrentSong = false;
     if (!sharedLoaded && queueState && initialSlug && currentSong?.slug !== initialSlug && bySlug.has(initialSlug)) {
@@ -1128,7 +1185,7 @@
     else if (currentSong) showSong(currentSong.slug);
   });
   queuePill.addEventListener("click", async () => {
-    if (!queueSheet.hidden) {
+    if (queuePill.getAttribute("aria-expanded") === "true") {
       closeQueue();
       return;
     }
@@ -1143,7 +1200,12 @@
     setQueueState(Queue.cycleRepeat(queueState));
     showStatus({ off: "Repeat off", one: "Repeating this song", all: "Repeating playlist" }[queueState.repeat]);
   });
+  queueDismiss.addEventListener("click", event => {
+    event.stopPropagation();
+    closeQueue({ returnFocus: true });
+  });
   document.addEventListener("click", event => {
+    if (event.target === queueDismiss) return;
     if (queueSheet.hidden || queueSheet.contains(event.target) || player.contains(event.target)) return;
     if (queueBesidePage()) return;
     event.preventDefault();
@@ -1471,7 +1533,7 @@
     // Pasting a new long link at the same pathname can navigate only the
     // fragment. Unlike our marked history entries it owns a different queue.
     if (!event.state?.bhaktiSessionId && location.hash.startsWith("#queue=")) {
-      location.reload();
+      void initializeState({ fragment: true });
       return;
     }
     const slug = pathSlug();

@@ -221,7 +221,7 @@ test('playlist keyboard access follows the panel across mobile and desktop width
       w.matchMedia=query=>query==='(min-width: 1101px)'?{matches:wide}:media(query);
       d.dispatchEvent(new w.CustomEvent('bhakti:add-to-queue',{detail:{song:w.BHAKTI_SONGS[0],position:'end'}}));
       const panel=d.getElementById('queueSheet'),toggle=d.querySelector('[aria-controls="queueSheet"]');
-      const page=d.querySelector(ios?'.app-scroll':'.app-stage');
+      const page=d.querySelector('.app-stage');
       toggle.focus();toggle.click();
       const play=panel.querySelector('[data-queue-action="queue-play"]');
       assert.equal(d.activeElement,play);
@@ -241,6 +241,64 @@ test('playlist keyboard access follows the panel across mobile and desktop width
       assert.equal(d.activeElement,play);
     } finally {app.dom.window.close();}
   }
+});
+
+test('tapping above the phone playlist only dismisses, even during rapid changes',async()=>{
+  const {w,d,dom,audio,loads}=await boot();
+  try {
+    w.matchMedia=()=>({matches:false}); // real closing animation, no reduced motion
+    d.dispatchEvent(new w.CustomEvent('bhakti:add-to-queue',{detail:{song:w.BHAKTI_SONGS[0]}}));
+    const toggle=d.querySelector('[aria-controls="queueSheet"]');
+    const panel=d.getElementById('queueSheet'), scroller=d.querySelector('.app-scroll');
+    const line=d.querySelector('.line-seek'), player=d.getElementById('apPlayPause');
+    scroller.scrollTop=645;
+    const url=w.location.href, queue=w.BHAKTI_APP.getQueue(), before=loads();
+    const historyLength=w.history.length;
+    let plays=0;
+    audio.addEventListener('play',()=>plays++);
+    for(const playing of [true,false]) {
+      player.click();
+      if(playing) audio.dispatchEvent(new w.Event('playing'));
+      audio.currentTime=83.125;
+      toggle.click();
+      const dismiss=d.querySelector('button[aria-label="Dismiss playlist"]');
+      assert.ok(dismiss && !dismiss.hidden && !dismiss.closest('[inert]'),'a real tap target outside the inert page');
+      assert.ok(!panel.contains(dismiss));
+      dismiss.focus();dismiss.click();
+      assert.equal(toggle.getAttribute('aria-expanded'),'false');
+      assert.equal(d.activeElement,toggle);
+      assert.equal(d.querySelector('.app-scroll'),scroller);
+      assert.equal(scroller.tabIndex,0);
+      assert.equal(scroller.scrollTop,645);
+      assert.equal(d.querySelector('.line-seek'),line);
+      assert.equal(w.location.href,url);
+      assert.equal(w.history.length,historyLength);
+      assert.equal(w.BHAKTI_APP.getQueue(),queue);
+      assert.equal(d.querySelector('audio'),audio);
+      assert.equal(audio.currentTime,83.125);
+      assert.equal(audio.paused,!playing);
+      assert.equal(loads(),before);
+      assert.equal(plays,1);
+      // A second outside click during the exit must not activate a lyric.
+      line.click();assert.equal(plays,1);
+      toggle.click();
+      assert.equal(toggle.getAttribute('aria-expanded'),'true','a quick reopen is not swallowed by the exit timer');
+      await new Promise(resolve=>w.setTimeout(resolve,230));
+      assert.equal(panel.hidden,false);
+      dismiss.click();
+      await new Promise(resolve=>w.setTimeout(resolve,230));
+      assert.ok(dismiss.hidden && panel.hidden);
+    }
+  } finally {dom.window.close();}
+});
+
+test('history writes rejected during a song change do not disable the live reader',async()=>{
+  const {w,d,dom,audio}=await boot();
+  try {
+    w.history.replaceState=()=>{throw new w.DOMException('rate limited','SecurityError');};
+    await w.BHAKTI_APP.showSong(audio.dataset.songSlug,{historyMode:'replace'});
+    assert.ok(d.querySelector('.app-status').hidden,'a loaded song does not need a reload link');
+  } finally {dom.window.close();}
 });
 
 test('inner scrolling dismisses meanings but scrolling inside a meaning preserves it',async()=>{
@@ -288,8 +346,12 @@ test('playlist open/close preserves inner scroll and library popups dismiss on i
     const sheet=d.createElement('style');sheet.textContent=css;d.head.append(sheet);
     const rules=[...sheet.sheet.cssRules];
     assert.equal(rules.find(r=>r.selectorText==='.app-shell .queue-sheet').style.position,'absolute');
-    const mobile=rules.find(r=>r.conditionText==='(max-width: 1100px)');
-    assert.equal([...mobile.cssRules].find(r=>r.selectorText==='.app-shell.queue-open .app-scroll').style.overflow,'hidden');
+    assert.equal(w.getComputedStyle(scroller).overflowY,'auto');
+    toggle.click();
+    assert.equal(w.getComputedStyle(scroller).overflowY,'auto','keep the installed scroll container stable');
+    assert.ok(!scroller.hasAttribute('inert'));
+    assert.equal(scroller.tabIndex,-1);
+    assert.equal(w.getComputedStyle(d.querySelector('.queue-dismiss')).touchAction,'pinch-zoom');
   } finally {app.dom.window.close();}
 });
 

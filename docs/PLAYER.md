@@ -72,6 +72,10 @@ rules are in [DESIGN_STANDARD.md](DESIGN_STANDARD.md).
   own clock. Manual scrolling, unlinking and navigation stop it. Reduced motion is immediate.
 - **Updates.** Check for releases in the background. Never reload an open page on
   worker activation or foregrounding. Adopt new HTML on the next normal load.
+- **Playlist dismissal.** A tap above the mobile sheet closes only the playlist.
+  Keep the reader scroller, queue, audio, position and address intact through the
+  exit, including a rapid reopen. A long playlist link pasted into the same
+  document decodes in place. An invalid link cannot replace active audio.
 - **Installed app.** The player sits in the normal layout below a scrolling area. Never fix or
   translate it, move its audio element, or size the resting shell from a stored viewport.
 
