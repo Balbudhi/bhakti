@@ -160,9 +160,19 @@ function libraryButton(kind, tag, text = tag, after = "") {
     aria-label="Show songs · ${escapeHtml(label)} · ${escapeHtml(tag)}">${content}</button>`;
 }
 
+function creditList(names, kind) {
+  // A line may break after any button, so each comma stays inside its name's box.
+  const links = names.map((name, index) => {
+    const comma = names.length > 2 && index < names.length - 1 ? "," : "";
+    return kind ? libraryButton(kind, name, name, comma)
+      : `<span class="credit-name">${escapeHtml(name)}${comma}</span>`;
+  });
+  return links.length === 1 ? links[0] : `${links.slice(0, -1).join(" ")} and ${links.at(-1)}`;
+}
+
 function renderSourceNotice(notice) {
-  const poet = creditNames(notice.poet || "").map(name =>
-    `<p class="source-notice-poet"><span>Poet</span>${libraryButton("poet", name)}</p>`).join("");
+  const names = creditNames(notice.poet || "");
+  const poet = names.length ? `<p class="source-notice-poet"><span>${names.length > 1 ? "Poets" : "Poet"}</span>${creditList(names, "poet")}</p>` : "";
   const detail = notice.note ? `<p class="source-notice-detail">${escapeHtml(notice.note)}</p>` : "";
   return `<aside class="source-notice" id="part-${notice.sequenceIndex}"><h2>${escapeHtml(notice.title || "")}</h2>${poet}${detail}</aside>`;
 }
@@ -278,13 +288,7 @@ function renderSongMeta() {
       if (names.length > 1) return role === "Music" ? role : role + "s";
       return choices.length > 1 && kind(role) ? libraryButton(kind(role), names[0], role) : escapeHtml(role);
     }).join(" · ");
-    // A line may break after any button, so each comma stays inside its name's box.
-    const links = names.map((name, index) => {
-      const comma = names.length > 2 && index < names.length - 1 ? "," : "";
-      return choices.length === 1 ? libraryButton(choices[0], name, name, comma)
-        : `<span class="credit-name">${escapeHtml(name)}${comma}</span>`;
-    });
-    const text = links.length === 1 ? links[0] : `${links.slice(0, -1).join(" ")} and ${links.at(-1)}`;
+    const text = creditList(names, choices.length === 1 ? choices[0] : "");
     return `<div class="song-credit-entry"><dt>${labels}</dt><dd>${text}</dd></div>`;
   }).join("");
   const tags = [

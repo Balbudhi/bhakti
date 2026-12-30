@@ -19,6 +19,8 @@ window.SONG_META = {
     "Brahma Rupam Adi Madhya",
     "Tam Namami Deva Deva",
     "Swami Virajananda",
+    "Swami Vivekananda",
+    "Sri Ramakrishna Pranam Mantra",
     "Sri Ramakrsna Stotra Dasakam",
     "Svami Virajananda",
     "Ramakrsna Paramahamsa"

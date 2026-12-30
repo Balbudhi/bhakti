@@ -1,8 +1,7 @@
 window.SONG_META = {
   "title": "Pittāp Piṟai Cūṭī",
-  "credit": "Cuntarar & Cēkkiḻār · Dharmapuram P. Swaminathan",
-  "writer": "Cuntarar & Cēkkiḻār",
-  "writerAttribution": "Poet (part)",
+  "credit": "Cuntarar · Dharmapuram P. Swaminathan",
+  "writer": "Cuntarar",
   "singer": "Dharmapuram P. Swaminathan",
   "composer": "Cuntarar",
   "languages": [

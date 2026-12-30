@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Dukh Mẽ Sumiran Sab Kare",
   "subtitle": "Nirguṇa",
-  "credit": "Kabīr & Gurū Nānak · Suresh Wadkar · Nachiketa Chakraborty & Haricharan Verma",
+  "credit": "Kabīr · Suresh Wadkar · Nachiketa Chakraborty & Haricharan Verma",
   "pageCredit": "Suresh Wadkar",
-  "writer": "Kabīr · Gurū Nānak",
+  "writer": "Kabīr",
   "singer": "Suresh Wadkar",
   "vocalist": "",
   "composer": "Nachiketa Chakraborty & Haricharan Verma",
@@ -58,8 +58,7 @@ window.SONG_META = {
       "poet": "Gurū Nānak",
       "note": "The bhajan that follows bears the signature “Nānak Śāh” in its last verse."
     }
-  ],
-  "writerAttribution": "Poet (part)"
+  ]
 };
 
 window.SONG_LINES = {

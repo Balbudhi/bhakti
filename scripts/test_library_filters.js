@@ -128,7 +128,7 @@ test('catalogue shows distinct names, preserving groups and separate playlist ro
   ]);
   const line = slug => app.list.querySelector(`[data-song-slug="${slug}"] .credit`)?.textContent;
   assert.equal(line('one'), 'Ravindra Jain · Aarti Mukherji · Jaspal Singh');
-  assert.equal(line('two'), 'A · B · E · C & Party · D');
+  assert.equal(line('two'), 'A · B · C & Party · D');
   assert.equal(line('three'), undefined);
 
   const { creditLine } = mount().api;
@@ -403,7 +403,7 @@ test('retained rows expose exactly the filtered order and empty search hides eve
 
 test('individual singer and source poet facets reach the performance without splitting a team', () => {
   const app = mount([
-    {...songs[0], singer:'A & B', singers:['A','B'], sectionPoets:['Mīrābāī'], writerAttribution:'Poet (adaptation)'},
+    {...songs[0], singer:'A & B', singers:['A','B'], sectionPoets:['Mīrābāī'], passageCredits:[{title:'Inserted poem', poets:['Mīrābāī']}], writerAttribution:'Poet (adaptation)'},
     {...songs[1], singer:'C & Party'},
   ]);
   assert.equal(app.button('singer','A & B'), undefined);
@@ -412,9 +412,9 @@ test('individual singer and source poet facets reach the performance without spl
   app.click('singer','B');
   app.click('poet','Mīrābāī');
   assert.deepEqual(visible(app), ['one']);
-  assert.equal(app.list.querySelector('[data-song-slug="one"] .credit').textContent, 'Kabīr · Mīrābāī · A · B');
+  assert.equal(app.list.querySelector('[data-song-slug="one"] .credit').textContent, 'Kabīr · A · B');
   assert.equal(app.api.creditLine(app.controller.getVisibleSongs()[0]),
-    'Poets Kabīr and Mīrābāī · Singers A and B');
+    'Poet Kabīr · Singers A and B');
   app.search.value = 'mirabai';
   app.search.dispatchEvent(new app.search.ownerDocument.defaultView.Event('input'));
   assert.deepEqual(visible(app), ['one']);
@@ -447,6 +447,40 @@ test('following a reader credit selects that role alone and reveals the actual b
   assert.equal(visible(app).length, 4);
 });
 
+test('the closing prayer can be found without crediting its poet with the hymn', () => {
+  const catalogue = {};
+  require('node:vm').runInNewContext(fs.readFileSync(path.join(__dirname, '../data/songs.js'), 'utf8'), {window: catalogue});
+  const recording = slug => catalogue.BHAKTI_SONGS.find(s => s.slug === slug);
+  const hymn = recording('ramakrishna-morning-prayer');
+  const other = recording('ramakrishna-stotram-brahma-rupam');
+  const app = mount([hymn, other]);
+  const card = app.list.querySelector('[data-song-slug="ramakrishna-morning-prayer"]');
+  const link = card.querySelector('a');
+  const expected = 'Svāmī Virajānanda · Robin Ganguly';
+  const prayer = 'Śrī Rāmakṛṣṇa Praṇāmaḥ';
+  const poet = 'Svāmī Vivekānanda';
+  assert.equal(card.querySelector('.credit').textContent, expected);
+  assert.equal(app.api.creditLine(hymn), 'Poet Svāmī Virajānanda · Singer Robin Ganguly');
+  assert.ok(!card.textContent.includes(poet));
+  app.controller.selectFilter('poet', poet);
+  assert.deepEqual(visible(app), [hymn.slug]);
+  assert.ok(link.textContent.includes(prayer) && link.textContent.includes(poet));
+  assert.ok(link.getAttribute('aria-label').includes(prayer));
+  assert.equal(card.querySelector('.credit').textContent, expected);
+  app.click('all-poets', 'All');
+  assert.ok(!link.textContent.includes(poet) && !link.getAttribute('aria-label').includes(poet));
+  app.search.value = 'Svāmī Virajānanda';
+  app.search.listeners.input();
+  assert.ok(!link.textContent.includes(poet), 'the shared honorific alone does not explain a match');
+  for (const query of ['vivekananda', 'Swami Vivekananda', 'vivekananda robin', 'pranam', 'Sri Ramakrishna Pranam Mantra']) {
+    app.search.value = query;
+    app.search.dispatchEvent(new app.search.ownerDocument.defaultView.Event('input'));
+    assert.deepEqual(visible(app), [hymn.slug], query);
+    assert.ok(link.textContent.includes(prayer) && link.textContent.includes(poet), query);
+  }
+  app.root.ownerDocument.defaultView.close();
+});
+
 test('every published filter has exactly the performances credited in the readers', () => {
   const root = path.resolve(__dirname, '..');
   const catalogue = {};
@@ -461,17 +495,35 @@ test('every published filter has exactly the performances credited in the reader
     }
   };
   const individuals = text => (text || '').split(/\s*(?:,|;|·|&|\band\b)\s*/i);
-  for (const {slug} of catalogue.BHAKTI_SONGS) {
+  const app = mount(catalogue.BHAKTI_SONGS);
+  const cards = new Map([...app.list.querySelectorAll('.song-card')].map(card => [card.dataset.songSlug,card]));
+  for (const song of catalogue.BHAKTI_SONGS) {
+    const {slug} = song;
     const reader = {};
     load('songs/' + slug + '/data.js', reader);
     const m = reader.SONG_META;
+    const writers = [...new Set([...individuals(m.writer), m.originalPoet].filter(Boolean))];
+    const names = [...new Set([...writers, ...(m.singerGroup ? [m.singer] : individuals(m.singer)),
+      ...individuals(m.composer), ...individuals(m.musicDirector)].filter(Boolean))];
+    assert.equal(cards.get(slug).querySelector('.credit')?.textContent || '', names.join(' · '), slug);
+    const line = app.api.creditLine(song);
+    if (!writers.length) assert.doesNotMatch(line, /^Poets? /, slug);
+    else if (writers.length > 1) assert.ok(line.startsWith('Poets ' + new Intl.ListFormat('en-US').format(writers)), slug);
+    else assert.match(line.split(writers[0])[0], /^Poet(?: · (?:Singer|Composer|Music))* $/, slug);
+    const pairs = new Set();
+    for (const part of m.sectionNotices || []) {
+      for (const poet of individuals(part.poet).filter(Boolean)) {
+        if (!writers.includes(poet)) pairs.add(JSON.stringify([part.title,poet]));
+      }
+    }
+    assert.deepEqual(new Set((song.passageCredits || []).flatMap(p =>
+      p.poets.filter(name => !writers.includes(name)).map(name => JSON.stringify([p.title,name])))), pairs, slug);
     include('singer', m.singerGroup ? [m.singer] : individuals(m.singer), slug);
     include('poet', [...individuals(m.writer), m.originalPoet,
       ...(m.sectionNotices || []).flatMap(part => individuals(part.poet))], slug);
     include('language', m.languages, slug);
     include('subject', m.subjectTags, slug);
   }
-  const app = mount(catalogue.BHAKTI_SONGS);
   const { facets } = app.api.shuffleFacets(catalogue.BHAKTI_SONGS);
   const buttons = app.filters.buttons.filter(b => !b.dataset.kind.startsWith('all-'));
   assert.equal(buttons.length, expected.size);
@@ -480,6 +532,12 @@ test('every published filter has exactly the performances credited in the reader
     const key = kind + '|' + tag;
     button.click();
     assert.deepEqual(new Set(visible(app)), expected.get(key), key);
+    if (kind === 'poet') {
+      for (const slug of expected.get(key)) {
+        const card = cards.get(slug);
+        assert.ok(card.querySelector('a').textContent.includes(tag), slug + ': explain ' + tag);
+      }
+    }
     const { groups } = shuffleRequest(app);
     assert.equal(groups.length, 1, key);
     assert.equal(groups[0].length, 1, key);

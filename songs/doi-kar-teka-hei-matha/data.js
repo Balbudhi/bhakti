@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Kākaḍ Āratī · Doī Kara Jore",
   "subtitle": "Śirḍī Sāī",
-  "credit": "Tukārām & Janābāī & Kṛṣṇa Jogīśvara Bhīṣma & Nāmadev & Sāvitrībāī Teṇḍulkar · Pramod Medhi · Sudhanshu & Shank–Neel",
+  "credit": "Pramod Medhi · Sudhanshu & Shank–Neel",
   "pageCredit": "Pramod Medhi",
-  "writer": "Tukārām; Janābāī; Kṛṣṇa Jogīśvara Bhīṣma; Nāmadev; Sāvitrībāī Teṇḍulkar",
+  "writer": "",
   "singer": "Pramod Medhi",
   "composer": "",
   "languages": [
@@ -107,7 +107,6 @@ window.SONG_META = {
     }
   ],
   "sourceStatus": "reviewed",
-  "writerAttribution": "Poet (Marathi original)",
   "musicDirector": "Sudhanshu & Shank–Neel",
   "adaptedSequenceIndices": [
     96
@@ -117,7 +116,7 @@ window.SONG_META = {
     "line-71-pancha-prana-jiva": "Understanding is the flame born of devotion. In waving the five vital breaths before the Lord, the worshipper offers up life itself.",
     "line-83-uthkar-bhor-me": "In a Paṇḍharpur story, Viṭṭhala waits on a brick while Puṇḍalīka tends his parents. Here Bābā stands on that brick, and the singer calls him Rukmiṇī’s husband."
   },
-  "sourceNote": "The poets named here composed the Marathi prayers. This Hindi morning service keeps the calls to Pāṇḍuraṅga and adds replies to Sāī."
+  "sourceNote": "This Hindi morning service adapts the Marathi prayers named below, keeping the calls to Pāṇḍuraṅga and adding replies to Sāī."
 };
 
 window.SONG_LINES = {

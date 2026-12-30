@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Jo Kachu Saṅkaṭa Hoe Hamāro",
   "subtitle": "Hanumān",
-  "credit": "Tulsīdās · Hari Om Sharan · Murli Manohar Swarup",
+  "credit": "Hari Om Sharan · Murli Manohar Swarup",
   "pageCredit": "Hari Om Sharan",
-  "writer": "Tulsīdās",
+  "writer": "",
   "singer": "Hari Om Sharan",
   "composer": "Murli Manohar Swarup",
   "languages": [
@@ -50,8 +50,7 @@ window.SONG_META = {
       "title": "Jaya Jaya Jaya Hanumāna Gusāīṁ",
       "poet": ""
     }
-  ],
-  "writerAttribution": "Poet (opening verse)"
+  ]
 };
 
 window.SONG_LINES = {

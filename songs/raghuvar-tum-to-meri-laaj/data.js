@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Raghuvar Tumko Merī Lāj",
   "subtitle": "Rāma",
-  "credit": "Bhimsen Joshi · Jaidev",
+  "credit": "Tulsīdās · Bhimsen Joshi · Jaidev",
   "pageCredit": "Bhimsen Joshi",
-  "writer": "",
+  "writer": "Tulsīdās",
   "singer": "Bhimsen Joshi",
   "composer": "Jaidev",
   "languages": [

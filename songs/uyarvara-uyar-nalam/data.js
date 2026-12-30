@@ -1,8 +1,7 @@
 window.SONG_META = {
   "title": "Uyarvaṟa Uyar Nalam",
-  "credit": "Nammāḻvār & Maṇavāḷa Māmuṉikaḷ · STD Pathasala · Sri Sriramabharati",
-  "writer": "Nammāḻvār & Maṇavāḷa Māmuṉikaḷ",
-  "writerAttribution": "Poet (part)",
+  "credit": "Nammāḻvār · STD Pathasala · Sri Sriramabharati",
+  "writer": "Nammāḻvār",
   "singer": "STD Pathasala",
   "composer": "Sri Sriramabharati",
   "languages": [

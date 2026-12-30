@@ -1,8 +1,7 @@
 window.SONG_META = {
   "title": "Re Man Aiso Kari Sannyāsā",
-  "credit": "Gurū Arjan & Gurū Gobind Siṅgh · Bhai Balbir Singh Ji",
-  "writer": "Gurū Arjan & Gurū Gobind Siṅgh",
-  "writerAttribution": "Poet (part)",
+  "credit": "Gurū Gobind Siṅgh · Bhai Balbir Singh Ji",
+  "writer": "Gurū Gobind Siṅgh",
   "singer": "Bhai Balbir Singh Ji",
   "languages": [
     "Braj",

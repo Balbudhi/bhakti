@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Śrī Mahāgaṇeśa Pañcaratna Stotram",
   "subtitle": "Gaṇeśa",
-  "credit": "Ādi Śaṅkarācārya & Saccidānanda Śivābhinava Nṛsiṃha Bhāratī · Gautham Baradwaj & G. Gayathri Devi & Saindhavi & Priya & R. Shruti · Stephen Devassy",
+  "credit": "Ādi Śaṅkarācārya · Gautham Baradwaj & G. Gayathri Devi & Saindhavi & Priya & R. Shruti · Stephen Devassy",
   "pageCredit": "Gautham Baradwaj & G. Gayathri Devi & Saindhavi & Priya & R. Shruti",
-  "writer": "Ādi Śaṅkarācārya & Saccidānanda Śivābhinava Nṛsiṃha Bhāratī",
+  "writer": "Ādi Śaṅkarācārya",
   "singer": "Gautham Baradwaj & G. Gayathri Devi & Saindhavi & Priya & R. Shruti",
   "composer": "Stephen Devassy",
   "languages": [
@@ -37,7 +37,14 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 27,
+      "title": "Gaṇādhipa Pañcaratna",
+      "poet": "Saccidānanda Śivābhinava Nṛsiṃha Bhāratī"
+    }
+  ]
 };
 
 window.SONG_LINES = {

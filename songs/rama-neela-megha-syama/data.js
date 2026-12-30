@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Rāma Nīla Mēgha Śyāma",
   "subtitle": "Rāma",
-  "credit": "Kalyanam Raghuramaiah · K. V. Mahadevan",
+  "credit": "Gabbita Venkata Rao · Kalyanam Raghuramaiah · K. V. Mahadevan",
   "pageCredit": "Kalyanam Raghuramaiah",
-  "writer": "",
+  "writer": "Gabbita Venkata Rao",
   "singer": "Kalyanam Raghuramaiah",
   "composer": "K. V. Mahadevan",
   "languages": [

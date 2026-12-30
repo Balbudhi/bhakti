@@ -31,6 +31,23 @@ const order = () => rows().map(row => row.dataset.queueEntryId);
 render(state);
 assert.ok(rows()[0].querySelector("[data-queue-drag]"), "Played songs expose the same reorder handle");
 assert.equal(rows()[1].querySelector("[data-queue-drag]"), null, "The playing occurrence has no reorder handle");
+// Resolve the playlist by slug, even when a saved item has an obsolete byline.
+const library = {window: {}, document: {}};
+vm.runInNewContext(fs.readFileSync(require.resolve('../data/songs.js'), 'utf8'), library);
+vm.runInNewContext(fs.readFileSync(require.resolve('../assets/library.js'), 'utf8'), library);
+context.BHAKTI_SEARCH = library.window.BHAKTI_SEARCH;
+context.bySlug = new Map(library.window.BHAKTI_SONGS.map(song => [song.slug, song]));
+const hymn = context.bySlug.get('ramakrishna-morning-prayer');
+const duet = context.bySlug.get('jai-raghunandan-jai-sitaram');
+const long = context.bySlug.get('jay-jay-kedara');
+const sample = Queue.create({mode: 'custom', items: [{...hymn, credit: 'Svāmī Vivekānanda'}, duet, long],
+  currentIndex: 0, sessionId: 'credits'});
+render(sample);
+const bylines = rows().map(row => row.querySelector('.queue-credit').textContent);
+assert.equal(bylines[0], 'Poet Svāmī Virajānanda · Singer Robin Ganguly');
+assert.equal(bylines[1], 'Poet Shakeel Badayuni · Singers Asha Bhosle and Mohammed Rafi · Composer Ravi');
+assert.ok(bylines[2].includes('Singers ' + new Intl.ListFormat('en-US').format(long.singers)));
+render(state);
 const originalRows = rows();
 const list = sheet.querySelector(".queue-list");
 const play = sheet.querySelector('[data-queue-action="queue-play"]');

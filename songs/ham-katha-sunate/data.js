@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Ham Kathā Sunāte",
   "subtitle": "Rāma",
-  "credit": "Kavita Krishnamurthy & Hemlata & Ravindra Jain",
+  "credit": "Ravindra Jain · Kavita Krishnamurthy · Hemlata",
   "pageCredit": "Kavita Krishnamurthy & Hemlata & Ravindra Jain",
-  "writer": "",
+  "writer": "Ravindra Jain",
   "singer": "Kavita Krishnamurthy & Hemlata & Ravindra Jain",
   "composer": "Ravindra Jain",
   "languages": [

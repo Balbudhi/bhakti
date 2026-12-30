@@ -48,7 +48,7 @@
       const fields = [
         [title], [writer, singer, composer, ensemble, credit, song.musicDirector, song.vocalist, song.translator, song.originalPoet,
           ...(song.sectionPoets || [])],
-        [subtitle, slug, ...(song.searchAliases || [])],
+        [subtitle, slug, ...(song.searchAliases || []), ...(song.passageCredits || []).map(work => work.title)],
         [...(song.subjectTags || []), ...(song.languageTags || []),
           ...(song.subjectTags || []).flatMap(tag => TAG_SEARCH_NAMES[tag] || [])],
       ].map(values => values.filter(Boolean).flatMap(searchForms));
@@ -362,8 +362,10 @@
     .map(name => name.trim())
     .filter(name => name && !/^(?:others?|other poets|traditional)$/i.test(name)) : [];
 
-  const writersFor = song => splitNames(song.writer);
-  const poetsFor = song => [...writersFor(song), song.originalPoet, ...(song.sectionPoets || [])].filter(Boolean);
+  // Only the title work's poets belong in the byline. The filter also finds
+  // performances containing another work, identified separately in results.
+  const writersFor = song => [...new Set([...splitNames(song.writer), song.originalPoet].filter(Boolean))];
+  const poetsFor = song => [...writersFor(song), ...(song.sectionPoets || [])];
   const singersFor = song => song.singers || (song.singer ? [song.singer] : []);
 
   // shuffleFacets(songs) supplies the edition builder and library with the same
@@ -407,16 +409,17 @@
   const creditGroups = song => {
     const composers = splitNames(song.composer);
     const music = splitNames(song.musicDirector).filter(name => !composers.includes(name));
-    return [["Poet", [...new Set(poetsFor(song))]], ["Singer", singersFor(song)],
+    return [["Poet", writersFor(song)], ["Singer", singersFor(song)],
       ["Composer", composers], ["Music", music]];
   };
+  const nameList = names => names.length === 1 ? names[0]
+    : names.slice(0, -1).join(", ") + (names.length > 2 ? ", and " : " and ") + names.at(-1);
   const creditLine = song => {
     const rows = new Map();
     for (const [role, names] of creditGroups(song)) {
       if (!names.length) continue;
       if (names.length > 1) {
-        const list = names.slice(0, -1).join(", ") + (names.length > 2 ? ", and " : " and ") + names.at(-1);
-        rows.set(names, { label: role === "Music" ? role : role + "s", text: list });
+        rows.set(names, { label: role === "Music" ? role : role + "s", text: nameList(names) });
       } else {
         const previous = rows.get(names[0]);
         rows.set(names[0], { label: previous ? previous.label + " · " + role : role, text: names[0] });
@@ -691,6 +694,41 @@
           </div>`;
     const cards = [...listRoot.querySelectorAll(".song-card")];
     const cardsBySlug = new Map(cards.map(card => [card.dataset.songSlug, card]));
+    // Keep the default row and its accessible label free of passage credits.
+    // A filter or name search can explain the match without changing playback.
+    const passages = orderedSongs.filter(song => song.passageCredits?.length).map(song => {
+      const card = cardsBySlug.get(song.slug);
+      const link = card.querySelector(".song-card-link");
+      const label = link.getAttribute("aria-label");
+      const main = [song.title, catalogueNames(song)].flatMap(searchForms);
+      const groups = new Map();
+      for (const {title, poets} of song.passageCredits) {
+        const key = nameList(poets);
+        if (!groups.has(key)) groups.set(key, { poets, names: poets.flatMap(searchForms), titles: [] });
+        groups.get(key).titles.push(title);
+      }
+      const works = [...groups].map(([by, {poets, names, titles}]) => ({
+        poets, names, titles: titles.flatMap(searchForms),
+        text: nameList(titles.map(title => `“${title}”`)) + " by " + by,
+      }));
+      const detail = document.createElement("span");
+      detail.className = "credit";
+      return (phrases, terms) => {
+        // A shared word such as “Svāmī” or “Gurū” in the main credit must
+        // not bring in every other poet when searching for a specific person.
+        const matches = works.filter(work => work.poets.some(name => selectedPoets.has(name))
+          || phrases.some(q => work.names.some(name => name.includes(q))
+            || work.titles.some(title => title === q))
+          || terms.some(term => !main.some(field => field.includes(term))
+            && (work.names.some(name => name.includes(term)) || work.titles.some(title => title.includes(term)))));
+        const text = matches.length ? "Includes " + matches.map(work => work.text).join(" · ") : "";
+        if (detail.textContent === text) return;
+        detail.textContent = text;
+        if (text) link.querySelector(".song-copy").append(detail);
+        else detail.remove();
+        link.setAttribute("aria-label", text ? label + ", " + text : label);
+      };
+    });
     const emptyMessage = listRoot.querySelector(".library-empty");
     const queueMenu = listRoot.querySelector(".song-queue-actions");
     const queueChoices = [...queueMenu.querySelectorAll("[role=menuitem]")];
@@ -723,6 +761,9 @@
         ? `Filters: ${selections.join(" · ")}` : "Filter by subject, language, poet or singer";
       closeQueueChoices();
 
+      const phrases = searchForms(query);
+      const terms = phrases.flatMap(form => form.split(" ")).filter(term => term.length >= 3);
+      for (const update of passages) update(phrases, terms);
       const visibleSlugs = new Set(visibleSongs.map(song => song.slug));
       for (const card of cards) {
         const hidden = !visibleSlugs.has(card.dataset.songSlug);

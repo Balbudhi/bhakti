@@ -585,7 +585,14 @@ refrains and closing prayers of every āratī, medley, excerpt and adaptation.
   repeats. Oṃ Jaya Gaṅgādhara needs one notice, for the closing prayer Karpūragauraṃ
   Karuṇāvatāram. The Śirḍī services contain several independent prayers, each with its own
   title. Treat inserted shayari the same way. A brief name-call needs no notice.
-- Component poets also belong in search and the poet filter.
+- Put the poet of the titled work in `writer`, even when an invocation precedes it.
+  Keep poets of separate works in their own `sectionNotices`. A medley without a single
+  title work can have an empty `writer`. Never pool the poets of separate works as joint
+  authors. For example, Virajānanda wrote Śrī Rāmakṛṣṇa Stotra Daśakam. Vivekānanda
+  wrote the separate praṇāma that closes Robin Ganguly’s recording.
+- Component poets belong in search and the poet filter. When they match, identify
+  the work they wrote separately from the names in the byline. The playlist uses
+  the same roles as the reader header.
 
 **Notes.** Leave `sourceNote` and `note` out by default. Add one short clarification, in one
 place, only where the credit, title and text would leave a false impression. Plot summaries,

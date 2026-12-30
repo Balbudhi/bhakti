@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Śrī Rāmāñjaneya",
   "subtitle": "Hanumān",
-  "credit": "Tulsīdās & Somayajula Murty · S. P. Balasubrahmanyam & Usha Raj & P. Unnikrishnan & K. Lalitha · D. V. Ramani",
+  "credit": "S. P. Balasubrahmanyam & Usha Raj & P. Unnikrishnan & K. Lalitha · D. V. Ramani",
   "pageCredit": "S. P. Balasubrahmanyam & Usha Raj & P. Unnikrishnan & K. Lalitha",
-  "writer": "Tulsīdās & Somayajula Murty",
+  "writer": "",
   "singer": "S. P. Balasubrahmanyam & Usha Raj & P. Unnikrishnan & K. Lalitha",
   "composer": "D. V. Ramani",
   "languages": [

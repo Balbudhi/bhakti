@@ -1,10 +1,9 @@
 window.SONG_META = {
   "title": "Kṣīrābdhiśayana — Śrībhāṣya Maṅgala",
   "subtitle": "Viṣṇu",
-  "credit": "Pedda Tirumalācārya & Rāmānuja",
-  "pageCredit": "Pedda Tirumalācārya & Rāmānuja",
-  "writer": "Pedda Tirumalācārya & Rāmānuja",
-  "writerAttribution": "Poet (part)",
+  "credit": "",
+  "pageCredit": "",
+  "writer": "",
   "translator": "",
   "translatorAttribution": "",
   "singer": "",

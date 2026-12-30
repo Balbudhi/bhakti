@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Re Man Kṛṣṇa Nām",
   "subtitle": "Kṛṣṇa",
-  "credit": "Anup Jalota · Salil Chowdhury",
+  "credit": "Sūrdās · Anup Jalota · Salil Chowdhury",
   "pageCredit": "Anup Jalota",
-  "writer": "",
+  "writer": "Sūrdās",
   "singer": "Anup Jalota",
   "composer": "Salil Chowdhury",
   "languages": [

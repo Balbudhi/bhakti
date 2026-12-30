@@ -108,11 +108,16 @@ function setup(slug) {
     let next = node.nextElementSibling;
     if (next?.matches(".structural-marker")) next = next.nextElementSibling;
     assert.equal(next?.id, `ln-${index}-${window.SONG_SEQUENCE[index].ref}`, slug + ": notice misplaced");
-    for (const poet of node.querySelectorAll(".source-notice-poet")) {
-      assert.equal(poet.firstElementChild.textContent, "Poet", slug);
-      assert.ok(song.sectionPoets.includes(poet.lastChild.textContent), slug);
-      assert.equal(poet.lastChild.dataset.libraryKind, "poet", slug);
-      assert.equal(poet.lastChild.dataset.tag, poet.lastChild.textContent, slug);
+    const poets = (expected.poet || "").split(/\s*(?:·|;|&|,|\band\b)\s*/iu).filter(Boolean);
+    const rows = node.querySelectorAll(".source-notice-poet");
+    assert.equal(rows.length, poets.length ? 1 : 0, slug);
+    if (poets.length) {
+      const label = poets.length > 1 ? "Poets" : "Poet";
+      assert.equal(rows[0].firstElementChild.textContent, label, slug);
+      assert.equal(rows[0].textContent, label + new Intl.ListFormat("en-US").format(poets), slug);
+      assert.deepEqual(Array.from(rows[0].querySelectorAll('[data-library-kind="poet"]'),
+        button => button.dataset.tag), poets, slug);
+      for (const poet of poets) assert.ok(song.sectionPoets.includes(poet), slug);
     }
   });
   if (slug === "sai-tere-charnon-ki") {

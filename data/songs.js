@@ -117,6 +117,14 @@ window.BHAKTI_SONGS = [
       "Mangesh Kangane",
       "Ādi Śaṅkarācārya"
     ],
+    "passageCredits": [
+      {
+        "title": "Mahiṣāsuramardinī Stotram",
+        "poets": [
+          "Ādi Śaṅkarācārya"
+        ]
+      }
+    ],
     "subtitle": "Śakti",
     "queueNumber": 833
   },
@@ -203,6 +211,34 @@ window.BHAKTI_SONGS = [
       "Bandhu",
       "Śrutabandhu",
       "Viprabandhu"
+    ],
+    "passageCredits": [
+      {
+        "title": "Gaṇānāṃ Tvā",
+        "poets": [
+          "Gṛtsamada"
+        ]
+      },
+      {
+        "title": "Mahāmṛtyuñjaya Mantra",
+        "poets": [
+          "Vasiṣṭha"
+        ]
+      },
+      {
+        "title": "Tam U Ṣṭuhi",
+        "poets": [
+          "Atri Bhauma"
+        ]
+      },
+      {
+        "title": "Ayaṃ Me Hastaḥ",
+        "poets": [
+          "Bandhu",
+          "Śrutabandhu",
+          "Viprabandhu"
+        ]
+      }
     ],
     "subtitle": "Śiva",
     "queueNumber": 914
@@ -318,6 +354,20 @@ window.BHAKTI_SONGS = [
     "sectionPoets": [
       "Nāmadev",
       "Ādi Śaṅkarācārya"
+    ],
+    "passageCredits": [
+      {
+        "title": "Ghālīn Loṭāṅgaṇ",
+        "poets": [
+          "Nāmadev"
+        ]
+      },
+      {
+        "title": "Acyutāṣṭakam · 1",
+        "poets": [
+          "Ādi Śaṅkarācārya"
+        ]
+      }
     ],
     "writerAttribution": "Poet (Hindi verses)",
     "subtitle": "Gaṇeśa",
@@ -815,6 +865,14 @@ window.BHAKTI_SONGS = [
     ],
     "sectionPoets": [
       "Tulsīdās"
+    ],
+    "passageCredits": [
+      {
+        "title": "Varū̃ Śambhu Na Ta Rahū̃ Kũvārī",
+        "poets": [
+          "Tulsīdās"
+        ]
+      }
     ],
     "subtitle": "Śiva",
     "queueNumber": 414
@@ -1341,6 +1399,20 @@ window.BHAKTI_SONGS = [
       "Gurū Arjan",
       "Bullhe Śāh"
     ],
+    "passageCredits": [
+      {
+        "title": "Jit Biṭharāve Tit Hī Baiṭhūṃ",
+        "poets": [
+          "Mīrābāī"
+        ]
+      },
+      {
+        "title": "Nā Maiṃ Sohṇī Nā Guṇ Palle",
+        "poets": [
+          "Bullhe Śāh"
+        ]
+      }
+    ],
     "subtitle": "Gurbāṇī",
     "queueNumber": 634
   },
@@ -1411,7 +1483,7 @@ window.BHAKTI_SONGS = [
     "slug": "re-man-krishna-naam",
     "queueId": "d5768c5b",
     "title": "Re Man Kṛṣṇa Nām",
-    "credit": "Anup Jalota · Salil Chowdhury",
+    "credit": "Sūrdās · Anup Jalota · Salil Chowdhury",
     "languageTags": [
       "Braj",
       "Hindi"
@@ -1426,7 +1498,7 @@ window.BHAKTI_SONGS = [
       "Re Man Krsna Nam",
       "Krsna"
     ],
-    "writer": "",
+    "writer": "Sūrdās",
     "singer": "Anup Jalota",
     "composer": "Salil Chowdhury",
     "audioSources": [
@@ -3203,6 +3275,14 @@ window.BHAKTI_SONGS = [
     "sectionPoets": [
       "Vyāsa"
     ],
+    "passageCredits": [
+      {
+        "title": "Sarvamaṅgalamāṅgalye",
+        "poets": [
+          "Vyāsa"
+        ]
+      }
+    ],
     "subtitle": "Śakti",
     "queueNumber": 661
   },
@@ -3295,7 +3375,7 @@ window.BHAKTI_SONGS = [
     "slug": "jai-raghunandan-jai-sitaram",
     "queueId": "7a201228",
     "title": "Jay Raghunandan Jay Siyārām",
-    "credit": "Asha Bhosle & Mohammed Rafi · Ravi",
+    "credit": "Shakeel Badayuni · Asha Bhosle & Mohammed Rafi · Ravi",
     "languageTags": [
       "Hindi",
       "Sanskrit"
@@ -3318,7 +3398,7 @@ window.BHAKTI_SONGS = [
       "Sita",
       "Sakti"
     ],
-    "writer": "",
+    "writer": "Shakeel Badayuni",
     "singer": "Asha Bhosle & Mohammed Rafi",
     "composer": "Ravi",
     "audioSources": [
@@ -4102,6 +4182,26 @@ window.BHAKTI_SONGS = [
     "sectionPoets": [
       "Kausar Barelvi"
     ],
+    "passageCredits": [
+      {
+        "title": "Jitnā Diyā Sarkār Ne",
+        "poets": [
+          "Kausar Barelvi"
+        ]
+      },
+      {
+        "title": "Jo Munkar Hai Unkī Atāoṃ Kā",
+        "poets": [
+          "Kausar Barelvi"
+        ]
+      },
+      {
+        "title": "Ġaur To Kar Śyām Kī Tujh Par",
+        "poets": [
+          "Kausar Barelvi"
+        ]
+      }
+    ],
     "musicDirector": "Balram Gupta",
     "subtitle": "Sanwariya Le Chal Parli Paar",
     "queueNumber": 410
@@ -4360,7 +4460,7 @@ window.BHAKTI_SONGS = [
     "slug": "re-man-aiso-kar-sanyasa",
     "queueId": "6cb868a8",
     "title": "Re Man Aiso Kari Sannyāsā",
-    "credit": "Gurū Arjan & Gurū Gobind Siṅgh · Bhai Balbir Singh Ji",
+    "credit": "Gurū Gobind Siṅgh · Bhai Balbir Singh Ji",
     "languageTags": [
       "Braj",
       "Punjabi",
@@ -4385,7 +4485,7 @@ window.BHAKTI_SONGS = [
       "Guru Gobind",
       "Guru Govind Singh"
     ],
-    "writer": "Gurū Arjan & Gurū Gobind Siṅgh",
+    "writer": "Gurū Gobind Siṅgh",
     "singer": "Bhai Balbir Singh Ji",
     "composer": "Bhai Balbir Singh Ji",
     "audioSources": [
@@ -4402,7 +4502,26 @@ window.BHAKTI_SONGS = [
       "Gurū Arjan",
       "Gurū Gobind Siṅgh"
     ],
-    "writerAttribution": "Poet (part)",
+    "passageCredits": [
+      {
+        "title": "Ḍaṇḍaut Bandan Anik Bār",
+        "poets": [
+          "Gurū Arjan"
+        ]
+      },
+      {
+        "title": "Phirat Phirat Prabh Āiā",
+        "poets": [
+          "Gurū Arjan"
+        ]
+      },
+      {
+        "title": "He Prān Nāth Gobindah",
+        "poets": [
+          "Gurū Arjan"
+        ]
+      }
+    ],
     "queueNumber": 296
   },
   {
@@ -5158,6 +5277,14 @@ window.BHAKTI_SONGS = [
       "Gurū Rām Dās",
       "Gurū Arjan"
     ],
+    "passageCredits": [
+      {
+        "title": "Sevak Sikh Pūjaṇ Sabhi Āvahi",
+        "poets": [
+          "Gurū Rām Dās"
+        ]
+      }
+    ],
     "subtitle": "Gurbāṇī",
     "queueNumber": 631
   },
@@ -5250,7 +5377,7 @@ window.BHAKTI_SONGS = [
     "slug": "mera-man-lochai",
     "queueId": "03b91d44",
     "title": "Merā Manu Locai",
-    "credit": "Gurū Arjan & Gurū Rām Dās & Kabīr · Bhai Nirmal Singh Khalsa",
+    "credit": "Gurū Arjan · Bhai Nirmal Singh Khalsa",
     "languageTags": [
       "Punjabi"
     ],
@@ -5283,7 +5410,7 @@ window.BHAKTI_SONGS = [
       "Sant Kabir",
       "Bhagat Kabir"
     ],
-    "writer": "Gurū Arjan · Gurū Rām Dās · Kabīr",
+    "writer": "Gurū Arjan",
     "singer": "Bhai Nirmal Singh Khalsa",
     "composer": "Bhai Nirmal Singh Khalsa",
     "audioSources": [
@@ -5301,7 +5428,20 @@ window.BHAKTI_SONGS = [
       "Gurū Rām Dās",
       "Kabīr"
     ],
-    "writerAttribution": "Poet (part)",
+    "passageCredits": [
+      {
+        "title": "Antari Piāsa Uṭhī Prabha Kerī",
+        "poets": [
+          "Gurū Rām Dās"
+        ]
+      },
+      {
+        "title": "Panthu Nihārai Kāmanī",
+        "poets": [
+          "Kabīr"
+        ]
+      }
+    ],
     "queueNumber": 255
   },
   {
@@ -6241,7 +6381,7 @@ window.BHAKTI_SONGS = [
     "slug": "raghuvar-tum-to-meri-laaj",
     "queueId": "fd7ff213",
     "title": "Raghuvar Tumko Merī Lāj",
-    "credit": "Bhimsen Joshi · Jaidev",
+    "credit": "Tulsīdās · Bhimsen Joshi · Jaidev",
     "languageTags": [
       "Hindi",
       "Braj"
@@ -6256,7 +6396,7 @@ window.BHAKTI_SONGS = [
       "Raghuvar Tumko Meri Laj",
       "Rama"
     ],
-    "writer": "",
+    "writer": "Tulsīdās",
     "singer": "Bhimsen Joshi",
     "composer": "Jaidev",
     "audioSources": [
@@ -7682,6 +7822,26 @@ window.BHAKTI_SONGS = [
     "sectionPoets": [
       "Vyāsa"
     ],
+    "passageCredits": [
+      {
+        "title": "Guru Gītā",
+        "poets": [
+          "Vyāsa"
+        ]
+      },
+      {
+        "title": "Yā Devī Sarvabhūteṣu",
+        "poets": [
+          "Vyāsa"
+        ]
+      },
+      {
+        "title": "Nārāyaṇī Stuti",
+        "poets": [
+          "Vyāsa"
+        ]
+      }
+    ],
     "subtitle": "Gaṇeśa",
     "queueNumber": 816
   },
@@ -7767,7 +7927,7 @@ window.BHAKTI_SONGS = [
     "slug": "piththa-pirai-soodi",
     "queueId": "7816b268",
     "title": "Pittāp Piṟai Cūṭī",
-    "credit": "Cuntarar & Cēkkiḻār · Dharmapuram P. Swaminathan",
+    "credit": "Cuntarar · Dharmapuram P. Swaminathan",
     "languageTags": [
       "Tamil"
     ],
@@ -7781,7 +7941,7 @@ window.BHAKTI_SONGS = [
       "Sekkizhar",
       "Pittā Piṟai Cūṭī"
     ],
-    "writer": "Cuntarar & Cēkkiḻār",
+    "writer": "Cuntarar",
     "singer": "Dharmapuram P. Swaminathan",
     "composer": "Cuntarar",
     "audioSources": [
@@ -7798,7 +7958,14 @@ window.BHAKTI_SONGS = [
       "Cēkkiḻār",
       "Cuntarar"
     ],
-    "writerAttribution": "Poet (part)",
+    "passageCredits": [
+      {
+        "title": "Periyapurāṇam",
+        "poets": [
+          "Cēkkiḻār"
+        ]
+      }
+    ],
     "queueNumber": 288
   },
   {
@@ -7876,6 +8043,14 @@ window.BHAKTI_SONGS = [
     ],
     "sectionPoets": [
       "Vyāsa"
+    ],
+    "passageCredits": [
+      {
+        "title": "Dhyānamūlaṃ Gururmūrtiḥ",
+        "poets": [
+          "Vyāsa"
+        ]
+      }
     ],
     "subtitle": "Guru",
     "queueNumber": 725
@@ -8261,6 +8436,14 @@ window.BHAKTI_SONGS = [
     "sectionPoets": [
       "Akbar Allāhābādī",
       "Amīr Khusrau"
+    ],
+    "passageCredits": [
+      {
+        "title": "Falsafī Ko",
+        "poets": [
+          "Akbar Allāhābādī"
+        ]
+      }
     ],
     "musicDirector": "Muhammad Ashfa & Muhammad Nawab Kallan",
     "subtitle": "Nizāmuddīn Auliyā",
@@ -9269,7 +9452,7 @@ window.BHAKTI_SONGS = [
     "slug": "mahaganesha-pancharatna-stotram",
     "queueId": "833bd63a",
     "title": "Śrī Mahāgaṇeśa Pañcaratna Stotram",
-    "credit": "Ādi Śaṅkarācārya & Saccidānanda Śivābhinava Nṛsiṃha Bhāratī · Gautham Baradwaj & G. Gayathri Devi & Saindhavi & Priya & R. Shruti · Stephen Devassy",
+    "credit": "Ādi Śaṅkarācārya · Gautham Baradwaj & G. Gayathri Devi & Saindhavi & Priya & R. Shruti · Stephen Devassy",
     "languageTags": [
       "Sanskrit"
     ],
@@ -9292,7 +9475,7 @@ window.BHAKTI_SONGS = [
       "Adi Sankaracarya & Saccidananda Sivabhinava Nrsimha Bharati",
       "Ganesa"
     ],
-    "writer": "Ādi Śaṅkarācārya & Saccidānanda Śivābhinava Nṛsiṃha Bhāratī",
+    "writer": "Ādi Śaṅkarācārya",
     "singer": "Gautham Baradwaj & G. Gayathri Devi & Saindhavi & Priya & R. Shruti",
     "composer": "Stephen Devassy",
     "audioSources": [
@@ -9307,6 +9490,17 @@ window.BHAKTI_SONGS = [
       "Saindhavi",
       "Priya",
       "R. Shruti"
+    ],
+    "sectionPoets": [
+      "Saccidānanda Śivābhinava Nṛsiṃha Bhāratī"
+    ],
+    "passageCredits": [
+      {
+        "title": "Gaṇādhipa Pañcaratna",
+        "poets": [
+          "Saccidānanda Śivābhinava Nṛsiṃha Bhāratī"
+        ]
+      }
     ],
     "subtitle": "Gaṇeśa",
     "queueNumber": 778
@@ -9484,6 +9678,20 @@ window.BHAKTI_SONGS = [
       "Gṛtsamada",
       "Gotama Rāhūgaṇa",
       "Gaṇaka Ṛṣi"
+    ],
+    "passageCredits": [
+      {
+        "title": "Gaṇānāṃ Tvā",
+        "poets": [
+          "Gṛtsamada"
+        ]
+      },
+      {
+        "title": "Bhadraṃ Karṇebhiḥ",
+        "poets": [
+          "Gotama Rāhūgaṇa"
+        ]
+      }
     ],
     "subtitle": "Gaṇeśa",
     "queueNumber": 844
@@ -10018,7 +10226,7 @@ window.BHAKTI_SONGS = [
     "slug": "jo-kachu-sankat-hoye-hamaro",
     "queueId": "57e8dd36",
     "title": "Jo Kachu Saṅkaṭa Hoe Hamāro",
-    "credit": "Tulsīdās · Hari Om Sharan · Murli Manohar Swarup",
+    "credit": "Hari Om Sharan · Murli Manohar Swarup",
     "languageTags": [
       "Awadhi"
     ],
@@ -10043,7 +10251,7 @@ window.BHAKTI_SONGS = [
       "Shakti",
       "Sakti"
     ],
-    "writer": "Tulsīdās",
+    "writer": "",
     "singer": "Hari Om Sharan",
     "composer": "Murli Manohar Swarup",
     "audioSources": [
@@ -10055,7 +10263,14 @@ window.BHAKTI_SONGS = [
     "sectionPoets": [
       "Tulsīdās"
     ],
-    "writerAttribution": "Poet (opening verse)",
+    "passageCredits": [
+      {
+        "title": "Saṅkaṭamocana Hanumānāṣṭaka",
+        "poets": [
+          "Tulsīdās"
+        ]
+      }
+    ],
     "subtitle": "Hanumān",
     "queueNumber": 101
   },
@@ -10152,6 +10367,14 @@ window.BHAKTI_SONGS = [
     ],
     "sectionPoets": [
       "Tulsīdās"
+    ],
+    "passageCredits": [
+      {
+        "title": "Maṅgala Mūrati Māruta Nandana",
+        "poets": [
+          "Tulsīdās"
+        ]
+      }
     ],
     "subtitle": "Hanumān",
     "queueNumber": 126
@@ -10883,7 +11106,7 @@ window.BHAKTI_SONGS = [
       "Bhav Par Karo Bhagavan",
       "Rama"
     ],
-    "writer": "",
+    "writer": "Hari Om Sharan",
     "singer": "Hari Om Sharan",
     "composer": "Murli Manohar Swarup",
     "audioSources": [
@@ -10899,6 +11122,14 @@ window.BHAKTI_SONGS = [
     "sectionPoets": [
       "Tulsīdās",
       "Hari Om Sharan"
+    ],
+    "passageCredits": [
+      {
+        "title": "Rāmacaritamānasa",
+        "poets": [
+          "Tulsīdās"
+        ]
+      }
     ],
     "subtitle": "Rāma",
     "queueNumber": 457
@@ -10937,7 +11168,7 @@ window.BHAKTI_SONGS = [
     "slug": "prem-sahit-sab-bolo-kirtan",
     "queueId": "eb2b5c37",
     "title": "Prema Sahita Saba Mila Ke Bolo",
-    "credit": "Tulsīdās · Sūrdās · Mīrābāī · Hari Om Sharan · Murli Manohar Swarup",
+    "credit": "Hari Om Sharan · Murli Manohar Swarup",
     "languageTags": [
       "Hindi",
       "Awadhi",
@@ -10961,7 +11192,7 @@ window.BHAKTI_SONGS = [
       "Prem Sahit Sab Bolo Kirtan",
       "Prem Sahit Sab Bolo Kīrtan"
     ],
-    "writer": "Tulsīdās · Sūrdās · Mīrābāī",
+    "writer": "",
     "singer": "Hari Om Sharan",
     "composer": "Murli Manohar Swarup",
     "audioSources": [
@@ -10975,7 +11206,26 @@ window.BHAKTI_SONGS = [
       "Sūrdās",
       "Mīrābāī"
     ],
-    "writerAttribution": "Poet (part)",
+    "passageCredits": [
+      {
+        "title": "Rāmacaritamānasa · Kiṣkindhākāṇḍa",
+        "poets": [
+          "Tulsīdās"
+        ]
+      },
+      {
+        "title": "Dīnana Dukha Harana Deva",
+        "poets": [
+          "Sūrdās"
+        ]
+      },
+      {
+        "title": "Mere To Giradhara Gopāla",
+        "poets": [
+          "Mīrābāī"
+        ]
+      }
+    ],
     "subtitle": "Rāma",
     "queueNumber": 167
   },
@@ -11217,6 +11467,14 @@ window.BHAKTI_SONGS = [
     "sectionPoets": [
       "Vyāsa",
       "Balbir Nirdosh"
+    ],
+    "passageCredits": [
+      {
+        "title": "Devīmāhātmyam · 5",
+        "poets": [
+          "Vyāsa"
+        ]
+      }
     ],
     "writerAttribution": "Poet (bhajan)",
     "subtitle": "Durgā Vandanā",
@@ -12957,7 +13215,7 @@ window.BHAKTI_SONGS = [
     "slug": "jai-jai-durge-aad-bhavani",
     "queueId": "2b91dc49",
     "title": "Jai Jai Durge Ād Bhavānī",
-    "credit": "Caman & Madan Dās · Jaipal Ji",
+    "credit": "Jaipal Ji",
     "languageTags": [
       "Punjabi",
       "Hindi"
@@ -12979,7 +13237,7 @@ window.BHAKTI_SONGS = [
       "Mata Vaishno Devi",
       "Chaman"
     ],
-    "writer": "Caman & Madan Dās",
+    "writer": "",
     "singer": "Jaipal Ji",
     "composer": "",
     "audioSources": [
@@ -12992,7 +13250,20 @@ window.BHAKTI_SONGS = [
       "Madan Dās",
       "Caman"
     ],
-    "writerAttribution": "Poet (part)",
+    "passageCredits": [
+      {
+        "title": "Tū Śerāvālī Jagajananī",
+        "poets": [
+          "Madan Dās"
+        ]
+      },
+      {
+        "title": "Janam Janam De Mahāmūrakh",
+        "poets": [
+          "Caman"
+        ]
+      }
+    ],
     "subtitle": "Śakti",
     "queueNumber": 382
   },
@@ -13188,6 +13459,14 @@ window.BHAKTI_SONGS = [
     "sectionPoets": [
       "Tulsīdās",
       "Manoj Muntashir Shukla"
+    ],
+    "passageCredits": [
+      {
+        "title": "Rāmacaritamānasa · Bālakāṇḍa",
+        "poets": [
+          "Tulsīdās"
+        ]
+      }
     ],
     "subtitle": "Rāma",
     "queueNumber": 467
@@ -13603,7 +13882,7 @@ window.BHAKTI_SONGS = [
     "slug": "rama-neela-megha-syama",
     "queueId": "f8ed341e",
     "title": "Rāma Nīla Mēgha Śyāma",
-    "credit": "Kalyanam Raghuramaiah · K. V. Mahadevan",
+    "credit": "Gabbita Venkata Rao · Kalyanam Raghuramaiah · K. V. Mahadevan",
     "languageTags": [
       "Telugu",
       "Sanskrit"
@@ -13622,7 +13901,7 @@ window.BHAKTI_SONGS = [
       "Rama Nila Megha Syama",
       "Rama"
     ],
-    "writer": "",
+    "writer": "Gabbita Venkata Rao",
     "singer": "Kalyanam Raghuramaiah",
     "composer": "K. V. Mahadevan",
     "audioSources": [
@@ -14031,6 +14310,14 @@ window.BHAKTI_SONGS = [
       "Tulsīdās",
       "P. K. Mishra"
     ],
+    "passageCredits": [
+      {
+        "title": "Raghukul Rīti",
+        "poets": [
+          "Tulsīdās"
+        ]
+      }
+    ],
     "musicDirector": "Vanraj Bhatia",
     "subtitle": "Rāma",
     "queueNumber": 480
@@ -14076,7 +14363,7 @@ window.BHAKTI_SONGS = [
     "slug": "ham-katha-sunate",
     "queueId": "ecf3c7a3",
     "title": "Ham Kathā Sunāte",
-    "credit": "Kavita Krishnamurthy & Hemlata & Ravindra Jain",
+    "credit": "Ravindra Jain · Kavita Krishnamurthy · Hemlata",
     "languageTags": [
       "Hindi",
       "Sanskrit"
@@ -14099,7 +14386,7 @@ window.BHAKTI_SONGS = [
       "Sita",
       "Sakti"
     ],
-    "writer": "",
+    "writer": "Ravindra Jain",
     "singer": "Kavita Krishnamurthy & Hemlata & Ravindra Jain",
     "composer": "Ravindra Jain",
     "audioSources": [
@@ -14474,6 +14761,61 @@ window.BHAKTI_SONGS = [
     ],
     "subtitle": "Nirguṇa",
     "queueNumber": 641
+  },
+  {
+    "slug": "ksirabdhisayana-sribhasya-mangala",
+    "queueId": "5d5a2abb",
+    "title": "Kṣīrābdhiśayana — Śrībhāṣya Maṅgala",
+    "credit": "",
+    "languageTags": [
+      "Telugu",
+      "Sanskrit"
+    ],
+    "subjectTags": [
+      "Viṣṇu",
+      "Veṅkaṭeśa"
+    ],
+    "searchAliases": [
+      "Kshirabdhishayana — Shribhashya Mangala",
+      "Vishnu",
+      "Visnu",
+      "Pedda Tirumalacarya & Ramanuja",
+      "Vengkatesha",
+      "Venkatesa",
+      "Kshirabdhi Shayana",
+      "Sri Bhashya Mangala",
+      "Pedda Tirumalacharya",
+      "Ramanuja"
+    ],
+    "writer": "",
+    "singer": "",
+    "composer": "",
+    "audioSources": [
+      {
+        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ksirabdhisayana-sribhasya-mangala-7d4472d93e308d536dc9b9678880b749a57be9bff06f1721c0e26731c3867254.mp3",
+        "type": "audio/mpeg"
+      }
+    ],
+    "sectionPoets": [
+      "Pedda Tirumalācārya",
+      "Rāmānuja"
+    ],
+    "passageCredits": [
+      {
+        "title": "Kṣīrābdhiśayana",
+        "poets": [
+          "Pedda Tirumalācārya"
+        ]
+      },
+      {
+        "title": "Śrībhāṣya Maṅgala",
+        "poets": [
+          "Rāmānuja"
+        ]
+      }
+    ],
+    "subtitle": "Viṣṇu",
+    "queueNumber": 335
   },
   {
     "slug": "akhan-kholan-te-muhon-bolan",
@@ -16216,6 +16558,14 @@ window.BHAKTI_SONGS = [
       "Gotama Rāhūgaṇa",
       "Gaṇaka Ṛṣi"
     ],
+    "passageCredits": [
+      {
+        "title": "Bhadraṃ Karṇebhiḥ",
+        "poets": [
+          "Gotama Rāhūgaṇa"
+        ]
+      }
+    ],
     "subtitle": "Gaṇeśa",
     "queueNumber": 842
   },
@@ -17618,6 +17968,26 @@ window.BHAKTI_SONGS = [
       "ʿAbd al-Quddūs Gangohī",
       "Kabīr"
     ],
+    "passageCredits": [
+      {
+        "title": "Na Fanā Merī Na Baqā Merī",
+        "poets": [
+          "Shakeel Badayuni"
+        ]
+      },
+      {
+        "title": "Fanā Kaisī, Baqā Kaisī",
+        "poets": [
+          "Amīr Mīnāʻī"
+        ]
+      },
+      {
+        "title": "Guft Quddūs-e Faqīr",
+        "poets": [
+          "ʿAbd al-Quddūs Gangohī"
+        ]
+      }
+    ],
     "writerAttribution": "Poet (main song)",
     "musicDirector": "Nasir Hasan",
     "subtitle": "Nirguṇa",
@@ -18010,6 +18380,14 @@ window.BHAKTI_SONGS = [
     "sectionPoets": [
       "Kabīr",
       "Manoj Kumar"
+    ],
+    "passageCredits": [
+      {
+        "title": "Avval Allāh Nūr Upāyā",
+        "poets": [
+          "Kabīr"
+        ]
+      }
     ],
     "subtitle": "Shirdi Ke Sai Baba (1977)",
     "queueNumber": 400
@@ -18608,6 +18986,26 @@ window.BHAKTI_SONGS = [
       "Tufail Hoshiarpuri",
       "Kabīr",
       "Sūrdās"
+    ],
+    "passageCredits": [
+      {
+        "title": "Kāṭūṅ Torī Coṅc",
+        "poets": [
+          "Mīrābāī"
+        ]
+      },
+      {
+        "title": "Piyā, In Nainan Meñ",
+        "poets": [
+          "Kabīr"
+        ]
+      },
+      {
+        "title": "Hāth Chhuṛāvat Jāt Ho",
+        "poets": [
+          "Sūrdās"
+        ]
+      }
     ],
     "writerAttribution": "Poet (main poem)",
     "subtitle": "Rāma · Kṛṣṇa",
@@ -19314,7 +19712,7 @@ window.BHAKTI_SONGS = [
     "slug": "mata-kalika-jasraj",
     "queueId": "096ad175",
     "title": "Mātā Kālikā",
-    "credit": "Pandit Jasraj & Tripti Mukherjee · Pandit Maniram · Kedar Pandit",
+    "credit": "Maharana Jayvantsinghji Ranamalsinghji · Pandit Jasraj & Tripti Mukherjee · Pandit Maniram · Kedar Pandit",
     "languageTags": [
       "Sanskrit",
       "Hindi",
@@ -19332,7 +19730,7 @@ window.BHAKTI_SONGS = [
       "Sakti",
       "Kali"
     ],
-    "writer": "",
+    "writer": "Maharana Jayvantsinghji Ranamalsinghji",
     "singer": "Pandit Jasraj & Tripti Mukherjee",
     "composer": "Pandit Maniram",
     "audioSources": [
@@ -19352,6 +19750,14 @@ window.BHAKTI_SONGS = [
     "sectionPoets": [
       "Maharana Jayvantsinghji Ranamalsinghji",
       "Vyāsa"
+    ],
+    "passageCredits": [
+      {
+        "title": "Yā Devī Sarvabhūteṣu",
+        "poets": [
+          "Vyāsa"
+        ]
+      }
     ],
     "musicDirector": "Kedar Pandit",
     "subtitle": "Śakti",
@@ -20492,48 +20898,6 @@ window.BHAKTI_SONGS = [
     "queueNumber": 627
   },
   {
-    "slug": "ksirabdhisayana-sribhasya-mangala",
-    "queueId": "5d5a2abb",
-    "title": "Kṣīrābdhiśayana — Śrībhāṣya Maṅgala",
-    "credit": "Pedda Tirumalācārya & Rāmānuja",
-    "languageTags": [
-      "Telugu",
-      "Sanskrit"
-    ],
-    "subjectTags": [
-      "Viṣṇu",
-      "Veṅkaṭeśa"
-    ],
-    "searchAliases": [
-      "Kshirabdhishayana — Shribhashya Mangala",
-      "Vishnu",
-      "Visnu",
-      "Pedda Tirumalacarya & Ramanuja",
-      "Vengkatesha",
-      "Venkatesa",
-      "Kshirabdhi Shayana",
-      "Sri Bhashya Mangala",
-      "Pedda Tirumalacharya",
-      "Ramanuja"
-    ],
-    "writer": "Pedda Tirumalācārya & Rāmānuja",
-    "singer": "",
-    "composer": "",
-    "audioSources": [
-      {
-        "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/ksirabdhisayana-sribhasya-mangala-7d4472d93e308d536dc9b9678880b749a57be9bff06f1721c0e26731c3867254.mp3",
-        "type": "audio/mpeg"
-      }
-    ],
-    "sectionPoets": [
-      "Pedda Tirumalācārya",
-      "Rāmānuja"
-    ],
-    "writerAttribution": "Poet (part)",
-    "subtitle": "Viṣṇu",
-    "queueNumber": 335
-  },
-  {
     "slug": "prabhuji-karo-sahay",
     "queueId": "ea8b65bb",
     "title": "Prabhujī Karo Sahāy",
@@ -20843,6 +21207,14 @@ window.BHAKTI_SONGS = [
       "Kishore Gagare",
       "Jayshree Medhi"
     ],
+    "passageCredits": [
+      {
+        "title": "Dātā Ek Sāī",
+        "poets": [
+          "Hari Om Sharan"
+        ]
+      }
+    ],
     "writerAttribution": "Poet (adaptation)",
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 38
@@ -21130,6 +21502,20 @@ window.BHAKTI_SONGS = [
       "Kabīr",
       "Anup Jalota"
     ],
+    "passageCredits": [
+      {
+        "title": "Jaba Hama Jahāṃ Meṃ Paidā Hue",
+        "poets": [
+          "Kabīr"
+        ]
+      },
+      {
+        "title": "Merā Jīvan Tere Havāle",
+        "poets": [
+          "Anup Jalota"
+        ]
+      }
+    ],
     "writerAttribution": "Poet (adaptation)",
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 141
@@ -21350,6 +21736,14 @@ window.BHAKTI_SONGS = [
       "Kabīr",
       "Anand Kumar"
     ],
+    "passageCredits": [
+      {
+        "title": "Jāko Rākhe Sāīyāṃ",
+        "poets": [
+          "Kabīr"
+        ]
+      }
+    ],
     "writerAttribution": "Poet (bhajan)",
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 184
@@ -21470,7 +21864,7 @@ window.BHAKTI_SONGS = [
     "slug": "shree-sai-aarti",
     "queueId": "2b47c991",
     "title": "Āratī Sāī Bābā",
-    "credit": "Pramod Medhi",
+    "credit": "Mādhavrao Vāmanrao Adkar · Pramod Medhi",
     "languageTags": [
       "Hindi",
       "Sanskrit"
@@ -21485,7 +21879,7 @@ window.BHAKTI_SONGS = [
       "Krsna",
       "Pramod Medhi"
     ],
-    "writer": "",
+    "writer": "Mādhavrao Vāmanrao Adkar",
     "singer": "Pramod Medhi",
     "composer": "",
     "audioSources": [
@@ -21502,6 +21896,20 @@ window.BHAKTI_SONGS = [
       "Mādhavrao Vāmanrao Adkar",
       "Upāsanī Bābā Mahārāj",
       "Ādi Śaṅkarācārya"
+    ],
+    "passageCredits": [
+      {
+        "title": "Śrī Sāīnātha Mahimna Stotram · 9–15",
+        "poets": [
+          "Upāsanī Bābā Mahārāj"
+        ]
+      },
+      {
+        "title": "Karacaraṇakṛtam",
+        "poets": [
+          "Ādi Śaṅkarācārya"
+        ]
+      }
     ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 204
@@ -21654,6 +22062,98 @@ window.BHAKTI_SONGS = [
       "Mohanirāj Paṇḍit",
       "Upāsanī Bābā Mahārāj"
     ],
+    "passageCredits": [
+      {
+        "title": "Śrī Sāīnātha Prabhātāṣṭaka",
+        "poets": [
+          "Kṛṣṇa Jogīśvara Bhīṣma"
+        ]
+      },
+      {
+        "title": "Sāī Raham Nazar Karnā",
+        "poets": [
+          "Dās Gaṇū Mahārāj"
+        ]
+      },
+      {
+        "title": "Raham Nazar Karo",
+        "poets": [
+          "Dās Gaṇū Mahārāj"
+        ]
+      },
+      {
+        "title": "Tujhe Kyā Dū̃ Sā̃vare",
+        "poets": [
+          "Janābāī"
+        ]
+      },
+      {
+        "title": "Śrī Sadguru Bābā Sāī Ho",
+        "poets": [
+          "Kṛṣṇa Jogīśvara Bhīṣma"
+        ]
+      },
+      {
+        "title": "Pañcāratī",
+        "poets": [
+          "Kṛṣṇa Jogīśvara Bhīṣma"
+        ]
+      },
+      {
+        "title": "Āratī Sāī Bābā",
+        "poets": [
+          "Mādhavrao Vāmanrao Adkar"
+        ]
+      },
+      {
+        "title": "Jaya Deva Datta Avadhūta",
+        "poets": [
+          "Kṛṣṇa Jogīśvara Bhīṣma"
+        ]
+      },
+      {
+        "title": "Śirḍī Merā Paṇḍharpur",
+        "poets": [
+          "Dās Gaṇū Mahārāj"
+        ]
+      },
+      {
+        "title": "Sāṣṭāṅga Naman",
+        "poets": [
+          "Nāmadev"
+        ]
+      },
+      {
+        "title": "Acyutāṣṭakam · 1",
+        "poets": [
+          "Ādi Śaṅkarācārya"
+        ]
+      },
+      {
+        "title": "Mantrapuṣpāñjali · Puruṣa Sūkta",
+        "poets": [
+          "Nārāyaṇa Ṛṣi"
+        ]
+      },
+      {
+        "title": "Namaskārāṣṭaka · Ananta Terā Stavan",
+        "poets": [
+          "Mohanirāj Paṇḍit"
+        ]
+      },
+      {
+        "title": "Śrī Sāīnātha Mahimna Stotram",
+        "poets": [
+          "Upāsanī Bābā Mahārāj"
+        ]
+      },
+      {
+        "title": "Karacaraṇakṛtam",
+        "poets": [
+          "Ādi Śaṅkarācārya"
+        ]
+      }
+    ],
     "queueNumber": 107
   },
   {
@@ -21703,6 +22203,68 @@ window.BHAKTI_SONGS = [
       "Nārāyaṇa Ṛṣi",
       "Mohanirāj Paṇḍit",
       "Upāsanī Bābā Mahārāj"
+    ],
+    "passageCredits": [
+      {
+        "title": "Pañcāratī",
+        "poets": [
+          "Kṛṣṇa Jogīśvara Bhīṣma"
+        ]
+      },
+      {
+        "title": "Āratī Sāī Bābā",
+        "poets": [
+          "Mādhavrao Vāmanrao Adkar"
+        ]
+      },
+      {
+        "title": "Jaya Deva Datta Avadhūta",
+        "poets": [
+          "Kṛṣṇa Jogīśvara Bhīṣma"
+        ]
+      },
+      {
+        "title": "Śirḍī Mājhe Paṇḍharpur",
+        "poets": [
+          "Dās Gaṇū Mahārāj"
+        ]
+      },
+      {
+        "title": "Ghālin Loṭāṅgaṇ",
+        "poets": [
+          "Nāmadev"
+        ]
+      },
+      {
+        "title": "Acyutāṣṭakam · 1",
+        "poets": [
+          "Ādi Śaṅkarācārya"
+        ]
+      },
+      {
+        "title": "Mantrapuṣpāñjali · Puruṣa Sūkta",
+        "poets": [
+          "Nārāyaṇa Ṛṣi"
+        ]
+      },
+      {
+        "title": "Namaskārāṣṭaka · Anantā Tulā Te",
+        "poets": [
+          "Mohanirāj Paṇḍit"
+        ]
+      },
+      {
+        "title": "Śrī Sāīnātha Mahimna Stotram",
+        "poets": [
+          "Upāsanī Bābā Mahārāj"
+        ]
+      },
+      {
+        "title": "Karacaraṇakṛtam",
+        "poets": [
+          "Ādi Śaṅkarācārya"
+        ]
+      }
     ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 124
@@ -21754,6 +22316,62 @@ window.BHAKTI_SONGS = [
       "B. V. Dev",
       "Nārāyaṇa Ṛṣi"
     ],
+    "passageCredits": [
+      {
+        "title": "Āratī Sāī Bābā",
+        "poets": [
+          "Mādhavrao Vāmanrao Adkar"
+        ]
+      },
+      {
+        "title": "Śirḍī Mājhe Paṇḍharpur",
+        "poets": [
+          "Dās Gaṇū Mahārāj"
+        ]
+      },
+      {
+        "title": "Ghālin Loṭāṅgaṇ",
+        "poets": [
+          "Nāmadev"
+        ]
+      },
+      {
+        "title": "Acyutāṣṭakam · 1",
+        "poets": [
+          "Ādi Śaṅkarācārya"
+        ]
+      },
+      {
+        "title": "Namaskārāṣṭaka · Anantā Tulā Te",
+        "poets": [
+          "Mohanirāj Paṇḍit"
+        ]
+      },
+      {
+        "title": "Śrī Sāīnātha Mahimna Stotram",
+        "poets": [
+          "Upāsanī Bābā Mahārāj"
+        ]
+      },
+      {
+        "title": "Śrī Guruprasāda Yācanā · Ruso Mama",
+        "poets": [
+          "B. V. Dev"
+        ]
+      },
+      {
+        "title": "Mantrapuṣpāñjali · Puruṣa Sūkta",
+        "poets": [
+          "Nārāyaṇa Ṛṣi"
+        ]
+      },
+      {
+        "title": "Karacaraṇakṛtam",
+        "poets": [
+          "Ādi Śaṅkarācārya"
+        ]
+      }
+    ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 42
   },
@@ -21799,6 +22417,50 @@ window.BHAKTI_SONGS = [
       "Kṛṣṇa Jogīśvara Bhīṣma",
       "Nirañjan Raghunāth"
     ],
+    "passageCredits": [
+      {
+        "title": "Pāñcāhī Tattvāñcī Āratī",
+        "poets": [
+          "Tukārām"
+        ]
+      },
+      {
+        "title": "Āratī Jñānarājācī",
+        "poets": [
+          "Rāma Janārdanī Svāmī"
+        ]
+      },
+      {
+        "title": "Āratī Tukārāmācī",
+        "poets": [
+          "Rāmeśvar Bhaṭṭa"
+        ]
+      },
+      {
+        "title": "Jaya Jaya Sāīnātha",
+        "poets": [
+          "Kṛṣṇa Jogīśvara Bhīṣma"
+        ]
+      },
+      {
+        "title": "Ātā Svāmī Sukhe",
+        "poets": [
+          "Nirañjan Raghunāth"
+        ]
+      },
+      {
+        "title": "Pāhe Prasādācī Vāṭ",
+        "poets": [
+          "Tukārām"
+        ]
+      },
+      {
+        "title": "Pāvalā Prasāda Ātā",
+        "poets": [
+          "Tukārām"
+        ]
+      }
+    ],
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 197
   },
@@ -21806,7 +22468,7 @@ window.BHAKTI_SONGS = [
     "slug": "doi-kar-teka-hei-matha",
     "queueId": "68f11e59",
     "title": "Kākaḍ Āratī · Doī Kara Jore",
-    "credit": "Tukārām & Janābāī & Kṛṣṇa Jogīśvara Bhīṣma & Nāmadev & Sāvitrībāī Teṇḍulkar · Pramod Medhi · Sudhanshu & Shank–Neel",
+    "credit": "Pramod Medhi · Sudhanshu & Shank–Neel",
     "languageTags": [
       "Hindi"
     ],
@@ -21836,7 +22498,7 @@ window.BHAKTI_SONGS = [
       "Savitri Tendulkar",
       "Raghunath Savitri Tendulkar"
     ],
-    "writer": "Tukārām; Janābāī; Kṛṣṇa Jogīśvara Bhīṣma; Nāmadev; Sāvitrībāī Teṇḍulkar",
+    "writer": "",
     "singer": "Pramod Medhi",
     "composer": "",
     "audioSources": [
@@ -21852,7 +22514,62 @@ window.BHAKTI_SONGS = [
       "Nāmadev",
       "Sāvitrībāī Teṇḍulkar"
     ],
-    "writerAttribution": "Poet (Marathi original)",
+    "passageCredits": [
+      {
+        "title": "Bhūpālī · Doī Kara Jore",
+        "poets": [
+          "Tukārām"
+        ]
+      },
+      {
+        "title": "Bhūpālī · Uṭho Pāṇḍuraṅga Prabhāta Samaya",
+        "poets": [
+          "Janābāī"
+        ]
+      },
+      {
+        "title": "Bhūpālī · Uṭho Uṭho Śrī Sāīnātha",
+        "poets": [
+          "Kṛṣṇa Jogīśvara Bhīṣma"
+        ]
+      },
+      {
+        "title": "Bhūpālī · Uṭho Pāṇḍuraṅga Aba To Darśana Do",
+        "poets": [
+          "Nāmadev"
+        ]
+      },
+      {
+        "title": "Pañcāratī",
+        "poets": [
+          "Kṛṣṇa Jogīśvara Bhīṣma"
+        ]
+      },
+      {
+        "title": "Kākaḍ Āratī",
+        "poets": [
+          "Kṛṣṇa Jogīśvara Bhīṣma"
+        ]
+      },
+      {
+        "title": "Bhakti Ke Udara Meṃ",
+        "poets": [
+          "Tukārām"
+        ]
+      },
+      {
+        "title": "Uṭho Sādhu Santa",
+        "poets": [
+          "Nāmadev"
+        ]
+      },
+      {
+        "title": "Sāīnātha Guru Merī Māī",
+        "poets": [
+          "Sāvitrībāī Teṇḍulkar"
+        ]
+      }
+    ],
     "musicDirector": "Sudhanshu & Shank–Neel",
     "subtitle": "Śirḍī Sāī",
     "queueNumber": 43
@@ -22785,6 +23502,14 @@ window.BHAKTI_SONGS = [
     "sectionPoets": [
       "Tulsīdās"
     ],
+    "passageCredits": [
+      {
+        "title": "Rāmcaritmānas · Ayodhyākāṇḍa",
+        "poets": [
+          "Tulsīdās"
+        ]
+      }
+    ],
     "subtitle": "Śiva",
     "queueNumber": 36
   },
@@ -23332,6 +24057,14 @@ window.BHAKTI_SONGS = [
       "Tulsīdās",
       "Ravindra Jain"
     ],
+    "passageCredits": [
+      {
+        "title": "Rāmacaritamānasa · Ayodhyākāṇḍa",
+        "poets": [
+          "Tulsīdās"
+        ]
+      }
+    ],
     "subtitle": "Rāma",
     "queueNumber": 474
   },
@@ -23378,6 +24111,14 @@ window.BHAKTI_SONGS = [
     "sectionPoets": [
       "Tulsīdās",
       "Ravindra Jain"
+    ],
+    "passageCredits": [
+      {
+        "title": "Rāmacaritamānasa · Ayodhyākāṇḍa",
+        "poets": [
+          "Tulsīdās"
+        ]
+      }
     ],
     "subtitle": "Rāma",
     "queueNumber": 610
@@ -23465,6 +24206,20 @@ window.BHAKTI_SONGS = [
       "Nāmadev",
       "Ādi Śaṅkarācārya"
     ],
+    "passageCredits": [
+      {
+        "title": "Ghālīn Loṭāṅgaṇ",
+        "poets": [
+          "Nāmadev"
+        ]
+      },
+      {
+        "title": "Acyutāṣṭakam · 1",
+        "poets": [
+          "Ādi Śaṅkarācārya"
+        ]
+      }
+    ],
     "subtitle": "Gaṇeśa",
     "queueNumber": 681
   },
@@ -23522,6 +24277,8 @@ window.BHAKTI_SONGS = [
       "Brahma Rupam Adi Madhya",
       "Tam Namami Deva Deva",
       "Swami Virajananda",
+      "Swami Vivekananda",
+      "Sri Ramakrishna Pranam Mantra",
       "Sri Ramakrsna Stotra Dasakam",
       "Svami Virajananda",
       "Ramakrsna Paramahamsa"
@@ -23541,6 +24298,14 @@ window.BHAKTI_SONGS = [
     ],
     "sectionPoets": [
       "Svāmī Vivekānanda"
+    ],
+    "passageCredits": [
+      {
+        "title": "Śrī Rāmakṛṣṇa Praṇāmaḥ",
+        "poets": [
+          "Svāmī Vivekānanda"
+        ]
+      }
     ],
     "subtitle": "Rāmakṛṣṇa Paramahaṃsa",
     "queueNumber": 880
@@ -23719,7 +24484,8 @@ window.BHAKTI_SONGS = [
       "S. P. Balasubramanyam",
       "Chitra",
       "Garudagamana Rara",
-      "Rama"
+      "Rama",
+      "Veda Vyas"
     ],
     "writer": "Vedavyas",
     "singer": "S. P. Balasubrahmanyam & K. S. Chithra",
@@ -23736,7 +24502,27 @@ window.BHAKTI_SONGS = [
     ],
     "sectionPoets": [
       "Bhadrācala Rāmadāsu",
-      "Veda Vyas"
+      "Vedavyas"
+    ],
+    "passageCredits": [
+      {
+        "title": "Dāśarathī Śatakamu",
+        "poets": [
+          "Bhadrācala Rāmadāsu"
+        ]
+      },
+      {
+        "title": "Dāśarathī Śatakamu · 34",
+        "poets": [
+          "Bhadrācala Rāmadāsu"
+        ]
+      },
+      {
+        "title": "Garuḍagamana Rārā",
+        "poets": [
+          "Bhadrācala Rāmadāsu"
+        ]
+      }
     ],
     "writerAttribution": "Poet (film verses)",
     "subtitle": "Rāma",
@@ -23790,7 +24576,7 @@ window.BHAKTI_SONGS = [
     "slug": "shri-ramanjaneya",
     "queueId": "8f369d1b",
     "title": "Śrī Rāmāñjaneya",
-    "credit": "Tulsīdās & Somayajula Murty · S. P. Balasubrahmanyam & Usha Raj & P. Unnikrishnan & K. Lalitha · D. V. Ramani",
+    "credit": "S. P. Balasubrahmanyam & Usha Raj & P. Unnikrishnan & K. Lalitha · D. V. Ramani",
     "languageTags": [
       "Sanskrit",
       "Awadhi"
@@ -23815,7 +24601,7 @@ window.BHAKTI_SONGS = [
       "Hanuman",
       "Rama"
     ],
-    "writer": "Tulsīdās & Somayajula Murty",
+    "writer": "",
     "singer": "S. P. Balasubrahmanyam & Usha Raj & P. Unnikrishnan & K. Lalitha",
     "composer": "D. V. Ramani",
     "audioSources": [
@@ -23838,6 +24624,32 @@ window.BHAKTI_SONGS = [
       "Tulsīdās",
       "Somayajula Murty",
       "Lakṣmaṇācārya"
+    ],
+    "passageCredits": [
+      {
+        "title": "Atulitabaladhāmaṃ",
+        "poets": [
+          "Tulsīdās"
+        ]
+      },
+      {
+        "title": "Hanumān Cālīsā",
+        "poets": [
+          "Tulsīdās"
+        ]
+      },
+      {
+        "title": "Āñjaneya Stuti",
+        "poets": [
+          "Somayajula Murty"
+        ]
+      },
+      {
+        "title": "Nāma Rāmāyaṇam",
+        "poets": [
+          "Lakṣmaṇācārya"
+        ]
+      }
     ],
     "subtitle": "Hanumān",
     "queueNumber": 917
@@ -24092,7 +24904,7 @@ window.BHAKTI_SONGS = [
     "slug": "bajrang-baanka",
     "queueId": "6ea7a9d9",
     "title": "Bajraṅg Bāṅkā",
-    "credit": "Budhakauśika · Sadhu Tiwari",
+    "credit": "Sadhu Tiwari",
     "languageTags": [
       "Sanskrit",
       "Hindi"
@@ -24113,7 +24925,7 @@ window.BHAKTI_SONGS = [
       "Neeb Karori Baba movie",
       "Neem Karori Baba movie"
     ],
-    "writer": "Budhakauśika & Sadhu Tiwari",
+    "writer": "Sadhu Tiwari",
     "singer": "Sadhu Tiwari",
     "composer": "Sadhu Tiwari",
     "audioSources": [
@@ -24130,7 +24942,14 @@ window.BHAKTI_SONGS = [
       "Budhakauśika",
       "Sadhu Tiwari"
     ],
-    "writerAttribution": "Poet (part)",
+    "passageCredits": [
+      {
+        "title": "Rāmarakṣā Stotram · 36",
+        "poets": [
+          "Budhakauśika"
+        ]
+      }
+    ],
     "musicDirector": "Sadhu Tiwari",
     "queueNumber": 294
   },
@@ -26101,6 +26920,26 @@ window.BHAKTI_SONGS = [
       "Hari Om Sharan",
       "Paṇḍit Śraddhārām Phillaurī"
     ],
+    "passageCredits": [
+      {
+        "title": "Vāsāṃsi Jīrṇāni · Bhagavad Gītā 2.22",
+        "poets": [
+          "Vyāsa"
+        ]
+      },
+      {
+        "title": "Mailī Cādar Oṛh Ke Kaise",
+        "poets": [
+          "Hari Om Sharan"
+        ]
+      },
+      {
+        "title": "Oṃ Jaya Jagadīśa Hare",
+        "poets": [
+          "Paṇḍit Śraddhārām Phillaurī"
+        ]
+      }
+    ],
     "musicDirector": "Pandurang Dixit",
     "subtitle": "Shirdi Ke Sai Baba (1977)",
     "queueNumber": 404
@@ -26232,6 +27071,14 @@ window.BHAKTI_SONGS = [
       "Tulsīdās",
       "Ravindra Jain"
     ],
+    "passageCredits": [
+      {
+        "title": "Bālakāṇḍa · 325",
+        "poets": [
+          "Tulsīdās"
+        ]
+      }
+    ],
     "musicDirector": "Ravindra Jain",
     "subtitle": "Rāma",
     "queueNumber": 521
@@ -26361,7 +27208,7 @@ window.BHAKTI_SONGS = [
     "slug": "jai-hanuman-hanuman-ansh",
     "queueId": "5b911c1a",
     "title": "Jai Hanumān · Maṅgal Kī Mūrat Ho Tum",
-    "credit": "Shreyas Dharmadhikari & Rishi Pathak & Samarth Rāmdās",
+    "credit": "Shreyas Dharmadhikari & Rishi Pathak",
     "languageTags": [
       "Hindi",
       "Marathi"
@@ -26382,7 +27229,7 @@ window.BHAKTI_SONGS = [
       "Mangal Ki Murat Ho Tum",
       "Mangal Ki Moorat Ho Tum"
     ],
-    "writer": "Shreyas Dharmadhikari & Rishi Pathak & Samarth Rāmdās",
+    "writer": "Shreyas Dharmadhikari & Rishi Pathak",
     "singer": "Shreyas Dharmadhikari",
     "composer": "Shreyas Dharmadhikari & Rishi Pathak",
     "audioSources": [
@@ -26400,7 +27247,14 @@ window.BHAKTI_SONGS = [
       "Rishi Pathak",
       "Samarth Rāmdās"
     ],
-    "writerAttribution": "Poet (part)",
+    "passageCredits": [
+      {
+        "title": "Bhīmarūpī Mārutī Stotra",
+        "poets": [
+          "Samarth Rāmdās"
+        ]
+      }
+    ],
     "musicDirector": "Shreyas Dharmadhikari",
     "queueNumber": 273
   },
@@ -29489,7 +30343,7 @@ window.BHAKTI_SONGS = [
     "slug": "uyarvara-uyar-nalam",
     "queueId": "d9a30547",
     "title": "Uyarvaṟa Uyar Nalam",
-    "credit": "Nammāḻvār & Maṇavāḷa Māmuṉikaḷ · STD Pathasala · Sri Sriramabharati",
+    "credit": "Nammāḻvār · STD Pathasala · Sri Sriramabharati",
     "languageTags": [
       "Tamil"
     ],
@@ -29503,7 +30357,7 @@ window.BHAKTI_SONGS = [
       "Manavala Mamunigal",
       "Nammalwar"
     ],
-    "writer": "Nammāḻvār & Maṇavāḷa Māmuṉikaḷ",
+    "writer": "Nammāḻvār",
     "singer": "STD Pathasala",
     "composer": "Sri Sriramabharati",
     "audioSources": [
@@ -29520,7 +30374,14 @@ window.BHAKTI_SONGS = [
       "Nammāḻvār",
       "Maṇavāḷa Māmuṉikaḷ"
     ],
-    "writerAttribution": "Poet (part)",
+    "passageCredits": [
+      {
+        "title": "Tiruvāymoḻi Nūṟṟantāti · 1",
+        "poets": [
+          "Maṇavāḷa Māmuṉikaḷ"
+        ]
+      }
+    ],
     "queueNumber": 289
   },
   {
@@ -30083,6 +30944,14 @@ window.BHAKTI_SONGS = [
     "sectionPoets": [
       "Nandikeśvara"
     ],
+    "passageCredits": [
+      {
+        "title": "Nandikeśvara Kāśikā",
+        "poets": [
+          "Nandikeśvara"
+        ]
+      }
+    ],
     "subtitle": "Śiva",
     "queueNumber": 663
   },
@@ -30403,6 +31272,14 @@ window.BHAKTI_SONGS = [
     "sectionPoets": [
       "Naqsh Layalpuri"
     ],
+    "passageCredits": [
+      {
+        "title": "Dhartī Gagan Meṃ Hotī Hai Terī Jay Jaykār",
+        "poets": [
+          "Naqsh Layalpuri"
+        ]
+      }
+    ],
     "subtitle": "Śakti",
     "queueNumber": 655
   },
@@ -30474,7 +31351,7 @@ window.BHAKTI_SONGS = [
     "slug": "duhkh-me-sumiran-sab-kare",
     "queueId": "12e5d2d2",
     "title": "Dukh Mẽ Sumiran Sab Kare",
-    "credit": "Kabīr & Gurū Nānak · Suresh Wadkar · Nachiketa Chakraborty & Haricharan Verma",
+    "credit": "Kabīr · Suresh Wadkar · Nachiketa Chakraborty & Haricharan Verma",
     "languageTags": [
       "Hindi"
     ],
@@ -30500,7 +31377,7 @@ window.BHAKTI_SONGS = [
       "Guru Nanak Dev",
       "Nanak Dev"
     ],
-    "writer": "Kabīr · Gurū Nānak",
+    "writer": "Kabīr",
     "singer": "Suresh Wadkar",
     "composer": "Nachiketa Chakraborty & Haricharan Verma",
     "audioSources": [
@@ -30517,7 +31394,14 @@ window.BHAKTI_SONGS = [
       "Kabīr",
       "Gurū Nānak"
     ],
-    "writerAttribution": "Poet (part)",
+    "passageCredits": [
+      {
+        "title": "Sumiran Kar Le Mere Manā",
+        "poets": [
+          "Gurū Nānak"
+        ]
+      }
+    ],
     "subtitle": "Nirguṇa",
     "queueNumber": 44
   },
@@ -30800,6 +31684,20 @@ window.BHAKTI_SONGS = [
     "sectionPoets": [
       "Ravindra Jain",
       "Tulsīdās"
+    ],
+    "passageCredits": [
+      {
+        "title": "Rāmacaritamānasa · Uttarakāṇḍa",
+        "poets": [
+          "Tulsīdās"
+        ]
+      },
+      {
+        "title": "Rāmacaritamānasa · Bālakāṇḍa",
+        "poets": [
+          "Tulsīdās"
+        ]
+      }
     ],
     "subtitle": "Rāma",
     "queueNumber": 660
@@ -32045,6 +32943,14 @@ window.BHAKTI_SONGS = [
       "Gotama Rāhūgaṇa",
       "Aruṇa Ṛṣis"
     ],
+    "passageCredits": [
+      {
+        "title": "Bhadraṃ Karṇebhiḥ",
+        "poets": [
+          "Gotama Rāhūgaṇa"
+        ]
+      }
+    ],
     "musicDirector": "Franco Simon & Sangeeth & Stephen Devassy",
     "queueNumber": 785
   },
@@ -32302,6 +33208,14 @@ window.BHAKTI_SONGS = [
     ],
     "sectionPoets": [
       "Vyāsa"
+    ],
+    "passageCredits": [
+      {
+        "title": "Nārāyaṇī Stuti",
+        "poets": [
+          "Vyāsa"
+        ]
+      }
     ],
     "subtitle": "Lakṣmī",
     "queueNumber": 813
@@ -32879,6 +33793,14 @@ window.BHAKTI_SONGS = [
     "sectionPoets": [
       "Gotama Rāhūgaṇa"
     ],
+    "passageCredits": [
+      {
+        "title": "Śaṃ No Mitraḥ",
+        "poets": [
+          "Gotama Rāhūgaṇa"
+        ]
+      }
+    ],
     "queueNumber": 801
   },
   {
@@ -32922,6 +33844,20 @@ window.BHAKTI_SONGS = [
     "sectionPoets": [
       "Gṛtsamada",
       "Gotama Rāhūgaṇa"
+    ],
+    "passageCredits": [
+      {
+        "title": "Gaṇānāṃ Tvā",
+        "poets": [
+          "Gṛtsamada"
+        ]
+      },
+      {
+        "title": "Śaṃ No Mitraḥ",
+        "poets": [
+          "Gotama Rāhūgaṇa"
+        ]
+      }
     ],
     "musicDirector": "Franco Simon & Sangeeth",
     "queueNumber": 802
@@ -33487,6 +34423,50 @@ window.BHAKTI_SONGS = [
       "Śyāvāśva Ātreya",
       "Hanumān"
     ],
+    "passageCredits": [
+      {
+        "title": "Śakrādi Stuti",
+        "poets": [
+          "Vyāsa"
+        ]
+      },
+      {
+        "title": "Rāmcaritmānas · Ayodhyākāṇḍa",
+        "poets": [
+          "Tulsīdās"
+        ]
+      },
+      {
+        "title": "Gūḍhārthadīpikā · Vaṃśīvibhūṣitakarāt",
+        "poets": [
+          "Madhusūdana Sarasvatī"
+        ]
+      },
+      {
+        "title": "Guru Gītā",
+        "poets": [
+          "Vyāsa"
+        ]
+      },
+      {
+        "title": "Viśvāni Deva Savitar",
+        "poets": [
+          "Śyāvāśva Ātreya"
+        ]
+      },
+      {
+        "title": "Hanumannāṭakam · Kalyāṇānāṃ Nidhānam",
+        "poets": [
+          "Hanumān"
+        ]
+      },
+      {
+        "title": "Mahābhārata · Nārāyaṇaṃ Namaskṛtya",
+        "poets": [
+          "Vyāsa"
+        ]
+      }
+    ],
     "subtitle": "Śiva",
     "queueNumber": 821
   },
@@ -33958,7 +34938,7 @@ window.BHAKTI_SONGS = [
     "slug": "bhavani-shankarau-vande",
     "queueId": "0d45c5e3",
     "title": "Bhavānīśaṅkarau Vande",
-    "credit": "Tulsīdās & Ādi Śaṅkarācārya · Veena Sahasrabuddhe",
+    "credit": "Tulsīdās · Veena Sahasrabuddhe",
     "languageTags": [
       "Sanskrit",
       "Hindi"
@@ -33976,7 +34956,7 @@ window.BHAKTI_SONGS = [
       "Tulsidas & Adi Sankaracarya",
       "Siva"
     ],
-    "writer": "Tulsīdās & Ādi Śaṅkarācārya",
+    "writer": "Tulsīdās",
     "singer": "Veena Sahasrabuddhe",
     "composer": "",
     "audioSources": [
@@ -33988,6 +34968,14 @@ window.BHAKTI_SONGS = [
     "sectionPoets": [
       "Tulsīdās",
       "Ādi Śaṅkarācārya"
+    ],
+    "passageCredits": [
+      {
+        "title": "Vedasāra Śivastava",
+        "poets": [
+          "Ādi Śaṅkarācārya"
+        ]
+      }
     ],
     "subtitle": "Śiva",
     "queueNumber": 746
@@ -34225,6 +35213,14 @@ window.BHAKTI_SONGS = [
       "Tulsīdās",
       "Satish Mutatkar"
     ],
+    "passageCredits": [
+      {
+        "title": "Hanumān Cālīsā",
+        "poets": [
+          "Tulsīdās"
+        ]
+      }
+    ],
     "subtitle": "Hanumān",
     "queueNumber": 707
   },
@@ -34364,7 +35360,7 @@ window.BHAKTI_SONGS = [
     "slug": "sukhkarta-dukhharta",
     "queueId": "a0f156a4",
     "title": "Sukhakartā Dukhahartā",
-    "credit": "Vinay Mandke · Nandu Honap",
+    "credit": "Samarth Rāmdās · Vinay Mandke · Nandu Honap",
     "languageTags": [
       "Marathi",
       "Sanskrit"
@@ -34386,7 +35382,7 @@ window.BHAKTI_SONGS = [
       "Sukhakarta Dukhaharta",
       "Ganesa"
     ],
-    "writer": "",
+    "writer": "Samarth Rāmdās",
     "singer": "Vinay Mandke",
     "composer": "Nandu Honap",
     "audioSources": [
@@ -35011,4 +36007,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "479bfb7ce6cafe84161e9cb08acb039f9e4ec2f84c4e425082349654f4f9f153";
+window.BHAKTI_SHUFFLE_REVISION = "c0e487f0e709c2d41abe5b564dc426c8d6f4e3ea820fa9a6f0f084a93c185568";

@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Prema Sahita Saba Mila Ke Bolo",
   "subtitle": "Rāma",
-  "credit": "Tulsīdās · Sūrdās · Mīrābāī · Hari Om Sharan · Murli Manohar Swarup",
+  "credit": "Hari Om Sharan · Murli Manohar Swarup",
   "pageCredit": "Hari Om Sharan",
-  "writer": "Tulsīdās · Sūrdās · Mīrābāī",
+  "writer": "",
   "singer": "Hari Om Sharan",
   "composer": "Murli Manohar Swarup",
   "languages": [
@@ -83,7 +83,6 @@ window.SONG_META = {
       "title": "Raghupati Rāghava Rājā Rāma"
     }
   ],
-  "writerAttribution": "Poet (part)",
   "imageNotes": {
     "ab-to-bel-phail": "In another singing of Mīrā’s “Mere To Giridhar Gopāl”, she sows a vine of love and waters it with her tears. Here the vine has borne fruit.",
     "kausales-dasrath": "Rāma is introducing himself and Lakṣmaṇa to Hanumān. Sugrīva has sent Hanumān in disguise to find out whether the strangers are Vāli’s men."

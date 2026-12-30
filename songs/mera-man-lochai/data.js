@@ -1,10 +1,9 @@
 window.SONG_META = {
   "title": "Merā Manu Locai",
   "subtitle": "",
-  "credit": "Gurū Arjan & Gurū Rām Dās & Kabīr · Bhai Nirmal Singh Khalsa",
+  "credit": "Gurū Arjan · Bhai Nirmal Singh Khalsa",
   "pageCredit": "Bhai Nirmal Singh Khalsa",
-  "writer": "Gurū Arjan · Gurū Rām Dās · Kabīr",
-  "writerAttribution": "Poet (part)",
+  "writer": "Gurū Arjan",
   "translator": "",
   "translatorAttribution": "",
   "singer": "Bhai Nirmal Singh Khalsa",

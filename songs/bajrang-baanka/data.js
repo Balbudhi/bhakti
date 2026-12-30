@@ -1,8 +1,7 @@
 window.SONG_META = {
   "title": "Bajraṅg Bāṅkā",
-  "credit": "Budhakauśika · Sadhu Tiwari",
-  "writer": "Budhakauśika & Sadhu Tiwari",
-  "writerAttribution": "Poet (part)",
+  "credit": "Sadhu Tiwari",
+  "writer": "Sadhu Tiwari",
   "singer": "Sadhu Tiwari",
   "composer": "Sadhu Tiwari",
   "musicDirector": "Sadhu Tiwari",

@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Bhavānīśaṅkarau Vande",
   "subtitle": "Śiva",
-  "credit": "Tulsīdās & Ādi Śaṅkarācārya · Veena Sahasrabuddhe",
+  "credit": "Tulsīdās · Veena Sahasrabuddhe",
   "pageCredit": "Veena Sahasrabuddhe",
-  "writer": "Tulsīdās & Ādi Śaṅkarācārya",
+  "writer": "Tulsīdās",
   "singer": "Veena Sahasrabuddhe",
   "composer": "",
   "languages": [

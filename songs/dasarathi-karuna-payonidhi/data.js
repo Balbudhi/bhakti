@@ -26,7 +26,8 @@ window.SONG_META = {
     "S. P. Balasubramanyam",
     "Chitra",
     "Garudagamana Rara",
-    "Rama"
+    "Rama",
+    "Veda Vyas"
   ],
   "sourceUrl": "https://www.youtube.com/watch?v=p5BIwq4kNb4",
   "writerAttribution": "Poet (film verses)",
@@ -40,7 +41,7 @@ window.SONG_META = {
     {
       "sequenceIndex": 2,
       "title": "Nuvvē Dikkani Nammaḍamā",
-      "poet": "Veda Vyas",
+      "poet": "Vedavyas",
       "note": ""
     },
     {
@@ -52,19 +53,19 @@ window.SONG_META = {
     {
       "sequenceIndex": 12,
       "title": "Guhuḍu Nīku Cuṭṭamā",
-      "poet": "Veda Vyas",
+      "poet": "Vedavyas",
       "note": ""
     },
     {
       "sequenceIndex": 33,
       "title": "Dāśarathī Śatakamu · 34",
       "poet": "Bhadrācala Rāmadāsu",
-      "note": "The quotation ends with the rider mounting the elephant. Veda Vyas turns the proclamation into a question."
+      "note": "The quotation ends with the rider mounting the elephant. Vedavyas turns the proclamation into a question."
     },
     {
       "sequenceIndex": 35,
       "title": "Prēmarasāntaraṅga",
-      "poet": "Veda Vyas",
+      "poet": "Vedavyas",
       "note": ""
     },
     {

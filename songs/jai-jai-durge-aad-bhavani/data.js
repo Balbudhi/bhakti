@@ -1,10 +1,9 @@
 window.SONG_META = {
   "title": "Jai Jai Durge Ād Bhavānī",
   "subtitle": "Śakti",
-  "credit": "Caman & Madan Dās · Jaipal Ji",
+  "credit": "Jaipal Ji",
   "pageCredit": "Jaipal Ji",
-  "writer": "Caman & Madan Dās",
-  "writerAttribution": "Poet (part)",
+  "writer": "",
   "translator": "",
   "translatorAttribution": "",
   "singer": "Jaipal Ji",

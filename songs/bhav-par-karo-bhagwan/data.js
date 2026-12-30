@@ -3,7 +3,7 @@ window.SONG_META = {
   "subtitle": "Rāma",
   "credit": "Hari Om Sharan · Murli Manohar Swarup",
   "pageCredit": "Hari Om Sharan",
-  "writer": "",
+  "writer": "Hari Om Sharan",
   "singer": "Hari Om Sharan",
   "composer": "Murli Manohar Swarup",
   "languages": [

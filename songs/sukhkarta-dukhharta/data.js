@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Sukhakartā Dukhahartā",
   "subtitle": "Gaṇeśa",
-  "credit": "Vinay Mandke · Nandu Honap",
+  "credit": "Samarth Rāmdās · Vinay Mandke · Nandu Honap",
   "pageCredit": "Vinay Mandke",
-  "writer": "",
+  "writer": "Samarth Rāmdās",
   "singer": "Vinay Mandke",
   "composer": "Nandu Honap",
   "languages": [

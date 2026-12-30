@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Jay Raghunandan Jay Siyārām",
   "subtitle": "Rāma",
-  "credit": "Asha Bhosle & Mohammed Rafi · Ravi",
+  "credit": "Shakeel Badayuni · Asha Bhosle & Mohammed Rafi · Ravi",
   "pageCredit": "Asha Bhosle & Mohammed Rafi",
-  "writer": "",
+  "writer": "Shakeel Badayuni",
   "singer": "Asha Bhosle & Mohammed Rafi",
   "composer": "Ravi",
   "languages": [

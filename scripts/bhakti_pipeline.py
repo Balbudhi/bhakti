@@ -6071,10 +6071,18 @@ def catalogue_entry(song_dir: Path, meta: dict[str, Any]) -> dict[str, Any]:
     singers = credit_names(entry["singer"], meta.get("singerGroup", False))
     if len(singers) > 1:
         entry["singers"] = singers
-    poets = list(dict.fromkeys(name for notice in meta.get("sectionNotices", [])
-                               for name in credit_names(notice.get("poet", ""))))
+    writers = set(credit_names(entry["writer"]) + credit_names(meta.get("originalPoet", ""), True))
+    works = dict.fromkeys((notice["title"], tuple(credit_names(notice["poet"])))
+                          for notice in meta.get("sectionNotices", []) if notice.get("poet"))
+    poets = list(dict.fromkeys(name for _, names in works for name in names))
     if poets:
         entry["sectionPoets"] = poets
+    # Keep the work and its joint authors together. Repeated performances
+    # still have separate headings in the reader, but only one search match.
+    passages = [{"title": title, "poets": list(names)} for title, names in works
+                if any(name not in writers for name in names)]
+    if passages:
+        entry["passageCredits"] = passages
     if meta.get("writerAttribution") and meta["writerAttribution"] != "Poet":
         entry["writerAttribution"] = meta["writerAttribution"]
     for field in ("musicDirector", "ensemble", "vocalist", "translator", "translatorAttribution", "originalPoet"):

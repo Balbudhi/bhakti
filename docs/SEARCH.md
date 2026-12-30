@@ -14,6 +14,9 @@ objects in relevance order and changes nothing else. An empty query keeps the br
 - Within a field: the full value, a phrase at the start, a phrase elsewhere, all whole words,
   prefixes, corrected spelling; then fewer edits, closer words, earlier position, shorter
   field. Ties use title, credit and slug, never how often a word is repeated.
+- Search includes the titles and poets of separately credited works. The poet filter
+  includes these performances. A matching passage appears with its own title and poet
+  below the byline, which always belongs to the listed work.
 - Filters remove results; they never reinterpret a name. Full fuzzy search runs only when
   nothing reliable matches. There are no guessed synonyms.
 - One mistyped word can be combined with a credit, another line or a gloss.

@@ -1,9 +1,9 @@
 window.SONG_META = {
   "title": "Āratī Sāī Bābā",
   "subtitle": "Śirḍī Sāī",
-  "credit": "Pramod Medhi",
+  "credit": "Mādhavrao Vāmanrao Adkar · Pramod Medhi",
   "pageCredit": "Pramod Medhi",
-  "writer": "",
+  "writer": "Mādhavrao Vāmanrao Adkar",
   "singer": "Pramod Medhi",
   "composer": "",
   "languages": [
