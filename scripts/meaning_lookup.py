@@ -9,6 +9,7 @@ import sys
 import unicodedata
 from collections import defaultdict
 
+import english_choices
 import kosha
 import lexicon
 from reader_languages import language, line_language
@@ -192,6 +193,18 @@ def prior_readings(root, o, meta, lines, seq):
               f"{len(context['superseded'])} superseded decisions.")
 
 
+def expression(line, stanza, code, full):
+    """What the wording does, which a list of word senses leaves out."""
+    def text(rows):
+        return " | ".join(form for row in rows for form in readings(row) if form)  # no phrase runs across the bar
+
+    for row in english_choices.matches(code, text([line]), text(stanza)):
+        print("\n".join(english_choices.view(row, full)))
+    native = [[marked(w) for row in rows for w in (row.get("source") or "").split()] for rows in ([line], stanza)]
+    for source, phrase, sense in kosha.idioms(*native, code):
+        print(f"  phrase? {phrase} = {sense} [{source}; check that the song means this]")
+
+
 def passage(o, root, work):
     import sensebank
     if o.draft:
@@ -256,6 +269,9 @@ def passage(o, root, work):
             adjacent = set(phrases(neighbor))
             hints.update(dict.fromkeys(h for h in phrases(span) if h not in adjacent))
         limited(list(hints), o.full, 4)
+        expression(line, [lines[refs[j]] for i, ref in enumerate(refs) if ref == o.line
+                          for j in (i - 1, i, i + 1) if 0 <= j < len(refs)
+                          and line_language(lines[refs[j]], labels) == code], code, o.full)
     if o.compare and declared == code:
         import passage_review
         limited(passage_review.comparisons(o.song, snapshot, work, edition, o.line, full=o.full),

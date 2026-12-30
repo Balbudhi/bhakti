@@ -221,7 +221,8 @@ class Meaning(unittest.TestCase):
                                sourceWords=[dict(text=x, wordIndices=[i]) for i, x in enumerate(["दिगं", "बर"])])
         self.save()
         self.lookup("--song", "sample", "--line", "a", "ambar")
-        self.fetch.assert_not_called()
+        # The phrase finder reads whole written words from the stanza, never a highlighted piece.
+        self.assertFalse({"दिगं", "बर", "dig", "ambar"} & {call.args[0] for call in self.fetch.call_args_list})
         self.lookup("--song", "sample", "--line", "a", "ambar", "--full")
         self.assertEqual(self.fetch.call_args.args[0], "ambar")
         self.assertNotIn("old", self.lookup("hi", "बर"))

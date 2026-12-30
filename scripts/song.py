@@ -6,6 +6,7 @@
   draft SLUG [SLUG ...]    transcribe through OpenRouter, in parallel (about $0.01 a minute)
   meaning --lang CODE WORD ...   check senses and dictionaries, --compare for earlier usage
   meaning --song SLUG --line REF [--draft] [WORD ...]   read a word in its passage
+  english [--full] WORD ...   what an English word or "phrase" suggests to a reader
   review SLUG [--draft] [--template | --record FILE]   check or record a private passage review
   amend --inspect SLUG ...       inspect existing reader translation changes against HEAD
   amend [--apply] REVIEW.json ...   check or install reviewed translation amendments
@@ -595,6 +596,15 @@ def meaning(words):
     import meaning_lookup
     try:
         meaning_lookup.run(words, ROOT, WORK, PRAKRIYA)
+    except (ValueError, OSError) as error:
+        fail(str(error))
+
+
+def english(words):
+    """What an English word suggests to a reader: song.py english [--full] "have a word" flies"""
+    import english_choices
+    try:
+        english_choices.english([w for w in words if w != "--full"], PRAKRIYA, "--full" in words)
     except (ValueError, OSError) as error:
         fail(str(error))
 
@@ -1307,6 +1317,8 @@ def main(arguments):
         draft(arguments[1:])
     elif arguments[:1] == ["meaning"] and len(arguments) > 1:
         meaning(arguments[1:])
+    elif arguments[:1] == ["english"] and len(arguments) > 1:
+        english(arguments[1:])
     elif arguments[:1] == ["amend"]:
         import translation_amendment
         translation_amendment.main(arguments[1:])

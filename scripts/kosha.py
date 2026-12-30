@@ -211,6 +211,44 @@ def lookup(word: str, language: str, limit: int | None = 2) -> tuple[list[Hit], 
     return out, omitted
 
 
+# These join almost any noun, so meeting one in a stanza says nothing.
+COMMON_VERBS = {"होना", "करना", "रहना", "जाना", "लेना", "आना"}
+
+
+def _sung_verb(verb: str, sung: str) -> bool:
+    """Is this sung form (key) the cited infinitive's stem, or that stem with a short ending?"""
+    root = verb[:-2]
+    return sung in (verb, root) or (len(root) > 1 and sung.startswith(root) and len(sung) - len(root) <= 2)
+
+
+def idioms(line: list[str], stanza: list[str], language: str) -> list[tuple[str, str, str]]:
+    """Defined phrases of a noun and a verb that this stanza uses together.
+
+    A word-by-word lookup never shows that color 'flies' when it fades if the song puts color
+    in one line and flies in the next. Hindi entries cite such phrases as 'रंग उड़ना = …'.
+    """
+    here = {key(w) for w in line}
+    around = {key(w) for w in stanza}
+    found = {}
+    for word in dict.fromkeys(stanza):
+        noun = key(word)
+        if len(noun) < 2:
+            continue
+        for hit in lookup(word, language, None)[0]:
+            if hit.match != "exact":
+                continue
+            cited = rf"(?<!\w){re.escape(hit.head)} (\S+ना)(?: या \S+ना)? ?= ?"
+            for m in re.finditer(cited, hit.body):
+                verb = key(m[1])
+                if m[1] in COMMON_VERBS:
+                    continue
+                sung = {w for w in around if w != noun and _sung_verb(verb, w)}
+                if sung and (noun in here or sung & here):
+                    found.setdefault((noun, verb), (hit.dictionary, f"{hit.head} {m[1]}",
+                                                    hit.body[m.end():m.end() + 90].split("।")[0].strip()))
+    return list(found.values())
+
+
 def entries(word: str, language: str, limit: int = 2) -> list[tuple[str, str, str, bool]]:
     """Legacy projection. Folded and stem guesses never count as spelling matches."""
     hits, _ = lookup(word, language, limit)

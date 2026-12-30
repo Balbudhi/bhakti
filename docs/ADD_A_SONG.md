@@ -127,8 +127,10 @@ word meanings, never the other way round, and each word opens the meaning that t
    purposeful strangeness; do not smooth them into a paraphrase.
 4. Look up every word you are not sure of, and every old, regional or doctrinal one, in its own
    language before you settle the line.
-5. Read the English alone, top to bottom. If a line is stiff, flat, or could be said about
-   anything, rewrite it. Grammatical correctness is not approval.
+   Choose the English by [the same care](#choosing-the-english).
+5. Read the English alone, top to bottom, with every popup closed. Say who is speaking, to whom,
+   and in what mood. If that differs from what you found in step 1, or a line is stiff, flat, or
+   could be said about anything, rewrite it. Grammatical correctness is not approval.
 6. Compare with any published translation or captions you find. Yours must be at least as
    good on every line. Take a better reading; do not copy wording.
 
@@ -141,6 +143,48 @@ well as the dictionary sense: an equivalent can carry the wrong attitude or phil
 
 Read every popup and note even when the sentence is good, and do not rewrite good English to
 fix a popup or a link. Keep a commentary's explanation distinct from what the lyric says.
+
+### Choosing the English
+
+A word has a meaning, and it also does something to the person who hears it. Settle both.
+`song.py meaning --song SLUG --line REF` prints a line marked `english` where the dictionary
+already knows what an expression does, which English carries it and which spoils it. A line
+marked `phrase?` is an idiom the stanza may be using, even across two lines.
+
+**Order.** Take the first that carries everything and adds nothing: the exact ordinary word, an
+uncommon real word, a short phrase, a transparent compound of real English words, the source
+word with a popup. Never pick a plainer word than the source or a rare one for show.
+
+**What a reader hears.** Run `song.py english WORD "a phrase"` on every word you hesitate over. Read
+the current senses first. “Have a word” is listed for scolding, so it cannot invite the Mother to
+talk. For a word that decides the line, also read the *Oxford English Dictionary*: who has used the
+word, to whom, and in what tone. The first edition is free at the Internet Archive. The current one
+needs a library sign-in. An old sense can support a choice when the line makes it plain.
+
+**Small words.** *Nī*, *go*, *re*, *to*, *zarā* carry the tone and seldom have an English word of their
+own. Link them together with the word they lean on, as in `{0,1:Come, }`. Let English show them
+through word order, stress, or a word such as just, even, anyway or ever. A separate “O” or “indeed”
+for each one makes a child sound like a priest.
+
+**Voice.** The two owner translations set the standard. *Koī Hor Nahī̃* speaks to the Mother in plain,
+uncontracted English with no “O”. Its tenderness comes from what he dares to say and from physical
+things: “I have grabbed onto the hem of Your garment.” “What is there to get from this life
+anyway, Mother?” The Tamil hymn keeps “O Aruṇācala” because it is a hymn. Do not add cute words to
+make a line sweet, and do not modernize it. Before changing a line, say what it loses. If you cannot,
+leave it.
+
+**Wordplay and echo.** First try to play in English. The owner’s “Like aḻaku and sundaram—both
+‘beauty’—” shows the source words in the line itself. A repeated root wants a repeated English word.
+Keep the image literal even when half of its meaning cannot cross. Then give the other half to the
+question mark.
+
+**Three places.** The English carries the meaning, image and tone. The popup gives what one word
+means here. The question mark shows what lies between words or lines: a pun, an echo, an idiom
+inside an image, a change in how someone is addressed. Neither excuses a dull line.
+
+When you settle an expression that will return in other songs, add it to
+[english_choices.tsv](../data/english_choices.tsv): what it does, the English to try, the English to
+avoid and why, and a source for both languages. It advises. The passage decides.
 
 ### Names and popups
 
@@ -193,8 +237,10 @@ in human form.
 Read the whole sung stanza, including its answer or returning refrain.
 Keep the literal image in the English and explain a name in its word popup.
 Use a question mark only when the reader still needs a link to a ritual,
-a story or another teaching to understand the image. Give that link in
-one or two short sentences at the first line where it helps. In *Śaraṇu*,
+a story, another teaching or the play of the words themselves to understand
+the image. Give that link in one or two short sentences at the first line
+where it helps. For wordplay, name the sung words and say what each one does,
+so that the listener can hear it when the line returns. In *Śaraṇu*,
 the popup for Mūṣikavāhana identifies Gaṇeśa and his mouse. When a bird
 appears, the question mark explains why the mount changes while the
 singer continues addressing Gaṇeśa.
