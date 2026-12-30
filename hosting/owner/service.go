@@ -26,7 +26,6 @@ type Service struct {
 	Directory   string
 	Now         func() time.Time
 	afterRename func() error
-	sources     *siteSources // Tests only; nil means the real hosting account and web.
 }
 
 func (s *Service) now() time.Time {
@@ -153,8 +152,6 @@ func (s *Service) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 		e = s.count(w, r, recordListen)
 	case "/api/visitors":
 		e = s.visitors(w, r)
-	case "/api/sites", "/api/sites/check", "/api/sites/decide":
-		e = s.sites(w, r)
 	case "/api/session", "/api/logout", "/api/requests", "/api/requests/complete", "/api/export":
 		e = s.inbox(w, r)
 	default:
@@ -317,20 +314,15 @@ func (s *Service) authentication(w http.ResponseWriter, r *http.Request) error {
 	return nil
 }
 
-// requireSession authenticates under the state lock, then releases it. A POST must
-// also carry the session's own token.
+// requireSession authenticates under the state lock, then releases it.
 func (s *Service) requireSession(r *http.Request) error {
 	token := cookieValue(r, sessionCookie)
 	if token == "" {
 		return errUnauthorized
 	}
 	return transact(s.Directory, s.now(), s.afterRename, func(st *state, _ func() error) error {
-		session, ok := st.Sessions[digest(token)]
-		if !ok {
+		if _, ok := st.Sessions[digest(token)]; !ok {
 			return errUnauthorized
-		}
-		if r.Method == "POST" && !equal(r.Header.Get("X-CSRF-Token"), session.CSRF) {
-			return errDenied
 		}
 		return nil
 	})
