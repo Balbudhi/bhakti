@@ -65,7 +65,8 @@ window.SONG_META = {
     "line-113": "When the monkeys despaired of crossing the sea to find Sītā, Jāmbavān reminded Hanumān of his strength. Tulsī now calls on him to make that leap across his illness.",
     "line-176": "Mārīca and Subāhu attacked the sage Viśvāmitra’s sacrifice, which Rāma and Lakṣmaṇa guarded. Now the sacrifice is Tulsī’s chanting, and the attackers are his pains.",
     "line-024": "In the Mahābhārata, Hanumān promises Bhīma that he will add his own roar to Bhīma’s battle cry and terrify the enemy from Arjuna’s banner.",
-    "line-132": "In the Rāmāyaṇa the child Hanumān leaps for the Sun just as Rāhu comes to eclipse it. Rāhu flees to Indra, complaining that a second Rāhu has seized his meal."
+    "line-132": "In the Rāmāyaṇa the child Hanumān leaps for the Sun just as Rāhu comes to eclipse it. Rāhu flees to Indra, complaining that a second Rāhu has seized his meal.",
+    "line-119": "Kapikacchu, the stinging vine, has kapi, monkey, in its name. Tulsī asks Hanumān, the kapi, to pull it up in play, as a monkey would."
   }
 };
 

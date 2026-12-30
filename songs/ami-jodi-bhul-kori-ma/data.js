@@ -900,7 +900,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āmi śiśu tui ye go mā",
-    "english": "{0:I am }{1:a child, }{4:oh, }{2,3:you are }{5:Mother.}",
+    "english": "{0:I am }{1:a child, }{2:you are }{5:Mother, }{3,4:after all.}",
     "words": [
       {
         "roman": "āmi",

@@ -34,6 +34,12 @@ class Screen(unittest.TestCase):
         self.assertTrue(list(ts.awkward(line("{0:of that sounding }{1:the word }{2:reigned}", ("a", "b")))))
         self.assertFalse(list(ts.awkward(line("{0:the word }{1:of that sound }{2:reigned}", ("a", "b")))))
 
+    def test_a_settled_hit_returns_only_when_the_line_changes(self):
+        row = line("{0:beaten} {1:garland}", ("hār", "beaten"), ("hār", "garland"))
+        first = ts.mark("song", "a", "wordplay", "why", row)
+        self.assertEqual(first, ts.mark("song", "a", "wordplay", "why", dict(row)))
+        self.assertNotEqual(first, ts.mark("song", "a", "wordplay", "why", {**row, "english": "{0:defeated} {1:garland}"}))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -246569,7 +246569,7 @@
     "jiba-dale-dale-jae-lo": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Read complete English; repaired the specific problems recorded below. Every retained semantic feature was reread against its cited source lines; previous reductions are preserved. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines."
+        "reason": "Read complete English; repaired the specific problems recorded below. Every retained semantic feature was reread against its cited source lines; previous reductions are preserved. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. ଲୋ is a woman’s call to a close friend (Praharāj). “Oh” lost the friend."
       },
       "beforeLines": {
         "verse-3-line-1": {
@@ -248869,7 +248869,7 @@
             }
           ],
           "roman": "Bhāgabata ṭuṅgi ghare lo guru dibya rūpa diśe",
-          "english": "{2:In the hall }{1:where }{0:the Bhāgavata }{1:is read, }{3:oh, }{4:the Guru’s }{5:holy }{6:form }{7:appears;}",
+          "english": "{2:In the hall }{1:where }{0:the Bhāgavata }{1:is read, }{3:my friend, }{4:the Guru’s }{5:holy }{6:form }{7:appears;}",
           "words": [
             {
               "roman": "Bhāgabata",
@@ -248891,7 +248891,7 @@
             },
             {
               "roman": "lo",
-              "gloss": "oh, said to a friend",
+              "gloss": "my friend, said to a woman one is close to",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -248976,7 +248976,7 @@
             }
           ],
           "roman": "Hāṭaru saudā sāri lo khusi mane jība phere",
-          "english": "{1:Its shopping }{2:done }{0:at the market, }{3:oh, }{6:the soul }{7:turns home }{4,5:with a happy heart;}",
+          "english": "{1:Its shopping }{2:done }{0:at the market, }{3:my friend, }{6:the soul }{7:turns home }{4,5:with a happy heart;}",
           "words": [
             {
               "roman": "Hāṭaru",
@@ -248998,7 +248998,7 @@
             },
             {
               "roman": "lo",
-              "gloss": "oh, said to a friend",
+              "gloss": "my friend, said to a woman one is close to",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -249101,7 +249101,7 @@
             }
           ],
           "roman": "Luṭibāku chhupi thāe lo, luṭibāku chhupi thāe lo, luṭibāku chhupi thāe",
-          "english": "{1,2:It lies hidden }{0:to rob it, }{3:oh, }{5,6:it lies hidden }{4:to rob it, }{7:oh, }{9,10:it lies hidden }{8:to rob it.}",
+          "english": "{1,2:It lies hidden }{0:to rob it, }{3:my friend, }{5,6:it lies hidden }{4:to rob it, }{7:my friend, }{9,10:it lies hidden }{8:to rob it.}",
           "words": [
             {
               "roman": "Luṭibāku",
@@ -249123,7 +249123,7 @@
             },
             {
               "roman": "lo,",
-              "gloss": "oh, said to a friend",
+              "gloss": "my friend, said to a woman one is close to",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -249147,7 +249147,7 @@
             },
             {
               "roman": "lo,",
-              "gloss": "oh, said to a friend",
+              "gloss": "my friend, said to a woman one is close to",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -249262,7 +249262,7 @@
             }
           ],
           "roman": "Kāḷa hāta ṭhāri ḍāke lo, kāḷa hāta ṭhāri ḍāke lo, kāḷa hāta ṭhāri ḍāke",
-          "english": "{0:Time }{3:calls, }{1:its hand }{2:beckoning, }{4:oh, }{5:Time }{8:calls, }{6:its hand }{7:beckoning, }{9:oh, }{10:Time }{13:calls, }{11:its hand }{12:beckoning.}",
+          "english": "{0:Time }{3:calls, }{1:its hand }{2:beckoning, }{4:my friend, }{5:Time }{8:calls, }{6:its hand }{7:beckoning, }{9:my friend, }{10:Time }{13:calls, }{11:its hand }{12:beckoning.}",
           "words": [
             {
               "roman": "Kāḷa",
@@ -249290,7 +249290,7 @@
             },
             {
               "roman": "lo,",
-              "gloss": "oh, said to a friend",
+              "gloss": "my friend, said to a woman one is close to",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -249320,7 +249320,7 @@
             },
             {
               "roman": "lo,",
-              "gloss": "oh, said to a friend",
+              "gloss": "my friend, said to a woman one is close to",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -250058,7 +250058,7 @@
             }
           ],
           "roman": "Jība ḍāḷe ḍāḷe yāe lo...",
-          "english": "{0:The soul }{3:goes }{1:branch }{2:by branch, }{4:oh,}",
+          "english": "{0:The soul }{3:goes }{1:branch }{2:by branch, }{4:my friend,}",
           "words": [
             {
               "roman": "Jība",
@@ -250086,7 +250086,7 @@
             },
             {
               "roman": "lo...",
-              "gloss": "oh, said to a friend",
+              "gloss": "my friend, said to a woman one is close to",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -250129,7 +250129,7 @@
             }
           ],
           "roman": "Jība ḍāḷe ḍāḷe yāe lo...",
-          "english": "{0:The soul }{3:goes }{1:branch }{2:by branch, }{4:oh,}",
+          "english": "{0:The soul }{3:goes }{1:branch }{2:by branch, }{4:my friend,}",
           "words": [
             {
               "roman": "Jība",
@@ -250157,7 +250157,7 @@
             },
             {
               "roman": "lo...",
-              "gloss": "oh, said to a friend",
+              "gloss": "my friend, said to a woman one is close to",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -250224,7 +250224,7 @@
             }
           ],
           "roman": "Jība ḍāḷe ḍāḷe yāe lo kāḷa patre patre yāe",
-          "english": "{0:The soul }{3:goes }{1:branch }{2:by branch, }{4:oh, }{5:Time }{8:goes }{6:leaf }{7:by leaf;}",
+          "english": "{0:The soul }{3:goes }{1:branch }{2:by branch, }{4:my friend, }{5:Time }{8:goes }{6:leaf }{7:by leaf;}",
           "words": [
             {
               "roman": "Jība",
@@ -250252,7 +250252,7 @@
             },
             {
               "roman": "lo",
-              "gloss": "oh, said to a friend",
+              "gloss": "my friend, said to a woman one is close to",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -250432,7 +250432,7 @@
             }
           ],
           "roman": "Śeṣe kāḷa jiti yāe lo, śeṣe kāḷa jiti yāe lo, śeṣe kāḷa jiti yāe",
-          "english": "{0:in the end }{1:Time }{2,3:wins, }{4:oh, }{5:in the end }{6:Time }{7,8:wins, }{9:oh, }{10:in the end }{11:Time }{12,13:wins.}",
+          "english": "{0:in the end }{1:Time }{2,3:wins, }{4:my friend, }{5:in the end }{6:Time }{7,8:wins, }{9:my friend, }{10:in the end }{11:Time }{12,13:wins.}",
           "words": [
             {
               "roman": "Śeṣe",
@@ -250460,7 +250460,7 @@
             },
             {
               "roman": "lo,",
-              "gloss": "oh, said to a friend",
+              "gloss": "my friend, said to a woman one is close to",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -250490,7 +250490,7 @@
             },
             {
               "roman": "lo,",
-              "gloss": "oh, said to a friend",
+              "gloss": "my friend, said to a woman one is close to",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -250694,7 +250694,7 @@
             }
           ],
           "roman": "Aṅkābaṅkā bāṭa dei lo jība gām̐ muṇḍe āse",
-          "english": "{2:Along }{0:the winding }{1:road, }{3:oh, }{4:the soul }{7:comes }{6:to the edge }{5:of the village;}",
+          "english": "{2:Along }{0:the winding }{1:road, }{3:my friend, }{4:the soul }{7:comes }{6:to the edge }{5:of the village;}",
           "words": [
             {
               "roman": "Aṅkābaṅkā",
@@ -250716,7 +250716,7 @@
             },
             {
               "roman": "lo",
-              "gloss": "oh, said to a friend",
+              "gloss": "my friend, said to a woman one is close to",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -250967,7 +250967,7 @@
             }
           ],
           "roman": "Kāḷa hāre tāra pāśe re, kāḷa hāre tāra pāśe lo, kāḷa hāre tāra pāśe",
-          "english": "{0:Time }{1:loses }{2,3:to them, }{4:oh, }{5:Time }{6:loses }{7,8:to them, }{9:oh, }{10:Time }{11:loses }{12,13:to them.}",
+          "english": "{0:Time }{1:loses }{2,3:to them, }{4:oh, }{5:Time }{6:loses }{7,8:to them, }{9:my friend, }{10:Time }{11:loses }{12,13:to them.}",
           "words": [
             {
               "roman": "Kāḷa",
@@ -251025,7 +251025,7 @@
             },
             {
               "roman": "lo,",
-              "gloss": "oh, said to a friend",
+              "gloss": "my friend, said to a woman one is close to",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -251058,21 +251058,21 @@
         }
       },
       "lineEvidence": {
-        "verse-3-line-1": "Tungi is a room/pavilion type, not an untranslated proper name. Current Bhagavata tungi room is opaque; existing glossary defines village prayer room. Same sung words; clearer, more natural English from the checked word meanings.",
-        "verse-1-line-1": "Current whole-song reading: Replace purchases from and glad mind calques; preserve marketplace and return. Same sung words; clearer, more natural English from the checked word meanings.",
-        "verse-1-line-3": "Current whole-song reading: Remove inversion that could make it the object of plunder; Time remains the hidden robber. Same sung words; clearer, more natural English from the checked word meanings.",
-        "verse-2-line-3": "Current whole-song reading: Supply the missing possessive in the personified hand image. Same sung words; clearer, more natural English from the checked word meanings.",
+        "verse-3-line-1": "Tungi is a room/pavilion type, not an untranslated proper name. Current Bhagavata tungi room is opaque; existing glossary defines village prayer room. Same sung words; clearer, more natural English from the checked word meanings. ଲୋ is a woman’s call to a close friend (Praharāj). “Oh” lost the friend. The same call at each return.",
+        "verse-1-line-1": "Current whole-song reading: Replace purchases from and glad mind calques; preserve marketplace and return. Same sung words; clearer, more natural English from the checked word meanings. ଲୋ is a woman’s call to a close friend (Praharāj). “Oh” lost the friend. The same call at each return.",
+        "verse-1-line-3": "Current whole-song reading: Remove inversion that could make it the object of plunder; Time remains the hidden robber. Same sung words; clearer, more natural English from the checked word meanings. ଲୋ is a woman’s call to a close friend (Praharāj). “Oh” lost the friend. The same call at each return.",
+        "verse-2-line-3": "Current whole-song reading: Supply the missing possessive in the personified hand image. Same sung words; clearer, more natural English from the checked word meanings. ଲୋ is a woman’s call to a close friend (Praharāj). “Oh” lost the friend. The same call at each return.",
         "spoken-intro": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "refrain-lead-1": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "refrain-lead-2": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "refrain-main-1": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "refrain-lead-1": "Same sung words; clearer, more natural English from the checked word meanings. ଲୋ is a woman’s call to a close friend (Praharāj). “Oh” lost the friend. The same call at each return.",
+        "refrain-lead-2": "Same sung words; clearer, more natural English from the checked word meanings. ଲୋ is a woman’s call to a close friend (Praharāj). “Oh” lost the friend. The same call at each return.",
+        "refrain-main-1": "Same sung words; clearer, more natural English from the checked word meanings. ଲୋ is a woman’s call to a close friend (Praharāj). “Oh” lost the friend. The same call at each return.",
         "refrain-main-2": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "refrain-main-3": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "refrain-main-3": "Same sung words; clearer, more natural English from the checked word meanings. ଲୋ is a woman’s call to a close friend (Praharāj). “Oh” lost the friend. The same call at each return.",
         "verse-1-line-2": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "verse-2-line-1": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "verse-2-line-1": "Same sung words; clearer, more natural English from the checked word meanings. ଲୋ is a woman’s call to a close friend (Praharāj). “Oh” lost the friend. The same call at each return.",
         "verse-2-line-2": "Same sung words; clearer, more natural English from the checked word meanings.",
         "verse-3-line-2": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "verse-3-line-3": "Same sung words; clearer, more natural English from the checked word meanings."
+        "verse-3-line-3": "Same sung words; clearer, more natural English from the checked word meanings. ଲୋ is a woman’s call to a close friend (Praharāj). “Oh” lost the friend. The same call at each return."
       },
       "featureDispositions": [
         {
@@ -1335963,7 +1335963,7 @@
         "l08": {
           "source": "रामा ज्ञान की लगा दई जंजीर",
           "roman": "Rāmā jñān kī lagā daī jaṃjīr",
-          "english": "{0:O Rāma, }{2:of }{1:wisdom }{5:is the chain }{3,4:it is fastened with.}",
+          "english": "{0:O Rāma, }{5:the chain }{3,4:it is fastened with }{2:is }{1:wisdom.}",
           "words": [
             {
               "roman": "Rāmā",
@@ -1336033,7 +1336033,7 @@
         "l07": {
           "source": "हां राम नाम की नाव बनाई भगती की पतवार",
           "roman": "Hāṃ Rām nām kī nāv banāī Bhagtī kī patvār",
-          "english": "{0:yes, }{4:the boat }{5:is made }{3:of }{1:Rāma’s }{2:name, }{7:and of }{6:devotion }{8:the oar;}",
+          "english": "{0:yes, }{4:the boat }{5:is made }{3:of }{1:Rāma’s }{2:name, }{8:and the oar }{7:of }{6:devotion;}",
           "words": [
             {
               "roman": "Hāṃ",
@@ -1336133,7 +1336133,7 @@
         "l06": {
           "source": "अरे राम नाम की नाव बनाई भगती की पतवार",
           "roman": "Are Rām nām kī nāv banāī Bhagtī kī patvār",
-          "english": "{0:Why, }{4:the boat }{5:is made }{3:of }{1:Rāma’s }{2:name, }{7:and of }{6:devotion }{8:the oar;}",
+          "english": "{0:Why, }{4:the boat }{5:is made }{3:of }{1:Rāma’s }{2:name, }{8:and the oar }{7:of }{6:devotion;}",
           "words": [
             {
               "roman": "Are",
@@ -1336915,9 +1336915,9 @@
         "l01": " Name-popup review 2026-12-06: 5 Rāma’s devotee, addressed directly; Hanumān means “having prominent jaws” → O prominent-jawed one; Rāma’s devotee; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "l14": " Name-popup review 2026-12-06: 0 O Rāma; devotional address; Rāma means “pleasing” or “delightful” → O delightful one; Rāma; 1 Rāma’s devotee and the boatman here; a form of the name Hanumān; Hanumān means “having prominent jaws” → prominent-jawed one; Rāma’s devotee and boatman; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "l13": " Name-popup review 2026-12-06: 1 Rāma’s wife, named as the passenger; Sītā means “furrow” → furrow; passenger in the boat and Rāma’s wife; Sītā; 6 the one who brings the boat across here; Sītā’s husband; Rāma means “pleasing” or “delightful” → delightful one; ferryman and Sītā’s husband; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "l08": " Name-popup review 2026-12-06: 0 O Rāma; devotional address; Rāma means “pleasing” or “delightful” → O delightful one; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "l07": " Name-popup review 2026-12-06: 1 Sītā’s husband, invoked by name; Rāma means “pleasing” or “delightful” → delightful one; Sītā’s husband; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "l06": " Name-popup review 2026-12-06: 1 Sītā’s husband, invoked by name; Rāma means “pleasing” or “delightful” → delightful one; Sītā’s husband; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "l08": "Name-popup review 2026-12-06: 0 O Rāma; devotional address; Rāma means “pleasing” or “delightful” → O delightful one; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The song asks what the boat, the oar and the chain are, then answers. Each answer now ends on its answer. “Of wisdom is the chain” kept Hindi order against English.",
+        "l07": "Name-popup review 2026-12-06: 1 Sītā’s husband, invoked by name; Rāma means “pleasing” or “delightful” → delightful one; Sītā’s husband; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The song asks what the boat, the oar and the chain are, then answers. Each answer now ends on its answer. “Of wisdom is the chain” kept Hindi order against English.",
+        "l06": "Name-popup review 2026-12-06: 1 Sītā’s husband, invoked by name; Rāma means “pleasing” or “delightful” → delightful one; Sītā’s husband; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The song asks what the boat, the oar and the chain are, then answers. Each answer now ends on its answer. “Of wisdom is the chain” kept Hindi order against English.",
         "l05": " Name-popup review 2026-12-06: 0 O Rāma; devotional address; Rāma means “pleasing” or “delightful” → O delightful one; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "l12": " Name-popup review 2026-12-06: 1 Rāma’s wife, named as the passenger; Sītā means “furrow” → furrow; passenger in the boat and Rāma’s wife; Sītā; 6 the one who brings the boat across here; Sītā’s husband; Rāma means “pleasing” or “delightful” → delightful one; ferryman and Sītā’s husband; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "l11": " Name-popup review 2026-12-06: 0 O Rāma; devotional address; Rāma means “pleasing” or “delightful” → O delightful one; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
@@ -1336929,7 +1336929,7 @@
       },
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. The song asks what the boat, the oar and the chain are, then answers. Each answer now ends on its answer. “Of wisdom is the chain” kept Hindi order against English."
       },
       "featureDispositions": [
         {
@@ -1568113,7 +1568113,7 @@
     "durga-amrit-bhakti": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Sanskrit wording, word meanings and English were rechecked on 2026-12-24 against grammar, dictionaries and the commentaries named in the line evidence; every retained feature was read against the corrected lines. The account of the cave of Vaiṣṇo Devī and the devotees cheering there supplies the context of the victory cry within the longer praise of Durgā."
+        "reason": "Sanskrit wording, word meanings and English were rechecked on 2026-12-24 against grammar, dictionaries and the commentaries named in the line evidence; every retained feature was read against the corrected lines. The account of the cave of Vaiṣṇo Devī and the devotees cheering there supplies the context of the victory cry within the longer praise of Durgā. मैया जी carries affection and respect together (Platts, जी), here beside the thread of her love."
       },
       "beforeLines": {
         "salute": {
@@ -1568241,6 +1568241,126 @@
             {
               "roman": "nārā",
               "gloss": "cry, slogan",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "thread": {
+          "source": "मैया जी के प्यार की कभी न टूटे डोर",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "मैया",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जी",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "के",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "प्यार",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "की",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "कभी",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "न",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "टूटे",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "डोर",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "maiyā jī ke pyār kī kabhī na ṭūṭe ḍor",
+          "english": "{8:May the thread }{4:of }{1:our revered }{0,2:Mother’s }{3:love }{5,6:never }{7:break.}",
+          "words": [
+            {
+              "roman": "maiyā",
+              "gloss": "Mother; Durgā",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jī",
+              "gloss": "respectful title",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ke",
+              "gloss": "of",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pyār",
+              "gloss": "love",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kī",
+              "gloss": "of",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kabhī",
+              "gloss": "ever",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "na",
+              "gloss": "not",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ṭūṭe",
+              "gloss": "may it break",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ḍor",
+              "gloss": "thread, cord",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -1568381,11 +1568501,132 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "thread": {
+          "source": "मैया जी के प्यार की कभी न टूटे डोर",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "मैया",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जी",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "के",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "प्यार",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "की",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "कभी",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "न",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "टूटे",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "डोर",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "maiyā jī ke pyār kī kabhī na ṭūṭe ḍor",
+          "english": "{8:May the thread }{4:of }{1:our dear }{0,2:Mother’s }{3:love }{5,6:never }{7:break.}",
+          "words": [
+            {
+              "roman": "maiyā",
+              "gloss": "Mother; Durgā",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jī",
+              "gloss": "respectful title",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ke",
+              "gloss": "of",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pyār",
+              "gloss": "love",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kī",
+              "gloss": "of",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kabhī",
+              "gloss": "ever",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "na",
+              "gloss": "not",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ṭūṭe",
+              "gloss": "may it break",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ḍor",
+              "gloss": "thread, cord",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
         "salute": "śrī is translated by its sense, as the popup gives it, and the line now agrees with the same salutation in narayani-stuti.",
-        "cry": "Maya Singh ਦੀ gives the feminine possessive of. Here जय माता दी is the devotees’ quoted Punjabi cry within बोले नारा. The acclamation in English remains idiomatic."
+        "cry": "Maya Singh ਦੀ gives the feminine possessive of. Here जय माता दी is the devotees’ quoted Punjabi cry within बोले नारा. The acclamation in English remains idiomatic.",
+        "thread": "मैया जी carries affection and respect together (Platts, जी), here beside the thread of her love."
       },
       "featureDispositions": [
         {
@@ -1614072,7 +1614313,7 @@
     "ore-mon-kali-bolo": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. The two bodies of water remain distinct. The exhortation to repeat Kālī’s name and trust her in the face of death carries through to the end of the day."
+        "reason": "Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. The two bodies of water remain distinct. The exhortation to repeat Kālī’s name and trust her in the face of death carries through to the end of the day. ওরে is rough and loving at once (Biśvās). The library already gives “dear mind”."
       },
       "beforeLines": {
         "repeat": {
@@ -1614260,6 +1614501,150 @@
             {
               "roman": "calo",
               "gloss": "let us go",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "say": {
+          "source": "ওরে মন কালী বলো",
+          "sourceLanguage": "bn",
+          "sourceWords": [
+            {
+              "text": "ওরে",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "মন",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "কালী",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "বলো",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "roman": "ore man kālī balo",
+          "english": "{0:O }{1:mind, }{3:say }{2:“Kālī.”}",
+          "words": [
+            {
+              "roman": "ore",
+              "gloss": "O",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "man",
+              "gloss": "mind",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kālī",
+              "gloss": "the Dark One; Divine Mother",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "balo",
+              "gloss": "say",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "why": {
+          "source": "ওরে মন কেন ভুলো কালী বলো",
+          "sourceLanguage": "bn",
+          "sourceWords": [
+            {
+              "text": "ওরে",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "মন",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "কেন",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ভুলো",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "কালী",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "বলো",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "ore man kena bhulo kālī balo",
+          "english": "{0:O }{1:mind, }{2:why }{3:do you forget? }{5:Say }{4:“Kālī.”}",
+          "words": [
+            {
+              "roman": "ore",
+              "gloss": "O",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "man",
+              "gloss": "mind",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kena",
+              "gloss": "why",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhulo",
+              "gloss": "do you forget",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kālī",
+              "gloss": "the Dark One; Divine Mother",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "balo",
+              "gloss": "say",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -1614460,12 +1614845,158 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "say": {
+          "source": "ওরে মন কালী বলো",
+          "sourceLanguage": "bn",
+          "sourceWords": [
+            {
+              "text": "ওরে",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "মন",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "কালী",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "বলো",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "roman": "ore man kālī balo",
+          "english": "{0:Dear }{1:mind, }{3:say }{2:“Kālī.”}",
+          "words": [
+            {
+              "roman": "ore",
+              "gloss": "O",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "man",
+              "gloss": "mind",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kālī",
+              "gloss": "the Dark One; Divine Mother",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "balo",
+              "gloss": "say",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "why": {
+          "source": "ওরে মন কেন ভুলো কালী বলো",
+          "sourceLanguage": "bn",
+          "sourceWords": [
+            {
+              "text": "ওরে",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "মন",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "কেন",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ভুলো",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "কালী",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "বলো",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "ore man kena bhulo kālī balo",
+          "english": "{0:Dear }{1:mind, }{2:why }{3:do you forget? }{5:Say }{4:“Kālī.”}",
+          "words": [
+            {
+              "roman": "ore",
+              "gloss": "O",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "man",
+              "gloss": "mind",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kena",
+              "gloss": "why",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhulo",
+              "gloss": "do you forget",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kālī",
+              "gloss": "the Dark One; Divine Mother",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "balo",
+              "gloss": "say",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
         "repeat": "Same sung words; clearer, more natural English from the checked word meanings.",
         "shore": "ভব qualifies নদী. As in Samsad ভব under পার, freedom from worldly bondage is figured as reaching the bank. Kālī brings the devotee across the fathomless waters.",
-        "ocean": "Samsad ভব gives ভবপারাবার as সংসারসমুদ্র. The speaker sets out after throwing dust in Death’s eyes. Keep the ocean in পারাবারে and the mortal condition in ভব."
+        "ocean": "Samsad ভব gives ভবপারাবার as সংসারসমুদ্র. The speaker sets out after throwing dust in Death’s eyes. Keep the ocean in পারাবারে and the mortal condition in ভব.",
+        "say": "ওরে is rough and loving at once (Biśvās). The library already gives “dear mind”.",
+        "why": "ওরে is rough and loving at once (Biśvās). The library already gives “dear mind”."
       },
       "featureDispositions": [
         {
@@ -1655545,7 +1656076,7 @@
     "manmohana-jodhaa-akbar": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Compared the heart at the fork, the boat in the river and the singer at a mirror. Preserve the causative force of the current and both consecutive returns to Kṛṣṇa for shelter."
+        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Compared the heart at the fork, the boat in the river and the singer at a mirror. Preserve the causative force of the current and both consecutive returns to Kṛṣṇa for shelter. मैं तो, as for me. “I indeed have” is not something anyone says."
       },
       "beforeLines": {
         "v1": {
@@ -1655925,6 +1656456,90 @@
             {
               "roman": "darpaṇ",
               "gloss": "mirror",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v22": {
+          "source": "मैं तो हूँ तन मन हारी",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "मैं",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "हूँ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "तन",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "मन",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "हारी",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "maiṃ to hū̃ tan man hārī",
+          "english": "{0:I }{1:indeed }{2:have }{5:surrendered }{3:body }{4:and heart.}",
+          "words": [
+            {
+              "roman": "maiṃ",
+              "gloss": "I",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "to",
+              "gloss": "indeed",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hū̃",
+              "gloss": "I am",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tan",
+              "gloss": "body",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "man",
+              "gloss": "heart",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hārī",
+              "gloss": "have lost, surrendered",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -1656317,6 +1656932,90 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "v22": {
+          "source": "मैं तो हूँ तन मन हारी",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "मैं",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "हूँ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "तन",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "मन",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "हारी",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "maiṃ to hū̃ tan man hārī",
+          "english": "{1:As for me, }{0:I }{2:have }{5:surrendered }{3:body }{4:and heart.}",
+          "words": [
+            {
+              "roman": "maiṃ",
+              "gloss": "I",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "to",
+              "gloss": "as for; sets the speaker apart",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hū̃",
+              "gloss": "I am",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tan",
+              "gloss": "body",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "man",
+              "gloss": "heart",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hārī",
+              "gloss": "have lost, surrendered",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
@@ -1656325,7 +1657024,8 @@
         "v27": "Śabdasāgara मझधार 1 gives the current in midstream and दहलाना is causative. It is the current that makes the singer tremble as the heart’s boat struggles to cross.",
         "v28": "तो introduces the consequence of that trembling. तुम्हरी शरण is the refuge sought with the boatman, conveyed jointly by “to you for refuge”.",
         "v29": "हम now supplies the expressed subject. Repeat the same movement to the addressee for refuge, in the first person that continues into मैं हूँ तुम्हारी.",
-        "v32": "As in v13, कोई determines the following noun. The mirror can be any mirror, while the one seen is तुमको ही."
+        "v32": "As in v13, कोई determines the following noun. The mirror can be any mirror, while the one seen is तुमको ही.",
+        "v22": "मैं तो, as for me. “I indeed have” is not something anyone says."
       },
       "featureDispositions": [
         {
@@ -1656408,7 +1657108,7 @@
     "mera-nachne-nu-karda-ji": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features."
+        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. ਜੀ carries affection and respect together (Platts, जी). In a dance song to her “revered” kept only the respect."
       },
       "beforeLines": {
         "l2b": {
@@ -1657478,6 +1658178,78 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "l6b": {
+          "source": "ਓ ਜੀ ਮਾਂ ਮੇਹਰਾਂ ਵਾਲੀਏ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਓ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਜੀ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਮਾਂ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਮੇਹਰਾਂ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਵਾਲੀਏ",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "o jī māṃ meharāṃ vālīe",
+          "english": "{0:O }{1:revered }{2:Mother, }{4:full of }{3:mercy!}",
+          "words": [
+            {
+              "roman": "o",
+              "gloss": "O",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jī",
+              "gloss": "revered",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "māṃ",
+              "gloss": "Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meharāṃ",
+              "gloss": "mercies",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vālīe",
+              "gloss": "possessor",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "afterLines": {
@@ -1657511,11 +1658283,11 @@
             }
           ],
           "roman": "jī māṃ śerāṃ vālīe",
-          "english": "{0:revered }{1:Mother, }{2,3:Śerāṃvālī!}",
+          "english": "{0:dear }{1:Mother, }{2,3:Śerāṃvālī!}",
           "words": [
             {
               "roman": "jī",
-              "gloss": "revered",
+              "gloss": "dear, said with respect",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -1657577,7 +1658349,7 @@
             }
           ],
           "roman": "o jī māṃ śerāṃ vālīe",
-          "english": "{0:O }{1:revered }{2:Mother, }{3,4:Śerāṃvālī!}",
+          "english": "{0:O }{1:dear }{2:Mother, }{3,4:Śerāṃvālī!}",
           "words": [
             {
               "roman": "o",
@@ -1657587,7 +1658359,7 @@
             },
             {
               "roman": "jī",
-              "gloss": "revered",
+              "gloss": "dear, said with respect",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -1658051,11 +1658823,11 @@
             }
           ],
           "roman": "jī o śerāṃ vālīe",
-          "english": "{1:O }{0:revered }{2,3:Śerāṃvālī!}",
+          "english": "{1:O }{0:dear }{2,3:Śerāṃvālī!}",
           "words": [
             {
               "roman": "jī",
-              "gloss": "revered",
+              "gloss": "dear, said with respect",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -1658548,21 +1659320,94 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "l6b": {
+          "source": "ਓ ਜੀ ਮਾਂ ਮੇਹਰਾਂ ਵਾਲੀਏ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਓ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਜੀ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਮਾਂ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਮੇਹਰਾਂ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਵਾਲੀਏ",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "o jī māṃ meharāṃ vālīe",
+          "english": "{0:O }{1:dear }{2:Mother, }{4:full of }{3:mercy!}",
+          "words": [
+            {
+              "roman": "o",
+              "gloss": "O",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jī",
+              "gloss": "dear, said with respect",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "māṃ",
+              "gloss": "Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meharāṃ",
+              "gloss": "mercies",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vālīe",
+              "gloss": "possessor",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
-        "l2b": "The Punjabi vocative śerāṃ vālīe recurs as the call in the refrain after each offering to Mother. Keep the name used in the corresponding jaikārā of Sevā Sumiran Karke.",
-        "l6a": "The Punjabi vocative śerāṃ vālīe recurs as the call in the refrain after each offering to Mother. Keep the name used in the corresponding jaikārā of Sevā Sumiran Karke.",
+        "l2b": "The Punjabi vocative śerāṃ vālīe recurs as the call in the refrain after each offering to Mother. Keep the name used in the corresponding jaikārā of Sevā Sumiran Karke. ਜੀ carries affection and respect together (Platts, जी). In a dance song to her “revered” kept only the respect.",
+        "l6a": "The Punjabi vocative śerāṃ vālīe recurs as the call in the refrain after each offering to Mother. Keep the name used in the corresponding jaikārā of Sevā Sumiran Karke. ਜੀ carries affection and respect together (Platts, जी). In a dance song to her “revered” kept only the respect.",
         "l13": "The Punjabi vocative śerāṃ vālīe recurs as the call in the refrain after each offering to Mother. Keep the name used in the corresponding jaikārā of Sevā Sumiran Karke.",
         "l14": "The Punjabi vocative śerāṃ vālīe recurs as the call in the refrain after each offering to Mother. Keep the name used in the corresponding jaikārā of Sevā Sumiran Karke.",
         "l18": "The Punjabi vocative śerāṃ vālīe recurs as the call in the refrain after each offering to Mother. Keep the name used in the corresponding jaikārā of Sevā Sumiran Karke.",
         "l19": "The Punjabi vocative śerāṃ vālīe recurs as the call in the refrain after each offering to Mother. Keep the name used in the corresponding jaikārā of Sevā Sumiran Karke.",
-        "l20b": "The Punjabi vocative śerāṃ vālīe recurs as the call in the refrain after each offering to Mother. Keep the name used in the corresponding jaikārā of Sevā Sumiran Karke.",
+        "l20b": "The Punjabi vocative śerāṃ vālīe recurs as the call in the refrain after each offering to Mother. Keep the name used in the corresponding jaikārā of Sevā Sumiran Karke. ਜੀ carries affection and respect together (Platts, जी). In a dance song to her “revered” kept only the respect.",
         "l26": "The Punjabi vocative śerāṃ vālīe recurs as the call in the refrain after each offering to Mother. Keep the name used in the corresponding jaikārā of Sevā Sumiran Karke.",
         "l27": "The Punjabi vocative śerāṃ vālīe recurs as the call in the refrain after each offering to Mother. Keep the name used in the corresponding jaikārā of Sevā Sumiran Karke.",
         "l31": "The Punjabi vocative śerāṃ vālīe recurs as the call in the refrain after each offering to Mother. Keep the name used in the corresponding jaikārā of Sevā Sumiran Karke.",
         "l32": "The Punjabi vocative śerāṃ vālīe recurs as the call in the refrain after each offering to Mother. Keep the name used in the corresponding jaikārā of Sevā Sumiran Karke.",
-        "l33": "The Punjabi vocative śerāṃ vālīe recurs as the call in the refrain after each offering to Mother. Keep the name used in the corresponding jaikārā of Sevā Sumiran Karke."
+        "l33": "The Punjabi vocative śerāṃ vālīe recurs as the call in the refrain after each offering to Mother. Keep the name used in the corresponding jaikārā of Sevā Sumiran Karke.",
+        "l6b": "ਜੀ carries affection and respect together (Platts, जी). In a dance song to her “revered” kept only the respect."
       },
       "featureDispositions": [
         {
@@ -1742831,7 +1743676,7 @@
     "piya-tose-raag-yaman": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "The speaker leaves the world behind to love Mohana alone. This complements the earlier address to Kānhā as her whole world and is distinct from her later promise across births. Checked the acts of invitation, offering and repetition of the Name."
+        "reason": "The speaker leaves the world behind to love Mohana alone. This complements the earlier address to Kānhā as her whole world and is distinct from her later promise across births. Checked the acts of invitation, offering and repetition of the Name. मैं तो, as for me. “I truly have become” is stiff."
       },
       "beforeLines": {
         "v26": {
@@ -1742959,6 +1743804,102 @@
             {
               "roman": "mohan",
               "gloss": "Enchanter; Kṛṣṇa",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v3": {
+          "source": "मैं तो हो गई हूँ रे मगन",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "मैं",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "गई",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "हूँ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "रे",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "मगन",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "maiṃ to ho gaī hū̃ re magan",
+          "english": "{0:I }{1:truly }{2,3,4:have become }{6:lost in joy, }{5:oh!}",
+          "words": [
+            {
+              "roman": "maiṃ",
+              "gloss": "I",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "to",
+              "gloss": "indeed",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ho",
+              "gloss": "be",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gaī",
+              "gloss": "have become",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hū̃",
+              "gloss": "I am",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "re",
+              "gloss": "O, a call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "magan",
+              "gloss": "absorbed in joy",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -1743099,10 +1744040,107 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "v3": {
+          "source": "मैं तो हो गई हूँ रे मगन",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "मैं",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "गई",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "हूँ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "रे",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "मगन",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "maiṃ to ho gaī hū̃ re magan",
+          "english": "{1:As for me, }{0:I }{2,3,4:have become }{6:lost in joy, }{5:oh!}",
+          "words": [
+            {
+              "roman": "maiṃ",
+              "gloss": "I",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "to",
+              "gloss": "as for; sets the speaker apart",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ho",
+              "gloss": "be",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gaī",
+              "gloss": "have become",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hū̃",
+              "gloss": "I am",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "re",
+              "gloss": "O, a call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "magan",
+              "gloss": "absorbed in joy",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
-        "v26": "Śabdasāgara को 2 permits the object sense. जग is what the singer leaves in छोड़ के जग को. The person she loves is separately given by तुझसे and मोहन."
+        "v26": "Śabdasāgara को 2 permits the object sense. जग is what the singer leaves in छोड़ के जग को. The person she loves is separately given by तुझसे and मोहन.",
+        "v3": "मैं तो, as for me. “I truly have become” is stiff."
       },
       "featureDispositions": [
         {
@@ -1746574,7 +1747612,7 @@
     "teri-maya-ka": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Followed the infant from the prison to Nanda’s home. The desire to kiss the child’s feet belongs to the river and is fulfilled before the crossing. Checked the two concluding statements about the divine will."
+        "reason": "Followed the infant from the prison to Nanda’s home. The desire to kiss the child’s feet belongs to the river and is fulfilled before the crossing. Checked the two concluding statements about the divine will. तू तो answers the prison in the line before. “You indeed did not” is not something anyone says."
       },
       "beforeLines": {
         "path": {
@@ -1746954,6 +1747992,102 @@
             {
               "roman": "hoe",
               "gloss": "comes to pass",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "moment": {
+          "source": "तू तो पल भर वहाँ न ठहरा",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "तू",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "पल",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "भर",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "वहाँ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "न",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ठहरा",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "tū to pal bhar vahā̃ na ṭhahrā",
+          "english": "{0:You }{1:indeed }{5:did not }{6:stay }{4:there }{3:even for }{2:a moment.}",
+          "words": [
+            {
+              "roman": "tū",
+              "gloss": "you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "to",
+              "gloss": "indeed",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pal",
+              "gloss": "moment",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhar",
+              "gloss": "even the span of",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vahā̃",
+              "gloss": "there",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "na",
+              "gloss": "not",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ṭhahrā",
+              "gloss": "stayed",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -1747346,12 +1748480,109 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "moment": {
+          "source": "तू तो पल भर वहाँ न ठहरा",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "तू",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "पल",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "भर",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "वहाँ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "न",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ठहरा",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "tū to pal bhar vahā̃ na ṭhahrā",
+          "english": "{1:But }{0:you }{5:did not }{6:stay }{4:there }{3:even for }{2:a moment.}",
+          "words": [
+            {
+              "roman": "tū",
+              "gloss": "you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "to",
+              "gloss": "but",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pal",
+              "gloss": "moment",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhar",
+              "gloss": "even the span of",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vahā̃",
+              "gloss": "there",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "na",
+              "gloss": "not",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ṭhahrā",
+              "gloss": "stayed",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
         "path": "The conjunctive छू के shares the subject जमुना जी की धार with feminine बन गई. What the current touches is supplied by the longing in चरण चूमने and the feet lowered into the water in the two preceding lines.",
         "will": "In तू जो चाहे वही होए the relative and its emphatic correlative refer to the outcome willed by the child. The person laughing or crying is separately expressed by कोई.",
-        "wish": "The repeated जो … वही again singles out only what the Lord wishes. The preceding चाहे introduces the alternative of weeping, while the second चाहे is a verb of wishing."
+        "wish": "The repeated जो … वही again singles out only what the Lord wishes. The preceding चाहे introduces the alternative of weeping, while the second चाहे is a verb of wishing.",
+        "moment": "तू तो answers the prison in the line before. “You indeed did not” is not something anyone says."
       },
       "featureDispositions": [
         {
@@ -1777903,7 +1779134,7 @@
     "ami-jodi-bhul-kori-ma": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "ভুল returns in the next line and had two English phrases."
+        "reason": "ভুল returns in the next line and had two English phrases. তুই যে গো মা is his last argument. “Oh” made it a surprise."
       },
       "beforeLines": {
         "err": {
@@ -1777965,6 +1779196,90 @@
             {
               "roman": "kari",
               "gloss": "make",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mā",
+              "gloss": "Mother; Kālī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "child": {
+          "source": "আমি শিশু তুই যে গো মা",
+          "sourceLanguage": "bn",
+          "sourceWords": [
+            {
+              "text": "আমি",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "শিশু",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "তুই",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "যে",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "গো",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "মা",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "āmi śiśu tui ye go mā",
+          "english": "{0:I am }{1:a child, }{4:oh, }{2,3:you are }{5:Mother.}",
+          "words": [
+            {
+              "roman": "āmi",
+              "gloss": "I",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śiśu",
+              "gloss": "a child",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tui",
+              "gloss": "you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ye",
+              "gloss": "indeed",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "go",
+              "gloss": "O, in appeal",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -1778051,10 +1779366,95 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "child": {
+          "source": "আমি শিশু তুই যে গো মা",
+          "sourceLanguage": "bn",
+          "sourceWords": [
+            {
+              "text": "আমি",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "শিশু",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "তুই",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "যে",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "গো",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "মা",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "āmi śiśu tui ye go mā",
+          "english": "{0:I am }{1:a child, }{2:you are }{5:Mother, }{3,4:after all.}",
+          "words": [
+            {
+              "roman": "āmi",
+              "gloss": "I",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śiśu",
+              "gloss": "a child",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tui",
+              "gloss": "you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ye",
+              "gloss": "indeed",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "go",
+              "gloss": "O, in appeal",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mā",
+              "gloss": "Mother; Kālī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
-        "err": "ভুল করি, I make a mistake, so that the next line answers it. The question mark gives the other sense, forgetting (Saṃsad, ভুল 2)."
+        "err": "ভুল করি, I make a mistake, so that the next line answers it. The question mark gives the other sense, forgetting (Saṃsad, ভুল 2).",
+        "child": "তুই যে গো মা is his last argument. “Oh” made it a surprise."
       },
       "featureDispositions": [
         {
@@ -1778118,6 +1779518,1907 @@
           "sourceLineIds": [
             "err",
             "child"
+          ],
+          "reason": "The Mother is addressed throughout.",
+          "role": "worship_focus"
+        }
+      ]
+    },
+    "main-nijam-se-naina": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "मैं तो sets the speaker apart from the women at home. “I indeed have” is not something anyone says."
+      },
+      "beforeLines": {
+        "v40": {
+          "source": "मैं तो हृदय बीच समाई रे",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "मैं",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "हृदय",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "बीच",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "समाई",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "रे",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "maiṃ to hṛday bīc samāī re",
+          "english": "{0:I }{1:indeed }{4:have taken him }{3:into }{2:my heart, }{5:oh!}",
+          "words": [
+            {
+              "roman": "maiṃ",
+              "gloss": "I",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "to",
+              "gloss": "indeed",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hṛday",
+              "gloss": "heart",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bīc",
+              "gloss": "within",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "samāī",
+              "gloss": "took in, made room for",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "re",
+              "gloss": "O, a call",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v41": {
+          "source": "मैं तो हृदय",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "मैं",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "हृदय",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "roman": "maiṃ to hṛday",
+          "english": "{0:I }{1:indeed, }{2:my heart…}",
+          "words": [
+            {
+              "roman": "maiṃ",
+              "gloss": "I",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "to",
+              "gloss": "indeed",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hṛday",
+              "gloss": "heart",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v50": {
+          "source": "मैं तो अनमोल चेरी बिकाई रे",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "मैं",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "अनमोल",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "चेरी",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "बिकाई",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "रे",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "maiṃ to anmol cerī bikāī re",
+          "english": "{0:I }{1:indeed }{4:have sold myself as }{2:a priceless }{3:bondwoman, }{5:oh!}",
+          "words": [
+            {
+              "roman": "maiṃ",
+              "gloss": "I",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "to",
+              "gloss": "indeed",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "anmol",
+              "gloss": "priceless",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "cerī",
+              "gloss": "bondwoman",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bikāī",
+              "gloss": "sold myself",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "re",
+              "gloss": "O, a call",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v51": {
+          "source": "मैं तो अनमोल",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "मैं",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "अनमोल",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "roman": "maiṃ to anmol",
+          "english": "{0:I }{1:indeed, }{2:priceless…}",
+          "words": [
+            {
+              "roman": "maiṃ",
+              "gloss": "I",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "to",
+              "gloss": "indeed",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "anmol",
+              "gloss": "priceless",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "afterLines": {
+        "v40": {
+          "source": "मैं तो हृदय बीच समाई रे",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "मैं",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "हृदय",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "बीच",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "समाई",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "रे",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "maiṃ to hṛday bīc samāī re",
+          "english": "{1:As for me, }{0:I }{4:have taken him }{3:into }{2:my heart, }{5:oh!}",
+          "words": [
+            {
+              "roman": "maiṃ",
+              "gloss": "I",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "to",
+              "gloss": "as for; sets the speaker apart",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hṛday",
+              "gloss": "heart",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bīc",
+              "gloss": "within",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "samāī",
+              "gloss": "took in, made room for",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "re",
+              "gloss": "O, a call",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v41": {
+          "source": "मैं तो हृदय",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "मैं",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "हृदय",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "roman": "maiṃ to hṛday",
+          "english": "{0,1:As for me, }{2:my heart…}",
+          "words": [
+            {
+              "roman": "maiṃ",
+              "gloss": "I",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "to",
+              "gloss": "as for; sets the speaker apart",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hṛday",
+              "gloss": "heart",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v50": {
+          "source": "मैं तो अनमोल चेरी बिकाई रे",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "मैं",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "अनमोल",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "चेरी",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "बिकाई",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "रे",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "maiṃ to anmol cerī bikāī re",
+          "english": "{1:As for me, }{0:I }{4:have sold myself as }{2:a priceless }{3:bondwoman, }{5:oh!}",
+          "words": [
+            {
+              "roman": "maiṃ",
+              "gloss": "I",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "to",
+              "gloss": "as for; sets the speaker apart",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "anmol",
+              "gloss": "priceless",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "cerī",
+              "gloss": "bondwoman",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bikāī",
+              "gloss": "sold myself",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "re",
+              "gloss": "O, a call",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v51": {
+          "source": "मैं तो अनमोल",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "मैं",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "अनमोल",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "roman": "maiṃ to anmol",
+          "english": "{0,1:As for me, }{2:priceless…}",
+          "words": [
+            {
+              "roman": "maiṃ",
+              "gloss": "I",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "to",
+              "gloss": "as for; sets the speaker apart",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "anmol",
+              "gloss": "priceless",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "lineEvidence": {
+        "v40": "मैं तो sets the speaker apart from the women at home. “I indeed have” is not something anyone says.",
+        "v41": "मैं तो sets the speaker apart from the women at home. “I indeed have” is not something anyone says.",
+        "v50": "मैं तो sets the speaker apart from the women at home. “I indeed have” is not something anyone says.",
+        "v51": "मैं तो sets the speaker apart from the women at home. “I indeed have” is not something anyone says."
+      },
+      "featureDispositions": [
+        {
+          "facet": "themes",
+          "id": "theme.beauty",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "v38"
+          ],
+          "reason": "The lovely face and captivating form are praised."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.beloved_relationship",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "v2"
+          ],
+          "reason": "The singer has locked eyes with Nizām."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.limits_of_knowing",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "v18"
+          ],
+          "reason": "The philosopher cannot find God in debate."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.surrender",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "v50"
+          ],
+          "reason": "The singer has sold himself as a bondwoman."
+        },
+        {
+          "facet": "actions",
+          "id": "action.offering",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "v42",
+            "v50"
+          ],
+          "reason": "He gives himself to Nizām."
+        },
+        {
+          "facet": "subjects",
+          "id": "subject.guru",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "v2",
+            "v52"
+          ],
+          "reason": "Nizām is Khusrau’s own teacher.",
+          "role": "worship_focus"
+        }
+      ]
+    },
+    "mere-matthe-pe-likh-de-naam-apna": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "ਅੜੀਆਂ is obstinacy, and she is teasing the Mother out of it. ਮੈਂ ਤਾਂ … ਕਰਾਂ asks only to be allowed."
+      },
+      "beforeLines": {
+        "part": {
+          "source": "ਹੁਣ ਤੇ ਆਜਾ ਨਾ ਕਰ ਅੜੀਆਂ ਕਾਹਨੂੰ ਪਾਈਆਂ ਜੁਦਾਈਆਂ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਹੁਣ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਤੇ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਆਜਾ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਨਾ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਕਰ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਅੜੀਆਂ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ਕਾਹਨੂੰ",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "ਪਾਈਆਂ",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "ਜੁਦਾਈਆਂ",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "huṇ te ājā nā kar aṛīā̃ kāhnū̃ pāīā̃ judāīā̃",
+          "english": "{2:Come }{0:now }{1:at last, }{3:do not }{4,5:hold back stubbornly. }{6:Why }{7:have you kept us }{8:apart?}",
+          "words": [
+            {
+              "roman": "huṇ",
+              "gloss": "now",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "te",
+              "gloss": "at least",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ājā",
+              "gloss": "come",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "nā",
+              "gloss": "do not",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kar",
+              "gloss": "do, make",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "aṛīā̃",
+              "gloss": "obstinate refusals",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kāhnū̃",
+              "gloss": "why",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pāīā̃",
+              "gloss": "brought about",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "judāīā̃",
+              "gloss": "separations",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "pray": {
+          "source": "ਹੋ ਮੈਂ ਤਾਂ ਕਰਾਂ ਬੰਦਗੀ ਤੇਰੀ ਵੇ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਹੋ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਮੈਂ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਤਾਂ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਕਰਾਂ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਬੰਦਗੀ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਤੇਰੀ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ਵੇ",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "ho maiṃ tā̃ karā̃ baṃdagī terī ve",
+          "english": "{0:Oh, }{3:let }{1:me }{2:indeed }{4:worship }{5,6:you!}",
+          "words": [
+            {
+              "roman": "ho",
+              "gloss": "sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "maiṃ",
+              "gloss": "I",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tā̃",
+              "gloss": "indeed",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "karā̃",
+              "gloss": "may I perform",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "baṃdagī",
+              "gloss": "worship",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "yours, of you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ve",
+              "gloss": "intimate call",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "worship": {
+          "source": "ਮੈਂ ਤਾਂ ਕਰਾਂ ਬੰਦਗੀ ਤੇਰੀ ਵੇ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਮੈਂ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਤਾਂ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਕਰਾਂ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਬੰਦਗੀ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਤੇਰੀ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਵੇ",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "maiṃ tā̃ karā̃ baṃdagī terī ve",
+          "english": "{2:Let }{0:me }{1:indeed }{3:worship }{4,5:you!}",
+          "words": [
+            {
+              "roman": "maiṃ",
+              "gloss": "I",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tā̃",
+              "gloss": "indeed",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "karā̃",
+              "gloss": "may I perform",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "baṃdagī",
+              "gloss": "worship",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "yours, of you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ve",
+              "gloss": "intimate call",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "afterLines": {
+        "part": {
+          "source": "ਹੁਣ ਤੇ ਆਜਾ ਨਾ ਕਰ ਅੜੀਆਂ ਕਾਹਨੂੰ ਪਾਈਆਂ ਜੁਦਾਈਆਂ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਹੁਣ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਤੇ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਆਜਾ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਨਾ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਕਰ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਅੜੀਆਂ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ਕਾਹਨੂੰ",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "ਪਾਈਆਂ",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "ਜੁਦਾਈਆਂ",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "huṇ te ājā nā kar aṛīā̃ kāhnū̃ pāīā̃ judāīā̃",
+          "english": "{2:Come }{0:now }{1:at last, }{3:do not }{4,5:be so stubborn. }{6:Why }{7:have you kept us }{8:apart?}",
+          "words": [
+            {
+              "roman": "huṇ",
+              "gloss": "now",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "te",
+              "gloss": "at least",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ājā",
+              "gloss": "come",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "nā",
+              "gloss": "do not",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kar",
+              "gloss": "do, make",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "aṛīā̃",
+              "gloss": "obstinate refusals",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kāhnū̃",
+              "gloss": "why",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pāīā̃",
+              "gloss": "brought about",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "judāīā̃",
+              "gloss": "separations",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "pray": {
+          "source": "ਹੋ ਮੈਂ ਤਾਂ ਕਰਾਂ ਬੰਦਗੀ ਤੇਰੀ ਵੇ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਹੋ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਮੈਂ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਤਾਂ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਕਰਾਂ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਬੰਦਗੀ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਤੇਰੀ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ਵੇ",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "ho maiṃ tā̃ karā̃ baṃdagī terī ve",
+          "english": "{0:Oh, }{3:let }{1:me }{2:just }{4:worship }{5,6:you!}",
+          "words": [
+            {
+              "roman": "ho",
+              "gloss": "sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "maiṃ",
+              "gloss": "I",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tā̃",
+              "gloss": "indeed",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "karā̃",
+              "gloss": "may I perform",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "baṃdagī",
+              "gloss": "worship",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "yours, of you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ve",
+              "gloss": "intimate call",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "worship": {
+          "source": "ਮੈਂ ਤਾਂ ਕਰਾਂ ਬੰਦਗੀ ਤੇਰੀ ਵੇ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਮੈਂ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਤਾਂ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਕਰਾਂ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਬੰਦਗੀ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਤੇਰੀ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਵੇ",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "maiṃ tā̃ karā̃ baṃdagī terī ve",
+          "english": "{2:Let }{0:me }{1:just }{3:worship }{4,5:you!}",
+          "words": [
+            {
+              "roman": "maiṃ",
+              "gloss": "I",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tā̃",
+              "gloss": "indeed",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "karā̃",
+              "gloss": "may I perform",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "baṃdagī",
+              "gloss": "worship",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "yours, of you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ve",
+              "gloss": "intimate call",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "lineEvidence": {
+        "part": "ਅੜੀਆਂ is obstinacy, and she is teasing the Mother out of it. ਮੈਂ ਤਾਂ … ਕਰਾਂ asks only to be allowed.",
+        "pray": "ਅੜੀਆਂ is obstinacy, and she is teasing the Mother out of it. ਮੈਂ ਤਾਂ … ਕਰਾਂ asks only to be allowed.",
+        "worship": "ਅੜੀਆਂ is obstinacy, and she is teasing the Mother out of it. ਮੈਂ ਤਾਂ … ਕਰਾਂ asks only to be allowed."
+      },
+      "featureDispositions": [
+        {
+          "facet": "themes",
+          "id": "theme.humility",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "faults"
+          ],
+          "reason": "She asks that her faults not be looked at."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.longing",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "part",
+            "only"
+          ],
+          "reason": "She asks the Mother to come and sees nothing but her."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.refuge",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "keep"
+          ],
+          "reason": "She asks to be kept at the Mother’s feet."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.surrender",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "oh",
+            "birth"
+          ],
+          "reason": "She asks to bear the Mother’s name and is hers in every birth."
+        },
+        {
+          "facet": "actions",
+          "id": "action.petition",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "save"
+          ],
+          "reason": "She asks for her sinking boat to be carried across."
+        },
+        {
+          "facet": "subjects",
+          "id": "subject.devi",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "mother",
+            "queen"
+          ],
+          "reason": "The Mother is addressed throughout.",
+          "role": "worship_focus"
+        }
+      ]
+    },
+    "sai-ram-tera-sahara": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "आप तो अन्तर्यामी, you already know. It answers why he need not ask."
+      },
+      "beforeLines": {
+        "within": {
+          "source": "आप तो अंतर्यामी आपसे क्या माँगूँ स्वामी",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "आप",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "अंतर्यामी",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "आपसे",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "क्या",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "माँगूँ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "स्वामी",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "āp to antaryāmī āpse kyā mā̃gū̃ svāmī",
+          "english": "{0:You }{1:indeed }{2:know what lies within my heart. }{4:What }{5:shall I ask }{3:of you, }{6:Master?}",
+          "words": [
+            {
+              "roman": "āp",
+              "gloss": "you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "to",
+              "gloss": "indeed",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "antaryāmī",
+              "gloss": "Knower within the heart; Sāī Bābā",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "āpse",
+              "gloss": "of you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kyā",
+              "gloss": "what",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mā̃gū̃",
+              "gloss": "shall I ask",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "svāmī",
+              "gloss": "O Master; Sāī Bābā",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "afterLines": {
+        "within": {
+          "source": "आप तो अंतर्यामी आपसे क्या माँगूँ स्वामी",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "आप",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "तो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "अंतर्यामी",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "आपसे",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "क्या",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "माँगूँ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "स्वामी",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "āp to antaryāmī āpse kyā mā̃gū̃ svāmī",
+          "english": "{0:You }{1:already }{2:know what lies within my heart. }{4:What }{5:shall I ask }{3:of you, }{6:Master?}",
+          "words": [
+            {
+              "roman": "āp",
+              "gloss": "you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "to",
+              "gloss": "already, as I know",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "antaryāmī",
+              "gloss": "Knower within the heart; Sāī Bābā",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "āpse",
+              "gloss": "of you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kyā",
+              "gloss": "what",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mā̃gū̃",
+              "gloss": "shall I ask",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "svāmī",
+              "gloss": "O Master; Sāī Bābā",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "lineEvidence": {
+        "within": "आप तो अन्तर्यामी, you already know. It answers why he need not ask."
+      },
+      "featureDispositions": [
+        {
+          "facet": "themes",
+          "id": "theme.humility",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "refuge"
+          ],
+          "reason": "The singer calls himself slow and unskilled."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.longing",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "thirst"
+          ],
+          "reason": "Your servant thirsts for the sight of you."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.refuge",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "refuge",
+            "shore"
+          ],
+          "reason": "He comes for refuge to the only shore."
+        },
+        {
+          "facet": "actions",
+          "id": "action.petition",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "plea"
+          ],
+          "reason": "He makes a plea to be counted a follower."
+        },
+        {
+          "facet": "actions",
+          "id": "action.remembrance",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "beads",
+            "mind"
+          ],
+          "reason": "He asks to repeat the name and never forget it."
+        },
+        {
+          "facet": "subjects",
+          "id": "subject.sai",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "help",
+            "shirdi"
+          ],
+          "reason": "Sāī of Śirḍī is addressed throughout.",
+          "role": "worship_focus"
+        }
+      ]
+    },
+    "aaye-hain-sharan-teri-maiya-ji": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "मैया जी carries affection and respect together (Platts, जी)."
+      },
+      "beforeLines": {
+        "mercy": {
+          "source": "आए हैं शरण तेरी मैया जी कृपा कर दो",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "आए",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "हैं",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "शरण",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "मैया",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "जी",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "कृपा",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "कर",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "दो",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "āe haiṃ śaraṇ terī maiyā jī kṛpā kar do",
+          "english": "{0,1:We have come for }{3:your }{2:shelter, }{5:revered }{4:Mother. }{7,8:Show us }{6:grace.}",
+          "words": [
+            {
+              "roman": "āe",
+              "gloss": "come",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "haiṃ",
+              "gloss": "have",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śaraṇ",
+              "gloss": "refuge",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "maiyā",
+              "gloss": "Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jī",
+              "gloss": "respectful title",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kṛpā",
+              "gloss": "grace",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kar",
+              "gloss": "show",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "do",
+              "gloss": "please do",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "afterLines": {
+        "mercy": {
+          "source": "आए हैं शरण तेरी मैया जी कृपा कर दो",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "आए",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "हैं",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "शरण",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "मैया",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "जी",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "कृपा",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "कर",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "दो",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "āe haiṃ śaraṇ terī maiyā jī kṛpā kar do",
+          "english": "{0,1:We have come for }{3:your }{2:shelter, }{5:dear }{4:Mother. }{7,8:Show us }{6:grace.}",
+          "words": [
+            {
+              "roman": "āe",
+              "gloss": "come",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "haiṃ",
+              "gloss": "have",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śaraṇ",
+              "gloss": "refuge",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "maiyā",
+              "gloss": "Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jī",
+              "gloss": "respectful title",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kṛpā",
+              "gloss": "grace",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kar",
+              "gloss": "show",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "do",
+              "gloss": "please do",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "lineEvidence": {
+        "mercy": "मैया जी carries affection and respect together (Platts, जी)."
+      },
+      "featureDispositions": [
+        {
+          "facet": "themes",
+          "id": "theme.compassion",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "hand",
+            "help"
+          ],
+          "reason": "The Mother’s hand of compassion is asked for."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.grace",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "mercy"
+          ],
+          "reason": "Show us grace."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.humility",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "how"
+          ],
+          "reason": "The singer knows no ritual."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.refuge",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "mercy",
+            "world"
+          ],
+          "reason": "They have come for her shelter."
+        },
+        {
+          "facet": "actions",
+          "id": "action.offering",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "flowers"
+          ],
+          "reason": "The blossoms of faith are brought to her."
+        },
+        {
+          "facet": "actions",
+          "id": "action.petition",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "heart"
+          ],
+          "reason": "They ask for the nectar of joy."
+        },
+        {
+          "facet": "actions",
+          "id": "action.praise",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "help",
+            "lion"
+          ],
+          "reason": "She is praised as a treasury of compassion and hailed."
+        },
+        {
+          "facet": "subjects",
+          "id": "subject.devi",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "mercy",
+            "mother"
           ],
           "reason": "The Mother is addressed throughout.",
           "role": "worship_focus"

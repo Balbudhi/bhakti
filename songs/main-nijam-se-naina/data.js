@@ -2871,7 +2871,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiṃ to hṛday bīc samāī re",
-    "english": "{0:I }{1:indeed }{4:have taken him }{3:into }{2:my heart, }{5:oh!}",
+    "english": "{1:As for me, }{0:I }{4:have taken him }{3:into }{2:my heart, }{5:oh!}",
     "words": [
       {
         "roman": "maiṃ",
@@ -2881,7 +2881,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed",
+        "gloss": "as for; sets the speaker apart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2937,7 +2937,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiṃ to hṛday",
-    "english": "{0:I }{1:indeed, }{2:my heart…}",
+    "english": "{0,1:As for me, }{2:my heart…}",
     "words": [
       {
         "roman": "maiṃ",
@@ -2947,7 +2947,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed",
+        "gloss": "as for; sets the speaker apart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3519,7 +3519,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiṃ to anmol cerī bikāī re",
-    "english": "{0:I }{1:indeed }{4:have sold myself as }{2:a priceless }{3:bondwoman, }{5:oh!}",
+    "english": "{1:As for me, }{0:I }{4:have sold myself as }{2:a priceless }{3:bondwoman, }{5:oh!}",
     "words": [
       {
         "roman": "maiṃ",
@@ -3529,7 +3529,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed",
+        "gloss": "as for; sets the speaker apart",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3585,7 +3585,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiṃ to anmol",
-    "english": "{0:I }{1:indeed, }{2:priceless…}",
+    "english": "{0,1:As for me, }{2:priceless…}",
     "words": [
       {
         "roman": "maiṃ",
@@ -3595,7 +3595,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed",
+        "gloss": "as for; sets the speaker apart",
         "concept_key": "",
         "preserve_in_english": false
       },

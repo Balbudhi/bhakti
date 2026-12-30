@@ -759,7 +759,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "huṇ te ājā nā kar aṛīā̃ kāhnū̃ pāīā̃ judāīā̃",
-    "english": "{2:Come }{0:now }{1:at last, }{3:do not }{4,5:hold back stubbornly. }{6:Why }{7:have you kept us }{8:apart?}",
+    "english": "{2:Come }{0:now }{1:at last, }{3:do not }{4,5:be so stubborn. }{6:Why }{7:have you kept us }{8:apart?}",
     "words": [
       {
         "roman": "huṇ",
@@ -1707,7 +1707,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho maiṃ tā̃ karā̃ baṃdagī terī ve",
-    "english": "{0:Oh, }{3:let }{1:me }{2:indeed }{4:worship }{5,6:you!}",
+    "english": "{0:Oh, }{3:let }{1:me }{2:just }{4:worship }{5,6:you!}",
     "words": [
       {
         "roman": "ho",
@@ -1797,7 +1797,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiṃ tā̃ karā̃ baṃdagī terī ve",
-    "english": "{2:Let }{0:me }{1:indeed }{3:worship }{4,5:you!}",
+    "english": "{2:Let }{0:me }{1:just }{3:worship }{4,5:you!}",
     "words": [
       {
         "roman": "maiṃ",

@@ -502316,9 +502316,9 @@
             }
           },
           "originalInputHash": "7f7b46c4421077e1c4ada66edea15649ccd0d84626f71a697e9841d96498796f",
-          "inputHash": "9aa57bd7e82026412a09ab170ee598fd96cada3e58b8370bead46a86c61087a7",
           "baseFeaturesHash": "f06aa41fb048c748484545bad877edb897db15926c609365bf0eb026ec70991c",
-          "evidenceHash": "3e2e7d5a868a8e3bddf04c3e7310e010c9ad39a173061ba14e9ecdb1d42cf5f5"
+          "inputHash": "f392f3a8bd6d47973cbf5ed279263fd18ede9fbddd66eedb5fe75ba21490ed6d",
+          "evidenceHash": "6e50d98b7d63e1760c79dcc1b75dfcf7022940d38555c391136feadd542a4f1f"
         }
       }
     },
@@ -626538,9 +626538,9 @@
             }
           },
           "originalInputHash": "679f579d4570b12eae5f4206343e9aec3004737e466a8610dbf4c9fb2b74929f",
-          "inputHash": "80de519e1fb6ddcb942bf91ea6dda1bfb29c4da389190b02c22ed9bee480277d",
           "baseFeaturesHash": "888d7f5ff8de41acafc25a16aa6cd1f3584421b8dd88e8a585903719febd5839",
-          "evidenceHash": "47a6ca3b80610874d7d0baac5883fc3a7a578346fa85901bfffac939b81e5fc2"
+          "inputHash": "29709af33d2f81f6622491e805204dbd1a4f55b055ca8299ad8f18cabe731810",
+          "evidenceHash": "a58b74d373b06f0d295d37bee1996baa0ab29d6460368e5c43a6ec2839ba7fbc"
         }
       }
     },
@@ -829977,7 +829977,112 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "within": {
+              "source": "आप तो अंतर्यामी आपसे क्या माँगूँ स्वामी",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "आप",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "तो",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "अंतर्यामी",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "आपसे",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "क्या",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "माँगूँ",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "स्वामी",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "āp to antaryāmī āpse kyā mā̃gū̃ svāmī",
+              "english": "{0:You }{1:indeed }{2:know what lies within my heart. }{4:What }{5:shall I ask }{3:of you, }{6:Master?}",
+              "words": [
+                {
+                  "roman": "āp",
+                  "gloss": "you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "to",
+                  "gloss": "indeed",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "antaryāmī",
+                  "gloss": "Knower within the heart; Sāī Bābā",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "āpse",
+                  "gloss": "of you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kyā",
+                  "gloss": "what",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mā̃gū̃",
+                  "gloss": "shall I ask",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "svāmī",
+                  "gloss": "O Master; Sāī Bābā",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "4655a089092c3e2758ed478799ac8f238e3f65745b4696aac0146c8201d0820c",
+          "baseFeaturesHash": "3a97c52f316afa4fc49b46593a39408cae4eda2c3624cc83df654bdd3639b517",
+          "inputHash": "9c0749e607568dadab35e5b6bf54a43697e0a743ec5c7f4ae3bec875ef5140c7",
+          "evidenceHash": "645b708dd7258078e5349b6cd6eead9de1abc2d858daf0966245a23b70e87f40"
+        }
       },
       "audio": {
         "inputHash": "d6e7e91b299f492c9a3d679ae899ee922ec27d609cf32eb207d1919d8feac505",
@@ -838688,12 +838793,96 @@
               ],
               "nameTable": false,
               "grammarNote": ""
+            },
+            "child": {
+              "source": "আমি শিশু তুই যে গো মা",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "আমি",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "শিশু",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "তুই",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "যে",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "গো",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "মা",
+                  "wordIndices": [
+                    5
+                  ]
+                }
+              ],
+              "roman": "āmi śiśu tui ye go mā",
+              "english": "{0:I am }{1:a child, }{4:oh, }{2,3:you are }{5:Mother.}",
+              "words": [
+                {
+                  "roman": "āmi",
+                  "gloss": "I",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "śiśu",
+                  "gloss": "a child",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tui",
+                  "gloss": "you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ye",
+                  "gloss": "indeed",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "go",
+                  "gloss": "O, in appeal",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mā",
+                  "gloss": "Mother; Kālī",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "ee60f9be3898e84db0ddb471211718847a9e82a3eef972fbc2b620a8ee4680cc",
           "baseFeaturesHash": "061f8fce33c4c5902d371748524d2c2d3df644692dffa32bf77ef8bcdf34050c",
-          "inputHash": "f0dfb27dc0c1c73f9fa0c79d69eb7941416af332496f1dfea8cd49eb160af762",
-          "evidenceHash": "a91fdaeaba094fd26c3ac7cc9d61f94cb0fea83e7ade1b5788b7f4732248c372"
+          "inputHash": "e17195313655bb1fafef1531872fe26e42ab88a2c71baedb852267b5c7e49716",
+          "evidenceHash": "3c41a75e218816e69f44d85d770e61ae49c78a6aa47be28481b2b9886d000151"
         }
       },
       "audio": {
@@ -848962,12 +849151,108 @@
               ],
               "nameTable": false,
               "grammarNote": ""
+            },
+            "moment": {
+              "source": "तू तो पल भर वहाँ न ठहरा",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "तू",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "तो",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "पल",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "भर",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "वहाँ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "न",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "ठहरा",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "tū to pal bhar vahā̃ na ṭhahrā",
+              "english": "{0:You }{1:indeed }{5:did not }{6:stay }{4:there }{3:even for }{2:a moment.}",
+              "words": [
+                {
+                  "roman": "tū",
+                  "gloss": "you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "to",
+                  "gloss": "indeed",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pal",
+                  "gloss": "moment",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhar",
+                  "gloss": "even the span of",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vahā̃",
+                  "gloss": "there",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "na",
+                  "gloss": "not",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ṭhahrā",
+                  "gloss": "stayed",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "b5fd975c1aecb1bb1f6ad3c55d9ead63dd779764ad504a8b54e13577f385eb35",
           "baseFeaturesHash": "ea111a6baeacdeb4823f4f560c18febfda634b11fb984b4182063659a760df49",
-          "inputHash": "c37b36ee052f84a79f903e141f163f51e0bb9927db6f84387c412fe27361e300",
-          "evidenceHash": "271ce51f9f8798c8e3e96ae9dfc22e80add66557d0e74600c2c0132c50d7bb1f"
+          "inputHash": "47c3998f275db797f3e9bc7a5958224a045ad57a2dec6d57f96b1fc78cced930",
+          "evidenceHash": "a932e852ffff637b2b7b8268c397f87e0b16552e0302228d1868ff741e97cefd"
         }
       },
       "audio": {
@@ -851986,12 +852271,96 @@
               ],
               "nameTable": false,
               "grammarNote": ""
+            },
+            "v22": {
+              "source": "मैं तो हूँ तन मन हारी",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "मैं",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "तो",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "हूँ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "तन",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "मन",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "हारी",
+                  "wordIndices": [
+                    5
+                  ]
+                }
+              ],
+              "roman": "maiṃ to hū̃ tan man hārī",
+              "english": "{0:I }{1:indeed }{2:have }{5:surrendered }{3:body }{4:and heart.}",
+              "words": [
+                {
+                  "roman": "maiṃ",
+                  "gloss": "I",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "to",
+                  "gloss": "indeed",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "hū̃",
+                  "gloss": "I am",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tan",
+                  "gloss": "body",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "man",
+                  "gloss": "heart",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "hārī",
+                  "gloss": "have lost, surrendered",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "ba80082fde1216e24d31ab031bd5b812c277f584f07ac94da965491e6ae5e49b",
           "baseFeaturesHash": "6736913ea64d47073eda85155c20e88f02a243d7f78a05336850c84fbb839a18",
-          "inputHash": "451b3fe305de6456d079bc74f3d524cdf37ec8d26f476f2e6b5a27603c79a858",
-          "evidenceHash": "92336e60a4459e00ebcfc51318ec6b4f1908f787f076d12e20bf52de260b2edb"
+          "inputHash": "d89eb0740d51d8cd2c38db430fbaf2059c081a834259ab343c980ad3adc32e20",
+          "evidenceHash": "da877fb261899b892f3ace328b1da5e76cb5d1cc16c41e2f39855cea3da40e74"
         }
       },
       "audio": {
@@ -852294,12 +852663,156 @@
               ],
               "nameTable": false,
               "grammarNote": ""
+            },
+            "say": {
+              "source": "ওরে মন কালী বলো",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "ওরে",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "মন",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "কালী",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "বলো",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "ore man kālī balo",
+              "english": "{0:O }{1:mind, }{3:say }{2:“Kālī.”}",
+              "words": [
+                {
+                  "roman": "ore",
+                  "gloss": "O",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "man",
+                  "gloss": "mind",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kālī",
+                  "gloss": "the Dark One; Divine Mother",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "balo",
+                  "gloss": "say",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "why": {
+              "source": "ওরে মন কেন ভুলো কালী বলো",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "ওরে",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "মন",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "কেন",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ভুলো",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "কালী",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "বলো",
+                  "wordIndices": [
+                    5
+                  ]
+                }
+              ],
+              "roman": "ore man kena bhulo kālī balo",
+              "english": "{0:O }{1:mind, }{2:why }{3:do you forget? }{5:Say }{4:“Kālī.”}",
+              "words": [
+                {
+                  "roman": "ore",
+                  "gloss": "O",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "man",
+                  "gloss": "mind",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kena",
+                  "gloss": "why",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhulo",
+                  "gloss": "do you forget",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kālī",
+                  "gloss": "the Dark One; Divine Mother",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "balo",
+                  "gloss": "say",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "0f67064a297bfd02b9744e44bbb0a845f3dd444b697da987e259163286db9d0b",
           "baseFeaturesHash": "2445ab7f0b0443e5db75bcf31ab58dfa717d208eee46163d2fa7ade7221bf989",
-          "inputHash": "a85e021a970c6c80ea69a85026cbe49274d5ba810aebb41b8232f97594b80a4d",
-          "evidenceHash": "6f89c597b517d1a35ace9fa79606decbf7cc6bcfbd8313e92e56cfde6996cb79"
+          "inputHash": "01d1a37cc81af501b96076e7d8e7444195fcb9804c17ba1bc2c9c75eda4393f6",
+          "evidenceHash": "e41b39287326b1d8b78b9ec94bc41b107c5ebf7b77779030f548958cadf5c6c0"
         }
       },
       "audio": {
@@ -854474,12 +854987,84 @@
               ],
               "nameTable": false,
               "grammarNote": ""
+            },
+            "l6b": {
+              "source": "ਓ ਜੀ ਮਾਂ ਮੇਹਰਾਂ ਵਾਲੀਏ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਓ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਜੀ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਮਾਂ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਮੇਹਰਾਂ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਵਾਲੀਏ",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "o jī māṃ meharāṃ vālīe",
+              "english": "{0:O }{1:revered }{2:Mother, }{4:full of }{3:mercy!}",
+              "words": [
+                {
+                  "roman": "o",
+                  "gloss": "O",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jī",
+                  "gloss": "revered",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "māṃ",
+                  "gloss": "Mother; Vaiṣṇo Devī",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "meharāṃ",
+                  "gloss": "mercies",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vālīe",
+                  "gloss": "possessor",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "472fbc685197d2d12c18bc0390999e6eab499f55728e06fdc99c935226472835",
-          "inputHash": "a1a2735c5b3757d645dea77926469e40daf57beccb3bdcf2ada5f7df20007995",
           "baseFeaturesHash": "e4da1b58cfddf52265e75c383ffbc54d2553315f1d48f80bf8938522d52eb8cf",
-          "evidenceHash": "f8ecae2d0fc8353b3fc8b35b7bbe2a469992c74a93147d5daed4c9620adead55"
+          "inputHash": "ba4eb02af241e64e4697ae3d17c01cc7eca45186c5a937dfb01c9ca5b1d4435d",
+          "evidenceHash": "0d7d302657ea54a5b2628e95a4882078effafaae67c611b03d8b3d183939eedd"
         }
       },
       "audio": {
@@ -855388,7 +855973,136 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "mercy": {
+              "source": "आए हैं शरण तेरी मैया जी कृपा कर दो",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "आए",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "हैं",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "शरण",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "तेरी",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "मैया",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "जी",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "कृपा",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "कर",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "दो",
+                  "wordIndices": [
+                    8
+                  ]
+                }
+              ],
+              "roman": "āe haiṃ śaraṇ terī maiyā jī kṛpā kar do",
+              "english": "{0,1:We have come for }{3:your }{2:shelter, }{5:revered }{4:Mother. }{7,8:Show us }{6:grace.}",
+              "words": [
+                {
+                  "roman": "āe",
+                  "gloss": "come",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "haiṃ",
+                  "gloss": "have",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "śaraṇ",
+                  "gloss": "refuge",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "terī",
+                  "gloss": "your",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "maiyā",
+                  "gloss": "Mother; Vaiṣṇo Devī",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jī",
+                  "gloss": "respectful title",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kṛpā",
+                  "gloss": "grace",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kar",
+                  "gloss": "show",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "do",
+                  "gloss": "please do",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "04c0b07e665912823ab69213211d0a4ee6589afb95f8b8ba7198ed5864fc9cc4",
+          "baseFeaturesHash": "3ea5d35d4cbd1137e0911ba5767e6a5342f0369686c3daa31c0398098ce3fdc2",
+          "inputHash": "cf55b7d30fff03f75dd4d19f77c7c32b2c8f2dc8d29c9c46228e21d406815328",
+          "evidenceHash": "dd12ecf35c24980483198045743087dca6858d1445ed8f0d01ac9337b523037c"
+        }
       },
       "audio": {
         "inputHash": "c3df87b664b0fe96f95592496f8936f55d22b5af3cd7007df8cd849dba71eab7",
@@ -861459,7 +862173,316 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "part": {
+              "source": "ਹੁਣ ਤੇ ਆਜਾ ਨਾ ਕਰ ਅੜੀਆਂ ਕਾਹਨੂੰ ਪਾਈਆਂ ਜੁਦਾਈਆਂ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਹੁਣ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਤੇ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਆਜਾ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਨਾ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਕਰ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ਅੜੀਆਂ",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "ਕਾਹਨੂੰ",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "ਪਾਈਆਂ",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "ਜੁਦਾਈਆਂ",
+                  "wordIndices": [
+                    8
+                  ]
+                }
+              ],
+              "roman": "huṇ te ājā nā kar aṛīā̃ kāhnū̃ pāīā̃ judāīā̃",
+              "english": "{2:Come }{0:now }{1:at last, }{3:do not }{4,5:hold back stubbornly. }{6:Why }{7:have you kept us }{8:apart?}",
+              "words": [
+                {
+                  "roman": "huṇ",
+                  "gloss": "now",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "te",
+                  "gloss": "at least",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ājā",
+                  "gloss": "come",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nā",
+                  "gloss": "do not",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kar",
+                  "gloss": "do, make",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "aṛīā̃",
+                  "gloss": "obstinate refusals",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kāhnū̃",
+                  "gloss": "why",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pāīā̃",
+                  "gloss": "brought about",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "judāīā̃",
+                  "gloss": "separations",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "pray": {
+              "source": "ਹੋ ਮੈਂ ਤਾਂ ਕਰਾਂ ਬੰਦਗੀ ਤੇਰੀ ਵੇ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਹੋ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਮੈਂ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਤਾਂ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਕਰਾਂ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਬੰਦਗੀ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ਤੇਰੀ",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "ਵੇ",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "ho maiṃ tā̃ karā̃ baṃdagī terī ve",
+              "english": "{0:Oh, }{3:let }{1:me }{2:indeed }{4:worship }{5,6:you!}",
+              "words": [
+                {
+                  "roman": "ho",
+                  "gloss": "sung call",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "maiṃ",
+                  "gloss": "I",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tā̃",
+                  "gloss": "indeed",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "karā̃",
+                  "gloss": "may I perform",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "baṃdagī",
+                  "gloss": "worship",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "terī",
+                  "gloss": "yours, of you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ve",
+                  "gloss": "intimate call",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "worship": {
+              "source": "ਮੈਂ ਤਾਂ ਕਰਾਂ ਬੰਦਗੀ ਤੇਰੀ ਵੇ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਮੈਂ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਤਾਂ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਕਰਾਂ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਬੰਦਗੀ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਤੇਰੀ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ਵੇ",
+                  "wordIndices": [
+                    5
+                  ]
+                }
+              ],
+              "roman": "maiṃ tā̃ karā̃ baṃdagī terī ve",
+              "english": "{2:Let }{0:me }{1:indeed }{3:worship }{4,5:you!}",
+              "words": [
+                {
+                  "roman": "maiṃ",
+                  "gloss": "I",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tā̃",
+                  "gloss": "indeed",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "karā̃",
+                  "gloss": "may I perform",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "baṃdagī",
+                  "gloss": "worship",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "terī",
+                  "gloss": "yours, of you",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ve",
+                  "gloss": "intimate call",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "5eefe25e0fc19310fe45a8b570b5756cc163170a50b6a3f15af76f7d62536178",
+          "baseFeaturesHash": "378ae796ddaea91dd52bd39fea19dd1355b783477d2041535d11ccc0498feb08",
+          "inputHash": "5eb5921517c45f3071686737efa34953b777fbe5d316292902a597234be013df",
+          "evidenceHash": "5c870023c62a4aaed42c9d54b92360d0f727bd1fed2ee11396d06de329b1525a"
+        }
       },
       "audio": {
         "inputHash": "80eabcc6d56d8c37e16b80dba119642086223c146b1e039477540401d5f20c85",
@@ -870028,12 +871051,132 @@
               ],
               "nameTable": false,
               "grammarNote": ""
+            },
+            "thread": {
+              "source": "मैया जी के प्यार की कभी न टूटे डोर",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "मैया",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "जी",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "के",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "प्यार",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "की",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "कभी",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "न",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "टूटे",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "डोर",
+                  "wordIndices": [
+                    8
+                  ]
+                }
+              ],
+              "roman": "maiyā jī ke pyār kī kabhī na ṭūṭe ḍor",
+              "english": "{8:May the thread }{4:of }{1:our revered }{0,2:Mother’s }{3:love }{5,6:never }{7:break.}",
+              "words": [
+                {
+                  "roman": "maiyā",
+                  "gloss": "Mother; Durgā",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jī",
+                  "gloss": "respectful title",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ke",
+                  "gloss": "of",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pyār",
+                  "gloss": "love",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kī",
+                  "gloss": "of",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kabhī",
+                  "gloss": "ever",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "na",
+                  "gloss": "not",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ṭūṭe",
+                  "gloss": "may it break",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ḍor",
+                  "gloss": "thread, cord",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "cd051de742ace194e4cecc93ce5983be7ed366905c6b515958ff595afd8e04bd",
           "baseFeaturesHash": "9dc0d36a09fddb26ae161fc0b738ee4373614f6b5efe20275298ad1a3f288fa1",
-          "inputHash": "eb0838e0b0d45a1e2d3499b9aaef75989418aebca8b116c105cf350e3b3999f8",
-          "evidenceHash": "5a983c789fbe88afda9d0326e18f1348a781aedc536e716b5511a5dbbdb1b54b"
+          "inputHash": "bd074fb380f69a89fb73f29c025200513a5d2cc4c9773414d63722cbe2d0e663",
+          "evidenceHash": "d7ddc1912baf28b4fbd399462e3f7bb546ffcf9fc8cd9116cbd2c5a8b09337f3"
         }
       },
       "audio": {
@@ -879466,12 +880609,108 @@
               ],
               "nameTable": false,
               "grammarNote": ""
+            },
+            "v3": {
+              "source": "मैं तो हो गई हूँ रे मगन",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "मैं",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "तो",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "हो",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "गई",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "हूँ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "रे",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "मगन",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "maiṃ to ho gaī hū̃ re magan",
+              "english": "{0:I }{1:truly }{2,3,4:have become }{6:lost in joy, }{5:oh!}",
+              "words": [
+                {
+                  "roman": "maiṃ",
+                  "gloss": "I",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "to",
+                  "gloss": "indeed",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ho",
+                  "gloss": "be",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "gaī",
+                  "gloss": "have become",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "hū̃",
+                  "gloss": "I am",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "re",
+                  "gloss": "O, a call",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "magan",
+                  "gloss": "absorbed in joy",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "95cf6f52036bec9670f4c34644d572e4373d799b90ea5bfb860cff1b2bee2070",
           "baseFeaturesHash": "5e6dc4732a7fef98d74923cbad1f863c259fb0b0c4f7adf6b7042f74e1ae6da7",
-          "inputHash": "3b3c974219362f2e6673529a56a07dcf897db8f50c338c3bdc8f962c8468aac9",
-          "evidenceHash": "16d075f14529bba854ab4edbfa3e526dc5c01db64e9881af7271bbec7263e0b4"
+          "inputHash": "9e586975ee27329b128a3d83515d541a552eeeeb7175390f91ae3d4741524b42",
+          "evidenceHash": "2dfdd7afe62615b976d16d5929df178ad3d05ddb72f45c13cf2fe28a80f67096"
         }
       },
       "audio": {
@@ -883066,7 +884305,280 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "v40": {
+              "source": "मैं तो हृदय बीच समाई रे",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "मैं",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "तो",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "हृदय",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "बीच",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "समाई",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "रे",
+                  "wordIndices": [
+                    5
+                  ]
+                }
+              ],
+              "roman": "maiṃ to hṛday bīc samāī re",
+              "english": "{0:I }{1:indeed }{4:have taken him }{3:into }{2:my heart, }{5:oh!}",
+              "words": [
+                {
+                  "roman": "maiṃ",
+                  "gloss": "I",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "to",
+                  "gloss": "indeed",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "hṛday",
+                  "gloss": "heart",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bīc",
+                  "gloss": "within",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "samāī",
+                  "gloss": "took in, made room for",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "re",
+                  "gloss": "O, a call",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v41": {
+              "source": "मैं तो हृदय",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "मैं",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "तो",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "हृदय",
+                  "wordIndices": [
+                    2
+                  ]
+                }
+              ],
+              "roman": "maiṃ to hṛday",
+              "english": "{0:I }{1:indeed, }{2:my heart…}",
+              "words": [
+                {
+                  "roman": "maiṃ",
+                  "gloss": "I",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "to",
+                  "gloss": "indeed",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "hṛday",
+                  "gloss": "heart",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v50": {
+              "source": "मैं तो अनमोल चेरी बिकाई रे",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "मैं",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "तो",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "अनमोल",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "चेरी",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "बिकाई",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "रे",
+                  "wordIndices": [
+                    5
+                  ]
+                }
+              ],
+              "roman": "maiṃ to anmol cerī bikāī re",
+              "english": "{0:I }{1:indeed }{4:have sold myself as }{2:a priceless }{3:bondwoman, }{5:oh!}",
+              "words": [
+                {
+                  "roman": "maiṃ",
+                  "gloss": "I",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "to",
+                  "gloss": "indeed",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "anmol",
+                  "gloss": "priceless",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "cerī",
+                  "gloss": "bondwoman",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bikāī",
+                  "gloss": "sold myself",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "re",
+                  "gloss": "O, a call",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v51": {
+              "source": "मैं तो अनमोल",
+              "sourceLanguage": "hi",
+              "sourceWords": [
+                {
+                  "text": "मैं",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "तो",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "अनमोल",
+                  "wordIndices": [
+                    2
+                  ]
+                }
+              ],
+              "roman": "maiṃ to anmol",
+              "english": "{0:I }{1:indeed, }{2:priceless…}",
+              "words": [
+                {
+                  "roman": "maiṃ",
+                  "gloss": "I",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "to",
+                  "gloss": "indeed",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "anmol",
+                  "gloss": "priceless",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "8022af3aaef68fd6e0630c99a0be89c1ec4c01a0c330435d9d4622b558bb36a0",
+          "baseFeaturesHash": "075a9cc305bdd48995bd27d7fbb4167cd90b8efef45464f2b6b4e29370a59514",
+          "inputHash": "4d09b5e7f1338720bfc3669112046a3d99d453d5253728a73210aea45ce2432d",
+          "evidenceHash": "2f791a11569a6c6b78c44ed7fa7aad48d8cf4e31ab7b6f2cfe2dbcf7734d6e39"
+        }
       },
       "audio": {
         "inputHash": "29d91feb4453128e41b5363efd3aad4496d02b606fc8014be4e8451382a3d1eb",

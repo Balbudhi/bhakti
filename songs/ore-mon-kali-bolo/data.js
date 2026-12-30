@@ -93,7 +93,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ore man kālī balo",
-    "english": "{0:O }{1:mind, }{3:say }{2:“Kālī.”}",
+    "english": "{0:Dear }{1:mind, }{3:say }{2:“Kālī.”}",
     "words": [
       {
         "roman": "ore",
@@ -237,7 +237,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ore man kena bhulo kālī balo",
-    "english": "{0:O }{1:mind, }{2:why }{3:do you forget? }{5:Say }{4:“Kālī.”}",
+    "english": "{0:Dear }{1:mind, }{2:why }{3:do you forget? }{5:Say }{4:“Kālī.”}",
     "words": [
       {
         "roman": "ore",

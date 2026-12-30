@@ -201,11 +201,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jī māṃ śerāṃ vālīe",
-    "english": "{0:revered }{1:Mother, }{2,3:Śerāṃvālī!}",
+    "english": "{0:dear }{1:Mother, }{2,3:Śerāṃvālī!}",
     "words": [
       {
         "roman": "jī",
-        "gloss": "revered",
+        "gloss": "dear, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -471,7 +471,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o jī māṃ śerāṃ vālīe",
-    "english": "{0:O }{1:revered }{2:Mother, }{3,4:Śerāṃvālī!}",
+    "english": "{0:O }{1:dear }{2:Mother, }{3,4:Śerāṃvālī!}",
     "words": [
       {
         "roman": "o",
@@ -481,7 +481,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jī",
-        "gloss": "revered",
+        "gloss": "dear, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -543,7 +543,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o jī māṃ meharāṃ vālīe",
-    "english": "{0:O }{1:revered }{2:Mother, }{4:full of }{3:mercy!}",
+    "english": "{0:O }{1:dear }{2:Mother, }{4:full of }{3:mercy!}",
     "words": [
       {
         "roman": "o",
@@ -553,7 +553,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jī",
-        "gloss": "revered",
+        "gloss": "dear, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1665,11 +1665,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jī o śerāṃ vālīe",
-    "english": "{1:O }{0:revered }{2,3:Śerāṃvālī!}",
+    "english": "{1:O }{0:dear }{2,3:Śerāṃvālī!}",
     "words": [
       {
         "roman": "jī",
-        "gloss": "revered",
+        "gloss": "dear, said with respect",
         "concept_key": "",
         "preserve_in_english": false
       },

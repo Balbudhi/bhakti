@@ -219,7 +219,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āe haiṃ śaraṇ terī maiyā jī kṛpā kar do",
-    "english": "{0,1:We have come for }{3:your }{2:shelter, }{5:revered }{4:Mother. }{7,8:Show us }{6:grace.}",
+    "english": "{0,1:We have come for }{3:your }{2:shelter, }{5:dear }{4:Mother. }{7,8:Show us }{6:grace.}",
     "words": [
       {
         "roman": "āe",

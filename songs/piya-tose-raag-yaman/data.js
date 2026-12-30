@@ -196,7 +196,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiṃ to ho gaī hū̃ re magan",
-    "english": "{0:I }{1:truly }{2,3,4:have become }{6:lost in joy, }{5:oh!}",
+    "english": "{1:As for me, }{0:I }{2,3,4:have become }{6:lost in joy, }{5:oh!}",
     "words": [
       {
         "roman": "maiṃ",
@@ -206,7 +206,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed",
+        "gloss": "as for; sets the speaker apart",
         "concept_key": "",
         "preserve_in_english": false
       },

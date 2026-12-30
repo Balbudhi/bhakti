@@ -676,7 +676,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tū to pal bhar vahā̃ na ṭhahrā",
-    "english": "{0:You }{1:indeed }{5:did not }{6:stay }{4:there }{3:even for }{2:a moment.}",
+    "english": "{1:But }{0:you }{5:did not }{6:stay }{4:there }{3:even for }{2:a moment.}",
     "words": [
       {
         "roman": "tū",
@@ -686,7 +686,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed",
+        "gloss": "but",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -1939,7 +1939,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āp to antaryāmī āpse kyā mā̃gū̃ svāmī",
-    "english": "{0:You }{1:indeed }{2:know what lies within my heart. }{4:What }{5:shall I ask }{3:of you, }{6:Master?}",
+    "english": "{0:You }{1:already }{2:know what lies within my heart. }{4:What }{5:shall I ask }{3:of you, }{6:Master?}",
     "words": [
       {
         "roman": "āp",
@@ -1949,7 +1949,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed",
+        "gloss": "already, as I know",
         "concept_key": "",
         "preserve_in_english": false
       },

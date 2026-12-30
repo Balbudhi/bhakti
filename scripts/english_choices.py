@@ -51,22 +51,27 @@ def records(path: Path = CHOICES) -> tuple[Choice, ...]:
     return tuple(rows)
 
 
+@lru_cache(None)
+def _forms(language: str) -> tuple:
+    """Each row of a language with its forms already split, so that a library screen stays quick."""
+    return tuple((row, tuple(tuple(tokens(part) for part in form.split("…")) for form in row.forms.split("|")))
+                 for row in records() if row.language == language)
+
+
 def _has(words: tuple, phrase: tuple) -> bool:
     return any(words[i:i + len(phrase)] == phrase for i in range(len(words) - len(phrase) + 1))
 
 
 def matches(language: str, line: str, stanza: str = "") -> list[Choice]:
     """Rows for this line. One part of a separated form must be here, the rest may be in the stanza."""
+    rows = _forms(language)
+    if not rows:
+        return []
     here, around = tokens(line), tokens(stanza or line)
     found = []
-    for row in records():
-        if row.language != language:
-            continue
-        for form in row.forms.split("|"):
-            parts = [tokens(part) for part in form.split("…")]
-            if any(_has(here, p) for p in parts) and all(_has(here, p) or _has(around, p) for p in parts):
-                found.append(row)
-                break
+    for row, forms in rows:
+        if any(any(_has(here, p) for p in parts) and all(_has(here, p) or _has(around, p) for p in parts) for parts in forms):
+            found.append(row)
     return found
 
 

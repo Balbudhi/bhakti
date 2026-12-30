@@ -189,13 +189,17 @@ license rewriting the stanza, and a new question mark does not replace a good on
 Keep the image literal even when half of its meaning cannot cross. Then give the other half to the
 question mark.
 
-Run `song.py screen SLUG` once the word meanings are written. It is free and takes a moment. It lists a
-word used in two senses (*hār*, a defeat and a garland), a word heard inside another (*ālo* in *kālo*),
-a repeated word that lost its echo, an idiom the stanza may be using, and English the dictionary
-warns against. Read each hit in its verse. Most are fine. For a real play, check both meanings in
-that language's own dictionary, then choose between the line, the popup and the question mark.
-Before searching anywhere else, read what is already known about the song in the private reviews
-that the Vidyā research index lists for Bhakti, and the closest original in the local library.
+**The screen.** Run `song.py screen SLUG` once the word meanings are written. It is free. It lists a word
+used in two senses (*hār*, a defeat and a garland), a word heard inside another (*ālo* in *kālo*), a
+repeated word that lost its echo, and English the dictionary warns against. Read each hit in its
+verse. Most are fine. For a real play, check both meanings in that language's own dictionary, then
+choose between the line, the popup and the question mark. When every hit has been read, run
+`song.py screen SLUG --settle`. A settled hit returns only if its words or its English change, so no
+line is read twice.
+
+**Read what is known first.** The song's earlier private reviews are listed for Bhakti in the Vidyā
+research index. Then use the closest original in the local library. Look further only if both are
+silent.
 
 **Three places.** The English carries the meaning, image and tone. The popup gives what one word
 means here. The question mark shows what lies between words or lines: a pun, an echo, an idiom
@@ -203,7 +207,13 @@ inside an image, a change in how someone is addressed. Neither excuses a dull li
 
 When you settle an expression that will return in other songs, add it to
 [english_choices.tsv](../data/english_choices.tsv): what it does, the English to try, the English to
-avoid and why, and a source for both languages. It advises. The passage decides.
+avoid and why, and a source for both languages. Put inside ‘ ’ only English that should be flagged.
+Then run `song.py screen --kind avoid`: one entry finds the same fault in every song of that language.
+It advises. The passage decides.
+
+Tone is a property of a few small words in each language: Punjabi *nī*, Bengali *go* and *ore*, Marathi
+*bā* and *ho*, Odia *lo*, Hindi *rī*, *jī* and *to*, Awadhi *tāta*, Kannada *kanda*. The language's own
+dictionary says what each does. Start a new language by writing entries for these.
 
 ### Names and popups
 

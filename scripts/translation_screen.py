@@ -7,10 +7,13 @@
   awkward    English shapes that come from copying the source's word order
 
 A hit asks for a reading. Most hits are fine as they are. Nothing here changes a song.
+Once read, a hit is settled with --settle and stays silent until its words or its English change,
+so each line of the library is read once.
 """
 from __future__ import annotations
 
 import argparse
+import hashlib
 import re
 from pathlib import Path
 
@@ -20,8 +23,9 @@ import kosha
 from meaning_lookup import edition_lines, marked, reader, readings
 from reader_languages import line_language
 
+SETTLED = Path(__file__).resolve().parents[1] / "data/screen_settled.txt"
 KINDS = ("wordplay", "echo", "avoid", "idiom", "awkward")
-QUICK = ("wordplay", "echo", "avoid", "awkward")  # idiom reads every dictionary entry, about a minute per 60 songs
+QUICK = ("wordplay", "echo", "avoid", "awkward")  # idiom is slow and mostly finds phrases English already handled
 SMALL = set("a an the of to in on at by for with from and or but is are was be been am i you he she it we they my your his her its our "
             "their me him us them this that these those who whom whose which what not no do does did have has had will would shall may "
             "o oh as so then there here one all every each very own if when where how also too even just only up out into upon".split())
@@ -139,27 +143,45 @@ def screen(path: Path, kinds=KINDS):
                 yield ref, kind, reason
 
 
+def mark(slug: str, ref: str, kind: str, reason: str, line: dict) -> str:
+    """Identify what was read: a new wording or a new meaning asks for a new reading."""
+    return hashlib.sha256("|".join((slug, ref, kind, reason, line["roman"], plain(line["english"]))).encode()).hexdigest()[:12]
+
+
 def run(arguments, root: Path) -> None:
     parser = argparse.ArgumentParser(prog="song.py screen", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("slugs", nargs="*", help="songs to screen (default: the whole library)")
     parser.add_argument("--kind", action="append", choices=KINDS)
     parser.add_argument("--count", action="store_true", help="totals only")
+    parser.add_argument("--settle", action="store_true", help="record these hits as read, after reading them")
+    parser.add_argument("--all", action="store_true", help="show settled hits too")
     options = parser.parse_args(arguments)
+    settled = set(SETTLED.read_text().split()) if SETTLED.exists() else set()
     locked = set(editorial_baselines.load_baselines(root))
     slugs = options.slugs or sorted(p.parent.name for p in (root / "songs").glob("*/data.js"))
-    totals = dict.fromkeys(options.kind or (KINDS if options.slugs else QUICK), 0)
+    totals = dict.fromkeys(options.kind or QUICK, 0)
     for slug in slugs:
         if slug in locked:
             continue
         path = root / "songs" / slug / "data.js"
-        lines = None
-        for ref, kind, reason in screen(path, tuple(totals)):
-            totals[kind] += 1
-            if options.count:
+        hits = list(screen(path, tuple(totals)))
+        if not hits:
+            continue
+        meta, lines, _ = reader(path)
+        lines, _ = edition_lines(meta, lines, None)
+        shown = False
+        for ref, kind, reason in hits:
+            key = mark(slug, ref, kind, reason, lines[ref])
+            if key in settled and not options.all:
                 continue
-            if lines is None:
-                meta, lines, _ = reader(path)
-                lines, _ = edition_lines(meta, lines, None)
-                print(f"== {slug}")
-            print(f"{ref} [{kind}] {reason}\n   {lines[ref]['roman']}\n   {plain(lines[ref]['english'])}")
+            totals[kind] += 1
+            if options.settle:
+                settled.add(key)
+            elif not options.count:
+                if not shown:
+                    print(f"== {slug}")
+                    shown = True
+                print(f"{ref} [{kind}] {reason}\n   {lines[ref]['roman']}\n   {plain(lines[ref]['english'])}")
+    if options.settle:
+        SETTLED.write_text("\n".join(sorted(settled)) + "\n")
     print(" · ".join(f"{kind} {number}" for kind, number in totals.items()))

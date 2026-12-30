@@ -449,7 +449,7 @@ window.SONG_LINES = {
   "l06": {
     "source": "अरे राम नाम की नाव बनाई भगती की पतवार",
     "roman": "Are Rām nām kī nāv banāī Bhagtī kī patvār",
-    "english": "{0:Why, }{4:the boat }{5:is made }{3:of }{1:Rāma’s }{2:name, }{7:and of }{6:devotion }{8:the oar;}",
+    "english": "{0:Why, }{4:the boat }{5:is made }{3:of }{1:Rāma’s }{2:name, }{8:and the oar }{7:of }{6:devotion;}",
     "words": [
       {
         "roman": "Are",
@@ -549,7 +549,7 @@ window.SONG_LINES = {
   "l07": {
     "source": "हां राम नाम की नाव बनाई भगती की पतवार",
     "roman": "Hāṃ Rām nām kī nāv banāī Bhagtī kī patvār",
-    "english": "{0:yes, }{4:the boat }{5:is made }{3:of }{1:Rāma’s }{2:name, }{7:and of }{6:devotion }{8:the oar;}",
+    "english": "{0:yes, }{4:the boat }{5:is made }{3:of }{1:Rāma’s }{2:name, }{8:and the oar }{7:of }{6:devotion;}",
     "words": [
       {
         "roman": "Hāṃ",
@@ -649,7 +649,7 @@ window.SONG_LINES = {
   "l08": {
     "source": "रामा ज्ञान की लगा दई जंजीर",
     "roman": "Rāmā jñān kī lagā daī jaṃjīr",
-    "english": "{0:O Rāma, }{2:of }{1:wisdom }{5:is the chain }{3,4:it is fastened with.}",
+    "english": "{0:O Rāma, }{5:the chain }{3,4:it is fastened with }{2:is }{1:wisdom.}",
     "words": [
       {
         "roman": "Rāmā",

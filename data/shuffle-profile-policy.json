@@ -271,6 +271,11 @@
             "kind": "assistant-source-review",
             "verdict": "accept-exact-input",
             "reason": "Nizām is the spiritual teacher and beloved to whom the Hindavi singer offers herself. The Persian verse about the price of one hair and the Urdu explanation develop the beloved’s beauty. The philosopher’s fruitless debate supports the limits of knowing. The repeated self-offering supports surrender and the singer describes herself as sold for a priceless sum. Guru denotes the relationship for shuffle. Checked all 54 definitions and both exchanges."
+          },
+          "textReview": {
+            "inputHash": "4d09b5e7f1338720bfc3669112046a3d99d453d5253728a73210aea45ce2432d",
+            "evidenceHash": "2f791a11569a6c6b78c44ed7fa7aad48d8cf4e31ab7b6f2cfe2dbcf7734d6e39",
+            "reason": "Only the English of the speaker’s “as for me” changed. The Hindavi, Urdu and Persian lines are the same."
           }
         },
         "94160f7468cd8a2b59a5505c0ee4915138ebd44d51f30f7a6364996e5364c38b": {

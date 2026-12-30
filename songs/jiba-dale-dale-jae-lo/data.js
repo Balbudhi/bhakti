@@ -747,7 +747,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jība ḍāḷe ḍāḷe yāe lo...",
-    "english": "{0:The soul }{3:goes }{1:branch }{2:by branch, }{4:oh,}",
+    "english": "{0:The soul }{3:goes }{1:branch }{2:by branch, }{4:my friend,}",
     "words": [
       {
         "roman": "Jība",
@@ -775,7 +775,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lo...",
-        "gloss": "oh, said to a friend",
+        "gloss": "my friend, said to a woman one is close to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -818,7 +818,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jība ḍāḷe ḍāḷe yāe lo...",
-    "english": "{0:The soul }{3:goes }{1:branch }{2:by branch, }{4:oh,}",
+    "english": "{0:The soul }{3:goes }{1:branch }{2:by branch, }{4:my friend,}",
     "words": [
       {
         "roman": "Jība",
@@ -846,7 +846,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lo...",
-        "gloss": "oh, said to a friend",
+        "gloss": "my friend, said to a woman one is close to",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -913,7 +913,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jība ḍāḷe ḍāḷe yāe lo kāḷa patre patre yāe",
-    "english": "{0:The soul }{3:goes }{1:branch }{2:by branch, }{4:oh, }{5:Time }{8:goes }{6:leaf }{7:by leaf;}",
+    "english": "{0:The soul }{3:goes }{1:branch }{2:by branch, }{4:my friend, }{5:Time }{8:goes }{6:leaf }{7:by leaf;}",
     "words": [
       {
         "roman": "Jība",
@@ -941,7 +941,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lo",
-        "gloss": "oh, said to a friend",
+        "gloss": "my friend, said to a woman one is close to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1121,7 +1121,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Śeṣe kāḷa jiti yāe lo, śeṣe kāḷa jiti yāe lo, śeṣe kāḷa jiti yāe",
-    "english": "{0:in the end }{1:Time }{2,3:wins, }{4:oh, }{5:in the end }{6:Time }{7,8:wins, }{9:oh, }{10:in the end }{11:Time }{12,13:wins.}",
+    "english": "{0:in the end }{1:Time }{2,3:wins, }{4:my friend, }{5:in the end }{6:Time }{7,8:wins, }{9:my friend, }{10:in the end }{11:Time }{12,13:wins.}",
     "words": [
       {
         "roman": "Śeṣe",
@@ -1149,7 +1149,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lo,",
-        "gloss": "oh, said to a friend",
+        "gloss": "my friend, said to a woman one is close to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1179,7 +1179,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lo,",
-        "gloss": "oh, said to a friend",
+        "gloss": "my friend, said to a woman one is close to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1264,7 +1264,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hāṭaru saudā sāri lo khusi mane jība phere",
-    "english": "{1:Its shopping }{2:done }{0:at the market, }{3:oh, }{6:the soul }{7:turns home }{4,5:with a happy heart;}",
+    "english": "{1:Its shopping }{2:done }{0:at the market, }{3:my friend, }{6:the soul }{7:turns home }{4,5:with a happy heart;}",
     "words": [
       {
         "roman": "Hāṭaru",
@@ -1286,7 +1286,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lo",
-        "gloss": "oh, said to a friend",
+        "gloss": "my friend, said to a woman one is close to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1508,7 +1508,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Luṭibāku chhupi thāe lo, luṭibāku chhupi thāe lo, luṭibāku chhupi thāe",
-    "english": "{1,2:It lies hidden }{0:to rob it, }{3:oh, }{5,6:it lies hidden }{4:to rob it, }{7:oh, }{9,10:it lies hidden }{8:to rob it.}",
+    "english": "{1,2:It lies hidden }{0:to rob it, }{3:my friend, }{5,6:it lies hidden }{4:to rob it, }{7:my friend, }{9,10:it lies hidden }{8:to rob it.}",
     "words": [
       {
         "roman": "Luṭibāku",
@@ -1530,7 +1530,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lo,",
-        "gloss": "oh, said to a friend",
+        "gloss": "my friend, said to a woman one is close to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1554,7 +1554,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lo,",
-        "gloss": "oh, said to a friend",
+        "gloss": "my friend, said to a woman one is close to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1633,7 +1633,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Aṅkābaṅkā bāṭa dei lo jība gām̐ muṇḍe āse",
-    "english": "{2:Along }{0:the winding }{1:road, }{3:oh, }{4:the soul }{7:comes }{6:to the edge }{5:of the village;}",
+    "english": "{2:Along }{0:the winding }{1:road, }{3:my friend, }{4:the soul }{7:comes }{6:to the edge }{5:of the village;}",
     "words": [
       {
         "roman": "Aṅkābaṅkā",
@@ -1655,7 +1655,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lo",
-        "gloss": "oh, said to a friend",
+        "gloss": "my friend, said to a woman one is close to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1835,7 +1835,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāḷa hāta ṭhāri ḍāke lo, kāḷa hāta ṭhāri ḍāke lo, kāḷa hāta ṭhāri ḍāke",
-    "english": "{0:Time }{3:calls, }{1:its hand }{2:beckoning, }{4:oh, }{5:Time }{8:calls, }{6:its hand }{7:beckoning, }{9:oh, }{10:Time }{13:calls, }{11:its hand }{12:beckoning.}",
+    "english": "{0:Time }{3:calls, }{1:its hand }{2:beckoning, }{4:my friend, }{5:Time }{8:calls, }{6:its hand }{7:beckoning, }{9:my friend, }{10:Time }{13:calls, }{11:its hand }{12:beckoning.}",
     "words": [
       {
         "roman": "Kāḷa",
@@ -1863,7 +1863,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lo,",
-        "gloss": "oh, said to a friend",
+        "gloss": "my friend, said to a woman one is close to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1893,7 +1893,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lo,",
-        "gloss": "oh, said to a friend",
+        "gloss": "my friend, said to a woman one is close to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1978,7 +1978,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bhāgabata ṭuṅgi ghare lo guru dibya rūpa diśe",
-    "english": "{2:In the hall }{1:where }{0:the Bhāgavata }{1:is read, }{3:oh, }{4:the Guru’s }{5:holy }{6:form }{7:appears;}",
+    "english": "{2:In the hall }{1:where }{0:the Bhāgavata }{1:is read, }{3:my friend, }{4:the Guru’s }{5:holy }{6:form }{7:appears;}",
     "words": [
       {
         "roman": "Bhāgabata",
@@ -2000,7 +2000,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lo",
-        "gloss": "oh, said to a friend",
+        "gloss": "my friend, said to a woman one is close to",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2192,7 +2192,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāḷa hāre tāra pāśe re, kāḷa hāre tāra pāśe lo, kāḷa hāre tāra pāśe",
-    "english": "{0:Time }{1:loses }{2,3:to them, }{4:oh, }{5:Time }{6:loses }{7,8:to them, }{9:oh, }{10:Time }{11:loses }{12,13:to them.}",
+    "english": "{0:Time }{1:loses }{2,3:to them, }{4:oh, }{5:Time }{6:loses }{7,8:to them, }{9:my friend, }{10:Time }{11:loses }{12,13:to them.}",
     "words": [
       {
         "roman": "Kāḷa",
@@ -2250,7 +2250,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lo,",
-        "gloss": "oh, said to a friend",
+        "gloss": "my friend, said to a woman one is close to",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -445,7 +445,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiyā jī ke pyār kī kabhī na ṭūṭe ḍor",
-    "english": "{8:May the thread }{4:of }{1:our revered }{0,2:Mother’s }{3:love }{5,6:never }{7:break.}",
+    "english": "{8:May the thread }{4:of }{1:our dear }{0,2:Mother’s }{3:love }{5,6:never }{7:break.}",
     "words": [
       {
         "roman": "maiyā",

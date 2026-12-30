@@ -1232,7 +1232,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "maiṃ to hū̃ tan man hārī",
-    "english": "{0:I }{1:indeed }{2:have }{5:surrendered }{3:body }{4:and heart.}",
+    "english": "{1:As for me, }{0:I }{2:have }{5:surrendered }{3:body }{4:and heart.}",
     "words": [
       {
         "roman": "maiṃ",
@@ -1242,7 +1242,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "to",
-        "gloss": "indeed",
+        "gloss": "as for; sets the speaker apart",
         "concept_key": "",
         "preserve_in_english": false
       },
