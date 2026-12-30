@@ -77,7 +77,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "talk": "Nī mā̃ is how one calls a mother at home, and gallā̃ is talk of this and that. He has hailed her as Queen of the whole world. Now he wants to talk about home, the world and even her own court. Then comes merī gall, what he alone has to say."
+  }
 };
 
 window.SONG_LINES = {
@@ -1947,7 +1950,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ā nī mā̃ doveṃ gallā̃ karīe",
-    "english": "{0:Come, }{1:O }{2:Mother, }{5:let }{3:the two of us }{4:talk.}",
+    "english": "{0:Come, }{1:O }{2:Mother, }{5:let us }{4:talk, }{3:just the two of us.}",
     "words": [
       {
         "roman": "ā",
@@ -1957,7 +1960,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "nī",
-        "gloss": "O, familiar address",
+        "gloss": "O, a close and familiar call to a woman",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1975,7 +1978,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gallā̃",
-        "gloss": "talk, conversation",
+        "gloss": "talk of this and that",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3393,7 +3396,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sāḍe dukhṛe suṇ suṇ ke",
-    "english": "{4:After }{2:hearing }{3:and hearing }{0:our }{1:sorrows,}",
+    "english": "{2:Hearing }{3,4:and hearing }{0:our }{1:sorrows,}",
     "words": [
       {
         "roman": "sāḍe",
@@ -3403,7 +3406,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "dukhṛe",
-        "gloss": "sorrows",
+        "gloss": "sorrows as one tells them",
         "concept_key": "",
         "preserve_in_english": false
       },

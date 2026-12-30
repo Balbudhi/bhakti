@@ -162,9 +162,10 @@ word, to whom, and in what tone. The first edition is free at the Internet Archi
 needs a library sign-in. An old sense can support a choice when the line makes it plain.
 
 **Small words.** *Nī*, *go*, *re*, *to*, *zarā* carry the tone and seldom have an English word of their
-own. Link them together with the word they lean on, as in `{0,1:Come, }`. Let English show them
-through word order, stress, or a word such as just, even, anyway or ever. A separate “O” or “indeed”
-for each one makes a child sound like a priest.
+own. Let English show them through word order, stress, or a word such as just, even, anyway or ever,
+and link them there. “Come, O Mother, let us talk, just the two of us” is close because of “just the
+two of us” at the end. “Let the two of us talk” says the same thing and loses it. Never drop a word
+that carries feeling because it looks extra. “Please” belongs where the singer is pleading.
 
 **Voice.** Read the owner’s two translations for how much they carry in plain words and physical
 things: “I have grabbed onto the hem of Your garment.” “What is there to get from this life anyway,
@@ -177,7 +178,7 @@ cannot, leave it.
 **Order and strangeness.** Keep the source's order and figures where English can bear them. “Outward
 his gaze does not go; within, avadhū, only within” is good because the song turns on outward and
 within. Move a word only when the line stops being English, as in “of that sounding the word reigned”.
-Then make the smallest repair: “the word of that sound shone”. Do not explain a strange line smooth.
+Then make the smallest repair: “the word of that sound reigned”. Do not explain a strange line smooth.
 “Seeing it, the Nāth’s sound rang out” lets the sound see, as the song does.
 
 **Correcting a line.** Start from the published line and change only the word that fails, with the

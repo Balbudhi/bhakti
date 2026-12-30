@@ -31,7 +31,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "v2-line1": "Raṅg, color, can be heard inside taraṅg, wave. In Hindi color “flies” when it fades, from cloth or from a face. Life flies too: in another song Kabīr uses the same word for the swan, the soul, that will fly away alone."
+  }
 };
 
 window.SONG_LINES = {
@@ -345,7 +348,7 @@ window.SONG_LINES = {
     "source": "जैसा रंग तरंग मिलावे",
     "sourceLanguage": "hi",
     "roman": "Jaisā raṅg taraṅg milāve",
-    "english": "{0:As }{1:color }{3:melts }{2:into a wave,}",
+    "english": "{0:As }{1:color }{3:mixes }{2:into a wave,}",
     "words": [
       {
         "roman": "Jaisā",
@@ -396,7 +399,7 @@ window.SONG_LINES = {
     "source": "मिलावे",
     "sourceLanguage": "hi",
     "roman": "Milāve",
-    "english": "{0:melts…}",
+    "english": "{0:mixes…}",
     "words": [
       {
         "roman": "Milāve",

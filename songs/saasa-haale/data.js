@@ -1776,7 +1776,7 @@ window.SONG_LINES = {
   "l21": {
     "source": "भीतर बैठि के सब कुछ देखै ना बोलै ना डोलै",
     "roman": "bhītar baiṭhi ke sab kuch dekhai nā bolai nā ḍolai",
-    "english": "{1,2:Seated }{0:within, }{5:he sees }{3,4:it all; }{6:he does not }{7:speak, }{8:he does not }{9:stir.}",
+    "english": "{1,2:Sitting }{0:within, }{5:he sees }{3,4:it all; }{6:he does not }{7:speak, }{8:he does not }{9:stir.}",
     "words": [
       {
         "roman": "bhītar",
@@ -1886,7 +1886,7 @@ window.SONG_LINES = {
   "l22": {
     "source": "शशा ऊपर बैठि सिंह गाजो",
     "roman": "śaśā ūpar baiṭhi siṃh gājo",
-    "english": "{2:Seated }{1:on }{0:the hare, }{3:the lion }{4:roared;}",
+    "english": "{2:Sitting }{1:on }{0:the hare, }{3:the lion }{4:roared;}",
     "words": [
       {
         "roman": "śaśā",
@@ -1898,7 +1898,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "baiṭhi",
-        "gloss": "seated"
+        "gloss": "sitting"
       },
       {
         "roman": "siṃh",
@@ -2016,7 +2016,7 @@ window.SONG_LINES = {
   "l24": {
     "source": "नाद का शब्द चहुँ ओर राजो",
     "roman": "nād kā śabd cahuṃ or rājo",
-    "english": "{0,1:of that sounding }{2:the word }{5:reigned }{3:on all four }{4:sides;}",
+    "english": "{2:the word }{1:of }{0:that sound }{5:reigned }{3:in all four }{4:directions;}",
     "words": [
       {
         "roman": "nād",
@@ -2036,11 +2036,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "or",
-        "gloss": "sides"
+        "gloss": "directions"
       },
       {
         "roman": "rājo",
-        "gloss": "reigned"
+        "gloss": "reigned; was there in splendor"
       }
     ],
     "sourceWords": [

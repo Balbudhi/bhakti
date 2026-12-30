@@ -918592,7 +918592,7 @@
     "kaya-nahin-teri-nahin-teri": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Targeted source and audio follow-up, independently checked against canonical text, dictionaries, adjacent context and same-singer comparison where applicable. Three uncertain constructions remain explicitly qualified; original feature witnesses reread and original assessments preserved. Owner-directed two-line wording follow-up on 2026-11-28; direct passage and word-map self-review, without new independent certification. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines."
+        "reason": "Targeted source and audio follow-up, independently checked against canonical text, dictionaries, adjacent context and same-singer comparison where applicable. Three uncertain constructions remain explicitly qualified; original feature witnesses reread and original assessments preserved. Owner-directed two-line wording follow-up on 2026-11-28; direct passage and word-map self-review, without new independent certification. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. “Melts” brought heat into the image, and nothing told the reader that color flies when it fades."
       },
       "beforeLines": {
         "v3-line2": {
@@ -919702,7 +919702,7 @@
           "source": "जैसा रंग तरंग मिलावे",
           "sourceLanguage": "hi",
           "roman": "Jaisā raṅg taraṅg milāve",
-          "english": "{0:As }{1:color }{3:melts }{2:into a wave,}",
+          "english": "{0:As }{1:color }{3:mixes }{2:into a wave,}",
           "words": [
             {
               "roman": "Jaisā",
@@ -919753,7 +919753,7 @@
           "source": "मिलावे",
           "sourceLanguage": "hi",
           "roman": "Milāve",
-          "english": "{0:melts…}",
+          "english": "{0:mixes…}",
           "words": [
             {
               "roman": "Milāve",
@@ -920438,8 +920438,8 @@
         "v3-line2": "Current whole-song reading: Improve natural English while preserving the source meaning and image. Paid audio/source follow-up: Fresh targeted audio corroborates vahan ki, not va ki. Its grammatical link remains uncertain; remove invented feminine head nouns and unsupported realm gloss. Keep the contextual rebuke and disclose the unresolved connection. Historical-language follow-up: kī is a genitive postposition, not the words have you. Relink it to English of, preserving the visible sentence and all source tokens. Platts supports vahā̃-kī of that place; referent and full elliptical syntax remain unresolved. Independently reviewed. 2026-11-28: Owner requested an explicit action verb: do you boast renders present karatā; do not introduce past accomplishments or the body. The vahā̃ kī connection remains qualified. Same sung words; clearer, more natural English from the checked word meanings.",
         "v2-line3": "2026-11-27: Repair stiff This indeed while retaining the fleeting-life image and emphatic to. Same sung words; clearer, more natural English from the checked word meanings.",
         "v3-line1": "2026-11-27: Paramani asserts the truth/trustworthiness of the saying; proven added an unsupported evidential claim. Same sung words; clearer, more natural English from the checked word meanings.",
-        "v2-line1": " Targeted source resolution: Milave is transitive mixing, not spontaneous dissolution. TransLiteral text, the Bhimsen-specific 2013 Hindi interpretation, and milana dictionary support color mixed into a wave. Keep the named color and wave, omitting no image. Same sung words; clearer, more natural English from the checked word meanings.",
-        "v2-line2": " Targeted source resolution: The repeated milave retains the same mixing image and English construction as its preceding full line. Same sung words; clearer, more natural English from the checked word meanings.",
+        "v2-line1": "Targeted source resolution: Milave is transitive mixing, not spontaneous dissolution. TransLiteral text, the Bhimsen-specific 2013 Hindi interpretation, and milana dictionary support color mixed into a wave. Keep the named color and wave, omitting no image. Same sung words; clearer, more natural English from the checked word meanings. मिलावे is mixing. रंग stays color, since रंग उड़ना is said of cloth and of a face (Śabdasāgara, रंग 1 and 8).",
+        "v2-line2": "Targeted source resolution: The repeated milave retains the same mixing image and English construction as its preceding full line. Same sung words; clearer, more natural English from the checked word meanings. The same word, sung alone.",
         "refrain-1": "Same sung words; clearer, more natural English from the checked word meanings.",
         "refrain-2": "Same sung words; clearer, more natural English from the checked word meanings.",
         "v1-line1": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -1093924,7 +1093924,7 @@
     "saasa-haale": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Reread all 25 source definitions, linked word maps and complete English for the owner-reopened song. Natural syntax and precise verbs; concrete yogic images retained. Symbolic explanations distinguish attested parallels from the uncertain interpretation of l07. Reread every retained semantic feature against the unchanged performed source; these wording and popup repairs preserve the four original supported features. This does not certify resolution of the recorded l07 syntax question. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Rechecked 27 December 2026. Awakening (l13, l20), presence in the light within (l12, l18), meditation in stillness (l21) and the teacher (l11, l18) remain explicit independently of the l07 gloss. Retain all four dispositions. The precise symbolism at the well remains open. The Nāth who awakens yoga, the search in the well and the inward breath practice belong together. Kept the open interpretation of the Ḍom woman and the distinction between giving a drink and finding it. No recipient is named."
+        "reason": "Reread all 25 source definitions, linked word maps and complete English for the owner-reopened song. Natural syntax and precise verbs; concrete yogic images retained. Symbolic explanations distinguish attested parallels from the uncertain interpretation of l07. Reread every retained semantic feature against the unchanged performed source; these wording and popup repairs preserve the four original supported features. This does not certify resolution of the recorded l07 syntax question. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Rechecked 27 December 2026. Awakening (l13, l20), presence in the light within (l12, l18), meditation in stillness (l21) and the teacher (l11, l18) remain explicit independently of the l07 gloss. Retain all four dispositions. The precise symbolism at the well remains open. The Nāth who awakens yoga, the search in the well and the inward breath practice belong together. Kept the open interpretation of the Ḍom woman and the distinction between giving a drink and finding it. No recipient is named. “Of that sounding the word” was not English and राजो is not ruling. “Seated” suggests a chair or throne. All else in the stanza stands."
       },
       "beforeLines": {
         "l08": {
@@ -1097712,7 +1097712,7 @@
         "l21": {
           "source": "भीतर बैठि के सब कुछ देखै ना बोलै ना डोलै",
           "roman": "bhītar baiṭhi ke sab kuch dekhai nā bolai nā ḍolai",
-          "english": "{1,2:Seated }{0:within, }{5:he sees }{3,4:it all; }{6:he does not }{7:speak, }{8:he does not }{9:stir.}",
+          "english": "{1,2:Sitting }{0:within, }{5:he sees }{3,4:it all; }{6:he does not }{7:speak, }{8:he does not }{9:stir.}",
           "words": [
             {
               "roman": "bhītar",
@@ -1097822,7 +1097822,7 @@
         "l22": {
           "source": "शशा ऊपर बैठि सिंह गाजो",
           "roman": "śaśā ūpar baiṭhi siṃh gājo",
-          "english": "{2:Seated }{1:on }{0:the hare, }{3:the lion }{4:roared;}",
+          "english": "{2:Sitting }{1:on }{0:the hare, }{3:the lion }{4:roared;}",
           "words": [
             {
               "roman": "śaśā",
@@ -1097834,7 +1097834,7 @@
             },
             {
               "roman": "baiṭhi",
-              "gloss": "seated"
+              "gloss": "sitting"
             },
             {
               "roman": "siṃh",
@@ -1097952,7 +1097952,7 @@
         "l24": {
           "source": "नाद का शब्द चहुँ ओर राजो",
           "roman": "nād kā śabd cahuṃ or rājo",
-          "english": "{0,1:of that sounding }{2:the word }{5:reigned }{3:on all four }{4:sides;}",
+          "english": "{2:the word }{1:of }{0:that sound }{5:reigned }{3:in all four }{4:directions;}",
           "words": [
             {
               "roman": "nād",
@@ -1097972,11 +1097972,11 @@
             },
             {
               "roman": "or",
-              "gloss": "sides"
+              "gloss": "directions"
             },
             {
               "roman": "rājo",
-              "gloss": "reigned"
+              "gloss": "reigned; was there in splendor"
             }
           ],
           "sourceWords": [
@@ -1098130,10 +1098130,10 @@
         "l18": "2026-11-26 whole-song follow-up: Render the jñānī/dhyānī adjectives in parallel relative clauses, the teacher who knows / the teacher who meditates, preserving the repeated guru and the knowledge/meditation distinction without stiff English labels. Keep attainment and revealing the inner light. Same sung words; clearer, more natural English from the checked word meanings.",
         "l19": "2026-11-26 whole-song follow-up: Connect kindling, inward finding and stillness without repeated indefinite subjects; preserve all actions. Same sung words; clearer, more natural English from the checked word meanings.",
         "l20": "2026-11-26 whole-song follow-up: Express the breath/lock and breath/key equations idiomatically while preserving the awakening person who opens it. Same sung words; clearer, more natural English from the checked word meanings.",
-        "l21": "2026-11-26 whole-song follow-up: Connect inward sitting, all-seeing, speechlessness and stillness in one natural sentence. Same sung words; clearer, more natural English from the checked word meanings.",
-        "l22": "2026-11-26 whole-song follow-up: Keep the lion-on-hare image exactly in English; the popup identifies the animal without inventing ego/self correspondences. Same sung words; clearer, more natural English from the checked word meanings.",
+        "l21": "2026-11-26 whole-song follow-up: Connect inward sitting, all-seeing, speechlessness and stillness in one natural sentence. Same sung words; clearer, more natural English from the checked word meanings. बैठि, sitting. The same word opens the next line and answers बैठे in l11.",
+        "l22": "2026-11-26 whole-song follow-up: Keep the lion-on-hare image exactly in English; the popup identifies the animal without inventing ego/self correspondences. Same sung words; clearer, more natural English from the checked word meanings. बैठि with ऊपर, sitting on the hare.",
         "l23": "2026-11-26 whole-song follow-up: Render dekhi ke as an active seeing clause, then let the sound ring out as in the source. The master is the contextual understood observer; avoid a dangling Seeing this that would make the sound itself see. Do not substitute hearing or an unattested horn. Same sung words; clearer, more natural English from the checked word meanings.",
-        "l24": "2026-11-26 whole-song follow-up: Render nād kā śabd as its resonance to avoid sound’s voice; use the precise rājo reigned and preserve every direction. Same sung words; clearer, more natural English from the checked word meanings.",
+        "l24": "2026-11-26 whole-song follow-up: Render nād kā śabd as its resonance to avoid sound’s voice; use the precise rājo reigned and preserve every direction. Same sung words; clearer, more natural English from the checked word meanings. नाद का शब्द, the word of that sound. Gorakh, Sabadī 21, makes sabad the lock, the key and what wakes. राजो, to be present in splendor: the owner chose “reigned”, as silence or a sound reigns in a place. चहुँ ओर, in all four directions.",
         "l25": "2026-11-26 whole-song follow-up: Use Seeing this, the lion fled at once; preserve the visual verb rather than substitute hearing to rationalize the imagery. Same sung words; clearer, more natural English from the checked word meanings.",
         "l04": "Same sung words; clearer, more natural English from the checked word meanings."
       },
@@ -1777466,6 +1777466,660 @@
             "line-14"
           ],
           "reason": "Kṛṣṇa and Gōpāla are the direct addressee of the invitation, the clasped-hand plea and the appeal for pity.",
+          "role": "worship_focus"
+        }
+      ]
+    },
+    "akhan-kholan-te-muhon-bolan": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "The invitation had lost its closeness, and “after hearing and hearing” was not English."
+      },
+      "beforeLines": {
+        "talk": {
+          "source": "ਆ ਨੀ ਮਾਂ ਦੋਵੇਂ ਗੱਲਾਂ ਕਰੀਏ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਆ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਨੀ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਮਾਂ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਦੋਵੇਂ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਗੱਲਾਂ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਕਰੀਏ",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "ā nī mā̃ doveṃ gallā̃ karīe",
+          "english": "{0:Come, }{1:O }{2:Mother, }{5:let }{3:the two of us }{4:talk.}",
+          "words": [
+            {
+              "roman": "ā",
+              "gloss": "come",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "nī",
+              "gloss": "O, familiar address",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "doveṃ",
+              "gloss": "we two",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gallā̃",
+              "gloss": "talk, conversation",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "karīe",
+              "gloss": "let us have",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "sorrows": {
+          "source": "ਸਾਡੇ ਦੁਖੜੇ ਸੁਣ ਸੁਣ ਕੇ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਸਾਡੇ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਦੁਖੜੇ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਸੁਣ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਸੁਣ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਕੇ",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "sāḍe dukhṛe suṇ suṇ ke",
+          "english": "{4:After }{2:hearing }{3:and hearing }{0:our }{1:sorrows,}",
+          "words": [
+            {
+              "roman": "sāḍe",
+              "gloss": "our",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dukhṛe",
+              "gloss": "sorrows",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "suṇ",
+              "gloss": "hearing",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "suṇ",
+              "gloss": "hearing again",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ke",
+              "gloss": "having done so",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "afterLines": {
+        "talk": {
+          "source": "ਆ ਨੀ ਮਾਂ ਦੋਵੇਂ ਗੱਲਾਂ ਕਰੀਏ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਆ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਨੀ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਮਾਂ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਦੋਵੇਂ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਗੱਲਾਂ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਕਰੀਏ",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "ā nī mā̃ doveṃ gallā̃ karīe",
+          "english": "{0:Come, }{1:O }{2:Mother, }{5:let us }{4:talk, }{3:just the two of us.}",
+          "words": [
+            {
+              "roman": "ā",
+              "gloss": "come",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "nī",
+              "gloss": "O, a close and familiar call to a woman",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "doveṃ",
+              "gloss": "we two",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gallā̃",
+              "gloss": "talk of this and that",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "karīe",
+              "gloss": "let us have",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "sorrows": {
+          "source": "ਸਾਡੇ ਦੁਖੜੇ ਸੁਣ ਸੁਣ ਕੇ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਸਾਡੇ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਦੁਖੜੇ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਸੁਣ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਸੁਣ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਕੇ",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "sāḍe dukhṛe suṇ suṇ ke",
+          "english": "{2:Hearing }{3,4:and hearing }{0:our }{1:sorrows,}",
+          "words": [
+            {
+              "roman": "sāḍe",
+              "gloss": "our",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dukhṛe",
+              "gloss": "sorrows as one tells them",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "suṇ",
+              "gloss": "hearing",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "suṇ",
+              "gloss": "hearing again",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ke",
+              "gloss": "having done so",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "lineEvidence": {
+        "talk": "Wording chosen by the owner. ਨੀ calls her, ਦੋਵੇਂ is the two of them, last, where it is heard.",
+        "sorrows": "ਸੁਣ ਸੁਣ ਕੇ, hearing and hearing. “After” broke the English. ਦੁਖੜੇ are sorrows as one tells them (Śabdasāgara, दुखड़ा 1)."
+      },
+      "featureDispositions": [
+        {
+          "facet": "themes",
+          "id": "theme.grace",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "suppliant",
+            "empty"
+          ],
+          "reason": "No petitioner is sent from Her door empty-handed."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.impermanence",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "kin",
+            "false"
+          ],
+          "reason": "The ties of kinship and the world are called false."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.longing",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "long",
+            "when",
+            "talk"
+          ],
+          "reason": "He is kept longing and wants Her to come and talk."
+        },
+        {
+          "facet": "actions",
+          "id": "action.meditation",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "thinking"
+          ],
+          "reason": "He remains every moment in thought of Her."
+        },
+        {
+          "facet": "actions",
+          "id": "action.petition",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "hear",
+            "come"
+          ],
+          "reason": "He asks Her to listen and to come."
+        },
+        {
+          "facet": "actions",
+          "id": "action.praise",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "praises",
+            "glory"
+          ],
+          "reason": "He goes on singing Her praises."
+        },
+        {
+          "facet": "subjects",
+          "id": "subject.devi",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "primeval",
+            "talk"
+          ],
+          "reason": "The Mother is addressed throughout.",
+          "role": "worship_focus"
+        },
+        {
+          "facet": "subjects",
+          "id": "subject.durga",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "primeval",
+            "lion"
+          ],
+          "reason": "Jagadambā and the lion rider name Durgā.",
+          "role": "worship_focus"
+        },
+        {
+          "facet": "subjects",
+          "id": "subject.vaishno_devi",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "without",
+            "always"
+          ],
+          "reason": "Queen Vaiṣṇo is called by name.",
+          "role": "worship_focus"
+        }
+      ]
+    },
+    "ami-jodi-bhul-kori-ma": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "ভুল returns in the next line and had two English phrases."
+      },
+      "beforeLines": {
+        "err": {
+          "source": "আমি যদি ভুল করি মা",
+          "sourceLanguage": "bn",
+          "sourceWords": [
+            {
+              "text": "আমি",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "যদি",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ভুল",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "করি",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "মা",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "āmi yadi bhul kari mā",
+          "english": "{1:If }{0:I }{2,3:go wrong, }{4:Mother,}",
+          "words": [
+            {
+              "roman": "āmi",
+              "gloss": "I",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "yadi",
+              "gloss": "if",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhul",
+              "gloss": "a mistake",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kari",
+              "gloss": "make",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mā",
+              "gloss": "Mother; Kālī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "afterLines": {
+        "err": {
+          "source": "আমি যদি ভুল করি মা",
+          "sourceLanguage": "bn",
+          "sourceWords": [
+            {
+              "text": "আমি",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "যদি",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ভুল",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "করি",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "মা",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "āmi yadi bhul kari mā",
+          "english": "{1:If }{0:I }{2,3:make a mistake, }{4:Mother,}",
+          "words": [
+            {
+              "roman": "āmi",
+              "gloss": "I",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "yadi",
+              "gloss": "if",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhul",
+              "gloss": "a mistake; a forgetting",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kari",
+              "gloss": "make",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mā",
+              "gloss": "Mother; Kālī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "lineEvidence": {
+        "err": "ভুল করি, I make a mistake, so that the next line answers it. The question mark gives the other sense, forgetting (Saṃsad, ভুল 2)."
+      },
+      "featureDispositions": [
+        {
+          "facet": "themes",
+          "id": "theme.beloved_relationship",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "err",
+            "child"
+          ],
+          "reason": "A child speaks to his Mother."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.compassion",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "feet"
+          ],
+          "reason": "A mother does not push away her child."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.humility",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "err",
+            "pardon"
+          ],
+          "reason": "He admits his mistakes and asks pardon."
+        },
+        {
+          "facet": "actions",
+          "id": "action.petition",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "no",
+            "pardon"
+          ],
+          "reason": "He pleads with Her and asks forgiveness."
+        },
+        {
+          "facet": "actions",
+          "id": "action.remembrance",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "name"
+          ],
+          "reason": "Her name rings within every moment."
+        },
+        {
+          "facet": "subjects",
+          "id": "subject.devi",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "err",
+            "child"
+          ],
+          "reason": "The Mother is addressed throughout.",
           "role": "worship_focus"
         }
       ]

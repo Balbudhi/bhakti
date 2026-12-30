@@ -35,7 +35,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "err": "Bhul is a mistake and also a forgetting. Playing with flowers, he forgot the flowers for her worship. So his plea can also be heard as “do not forget me.”"
+  }
 };
 
 window.SONG_LINES = {
@@ -75,7 +78,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "āmi yadi bhul kari mā",
-    "english": "{1:If }{0:I }{2,3:go wrong, }{4:Mother,}",
+    "english": "{1:If }{0:I }{2,3:make a mistake, }{4:Mother,}",
     "words": [
       {
         "roman": "āmi",
@@ -91,7 +94,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "bhul",
-        "gloss": "a mistake",
+        "gloss": "a mistake; a forgetting",
         "concept_key": "",
         "preserve_in_english": false
       },

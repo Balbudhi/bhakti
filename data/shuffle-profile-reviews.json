@@ -61848,9 +61848,9 @@
             }
           },
           "originalInputHash": "783302b9a46d1a4119e7c9e0500a0c47c1ed086d644eeffff54987954b2ab595",
-          "inputHash": "405023907a89f89bd08d6541d166a4f1f93ca16bfd8bf2145c89f397e2bc47ec",
           "baseFeaturesHash": "8ab94b1199f877822b8161e525c099c38b1079b792ba5f08b5f64d4173e46bfc",
-          "evidenceHash": "118d8cd1fdb2dcf7e9689b968fcfbbfcab297df47b559f4f54c717248430c4b7"
+          "inputHash": "2ad0859dd535a2713fe0495267889b288d2621985710e9bb7c8fef78fe582557",
+          "evidenceHash": "9ea7c0f7cbb7310947b277862c31f54b5fc9c90dcb98ea0d04d6e2a2e2265e25"
         }
       }
     },
@@ -633176,8 +633176,8 @@
           },
           "originalInputHash": "b4ac4984dc5b2c2e6ff6d55f14b636a122e7d8d3ab3d3ee76d2cf56319956bee",
           "baseFeaturesHash": "5960ac54186dacbc2ae0c7c05a5f3a90e94059dacf44afac106ec2b33e93d7db",
-          "inputHash": "b548d7bbf3526df5b2e897086f80a08ea270adf88c40fc59f0cfd2a70c8fd99a",
-          "evidenceHash": "b65107404287a85e7e599571a16e0a01b52fd31d5398a519f74b855933e45723"
+          "inputHash": "f479c75b8255258665b2314e1f55073cedc4e28fc127494554c3e6af9f63743d",
+          "evidenceHash": "1bf52a1686a3ce716046ad8fe236472e25c588ef45c6f9490294ddc885780686"
         }
       },
       "audio": {
@@ -838613,7 +838613,88 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "err": {
+              "source": "আমি যদি ভুল করি মা",
+              "sourceLanguage": "bn",
+              "sourceWords": [
+                {
+                  "text": "আমি",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "যদি",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ভুল",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "করি",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "মা",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "āmi yadi bhul kari mā",
+              "english": "{1:If }{0:I }{2,3:go wrong, }{4:Mother,}",
+              "words": [
+                {
+                  "roman": "āmi",
+                  "gloss": "I",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "yadi",
+                  "gloss": "if",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhul",
+                  "gloss": "a mistake",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kari",
+                  "gloss": "make",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mā",
+                  "gloss": "Mother; Kālī",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "ee60f9be3898e84db0ddb471211718847a9e82a3eef972fbc2b620a8ee4680cc",
+          "baseFeaturesHash": "061f8fce33c4c5902d371748524d2c2d3df644692dffa32bf77ef8bcdf34050c",
+          "inputHash": "f0dfb27dc0c1c73f9fa0c79d69eb7941416af332496f1dfea8cd49eb160af762",
+          "evidenceHash": "a91fdaeaba094fd26c3ac7cc9d61f94cb0fea83e7ade1b5788b7f4732248c372"
+        }
       },
       "audio": {
         "inputHash": "5a4a8c9c1b486ddddc2da3dfdbeac5b29cd32c3857871110a8390e7f6563163b",
@@ -871918,7 +871999,172 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "talk": {
+              "source": "ਆ ਨੀ ਮਾਂ ਦੋਵੇਂ ਗੱਲਾਂ ਕਰੀਏ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਆ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਨੀ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਮਾਂ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਦੋਵੇਂ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਗੱਲਾਂ",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "ਕਰੀਏ",
+                  "wordIndices": [
+                    5
+                  ]
+                }
+              ],
+              "roman": "ā nī mā̃ doveṃ gallā̃ karīe",
+              "english": "{0:Come, }{1:O }{2:Mother, }{5:let }{3:the two of us }{4:talk.}",
+              "words": [
+                {
+                  "roman": "ā",
+                  "gloss": "come",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nī",
+                  "gloss": "O, familiar address",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mā̃",
+                  "gloss": "Mother",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "doveṃ",
+                  "gloss": "we two",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "gallā̃",
+                  "gloss": "talk, conversation",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "karīe",
+                  "gloss": "let us have",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "sorrows": {
+              "source": "ਸਾਡੇ ਦੁਖੜੇ ਸੁਣ ਸੁਣ ਕੇ",
+              "sourceLanguage": "pa",
+              "sourceWords": [
+                {
+                  "text": "ਸਾਡੇ",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ਦੁਖੜੇ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "ਸੁਣ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "ਸੁਣ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "ਕੇ",
+                  "wordIndices": [
+                    4
+                  ]
+                }
+              ],
+              "roman": "sāḍe dukhṛe suṇ suṇ ke",
+              "english": "{4:After }{2:hearing }{3:and hearing }{0:our }{1:sorrows,}",
+              "words": [
+                {
+                  "roman": "sāḍe",
+                  "gloss": "our",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dukhṛe",
+                  "gloss": "sorrows",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "suṇ",
+                  "gloss": "hearing",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "suṇ",
+                  "gloss": "hearing again",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ke",
+                  "gloss": "having done so",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "4ab7e1e3bf3b5e00a8d8d3d1dfaaa4dd7bcaebf0b3786a1caa8b7a6d91397d91",
+          "baseFeaturesHash": "31f316993b64291d423b34fdc8c43c303bf5bae8e25201e1b092c14dcdd86e2f",
+          "inputHash": "81676ea82ddfd20ca85b29831d2198f731f142b55edf625145b0140623cfda08",
+          "evidenceHash": "f3c80f4822823e1591e368b7b3e49d06e6bff607bbee4cb6de8135cd4d453af5"
+        }
       },
       "audio": {
         "inputHash": "c53b77f7ae28dae4de7fa315bb392a3f3ab37b1a4ae5907bb92aeec6be3afd9f",
