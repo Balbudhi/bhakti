@@ -166,12 +166,23 @@ own. Link them together with the word they lean on, as in `{0,1:Come, }`. Let En
 through word order, stress, or a word such as just, even, anyway or ever. A separate “O” or “indeed”
 for each one makes a child sound like a priest.
 
-**Voice.** The two owner translations set the standard. *Koī Hor Nahī̃* speaks to the Mother in plain,
-uncontracted English with no “O”. Its tenderness comes from what he dares to say and from physical
-things: “I have grabbed onto the hem of Your garment.” “What is there to get from this life
-anyway, Mother?” The Tamil hymn keeps “O Aruṇācala” because it is a hymn. Do not add cute words to
-make a line sweet, and do not modernize it. Before changing a line, say what it loses. If you cannot,
-leave it.
+**Voice.** Read the owner’s two translations for how much they carry in plain words and physical
+things: “I have grabbed onto the hem of Your garment.” “What is there to get from this life anyway,
+Mother?” Do not turn their habits into rules. Whether to write “O”, “Mother” or a contraction is
+settled in each song by what is sung (a calling word such as *he* or *o*, a lengthened vowel, a pet
+form) and by how close the singer is. Never change existing lines only to make them agree on this.
+Do not add cute words to make a line sweet. Before changing a line, say what it loses. If you
+cannot, leave it.
+
+**Order and strangeness.** Keep the source's order and figures where English can bear them. “Outward
+his gaze does not go; within, avadhū, only within” is good because the song turns on outward and
+within. Move a word only when the line stops being English, as in “of that sounding the word reigned”.
+Then make the smallest repair: “the word of that sound shone”. Do not explain a strange line smooth.
+“Seeing it, the Nāth’s sound rang out” lets the sound see, as the song does.
+
+**Correcting a line.** Start from the published line and change only the word that fails, with the
+reason. Set the new line beside the old one. If the old one is as good, keep it. One bad word does not
+license rewriting the stanza, and a new question mark does not replace a good one.
 
 **Wordplay and echo.** First try to play in English. The owner’s “Like aḻaku and sundaram—both
 ‘beauty’—” shows the source words in the line itself. A repeated root wants a repeated English word.

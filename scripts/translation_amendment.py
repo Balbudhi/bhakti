@@ -52,9 +52,13 @@ def git(*args):
 
 
 def changes(old, new):
-    """Only named translation fields on performed, sung lines may differ."""
+    """Only named translation fields on performed, sung lines may differ.
+
+    A line's question mark explains its English, so the two are corrected in one review.
+    """
     def stable(row):
-        return {k: v for k, v in row.items() if k != 'SONG_LINES'}
+        meta = {k: v for k, v in row['SONG_META'].items() if k != 'imageNotes'}
+        return {**{k: v for k, v in row.items() if k != 'SONG_LINES'}, 'SONG_META': meta}
 
     # JSON true and 1 must not compare equal in timings, tokens or sequence.
     require(p.digest(stable(old)) == p.digest(stable(new)), 'metadata, sequence or timings changed')
@@ -101,6 +105,12 @@ def changes(old, new):
                     and set().union(*groups) == set(range(len(line['words'])))
                     and p.meaning('english', line['english']).strip(), f'{key}: invalid English word links')
         out[key] = {'source': line['source'], **notes}
+    was, now = (row['SONG_META'].get('imageNotes', {}) for row in (old, new))
+    for key in sorted(was.keys() | now.keys()):
+        if p.digest(was.get(key)) == p.digest(now.get(key)):
+            continue
+        require(key in out, f'{key}: a question mark changes here only together with its line')
+        out[key]['imageNote'] = [was.get(key), now.get(key)]
     require(out, 'no changed lines since HEAD')
     return out
 

@@ -74,6 +74,15 @@ class AmendmentTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'spoken'):
             amend.changes(self.old, self.new)
 
+    def test_a_question_mark_travels_with_its_line_only(self):
+        self.new['SONG_META'] = {**self.new['SONG_META'], 'imageNotes': {'a': 'Why the mind is a bird.'}}
+        self.assertEqual(amend.changes(self.old, self.new)['a']['imageNote'], [None, 'Why the mind is a bird.'])
+        with self.assertRaisesRegex(ValueError, 'only together with its line'):
+            amend.changes({**self.old, 'SONG_LINES': self.new['SONG_LINES']}, self.new)
+        self.new['SONG_META']['imageNotes'] = {'elsewhere': 'A line that is not being corrected.'}
+        with self.assertRaisesRegex(ValueError, 'elsewhere'):
+            amend.changes(self.old, self.new)
+
     def test_failure_after_replace_restores_all_our_edits(self):
         names = amend.WRITABLE[:3]
         before = {name: b'original' for name in names}
