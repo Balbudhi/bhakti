@@ -78,6 +78,12 @@ rules are in [DESIGN_STANDARD.md](DESIGN_STANDARD.md).
   document decodes in place. An invalid link cannot replace active audio.
   On desktop the whole lyric column including its Play buttons stays within
   the space left of the playlist. The lock and player remain fixed.
+- **Large mobile playlists.** Keep the full order in the listening session.
+  The mobile sheet renders at most 24 adjacent rows, with no full-height spacer.
+  Opening centers the current occurrence. Scrolling in either direction replaces
+  offscreen rows while preserving an overlapping row's screen position. Keyboard
+  and drag moves operate on the full order even across a window boundary.
+  Verify the bounds on open, during exit and after scrolling with a full library.
 - **Page recovery.** If an installed app document is actually reloaded, restore
   the last saved time paused only for the same session, occurrence and recording.
   Save it at playlist open and dismissal, pause, seek and backgrounding. A new

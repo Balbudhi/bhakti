@@ -223,3 +223,74 @@ assert.deepEqual(currentOrder(), [ids[1], ids[0], ids[2], ids[3]], "Held played 
 checkAnchor();
 assert.deepEqual(eventErrors, [], "Production input handlers must complete without suppressed DOM event errors");
 console.log("Playlist retained DOM, focus, cross-current keyboard/pointer/touch, duplicate identity, cancellation and boundaries passed");
+
+// A large mobile queue must never build a catalogue-height scrolling layer,
+// even transiently on the first open. Exercise mixed row heights and duplicates.
+document.body.classList.add("app-shell");
+context.matchMedia = query => ({matches:query === "(max-width: 1100px)"});
+const full = Queue.create({mode:"custom", items:Array.from({length:926},(_,i)=>song("s"+i%80)),
+  currentIndex:463, sessionId:"long"});
+render(full);
+const checkWindow = () => {
+  const mounted = rows();
+  assert.ok(mounted.length <= 24 && mounted.length > 5, "mobile row budget exceeded: "+mounted.length);
+  assert.equal(list.children.length,mounted.length,"do not substitute a giant spacer for the full queue");
+  const first = Number(mounted[0].dataset.queueIndex);
+  assert.deepEqual(order(),currentOrder().slice(first,first+mounted.length));
+  assert.equal(vm.runInContext("queueRows.size",context),mounted.length);
+  return first;
+};
+checkWindow();
+assert.ok(rowFor(full.items[463].entryId).hasAttribute("aria-current"));
+const proto=dom.window.HTMLElement.prototype;
+Object.defineProperties(proto,{
+  offsetHeight:{configurable:true,get(){return this.matches('.queue-row')?80+Number(this.dataset.queueIndex)%3*24:0;}},
+  offsetTop:{configurable:true,get(){
+    let top=0;
+    if(this.matches('.queue-row')) for(let node=this.previousElementSibling;node;node=node.previousElementSibling) top+=node.offsetHeight;
+    return top;
+  }},
+});
+Object.defineProperties(list,{
+  clientHeight:{value:400},
+  scrollHeight:{get(){return this.lastElementChild.offsetTop+this.lastElementChild.offsetHeight;}},
+});
+const scrollEdge = down => {
+  list.scrollTop=down?list.scrollHeight-list.clientHeight:0;
+  const anchor=down?list.lastElementChild:list.firstElementChild;
+  const before=anchor.offsetTop-list.scrollTop;
+  list.dispatchEvent(new dom.window.Event("scroll"));
+  assert.equal(anchor.parentElement,list);
+  assert.equal(anchor.offsetTop-list.scrollTop,before,"scroll replacement must preserve visible content");
+};
+const seen = new Set();
+for(const down of [true,false]){
+  for(let step=0;step<180;step++){
+    const first=checkWindow();
+    for(const entry of order()) seen.add(entry);
+    if(down ? first+rows().length===full.items.length : first===0) break;
+    scrollEdge(down);
+    assert.ok(down?checkWindow()>first:checkWindow()<first,"must reach the entire playlist");
+  }
+}
+assert.equal(seen.size,926);
+assert.equal(checkWindow(),0);
+const boundary=rows().length-1;
+press(full.items[boundary].entryId,"ArrowDown");
+assert.deepEqual(currentOrder(), Queue.move(full,boundary,boundary+1).items.map(x=>x.entryId));
+assert.equal(document.activeElement.dataset.queueDrag,full.items[boundary].entryId);
+checkWindow();
+render(full);
+const dragged=rows().at(-3);
+const origin=Number(dragged.dataset.queueIndex);
+document.elementFromPoint=()=>list.lastElementChild;
+pointer(dragged,"pointerdown",40);
+pointer(sheet,"pointermove",450);flushFrames();
+scrollEdge(true);
+assert.equal(dragged.parentElement,list,"keep the held occurrence through edge scrolling");
+const destination=Number(list.lastElementChild.dataset.queueIndex);
+pointer(sheet,"pointermove",480);pointer(document,"pointerup",480);
+assert.deepEqual(currentOrder(), Queue.move(full,origin,destination).items.map(x=>x.entryId));
+checkWindow();
+assert.deepEqual(eventErrors,[]);
+console.log("Mobile playlist stays bounded across 926 occurrences, scrolling, keyboard and drag transitions");

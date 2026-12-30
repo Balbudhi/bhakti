@@ -300,6 +300,39 @@ test('tapping above the phone playlist only dismisses, even during rapid changes
   } finally {dom.window.close();}
 });
 
+test('a full playlist stays small on phones, including resize, dismissal and reopen',async()=>{
+  for(const ios of [true,false]) {
+    const {w,d,dom,audio,loads}=await boot({ios});
+    try {
+      let wide=false;
+      const match=w.matchMedia;
+      w.matchMedia=q=>q==='(min-width: 1101px)'?{matches:wide}
+        :q==='(max-width: 1100px)'?{matches:!wide}:match(q);
+      for(const song of w.BHAKTI_SONGS.slice(0,50))
+        d.dispatchEvent(new w.CustomEvent('bhakti:add-to-queue',{detail:{song,position:'end'}}));
+      const toggle=d.querySelector('[aria-controls="queueSheet"]');
+      const list=()=>d.querySelector('.queue-list');
+      const count=()=>list().children.length;
+      const queue=w.BHAKTI_APP.getQueue();
+      const before=loads();
+      audio.currentTime=307.9;
+      toggle.click();
+      assert.ok(count()<=24);
+      wide=true;w.dispatchEvent(new w.Event('resize'));
+      assert.equal(count(),ios?24:queue.items.length);
+      wide=false;w.dispatchEvent(new w.Event('resize'));
+      assert.ok(count()<=24);
+      d.querySelector('.queue-dismiss').click();
+      assert.ok(count()<=24);
+      toggle.click();
+      assert.equal(list().querySelector('[aria-current]').dataset.queueEntryId,queue.items[0].entryId);
+      assert.equal(w.BHAKTI_APP.getQueue(),queue);
+      assert.equal(audio.currentTime,307.9);
+      assert.equal(loads(),before);
+    } finally {dom.window.close();}
+  }
+});
+
 test('installed app reload keeps the dismissed playlist position without playing or affecting fresh links', async () => {
   const {dom,w,d,audio} = await boot();
   const snapshot = () => ({url:w.location.href,state:w.history.state,storage:{...w.sessionStorage}});

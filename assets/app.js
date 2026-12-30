@@ -804,8 +804,36 @@
   const queueRows = new Map();
   const visibleQueueRows = new Set();
   let queueRowObserver = null;
-  const renderQueueSheet = () => {
-    if (draggedRow) resetDragGesture();
+  // A catalogue-height scrolling layer can exhaust the iPhone web process
+  // during the sheet transition. Bound both mounted rows and physical height:
+  // no tall spacers. The listening session still owns every occurrence.
+  const mobileQueueRows = 24;
+  const queueWindowStep = 8;
+  const queueWindowSize = () => (document.body.classList.contains("app-shell")
+    || document.defaultView.matchMedia?.("(max-width: 1100px)").matches)
+    ? mobileQueueRows : Infinity;
+  let queueStart = 0;
+  let renderedCurrentId = null;
+  const dragDestination = () => queueStart + Array.prototype.indexOf.call(draggedRow.parentNode.children, draggedRow);
+  const shiftQueueWindow = list => {
+    if (!queueState || queueSheet.hidden || queueSheet.classList.contains("is-closing")
+        || !list.clientHeight || queueState.items.length <= queueWindowSize()) return;
+    const top = list.scrollTop;
+    const bottom = list.scrollHeight - top - list.clientHeight;
+    const edge = Math.min(320, list.clientHeight);
+    let start = queueStart;
+    if (top < edge) start = Math.max(0, start - queueWindowStep);
+    else if (bottom < edge) start = Math.min(queueState.items.length - mobileQueueRows, start + queueWindowStep);
+    if (start === queueStart) return;
+    // The same element must stay under the finger, even for wrapped titles.
+    const anchor = start > queueStart ? list.lastElementChild : list.firstElementChild;
+    const offset = anchor.offsetTop - top;
+    if (draggedRow && (dragDestination() < start || dragDestination() >= start + mobileQueueRows)) return;
+    renderQueueSheet({ start, scrolling: true });
+    list.scrollTop = anchor.offsetTop - offset;
+  };
+  const renderQueueSheet = ({ start = queueStart, scrolling = false } = {}) => {
+    if (!scrolling && draggedRow) resetDragGesture();
     const previousScrollTop = queueSheet.querySelector(".queue-list")?.scrollTop || 0;
     const focused = queueSheet.contains(document.activeElement) ? document.activeElement : null;
     const focusedRow = focused?.closest("[data-queue-entry-id]");
@@ -851,16 +879,37 @@
       </div>
       <div class="queue-list"></div>`;
       list = queueSheet.querySelector(".queue-list");
+      list.addEventListener("scroll", () => shiftQueueWindow(list), { passive: true });
       if (typeof IntersectionObserver === "function") {
         queueRowObserver = new IntersectionObserver(entries => {
           for (const entry of entries) {
-            if (entry.isIntersecting) visibleQueueRows.add(entry.target);
+            if (entry.isIntersecting && entry.target.parentNode === list) visibleQueueRows.add(entry.target);
             else visibleQueueRows.delete(entry.target);
           }
         }, { root: list });
       }
     }
-    const retained = new Set(queueState.items.map(item => item.entryId));
+    const { items, currentIndex } = queueState;
+    const size = queueWindowSize();
+    const currentId = items[currentIndex].entryId;
+    if (queueSheet.hidden || currentId !== renderedCurrentId) start = currentIndex - queueWindowStep;
+    renderedCurrentId = currentId;
+    const from = draggedRow ? Number(draggedRow.dataset.queueIndex) : -1;
+    const to = draggedRow ? dragDestination() : -1;
+    queueStart = Math.max(0, Math.min(start, items.length - size));
+    list.classList.toggle("is-windowed", items.length > size);
+    const entries = [];
+    for (let slot = queueStart; slot < Math.min(queueStart + size, items.length); slot++) {
+      // Drag preview only moves a node. Keep its original index until release.
+      let index = slot;
+      if (slot === to) index = from;
+      else if (from <= slot && slot < to) index++;
+      else if (to < slot && slot <= from) index--;
+      const item = items[index];
+      const role = index === currentIndex ? "current" : index < currentIndex ? "played" : "upcoming";
+      entries.push({ item, index, role, signature: JSON.stringify([item.title, item.credit, role]) });
+    }
+    const retained = new Set(entries.map(({ item }) => item.entryId));
     for (const [entryId, record] of queueRows) {
       if (retained.has(entryId)) continue;
       queueRowObserver?.unobserve(record.node);
@@ -868,10 +917,6 @@
       record.node.remove();
       queueRows.delete(entryId);
     }
-    const entries = queueState.items.map((item, index) => {
-      const role = index === queueState.currentIndex ? "current" : index < queueState.currentIndex ? "played" : "upcoming";
-      return { item, index, role, signature: JSON.stringify([item.title, item.credit, role]) };
-    });
     const changed = entries.filter(entry => queueRows.get(entry.item.entryId)?.signature !== entry.signature);
     const prepared = new Map();
     if (changed.length) {
@@ -906,6 +951,7 @@
       if (node !== cursor) list.insertBefore(node, cursor);
       cursor = node.nextElementSibling;
     });
+    if (scrolling) return;
     const progress = queueSheet.querySelector(".queue-progress");
     progress.textContent = `${queueState.currentIndex + 1} / ${queueState.items.length}`;
     progress.setAttribute("aria-label", `Song ${queueState.currentIndex + 1} of ${queueState.items.length}`);
@@ -939,7 +985,12 @@
   const focusQueuePlay = () => queueSheet.querySelector('[data-queue-action="queue-play"]')?.focus({ preventScroll: true });
   const syncQueueAccess = () => {
     const page = contentScroller || appStage;
-    const covered = document.body.classList.contains("queue-open") && !queueBesidePage();
+    const open = document.body.classList.contains("queue-open");
+    const covered = open && !queueBesidePage();
+    if (open && queueState && queueRows.size !== Math.min(queueWindowSize(), queueState.items.length)) {
+      renderQueueSheet({ start: queueState.currentIndex - queueWindowStep });
+      revealCurrentQueueRow();
+    }
     if (covered && page.contains(document.activeElement)) focusQueuePlay();
     // Keep the installed scroll container alive. Only its content leaves
     // the tab order, without rebuilding scrolling or moving the player.
@@ -953,7 +1004,7 @@
     savePosition();
     clearTimeout(queueCloseTimer);
     queueSheet.classList.remove("is-closing");
-    renderQueueSheet();
+    renderQueueSheet({ start: queueState.currentIndex - queueWindowStep });
     queueSheet.hidden = false;
     queueSheet.removeAttribute("aria-hidden");
     document.body.classList.add("queue-open");
@@ -1258,6 +1309,8 @@
     const target = index + (event.key === "ArrowUp" ? -1 : 1);
     if (target < 0 || target >= queueState.items.length) return;
     const entryId = row.dataset.queueEntryId;
+    if (target < queueStart) queueStart -= queueWindowStep;
+    else if (target >= queueStart + queueWindowSize()) queueStart += queueWindowStep;
     setQueueState(Queue.move(queueState, index, target));
     requestAnimationFrame(() => queueSheet.querySelector(`[data-queue-drag="${CSS.escape(entryId)}"]`)?.focus());
   });
@@ -1447,14 +1500,18 @@
     flushDragMove();
     const moved = dragMoved;
     const suppressAction = dragActive;
-    const orderedEntryIds = [...queueSheet.querySelectorAll(".queue-row")]
-      .map(row => row.dataset.queueEntryId);
+    // The DOM only owns a window. Commit the move once against the full order.
+    const from = Number(draggedRow.dataset.queueIndex);
+    const to = dragDestination();
     resetDragGesture();
     if (suppressAction) {
       suppressQueueRowAction = true;
       setTimeout(() => { suppressQueueRowAction = false; }, 0);
     }
     if (moved) {
+      const orderedEntryIds = queueState.items.map(item => item.entryId);
+      const [movedId] = orderedEntryIds.splice(from, 1);
+      orderedEntryIds.splice(to, 0, movedId);
       setQueueState(Queue.reorder(queueState, orderedEntryIds));
     }
   };
