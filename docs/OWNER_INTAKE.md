@@ -156,6 +156,20 @@ and daily table use the same totals. All shows the lifetime play total
 with its start date and up to 400 days of visits. The other windows span
 7, 30 or 90 days. A failed load shows an error and clears both figures.
 
+## Sites and projects
+
+`/sites` on the owner page lists every address and code project the owner has, as a stranger
+meets it. Each check asks the hosting account for its domains and records, looks for pages in
+folders of a domain without a front page, and asks GitHub which projects are public. A new
+address therefore appears without being recorded. It also looks for a website published by a
+private project. A project or address that these sources cannot list belongs in `watch` in the
+private `sites/sites.json` on the server. That includes a new private project.
+
+The owner marks each one public, private or not theirs. Something open without a public decision,
+or public but not opening, is listed first. A source that did not answer is named, and nothing is
+called private because of silence. The choices are a record. They never change a site.
+The names stay on the server, because this repository is public.
+
 ## Local bridge and deployment
 
 Provide an authenticated SSH pull command that writes a private local JSON
@@ -233,7 +247,7 @@ See `hosting/owner/ADMIN_ANALYTICS.md` for the existing owner-page presentation.
 
 From `hosting/owner`, run `go test -race ./...`, `go vet ./...` and
 `python3 -m unittest test_deploy test_completion`. From the repository root run
-`node scripts/test_owner_ui.js`. The visitor tests must check a valid legacy database
+`node scripts/test_owner_ui.js` and `node scripts/test_owner_sites.js`. The visitor tests must check a valid legacy database
 left in place, a mixed day, retention through day 400 and expiry on day 401.
 
 Tests must cover valid cryptographic enrollment/login; rejected wrong code,

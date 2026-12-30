@@ -25,6 +25,12 @@ func serveWeb(w http.ResponseWriter, r *http.Request) {
 	case "/", "/setup":
 		name = "index.html"
 		mime = "text/html; charset=utf-8"
+	case "/sites":
+		name = "sites.html"
+		mime = "text/html; charset=utf-8"
+	case "/sites.js":
+		name = "sites.js"
+		mime = "text/javascript; charset=utf-8"
 	case "/owner.css":
 		name = "owner.css"
 		mime = "text/css; charset=utf-8"

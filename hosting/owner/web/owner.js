@@ -493,6 +493,7 @@ export async function mountOwner(env) {
       if (setup) body.code = code;
       const result = await api(`${prefix}/finish`, body);
       signedIn(result.csrfToken);
+      if (env.location.hash === '#sites') { env.location.assign('/sites'); return; }
       status('');
       await refreshDashboard();
     } catch (error) { status(errorMessage(error)); }
