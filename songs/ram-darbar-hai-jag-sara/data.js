@@ -69,7 +69,8 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "imageNotes": {
     "l3": "Tulsīdās tells how the Vedas themselves come to Rāma’s coronation disguised as court singers. Rāma recognises his guests, though no one else knows who they are.",
-    "l12a": "In the Rāmcaritmānas the Vedas finish their hymn and disappear. Śiva then comes before Rāma at his coronation and addresses him in these words."
+    "l12a": "In the Rāmcaritmānas the Vedas finish their hymn and disappear. Śiva then comes before Rāma at his coronation and addresses him in these words.",
+    "l33": "Ber means “time” and ber is also the jujube berry. Ber ber, again and again, he eats the ber that Śabarī gives him."
   }
 };
 

@@ -40,7 +40,8 @@ window.SONG_META = {
   "sourceStatus": "reviewed",
   "imageNotes": {
     "v6-c": "The gods and asuras used Mount Mandara as a churning rod to obtain the nectar of immortality. Here the singer calls Viṣṇu the Mandara that churns the ocean of becoming and asks him to take away his greatest fear.",
-    "v4-a": "In the Rāmāyaṇa, Indra cuts the wings off flying mountains with his thunderbolt. In the Bhāgavata, Kṛṣṇa lifts Mount Govardhana to shelter the cowherds from that very god’s storm."
+    "v4-a": "In the Rāmāyaṇa, Indra cuts the wings off flying mountains with his thunderbolt. In the Bhāgavata, Kṛṣṇa lifts Mount Govardhana to shelter the cowherds from that very god’s storm.",
+    "v4-b": "Amitra is a foe, and mitra is the Sun and also a friend. The poet puts the two words side by side."
   }
 };
 

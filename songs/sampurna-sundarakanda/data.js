@@ -129,7 +129,8 @@ window.SONG_META = {
     "line-523": "Rāvaṇa still rules Laṅkā, but Rāma already addresses his brother Vibhīṣaṇa as its king. Soon he will call for seawater to consecrate him.",
     "line-293": "Hanumān credits the goddess of speech with putting the idea into Rāvaṇa’s head. By ordering Hanumān’s tail set alight, Rāvaṇa himself gives him the means to burn Laṅkā.",
     "line-399": "Sītā’s left side quivered like this when Gaurī promised her the husband she longed for. For Bharata, the happy sign of Rāma’s return will be a tremor in his right eye and arm.",
-    "line-484": "In Tulsīdās’s telling, a curse has turned Ahalyā to stone. The touch of Rāma’s foot restores her human form."
+    "line-484": "In Tulsīdās’s telling, a curse has turned Ahalyā to stone. The touch of Rāma’s foot restores her human form.",
+    "line-152": "Aśoka means “without sorrow”. Sītā, who has only sorrow, asks the tree to live up to its name."
   }
 };
 

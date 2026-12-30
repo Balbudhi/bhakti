@@ -157,9 +157,8 @@ word with a popup. Never pick a plainer word than the source or a rare one for s
 
 **What a reader hears.** Run `song.py english WORD "a phrase"` on every word you hesitate over. Read
 the current senses first. “Have a word” is listed for scolding, so it cannot invite the Mother to
-talk. For a word that decides the line, also read the *Oxford English Dictionary*: who has used the
-word, to whom, and in what tone. The first edition is free at the Internet Archive. The current one
-needs a library sign-in. An old sense can support a choice when the line makes it plain.
+talk. The dictionaries behind it are local. An old sense can support a choice when the line makes it
+plain. Go beyond them only when one word decides the line and they leave it open.
 
 **Small words.** *Nī*, *go*, *re*, *to*, *zarā* carry the tone and seldom have an English word of their
 own. Let English show them through word order, stress, or a word such as just, even, anyway or ever,
@@ -189,6 +188,14 @@ license rewriting the stanza, and a new question mark does not replace a good on
 ‘beauty’—” shows the source words in the line itself. A repeated root wants a repeated English word.
 Keep the image literal even when half of its meaning cannot cross. Then give the other half to the
 question mark.
+
+Run `song.py screen SLUG` once the word meanings are written. It is free and takes a moment. It lists a
+word used in two senses (*hār*, a defeat and a garland), a word heard inside another (*ālo* in *kālo*),
+a repeated word that lost its echo, an idiom the stanza may be using, and English the dictionary
+warns against. Read each hit in its verse. Most are fine. For a real play, check both meanings in
+that language's own dictionary, then choose between the line, the popup and the question mark.
+Before searching anywhere else, read what is already known about the song in the private reviews
+that the Vidyā research index lists for Bhakti, and the closest original in the local library.
 
 **Three places.** The English carries the meaning, image and tone. The popup gives what one word
 means here. The question mark shows what lies between words or lines: a pun, an echo, an idiom

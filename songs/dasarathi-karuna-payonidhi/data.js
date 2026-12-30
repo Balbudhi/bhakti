@@ -85,7 +85,8 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "mattavedandamunekki-ne-pogadu-ni-abhayavratamedira": "In the Rāmāyaṇa, when Rāvaṇa’s brother seeks shelter, Rāma declares his vow. Anyone who comes to him even once saying “I am yours” has his promise of safety."
+    "mattavedandamunekki-ne-pogadu-ni-abhayavratamedira": "In the Rāmāyaṇa, when Rāvaṇa’s brother seeks shelter, Rāma declares his vow. Anyone who comes to him even once saying “I am yours” has his promise of safety.",
+    "nannela-ela-ravu": "Ēla means “why?” and ēla also means “to rule”. The singer sets the two side by side."
   }
 };
 

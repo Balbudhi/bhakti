@@ -34,7 +34,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "form": "Kālo is black and ālo is light. Take one sound away from the black and light is left. In the next line he asks why his own dark world does not do the same."
+  }
 };
 
 window.SONG_LINES = {

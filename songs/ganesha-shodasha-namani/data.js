@@ -32,7 +32,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "i1-a": "Agajā is Pārvatī, daughter of the mountain. Without its first sound her name is gaja, the elephant whose face her son wears. In the next line aneka-daṃ taṃ, giver of many things, is answered by eka-dantam, the one with a single tusk."
+  }
 };
 
 window.SONG_LINES = {

@@ -6,6 +6,7 @@
   draft SLUG [SLUG ...]    transcribe through OpenRouter, in parallel (about $0.01 a minute)
   meaning --lang CODE WORD ...   check senses and dictionaries, --compare for earlier usage
   meaning --song SLUG --line REF [--draft] [WORD ...]   read a word in its passage
+  screen [SLUG ...]        lines that may have lost wordplay, an echo, an idiom or their tone (free)
   english [--full] WORD ...   what an English word or "phrase" suggests to a reader
   review SLUG [--draft] [--template | --record FILE]   check or record a private passage review
   amend --inspect SLUG ...       inspect existing reader translation changes against HEAD
@@ -1317,6 +1318,9 @@ def main(arguments):
         draft(arguments[1:])
     elif arguments[:1] == ["meaning"] and len(arguments) > 1:
         meaning(arguments[1:])
+    elif arguments[:1] == ["screen"]:
+        import translation_screen
+        translation_screen.run(arguments[1:], ROOT)
     elif arguments[:1] == ["english"] and len(arguments) > 1:
         english(arguments[1:])
     elif arguments[:1] == ["amend"]:

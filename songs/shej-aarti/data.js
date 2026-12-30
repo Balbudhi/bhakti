@@ -106,7 +106,8 @@ window.SONG_META = {
     "line-057": "The carpets are nine ways of loving the Lord. They are hearing of him, singing his praise, remembering him, serving his feet, worshipping him, bowing to him, being his servant, being his friend and offering oneself to him.",
     "line-069": "Why ask for what is left on the Lord’s plate? In the closing song Tukā says that by sharing his own meal the Lord showed he counted the worshippers as his own.",
     "line-033": "The Marathi word for weighing, tukitā, sounds like Tukā’s name. Only Brahman itself can balance Tukā on the other side of the scales.",
-    "line-039": "In a Śirḍī story, a mother tells Bābā that her son is ill with fever. He lifts his robe to show four swellings on his own body and tells her that he bears his devotees’ troubles."
+    "line-039": "In a Śirḍī story, a mother tells Bābā that her son is ill with fever. He lifts his robe to show four swellings on his own body and tells her that he bears his devotees’ troubles.",
+    "line-060": "Sumana is a flower and also a good, pure mind. That is how the mind can become the flowers on the bed."
   }
 };
 

@@ -38,7 +38,8 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "stone": "Pārvatī is a mountain’s daughter, so the singer teases her for taking after her father. Even with a jewel that grants wishes, she keeps a heart of stone."
+    "stone": "Pārvatī is a mountain’s daughter, so the singer teases her for taking after her father. Even with a jewel that grants wishes, she keeps a heart of stone.",
+    "think": "The song keeps turning one word. Cintā is a thought and also a worry. She is Cintāmaẏī, full of thought, and Cintāharā, who takes worry away. Yet all day long she gives him nothing but cintā."
   }
 };
 

@@ -35,7 +35,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "l6a": "Rovā̃ is “I weep” and parovā̃ is “I string”. The weeping can be heard inside the stringing of the garland."
+  }
 };
 
 window.SONG_LINES = {

@@ -39,7 +39,8 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "ask": "Asked why Śyāmā looks this way, Rāmakṛṣṇa compared her to the water of a pond. From far away it looks black, but scoop some up in your hand and it has no colour."
+    "ask": "Asked why Śyāmā looks this way, Rāmakṛṣṇa compared her to the water of a pond. From far away it looks black, but scoop some up in your hand and it has no colour.",
+    "sky": "Kālo, black, turns into ālo, light, in the next line. Take one sound away from the black and light is left."
   }
 };
 

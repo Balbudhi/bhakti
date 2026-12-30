@@ -35,7 +35,8 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "l22": "The child is still in the womb. In another hymn Kabīr pictures the child hanging head down in contemplation, only to forget the Lord at birth."
+    "l22": "The child is still in the womb. In another hymn Kabīr pictures the child hanging head down in contemplation, only to forget the Lord at birth.",
+    "l7": "Mankā is a bead, and man kā means “of the mind”. Pher is a turning, the wandering turn of the mind in the line before and the turning of the rosary here. Kabīr asks the mind itself to become the bead that is turned."
   }
 };
 

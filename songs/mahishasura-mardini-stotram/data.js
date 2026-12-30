@@ -39,7 +39,8 @@ window.SONG_META = {
   "imageNotes": {
     "v5-b": "Śumbha sent an envoy to claim the Goddess as a bride for himself or his brother. Later she sent Śiva to tell the brothers to restore the gods’ kingdom and leave if they wanted to live.",
     "v7-b": "Every drop of Raktabīja’s blood that hits the ground gives rise to another demon like him. In the story, Kālī catches the falling blood in her mouth while Caṇḍikā strikes him.",
-    "v17-c": "The king still worries about his lost realm, the merchant about the family that cast him out. They worship the Goddess together, but one asks for his kingdom back and the other for freedom from attachment."
+    "v17-c": "The king still worries about his lost realm, the merchant about the family that cast him out. They worship the Goddess together, but one asks for his kingdom back and the other for freedom from attachment.",
+    "v11-b": "The ear hears rajanī five times. The sense keeps changing, from turmeric to stainless water, from the lilies born in it to the night and the moon that makes the night."
   }
 };
 

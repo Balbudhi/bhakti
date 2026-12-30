@@ -39,7 +39,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
-    "sweet": "Sahib Singh explains the jaggery as a taste of God’s qualities. Kabīr cannot describe its sweetness, yet he can now see the One in everyone."
+    "sweet": "Gur, the Guru, gives guṛ, jaggery, and only the last sound changes. Sahib Singh explains the jaggery as a taste of God’s qualities. Kabīr cannot describe its sweetness, yet he can now see the One in everyone."
   }
 };
 

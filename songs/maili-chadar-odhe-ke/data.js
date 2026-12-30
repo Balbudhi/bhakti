@@ -26,7 +26,10 @@ window.SONG_META = {
   ],
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
-  "sourceStatus": "reviewed"
+  "sourceStatus": "reviewed",
+  "imageNotes": {
+    "he-harihar-main-haar-ke-aaya": "Hār is a defeat and hār is a garland. He has come with nothing left but the first, so what can he offer of the second?"
+  }
 };
 
 window.SONG_LINES = {
