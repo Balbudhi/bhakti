@@ -13,6 +13,7 @@ from unittest.mock import patch
 
 import bhakti_pipeline as pipeline
 import bhakti_translation_policy as policy
+from test_word_accountability_fixtures import accounted_provider
 
 
 def decisions_for(lines, languages):
@@ -167,14 +168,13 @@ class SenseDecisionStageTests(unittest.TestCase):
                              ('call', {'side_effect': self.provider})]:
             p = patch.object(pipeline.gemini, name, **kwargs); p.start(); self.addCleanup(p.stop)
 
+    @accounted_provider
     def provider(self, model, key, prompt, **kwargs):
         schema = kwargs['schema_name']; self.calls.append((schema, prompt, kwargs['response_schema']))
         if schema == 'bhakti_translation_review':
+            from test_library_execution import review
             evidence = json.JSONDecoder().raw_decode(prompt.split('EVIDENCE:\n', 1)[1].lstrip())[0]
-            return {'packet': {'reviews': [{'id': row['source']['id'], 'passes': True,
-                'human_review_recommended': False, 'agency_preserved': True, 'imagery_preserved': True,
-                'all_meaning_accounted_for': True, 'unsupported_additions': [],
-                'material_choice': '', 'reason': 'Fixture reviewed.'} for row in evidence]}}
+            return {'packet': {'reviews': [review(row['source']['id']) for row in evidence]}}
         is_gloss = 'word_gloss' in schema
         marker = ('TARGET LYRICS (return these IDs only):\n' if is_gloss else
                   'TARGET audited source lines (return these IDs only):\n')

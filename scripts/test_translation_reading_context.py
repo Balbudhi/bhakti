@@ -6,21 +6,39 @@ FIXTURES=pathlib.Path(__file__).resolve().parent/'fixtures'/'translation_reading
 sys.path.insert(0,str(ROOT/'scripts'))
 import bhakti_pipeline as pipeline
 import bhakti_library_pass as library
+import bhakti_model_routes as routes
+from test_library_execution import review
+from test_sense_decisions import decisions_for
+from test_word_accountability_fixtures import accounted_provider
 REAL_POLICY = pipeline.translation_policy_payload
 
 class ReadingContextTests(unittest.TestCase):
  def setUp(self):
   self.tmp=tempfile.TemporaryDirectory();self.addCleanup(self.tmp.cleanup);self.song=pathlib.Path(self.tmp.name)
   self.lines=[{'id':f'line-{i}','source_text':f'source{i}','roman':f'word{i}','kind':'verse'} for i in range(30)]
-  self.glosses=[{'id':r['id'],'word_glosses':[{'roman':r['roman'],'gloss':f'meaning {i}'}],'grammar_note':f'grammar {i}','semantic_frame':{'cross_line_relation':''}} for i,r in enumerate(self.lines)]
+  decisions=decisions_for(self.lines,[])
+  self.glosses=[{'id':r['id'],'word_glosses':[{'roman':r['roman'],'gloss':f'meaning {i}',
+                 'concept_key':'','preserve_in_english':False}], 'grammar_note':f'grammar {i}',
+                 'semantic_frame':{field:'' for field in pipeline.SEMANTIC_FRAME_FIELDS},
+                 'sense_decisions':decisions[r['id']], 'uncertainty':''} for i,r in enumerate(self.lines)]
   self.drafts=[{'id':r['id'],'literal_english':f'Current English {i}.','segments':[{'text':f'Current English {i}.','word_indices':[0]}]} for i,r in enumerate(self.lines)]
-  self.order=[{'line_id':r['id'],'occurrence':1} for r in self.lines];self.calls=[]
-  self.options=argparse.Namespace(model='fixture-model',timeout=1,force=False,semantic_performance_order=self.order)
+  self.order=[{'line_id':r['id'],'occurrence':1} for r in self.lines];self.calls=[];self.dispatch=[]
+  self.options=argparse.Namespace(model=routes.FLASH_MODEL,pro_model=routes.PRO_MODEL,
+                                  timeout=1,force=False,semantic_performance_order=self.order)
   for mocked in [patch.object(pipeline.gemini,'key',return_value='fixture-only'),patch.object(pipeline.gemini,'call',side_effect=self.provider),patch.object(pipeline.bhakti_translation_policy,'guidance',return_value='fixture policy'),patch.object(pipeline,'translation_policy_payload',return_value={})]:
    mocked.start();self.addCleanup(mocked.stop)
+ @accounted_provider
  def provider(self,model,key,prompt,**kwargs):
+  self.dispatch.append(kwargs['schema_name'])
+  if kwargs['schema_name']=='bhakti_literal_translation':
+   rows=[dict(row,human_review_recommended=False,material_alternatives=[],choice_note='',uncertainty='',
+              fidelity=dict(agency_and_image_preserved=True,all_meaning_accounted_for=True,
+                            unsupported_additions=[],notes='')) for row in self.drafts]
+   return {'packet':{'translations':rows,'comparison':[]}}
+  self.assertEqual(kwargs['schema_name'],'bhakti_translation_review')
   targets=json.JSONDecoder().raw_decode(prompt.split('OUTPUT TARGET IDS (return exactly these, once each):\n')[1].lstrip())[0]
-  self.calls.append((targets,prompt));return {'packet':{'reviews':[{'id':i,'passes':True} for i in targets]}}
+  self.calls.append((targets,prompt))
+  return {'packet':{'reviews':[review(i) for i in targets]}}
  def run_review(self):return pipeline.independently_review_translations(self.song,self.lines,self.glosses,self.drafts,'(none supplied)',self.options)
  def context(self,prompt):
   marker='ENGLISH READING CONTEXT (context only; target obligations unchanged):\n';self.assertIn(marker,prompt)
@@ -74,14 +92,13 @@ class ReadingContextTests(unittest.TestCase):
   with self.assertRaisesRegex((ValueError,RuntimeError),'context|limit|scope'):self.run_review()
   self.assertEqual(self.calls,[])
  def test_normal_translate_forwards_actual_order_without_semantic_deadline_option(self):
-  self.lines=self.lines[:2];self.glosses=self.glosses[:2];del self.options.semantic_performance_order
+  self.lines=self.lines[:2];self.glosses=self.glosses[:2];self.drafts=self.drafts[:2]
+  del self.options.semantic_performance_order
   actual=[{'line_id':'line-1','occurrence':1},{'line_id':'line-0','occurrence':1}]
-  provider=self.provider
-  def response(model,key,prompt,**kwargs):
-   if kwargs['schema_name']=='bhakti_translation_review':return provider(model,key,prompt,**kwargs)
-   return {'packet':{'translations':[{'id':r['id'],'literal_english':'Meaning.','segments':[{'text':'Meaning.','word_indices':[0]}],'human_review_recommended':False,'material_alternatives':[],'uncertainty':'','choice_note':'','fidelity':{'agency_and_image_preserved':True,'all_meaning_accounted_for':True,'unsupported_additions':[],'notes':''}} for r in self.lines],'comparison':[]}}
-  with patch.object(pipeline.gemini,'call',side_effect=response),patch.object(pipeline.bhakti_translation_policy,'sense_decision_errors',return_value=[]):
-   pipeline.translate(self.song,{'packet':{'verified_lines':self.lines,'performance_order':actual}}, {'packet':{'glosses':self.glosses}}, {'slug':'context-fixture','languages':[]}, self.options,candidate_only=True)
+  pipeline.translate(self.song,{'packet':{'verified_lines':self.lines,'performance_order':actual}},
+                     {'packet':{'glosses':self.glosses}}, {'slug':'context-fixture','languages':[]},
+                     self.options,candidate_only=True)
+  self.assertEqual(self.dispatch,['bhakti_literal_translation','bhakti_translation_review'])
   self.assertEqual(len(self.calls),1);reading=self.context(self.calls[0][1]);forwarded=[{k:event[k] for k in ('line_id','occurrence')} for window in reading['reading_windows'] for event in window['occurrences']];self.assertEqual(forwarded,actual)
  def test_late_only_context_failure_preflights_before_earlier_valid_batches_dispatch(self):
   for i in range(30,130):
@@ -144,11 +161,9 @@ class ReadingContextTests(unittest.TestCase):
   self.assertEqual([r['id'] for r in reviews],['line-20'])
   self.assertEqual(self.context(self.calls[0][1])['targets'],['line-20'])
  def test_actual_library_repair_forwards_current_neighbor_rows_to_shared_translate(self):
-  import bhakti_model_routes as routes
   fixture=json.loads((FIXTURES/'kolaru-first-stanza.json').read_text())
   reader={'SONG_LINES':fixture['after'],'SONG_META':{'languages':['Tamil']},'SONG_SEQUENCE':[{'ref':i,'section':'verse','repeats':1} for i in fixture['ids']]}
   saved=copy.deepcopy(reader);sources,glosses,drafts=library.reader_evidence(reader)
-  context=argparse.Namespace(model='fixture-model',attempt_dir=self.song,attempt_id='fixture',call_timeout_seconds=1,transport_context={},deadline_at=9999999999)
   expected=[{'source':s,'gloss':g,'draft':d} for s,g,d in zip(sources,glosses,drafts)]
   class ReachedTranslate(Exception):pass
   def translate(song,audited,packet,job,options,**kwargs):
@@ -156,11 +171,21 @@ class ReadingContextTests(unittest.TestCase):
    self.assertEqual([r['id'] for r in audited['packet']['verified_lines']],['v1-l2'])
    self.assertEqual(options.semantic_performance_order,reader['SONG_SEQUENCE'])
    raise ReachedTranslate()
-  def execute_route(directory,unit,identity,execute,validate,**kwargs):return execute(context)
-  pre={'issues':[{'kind':'english_grammar','target_line_ids':['v1-l2'],'references':[]}]}
-  with patch.object(library,'current_review_errors',return_value=[]),patch.object(routes,'run_unit',side_effect=execute_route),patch.object(pipeline,'gloss',return_value={'packet':{'glosses':[copy.deepcopy(glosses[1])]}}),patch.object(pipeline,'translate',side_effect=translate):
+  # A synthetic objection scopes the writer to the second line. Use the
+  # actual route and validation before inspecting what reaches translation.
+  issue={'kind':'english_realization','target_line_ids':['v1-l2'],
+         'references':[{'line_id':'v1-l2','domain':'word_glosses','word_indices':[7],
+                        'source_quote':'அதனால்'}],
+         'explanation':'Fixture checks the causal link into the next line.',
+         'evidence':'The final word links the clauses.','hold_reason':'','needed_evidence':''}
+  pre={'issues':[issue],'reader_digest':library.prepare.json_digest(reader),
+       'dependency_fingerprint':'fixture','attempt_id':'fixture',
+       'reviews':[review(i,[issue] if i=='v1-l2' else []) for i in fixture['ids']]}
+  target=dict(glosses[1],semantic_frame={field:'' for field in pipeline.SEMANTIC_FRAME_FIELDS},
+              uncertainty='',sense_decisions=decisions_for([sources[1]],['Tamil'])['v1-l2'])
+  with patch.object(pipeline,'gloss',return_value={'packet':{'glosses':[target]}}),patch.object(pipeline,'translate',side_effect=translate):
    with self.assertRaises(ReachedTranslate):
-    library.repair_current_reader(reader,slug='fixture',pre_review=pre,workspace=self.song,route_dir=self.song/'routes',options=argparse.Namespace(timeout=1,model='fixture-model',pro_model='fixture-pro'),dependency_fingerprint='fixture',deadline_at=9999999999)
+    library.repair_current_reader(reader,slug='fixture',pre_review=pre,workspace=self.song,route_dir=self.song/'routes',options=self.options,dependency_fingerprint='fixture',deadline_at=9999999999)
   self.assertEqual(reader,saved)
 
  def source_plan(self):
@@ -172,9 +197,7 @@ class ReadingContextTests(unittest.TestCase):
           'new_target_ids':[ids[1]],'reuse_by_id':{i:copy.deepcopy(rows[i]) for i in ids if i!=ids[1]}}
  def test_new_source_target_forwards_preserved_old_context_before_text_stage(self):
   import bhakti_library_source_pass as source
-  import bhakti_model_routes as routes
   plan=self.source_plan();saved=copy.deepcopy(plan)
-  context=argparse.Namespace(model='fixture-model',attempt_dir=self.song,attempt_id='fixture',call_timeout_seconds=1,transport_context={},deadline_at=9999999999)
   class ReachedGloss(Exception):pass
   def gloss(song,audited,options):
    rows={r['source']['id']:r for r in options.semantic_context_evidence}
@@ -184,19 +207,15 @@ class ReadingContextTests(unittest.TestCase):
     self.assertEqual(rows[i]['gloss']['word_glosses'],old['words'])
    self.assertEqual([r['id'] for r in audited['packet']['verified_lines']],plan['new_target_ids'])
    raise ReachedGloss()
-  def route(directory,unit,identity,execute,validate,**kwargs):return execute(context)
-  with patch.object(routes,'run_unit',side_effect=route),patch.object(pipeline,'gloss',side_effect=gloss):
-   with self.assertRaises(ReachedGloss):source.process_new_targets(self.song,plan,{'languages':['Tamil']},argparse.Namespace(timeout=1,model='fixture-model',pro_model='fixture-pro'),self.song/'routes',9999999999)
+  with patch.object(pipeline,'gloss',side_effect=gloss):
+   with self.assertRaises(ReachedGloss):source.process_new_targets(self.song,plan,{'languages':['Tamil']},self.options,self.song/'routes',9999999999)
   self.assertEqual(plan,saved)
  def test_new_source_missing_known_neighbor_english_holds_before_gloss_or_translation(self):
   import bhakti_library_source_pass as source
   plan=self.source_plan();del plan['reuse_by_id']['v1-l1']['english']
-  import bhakti_model_routes as routes
-  context=argparse.Namespace(model='fixture-model',attempt_dir=self.song,attempt_id='fixture',call_timeout_seconds=1,transport_context={},deadline_at=9999999999)
-  def route(directory,unit,identity,execute,validate,**kwargs):return execute(context)
-  with patch.object(routes,'run_unit',side_effect=route),patch.object(pipeline,'gloss',side_effect=AssertionError('paid gloss reached')) as gloss,patch.object(pipeline,'translate',side_effect=AssertionError('paid translation reached')) as translate:
-   with self.assertRaises((ValueError,RuntimeError,KeyError)):
-    source.process_new_targets(self.song,plan,{'languages':['Tamil']},argparse.Namespace(timeout=1,model='fixture-model',pro_model='fixture-pro'),self.song/'routes',9999999999)
+  with patch.object(pipeline,'gloss',side_effect=AssertionError('paid gloss reached')) as gloss,patch.object(pipeline,'translate',side_effect=AssertionError('paid translation reached')) as translate:
+   with self.assertRaisesRegex(ValueError,'differs from preserved source/English'):
+    source.process_new_targets(self.song,plan,{'languages':['Tamil']},self.options,self.song/'routes',9999999999)
   gloss.assert_not_called();translate.assert_not_called()
 
  def test_cached_translation_cannot_bypass_changed_neighbor_english_or_new_context_contract(self):
@@ -206,30 +225,26 @@ class ReadingContextTests(unittest.TestCase):
   self.options.semantic_full_source=[r['source'] for r in full]
   audited={'packet':{'verified_lines':self.lines,'performance_order':self.order}}
   glosses={'packet':{'glosses':self.glosses}};job={'slug':'context-fixture','languages':[]}
-  provider=self.provider;dispatch=[]
-  def response(model,key,prompt,**kwargs):
-   dispatch.append(kwargs['schema_name'])
-   if kwargs['schema_name']=='bhakti_translation_review':return provider(model,key,prompt,**kwargs)
-   return {'packet':{'translations':copy.deepcopy(self.drafts),'comparison':[]}}
   cache=self.song/'.transcription/pipeline/05-translation.json'
-  with patch.object(pipeline.gemini,'call',side_effect=response),patch.object(pipeline.bhakti_translation_policy,'sense_decision_errors',return_value=[]),patch.object(pipeline,'fresh_translation_contract_errors',return_value=[]):
-   result=pipeline.translate(self.song,audited,glosses,job,self.options,candidate_only=True)
-   pipeline.write_json(cache,result);self.calls=[]
-   pipeline.translate(self.song,audited,glosses,job,self.options,candidate_only=True);self.assertEqual(self.calls,[])
-   full[19]['draft']['literal_english']='Changed neighboring subject.';full[19]['draft']['segments'][0]['text']='Changed neighboring subject.'
-   result=pipeline.translate(self.song,audited,glosses,job,self.options,candidate_only=True)
-   self.assertEqual(len(self.calls),1)
-   # Recreate the precise former source-only cache identity, not a corrupt file.
-   old=pipeline.text_stage_fingerprint('translation',self.options.model,{'lines':self.lines,'glosses':self.glosses,'provided_translation':'(none supplied)','languages':[]},pipeline.semantic_stage_policy(self.options))
-   result['fingerprint']=old;pipeline.write_json(cache,result)
-   pipeline.write_json(cache.parent/'translation-candidate.json',result)
-   self.calls=[];dispatch=[]
-   pipeline.translate(self.song,audited,glosses,job,self.options,candidate_only=True)
-   self.assertTrue(any(name!='bhakti_translation_review' for name in dispatch))
+  def translate():
+   return pipeline.translate(self.song,audited,glosses,job,self.options,candidate_only=True)
+  pipeline.write_json(cache,translate())
+  self.calls.clear();self.dispatch.clear()
+  translate()
+  self.assertEqual(self.dispatch,[])
+  full[19]['draft']['literal_english']='Changed neighboring subject.';full[19]['draft']['segments'][0]['text']='Changed neighboring subject.'
+  result=translate()
+  self.assertEqual(len(self.calls),1)
+  # Recreate the precise former source-only cache identity, not a corrupt file.
+  old=pipeline.text_stage_fingerprint('translation',self.options.model,{'lines':self.lines,'glosses':self.glosses,'provided_translation':'(none supplied)','languages':[]},pipeline.semantic_stage_policy(self.options))
+  result['fingerprint']=old;pipeline.write_json(cache,result)
+  pipeline.write_json(cache.parent/'translation-candidate.json',result)
+  self.dispatch.clear()
+  translate()
+  self.assertIn('bhakti_literal_translation',self.dispatch)
 
  def test_pre_context_accepted_route_and_journal_are_held_without_erasure(self):
   import time
-  import bhakti_model_routes as routes
   fixture=json.loads((FIXTURES/'kolaru-first-stanza.json').read_text())
   reader={'SONG_LINES':fixture['after'],'SONG_META':{'languages':['Tamil']},'SONG_SEQUENCE':[{'ref':i,'section':'verse','repeats':1} for i in fixture['ids']]}
   lines,glosses,drafts=library.reader_evidence(reader);reader_digest=library.prepare.json_digest(reader)
@@ -269,13 +284,9 @@ class ReadingContextTests(unittest.TestCase):
     library.execute_inventory(self.song,{'catalogueRevision':'fixture-revision','songs':[{'slug':'fixture','fingerprints':new}]},state,opts)
   self.assertEqual((state/'run.json').read_bytes(),run_bytes)
   # Fresh explicit state really reaches the new bounded English-context request.
-  calls=[]
-  def current_provider(model,key,prompt,**kwargs):
-   calls.append(prompt);ids=json.JSONDecoder().raw_decode(prompt.split('OUTPUT TARGET IDS (return exactly these, once each):\n')[1].lstrip())[0]
-   return {'packet':{'reviews':[{'id':i,'passes':True,'agency_preserved':True,'imagery_preserved':True,'all_meaning_accounted_for':True,'unsupported_additions':[],'human_review_recommended':False,'material_choice':'','reason':'Fresh context delivery fixture.','issues':[]} for i in ids]}}
-  with patch.object(pipeline,'translation_policy_payload',side_effect=REAL_POLICY),patch.object(pipeline.gemini,'call',side_effect=current_provider):
+  with patch.object(pipeline,'translation_policy_payload',side_effect=REAL_POLICY):
    result=library.audit_current_reader(reader,slug='fixture',workspace=self.song/'fresh-workspace',route_dir=self.song/'fresh-routes',options=options,dependency_fingerprint=dependency,deadline_at=time.time()+30)
-  self.assertEqual(len(calls),1);self.context(calls[0]);self.assertEqual(len(result['reviews']),4)
+  self.assertEqual(len(self.calls),1);self.context(self.calls[0][1]);self.assertEqual(len(result['reviews']),4)
   self.assertTrue(all(pathlib.Path(path).read_bytes()==value for path,value in saved.items()))
 
 if __name__=='__main__':unittest.main()

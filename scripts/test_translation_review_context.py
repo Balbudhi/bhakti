@@ -9,6 +9,8 @@ from pathlib import Path
 from unittest.mock import patch
 
 import bhakti_pipeline as pipeline
+from test_library_execution import review
+from test_word_accountability_fixtures import accounted_provider
 
 
 class TranslationReviewContextTests(unittest.TestCase):
@@ -28,16 +30,18 @@ class TranslationReviewContextTests(unittest.TestCase):
             target.start()
             self.addCleanup(target.stop)
 
+    @accounted_provider
     def provider(self, model, key, prompt, **kwargs):
         evidence = json.JSONDecoder().raw_decode(prompt.split('EVIDENCE:\n', 1)[1].lstrip())[0]
         self.calls.append({'ids': [r['source']['id'] for r in evidence], 'prompt': prompt})
-        return {'packet': {'reviews': [{'id': row['source']['id'], 'passes': True}
-                                       for row in evidence]}}
+        return {'packet': {'reviews': [review(row['source']['id']) for row in evidence]}}
 
     def run_review(self):
-        glosses = [{'id': line['id'], 'word_glosses': [], 'semantic_frame': {'agent': 'draft claim'}}
+        glosses = [{'id': line['id'], 'word_glosses': [{'roman': line['roman'], 'gloss': 'draft'}],
+                    'semantic_frame': {'agent': 'draft claim'}}
                    for line in self.lines]
-        translations = [{'id': line['id'], 'literal_english': 'draft'} for line in self.lines]
+        translations = [{'id': line['id'], 'literal_english': 'draft',
+                         'segments': [{'text': 'draft', 'word_indices': [0]}]} for line in self.lines]
         return pipeline.independently_review_translations(
             self.song, self.lines, glosses, translations, '(none supplied)', self.options,
         )
