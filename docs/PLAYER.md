@@ -55,7 +55,9 @@ rules are in [DESIGN_STANDARD.md](DESIGN_STANDARD.md).
   to that element. Request the playback audio session at Play. Publish metadata,
   track commands and the scrubber when playback begins and keep them through pause. A queue
   refresh must preserve this routing. Reconcile native events with the current
-  element state. A delayed event must never replay a command.
+  element state. If the element paused while the app was asleep, show Play
+  on return even before the pause event arrives. A delayed event must never
+  replay a command or cancel a newer start.
 - **After an app switch.** An ordinary native resume reuses the buffer without
   a scripted seek or a second Play. If the stream was evicted, preserve the
   last paused position through metadata loading and a bounded reconnect.

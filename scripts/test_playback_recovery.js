@@ -682,6 +682,32 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
     assert.equal(app.timers.size, 0);
   }
 
+  // A native resume can fall back to paused before the page wakes. If
+  // the pause notification is still queued, return must reconcile state
+  // before retiring the timer. The next tap is Play, not Cancel loading.
+  for (const signal of ["visibility", "pageshow", "playing", "error"]) {
+    app = pausedInBackground();
+    const button = app.bindPlayer();
+    app.audio.play();
+    if (signal === "playing") app.audio.emit("playing");
+    app.audio.paused = true;
+    if (signal === "pageshow") app.win.emit("pageshow");
+    else app.visible(true);
+    assert.equal(button["aria-label"], "Play", signal + ": show the actual pause on return");
+    assert.equal(app.playback.isPending(), false);
+    assert.equal(app.timers.size, 0);
+    if (signal === "error") {
+      app.audio.error = {code: 2}; app.audio.emit("error");
+      app.tick(60000);
+      assert.equal(app.audio.loads, 0, "A later error cannot replay the paused song");
+    }
+    button.emit("click");
+    app.audio.emit("pause");
+    assert.equal(app.requests.length, 3, "The first tap must start playback");
+    assert.equal(app.audio.paused, false);
+    app.playback.pause();
+  }
+
   // A pending start can pause again before its first clock tick. The old
   // pause event can then arrive after WebKit has resumed the same track.
   app = pausedInBackground();

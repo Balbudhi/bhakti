@@ -1272,10 +1272,14 @@ function getPlaybackController(audio) {
     && !waitingForNetwork && retryTimer === null
     && audioSession?.state !== "interrupted"
     && (doc.visibilityState === "visible" || buffering() || checkingStart());
+  // A queued pause can outlive a background round trip. Reconcile it
+  // before a lifecycle event retires the timer that would detect it.
+  // A failed source may itself be paused throughout a pending retry.
+  const hasDeferredPause = () => intent && audio.paused && !awaitingUnpause
+    && !audio.ended && !audio.error && !waitingForNetwork && retryTimer === null;
   const monitorProgress = () => {
     progressTimer = null;
-    // A pause event can stay queued until a later native resume supersedes it.
-    if (intent && audio.paused && !awaitingUnpause && !audio.ended && !audio.error) {
+    if (hasDeferredPause()) {
       onNativePause();
       return;
     }
@@ -1676,7 +1680,9 @@ function getPlaybackController(audio) {
     startMonitoring();
   });
   const refreshMonitoring = () => {
-    if (waitingForNetwork && !offline() && audioSession?.state !== "interrupted") {
+    if (hasDeferredPause()) {
+      onNativePause();
+    } else if (waitingForNetwork && !offline() && audioSession?.state !== "interrupted") {
       reconnect();
     } else if (!canMonitor()) {
       stopMonitoring();
