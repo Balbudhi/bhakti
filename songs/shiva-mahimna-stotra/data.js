@@ -28,6 +28,7 @@ window.SONG_META = {
     "v14-c": "When the gods and demons churned the ocean, poison rose from it. Śiva held it in his throat, which turned blue.",
     "v15-d": "Smara tried to stir desire in Śiva. Fire from Śiva’s third eye consumed his body, leaving Love to be remembered.",
     "v17-b": "The Gaṅgā descends from heaven onto Śiva’s head. His matted locks break the force of her fall.",
+    "v19-b": "In the story, Śiva hides one lotus to test Viṣṇu’s devotion. The poet pictures that very devotion becoming Sudarśana, the discus with which Viṣṇu protects the three worlds.",
     "v21-c": "Dakṣa excluded Śiva from the sacrifice. The poet asks what good even a flawlessly conducted rite can do without faith.",
     "v22-d": "In the story Brahmā becomes the stag in the night sky. The hunter’s arrow still pursues him among the stars.",
     "v27-d": "A, U and M correspond to waking, dreaming and deep sleep. The fourth is the consciousness beyond these three.",
@@ -828,7 +829,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "pade tvarvācīne patati na manaḥ kasya na vacaḥ",
-    "english": "{1:Yet }{0:on your form }{2:here beside us, }{6:whose }{5:mind }{4:does not }{3:alight? }{7:Whose }{8:words do not follow?}",
+    "english": "{1:Yet }{0:on your form }{2:here beside us, }{6:whose }{5:mind }{4:does not }{3:alight? }{6:Whose }{8:words }{7:do not }{3:follow?}",
     "words": [
       {
         "roman": "pade",
@@ -11172,7 +11173,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhavaḥ śarvo rudraḥ paśupatirathograḥ sahamahān",
-    "english": "{0:Bhava, }{1:Śarva, }{2:Rudra, }{3,4:Paśupati, }{5:then }{6:Ugra }{7:and }{8:Sahamahān,}",
+    "english": "{0:Bhava, }{1:Śarva, }{2:Rudra, }{3,4:Paśupati, }{5:then }{6:Ugra }{7,8:and Sahamahān,}",
     "words": [
       {
         "roman": "bhavaḥ",

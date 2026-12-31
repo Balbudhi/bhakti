@@ -43611,9 +43611,9 @@
             }
           },
           "originalInputHash": "eb7bb978ce5484b13bd52d98738d30a47e5679ee768e5d752c0cb018b728cd35",
-          "inputHash": "31f687fb851baf2dfbbd92bbb78fdfe20add2557bb7a574f00e81e3ffc8a6b35",
           "baseFeaturesHash": "fbb2dde5cdf5849fbd9c632838ccc47845e0f924c6e9879cddb4c6ee29f56b7d",
-          "evidenceHash": "8a13ff51af445d4e39ea5c009aa696fe24f287280a556b86c79a801b8ec7da72"
+          "inputHash": "31f687fb851baf2dfbbd92bbb78fdfe20add2557bb7a574f00e81e3ffc8a6b35",
+          "evidenceHash": "97185aefa2b921b3c9792e78ce5836e907ab4b4a51d9837622d30192acd43dc8"
         }
       }
     },
@@ -110859,7 +110859,7 @@
           "originalInputHash": "2d922809d2f37461e1dcff42f9f696eb8b436b7e0f57aaa58a68370cb768fbb7",
           "baseFeaturesHash": "37ab0c2167d05806b6b2a0852d5a0c2e7a011459c83545de8cc48883b39623df",
           "inputHash": "5ee4824fb734808ed8a0316cfe3ff85d3cff3d766b4b7d13722a9518a2049bba",
-          "evidenceHash": "7817db32c9df31ea80775de8d3e60e50000081545c8568544dbc4697951ba6b1"
+          "evidenceHash": "5ec8b1180096af899c41fbc764884745a512d3073dcf43f50e81840b72b553c0"
         }
       }
     },
@@ -198551,9 +198551,9 @@
             }
           },
           "originalInputHash": "b6cd4a926800544acc29094fdc8922caf0868229c54b36a1d7ec9ff5e6eff850",
-          "inputHash": "5519d958da033b9ae0ee4bbdd63f63e5f9260d691362d18b11c315247f9dfbe2",
           "baseFeaturesHash": "d2335932ae0e325aca423f662c9012c11fc7f288293cf9c2b91ca6cbd6fc34f1",
-          "evidenceHash": "931441cc36fb74836420e58b7cc61a17474cb5077afa5519e602934efd6f2dc8"
+          "inputHash": "5519d958da033b9ae0ee4bbdd63f63e5f9260d691362d18b11c315247f9dfbe2",
+          "evidenceHash": "7abf1afff06eec7833c9971f9bdae00bc374c21a16a6e6b7718a3cf32ac5ab44"
         }
       },
       "audio": {
@@ -293775,7 +293775,7 @@
           "originalInputHash": "3a6e989d2b9307c7c5f9d3ed7d3c9b2147951ba3b19b5526125c48fc54193e2d",
           "baseFeaturesHash": "661857fb39288a5a7f8ad35e7514fc90b4921140bc4e2526f62ef229195ff646",
           "inputHash": "89169e6207c2b4b4a4d4c5a8913d99e1fc345f3f3c886a4e573202f521000e6f",
-          "evidenceHash": "3956f35d12f34079ae5d4416c208bce0e9cf9461960601374fb6357be0cfe426"
+          "evidenceHash": "1eb991264f3b22995ffcf30b5628f7687f1da5b08d39324351bb38ca7fd821a4"
         }
       }
     },
@@ -714288,9 +714288,9 @@
             }
           },
           "originalInputHash": "9550d04d72d0048e8ac93a86606444ed5f2286a0272f998e912c4cab8d1881a9",
-          "inputHash": "16af3910dc101dca40aa596a2589bd8880154c6b7a2eed22e96292ee1abdd608",
           "baseFeaturesHash": "5f79e008071843d5e3c188934fec898ff05e5c21ac28cc72b6b317aa1298379c",
-          "evidenceHash": "c2850a2394b2e78ab6d6840c6e0ce594d6f92e4dfe4d572564edfdcdadab0522"
+          "inputHash": "16af3910dc101dca40aa596a2589bd8880154c6b7a2eed22e96292ee1abdd608",
+          "evidenceHash": "3328282989be38440c6c3e31e2a98150e60d2ae3bda802d78b1351124750516a"
         }
       }
     },
@@ -897944,12 +897944,108 @@
               ],
               "nameTable": false,
               "grammarNote": ""
+            },
+            "v76-a": {
+              "source": "उग्रचण्डेश्वरी वीरजननी वीरसुन्दरी",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "उग्र",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "चण्डे",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "श्वरी",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "वीर",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "जननी",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "वीर",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "सुन्दरी",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "ugracaṇḍeśvarī vīrajananī vīrasundarī",
+              "english": "{0:Fierce }{1:sovereign }{2:of wrath, }{4:birth-giver }{3:of heroes, }{5:the heroes’ }{6:beauty,}",
+              "words": [
+                {
+                  "roman": "ugra",
+                  "gloss": "fierce",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "caṇḍ",
+                  "gloss": "wrathful",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "eśvarī",
+                  "gloss": "sovereign Lady",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vīra",
+                  "gloss": "hero",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "jananī",
+                  "gloss": "mother, she who gives birth",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vīra",
+                  "gloss": "hero",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sundarī",
+                  "gloss": "beautiful woman",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "cbfa7d899ffde5982f2888b0f5c43f7d940c68d12fbc142447311cec3feec318",
           "baseFeaturesHash": "fedf098786a5500f4269a63eba5c563986f12f991308f76f6d5583c127ece037",
           "inputHash": "c3b497926711122e0e93f2077cd6d13c944190270da4d3d12eb3c6e1c028ce87",
-          "evidenceHash": "70b7c245ff600b93aa1dfe58fe1270657128b47992f419d4acf1ca93a93d93a0"
+          "evidenceHash": "294ad80ebd2aa0311e9f89a634f22759c11b3847aee7d1e2a5aac86c7d87aa7d"
         }
       },
       "audio": {
@@ -909507,12 +909603,120 @@
               ],
               "nameTable": false,
               "grammarNote": ""
+            },
+            "v6-b": {
+              "source": "गायत्री प्रणवाक्षरामृतरसः पूर्णानुसन्धीकृता",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "गायत्री",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "प्रणवा",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "क्षरा",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "मृत",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "रसः",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "पूर्णा",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "नुसन्धी",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "कृता",
+                  "wordIndices": [
+                    7
+                  ]
+                }
+              ],
+              "roman": "gāyatrī praṇavākṣarāmṛtarasaḥ pūrṇānusandhīkṛtā",
+              "english": "{0:Gāyatrī, }{4:the nectar }{3:essence }{2:of the syllable }{1:Oṃ, }{7:brought into }{5:full }{6:contemplation,}",
+              "words": [
+                {
+                  "roman": "gāyatrī",
+                  "gloss": "she who saves the one who chants her; the Vedic verse as Goddess; Gāyatrī",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "praṇav",
+                  "gloss": "the sound Oṃ",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ākṣar",
+                  "gloss": "syllable, the imperishable",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "āmṛta",
+                  "gloss": "nectar, deathless",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rasaḥ",
+                  "gloss": "essence, taste",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pūrṇ",
+                  "gloss": "full",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ānusandhī",
+                  "gloss": "contemplation, inward joining",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kṛtā",
+                  "gloss": "made, brought into",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "c853d171570acceb0978f33808d7fa57986df3009a571b18a8c57cfa8f4637fc",
-          "inputHash": "03b1b408c31fbf9943401d311f6fa3876596031a4448158827e55fc4e0c51324",
           "baseFeaturesHash": "a21a39e28c8acfd878782b2774fc30c2bf2e8cdcbc193856bb3005bc91be0865",
-          "evidenceHash": "4be2bc34920e06dbfa461cec5215ad41bdedfd007871e5b1555746e6237976e6"
+          "inputHash": "03b1b408c31fbf9943401d311f6fa3876596031a4448158827e55fc4e0c51324",
+          "evidenceHash": "0a64fc6c92b6b8333dfd9a177b5f3cbf220ca162b4e6319b53d235d37451ad69"
         }
       },
       "audio": {
@@ -913160,12 +913364,108 @@
               ],
               "nameTable": false,
               "grammarNote": ""
+            },
+            "v20-a": {
+              "source": "विजितात्मा विधेयात्मा भूतवाहनसारथिः",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "विजिता",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "त्मा",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "विधेया",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "त्मा",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "भूत",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "वाहन",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "सारथिः",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "vijitātmā vidheyātmā bhūtavāhanasārathiḥ",
+              "english": "{0:self-}{1:conquered, }{3:whose whole being }{2:obeys him, }{6:charioteer }{5:of the carriage }{4:of beings,}",
+              "words": [
+                {
+                  "roman": "vijit",
+                  "gloss": "conquered",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ātmā",
+                  "gloss": "whose self (is)",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vidhey",
+                  "gloss": "obedient",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ātmā",
+                  "gloss": "whose mind and body (are)",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhūta",
+                  "gloss": "beings",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vāhana",
+                  "gloss": "carriage, the body",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "sārathiḥ",
+                  "gloss": "charioteer",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "a1b55d35fa16251b3b1ebe4f144518e3cfa2edd29486b3c022f9d8383b1628bc",
           "baseFeaturesHash": "c63192e441ad6976739d5da90d053d9a91c8ba01422824d87fae2cadb6a5e3b7",
           "inputHash": "bfcbda749111f387c1dc6eda7c32657165674ecc705150e0042b790dd218e212",
-          "evidenceHash": "e930a8aee41bfe9b680fc5e8db79ce441019b8a3f87f7fe933d8171dc332af40"
+          "evidenceHash": "ced1b6452b1ca626874df733161167ce8243a1ad618526d4fe01c756a30f7a17"
         }
       },
       "audio": {
@@ -932883,12 +933183,324 @@
               ],
               "nameTable": false,
               "grammarNote": ""
+            },
+            "v92-a": {
+              "source": "मदघूर्णितरक्ताक्षी मदपाटलगण्डभूः",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "मद",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "घूर्णित",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "रक्ता",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "क्षी",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "मद",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "पाटल",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "गण्ड",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "भूः",
+                  "wordIndices": [
+                    7
+                  ]
+                }
+              ],
+              "roman": "madaghūrṇitaraktākṣī madapāṭalagaṇḍabhūḥ",
+              "english": "{3:Her red }{2:eyes }{1:rolling }{0:with rapture, }{7:the expanse }{6:of her cheeks }{5:rose-pink }{4:with rapture,}",
+              "words": [
+                {
+                  "roman": "mada",
+                  "gloss": "intoxication",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ghūrṇita",
+                  "gloss": "rolling",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rakt",
+                  "gloss": "red",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ākṣī",
+                  "gloss": "she whose eyes (are)",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mada",
+                  "gloss": "intoxication",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "pāṭala",
+                  "gloss": "pale red, rose",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "gaṇḍa",
+                  "gloss": "cheek",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bhūḥ",
+                  "gloss": "she whose expanse (is)",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v100-a": {
+              "source": "अनाहताब्जनिलया श्यामाभा वदनद्वया",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "अनाहता",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "ब्ज",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "निलया",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "श्यामा",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "भा",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "वदन",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "द्वया",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "anāhatābjanilayā śyāmābhā vadanadvayā",
+              "english": "{2:Dwelling }{0:in the heart-lotus }{1:Anāhata, }{3:dark }{4:of radiance, }{6:two }{5:her faces,}",
+              "words": [
+                {
+                  "roman": "anāhat",
+                  "gloss": "the unstruck sound; twelve-petalled lotus at the heart; Anāhata",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ābja",
+                  "gloss": "lotus",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "nilayā",
+                  "gloss": "she whose dwelling (is)",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "śyām",
+                  "gloss": "dark",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ābhā",
+                  "gloss": "she whose radiance (is)",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vadana",
+                  "gloss": "face",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dvayā",
+                  "gloss": "she whose pair (is)",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v101-a": {
+              "source": "कालरात्र्यादिशक्त्यौघवृता स्निग्धौदनप्रिया",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "कालरात्र्या",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "दि",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "शक्त्यौ",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "घ",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "वृता",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "स्निग्धौ",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "दन",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "प्रिया",
+                  "wordIndices": [
+                    7
+                  ]
+                }
+              ],
+              "roman": "kālarātryādiśaktyaughavṛtā snigdhaudanapriyā",
+              "english": "{4:Surrounded by }{3:the flood }{2:of Śaktis }{1:led by }{0:Kālarātri, }{7:lover }{5:of rice }{6:rich with ghee,}",
+              "words": [
+                {
+                  "roman": "kālarātry",
+                  "gloss": "night of time’s ending; first of her twelve attendants; Kālarātri",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ādi",
+                  "gloss": "and the rest, beginning with",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "śakty",
+                  "gloss": "power as a goddess, Śakti",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "augha",
+                  "gloss": "flood, multitude",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vṛtā",
+                  "gloss": "surrounded",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "snigdh",
+                  "gloss": "rich with ghee",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "audana",
+                  "gloss": "cooked rice",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "priyā",
+                  "gloss": "she to whom (it) is dear",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "35acb1fc694c6544372f2adaeca49f4131a18081b406a2b7b52a342cd7dd6d60",
           "baseFeaturesHash": "1c39ef087cd92b5d56cdf3530810d3eadeedb45d1cb7eccb885bd278fd86b91d",
           "inputHash": "2331f881480a315de4103f0fda832a67d01073d5af1f8386612d4f5a6b4abf44",
-          "evidenceHash": "ae371ea95fdeb3299a44e9b07392a1fd508f507d35ee0e7f23d83bee88e2e7ca"
+          "evidenceHash": "275cdfee9eb272e77d6b871dbe5435d58c6fa85aa6ee6407ab8062a81d14242e"
         }
       },
       "audio": {
@@ -945294,12 +945906,72 @@
               ],
               "nameTable": false,
               "grammarNote": ""
+            },
+            "v1-a": {
+              "source": "सम्प्रस्थितं दीर्घविचारमार्गेषु",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "सम्प्रस्थितं",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "दीर्घ",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "विचार",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "मार्गेषु",
+                  "wordIndices": [
+                    3
+                  ]
+                }
+              ],
+              "roman": "samprasthitaṃ dīrghavicāramārgeṣu",
+              "english": "{0:I have set out }{3:on the long }{1:roads }{2:of inquiry}",
+              "words": [
+                {
+                  "roman": "samprasthitaṃ",
+                  "gloss": "set out, gone forth: accusative, the speaker",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "dīrgha",
+                  "gloss": "long",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vicāra",
+                  "gloss": "inquiry into the Self",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mārgeṣu",
+                  "gloss": "on the paths: locative plural",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "54997f73b3ff09dda2c9d188d15f2c04d818ab1e01a8edce3c1107064614a25b",
           "baseFeaturesHash": "2f7bc9481f080780c3e21bf06dc598439ac60a0ace5493c8a02e2842d72340ec",
           "inputHash": "fce4999d0818b732cbedd7d1572a41d2b8b6887935f9f6ab51fd6fb66e2d5772",
-          "evidenceHash": "729e59108ccf0e3a2b95bb0bb40c2fbfc0445b4c3f0ca01e225fc3635b20f617"
+          "evidenceHash": "30d84677f66739757d1f9615b3b74aad982b2651b4322c0bbbef10bf18bf4055"
         }
       },
       "audio": {
@@ -958241,12 +958913,108 @@
               ],
               "nameTable": false,
               "grammarNote": ""
+            },
+            "v12-b": {
+              "source": "कुन्तायुधं त्रिशूलं च शार्ङ्गमायुधमुत्तमम्",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "कुन्ता",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "युधं",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "त्रिशूलं",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "च",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "शार्ङ्ग",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "मायुध",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "मुत्तमम्",
+                  "wordIndices": [
+                    6
+                  ]
+                }
+              ],
+              "roman": "kuntāyudhaṃ triśūlaṃ ca śārṅgam āyudham uttamam",
+              "english": "{0:the weapon-}{1:spear }{3:and }{2:the trident, }{4:and Śārṅga the bow, }{6:finest }{5:of weapons:}",
+              "words": [
+                {
+                  "roman": "kunt",
+                  "gloss": "spear",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "āyudhaṃ",
+                  "gloss": "as weapon: accusative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "triśūlaṃ",
+                  "gloss": "trident: accusative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "ca",
+                  "gloss": "and",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "śārṅgam",
+                  "gloss": "the bow of horn, Viṣṇu’s; Śārṅga: accusative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "āyudham",
+                  "gloss": "weapon: accusative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "uttamam",
+                  "gloss": "finest",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "bbc1afe7ccc0c931738d4123da41315210f24bd016364628261b626ad05dc7a8",
           "baseFeaturesHash": "446b3f1277b4f14adbb6a9ded1366ca0ad264420c8a03dd6156c265c5b5c29c3",
           "inputHash": "2d07f964f25097cceb24f57fcdcbfaa1968e94c8fed2daa92a661056c9c4bc87",
-          "evidenceHash": "77b0f94013b5ddea2929393659af5c5a02d00f04ccb5d2e66908c188355a8c3f"
+          "evidenceHash": "9e37c3e02c28473c78669be4705e90b2dbda1543b457ba7e599e018392435aab"
         }
       },
       "audio": {
@@ -961467,12 +962235,132 @@
               ],
               "nameTable": false,
               "grammarNote": ""
+            },
+            "g3": {
+              "source": "मा भेर्मारो मो एषां किञ्चनाममत्",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "मा",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "भे",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "र्मा",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "रो",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "मो",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "एषां",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "कि",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "ञ्चना",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "ममत्",
+                  "wordIndices": [
+                    8
+                  ]
+                }
+              ],
+              "roman": "mā bher māro mo eṣāṃ kiñcanāmamat",
+              "english": "{1:frighten }{0:none, }{3:harm }{2:none, }{4:and let not }{6:one }{5:of them }{7:fall ill }{8:at all.}",
+              "words": [
+                {
+                  "roman": "mā",
+                  "gloss": "do not",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "bher",
+                  "gloss": "frighten",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "m",
+                  "gloss": "do not",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "āro",
+                  "gloss": "let come to harm",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mo",
+                  "gloss": "and not",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "eṣāṃ",
+                  "gloss": "of these",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kiñ",
+                  "gloss": "any",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "can",
+                  "gloss": "at all",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "āmamat",
+                  "gloss": "let fall ill",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
             }
           },
           "originalInputHash": "6c04570de89f19643911e5f2f68ba6c72e1b0878091b3b9af6153b6c45de2234",
           "baseFeaturesHash": "7e89b3de1d251cedc149e0eddf866a265102f546d87c328fad4b4136ecf8a376",
           "inputHash": "ad47249c3fa0a4ffa67435ceaed795c64ddd7bab8407948f3e6b76d4d0281f43",
-          "evidenceHash": "eecaa068b3a04d8ca6f0ad0534d2c21c2ed7859d19281e0b20673f1bf1d2c04f"
+          "evidenceHash": "6d9d1eb2ce3cf579c6f230ffb7a21a437e49b05ec9a3cb67b50b35ea99771fe6"
         }
       },
       "audio": {
@@ -970936,7 +971824,256 @@
           ]
         },
         "qualificationVersion": 1,
-        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f"
+        "evidenceRevision": "59b374fd1bc34f53d7178d943e65b79d75442af4ff93a191ad724f8d79b0c77f",
+        "editorialTextRevision": {
+          "version": 1,
+          "priorLines": {
+            "v2-d": {
+              "source": "पदे त्वर्वाचीने पतति न मनः कस्य न वचः",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "पदे",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "त्व",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "र्वाचीने",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "पतति",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "न",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "मनः",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "कस्य",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "न",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "वचः",
+                  "wordIndices": [
+                    8
+                  ]
+                }
+              ],
+              "roman": "pade tvarvācīne patati na manaḥ kasya na vacaḥ",
+              "english": "{1:Yet }{0:on your form }{2:here beside us, }{6:whose }{5:mind }{4:does not }{3:alight? }{7:Whose }{8:words do not follow?}",
+              "words": [
+                {
+                  "roman": "pade",
+                  "gloss": "in a state or form, locative",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "tv",
+                  "gloss": "but, tu",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "arvācīne",
+                  "gloss": "near at hand",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "patati",
+                  "gloss": "falls upon",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "na",
+                  "gloss": "not",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "manaḥ",
+                  "gloss": "mind",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "kasya",
+                  "gloss": "whose",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "na",
+                  "gloss": "not",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "vacaḥ",
+                  "gloss": "speech",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            },
+            "v28-a": {
+              "source": "भवः शर्वो रुद्रः पशुपतिरथोग्रः सहमहान्",
+              "sourceLanguage": "sa",
+              "sourceWords": [
+                {
+                  "text": "भवः",
+                  "wordIndices": [
+                    0
+                  ]
+                },
+                {
+                  "text": "शर्वो",
+                  "wordIndices": [
+                    1
+                  ]
+                },
+                {
+                  "text": "रुद्रः",
+                  "wordIndices": [
+                    2
+                  ]
+                },
+                {
+                  "text": "पशु",
+                  "wordIndices": [
+                    3
+                  ]
+                },
+                {
+                  "text": "पतिर",
+                  "wordIndices": [
+                    4
+                  ]
+                },
+                {
+                  "text": "थो",
+                  "wordIndices": [
+                    5
+                  ]
+                },
+                {
+                  "text": "ग्रः",
+                  "wordIndices": [
+                    6
+                  ]
+                },
+                {
+                  "text": "सह",
+                  "wordIndices": [
+                    7
+                  ]
+                },
+                {
+                  "text": "महान्",
+                  "wordIndices": [
+                    8
+                  ]
+                }
+              ],
+              "roman": "bhavaḥ śarvo rudraḥ paśupatirathograḥ sahamahān",
+              "english": "{0:Bhava, }{1:Śarva, }{2:Rudra, }{3,4:Paśupati, }{5:then }{6:Ugra }{7:and }{8:Sahamahān,}",
+              "words": [
+                {
+                  "roman": "bhavaḥ",
+                  "gloss": "source of being, Śiva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "śarvo",
+                  "gloss": "archer, Śiva, śarvaḥ",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "rudraḥ",
+                  "gloss": "the roaring One, Śiva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "paśu",
+                  "gloss": "creatures",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "patir",
+                  "gloss": "Lord, Śiva, patiḥ",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "atho",
+                  "gloss": "then",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "graḥ",
+                  "gloss": "fierce One, Śiva, ugraḥ",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "saha",
+                  "gloss": "bearing the title",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                },
+                {
+                  "roman": "mahān",
+                  "gloss": "Great One, Mahādeva, Śiva",
+                  "concept_key": "",
+                  "preserve_in_english": false
+                }
+              ],
+              "nameTable": false,
+              "grammarNote": ""
+            }
+          },
+          "originalInputHash": "f46df4851227d1da13097545bbe00d051a6163e61b5549261df5f0cc846ae1b8",
+          "baseFeaturesHash": "7eb14d6d96b4a25ddc35d046d267d764e1542983a44acc8edf7efdf23c24b4a3",
+          "inputHash": "f46df4851227d1da13097545bbe00d051a6163e61b5549261df5f0cc846ae1b8",
+          "evidenceHash": "1417d962631f234047ad266ea752d247c9c762bd2cd602a476ca2caca3374dbd"
+        }
       },
       "audio": {
         "inputHash": "2d28880ae792b4795ebb9eb86274e27c22f820d260206eba01dbd520b1c4d09f",

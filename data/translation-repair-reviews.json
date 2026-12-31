@@ -816008,7 +816008,7 @@
     "hanuman-chalisa": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. I checked the sun episode against the four ages in 29 and read the promises in 33–36 together. I also compared the parallel performance and Mahāvīrī. The sung text and the four alternate readings remain distinct. The hymn still praises Hanumān and recounts his service to Rāma and Sītā."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. I checked the sun episode against the four ages in 29 and read the promises in 33–36 together. I also compared the parallel performance and Mahāvīrī. The sung text and the four alternate readings remain distinct. The hymn still praises Hanumān and recounts his service to Rāma and Sītā. Correct the English tap links while keeping the words, their meanings and the visible translation intact."
       },
       "beforeLines": {
         "chaupai-21": {
@@ -823790,7 +823790,7 @@
             }
           ],
           "roman": "rāma dūta atulita bala dhāmā । añjani-putra pavanasuta nāmā ॥",
-          "english": "{1:Messenger}{0: of Rāma,}{4: house}{2: of strength}{3: beyond measure,}{5: Añjanī’s son,}{7: known as}{6: Pavanasuta,}",
+          "english": "{1:Messenger}{0: of Rāma,}{4: house}{3: of strength}{2: beyond measure,}{5: Añjanī’s son,}{7: known as}{6: Pavanasuta,}",
           "words": [
             {
               "roman": "rāma",
@@ -827195,7 +827195,7 @@
         "chaupai-16": " Name-popup review 2026-12-06: 4 Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”. → delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra; 2 to Sugriva → to the handsome-necked one; monkey-king allied with Rāma; Sugrīva. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "chaupai-07": " Name-popup review 2026-12-06: 4 Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”. → delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "chaupai-17": " Name-popup review 2026-12-06: 2 Vibhishana → formidable one; Rāvaṇa’s brother and Rāma’s ally; Vibhīṣaṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "chaupai-02": " Name-popup review 2026-12-06: 0 Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”. → delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra; 5 son of Anjana → son of Añjanā; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Añjanī’s son is described, but pavanasuta is expressly followed by nāmā. The two framing dohās have distinct invocations of the Wind’s son.",
+        "chaupai-02": "Name-popup review 2026-12-06: 0 Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”. → delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra; 5 son of Anjana → son of Añjanā; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Añjanī’s son is described, but pavanasuta is expressly followed by nāmā. The two framing dohās have distinct invocations of the Wind’s son. Tulasī Śabdakośa gives शक्ति for बल and अमित for अतुलित. Hanumān is the abode of strength beyond measure. The tap on strength now selects bala and the qualifier selects atulita.",
         "chaupai-06": " Name-popup review 2026-12-06: 0 of Shankara (Shiva); Śaṅkara means “causing welfare” or “beneficent”. → of the beneficent one; Śaṅkara, Śiva; 2 delight of Kesari → delight of Kesarī; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "chaupai-32": " Name-popup review 2026-12-06: 0 Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”. → delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra; 6 of Rāma, guardian of the Raghus → of the guardian of Raghu’s lineage; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "closing-doha-1b": " Name-popup review 2026-12-06: 0 Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”. → delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra; 1 Lakshmana, Rāma’s younger brother; Lakṣmaṇa means “endowed with auspicious marks”. → endowed with auspicious marks; Rāma’s younger brother; Lakṣmaṇa; 2 Rāma's consort; Sītā means “furrow”, the line made by a plough. → furrow; Rāma’s wife; Sītā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
@@ -954066,7 +954066,7 @@
     "mahavir-hanuman-gosain": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Correct the English tap links while keeping the words, their meanings and the visible translation intact."
       },
       "beforeLines": {
         "refrain-tumhari-yaad": {
@@ -955452,7 +955452,7 @@
             }
           ],
           "roman": "bhakta hṛdaya śrī rāma dulāre",
-          "english": "{4:Śrī }{3:Rāma’s }{2:own }{4:darling }{0:in every devotee’s }{1:heart,}",
+          "english": "{2:Śrī }{3:Rāma’s }{4:own darling }{0:in every devotee’s }{1:heart,}",
           "words": [
             {
               "roman": "bhakta",
@@ -956553,7 +956553,7 @@
       "lineEvidence": {
         "refrain-tumhari-yaad": "Current whole-song reading: Made remembrance-of-you unambiguous and replaced supremely-bliss-bestowing with natural English. Same sung words; clearer, more natural English from the checked word meanings.",
         "verse2-line-1": "Current whole-song reading: Made remembrance-of-you unambiguous and replaced supremely-bliss-bestowing with natural English. Mapped joy to sukhadāī, not mahā. Same sung words; clearer, more natural English from the checked word meanings.",
-        "verse1-line-2": " Name-popup review 2026-12-06: 3 Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful” → delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "verse1-line-2": "Name-popup review 2026-12-06: 3 Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful” → delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The opening praise already uses Śrī as an honorific. Here it accompanies Rāma, whose darling Hanumān is. Attach the whole phrase of affection to dulāre, as in Platts दुलारा.",
         "verse1-line-4": " Name-popup review 2026-12-06: 3 Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful” → delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "refrain-mahavir-1": " Name-popup review 2026-12-06: 1 monkey-god; son of the Wind; Hanumān means “having prominent jaws” → having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "verse1-line-1": " Name-popup review 2026-12-06: 3 Hanumān; Rāma’s monkey devotee; Hanumān means “having prominent jaws” → having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
@@ -1076252,7 +1076252,7 @@
     "rama-rama-ratte-ratte": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. The speakers have cleared the path and wait with eyes fixed on it. Their emphatic appeal to Raghurāī is for his arrival. Preserve the name and the image of eyes spread along the road."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. The speakers have cleared the path and wait with eyes fixed on it. Their emphatic appeal to Raghurāī is for his arrival. Preserve the name and the image of eyes spread along the road. Correct the English tap links while keeping the words, their meanings and the visible translation intact."
       },
       "beforeLines": {
         "aas-bhare-mere": {
@@ -1078205,7 +1078205,7 @@
             }
           ],
           "roman": "Pyāse haĩ bas tere daras ke nām japte jāte haĩ",
-          "english": "{0,1:Thirsty }{2:only }{5:for }{3:the sight }{4:of You, }{8,9:they go on }{7:repeating }{6:Your name.}",
+          "english": "{0,1:Thirsty }{2:only }{5:for }{4:the sight }{3:of You, }{8,9:they go on }{7:repeating }{6:Your name.}",
           "words": [
             {
               "roman": "Pyāse",
@@ -1079009,7 +1079009,7 @@
         "kaante-kankar-chun-ke-humne-saaf-ki-dagariya": "Current whole-song reading: Improve natural English while preserving the source meaning and image. Same sung words; clearer, more natural English from the checked word meanings.",
         "rama-rama-chant": " Name-popup review 2026-12-06: 0 Rāma, the Rāmāyaṇa’s hero, whose name is chanted here; Rāma means “pleasing” or “delightful”. → delightful one; Rāmāyaṇa’s hero; Rāma; 1 Rāma, the Rāmāyaṇa’s hero, whose name is chanted here; Rāma means “pleasing” or “delightful”. → delightful one; Rāmāyaṇa’s hero; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "hey-raghurai-aa-bhi-jaao": "Name-popup review 2026-12-06: 1 King/Lord of the Raghu lineage (Rama) → King of Raghu’s Lineage; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The second he call substitutes Raghurāī for Raghunandan. Hindi Śabdasāgara, रघुराई. Retain the spread eyes as sung. Bahri जाना illustrates तुम आ जाना as “you do come”. Here भी stresses the plea, while जाओ completes आ. The earlier कब आओगे asks when he will come.",
-        "pyaase-hain-bas": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "pyaase-hain-bas": "Same sung words; clearer, more natural English from the checked word meanings. The two eyes of the opening line long for a sight of Rāma. Hindī Śabdasāgara दरस gives दर्शन, and तेरे relates that sight to the one addressed. Move each link to the English words expressing its sense.",
         "hey-raghunandan-kab-aaoge": "Same sung words; clearer, more natural English from the checked word meanings. Eyes repeat Rāma’s name and the summons begins he Raghunandan. Hindi Śabdasāgara, रघुनंदन, Śrī Rāmacandra.",
         "rama-rama-ratte-ratte-beeti-re-umariya": "Same sung words; clearer, more natural English from the checked word meanings.",
         "rama-rama-ratte-ratte-short": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -1392817,7 +1392817,7 @@
             }
           ],
           "roman": "garima śrīvēṃkaṭēśa ghanasaṃpadatōḍi",
-          "english": "{0:Majestic}{1: Śrī}{2: Veṅkaṭeśa,}{5: with}{3: riches}{4: in abundance,}",
+          "english": "{0:Majestic}{1: Śrī}{2: Veṅkaṭeśa,}{5: with}{4: riches}{3: in abundance,}",
           "words": [
             {
               "roman": "garima",
@@ -1393349,7 +1393349,7 @@
         }
       },
       "lineEvidence": {
-        "l009": " Name-popup review 2026-12-06: 2 the Lord of Veṅkaṭa; vēṃkaṭa + īśa → Lord of Veṅkaṭa; Viṣṇu. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "l009": "Name-popup review 2026-12-06: 2 the Lord of Veṅkaṭa; vēṃkaṭa + īśa → Lord of Veṅkaṭa; Viṣṇu. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. In the closing blessing to Veṅkaṭeśa, ghana qualifies saṃpada. Brown ఘనము gives abundant, and సంపద denotes the riches he possesses. Each English expression now opens its own part of the compound.",
         "l002": " Name-popup review 2026-12-06: 2 the divine Lord Viṣṇu; Hari is the remover of evil and sin. → remover of evil and suffering; Viṣṇu. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "l010": " Name-popup review 2026-12-06: 0 O consort of Śrī, the goddess Lakṣmī → O consort of Śrī (Lakṣmī); Viṣṇu. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "l006": " Name-popup review 2026-12-06: 1 the divine Lord Viṣṇu; Hari is the remover of evil and sin. → remover of evil and suffering; Viṣṇu. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
@@ -1393363,7 +1393363,7 @@
       },
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Correct the English tap links while keeping the words, their meanings and the visible translation intact."
       },
       "featureDispositions": [
         {
@@ -1584366,7 +1584366,7 @@
     "jin-prem-kiyo": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines."
+        "reason": "English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Correct the English tap links while keeping the words, their meanings and the visible translation intact."
       },
       "beforeLines": {
         "saach-kaho-intro": {
@@ -1586129,7 +1586129,7 @@
             }
           ],
           "roman": "bāsu kīō bikhiān sō baiṭh kai aisē hī aisē su bais bitāiō ॥",
-          "english": "{0,1:He made his home }{3:among }{2:pleasures }{4,5:and settled there, }{6:and just }{7:like }{8:that }{9,10:his life }{11:went by.}",
+          "english": "{0,1:He made his home }{3:among }{2:pleasures }{4,5:and settled there, }{7:and just }{6,8:like that }{9,10:his life }{11:went by.}",
           "words": [
             {
               "roman": "bāsu",
@@ -1586373,7 +1586373,7 @@
         "baith-rahio": "Same sung words; clearer, more natural English from the checked word meanings.",
         "nhat-phirio": "Same sung words; clearer, more natural English from the checked word meanings.",
         "lok-gayo": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "baas-kio": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "baas-kio": "Same sung words; clearer, more natural English from the checked word meanings. The shorter return repeats the very same phrase aisē hī aisē. Platts ही gives the emphatic just. Both instances of aisē supply like that in the longer line.",
         "aaise-hee": "Same sung words; clearer, more natural English from the checked word meanings.",
         "saach-kaho-closing": "Same sung words; clearer, more natural English from the checked word meanings."
       },
@@ -1586415,7 +1586415,7 @@
     "lalita-sahasranama": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Checked the meditation, offerings and affected groups of names against the sung text and Bhāskararāya’s Saubhāgyabhāskara. The litany describes Lalitā both ending and sustaining the round of birth. The attendant deities and her consort retain their roles within her praise."
+        "reason": "English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Checked the meditation, offerings and affected groups of names against the sung text and Bhāskararāya’s Saubhāgyabhāskara. The litany describes Lalitā both ending and sustaining the round of birth. The attendant deities and her consort retain their roles within her praise. Correct the English tap links while keeping the words, their meanings and the visible translation intact."
       },
       "beforeLines": {
         "n13": {
@@ -1588811,6 +1588811,318 @@
             {
               "roman": "vardhinī",
               "gloss": "she who makes grow",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v92-a": {
+          "source": "मदघूर्णितरक्ताक्षी मदपाटलगण्डभूः",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "मद",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "घूर्णित",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "रक्ता",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "क्षी",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "मद",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "पाटल",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "गण्ड",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "भूः",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "madaghūrṇitaraktākṣī madapāṭalagaṇḍabhūḥ",
+          "english": "{3:Her red }{2:eyes }{1:rolling }{0:with rapture, }{7:the expanse }{6:of her cheeks }{5:rose-pink }{4:with rapture,}",
+          "words": [
+            {
+              "roman": "mada",
+              "gloss": "intoxication",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ghūrṇita",
+              "gloss": "rolling",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rakt",
+              "gloss": "red",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ākṣī",
+              "gloss": "she whose eyes (are)",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mada",
+              "gloss": "intoxication",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pāṭala",
+              "gloss": "pale red, rose",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gaṇḍa",
+              "gloss": "cheek",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhūḥ",
+              "gloss": "she whose expanse (is)",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v100-a": {
+          "source": "अनाहताब्जनिलया श्यामाभा वदनद्वया",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "अनाहता",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ब्ज",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "निलया",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "श्यामा",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "भा",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "वदन",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "द्वया",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "anāhatābjanilayā śyāmābhā vadanadvayā",
+          "english": "{2:Dwelling }{0:in the heart-lotus }{1:Anāhata, }{3:dark }{4:of radiance, }{6:two }{5:her faces,}",
+          "words": [
+            {
+              "roman": "anāhat",
+              "gloss": "the unstruck sound; twelve-petalled lotus at the heart; Anāhata",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ābja",
+              "gloss": "lotus",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "nilayā",
+              "gloss": "she whose dwelling (is)",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śyām",
+              "gloss": "dark",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ābhā",
+              "gloss": "she whose radiance (is)",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vadana",
+              "gloss": "face",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dvayā",
+              "gloss": "she whose pair (is)",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v101-a": {
+          "source": "कालरात्र्यादिशक्त्यौघवृता स्निग्धौदनप्रिया",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "कालरात्र्या",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "दि",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "शक्त्यौ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "घ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "वृता",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "स्निग्धौ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "दन",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "प्रिया",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "kālarātryādiśaktyaughavṛtā snigdhaudanapriyā",
+          "english": "{4:Surrounded by }{3:the flood }{2:of Śaktis }{1:led by }{0:Kālarātri, }{7:lover }{5:of rice }{6:rich with ghee,}",
+          "words": [
+            {
+              "roman": "kālarātry",
+              "gloss": "night of time’s ending; first of her twelve attendants; Kālarātri",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ādi",
+              "gloss": "and the rest, beginning with",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śakty",
+              "gloss": "power as a goddess, Śakti",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "augha",
+              "gloss": "flood, multitude",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vṛtā",
+              "gloss": "surrounded",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "snigdh",
+              "gloss": "rich with ghee",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "audana",
+              "gloss": "cooked rice",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "priyā",
+              "gloss": "she to whom (it) is dear",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -1591219,6 +1591531,318 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "v92-a": {
+          "source": "मदघूर्णितरक्ताक्षी मदपाटलगण्डभूः",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "मद",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "घूर्णित",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "रक्ता",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "क्षी",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "मद",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "पाटल",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "गण्ड",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "भूः",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "madaghūrṇitaraktākṣī madapāṭalagaṇḍabhūḥ",
+          "english": "{3:Her }{2:red }{3:eyes }{1:rolling }{0:with rapture, }{7:the expanse }{6:of her cheeks }{5:rose-pink }{4:with rapture,}",
+          "words": [
+            {
+              "roman": "mada",
+              "gloss": "intoxication",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ghūrṇita",
+              "gloss": "rolling",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rakt",
+              "gloss": "red",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ākṣī",
+              "gloss": "she whose eyes (are)",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mada",
+              "gloss": "intoxication",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pāṭala",
+              "gloss": "pale red, rose",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gaṇḍa",
+              "gloss": "cheek",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhūḥ",
+              "gloss": "she whose expanse (is)",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v100-a": {
+          "source": "अनाहताब्जनिलया श्यामाभा वदनद्वया",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "अनाहता",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ब्ज",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "निलया",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "श्यामा",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "भा",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "वदन",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "द्वया",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "anāhatābjanilayā śyāmābhā vadanadvayā",
+          "english": "{2:Dwelling }{1:in the heart-lotus }{0:Anāhata, }{3:dark }{4:of radiance, }{6:two }{5:her faces,}",
+          "words": [
+            {
+              "roman": "anāhat",
+              "gloss": "the unstruck sound; twelve-petalled lotus at the heart; Anāhata",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ābja",
+              "gloss": "lotus",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "nilayā",
+              "gloss": "she whose dwelling (is)",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śyām",
+              "gloss": "dark",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ābhā",
+              "gloss": "she whose radiance (is)",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vadana",
+              "gloss": "face",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dvayā",
+              "gloss": "she whose pair (is)",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v101-a": {
+          "source": "कालरात्र्यादिशक्त्यौघवृता स्निग्धौदनप्रिया",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "कालरात्र्या",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "दि",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "शक्त्यौ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "घ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "वृता",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "स्निग्धौ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "दन",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "प्रिया",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "kālarātryādiśaktyaughavṛtā snigdhaudanapriyā",
+          "english": "{4:Surrounded by }{3:the flood }{2:of Śaktis }{1:led by }{0:Kālarātri, }{7:lover }{6:of rice }{5:rich with ghee,}",
+          "words": [
+            {
+              "roman": "kālarātry",
+              "gloss": "night of time’s ending; first of her twelve attendants; Kālarātri",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ādi",
+              "gloss": "and the rest, beginning with",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śakty",
+              "gloss": "power as a goddess, Śakti",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "augha",
+              "gloss": "flood, multitude",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vṛtā",
+              "gloss": "surrounded",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "snigdh",
+              "gloss": "rich with ghee",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "audana",
+              "gloss": "cooked rice",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "priyā",
+              "gloss": "she to whom (it) is dear",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
@@ -1591246,7 +1591870,10 @@
         "v162-b": "Bhāskararāya takes mukha as the direction of attention in both compounds. Su intensifies durlabhā into great difficulty, leaving attainment possible even for those facing outward.",
         "v165-a": "Following the sacrifice and its sponsor, Bhāskararāya explains dharma by practices transmitted locally in keeping with Vedic teaching. Ādhārā gives support, alongside her oversight of wealth and increase of grain.",
         "v165-b": "Saubhāgyabhāskara distinguishes vipras as brahmins learned in the Vedas and sacred learning. Priyā and rūpā distinguish those dear to her from the very form she takes. The last name gives her agency in making the universe turn.",
-        "v176-a": "The paired dharmiṇī and dharmavardhinī describe her own righteousness and the conduct she fosters. Bhāskararāya cites restraint of the senses, purity and devotion among its forms."
+        "v176-a": "The paired dharmiṇī and dharmavardhinī describe her own righteousness and the conduct she fosters. Bhāskararāya cites restraint of the senses, purity and devotion among its forms.",
+        "v92-a": "Rakta gives the red colour. Akṣī supplies the eyes and the possessive sense of the compound. The rolling eyes stand beside the rose-coloured cheeks.",
+        "v100-a": "Bhāskararāya takes anāhatābja as the heart lotus whose centre is her dwelling. Anāhata names the centre and abja is the lotus. Compare the same formation with Maṇipūra in verse 102.",
+        "v101-a": "In the offering to Rākiṇī, odana names the cooked rice and snigdha describes its richness. Compare the rice with mung beans in 107. Keep the existing choice of ghee."
       },
       "featureDispositions": [
         {
@@ -1630307,7 +1630934,7 @@
     "devi-kavacham": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Compared the naming of the nine Durgās, the appeals to guard the directions and parts of the body, and the promises to the reciter. The order of body parts and protectors resolves the two objects in the breast and mind prayer. The closing promises distinguish the reciter from his power and the eternal place he attains."
+        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Compared the naming of the nine Durgās, the appeals to guard the directions and parts of the body, and the promises to the reciter. The order of body parts and protectors resolves the two objects in the breast and mind prayer. The closing promises distinguish the reciter from his power and the eternal place he attains. Correct the English tap links while keeping the words, their meanings and the visible translation intact."
       },
       "beforeLines": {
         "v3-a": {
@@ -1632523,6 +1633150,102 @@
             {
               "roman": "aparājitaḥ",
               "gloss": "undefeated",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v12-b": {
+          "source": "कुन्तायुधं त्रिशूलं च शार्ङ्गमायुधमुत्तमम्",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "कुन्ता",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "युधं",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "त्रिशूलं",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "च",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "शार्ङ्ग",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "मायुध",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "मुत्तमम्",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "kuntāyudhaṃ triśūlaṃ ca śārṅgam āyudham uttamam",
+          "english": "{0:the weapon-}{1:spear }{3:and }{2:the trident, }{4:and Śārṅga the bow, }{6:finest }{5:of weapons:}",
+          "words": [
+            {
+              "roman": "kunt",
+              "gloss": "spear",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "āyudhaṃ",
+              "gloss": "as weapon: accusative",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "triśūlaṃ",
+              "gloss": "trident: accusative",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ca",
+              "gloss": "and",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śārṅgam",
+              "gloss": "the bow of horn, Viṣṇu’s; Śārṅga: accusative",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "āyudham",
+              "gloss": "weapon: accusative",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "uttamam",
+              "gloss": "finest",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -1634751,6 +1635474,102 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "v12-b": {
+          "source": "कुन्तायुधं त्रिशूलं च शार्ङ्गमायुधमुत्तमम्",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "कुन्ता",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "युधं",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "त्रिशूलं",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "च",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "शार्ङ्ग",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "मायुध",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "मुत्तमम्",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "kuntāyudhaṃ triśūlaṃ ca śārṅgam āyudham uttamam",
+          "english": "{1:the weapon-}{0:spear }{3:and }{2:the trident, }{4:and Śārṅga the bow, }{6:finest }{5:of weapons:}",
+          "words": [
+            {
+              "roman": "kunt",
+              "gloss": "spear",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "āyudhaṃ",
+              "gloss": "as weapon: accusative",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "triśūlaṃ",
+              "gloss": "trident: accusative",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ca",
+              "gloss": "and",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śārṅgam",
+              "gloss": "the bow of horn, Viṣṇu’s; Śārṅga: accusative",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "āyudham",
+              "gloss": "weapon: accusative",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "uttamam",
+              "gloss": "finest",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
@@ -1634775,7 +1635594,8 @@
         "v33-b": "Rakṣec before chāyām is rakṣet, third-person optative. The short final vowel of Brahmāṇi and the direct request for protection belong together, as in Devīkavaca 36.",
         "v34-a": "Rakṣa commands protection of three distinct faculties. Dharma-cāriṇī evokes walking in what is right, rendered as walking the path of right conduct. Keep the sung cāriṇī distinct from dhāriṇī in Devīkavaca 36.",
         "v35-b": "Indrāṇi is an address. Rakṣet invokes her guardianship in the third-person optative, followed by the direct imperative rakṣa to Caṇḍikā. Compare Devīkavaca 40.",
-        "v42-b": "The masculine aparājitaḥ goes back to the reciter in the preceding line. Daivī kalā is feminine. Api adds the second promise to the first, as also in the two results given in the Hindi reading of Devīkavaca 47."
+        "v42-b": "The masculine aparājitaḥ goes back to the reciter in the preceding line. Daivī kalā is feminine. Api adds the second promise to the first, as also in the two results given in the Hindi reading of Devīkavaca 47.",
+        "v12-b": "In the list of weapons carried by the Goddesses, kunta names the spear and āyudha the weapon, as in Apte under कुन्त and आयुध. Match each half of the English compound to its own meaning."
       },
       "featureDispositions": [
         {
@@ -1645917,7 +1646737,7 @@
     "kali-sahasranama": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Read the corrected parts of the Sanskrit litany against the neighboring names, bodily channels, offerings and the final praise of the seeker. The descriptions belong to Kālī across these transitions. The offering, praise and beauty witnesses remain intact. Where ritual explanations differ, the popup limits the inherited reading to one account."
+        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Read the corrected parts of the Sanskrit litany against the neighboring names, bodily channels, offerings and the final praise of the seeker. The descriptions belong to Kālī across these transitions. The offering, praise and beauty witnesses remain intact. Where ritual explanations differ, the popup limits the inherited reading to one account. Correct the English tap links while keeping the words, their meanings and the visible translation intact."
       },
       "beforeLines": {
         "v1-a": {
@@ -1648013,6 +1648833,102 @@
             {
               "roman": "pā",
               "gloss": "she who drinks",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v76-a": {
+          "source": "उग्रचण्डेश्वरी वीरजननी वीरसुन्दरी",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "उग्र",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "चण्डे",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "श्वरी",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "वीर",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "जननी",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "वीर",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "सुन्दरी",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "ugracaṇḍeśvarī vīrajananī vīrasundarī",
+          "english": "{0:Fierce }{1:sovereign }{2:of wrath, }{4:birth-giver }{3:of heroes, }{5:the heroes’ }{6:beauty,}",
+          "words": [
+            {
+              "roman": "ugra",
+              "gloss": "fierce",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "caṇḍ",
+              "gloss": "wrathful",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "eśvarī",
+              "gloss": "sovereign Lady",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vīra",
+              "gloss": "hero",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jananī",
+              "gloss": "mother, she who gives birth",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vīra",
+              "gloss": "hero",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sundarī",
+              "gloss": "beautiful woman",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -1650121,6 +1651037,102 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "v76-a": {
+          "source": "उग्रचण्डेश्वरी वीरजननी वीरसुन्दरी",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "उग्र",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "चण्डे",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "श्वरी",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "वीर",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "जननी",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "वीर",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "सुन्दरी",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "ugracaṇḍeśvarī vīrajananī vīrasundarī",
+          "english": "{0:Fierce }{2:sovereign }{1:of wrath, }{4:birth-giver }{3:of heroes, }{5:the heroes’ }{6:beauty,}",
+          "words": [
+            {
+              "roman": "ugra",
+              "gloss": "fierce",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "caṇḍ",
+              "gloss": "wrathful",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "eśvarī",
+              "gloss": "sovereign Lady",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vīra",
+              "gloss": "hero",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jananī",
+              "gloss": "mother, she who gives birth",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vīra",
+              "gloss": "hero",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sundarī",
+              "gloss": "beautiful woman",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
@@ -1650145,7 +1651157,8 @@
         "v135-a": "The same sarvakālodbhava precedes the kuṇḍa and gola flowers here as in Kālikāpūjāpaddhati 15.32. Its definition at 13.7.2 supplies the monthly recurrence. Keep the repeated arising and the distinct endings udbhāvā and udbhavā.",
         "v135-b": "Mātṛkābhedatantra 5.29–30 differentiates the two flowers by the daughters’ parentage. Kālikāpūjāpaddhati 13.7.2 describes different circumstances of the women themselves. Limit the inherited account to one tradition while preserving the two named flowers.",
         "v136-a": "The pair returns before udbhava in both compounds. Kālikāpūjāpaddhati 15.32 confirms their order. Keep the explanation of the two sources from Mātṛkābhedatantra 5.29–30 qualified as in the previous line.",
-        "v147-a": "The compound resolves to sādhaka plus abhakta. Apte अभक्त gives lack of devotion. The explicit nindaka of v145-b supplies reviling there, while the negative prefix here alone cannot establish hostility."
+        "v147-a": "The compound resolves to sādhaka plus abhakta. Apte अभक्त gives lack of devotion. The explicit nindaka of v145-b supplies reviling there, while the negative prefix here alone cannot establish hostility.",
+        "v76-a": "As in kapaṭeśvarī just before it, īśvarī is the sovereign. Caṇḍa supplies the wrath here. Match each sense to the corresponding part of the English phrase."
       },
       "featureDispositions": [
         {
@@ -1680685,7 +1681698,7 @@
     "rajarajeshvari-ashtakam": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features."
+        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Correct the English tap links while keeping the words, their meanings and the visible translation intact."
       },
       "beforeLines": {
         "v4-a": {
@@ -1681017,6 +1682030,114 @@
             {
               "roman": "eśvarī",
               "gloss": "sovereign Goddess; Lalitā Tripurasundarī; with the words before it: Rājarājeśvarī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v6-b": {
+          "source": "गायत्री प्रणवाक्षरामृतरसः पूर्णानुसन्धीकृता",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "गायत्री",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "प्रणवा",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "क्षरा",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "मृत",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "रसः",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "पूर्णा",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "नुसन्धी",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "कृता",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "gāyatrī praṇavākṣarāmṛtarasaḥ pūrṇānusandhīkṛtā",
+          "english": "{0:Gāyatrī, }{4:the nectar }{3:essence }{2:of the syllable }{1:Oṃ, }{7:brought into }{5:full }{6:contemplation,}",
+          "words": [
+            {
+              "roman": "gāyatrī",
+              "gloss": "she who saves the one who chants her; the Vedic verse as Goddess; Gāyatrī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "praṇav",
+              "gloss": "the sound Oṃ",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ākṣar",
+              "gloss": "syllable, the imperishable",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "āmṛta",
+              "gloss": "nectar, deathless",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rasaḥ",
+              "gloss": "essence, taste",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pūrṇ",
+              "gloss": "full",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ānusandhī",
+              "gloss": "contemplation, inward joining",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kṛtā",
+              "gloss": "made, brought into",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -1681361,12 +1682482,121 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "v6-b": {
+          "source": "गायत्री प्रणवाक्षरामृतरसः पूर्णानुसन्धीकृता",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "गायत्री",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "प्रणवा",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "क्षरा",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "मृत",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "रसः",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "पूर्णा",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "नुसन्धी",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "कृता",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "gāyatrī praṇavākṣarāmṛtarasaḥ pūrṇānusandhīkṛtā",
+          "english": "{0:Gāyatrī, }{3:the nectar }{4:essence }{2:of the syllable }{1:Oṃ, }{7:brought into }{5:full }{6:contemplation,}",
+          "words": [
+            {
+              "roman": "gāyatrī",
+              "gloss": "she who saves the one who chants her; the Vedic verse as Goddess; Gāyatrī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "praṇav",
+              "gloss": "the sound Oṃ",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ākṣar",
+              "gloss": "syllable, the imperishable",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "āmṛta",
+              "gloss": "nectar, deathless",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rasaḥ",
+              "gloss": "essence, taste",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pūrṇ",
+              "gloss": "full",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ānusandhī",
+              "gloss": "contemplation, inward joining",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kṛtā",
+              "gloss": "made, brought into",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
         "v4-a": "The call between Bagalā and Vaiṣṇavī is Jvālāmukhī in both performances. Retain the named Goddess and explain the flame in the popup.",
         "v2-c": "Both performances name Dhūmrākṣa. Keep the actual sung name without substituting the form Dhūmralocana from the Devīmāhātmya.",
-        "ref": "Śrīrājarājeśvarī is the repeated name and title of this eight-verse hymn. Compare the parallel performance which substitutes Liṅga Bhairavī."
+        "ref": "Śrīrājarājeśvarī is the repeated name and title of this eight-verse hymn. Compare the parallel performance which substitutes Liṅga Bhairavī.",
+        "v6-b": "The praise of Gāyatrī names Oṃ first as praṇava, then again as oṅkāra in the next line. Amṛta is the nectar, rasa the essence. Keep the existing English while linking each noun to its own word."
       },
       "featureDispositions": [
         {
@@ -1684814,7 +1686044,7 @@
     "rudri-patha-extended": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Checked the opening meditation and installation of the gods, the repeated wish for goodwill, and the invocations of Rudra through protection, praise and release. Compared the Taittirīya commentary with the parallel Vājasaneyi prayers. The metal names do not identify specific alloys securely."
+        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Checked the opening meditation and installation of the gods, the repeated wish for goodwill, and the invocations of Rudra through protection, praise and release. Compared the Taittirīya commentary with the parallel Vājasaneyi prayers. The metal names do not identify specific alloys securely. Correct the English tap links while keeping the words, their meanings and the visible translation intact."
       },
       "beforeLines": {
         "ga3": {
@@ -1686802,6 +1688032,126 @@
             {
               "roman": "me",
               "gloss": "for me; mine",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "g3": {
+          "source": "मा भेर्मारो मो एषां किञ्चनाममत्",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "मा",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "भे",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "र्मा",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "रो",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "मो",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "एषां",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "कि",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "ञ्चना",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "ममत्",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "mā bher māro mo eṣāṃ kiñcanāmamat",
+          "english": "{1:frighten }{0:none, }{3:harm }{2:none, }{4:and let not }{6:one }{5:of them }{7:fall ill }{8:at all.}",
+          "words": [
+            {
+              "roman": "mā",
+              "gloss": "do not",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bher",
+              "gloss": "frighten",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "m",
+              "gloss": "do not",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "āro",
+              "gloss": "let come to harm",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mo",
+              "gloss": "and not",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "eṣāṃ",
+              "gloss": "of these",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kiñ",
+              "gloss": "any",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "can",
+              "gloss": "at all",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "āmamat",
+              "gloss": "let fall ill",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -1688802,6 +1690152,126 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "g3": {
+          "source": "मा भेर्मारो मो एषां किञ्चनाममत्",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "मा",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "भे",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "र्मा",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "रो",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "मो",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "एषां",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "कि",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "ञ्चना",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "ममत्",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "mā bher māro mo eṣāṃ kiñcanāmamat",
+          "english": "{1:frighten }{0:none, }{3:harm }{2:none, }{4:and let not }{6:one }{5:of them }{8:fall ill }{7:at all.}",
+          "words": [
+            {
+              "roman": "mā",
+              "gloss": "do not",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bher",
+              "gloss": "frighten",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "m",
+              "gloss": "do not",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "āro",
+              "gloss": "let come to harm",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mo",
+              "gloss": "and not",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "eṣāṃ",
+              "gloss": "of these",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kiñ",
+              "gloss": "any",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "can",
+              "gloss": "at all",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "āmamat",
+              "gloss": "let fall ill",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
@@ -1688824,7 +1690294,8 @@
         "d1": "The second ātmānam belongs to śivātmānam, a description of the person meditated upon, like śrīrudrarūpam. Śiva is the self of that person. The instruction in d17 places the gods in oneself.",
         "c3e": "Sāyaṇa on Taittirīya Saṃhitā 4.7.3 reads viśvam as sarvajanānukūlyam. Compare Mahīdhara on Vājasaneyi Saṃhitā 18.7, sarvānukūlyam. Both requests for goodwill precede honour, unlike viśvam in g9 where everyone in the village is to thrive.",
         "g24": "Śarma is the neuter object of yaccha. Dvibarhāḥ describes the god addressed, as Sāyaṇa supplies tvam in Taittirīya Saṃhitā 4.5.10. Keep the existing twofold strength without attaching it to the shelter.",
-        "c5c": "Śyāmam in the list of metals is dark. Sāyaṇa on Taittirīya Saṃhitā 4.7.5 has kṛṣṇāyasam, while Mahīdhara on Vājasaneyi Saṃhitā 18.13 gives other possibilities. Bronze is too specific."
+        "c5c": "Śyāmam in the list of metals is dark. Sāyaṇa on Taittirīya Saṃhitā 4.7.5 has kṛṣṇāyasam, while Mahīdhara on Vājasaneyi Saṃhitā 18.13 gives other possibilities. Bronze is too specific.",
+        "g3": "The prayer asks protection for people and herds. The negative with kiñcana extends the wish to every one of them. The verb gives fall ill, while cana adds at all. Preserve the existing sandhi display."
       },
       "featureDispositions": [
         {
@@ -1697930,7 +1699401,7 @@
     "shiva-sahasranama": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Checked the disputed names against Śivamahāpurāṇa chapter 35 and the Sanskrit compounds. The speaker is still Viṣṇu. The recitation praises Śiva as all-pervading and a refuge. The rebirth wheel, freedom from birth and traditional Mothers are distinct predicates in that litany."
+        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Checked the disputed names against Śivamahāpurāṇa chapter 35 and the Sanskrit compounds. The speaker is still Viṣṇu. The recitation praises Śiva as all-pervading and a refuge. The rebirth wheel, freedom from birth and traditional Mothers are distinct predicates in that litany. Correct the English tap links while keeping the words, their meanings and the visible translation intact."
       },
       "beforeLines": {
         "o2-a": {
@@ -1699066,6 +1700537,102 @@
             {
               "roman": "dhṛk",
               "gloss": "wearer",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v20-a": {
+          "source": "विजितात्मा विधेयात्मा भूतवाहनसारथिः",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "विजिता",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "त्मा",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "विधेया",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "त्मा",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "भूत",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "वाहन",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "सारथिः",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "vijitātmā vidheyātmā bhūtavāhanasārathiḥ",
+          "english": "{0:self-}{1:conquered, }{3:whose whole being }{2:obeys him, }{6:charioteer }{5:of the carriage }{4:of beings,}",
+          "words": [
+            {
+              "roman": "vijit",
+              "gloss": "conquered",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ātmā",
+              "gloss": "whose self (is)",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vidhey",
+              "gloss": "obedient",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ātmā",
+              "gloss": "whose mind and body (are)",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhūta",
+              "gloss": "beings",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vāhana",
+              "gloss": "carriage, the body",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sārathiḥ",
+              "gloss": "charioteer",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -1700214,6 +1701781,102 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "v20-a": {
+          "source": "विजितात्मा विधेयात्मा भूतवाहनसारथिः",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "विजिता",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "त्मा",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "विधेया",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "त्मा",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "भूत",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "वाहन",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "सारथिः",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "vijitātmā vidheyātmā bhūtavāhanasārathiḥ",
+          "english": "{1:self-}{0:conquered, }{3:whose whole being }{2:obeys him, }{6:charioteer }{5:of the carriage }{4:of beings,}",
+          "words": [
+            {
+              "roman": "vijit",
+              "gloss": "conquered",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ātmā",
+              "gloss": "whose self (is)",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vidhey",
+              "gloss": "obedient",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ātmā",
+              "gloss": "whose mind and body (are)",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhūta",
+              "gloss": "beings",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vāhana",
+              "gloss": "carriage, the body",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sārathiḥ",
+              "gloss": "charioteer",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
@@ -1700228,7 +1701891,8 @@
         "v54-b": "Lalāṭākṣa describes the bearer of an eye in his forehead. Viśva is the universe that forms his body. Saṃsāra in the following wheel is the round of birth and death, Apte संसार 3. Name 435 has him bearing that wheel.",
         "v59-b": "The avagraha hides the initial a of abhavaḥ. Name 475 gives अजन्मा alongside freedom from the bonds of rebirth. The opening uttāraṇa names the one who carries others across that ocean. The last epithet describes his own freedom from birth.",
         "v60-a": "Amarakośa 1.1.13 groups tridaśāḥ with devāḥ. Name 479 gives देवताओंके स्वामी. Restore tridaśa and adhipa across the long ā. The title supplies no headcount.",
-        "v74-b": "The interpretation of name 583 explicitly gives मातृकाओंके जन्मदाता. The Mothers are divine figures here. The everyday family sense of maternal grandfather would obscure that reading."
+        "v74-b": "The interpretation of name 583 explicitly gives मातृकाओंके जन्मदाता. The Mothers are divine figures here. The everyday family sense of maternal grandfather would obscure that reading.",
+        "v20-a": "Apte under विजित gives the compound with ātman. The self is what has been conquered. Link self to ātmā and conquered to vijita, as the following vidheyātmā also distinguishes the self from its qualification."
       },
       "featureDispositions": [
         {
@@ -1771551,7 +1773215,7 @@
     "shanti-durga-smritimala": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "The opening appeals to Mother Durgā for peace and the disciplines of yoga. The recollection of childhood in her care leads to the present life of renunciation. Both passages keep abiding in one’s own awareness as a distinct expression."
+        "reason": "The opening appeals to Mother Durgā for peace and the disciplines of yoga. The recollection of childhood in her care leads to the present life of renunciation. Both passages keep abiding in one’s own awareness as a distinct expression. Correct the English tap links while keeping the words, their meanings and the visible translation intact."
       },
       "beforeLines": {
         "v2-c": {
@@ -1771703,6 +1773367,66 @@
             {
               "roman": "vṛttiṃ",
               "gloss": "way of living: accusative",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v1-a": {
+          "source": "सम्प्रस्थितं दीर्घविचारमार्गेषु",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "सम्प्रस्थितं",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "दीर्घ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "विचार",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "मार्गेषु",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "roman": "samprasthitaṃ dīrghavicāramārgeṣu",
+          "english": "{0:I have set out }{3:on the long }{1:roads }{2:of inquiry}",
+          "words": [
+            {
+              "roman": "samprasthitaṃ",
+              "gloss": "set out, gone forth: accusative, the speaker",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dīrgha",
+              "gloss": "long",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vicāra",
+              "gloss": "inquiry into the Self",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mārgeṣu",
+              "gloss": "on the paths: locative plural",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -1771867,11 +1773591,72 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "v1-a": {
+          "source": "सम्प्रस्थितं दीर्घविचारमार्गेषु",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "सम्प्रस्थितं",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "दीर्घ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "विचार",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "मार्गेषु",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "roman": "samprasthitaṃ dīrghavicāramārgeṣu",
+          "english": "{0:I have set out }{3:on the }{1:long }{3:roads }{2:of inquiry}",
+          "words": [
+            {
+              "roman": "samprasthitaṃ",
+              "gloss": "set out, gone forth: accusative, the speaker",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dīrgha",
+              "gloss": "long",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vicāra",
+              "gloss": "inquiry into the Self",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mārgeṣu",
+              "gloss": "on the paths: locative plural",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
         "v2-c": "After non-harming, truth, observance and restraint, sad-brahmacaryam includes chastity. Compare Yoga Sūtra 2.30 with its commentary, cited in Vācaspatyam under ब्रह्मचर्य. The line preserves devotion to Brahman and gives nija-bodha-niṣṭhām its own phrase.",
-        "v11-c": "Vācaspatyam under परमहंस explicitly includes परहंसोऽप्यत्र for a renouncer. Preserve para and the swan image. Vrajan describes the speaker now entering that way of life, while carāmi follows in v11-d."
+        "v11-c": "Vācaspatyam under परमहंस explicitly includes परहंसोऽप्यत्र for a renouncer. Preserve para and the swan image. Vrajan describes the speaker now entering that way of life, while carāmi follows in v11-d.",
+        "v1-a": "The speaker asks for support at the outset of a journey. Dīrgha supplies long, while mārgeṣu supplies both roads and the locative on. Vicāra still identifies the inquiry."
       },
       "featureDispositions": [
         {
@@ -1781422,6 +1783207,601 @@
           ],
           "reason": "The Mother is addressed throughout.",
           "role": "worship_focus"
+        }
+      ]
+    },
+    "shiva-mahimna-stotra": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "Correct the English tap links while keeping the words, their meanings and the visible translation intact."
+      },
+      "beforeLines": {
+        "v2-d": {
+          "source": "पदे त्वर्वाचीने पतति न मनः कस्य न वचः",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "पदे",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "त्व",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "र्वाचीने",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "पतति",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "न",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "मनः",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "कस्य",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "न",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "वचः",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "pade tvarvācīne patati na manaḥ kasya na vacaḥ",
+          "english": "{1:Yet }{0:on your form }{2:here beside us, }{6:whose }{5:mind }{4:does not }{3:alight? }{7:Whose }{8:words do not follow?}",
+          "words": [
+            {
+              "roman": "pade",
+              "gloss": "in a state or form, locative",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tv",
+              "gloss": "but, tu",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "arvācīne",
+              "gloss": "near at hand",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "patati",
+              "gloss": "falls upon",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "na",
+              "gloss": "not",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "manaḥ",
+              "gloss": "mind",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kasya",
+              "gloss": "whose",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "na",
+              "gloss": "not",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vacaḥ",
+              "gloss": "speech",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v28-a": {
+          "source": "भवः शर्वो रुद्रः पशुपतिरथोग्रः सहमहान्",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "भवः",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "शर्वो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "रुद्रः",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "पशु",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "पतिर",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "थो",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ग्रः",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "सह",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "महान्",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "bhavaḥ śarvo rudraḥ paśupatirathograḥ sahamahān",
+          "english": "{0:Bhava, }{1:Śarva, }{2:Rudra, }{3,4:Paśupati, }{5:then }{6:Ugra }{7:and }{8:Sahamahān,}",
+          "words": [
+            {
+              "roman": "bhavaḥ",
+              "gloss": "source of being, Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śarvo",
+              "gloss": "archer, Śiva, śarvaḥ",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rudraḥ",
+              "gloss": "the roaring One, Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "paśu",
+              "gloss": "creatures",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "patir",
+              "gloss": "Lord, Śiva, patiḥ",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "atho",
+              "gloss": "then",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "graḥ",
+              "gloss": "fierce One, Śiva, ugraḥ",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "saha",
+              "gloss": "bearing the title",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mahān",
+              "gloss": "Great One, Mahādeva, Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "afterLines": {
+        "v2-d": {
+          "source": "पदे त्वर्वाचीने पतति न मनः कस्य न वचः",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "पदे",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "त्व",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "र्वाचीने",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "पतति",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "न",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "मनः",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "कस्य",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "न",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "वचः",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "pade tvarvācīne patati na manaḥ kasya na vacaḥ",
+          "english": "{1:Yet }{0:on your form }{2:here beside us, }{6:whose }{5:mind }{4:does not }{3:alight? }{6:Whose }{8:words }{7:do not }{3:follow?}",
+          "words": [
+            {
+              "roman": "pade",
+              "gloss": "in a state or form, locative",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tv",
+              "gloss": "but, tu",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "arvācīne",
+              "gloss": "near at hand",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "patati",
+              "gloss": "falls upon",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "na",
+              "gloss": "not",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "manaḥ",
+              "gloss": "mind",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kasya",
+              "gloss": "whose",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "na",
+              "gloss": "not",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vacaḥ",
+              "gloss": "speech",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v28-a": {
+          "source": "भवः शर्वो रुद्रः पशुपतिरथोग्रः सहमहान्",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "भवः",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "शर्वो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "रुद्रः",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "पशु",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "पतिर",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "थो",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ग्रः",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "सह",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "महान्",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "bhavaḥ śarvo rudraḥ paśupatirathograḥ sahamahān",
+          "english": "{0:Bhava, }{1:Śarva, }{2:Rudra, }{3,4:Paśupati, }{5:then }{6:Ugra }{7,8:and Sahamahān,}",
+          "words": [
+            {
+              "roman": "bhavaḥ",
+              "gloss": "source of being, Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śarvo",
+              "gloss": "archer, Śiva, śarvaḥ",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rudraḥ",
+              "gloss": "the roaring One, Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "paśu",
+              "gloss": "creatures",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "patir",
+              "gloss": "Lord, Śiva, patiḥ",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "atho",
+              "gloss": "then",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "graḥ",
+              "gloss": "fierce One, Śiva, ugraḥ",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "saha",
+              "gloss": "bearing the title",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mahān",
+              "gloss": "Great One, Mahādeva, Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "lineEvidence": {
+        "v2-d": "The two questions about mind and speech share kasya and patati. Link the repeated Whose to kasya, the second negative to the second na and words to vacaḥ. Compare the pair of questions in the preceding line.",
+        "v28-a": "Madhusūdanī on 28 explains Sahamahān as one of the eight names, identifying Mahādeva. Both parts belong to that name. An isolated link from and to saha suggested the conjunction reading that the commentary rules out here."
+      },
+      "featureDispositions": [
+        {
+          "facet": "themes",
+          "id": "theme.creation",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "v4-a",
+            "v4-b"
+          ],
+          "reason": "The hymn ascribes the coming to be, preservation and dissolution of the universe to Śiva’s power."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.divine_presence",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "v26-a",
+            "v26-b",
+            "v26-d"
+          ],
+          "reason": "The poet names Śiva as sun and moon, the elements and the Self, then denies knowing anything that is not Śiva."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.humility",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "v1-a",
+            "v1-b",
+            "v1-c",
+            "v1-d"
+          ],
+          "reason": "The poet wonders how anyone, including himself, can be fit to praise one whose greatness no mind can measure."
+        },
+        {
+          "facet": "themes",
+          "id": "theme.limits_of_knowing",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "v2-a",
+            "v2-b",
+            "v32-c",
+            "v32-d"
+          ],
+          "reason": "Speech and thought fall short. Even Śāradā writing for all time cannot exhaust his virtues."
+        },
+        {
+          "facet": "actions",
+          "id": "action.offering",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "v19-a",
+            "v19-b"
+          ],
+          "reason": "Hari offers lotuses, then plucks out the lotus of his eye to make up the missing flower."
+        },
+        {
+          "facet": "actions",
+          "id": "action.praise",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "v3-c",
+            "v3-d",
+            "v43-a",
+            "v43-b"
+          ],
+          "reason": "Puṣpadanta resolves to praise Śiva’s virtues. The closing verse identifies his hymn as dear to Hara."
+        },
+        {
+          "facet": "subjects",
+          "id": "subject.shiva",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "v30-a",
+            "v30-b",
+            "v30-c"
+          ],
+          "reason": "The repeated bows to Bhava, Hara and Mṛḍa address Śiva in creation, dissolution and the giving of happiness.",
+          "role": "worship_focus"
+        },
+        {
+          "facet": "subjects",
+          "id": "subject.vishnu",
+          "factor": 1,
+          "disposition": "retain",
+          "sourceLineIds": [
+            "v19-a",
+            "v19-b",
+            "v19-c"
+          ],
+          "reason": "Hari offers his own eye among the lotuses. His devotion takes the form of the discus.",
+          "role": "narrative_subject"
         }
       ]
     }

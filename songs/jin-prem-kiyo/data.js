@@ -811,7 +811,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bāsu kīō bikhiān sō baiṭh kai aisē hī aisē su bais bitāiō ॥",
-    "english": "{0,1:He made his home }{3:among }{2:pleasures }{4,5:and settled there, }{6:and just }{7:like }{8:that }{9,10:his life }{11:went by.}",
+    "english": "{0,1:He made his home }{3:among }{2:pleasures }{4,5:and settled there, }{7:and just }{6,8:like that }{9,10:his life }{11:went by.}",
     "words": [
       {
         "roman": "bāsu",

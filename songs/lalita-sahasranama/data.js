@@ -19562,7 +19562,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "madaghūrṇitaraktākṣī madapāṭalagaṇḍabhūḥ",
-    "english": "{3:Her red }{2:eyes }{1:rolling }{0:with rapture, }{7:the expanse }{6:of her cheeks }{5:rose-pink }{4:with rapture,}",
+    "english": "{3:Her }{2:red }{3:eyes }{1:rolling }{0:with rapture, }{7:the expanse }{6:of her cheeks }{5:rose-pink }{4:with rapture,}",
     "words": [
       {
         "roman": "mada",
@@ -21068,7 +21068,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "anāhatābjanilayā śyāmābhā vadanadvayā",
-    "english": "{2:Dwelling }{0:in the heart-lotus }{1:Anāhata, }{3:dark }{4:of radiance, }{6:two }{5:her faces,}",
+    "english": "{2:Dwelling }{1:in the heart-lotus }{0:Anāhata, }{3:dark }{4:of radiance, }{6:two }{5:her faces,}",
     "words": [
       {
         "roman": "anāhat",
@@ -21278,7 +21278,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kālarātryādiśaktyaughavṛtā snigdhaudanapriyā",
-    "english": "{4:Surrounded by }{3:the flood }{2:of Śaktis }{1:led by }{0:Kālarātri, }{7:lover }{5:of rice }{6:rich with ghee,}",
+    "english": "{4:Surrounded by }{3:the flood }{2:of Śaktis }{1:led by }{0:Kālarātri, }{7:lover }{6:of rice }{5:rich with ghee,}",
     "words": [
       {
         "roman": "kālarātry",

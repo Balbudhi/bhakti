@@ -30,6 +30,7 @@ window.SONG_META = {
   "sourceUrl": "https://www.youtube.com/watch?v=8ZctD4a5dvo",
   "writerAttribution": "Poet (this version)",
   "originalPoet": "Tulsīdās",
+  "sourceNote": "Ravindra Jain’s version joins verses from Tulsīdās’s Rāmacaritamānasa with the refrain Rām Siyā Rām.",
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/d889dc56fc9fd5ddbea58cbec973256dfc9341326152d15b06d663d3538900e8.webm",

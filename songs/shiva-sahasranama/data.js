@@ -4064,7 +4064,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vijitātmā vidheyātmā bhūtavāhanasārathiḥ",
-    "english": "{0:self-}{1:conquered, }{3:whose whole being }{2:obeys him, }{6:charioteer }{5:of the carriage }{4:of beings,}",
+    "english": "{1:self-}{0:conquered, }{3:whose whole being }{2:obeys him, }{6:charioteer }{5:of the carriage }{4:of beings,}",
     "words": [
       {
         "roman": "vijit",

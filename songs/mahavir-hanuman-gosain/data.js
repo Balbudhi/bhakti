@@ -592,7 +592,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhakta hṛdaya śrī rāma dulāre",
-    "english": "{4:Śrī }{3:Rāma’s }{2:own }{4:darling }{0:in every devotee’s }{1:heart,}",
+    "english": "{2:Śrī }{3:Rāma’s }{4:own darling }{0:in every devotee’s }{1:heart,}",
     "words": [
       {
         "roman": "bhakta",

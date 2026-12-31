@@ -2543,7 +2543,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kuntāyudhaṃ triśūlaṃ ca śārṅgam āyudham uttamam",
-    "english": "{0:the weapon-}{1:spear }{3:and }{2:the trident, }{4:and Śārṅga the bow, }{6:finest }{5:of weapons:}",
+    "english": "{1:the weapon-}{0:spear }{3:and }{2:the trident, }{4:and Śārṅga the bow, }{6:finest }{5:of weapons:}",
     "words": [
       {
         "roman": "kunt",

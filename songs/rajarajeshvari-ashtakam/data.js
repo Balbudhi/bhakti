@@ -1869,7 +1869,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gāyatrī praṇavākṣarāmṛtarasaḥ pūrṇānusandhīkṛtā",
-    "english": "{0:Gāyatrī, }{4:the nectar }{3:essence }{2:of the syllable }{1:Oṃ, }{7:brought into }{5:full }{6:contemplation,}",
+    "english": "{0:Gāyatrī, }{3:the nectar }{4:essence }{2:of the syllable }{1:Oṃ, }{7:brought into }{5:full }{6:contemplation,}",
     "words": [
       {
         "roman": "gāyatrī",

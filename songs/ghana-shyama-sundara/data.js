@@ -31,7 +31,8 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "writerAttribution": "Poet (Marathi original)"
+  "writerAttribution": "Poet (Marathi original)",
+  "sourceNote": "This Hindi song takes its opening address from Honājī Bāḷā’s Marathi dawn hymn."
 };
 
 window.SONG_LINES = {

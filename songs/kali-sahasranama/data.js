@@ -14567,7 +14567,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ugracaṇḍeśvarī vīrajananī vīrasundarī",
-    "english": "{0:Fierce }{1:sovereign }{2:of wrath, }{4:birth-giver }{3:of heroes, }{5:the heroes’ }{6:beauty,}",
+    "english": "{0:Fierce }{2:sovereign }{1:of wrath, }{4:birth-giver }{3:of heroes, }{5:the heroes’ }{6:beauty,}",
     "words": [
       {
         "roman": "ugra",

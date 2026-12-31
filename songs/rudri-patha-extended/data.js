@@ -22999,7 +22999,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā bher māro mo eṣāṃ kiñcanāmamat",
-    "english": "{1:frighten }{0:none, }{3:harm }{2:none, }{4:and let not }{6:one }{5:of them }{7:fall ill }{8:at all.}",
+    "english": "{1:frighten }{0:none, }{3:harm }{2:none, }{4:and let not }{6:one }{5:of them }{8:fall ill }{7:at all.}",
     "words": [
       {
         "roman": "mā",

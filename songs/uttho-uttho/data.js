@@ -33,7 +33,8 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
-  "writerAttribution": "Poet (Marathi original)"
+  "writerAttribution": "Poet (Marathi original)",
+  "sourceNote": "A Hindi adaptation of Giridhar’s Marathi dawn hymn Uṭhā Uṭhā Sakal Jan."
 };
 
 window.SONG_LINES = {

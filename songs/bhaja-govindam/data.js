@@ -37,6 +37,7 @@ window.SONG_META = {
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
   "imageNotes": {
+    "v1-b": "In the story, a grammarian is studying ḍukṛñ karaṇe, the entry for the root kṛ, “to do.” The hymn gives him another phrase to repeat, “Adore Govinda!”",
     "v22-b": "Why leave even merit behind? In his commentary on the Muṇḍaka Upaniṣad, Śaṅkara explains that both good and bad deeds can bind a person to rebirth."
   }
 };

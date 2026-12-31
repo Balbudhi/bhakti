@@ -20,6 +20,9 @@ window.SONG_META = {
     "Rama Rama Ratte",
     "Papon Rama Rama"
   ],
+  "imageNotes": {
+    "hey-raghurai-aa-bhi-jaao": "Nain bichhāye, “eyes spread out,” can mean watching for someone you love or welcoming them. The eyes that would not blink now line the very road the singers clear for Rāma."
+  },
   "audioSources": [
     {
       "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v1/rama-rama-ratte-ratte.webm",
@@ -221,7 +224,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Pyāse haĩ bas tere daras ke nām japte jāte haĩ",
-    "english": "{0,1:Thirsty }{2:only }{5:for }{3:the sight }{4:of You, }{8,9:they go on }{7:repeating }{6:Your name.}",
+    "english": "{0,1:Thirsty }{2:only }{5:for }{4:the sight }{3:of You, }{8,9:they go on }{7:repeating }{6:Your name.}",
     "words": [
       {
         "roman": "Pyāse",

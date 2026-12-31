@@ -77,7 +77,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "samprasthitaṃ dīrghavicāramārgeṣu",
-    "english": "{0:I have set out }{3:on the long }{1:roads }{2:of inquiry}",
+    "english": "{0:I have set out }{3:on the }{1:long }{3:roads }{2:of inquiry}",
     "words": [
       {
         "roman": "samprasthitaṃ",

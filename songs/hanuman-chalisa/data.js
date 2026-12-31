@@ -179,7 +179,7 @@ window.SONG_META = {
             }
           ],
           "roman": "saba para rāma rāya siratājā । tina ke kāja sakala tuma sājā ॥",
-          "english": "{2:Rama,}{3: the king,}{4: crowned above}{1: all—}{9:you}{10: accomplished}{8: all}{5,6: his}{7: tasks.}",
+          "english": "{2:Rama,}{3: the king,}{4: crowned}{1: above}{0: all—}{9:you}{10: accomplished}{8: all}{5,6: his}{7: tasks.}",
           "wordEdits": {
             "3": {
               "roman": "rāya",
@@ -947,7 +947,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rāma dūta atulita bala dhāmā । añjani-putra pavanasuta nāmā ॥",
-    "english": "{1:Messenger}{0: of Rāma,}{4: house}{2: of strength}{3: beyond measure,}{5: Añjanī’s son,}{7: known as}{6: Pavanasuta,}",
+    "english": "{1:Messenger}{0: of Rāma,}{4: house}{3: of strength}{2: beyond measure,}{5: Añjanī’s son,}{7: known as}{6: Pavanasuta,}",
     "words": [
       {
         "roman": "rāma",

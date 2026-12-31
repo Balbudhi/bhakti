@@ -16246,6 +16246,9 @@ window.BHAKTI_SONGS = [
       "M. S. Subbulakshmi",
       "Radha Viswanathan"
     ],
+    "sectionPoets": [
+      "Prativādi Bhayaṅkaram Aṇṇan"
+    ],
     "subtitle": "Viṣṇu",
     "queueNumber": 921
   },
@@ -36007,4 +36010,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "aed743602fa5801fe1d0a860316cf63eee412589550515b487e227f03c7a2d0e";
+window.BHAKTI_SHUFFLE_REVISION = "38baac745a7850359f2c436c05455d8be3e3b60f8b1b05f0d2ffc5afec899128";

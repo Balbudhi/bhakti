@@ -516,7 +516,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "garima śrīvēṃkaṭēśa ghanasaṃpadatōḍi",
-    "english": "{0:Majestic}{1: Śrī}{2: Veṅkaṭeśa,}{5: with}{3: riches}{4: in abundance,}",
+    "english": "{0:Majestic}{1: Śrī}{2: Veṅkaṭeśa,}{5: with}{4: riches}{3: in abundance,}",
     "words": [
       {
         "roman": "garima",

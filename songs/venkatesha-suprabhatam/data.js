@@ -50,6 +50,23 @@ window.SONG_META = {
   "timingStatus": "start-only-reviewed",
   "translationStatus": "gloss-derived literal",
   "sourceStatus": "reviewed",
+  "sectionNotices": [
+    {
+      "sequenceIndex": 133,
+      "title": "Śrī Veṅkaṭeśa Stotram",
+      "poet": "Prativādi Bhayaṅkaram Aṇṇan"
+    },
+    {
+      "sequenceIndex": 185,
+      "title": "Śrī Veṅkaṭeśa Prapattiḥ",
+      "poet": "Prativādi Bhayaṅkaram Aṇṇan"
+    },
+    {
+      "sequenceIndex": 265,
+      "title": "Śrī Veṅkaṭeśa Maṅgalam",
+      "poet": "Prativādi Bhayaṅkaram Aṇṇan"
+    }
+  ],
   "imageNotes": {
     "s1-a": "In Vālmīki’s Rāmāyaṇa the sage Viśvāmitra wakes the young Rāma with these words. The morning hymn at Veṅkaṭa opens with the very same call.",
     "s3-b": "The Bhāgavata tells how Śrī chose Viṣṇu and he made his breast her home. Later in this recitation her saffron leaves its red trace on his dark skin.",
