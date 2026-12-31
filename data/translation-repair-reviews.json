@@ -1686044,7 +1686044,7 @@
     "rudri-patha-extended": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Checked the opening meditation and installation of the gods, the repeated wish for goodwill, and the invocations of Rudra through protection, praise and release. Compared the Taittirīya commentary with the parallel Vājasaneyi prayers. The metal names do not identify specific alloys securely. Correct the English tap links while keeping the words, their meanings and the visible translation intact."
+        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Checked the opening meditation and installation of the gods, the repeated wish for goodwill, and the invocations of Rudra through protection, praise and release. Compared the Taittirīya commentary with the parallel Vājasaneyi prayers. The metal names do not identify specific alloys securely. Correct the English tap links while keeping the words, their meanings and the visible translation intact. Preserve both divine names in the closing plea and explain the form of the prayer for protection against Death."
       },
       "beforeLines": {
         "ga3": {
@@ -1689499,7 +1689499,7 @@
             }
           ],
           "roman": "oṃ namo bhagavate rudrāya viṣṇave mṛtyur me pāhi",
-          "english": "{0:Oṃ, }{1:homage }{2:to the Blessed }{3:Rudra, }{4:the all-pervading; }{7:guard }{6:me }{5:from Death.}",
+          "english": "{0:Oṃ, }{1:homage }{2:to the Blessed }{3:Rudra, }{4:to Viṣṇu. }{7:Guard }{6:me }{5:from Death.}",
           "words": [
             {
               "roman": "oṃ",
@@ -1689533,7 +1689533,7 @@
             },
             {
               "roman": "mṛtyur",
-              "gloss": "from Death: read as ablative",
+              "gloss": "from Death: nominative mṛtyuḥ used for the ablative mṛtyoḥ",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -1690290,7 +1690290,7 @@
         "y9": "Keep the fourfold verse movement in English in y8–9. Identify Śaṅkara within the repeated maker pairing.",
         "y10": "Namaḥ śivāya names the addressee directly. Retain the comparative in English and the base sense in the popup.",
         "q1": "Tryambaka from m33 is addressed again in the prayer for release from death.",
-        "q14": "Viṣṇave occurs in apposition to Rudrāya. Record the name with the existing all-pervading sense, without deciding a separate invocation.",
+        "q14": "Viṣṇave occurs in apposition to Rudrāya. Record the name with the existing all-pervading sense, without deciding a separate invocation. Sāyaṇa on Taittirīya Āraṇyaka 10.75 addresses Rudra and Viṣṇu in turn and explicitly explains mṛtyuḥ in the sense of mṛtyoḥ. Śrīpati quotes the form with bhagavate and identifies Viṣṇu as the body of Śiva. Keep the name in the salutation, the meaning all-pervading in its popup, and the singular prayer Guard me from Death.",
         "d1": "The second ātmānam belongs to śivātmānam, a description of the person meditated upon, like śrīrudrarūpam. Śiva is the self of that person. The instruction in d17 places the gods in oneself.",
         "c3e": "Sāyaṇa on Taittirīya Saṃhitā 4.7.3 reads viśvam as sarvajanānukūlyam. Compare Mahīdhara on Vājasaneyi Saṃhitā 18.7, sarvānukūlyam. Both requests for goodwill precede honour, unlike viśvam in g9 where everyone in the village is to thrive.",
         "g24": "Śarma is the neuter object of yaccha. Dvibarhāḥ describes the god addressed, as Sāyaṇa supplies tvam in Taittirīya Saṃhitā 4.5.10. Keep the existing twofold strength without attaching it to the shelter.",

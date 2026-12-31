@@ -55,7 +55,8 @@ window.SONG_META = {
     "a1": "In the Aitareya Upaniṣad the gods enter a human body. Fire becomes speech, Wind becomes breath, the Sun becomes sight and the Moon becomes mind.",
     "m1": "Why greet Rudra’s wrath when asking him to heal? Sri Aurobindo sees one power at work as Rudra breaks down what is faulty in us and heals our wounds.",
     "ga3": "The Ṛgvedic verse calls the Lord of Hosts Brahmaṇaspati, Lord of the Word. Sri Aurobindo hears in that Word the power that calls light and the visible world out of darkness.",
-    "q9": "In the Ṛgveda the singer has brought Subandhu’s mind back from Yama, lord of death. Sāyaṇa says the hand is blessed because it touches Subandhu alive again."
+    "q9": "In the Ṛgveda the singer has brought Subandhu’s mind back from Yama, lord of death. Sāyaṇa says the hand is blessed because it touches Subandhu alive again.",
+    "q14": "In the shorter Vedic prayer, Sāyaṇa hears the worshipper asking Rudra and Viṣṇu in turn for protection. Śrīpati quotes the words sung here when he speaks of Viṣṇu as the body of Śiva."
   },
   "sectionNotices": [
     {
@@ -28861,7 +28862,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "oṃ namo bhagavate rudrāya viṣṇave mṛtyur me pāhi",
-    "english": "{0:Oṃ, }{1:homage }{2:to the Blessed }{3:Rudra, }{4:the all-pervading; }{7:guard }{6:me }{5:from Death.}",
+    "english": "{0:Oṃ, }{1:homage }{2:to the Blessed }{3:Rudra, }{4:to Viṣṇu. }{7:Guard }{6:me }{5:from Death.}",
     "words": [
       {
         "roman": "oṃ",
@@ -28895,7 +28896,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "mṛtyur",
-        "gloss": "from Death: read as ablative",
+        "gloss": "from Death: nominative mṛtyuḥ used for the ablative mṛtyoḥ",
         "concept_key": "",
         "preserve_in_english": false
       },

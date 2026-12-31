@@ -36010,4 +36010,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "38baac745a7850359f2c436c05455d8be3e3b60f8b1b05f0d2ffc5afec899128";
+window.BHAKTI_SHUFFLE_REVISION = "7d85db5651eaf5b9226f99c5cdca460340aef25f6f5b69af8ab3ee5dbe971e0f";
