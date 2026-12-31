@@ -45,6 +45,10 @@ function prerenderPublicSite(root) {
     if (!data.SONG_META || !data.SONG_LINES || !Array.isArray(data.SONG_SEQUENCE) || !Array.isArray(data.SONG_TIMINGS)) {
       throw Error(`Incomplete static reader: ${slug}`);
     }
+    // Capture the four JSON values before the renderer runs. Keep source
+    // files readable without sending indentation to every listener.
+    const payload = ['SONG_META', 'SONG_LINES', 'SONG_SEQUENCE', 'SONG_TIMINGS']
+      .map(key => `window.${key} = ${JSON.stringify(data[key])};\n`).join('');
     vm.runInContext(renderer, context, {timeout: 1000});
     // Keep default edition, normalized IAST, notices, names tables and every
     // performed occurrence. Rich word links are attached by the live reader.
@@ -57,7 +61,7 @@ function prerenderPublicSite(root) {
     fs.writeFileSync(page, html);
     // Different recordings may share a title and artist. Bind the directory
     // identity to the checked public copy only, before release hashes are made.
-    fs.appendFileSync(dataPath, `\nwindow.SONG_META.slug = ${JSON.stringify(slug)};\n`);
+    fs.writeFileSync(dataPath, payload + `\nwindow.SONG_META.slug = ${JSON.stringify(slug)};\n`);
   }
 }
 

@@ -71,7 +71,10 @@ class PlaybackLevels(unittest.TestCase):
             levels.apply_to_site(site, media, {'a'*64: row})
             expected = 'https://github.com/owner/repo/releases/download/playback-v1/' + 'b'*64 + '.m4a'
             self.assertEqual(page.read_text(), html.replace(link, expected))
-            self.assertEqual(catalogue.read_text(), text.replace(link, expected).replace('a'*64, 'b'*64))
+            deployed = dict(source, src=expected, sha256='b' * 64)
+            compact = json.dumps([{'slug': 'sample', 'audioSources': [deployed]}], separators=(',', ':'))
+            self.assertEqual(catalogue.read_text(), 'window.BHAKTI_SONGS = ' + compact +
+                             ';\nwindow.REVISION = "unchanged";')
 
     def test_publication_recovery_verifies_remote_content(self):
         # An interrupted upload may already be present on retry.

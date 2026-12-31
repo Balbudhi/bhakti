@@ -76,6 +76,10 @@ function setup(){
     assert.equal(recovery.classList.contains('song-card-link'),false,'Recovery bypasses SPA card interception');
     assert.equal(status.hidden,false);
     assert.equal(app.timers.size,0,'The recovery action stays available');
+    run('showStatus("This recording is unavailable")');
+    run('showStatus("No playable songs remain")');
+    assert.equal(status.querySelector('a'),recovery,'Late playback failures cannot remove a navigation retry');
+    assert.equal(app.timers.size,0,'The retry stays usable until navigation');
     assert.equal(app.audioSelections.length,selections+1,'Only the existing requested song switch touches audio');
     assert.equal(context.view,'library','Failed navigation keeps current view');
     assert.deepEqual(app.mounted,[],'Failed data never replaces current reader');

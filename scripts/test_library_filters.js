@@ -434,6 +434,33 @@ test('narrowing results leaves hidden rows and the relative order of surviving m
   }
 });
 
+test('a change of rank moves only the outlier and preserves the other focused rows', () => {
+  // One interior match drops from first in browse order to last in search.
+  // Moving the entire intervening block would also remove its focused link.
+  const app = mount(['Blue Lotus', 'Lotus', 'Lotus bud', 'Lotus flower'].map((title, i) => ({
+    title, slug: String(i), singer: String.fromCharCode(65 + i), languageTags: [], subjectTags: [],
+  })));
+  const { defaultView } = app.root.ownerDocument;
+  const changes = new defaultView.MutationObserver(() => {});
+  const original = app.list.cards;
+  const link = original[2].querySelector('a');
+  link.focus();
+  changes.observe(app.list, { childList: true });
+  try {
+    for (const [query, order] of [['lotus', [1, 2, 3, 0]], ['', [0, 1, 2, 3]]]) {
+      app.search.value = query;
+      app.search.dispatchEvent(new defaultView.Event('input'));
+      assert.deepEqual(app.list.cards.map(card => original.indexOf(card)), order);
+      assert.equal(app.getFocused(), link);
+      const moved = changes.takeRecords().flatMap(change => [...change.addedNodes]);
+      assert.deepEqual(moved.map(card => original.indexOf(card)), [0]);
+    }
+  } finally {
+    changes.disconnect();
+    defaultView.close();
+  }
+});
+
 test('one shared menu targets the selected row without multiplying hidden controls', () => {
   const app = mount();
   assert.equal(app.list.querySelectorAll('[role="menu"]').length, 1);

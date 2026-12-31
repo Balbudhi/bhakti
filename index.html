@@ -28,6 +28,8 @@
 </head>
 <body data-app-view="library">
   <main class="library-page" id="libraryView">
+    <h1 class="sr-only">Bhakti — Devotional Songs, Lyrics and Translations</h1>
+    <button class="skip-to-search" id="skipToSearch" type="button" hidden>Skip to search</button>
     <button class="about-toggle" id="aboutToggle" type="button" aria-label="About these songs" aria-expanded="false" aria-controls="aboutPanel">?</button>
     <aside class="about-panel" id="aboutPanel" aria-labelledby="aboutHeading" hidden>
       <button class="about-close" id="aboutClose" type="button" aria-label="Close">×</button>
@@ -53,7 +55,7 @@
         <span class="preface-source preface-token" data-word-i="13" role="button" tabindex="0">कोटि-कोटि</span>
         <span class="preface-source preface-token" data-word-i="14" role="button" tabindex="0">प्रणाम</span>।
       </p>
-      <p class="library-invocation-roman" aria-label="Roman transliteration">
+      <p class="library-invocation-roman" lang="hi-Latn">
         <button class="preface-word preface-token" type="button" data-word-i="0" data-gloss="these">In</button>
         <button class="preface-word preface-token" type="button" data-word-i="1" data-gloss="bhajans">bhajanoṃ</button>
         <button class="preface-word preface-token" type="button" data-word-i="2" data-gloss="of">ke</button>
@@ -82,8 +84,8 @@
       </p>
       <div class="preface-tooltip" id="prefaceTooltip" role="tooltip" hidden></div>
     </section>
-    <div class="library-search-row">
-      <label class="song-search"><span class="sr-only">Search songs</span><input id="songSearch" type="search" placeholder="Search songs" autocomplete="off"></label>
+    <div class="library-search-row" role="search">
+      <label class="song-search"><span class="sr-only">Search songs</span><input id="songSearch" type="search" aria-controls="songList" placeholder="Search songs" autocomplete="off"></label>
       <button id="filterToggle" class="filter-toggle" type="button" aria-expanded="false" aria-controls="tagFilters" title="Filter by subject, language, poet or singer">
         <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9m4 0h3M4 17h3m4 0h9M13 4v6M7 14v6"/></svg><span>Filter</span><span id="filterCount" hidden></span>
       </button>
@@ -92,7 +94,8 @@
       </button>
     </div>
     <nav id="tagFilters" class="tag-filters" aria-label="Filter songs by tag" hidden></nav>
-    <div id="songList" class="song-list" aria-label="Songs" aria-live="polite"></div>
+    <p id="songResultsStatus" class="sr-only" role="status"></p>
+    <div id="songList" class="song-list" role="region" aria-label="Songs"></div>
   </main>
   <div class="audio-player" id="audioPlayer" hidden>
     <a class="song-home app-view-toggle" id="appViewToggle" href="/" aria-label="Browse songs" title="Browse songs">

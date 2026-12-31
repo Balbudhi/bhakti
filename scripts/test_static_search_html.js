@@ -28,7 +28,8 @@ try {
     SONG_LINES:{a:{source:'हमारा घर',roman:'hamārā ghara',english:'LegacyTranslationNeedle',words:[{roman:'hamārā',gloss:'our'},{roman:'ghara',gloss:'home'}]},
       unused:{source:'UnperformedNeedle',roman:'unused',english:'unused'}},
     SONG_SEQUENCE:[{ref:'a',section:'refrain'},{ref:'a',section:'verse'}],SONG_TIMINGS:[{start:1},{start:4}]};
-  const data = Object.entries(reader).map(([key,value])=>'window.'+key+'='+JSON.stringify(value)+';').join('\n');
+  reader.SONG_META.subtitle = 'A  phrase "quoted" with >   < and a newline\nkept.';
+  const data = Object.entries(reader).map(([key,value])=>'window.'+key+'='+JSON.stringify(value,null,2)+';').join('\n');
   fs.writeFileSync(path.join(fixture,'songs/example/data.js'),data);
   fs.mkdirSync(path.join(fixture,'songs/other'));
   fs.copyFileSync(path.join(fixture,'songs/example/index.html'),path.join(fixture,'songs/other/index.html'));
@@ -42,6 +43,17 @@ try {
   assert.equal(home.window.document.querySelectorAll('#songList a[href="/songs/example/"]').length,1,'raw HTML must link every public song');
   assert.equal(home.window.document.querySelector('[data-song-slug="example"] .library-song-title').textContent,'Example <song>');
   assert.equal(home.window.document.querySelector('[data-song-slug="example"] .credit').textContent, "Kabīr · Singer");
+  const trigger=home.window.document.querySelector('[data-queue-choices="example"]');
+  assert.equal(trigger.childElementCount,0,'the 926 playlist buttons share a CSS icon');
+  assert.equal(trigger.getAttribute('aria-label'),'Playlist options for Example <song>, Kabīr · Singer');
+  assert.equal(home.window.document.querySelector('.song-card').childNodes.length,2,
+    'no extra per-row formatting nodes');
+  const delivered=fs.readFileSync(path.join(fixture,'_site/songs/example/data.js'),'utf8');
+  const readerCopy={window:{}};
+  require('node:vm').runInNewContext(delivered,readerCopy);
+  assert.deepEqual(JSON.parse(JSON.stringify(readerCopy.window)), reader);
+  assert.ok(delivered.length < data.length, 'only the release copy loses formatting');
+  assert.equal(fs.readFileSync(path.join(fixture,'songs/example/data.js'),'utf8'),data);
   const html=fs.readFileSync(path.join(fixture,'_site/songs/example/index.html'),'utf8');
   song=new JSDOM(html,{runScripts:'outside-only',url:'https://bhakti.eeshan.xyz/songs/example/'});
   const labels = [...song.window.document.querySelectorAll(".line-seek")].map(b => b.getAttribute("aria-label"));

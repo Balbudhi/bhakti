@@ -316,6 +316,9 @@
   };
 
   const showStatus = (message, action = null) => {
+    // Media errors often arrive after a failed navigation. Preserve the
+    // actionable link until the next navigation or a newer recovery action.
+    if (!action && !status.hidden && status.querySelector("a")) return;
     clearTimeout(statusTimer);
     status.textContent = message;
     status.hidden = false;

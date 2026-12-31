@@ -219,4 +219,5 @@ def apply_to_site(site: Path, media: dict, records: dict) -> None:
                 raise ValueError(f'{slug}: mismatched reader sources')
             reader.write_text(payload[:offset] + json.dumps(active, indent=2) + payload[stop:])
         page.write_text(html)
-    catalogue.write_text(text[:start] + json.dumps(songs, indent=2, ensure_ascii=False) + text[end:])
+    compact = json.dumps(songs, separators=(',', ':'), ensure_ascii=False, allow_nan=False)
+    catalogue.write_text(text[:start] + compact + text[end:])

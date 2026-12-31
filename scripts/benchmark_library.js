@@ -7,6 +7,8 @@
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
+const { isDeepStrictEqual } = require("node:util");
+const vm = require("node:vm");
 const { JSDOM } = require("jsdom");
 
 const singer = "Shruti Sadolikar";
@@ -23,6 +25,14 @@ function readSite(directory) {
     catalogue: read("data/songs.js"), library: read("assets/library.js"),
     index: JSON.parse(read("data/search-index.json")), mounts: [], inputs: [],
   };
+}
+
+// Assembly may compact JSON without changing a song or the paired shuffle
+// revision. Compare everything the catalogue exports in the same JS realm.
+function catalogueValues(source) {
+  const context = { window: {} };
+  vm.runInNewContext(source, context);
+  return structuredClone(context.window);
 }
 
 async function run(site, check) {
@@ -85,11 +95,15 @@ async function main() {
   const sites = (directories.length ? directories : [path.resolve(__dirname, "../_site")]).map(readSite);
   let reference;
   for (const site of sites) {
-    assert.ok(site.catalogue === sites[0].catalogue, "Use the same catalogue in both builds");
-    assert.deepEqual(site.index, sites[0].index, "Use the same lyric index in both builds");
+    // Avoid constructing a full assertion diff for large, unrelated releases.
+    if (site.catalogue !== sites[0].catalogue) {
+      assert.ok(isDeepStrictEqual(catalogueValues(site.catalogue), catalogueValues(sites[0].catalogue)),
+        "Use the same catalogue and shuffle revision in both builds");
+    }
+    assert.ok(isDeepStrictEqual(site.index, sites[0].index), "Use the same lyric index in both builds");
     const rows = await run(site, true);
     reference ??= rows;
-    assert.deepEqual(rows, reference, "The builds displayed different results");
+    assert.ok(isDeepStrictEqual(rows, reference), "The builds displayed different results");
   }
   // Alternate build order to reduce bias from background work or a warming CPU.
   for (let i = 0; i < 8; i++) {

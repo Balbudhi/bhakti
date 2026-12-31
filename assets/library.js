@@ -593,9 +593,12 @@
       preface.querySelectorAll(".preface-token.is-hi").forEach(candidate => candidate.classList.remove("is-hi"));
       tooltip.hidden = true;
     };
-    preface.addEventListener("pointerover", event => {
+    // Revealing the library can send pointerover without any mouse motion.
+    // Wait for a real move and only measure a new preview once.
+    preface.addEventListener("pointermove", event => {
+      if (sticky || event.pointerType === "touch") return;
       const token = event.target.closest(".preface-token");
-      if (token && !sticky && event.pointerType !== "touch"
+      if (token && !token.classList.contains("is-hi")
           && window.matchMedia?.("(hover: hover) and (pointer: fine)").matches) show(token);
     });
     preface.addEventListener("pointerout", event => {
@@ -662,28 +665,64 @@
     listRoot.innerHTML = orderedSongs.map(song => {
       const names = catalogueNames(song);
       const label = escapeHtml([song.title, names].filter(Boolean).join(", "));
-      return `
-        <article class="song-card" data-song-slug="${escapeHtml(song.slug)}">
-          <a class="song-card-link" href="/songs/${encodeURIComponent(song.slug)}/" aria-label="Open ${label}">
-            <span class="song-copy">
-              <span class="library-song-title">${escapeHtml(song.title)}</span>
-              ${names ? `<span class="credit">${escapeHtml(names)}</span>` : ""}
-            </span>
-            <span class="tags" aria-label="${escapeHtml([...(song.subjectTags || []), ...(song.languageTags || [])].join(", "))}">
-              ${(song.subjectTags || []).map(tag => `<span class="subject-tag">${escapeHtml(tag)}</span>`).join("")}
-              ${(song.languageTags || []).map(tag => `<span class="language-tag">${escapeHtml(tag)}</span>`).join("")}
-            </span>
-          </a>
-          <button class="song-actions-trigger" type="button" data-queue-choices="${escapeHtml(song.slug)}" aria-haspopup="menu" aria-expanded="false" aria-controls="library-queue-choices" aria-label="Playlist options for ${label}" title="Playlist options">
-            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>
-          </button>
-        </article>`;
+      const title = escapeHtml(song.title);
+      const slug = escapeHtml(song.slug);
+      const credit = names ? `<span class="credit">${escapeHtml(names)}</span>` : "";
+      const subjects = song.subjectTags || [];
+      const languages = song.languageTags || [];
+      const tags = escapeHtml([...subjects, ...languages].join(", "));
+      // No formatting nodes between elements. This markup is repeated for
+      // every song in the initial document and in the offline fallback.
+      return `<article class="song-card" data-song-slug="${slug}">`
+        + `<a class="song-card-link" href="/songs/${encodeURIComponent(song.slug)}/" aria-label="Open ${label}">`
+        + `<span class="song-copy"><span class="library-song-title">${title}</span>${credit}</span>`
+        + `<span class="tags" aria-label="${tags}">`
+        + subjects.map(tag => `<span class="subject-tag">${escapeHtml(tag)}</span>`).join("")
+        + languages.map(tag => `<span class="language-tag">${escapeHtml(tag)}</span>`).join("")
+        + `</span></a>`
+        + `<button class="song-actions-trigger" type="button" data-queue-choices="${slug}"`
+        + ` aria-haspopup="menu" aria-expanded="false" aria-controls="library-queue-choices"`
+        + ` aria-label="Playlist options for ${label}" title="Playlist options"></button></article>`;
     }).join("") + `<p class="library-empty" hidden>No songs match. Try changing your search or filters.</p>
           <div class="song-queue-actions" role="menu" aria-label="Playlist options" id="library-queue-choices" hidden>
             <button class="song-queue-choice" role="menuitem" tabindex="-1" type="button" data-add-to-queue="" data-queue-position="next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 10 7-10 7zM19 5v14"/></svg>Play next</button>
             <button class="song-queue-choice" role="menuitem" tabindex="-1" type="button" data-add-to-queue="" data-queue-position="end"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 11h12M4 16h7M17 14v7M13.5 17.5h7"/></svg>Add to end</button>
           </div>`;
     return indexCards();
+  };
+
+  // Keep a longest increasing subsequence of the desired ranks in DOM order.
+  // Those cards can stay put, and every other visible card moves exactly once.
+  const updateCards = (list, cardsBySlug, visibleSongs, end) => {
+    const cards = visibleSongs.map(song => cardsBySlug.get(song.slug));
+    const ranks = new Map(cards.map((card, rank) => [card, rank]));
+    for (const card of cardsBySlug.values()) {
+      const hidden = !ranks.has(card);
+      if (card.hidden !== hidden) card.hidden = hidden;
+    }
+    if (cards.length < 2) return;
+
+    // tails[i] is the smallest final rank for a subsequence of length i+1.
+    // Save its predecessor before a later card replaces that tail.
+    const tails = [], previous = [];
+    for (let card = list.firstElementChild; card; card = card.nextElementSibling) {
+      const rank = ranks.get(card);
+      if (rank === undefined) continue;
+      let low = 0, high = tails.length;
+      while (low < high) {
+        const mid = (low + high) >>> 1;
+        if (tails[mid] < rank) low = mid + 1;
+        else high = mid;
+      }
+      previous[rank] = tails[low - 1];
+      tails[low] = rank;
+    }
+    if (tails.length === cards.length) return;
+    let keep = tails.at(-1);
+    for (let rank = cards.length - 1; rank >= 0; rank--) {
+      if (rank === keep) keep = previous[rank];
+      else list.insertBefore(cards[rank], cards[rank + 1] || end);
+    }
   };
 
   const mount = (root = document) => {
@@ -709,6 +748,12 @@
     const shuffleButton = root.querySelector("#shuffleVisible");
     const filterToggle = root.querySelector("#filterToggle");
     const filterCount = root.querySelector("#filterCount");
+    const resultsStatus = root.querySelector("#songResultsStatus");
+    const skip = root.querySelector("#skipToSearch");
+    if (skip) {
+      skip.hidden = false;
+      skip.addEventListener("click", () => search.focus());
+    }
     const aboutHeading = root.querySelector("#aboutHeading");
     if (aboutHeading) aboutHeading.textContent = `About these ${songs.length} songs`;
 
@@ -766,13 +811,28 @@
     const queueChoices = [...queueMenu.querySelectorAll("[role=menuitem]")];
     let menuTrigger = null;
 
-    // Typing and the deferred lyric response never change the selected tags.
-    const renderFilters = () => {
-      filters.querySelectorAll(".tag-filter").forEach(button => {
-        const facet = facets.find(item => item.kind === button.dataset.kind || item.all === button.dataset.kind);
-        const pressed = button.dataset.kind === facet.all ? !facet.selected.size : facet.selected.has(button.dataset.tag);
-        if (button.getAttribute("aria-pressed") !== String(pressed)) button.setAttribute("aria-pressed", String(pressed));
-      });
+    // The initial markup already has the right pressed states. Index a row
+    // only when a selection needs it, then reuse its mounted buttons.
+    const controlsFor = facet => {
+      if (!facet.controls) {
+        const row = filters.children[facets.indexOf(facet)];
+        const [reset, ...choices] = row.querySelectorAll(".tag-filter");
+        const buttons = new Map(choices.map(button => [button.dataset.tag, button]));
+        facet.controls = { reset, buttons };
+      }
+      return facet.controls;
+    };
+    const renderFilters = (changed = facets) => {
+      for (const facet of changed) {
+        const { selected } = facet;
+        const { reset, buttons } = controlsFor(facet);
+        const all = String(!selected.size);
+        if (reset.getAttribute("aria-pressed") !== all) reset.setAttribute("aria-pressed", all);
+        for (const [tag, button] of buttons) {
+          const pressed = String(selected.has(tag));
+          if (button.getAttribute("aria-pressed") !== pressed) button.setAttribute("aria-pressed", pressed);
+        }
+      }
       const selections = facets.flatMap(facet => [...facet.selected]);
       if (filterCount) {
         filterCount.textContent = String(selections.length);
@@ -798,41 +858,31 @@
       const terms = phrases.flatMap(form => form.split(" ")).filter(term => term.length >= 3);
       for (const update of passages) update(phrases, terms);
       const focused = listRoot.contains(document.activeElement) ? document.activeElement : null;
-      const visibleSlugs = new Set(visibleSongs.map(song => song.slug));
-      for (const [slug, card] of cardsBySlug) {
-        const hidden = !visibleSlugs.has(slug);
-        if (card.hidden !== hidden) card.hidden = hidden;
-      }
-      // Only visible rows have a required order. Leave hidden rows in place
-      // until they reappear, even when a search narrows to zero results.
-      let position = listRoot.firstElementChild;
-      for (const song of visibleSongs) {
-        while (position.hidden) position = position.nextElementSibling;
-        const card = cardsBySlug.get(song.slug);
-        if (card !== position) listRoot.insertBefore(card, position);
-        position = card.nextElementSibling;
-      }
+      updateCards(listRoot, cardsBySlug, visibleSongs, emptyMessage);
       if (focused?.closest(".song-card")?.hidden) {
         // An exact lyric match can replace a focused spelling suggestion.
         search.focus({preventScroll: true});
       } else if (focused && document.activeElement !== focused) {
         focused.focus({preventScroll: true});
       }
-      emptyMessage.hidden = visibleSongs.length > 0;
-      emptyMessage.textContent = query && lyricSearch.status === "loading"
+      const count = visibleSongs.length;
+      if (emptyMessage.hidden !== (count > 0)) emptyMessage.hidden = count > 0;
+      const message = query && lyricSearch.status === "loading"
         ? "No songs match your search or filters yet. Searching lyrics…"
         : query && lyricSearch.status === "error"
           ? "No songs match your search or filters. Lyrics are unavailable; edit your search to retry."
           : "No songs match. Try changing your search or filters.";
+      if (emptyMessage.textContent !== message) emptyMessage.textContent = message;
+      if (resultsStatus) {
+        const status = count ? (count === 1 ? "1 song" : `${count} songs`) : message;
+        if (resultsStatus.textContent !== status) resultsStatus.textContent = status;
+      }
 
       if (shuffleButton) {
-        shuffleButton.disabled = !visibleSongs.length;
-        shuffleButton.setAttribute("aria-label", visibleSongs.length
-          ? `Shuffle ${visibleSongs.length} visible songs`
-          : "No visible songs to shuffle");
-        shuffleButton.title = visibleSongs.length
-          ? `Shuffle ${visibleSongs.length} visible songs`
-          : "No visible songs to shuffle";
+        const label = count ? `Shuffle ${count} visible songs` : "No visible songs to shuffle";
+        if (shuffleButton.disabled !== !count) shuffleButton.disabled = !count;
+        if (shuffleButton.getAttribute("aria-label") !== label) shuffleButton.setAttribute("aria-label", label);
+        if (shuffleButton.title !== label) shuffleButton.title = label;
       }
       root.dispatchEvent(new CustomEvent("bhakti:visible-songs", {
         bubbles: true,
@@ -848,7 +898,7 @@
       if (!facet) return;
       if (kind === facet.all) facet.selected.clear();
       else facet.selected.has(tag) ? facet.selected.delete(tag) : facet.selected.add(tag);
-      renderFilters();
+      renderFilters([facet]);
       render();
     });
     let awaitingLyrics = false;
@@ -958,10 +1008,9 @@
     const controller = Object.freeze({
       render: searchChanged,
       selectFilter(kind, tag) {
-        const button = [...filters.querySelectorAll(".tag-filter")].find(
-          b => b.dataset.kind === kind && b.dataset.tag === tag);
         const facet = facets.find(item => item.kind === kind);
-        if (!button || !facet) return;
+        const button = facet && controlsFor(facet).buttons.get(tag);
+        if (!button) return;
         search.value = "";
         for (const item of facets) item.selected.clear();
         facet.selected.add(tag);
@@ -977,7 +1026,7 @@
       getVisibleSongs: () => [...visibleSongs],
     });
     controllers.set(root, controller);
-    renderFilters();
+    renderFilters([]);
     searchChanged();
     return controller;
   };

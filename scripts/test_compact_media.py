@@ -77,7 +77,8 @@ class CompactMedia(unittest.TestCase):
             records = json.loads((site/levels.MANIFEST).read_text())
             levels.apply_to_site(site,data,records)
             self.assertEqual((page/'index.html').read_text(),html)
-            self.assertEqual((site/'data/songs.js').read_text(),text)
+            compact = json.dumps([{'slug':'example','audioSources':[entry]}],separators=(',',':'))
+            self.assertEqual((site/'data/songs.js').read_text(),'window.BHAKTI_SONGS = '+compact+';')
             records[master]['sha256']='0'*64
             (site/levels.MANIFEST).write_text(json.dumps(records))
             with self.assertRaises(ValueError):

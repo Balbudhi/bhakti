@@ -110,11 +110,14 @@ main {
   -webkit-tap-highlight-color: transparent;
 }
 
-.preface-token:focus-visible,
 .preface-token.is-hi {
   background: rgba(244, 234, 208, 0.08);
   box-shadow: 0 0 0 1px rgba(244, 234, 208, 0.60);
-  outline: none;
+}
+
+.preface-token:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 1px;
 }
 
 .library-invocation-english {
@@ -361,11 +364,28 @@ main {
   clip: rect(0, 0, 0, 0);
   clip-path: inset(50%);
   height: 1px;
+  margin: 0;
   overflow: hidden;
   position: absolute;
   white-space: nowrap;
   width: 1px;
 }
+
+/* Bypass the individually focusable preface words without shifting the page. */
+.skip-to-search {
+  position: absolute;
+  inset: 5px auto auto 4px;
+  min-height: 44px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  font: 500 12px/1 Inter, sans-serif;
+  cursor: pointer;
+}
+.skip-to-search:not(:focus) { clip-path: inset(50%); }
+.skip-to-search:active { opacity: 0.76; }
 
 .song-list { border-top: 1px solid var(--line); }
 
@@ -405,6 +425,9 @@ main {
   outline: none;
   box-shadow: inset 2px 0 var(--ink);
 }
+@media (forced-colors: active) {
+  .song-card-link:focus-visible { outline: 2px solid Highlight; outline-offset: -2px; }
+}
 @media (hover: hover) and (pointer: fine) {
   .song-card-link:hover { color: var(--red-dark); }
 }
@@ -426,6 +449,25 @@ main {
   cursor: pointer;
   opacity: 0.66;
   transition: color 140ms ease, border-color 140ms ease, background-color 140ms ease, opacity 140ms ease, transform 120ms ease;
+}
+
+/* A single shared vector keeps four SVG nodes out of every song card.
+   The button label supplies its accessible name with or without CSS. */
+.song-actions-trigger::after {
+  content: "⋯";
+  width: 17px;
+  height: 17px;
+  line-height: 1;
+}
+@supports (mask-image: none) or (-webkit-mask-image: none) {
+  .song-actions-trigger::after {
+    content: "";
+    --ellipsis: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='5' cy='12' r='1.6'/%3E%3Ccircle cx='12' cy='12' r='1.6'/%3E%3Ccircle cx='19' cy='12' r='1.6'/%3E%3C/svg%3E");
+    background-color: currentColor;
+    -webkit-mask: var(--ellipsis) center / contain no-repeat;
+    mask: var(--ellipsis) center / contain no-repeat;
+    forced-color-adjust: none;
+  }
 }
 
 .song-actions-trigger:focus-visible {
@@ -528,7 +570,7 @@ main {
   .song-card { grid-template-columns: minmax(0, 1fr) 58px; }
   .song-card-link { gap: 48px; padding: 36px 20px; }
   .song-actions-trigger { width: 52px; height: 52px; }
-  .song-actions-trigger svg { width: 27px; height: 27px; }
+  .song-actions-trigger::after { width: 27px; height: 27px; }
   .song-copy { gap: 10px; }
   .library-song-title { font-size: clamp(48px, 3.25vw, 66px); }
   .credit { font-size: 24px; }
@@ -567,7 +609,7 @@ main {
   }
 
   .song-actions-trigger { width: 42px; height: 42px; }
-  .song-actions-trigger svg { width: 19px; height: 19px; }
+  .song-actions-trigger::after { width: 19px; height: 19px; }
 
   .library-song-title { font-size: 29px; }
 
@@ -581,7 +623,7 @@ main {
 @media (min-width: 601px) and (max-width: 1100px) {
   .song-card { grid-template-columns: minmax(0, 1fr) 48px; }
   .song-actions-trigger { width: 42px; height: 42px; }
-  .song-actions-trigger svg { width: 20px; height: 20px; }
+  .song-actions-trigger::after { width: 20px; height: 20px; }
 }
 
 /* Song actions float beside their trigger without changing catalogue geometry. */
@@ -614,10 +656,10 @@ main {
   cursor: pointer;
 }
 .song-queue-choice svg { width: 18px; height: 18px; flex: 0 0 18px; opacity: .75; }
-.song-queue-choice:focus-visible { background: rgba(244,234,208,.09); outline: 1px solid var(--line); outline-offset: -1px; }
 @media (hover: hover) and (pointer: fine) {
   .song-queue-choice:hover { background: rgba(244,234,208,.09); outline: 1px solid var(--line); outline-offset: -1px; }
 }
+.song-queue-choice:focus-visible { background: rgba(244,234,208,.09); outline: 2px solid var(--ink); outline-offset: -2px; }
 @media (min-width: 1800px) {
   .song-queue-actions { width: 240px; }
   .song-queue-choice { min-height: 54px; font-size: 18px; }
@@ -634,6 +676,8 @@ main {
 }
 
 /* Selected tags and open disclosures keep their own state; focus adds an edge. */
+.skip-to-search:focus-visible,
+.song-search input:focus-visible,
 .tag-filter:focus-visible > span,
 .about-toggle:focus-visible,
 .about-close:focus-visible,

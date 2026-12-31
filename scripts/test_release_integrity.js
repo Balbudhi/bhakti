@@ -6,6 +6,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
+const vm = require('node:vm');
 const {JSDOM} = require('jsdom');
 const root = path.resolve(__dirname, '..');
 const site = path.join(root, '_site');
@@ -52,7 +53,7 @@ for (const song of songs) {
   expected.set(song.slug, song.audioSources.map(source => [source.src, source.type]));
 }
 assert.equal(fs.readFileSync(path.join(site,'data/songs.js'), 'utf8'),
-  catalogue.slice(0, start) + JSON.stringify(songs, null, 2) + catalogue.slice(end),
+  catalogue.slice(0, start) + JSON.stringify(songs) + catalogue.slice(end),
   'Only verified playback sources change in the deployed catalogue');
 const searchHeads = require('./search_titles.js').readLibrary(root);
 let checked = 0;
@@ -97,7 +98,11 @@ for (const file of pages) {
         input = input.replace(local, JSON.stringify([{src: url, type}], null, 2));
       }
       const identity = `\nwindow.SONG_META.slug = ${JSON.stringify(slug)};\n`;
-      assert.equal(fs.readFileSync(path.join(site, data), 'utf8'), input + identity, data);
+      const sourceReader = {window: {}};
+      vm.runInNewContext(input, sourceReader, {filename: data, timeout: 1000});
+      const expectedData = Object.entries(sourceReader.window)
+        .map(([key, value]) => `window.${key} = ${JSON.stringify(value)};\n`).join('');
+      assert.equal(fs.readFileSync(path.join(site, data), 'utf8'), expectedData + identity, data);
     }
   } finally { original.window.close(); deployed.window.close(); }
 }
