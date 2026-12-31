@@ -170,3 +170,27 @@ test('assembly regenerates search bytes and revisions them without eager precach
   const map=fs.readFileSync(path.join(fixture,'_site/assets/release-map.js'),'utf8');assert.match(map,/search-index\.json\?v=[a-f0-9]{64}/);
   const worker=fs.readFileSync(path.join(fixture,'_site/sw.js'),'utf8');const config=JSON.parse(worker.match(/^const BHAKTI_RELEASE = (.*);\n/)[1]);assert.ok(config.paths['/data/search-index.json']);assert.ok(!config.shell.some(url=>url.includes('search-index.json')));
 });
+
+test('idle lyric indexing preserves exact search at every stage and never joins separate fields',async()=>{
+  const pending=[], payload=build();
+  const app=mount(async()=>({ok:true,json:async()=>payload}));
+  try {
+    app.w.requestIdleCallback=callback=>pending.push(callback);
+    const queries=['p','lo','lotus','कमल चरण','caraṇa','protective shelter','feet protective',
+      'Guru Gobind Singh','Take hold of my hand','take my hnad','kṛṣṇa',''];
+    const results=()=>queries.map(query=>{app.input(query);return app.visible();});
+    assert.equal(pending.length,0);
+    app.input('lotus');await tick();
+    const before=results();
+    assert.deepEqual(before[2],['title','lyrics']);
+    assert.deepEqual(before[6],['title']);
+    assert.equal(pending.length,1,'defer indexing until the full set of results is usable');
+    let runs=0;
+    while(pending.length) {
+      assert.ok(++runs<=catalogue.length);
+      pending.shift()({timeRemaining:()=>0});
+      assert.deepEqual(results(),before);
+    }
+    assert.equal(runs,catalogue.length,'yield between songs when time runs out');
+  } finally {app.dom.window.close();}
+});

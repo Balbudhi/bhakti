@@ -66,11 +66,46 @@
     || a.tie.title.localeCompare(b.tie.title)
     || a.tie.slug.localeCompare(b.tie.slug)).map(row => row.song);
   const formsForSong = song => fieldsForSong(song).all;
+  // Each immutable lyric list gets a 1 KiB filter after the first search.
+  // A missing three-character sequence rules out a match. Collisions and
+  // field boundaries still go through the exact substring check.
+  const lyricBits = new WeakMap();
+  const trigram = (text, i) =>
+    (text.charCodeAt(i - 2) * 961 + text.charCodeAt(i - 1) * 31 + text.charCodeAt(i)) & 8191;
+  const indexLyricsWhenIdle = songs => {
+    if (!window.requestIdleCallback) return;
+    const lists = Object.values(songs);
+    let next = 0;
+    const prepare = deadline => {
+      const stop = Math.min(next + 64, lists.length);
+      while (next < stop) {
+        const forms = lists[next++];
+        const bits = new Uint32Array(256);
+        for (const form of forms) for (let i = 2; i < form.length; i++) {
+          const bit = trigram(form, i);
+          bits[bit >>> 5] |= 1 << (bit & 31);
+        }
+        lyricBits.set(forms, bits);
+        if (deadline.timeRemaining() < 2) break;
+      }
+      if (next < lists.length) window.requestIdleCallback(prepare);
+    };
+    window.requestIdleCallback(prepare);
+  };
+  const includesLyric = (forms, term) => {
+    if (!forms?.length) return false;
+    const bits = lyricBits.get(forms);
+    if (bits) for (let i = term.length - 1; i >= 2; i--) {
+      const bit = trigram(term, i);
+      if (!(bits[bit >>> 5] & (1 << (bit & 31)))) return false;
+    }
+    return forms.some(form => form.includes(term));
+  };
   const matchesTerms = (song, queryTerms, lyricIndex = null) => {
     const songForms = formsForSong(song);
     const lyricForms = lyricIndex?.[song.slug] || [];
     return queryTerms.some(terms => terms.every(term =>
-      songForms.some(songForm => songForm.includes(term)) || lyricForms.some(form => form.includes(term))
+      songForms.some(songForm => songForm.includes(term)) || includesLyric(lyricForms, term)
     ));
   };
   const matchesSearch = (song, query) => {
@@ -456,7 +491,7 @@
     // Exact title/name phrases retain priority. Lyrics can add genuine phrase
     // matches, but cannot manufacture a person's name from scattered words.
     const lyricMatches = queryForms.length && phraseMatches.length ? songs.filter(song => !phraseSlugs.has(song.slug)
-      && queryForms.some(queryForm => (lyricIndex?.[song.slug] || []).some(form => form.includes(queryForm)))) : [];
+      && queryForms.some(queryForm => includesLyric(lyricIndex?.[song.slug], queryForm))) : [];
     let searchMatches = phraseMatches.length ? phraseMatches.concat(lyricMatches)
       : songs.filter(song => matchesTerms(song, queryTerms, lyricIndex));
     // Internal fragments such as hnad inside krshnadamodaram must not block a
@@ -506,6 +541,7 @@
       }
       lyricSearch.forms = index.songs;
       lyricSearch.status = "ready";
+      indexLyricsWhenIdle(index.songs);
     }).catch(() => { lyricSearch.status = "error"; })
       .finally(() => { lyricSearch.pending = null; });
     return lyricSearch.pending;

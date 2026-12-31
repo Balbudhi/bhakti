@@ -52,3 +52,17 @@ match. Opening the library from an older reader may fetch a newer homepage.
 In that case the reader builds cards from its own catalogue. When filtering,
 only the order of visible cards matters. Reordering hidden cards adds work
 without changing the results.
+
+### Repeated lyric queries
+
+When the browser offers idle time after the lyric index loads, the library
+prepares a 1 KiB bitset for each song. Each bit records the presence of a
+hashed sequence of three consecutive UTF-16 units within one searchable form.
+If a query has a sequence that is absent from the song, the literal match
+cannot succeed. A positive test still requires a substring in one actual
+form. Hash collisions can cost time but cannot add a result or alter its rank.
+
+The first search, shorter terms and any song awaiting its turn use the direct
+scan. Without idle callbacks the direct scan stays available throughout.
+The filter belongs to an immutable list of lyric forms. It is never shared
+across replacement lists or used to reject spelling suggestions.
