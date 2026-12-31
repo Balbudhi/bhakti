@@ -225,6 +225,29 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
     app.playback.pause();
   }
 
+  // A pending play() can unpause asynchronously. Once the element has
+  // actually unpaused, a second Pause wins even before its event arrives.
+  for (const signal of ["timeupdate", "progress", "canplay", "waiting", "loadedmetadata", "pageshow", "visible"]) {
+    app = setup();
+    const nativePlay = app.audio.play;
+    app.audio.play = function () {
+      this.play = nativePlay;
+      return new Promise((resolve, reject) => app.requests.push({ resolve, reject }));
+    };
+    app.playback.play(null, { fromSystem: true, retry: true });
+    app.visible(false);
+    app.audio.paused = false;
+    if (signal === "waiting") app.audio.readyState = 2;
+    if (signal === "visible") app.visible(true);
+    else if (signal === "pageshow") app.win.emit(signal);
+    else app.audio.emit(signal);
+    app.audio.paused = true;
+    app.tick(32000);
+    assert.equal(app.audio.loads, 0, signal + ": do not replay after native Pause");
+    assert.equal(app.playback.isPending(), false);
+    assert.equal(app.timers.size, 0);
+  }
+
   // A pair of 503s before metadata may surface only as source events.
   // Do not skip the successor, and stop trying a genuinely missing file.
   for (const recovers of [true, false]) {
@@ -708,6 +731,41 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
     app.playback.pause();
   }
 
+  // A native resume can already be playing before a queued play event.
+  // The element, the recording and the current pause all matter.
+  for (const path of ["moving", "frozen", "stillPaused", "cancel", "replaced", "interrupted"]) {
+    app = pausedInBackground();
+    const button = app.bindPlayer();
+    if (path === "replaced") app.playback.reset({replacing:true});
+    if (path !== "stillPaused") app.audio.paused = false;
+    if (path === "interrupted") { app.session.state = "interrupted"; app.session.emit("statechange"); }
+    app.audio.emit("playing");
+    const accepted = !["stillPaused", "replaced", "interrupted"].includes(path);
+    assert.equal(button["aria-label"], accepted ? "Pause" : "Play", path);
+    assert.equal(app.requests.length, 1, "Observe native playback without issuing Play");
+    if (path === "moving") app.audio.currentTime += 1;
+    if (path === "cancel") button.emit("click");
+    app.tick(3500);
+    if (path === "frozen" || path === "cancel") app.audio.emit("play");
+    app.tick(500);
+    assert.equal(app.audio.loads, path === "frozen" ? 1 : 0, path);
+    if (path === "cancel") assert.ok(app.audio.paused);
+    if (path !== "frozen") assert.equal(app.timers.size, 0);
+    app.playback.pause();
+  }
+
+  // Direct tap before either the pause event or a lifecycle notification.
+  app = pausedInBackground();
+  const resumeButton = app.bindPlayer();
+  app.visible(true);
+  app.audio.play();
+  app.audio.paused = true;
+  resumeButton.emit("click");
+  app.audio.emit("pause");
+  assert.equal(app.requests.length, 3, "The first tap after a native pause must play");
+  assert.equal(app.audio.paused, false);
+  app.playback.pause();
+
   // A pending start can pause again before its first clock tick. The old
   // pause event can then arrive after WebKit has resumed the same track.
   app = pausedInBackground();
@@ -741,6 +799,65 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
     assert.equal(app.timers.size, 0, action + ": no ongoing background polling");
     assert.equal(app.audio.loads, 0);
   }
+
+  // A timeout can leave a retry cue parked even as metadata and the system
+  // scrubber return. The most recent explicit seek must supersede that cue.
+  for (const target of [0, 102.5]) {
+    app = pausedInBackground();
+    app.actions.play(); app.tick(4000); app.tick(32000);
+    assert.ok(app.audio.paused);
+    app.audio.readyState = 1; app.audio.emit("loadedmetadata");
+    app.actions.seekto({seekTime: target}); app.audio.emit("seeked");
+    app.actions.play();
+    app.audio.readyState = 1; app.audio.emit("loadedmetadata");
+    assert.equal(app.audio.currentTime, target, "A manual retry must keep the latest scrub");
+    app.playback.pause();
+  }
+
+  // Eviction can erase the clock before the queued pause. Run both
+  // restoration orders, including metadata ready before its DOM event.
+  for (const path of ["native", "button", "ready", "readyButton", "earlyMetadata", "scrub", "zero", "replace"]) {
+    app = setup();
+    app.win.navigator.standalone = true;
+    const button = app.bindPlayer();
+    app.start(); app.visible(false);
+    app.audio.currentTime = 83.25; app.audio.emit("timeupdate");
+    app.audio.paused = true;
+    if (path === "scrub") app.playback.seek(101.5);
+    if (path === "zero") app.playback.seek(0);
+    app.audio.readyState = 0; app.audio.currentTime = 0;
+    app.audio.emit("emptied"); app.audio.emit("timeupdate");
+    if (path === "earlyMetadata") { app.audio.readyState = 1; app.audio.emit("loadedmetadata"); }
+    app.audio.emit("pause");
+    if (path === "replace") app.playback.reset({replacing:true});
+    const useButton = path === "button" || path === "readyButton";
+    if (path === "ready" || path === "readyButton") app.audio.readyState = 1;
+    if (useButton) button.emit("click");
+    else { app.audio.paused = false; app.audio.emit("play"); }
+    app.audio.readyState = 1; app.audio.emit("loadedmetadata");
+    const expected = path === "scrub" ? 101.5 : ["zero", "replace"].includes(path) ? 0 : 83.25;
+    assert.equal(app.audio.currentTime, expected, path + ": restore only the selected recording");
+    assert.equal(app.requests.length, useButton ? 2 : 1);
+    app.playback.pause();
+  }
+
+  // Hidden clock ticks still maintain the checkpoint, but should not
+  // rewrite the bottom player's slider and accessibility tree.
+  app = setup();
+  app.bindPlayer();
+  app.start(); app.visible(false);
+  const slider = app.audio.ownerDocument.getElementById("apProgress");
+  let sliderWrites = 0;
+  slider.setAttribute = function (key, value) { sliderWrites++; this[key] = value; };
+  for (let i = 0; i < 60; i++) {
+    app.audio.currentTime += 0.25;
+    app.audio.emit("timeupdate");
+  }
+  assert.equal(sliderWrites, 0, "Skip hidden slider updates");
+  app.visible(true);
+  assert.equal(slider["aria-valuenow"], "57", "Refresh the slider on return");
+  assert.equal(app.requests.length, 1);
+  app.playback.pause();
 
   app = pausedInBackground();
   app.actions.seekto({seekTime: 102.5});

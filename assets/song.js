@@ -1204,9 +1204,11 @@ function getPlaybackController(audio) {
   let intent = !audio.paused;
   let playing = intent && audio.readyState >= 3;
   let failed = false;
+  // pendingSeek belongs to the live request. resumePosition is this
+  // recording's last usable cue if the decoder loses its clock. Explicit
+  // scrubs replace it, even while paused after a failed reconnect.
   let pendingSeek = null;
-  let retryPosition = null;
-  let pausedAt = null;
+  let resumePosition = null;
   // A play promise or playing event can precede a frozen decoder. Track
   // first motion even if the listener switches apps during startup.
   let awaitingMotion = false;
@@ -1277,6 +1279,14 @@ function getPlaybackController(audio) {
   // A failed source may itself be paused throughout a pending retry.
   const hasDeferredPause = () => intent && audio.paused && !awaitingUnpause
     && !audio.ended && !audio.error && !waitingForNetwork && retryTimer === null;
+  // play() may return with paused still true. Any later observation of
+  // the unpaused element ends that exception, even before play arrives.
+  const observeUnpause = () => {
+    if (awaitingUnpause && !audio.paused) awaitingUnpause = false;
+  };
+  for (const event of ["loadedmetadata", "progress", "canplay", "waiting", "timeupdate"]) {
+    audio.addEventListener(event, observeUnpause);
+  }
   const monitorProgress = () => {
     progressTimer = null;
     if (hasDeferredPause()) {
@@ -1284,7 +1294,7 @@ function getPlaybackController(audio) {
       return;
     }
     if (!canMonitor()) return;
-    if (!audio.paused) awaitingUnpause = false;
+    observeUnpause();
     const now = host.performance.now();
     const loading = buffering() || (!checkingStart() && !playing && !recoveryAttempted);
     if (buffering()) monitoringBuffer = true;
@@ -1313,7 +1323,7 @@ function getPlaybackController(audio) {
       }
       pause();
       needsReload = true;
-      retryPosition = position;
+      resumePosition = position;
       report("Playback stopped. Press Play to continue");
       return;
     }
@@ -1321,7 +1331,7 @@ function getPlaybackController(audio) {
   };
   const startMonitoring = () => {
     stopMonitoring();
-    if (!audio.paused) awaitingUnpause = false;
+    observeUnpause();
     observedTime = audio.currentTime;
     monitoringBuffer = buffering();
     progressAt = host?.performance.now() || 0;
@@ -1330,7 +1340,7 @@ function getPlaybackController(audio) {
   // A play event, playing and the play promise can all confirm one
   // request. Only the transition out of buffering earns a new interval.
   const confirmStart = () => {
-    if (!audio.paused) awaitingUnpause = false;
+    observeUnpause();
     if (progressTimer === null || (monitoringBuffer && !buffering())) startMonitoring();
   };
   const failedSources = new Set();
@@ -1352,7 +1362,7 @@ function getPlaybackController(audio) {
     // A pending reconnect must use the latest scrub, even before metadata.
     if (pendingSeek !== null || waitingForNetwork || retryTimer !== null) pendingSeek = position;
     // A scrub can be followed by eviction before seeked arrives.
-    if (!intent && audio.paused) pausedAt = position;
+    resumePosition = position;
   };
   const canContinue = () => continuous && activeRequest() && audio.readyState >= 1
     && !audio.error && audioSession?.state !== "interrupted"
@@ -1381,17 +1391,19 @@ function getPlaybackController(audio) {
     pendingSeek = null;
     stopMonitoring();
   };
+  const lostClock = () => !audio.ended && !audio.seeking && resumePosition > 0 && audio.currentTime === 0;
   const rememberPause = () => {
     if ((checkingResume || networkRetryAt !== null) && pendingSeek !== null) {
-      pausedAt = pendingSeek;
-    } else if (audio.readyState >= 1 && !audio.ended && Number.isFinite(audio.currentTime)) {
-      pausedAt = audio.currentTime;
+      resumePosition = pendingSeek;
+    } else if (audio.readyState >= 1 && !audio.ended && Number.isFinite(audio.currentTime)
+        && (playing || !lostClock())) {
+      // Newly loaded metadata can still report zero after an eviction.
+      resumePosition = audio.currentTime;
     }
   };
   const pause = () => {
     rememberPause();
     cancelRequest();
-    retryPosition = null;
     audio.pause();
     notify();
   };
@@ -1401,7 +1413,7 @@ function getPlaybackController(audio) {
     const position = pendingSeek;
     failed = true;
     pause();
-    retryPosition = position;
+    if (position !== null) resumePosition = position;
     report("This recording is unavailable", advance);
   };
   const seekWhenReady = () => {
@@ -1409,7 +1421,7 @@ function getPlaybackController(audio) {
     if (!intent) {
       // WebKit can resume natively before the play event reaches the page.
       // Restore an evicted checkpoint without issuing a second play command.
-      if (!failed && !audio.ended && !audio.seeking && pausedAt > 0 && audio.currentTime === 0) seek(pausedAt);
+      if (!failed && lostClock()) seek(resumePosition);
       return;
     }
     if (pendingSeek === null) return;
@@ -1418,6 +1430,7 @@ function getPlaybackController(audio) {
     pendingSeek = null;
   };
   const play = (start = null, { retry = false, fromSystem = false, handoff = false } = {}) => {
+    if (hasDeferredPause()) onNativePause();
     stopRetry();
     // A line tap supplies its own fresh cue and needs no later restart.
     if (Number.isFinite(start) && retry && audioSession?.state !== "interrupted") interrupted = false;
@@ -1430,18 +1443,17 @@ function getPlaybackController(audio) {
     const resume = retry && start === null && audio.paused && !audio.ended
       && (backgrounded || interrupted || (host?.navigator?.standalone === true && audio.currentTime > 0));
     if (resume && interrupted && audio.readyState >= 1 && !offline()) needsReload = true;
-    if (resume && !audio.seeking && audio.readyState >= 1 && !failed && !needsReload && !audio.error) {
+    // A paused stream can lose its clock both before and after metadata
+    // returns. Reuse any transfer already underway.
+    if (retry && !intent && start === null && resumePosition !== null && (!audio.readyState || lostClock())) {
+      start = resumePosition;
+      if (!audio.readyState && audio.networkState !== 2) needsReload = true;
+    } else if (resume && !audio.seeking && audio.readyState >= 1 && !failed && !needsReload && !audio.error) {
       start = audio.currentTime;
-    }
-    // An evicted paused stream can have neither a MediaError nor metadata.
-    // Reuse any transfer already underway, and restore only this recording.
-    if (retry && !intent && start === null && !audio.readyState && pausedAt !== null) {
-      start = retryPosition ?? pausedAt;
-      if (audio.networkState !== 2) needsReload = true;
     }
     // Explicit retries and automatic reconnects reselect the same sources.
     if (retry && (failed || audio.error || needsReload) && (audio.querySelectorAll("source").length || audio.src)) {
-      const resumeAt = Number.isFinite(start) ? start : retryPosition ?? audio.currentTime;
+      const resumeAt = Number.isFinite(start) ? start : resumePosition ?? audio.currentTime;
       reset({ replacing: true });
       audio.load();
       start = Number.isFinite(resumeAt) ? resumeAt : 0;
@@ -1500,8 +1512,7 @@ function getPlaybackController(audio) {
     // active session in the middle of a queue handoff on WebKit and TVs.
     if (replacing) cancelRequest();
     else pause();
-    retryPosition = null;
-    pausedAt = null;
+    resumePosition = null;
     backgrounded = false;
     interrupted = false;
     failed = false;
@@ -1553,7 +1564,7 @@ function getPlaybackController(audio) {
       const position = pendingSeek ?? audio.currentTime;
       pause();
       needsReload = true;
-      retryPosition = position;
+      resumePosition = position;
       report("Connection lost. Press Play to continue");
       return;
     }
@@ -1583,6 +1594,10 @@ function getPlaybackController(audio) {
     if (buffering() && offline()) reconnect();
   });
   audio.addEventListener("timeupdate", () => {
+    // A queued native pause can arrive after the stream has been evicted.
+    if (playing && activeRequest() && audio.readyState && !audio.seeking && !audio.error) {
+      resumePosition = audio.currentTime;
+    }
     if (networkRetryAt !== null && playing && !audio.seeking && audio.currentTime > networkRetryAt + 1) {
       resetNetworkRetries();
     }
@@ -1590,12 +1605,16 @@ function getPlaybackController(audio) {
   audio.addEventListener("progress", () => {
     if (host && activeRequest() && buffering()) progressAt = host.performance.now();
   });
-  audio.addEventListener("play", () => {
-    // Native interruption recovery may resume without controller.play().
+  const onStart = event => {
     if (audio.paused || audio.ended || failed) return;
+    const ready = event.type === "playing";
+    // Native playback may already be running before play is delivered.
+    // Only adopt a ready, unpaused element from the same session.
+    if (ready && !intent && (resumePosition === null || buffering() || audio.error
+        || audioSession?.state === "interrupted")) return;
     // A delayed pause may already have been superseded. Verify motion even
-    // then, keeping any existing transfer deadline and retry budget.
-    const freshStart = !awaitingMotion;
+    // then. A routine playing event after buffering is not another start.
+    const freshStart = !awaitingMotion && (!ready || !intent);
     if (freshStart) {
       awaitingMotion = true;
       checkingResume = true;
@@ -1604,23 +1623,22 @@ function getPlaybackController(audio) {
     if (!intent) {
       prepareAudioSession();
       resetNetworkRetries();
-      if (!audio.readyState) pendingSeek = pausedAt;
-      pausedAt = null;
+      if (!audio.readyState) pendingSeek = resumePosition;
+      else seekWhenReady();
     }
     intent = true;
+    if (ready) {
+      stopRetry();
+      playing = true;
+      waitingForNetwork = false;
+      needsReload = false;
+    }
     if (freshStart) startMonitoring();
     else confirmStart();
     notify();
-  });
-  audio.addEventListener("playing", () => {
-    if (!intent || audio.paused || failed) return;
-    stopRetry();
-    playing = true;
-    waitingForNetwork = false;
-    needsReload = false;
-    confirmStart();
-    notify();
-  });
+  };
+  audio.addEventListener("play", onStart);
+  audio.addEventListener("playing", onStart);
   audio.addEventListener("waiting", () => {
     // A download can stall while buffered audio continues. Only a real
     // underrun changes playback state; ignore stale events after recovery.
@@ -1636,6 +1654,7 @@ function getPlaybackController(audio) {
   });
   const complete = () => {
     cancelRequest();
+    resumePosition = null;
     notify();
     audio.dispatchEvent(new CustomEvent("bhakti:playback-ended"));
   };
@@ -1655,7 +1674,7 @@ function getPlaybackController(audio) {
   audio.addEventListener("playing", armContinuation);
   audio.addEventListener("seeked", armContinuation);
   const onNativePause = () => {
-    if (!audio.paused) return; // A queued pause may belong to the replaced recording.
+    if (!intent || !audio.paused) return; // Ignore a duplicate or superseded pause.
     if (audio.ended) {
       // A terminal pause can precede ended. Claim completion once, before
       // suspension, and ignore a delayed ended after cancellation or reload.
@@ -1680,6 +1699,7 @@ function getPlaybackController(audio) {
     startMonitoring();
   });
   const refreshMonitoring = () => {
+    observeUnpause();
     if (hasDeferredPause()) {
       onNativePause();
     } else if (waitingForNetwork && !offline() && audioSession?.state !== "interrupted") {
@@ -1702,14 +1722,14 @@ function getPlaybackController(audio) {
   host?.addEventListener("pagehide", stopMonitoring);
   audioSession?.addEventListener?.("statechange", () => {
     if (audioSession.state === "interrupted") {
-      if (intent || pausedAt !== null) interrupted = true;
+      if (intent || resumePosition !== null) interrupted = true;
       disarm();
     } else armContinuation();
     refreshMonitoring();
   });
   const controller = Object.freeze({ play, pause, reset, seek, setContinuation,
     isPlaying: () => playing && !audio.paused && !audio.ended,
-    isPending: () => intent && !playing,
+    isPending: () => intent && !playing && !hasDeferredPause(),
   });
   PLAYBACK_CONTROLLERS.set(audio, controller);
   // Keep a parser-started download. If the browser has already moved past
@@ -1750,6 +1770,7 @@ function setupAudioPlayer() {
   const seekableDuration = () => Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 0;
 
   const updateTime = () => {
+    if (document.visibilityState === "hidden") return;
     const length = seekableDuration();
     const position = Number.isFinite(audio.currentTime) ? Math.max(0, Math.min(audio.currentTime, length)) : 0;
     if (elapsed) elapsed.textContent = fmtTime(position);
@@ -1778,6 +1799,7 @@ function setupAudioPlayer() {
   audio.addEventListener("loadedmetadata", updateTime);
   audio.addEventListener("durationchange", updateTime);
   audio.addEventListener("emptied", updateTime);
+  document.addEventListener("visibilitychange", updateTime);
 
   audio.addEventListener("timeupdate", () => {
     if (isDragging) return;                       // don't fight the user

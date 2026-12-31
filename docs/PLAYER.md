@@ -18,6 +18,10 @@ rules are in [DESIGN_STANDARD.md](DESIGN_STANDARD.md).
 
 - **Play and pause.** Show what the audio element is actually doing. A pause by the listener
   or the system, a denied `play()`, a replacement or an interruption always wins over recovery.
+  If native Pause precedes its event during startup, the first tap on Play resumes.
+  A pending request that has never unpaused can still be cancelled. Once a media
+  or lifecycle event sees an unpaused element, honor any subsequent Pause even
+  when the original play promise remains unsettled.
 - **Track end.** Start the next occurrence on the same element. Accept a pause with `ended`
   true. Never infer the end from a position near it, a pause or a stall. A late event from the
   previous song must not skip or cancel the new one.
@@ -33,9 +37,9 @@ rules are in [DESIGN_STANDARD.md](DESIGN_STANDARD.md).
   extra native pause before loading the successor. A denied start requires a
   gesture. A ready successor whose clock never moves gets one reload.
 - **Interrupted transfers.** Recovery belongs to the active request. Preserve the
-  current occurrence and latest seek. A scrub supersedes any scheduled retry
-  position. Pausing a reconnect before metadata arrives preserves the position
-  for Play. Cancelling an initial unplayed lyric seek discards it.
+  current occurrence and latest seek. A scrub supersedes any retry position
+  saved after a timeout. Pausing a reconnect before metadata arrives preserves
+  the position for Play. Cancelling an initial unplayed lyric seek discards it.
   On a network error reconnect immediately,
   then back off 3, 10, 30 and 60 seconds before offering manual retry. If every
   source fails before metadata, let native fallback finish and retry selection
@@ -58,9 +62,14 @@ rules are in [DESIGN_STANDARD.md](DESIGN_STANDARD.md).
   element state. If the element paused while the app was asleep, show Play
   on return even before the pause event arrives. A delayed event must never
   replay a command or cancel a newer start.
+  When `playing` arrives first on a ready, unpaused recording after Pause,
+  verify clock movement from that event. Never issue a second Play just to
+  synchronize the controls.
 - **After an app switch.** An ordinary native resume reuses the buffer without
   a scripted seek or a second Play. If the stream was evicted, preserve the
   last paused position through metadata loading and a bounded reconnect.
+  If eviction erases the clock before Pause arrives, retain the last observed
+  position for this recording. A later scrub, including zero, wins.
   Elsewhere, route explicit Play synchronously from the Media Session handler.
   No application code can run while the OS suspends the entire web process.
 - **After a call.** An interruption can leave the page visible and the clock
@@ -72,6 +81,8 @@ rules are in [DESIGN_STANDARD.md](DESIGN_STANDARD.md).
 - **Failed media.** Try the next source, then move forward; never loop on an unavailable list.
   An idle preload never starts playback.
 - **Seeking** keeps the paused state and any later scrub, and works by pointer and keyboard.
+  While hidden, keep tracking the recording without updating the page's progress
+  slider. Refresh the slider as soon as the page is visible.
 - **Keys.** Use the standard track events and leave numbered function keys to the system.
   Never invent a next song for a single page.
 - **Following the lyrics.** Movement starts 200 ms before the cue; seeks use the recording's
