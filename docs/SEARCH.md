@@ -30,3 +30,25 @@ objects in relevance order and changes nothing else. An empty query keeps the br
 `Parvati` must return `Pārvatī` first and then `Pārvatī Devī Mahāmāyāvinī`; both are test
 cases. Target 20 ms for a warm query on this Mac. Measurements and sources are in the
 [November 2026 record](history/SEARCH_RANKING.md).
+
+## Measuring the library
+
+Run `node scripts/benchmark_library.js` after assembly. To compare two builds
+with the same catalogue and lyric index, pass both assembled directories.
+
+```sh
+node scripts/benchmark_library.js ../before/_site _site
+```
+
+The benchmark checks the visible song order after each search or filter
+change and counts rows moved in the DOM. It then alternates build order
+over eight runs. Mount time includes the library script and controller setup
+after HTML parsing. Input timings cover synchronous handlers with the lyrics
+and spelling index warm. They exclude layout, paint, network and device costs.
+
+Assembly marks the list with the catalogue and library script versions.
+The app can reuse those cards when both versions and the set of songs
+match. Opening the library from an older reader may fetch a newer homepage.
+In that case the reader builds cards from its own catalogue. When filtering,
+only the order of visible cards matters. Reordering hidden cards adds work
+without changing the results.
