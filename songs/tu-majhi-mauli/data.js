@@ -5,6 +5,7 @@ window.SONG_META = {
   "pageCredit": "Abhanga Repost",
   "writer": "Nāmadev",
   "singer": "Abhanga Repost",
+  "singerGroup": true,
   "composer": "Abhanga Repost",
   "languages": [
     "Marathi"

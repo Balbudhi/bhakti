@@ -14581,7 +14581,7 @@ window.BHAKTI_SONGS = [
     ],
     "writer": "Tukārām",
     "singer": "Kishori Amonkar",
-    "composer": "",
+    "composer": "Kishori Amonkar",
     "audioSources": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/7641c98af6775288ae2e0c70a9f2872ec76f90d46e93e2934411d2b9abb3ea18.webm",
@@ -14592,7 +14592,6 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
-    "musicDirector": "Kishori Amonkar",
     "subtitle": "Viṭṭhala",
     "queueNumber": 932
   },
@@ -16111,7 +16110,7 @@ window.BHAKTI_SONGS = [
     "slug": "bhavayami-gopalabalam",
     "queueId": "fa79e609",
     "title": "Bhāvayāmi Gopālabālam",
-    "credit": "Annamācārya · M. S. Subbulakshmi & Radha Viswanathan",
+    "credit": "Annamācārya · M. S. Subbulakshmi & Radha Viswanathan · Kadayanallur Venkataraman",
     "languageTags": [
       "Sanskrit"
     ],
@@ -16134,7 +16133,7 @@ window.BHAKTI_SONGS = [
     ],
     "writer": "Annamācārya",
     "singer": "M. S. Subbulakshmi & Radha Viswanathan",
-    "composer": "Annamācārya",
+    "composer": "Kadayanallur Venkataraman",
     "audioSources": [
       {
         "src": "https://github.com/Balbudhi/bhakti/releases/download/media-v2/6ca065ea6387f966741f65d75873f0f74fec329138b1bbef01ec018e9f1a88e9.webm",
@@ -17825,7 +17824,7 @@ window.BHAKTI_SONGS = [
     "slug": "eki-labonye-purna-pran",
     "queueId": "423fad7c",
     "title": "Eki Lābaṇye Pūrṇa Prāṇa",
-    "credit": "Rabindranath Tagore · Manomay Bhattacharya",
+    "credit": "Rabindranath Tagore · Manomay Bhattacharya · Samriddhi Mukherjee",
     "languageTags": [
       "Bengali"
     ],
@@ -17851,6 +17850,7 @@ window.BHAKTI_SONGS = [
         "type": "audio/mp4"
       }
     ],
+    "musicDirector": "Samriddhi Mukherjee",
     "queueNumber": 941
   },
   {
@@ -36010,4 +36010,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "7d85db5651eaf5b9226f99c5cdca460340aef25f6f5b69af8ab3ee5dbe971e0f";
+window.BHAKTI_SHUFFLE_REVISION = "86557b5bc15ee7cf57298777c3f2b01f42c9ba24417f6955d6757b87a3500c15";

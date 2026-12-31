@@ -1,11 +1,11 @@
 window.SONG_META = {
   "title": "Bhāvayāmi Gopālabālam",
   "subtitle": "Kṛṣṇa",
-  "credit": "Annamācārya · M. S. Subbulakshmi & Radha Viswanathan",
+  "credit": "Annamācārya · M. S. Subbulakshmi & Radha Viswanathan · Kadayanallur Venkataraman",
   "pageCredit": "M. S. Subbulakshmi & Radha Viswanathan",
   "writer": "Annamācārya",
   "singer": "M. S. Subbulakshmi & Radha Viswanathan",
-  "composer": "Annamācārya",
+  "composer": "Kadayanallur Venkataraman",
   "languages": [
     "Sanskrit"
   ],

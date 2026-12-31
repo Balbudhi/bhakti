@@ -5,7 +5,7 @@ window.SONG_META = {
   "pageCredit": "Kishori Amonkar",
   "writer": "Tukārām",
   "singer": "Kishori Amonkar",
-  "composer": "",
+  "composer": "Kishori Amonkar",
   "languages": [
     "Marathi"
   ],
@@ -23,7 +23,6 @@ window.SONG_META = {
     "Vitthala",
     "Visnu"
   ],
-  "musicDirector": "Kishori Amonkar",
   "sourceUrl": "https://www.youtube.com/watch?v=60xmh6lLIEQ",
   "audioSources": [
     {

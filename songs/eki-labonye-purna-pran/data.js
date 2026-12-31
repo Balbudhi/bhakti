@@ -1,11 +1,12 @@
 window.SONG_META = {
   "title": "Eki Lābaṇye Pūrṇa Prāṇa",
   "subtitle": "",
-  "credit": "Rabindranath Tagore · Manomay Bhattacharya",
+  "credit": "Rabindranath Tagore · Manomay Bhattacharya · Samriddhi Mukherjee",
   "pageCredit": "Manomay Bhattacharya",
   "writer": "Rabindranath Tagore",
   "singer": "Manomay Bhattacharya",
   "composer": "Rabindranath Tagore",
+  "musicDirector": "Samriddhi Mukherjee",
   "languages": [
     "Bengali"
   ],
