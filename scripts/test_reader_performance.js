@@ -13,7 +13,10 @@ const root = path.resolve(__dirname, "..");
 const source = fs.readFileSync(path.join(root, "assets/song.js"), "utf8");
 
 function setup(slug = "sampurna-sundarakanda") {
-  const dom = new JSDOM('<main><div id="songRoot"></div></main><audio id="songAudio"></audio>', {
+  const dom = new JSDOM(`<main>
+    <header class="song-hero"><button id="songSync"></button><div class="song-meta"></div></header>
+    <div id="songRoot"></div>
+  </main><audio id="songAudio"></audio>`, {
     url: `https://bhakti.eeshan.xyz/songs/${slug}/`, runScripts: "outside-only", pretendToBeVisual: true,
   });
   const { window } = dom;
@@ -70,15 +73,15 @@ for (const slug of ["sampurna-sundarakanda", "vishnu-sahasranama"]) {
         assert.equal(article.id, `ln-${index}-${data.sequence[index].ref}`);
         assert.equal(Number(article.dataset.start), data.timings[index].start);
         assert.equal(article.querySelectorAll(".line-seek").length, 1);
+        const displayText = selector => article.querySelector(selector).textContent.replace(/\u00a0(?=[।॥])/g, " ");
+        if (line.source) assert.equal(displayText(".line-source"), line.source);
         if (line.nameTable) {
-          assert.equal(article.querySelector(".line-source").textContent.replaceAll("\u00a0", " "), line.source);
           const rows = [...article.querySelectorAll(".name-row")];
           assert.equal(rows.length, line.words.length);
           rows.forEach((row, i) => assert.deepEqual([...row.children].map(cell => cell.textContent),
             [line.words[i].citationRoman || line.words[i].roman, line.words[i].gloss]));
         } else {
-          if (line.source) assert.equal(article.querySelector(".line-source").textContent, line.source);
-          assert.ok(article.querySelector(".line-roman").textContent.startsWith(window.eval("displayRoman")(line.roman, false)));
+          assert.ok(displayText(".line-roman").startsWith(window.eval("displayRoman")(line.roman, false)));
           assert.equal(article.querySelector(".line-english").textContent,
             line.english.replace(/\{[\d,\s]+:([^}]*)\}/g, "$1"));
         }
@@ -143,6 +146,111 @@ check("Reopening the identical song keeps DOM, selection and seek-button identit
   } finally { app.dom.window.close(); }
 });
 
+check("Switching editions keeps keyboard focus, current occurrence and playback position", () => {
+  const app = setup("hanuman-chalisa");
+  try {
+    const { window, data, audio, reader } = app;
+    const select = window.document.getElementById("editionSelect");
+    const index = data.sequence.findIndex(entry => entry.ref === "chaupai-06");
+    const time = data.timings[index].start + .01;
+    app.start(time);
+    const original = reader.querySelector(".is-singing .line-roman").textContent;
+    const unchanged = reader.querySelector(".line-seek");
+    select.focus();
+    for (const edition of ["rambhadracharya", "common"]) {
+      select.value = edition;
+      select.dispatchEvent(new window.Event("change", { bubbles: true }));
+      app.frame();
+      assert.equal(window.document.activeElement, select, "Changing the reading must leave the selector focused");
+      assert.equal(audio.currentTime, time);
+      assert.equal(app.frames.size, 1, "one playback clock");
+      assert.equal(reader.querySelector(".line-seek"), unchanged, "unaffected controls stay in place");
+      const current = reader.querySelector(".is-singing.is-highlighted");
+      assert.equal(current?.id, `ln-${index}-chaupai-06`);
+      const roman = current.querySelector(".line-roman").textContent;
+      if (edition === "common") assert.equal(roman, original);
+      else {
+        assert.match(roman, /svayaṃ/);
+        assert.match(current.querySelector(".line-seek").getAttribute("aria-label"), /svayaṃ/);
+        assert.equal(current.querySelectorAll(".line-roman .word-link")[1].dataset.gloss, "himself; in person");
+      }
+    }
+  } finally { app.dom.window.close(); }
+});
+
+// Alternate text bypasses the stored base-line audit. Check the three actual
+// sets of tap targets, including edits far beyond the first rendered chunk.
+check("The alternate Cālīsā reading links every word in all three layers", () => {
+  const app = setup("hanuman-chalisa");
+  try {
+    const {window, reader, data} = app;
+    const select = window.document.getElementById("editionSelect");
+    select.value = "rambhadracharya";
+    select.dispatchEvent(new window.Event("change", { bubbles: true }));
+    const changes = data.meta.editionVariants[select.value].lines;
+    assert.ok(Object.hasOwn(changes, "chaupai-27"));
+    for (const ref of Object.keys(changes)) {
+      const index = data.sequence.findIndex(entry => entry.ref === ref);
+      assert.ok(index >= 0, ref);
+      app.ensure(index);
+      const article = reader.querySelector(`#ln-${index}-${ref}`);
+      const expected = new Set(Array.from(data.lines[ref].words.keys()));
+      for (const layer of [".line-source", ".line-roman", ".line-english"]) {
+        const linked = new Set();
+        for (const word of article.querySelectorAll(layer + " [data-word-i]")) {
+          assert.ok(word.dataset.gloss?.trim());
+          for (const id of word.dataset.wordI.split(" ")) linked.add(Number(id));
+        }
+        assert.deepEqual(linked, expected, ref + " " + layer);
+      }
+    }
+  } finally { app.dom.window.close(); }
+});
+
+check("A reader mounted before navigation uses its own saved edition, even while the address is the library", () => {
+  const app = setup("hanuman-chalisa");
+  try {
+    const { window, data, reader } = app;
+    const key = "bhakti:text-edition:/songs/hanuman-chalisa/";
+    window.localStorage.setItem(key, "rambhadracharya");
+    window.history.replaceState(null, "", "/");
+    window.BHAKTI_READER.setSong({ ...data, meta: { ...data.meta, slug: "hanuman-chalisa" } });
+    const select = window.document.getElementById("editionSelect");
+    assert.equal(select.value, "rambhadracharya");
+    assert.match(reader.querySelector('[id$="-chaupai-06"] .line-roman').textContent, /svayaṃ/);
+    select.value = "common";
+    select.dispatchEvent(new window.Event("change", { bubbles: true }));
+    assert.equal(window.localStorage.getItem(key), "common");
+    assert.equal(window.localStorage.getItem("bhakti:text-edition:/"), null);
+  } finally { app.dom.window.close(); }
+});
+
+check("The space between a name and its meaning, and both cell margins, open that row without seeking", () => {
+  const app = setup("vishnu-sahasranama");
+  try {
+    const { window, data, audio, reader } = app;
+    const verse = data.sequence.findIndex(entry => entry.ref === "stanza-5");
+    const tip = window.document.querySelector(".word-tooltip");
+    const rows = reader.querySelectorAll(`#ln-${verse}-stanza-5 .name-row`);
+    const row = rows[2];
+    // A fast scroll can deliver a tap before the visibility observer runs.
+    const detail = data.lines["stanza-5"].words[2].detail;
+    for (const area of [row, ...row.children]) {
+      area.dispatchEvent(new window.Event("pointerdown", { bubbles: true }));
+      area.click();
+      assert.equal(tip.hidden, false);
+      assert.ok(tip.textContent.includes(detail));
+      assert.equal(row.querySelectorAll(".is-hi").length, 2);
+      assert.equal(rows[1].querySelector(".is-hi"), null);
+      area.dispatchEvent(new window.Event("pointerdown", { bubbles: true }));
+      area.click();
+      assert.equal(tip.hidden, true);
+    }
+    assert.equal(audio.currentTime, 0);
+    assert.ok(audio.paused);
+  } finally { app.dom.window.close(); }
+});
+
 check("The name being sung is marked, one at a time, and cleared with its verse", () => {
   const app = setup("vishnu-sahasranama");
   try {
@@ -158,6 +266,75 @@ check("The name being sung is marked, one at a time, and cleared with its verse"
       if (index) assert.deepEqual(at(start - .01), [words[index - 1].citationRoman]);
     });
     assert.deepEqual(at(data.timings[0].start), [], "A verse without names marks nothing");
+  } finally { app.dom.window.close(); }
+});
+
+check("Seeking into a tall verse or relinking keeps the current name between the controls and the player", () => {
+  const app = setup("vishnu-sahasranama");
+  try {
+    const { window, audio, data, reader } = app;
+    const verse = data.sequence.findIndex(entry => entry.ref === "stanza-5");
+    const article = reader.querySelector(`#ln-${verse}-stanza-5`);
+    const scroller = reader.parentElement;
+    scroller.classList.add("app-scroll");
+    const moves = [];
+    Object.defineProperties(scroller, { clientHeight: { value: 390 }, scrollHeight: { value: 5000 } });
+    scroller.getBoundingClientRect = () => ({top: 20});
+    scroller.scrollTo = ({top}) => { moves.push(top); scroller.scrollTop = top; };
+    window.matchMedia = query => ({matches: query.includes("reduced-motion")});
+    const box = (offset, height) => {
+      const top = 20 + offset - scroller.scrollTop;
+      return {top, height, bottom: top + height};
+    };
+    article.getBoundingClientRect = () => box(2100, 440);
+    const rows = [...article.querySelectorAll(".name-row")];
+    rows.forEach((row, i) => { row.getBoundingClientRect = () => box(2220 + 34 * i, 32); });
+    const visible = () => {
+      const rect = rows.at(-1).getBoundingClientRect();
+      return rect.top >= 20 + 72 && rect.bottom <= 20 + 390 - 104;
+    };
+    app.start(data.timings[verse].names.at(-1) + .01);
+    assert.ok(rows.at(-1).classList.contains("is-sung"));
+    assert.ok(visible(), "seeking straight to the last name must not jump back to the verse heading");
+    assert.equal(moves.length, 1, "one destination for this cue");
+    const sync = window.document.getElementById("songSync");
+    sync.click();
+    scroller.scrollTop = 0;
+    app.frame();
+    assert.equal(scroller.scrollTop, 0);
+    sync.click();
+    assert.ok(visible(), "relinking must account for the name within the verse");
+    app.time(data.timings[verse].start);
+    audio.dispatchEvent(new window.Event("seeking"));
+    assert.ok(rows[0].getBoundingClientRect().top >= 20 + 72, "a backward seek reveals the first name");
+  } finally { app.dom.window.close(); }
+});
+
+check("An entire verse at 60 Hz reads the name rows at most once", () => {
+  const app = setup("vishnu-sahasranama");
+  try {
+    const { window, data, reader } = app;
+    window.scrollTo = () => {};
+    window.matchMedia = query => ({ matches: query.includes("reduced-motion") });
+    const verse = data.sequence.findIndex(entry => entry.ref === "stanza-5");
+    const article = reader.querySelector(`#ln-${verse}-stanza-5`);
+    const rows = [...article.querySelectorAll(".name-row")];
+    const query = article.querySelectorAll.bind(article);
+    let scans = 0;
+    article.querySelectorAll = selector => {
+      if (selector === ".name-row") scans++;
+      return query(selector);
+    };
+    const { start, end, names } = data.timings[verse];
+    app.start(start);
+    for (let frame = 1; start + frame / 60 < end; frame++) {
+      const time = start + frame / 60;
+      app.time(time);
+      app.frame();
+      const expected = names.findLastIndex(cue => cue <= time);
+      assert.ok(rows[expected].classList.contains("is-sung"), `name ${expected} at ${time}`);
+    }
+    assert.ok(scans <= 1, `${scans} scans of the same verse`);
   } finally { app.dom.window.close(); }
 });
 
@@ -225,7 +402,7 @@ check("Logarithmic lookup preserves first-match semantics across every stored in
   } finally { app.dom.window.close(); }
 });
 
-check("Scrolling without an open meaning does no reader-wide highlight scan", () => {
+check("Scrolling with or without an open meaning does no reader-wide highlight scan", () => {
   const app = setup();
   try {
     const query = app.reader.querySelectorAll.bind(app.reader);
@@ -236,10 +413,10 @@ check("Scrolling without an open meaning does no reader-wide highlight scan", ()
     const word = query(".word-link[data-gloss]")[0];
     word.dispatchEvent(new app.window.MouseEvent("click", { bubbles: true }));
     app.window.dispatchEvent(new app.window.Event("scroll"));
-    assert.equal(scans, 1);
+    assert.equal(scans, 0, "only the linked words on the active line need clearing");
     assert.equal(query(".word-link.is-hi").length, 0);
     app.window.dispatchEvent(new app.window.Event("scroll"));
-    assert.equal(scans, 1);
+    assert.equal(scans, 0);
   } finally { app.dom.window.close(); }
 });
 

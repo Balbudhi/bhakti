@@ -349,13 +349,17 @@ body.queue-open { overflow: hidden; }
 .queue-row.is-current .queue-copy { grid-column: 2; }
 .queue-row.is-played .queue-copy { opacity: .64; }
 .queue-row-action > svg { width: 16px; height: 16px; }
-.queue-copy { min-width: 0; }
+.queue-copy { min-width: 0; overflow-wrap: anywhere; }
 .queue-song-title {
-  overflow-wrap: break-word;
-  word-break: normal;
+  text-wrap: pretty;
   font: 400 28px/1.25 "EB Garamond", Georgia, serif;
 }
-.queue-credit { margin-top: 5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: rgba(244, 234, 208, 0.58); font: 400 15px/1.3 "EB Garamond", "Cormorant Garamond", Georgia, serif; letter-spacing: 0.015em; }
+.queue-credit {
+  margin-top: 5px;
+  color: rgba(244, 234, 208, 0.58);
+  font: 400 15px/1.3 "EB Garamond", "Cormorant Garamond", Georgia, serif;
+  letter-spacing: 0.015em;
+}
 .queue-drag-handle {
   appearance: none;
   width: 42px;
@@ -463,7 +467,7 @@ body.queue-open { overflow: hidden; }
 
 @media (min-width: 1101px) and (max-width: 1799px) {
   .queue-pill { width: 42px; height: 42px; flex-basis: 42px; }
-  .queue-row { grid-template-columns: 48px minmax(0, 1fr) 98px; min-height: 100px; padding: 14px 18px; }
+  .queue-row { grid-template-columns: 48px minmax(0, 1fr) 98px; min-height: 100px; padding-block: 14px; }
   .queue-song-title { font-size: 26px; }
   .queue-credit { font-size: 16px; }
   .queue-drag-handle { width: 46px; height: 46px; font-size: 21px; }
@@ -504,7 +508,9 @@ body.queue-open { overflow: hidden; }
   .queue-sheet.is-closing {
     animation: queue-sheet-out-right var(--queue-slide) both;
   }
-  .queue-list { width: 100%; }
+  /* The side panel is narrower than the tablet sheet, even on a large screen. */
+  .queue-list { width: 100%; padding-inline: 8px; }
+  .queue-row { padding-inline: 2px; column-gap: 5px; }
   @keyframes queue-sheet-in-right {
     from { transform: translateX(100%); }
     to { transform: translateX(0); }
@@ -521,7 +527,7 @@ body.queue-open { overflow: hidden; }
   .queue-list { width: min(980px, 100%); }
   .queue-sheet-tools { padding: 22px 26px; }
   .queue-credit { font-size: 21px; }
-  .queue-row { min-height: 124px; padding: 18px 26px; grid-template-columns: 60px minmax(0, 1fr) 114px; }
+  .queue-row { min-height: 124px; padding-block: 18px; grid-template-columns: 60px minmax(0, 1fr) 114px; }
   .queue-song-title { font-size: 32px; }
   .queue-drag-handle { width: 54px; height: 54px; font-size: 25px; }
   .queue-row-action { width: 54px; height: 54px; }

@@ -203,7 +203,7 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
 
   // A TV may leave play() pending without even sending a play event. An
   // explicit Pause or policy denial still takes precedence over recovery.
-  for (const action of ["pending", "legacy", "pause", "deny"]) {
+  for (const action of ["pending", "legacy", "pause", "deny", "latePause"]) {
     app = setup();
     const nativePlay = app.audio.play;
     app.audio.play = function () {
@@ -214,6 +214,11 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
     app.playback.play(null, { handoff: true });
     if (action === "pause") app.audio.emit("pause");
     if (action === "deny") app.requests[0].reject({name: "NotAllowedError"});
+    if (action === "latePause") {
+      app.audio.paused = false; app.audio.currentTime++; app.tick(4000);
+      app.audio.paused = true; app.tick(32000);
+      assert.ok(app.audio.paused, "Clock movement ends the pending-start exception");
+    }
     await flush();
     app.tick(4000);
     assert.equal(app.audio.loads, ["pending", "legacy"].includes(action) ? 1 : 0, action);
@@ -388,6 +393,29 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
   assert.equal(app.audio.loads, 2, "A later interruption gets its own recovery");
   app.playback.pause();
 
+  // System Pause can win the race with a retry before the DOM event runs.
+  // A network failure that already left the element paused is different.
+  for (const path of ["underrun", "offline", "backoff", "alreadyPaused"]) {
+    app = setup(); app.start(); app.visible(false);
+    if (path === "alreadyPaused") app.audio.paused = true;
+    if (path !== "backoff") app.win.navigator.onLine = false;
+    if (path === "underrun") {
+      app.audio.readyState = 1; app.audio.emit("waiting");
+    } else {
+      const drop = () => { app.audio.error = {code: 2}; app.audio.emit("error"); };
+      drop();
+      if (path === "backoff") drop();
+    }
+    const prior = app.requests.length;
+    app.audio.paused = true;
+    if (path === "backoff") app.tick(3000);
+    else { app.win.navigator.onLine = true; app.win.emit("online"); }
+    const recover = path === "alreadyPaused";
+    assert.equal(app.requests.length, prior + Number(recover), path);
+    assert.equal(app.audio.paused, !recover, path);
+    app.playback.pause();
+  }
+
   app = setup(); app.audio.readyState = 0; app.playback.play(63); app.visible(false);
   app.requests[0].reject({name:"AbortError"}); await flush();
   assert.ok(app.playback.isPending(), "An aborted promise alone is not a pause");
@@ -484,7 +512,8 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
   // Reproduce the reported burst. Delay script work, but allow native media
   // commands to change the element immediately. Only custom handlers queue
   // commands. Native DOM events may arrive later and in a group.
-  for (const finishPaused of [true, false]) {
+  for (const result of ["paused", "moving", "frozen", "interrupted"]) {
+    const finishPaused = result === "paused";
     app = setup();
     const actions = {};
     const session = {setActionHandler(name, handler) { actions[name] = handler; }};
@@ -494,6 +523,7 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
       canNext: () => true, canPrevious: () => false });
     app.start();
     app.audio.currentTime = 83.25;
+    app.tick(4000); // Retire the original startup check before the OS takes over.
     app.visible(false);
     const delayed = [];
     function command(action) {
@@ -506,6 +536,7 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
     }
     command("pause");
     assert.ok(app.audio.paused, "Pause must not depend on the JS action queue");
+    app.tick(180000);
     command("play");
     assert.equal(app.audio.paused, false, "Resume before the page wakes");
     command("pause");
@@ -514,10 +545,20 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
     assert.equal(app.playback.isPlaying(), !finishPaused);
     assert.equal(app.audio.currentTime, 83.25);
     assert.equal(app.requests.length, 1, "No extra scripted Play after the page wakes");
-    if (!finishPaused) app.audio.currentTime += 1;
+    if (result === "moving") app.audio.currentTime += 1;
+    if (result === "interrupted") {
+      app.session.state = "interrupted"; app.session.emit("statechange");
+    }
+    app.tick(4000);
+    assert.equal(app.audio.loads, result === "frozen" ? 1 : 0, result);
+    if (result === "frozen") {
+      app.audio.readyState = 4; app.audio.emit("loadedmetadata"); app.audio.emit("playing");
+      assert.equal(app.audio.currentTime, 83.25);
+    }
     app.tick(60000);
-    assert.equal(app.audio.loads, 0);
-    assert.equal(app.requests.length, 1);
+    assert.equal(app.requests.length, result === "frozen" ? 2 : 1, result);
+    assert.equal(app.audio.paused, finishPaused || result === "frozen", result);
+    assert.equal(app.timers.size, 0, result);
     app.playback.pause();
   }
 
@@ -586,6 +627,37 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
     assert.equal(app.requests.length, 3, "Only one recovery per stuck resume");
   }
 
+  // The element may already have paused again before its pause event is
+  // delivered, even when the preceding start never got as far as playing.
+  for (const path of ["handler", "native"]) {
+    app = pausedInBackground();
+    if (path === "native") app.audio.play();
+    else app.actions.play();
+    app.audio.paused = true;
+    app.tick(4000);
+    assert.equal(app.audio.loads, 0, path + ": honour a pause before the event arrives");
+    app.audio.emit("pause");
+    app.tick(60000);
+    assert.ok(app.audio.paused);
+    assert.equal(app.requests.length, 2);
+    assert.equal(app.timers.size, 0);
+  }
+
+  // A pending start can pause again before its first clock tick. The old
+  // pause event can then arrive after WebKit has resumed the same track.
+  app = pausedInBackground();
+  app.audio.play();
+  app.audio.paused = true;
+  app.tick(180000);
+  assert.equal(app.playback.isPending(), false, "Retire the observed pause before a delayed event");
+  app.audio.paused = false; app.audio.readyState = 1;
+  app.audio.emit("pause"); app.audio.emit("play"); app.audio.emit("waiting");
+  app.tick(4000);
+  assert.equal(app.audio.loads, 0, "The superseded pause cannot age the next native load");
+  app.tick(28000);
+  assert.equal(app.audio.loads, 1, "The new transfer still has a bounded wait");
+  app.playback.pause();
+
   for (const action of ["healthy", "pause", "nativePause", "interruption", "denied", "reset"]) {
     app = pausedInBackground();
     app.actions.play();
@@ -639,13 +711,31 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
   }
 
   // Browser-initiated Play can bypass the adapter. It already owns the
-  // gesture, so restore the seek without making another play request.
+  // gesture. A long pause must not consume the resumed transfer's deadline.
   app = pausedInBackground();
   app.audio.readyState = 0; app.audio.currentTime = 0; app.audio.emit("emptied");
   app.audio.play();
+  app.audio.emit("waiting");
+  app.tick(3000); app.audio.emit("progress"); app.tick(1000);
+  assert.equal(app.audio.loads, 0, "Keep the in-flight native resume after a long pause");
   app.audio.readyState = 1; app.audio.emit("loadedmetadata");
   assert.equal(app.audio.currentTime, 83.25);
   assert.equal(app.requests.length, 2);
+  app.playback.pause();
+
+  // Only a fresh native Play after Pause gets the immediate network retry.
+  app = setup(); app.start(); app.visible(false);
+  const drop = () => { app.audio.error = {code: 2}; app.audio.emit("error"); };
+  drop();
+  app.audio.readyState = 1; app.audio.emit("loadedmetadata");
+  app.audio.pause(); app.audio.play();
+  drop();
+  assert.equal(app.audio.loads, 2, "A prior request cannot spend the new Play's first retry");
+  app.audio.emit("play"); drop();
+  app.tick(2999);
+  assert.equal(app.audio.loads, 2, "A duplicate play event cannot reset the backoff");
+  app.tick(1);
+  assert.equal(app.audio.loads, 3);
   app.playback.pause();
 
   app = pausedInBackground();

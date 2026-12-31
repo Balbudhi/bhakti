@@ -365,6 +365,24 @@ test('playlist Escape returns focus and a click outside the open row dismisses i
   assert.equal(first.panel.hidden, true);
 });
 
+test('browse orders by folded credit, subjects, languages, title and finally slug', () => {
+  const tracks = [
+    ['z', 'Śiva', 'Bhajan', 'Śiva', 'Hindi'],
+    ['a', 'Śiva', 'Bhajan', 'Śiva', 'Hindi'],
+    ['b', 'Siva', 'Āratī', 'Śiva', 'Hindi'],
+    ['c', 'Siva', 'Āratī', 'Śiva', 'Marathi'],
+    ['d', 'Śiva', 'Bhajan', 'Rāma', 'Marathi'],
+    ['e', '', 'Z', 'Śiva', 'Marathi'],
+  ].map(([slug, singer, title, subject, language]) => ({
+    slug, singer, writer: 'Kabīr', title, subjectTags: [subject], languageTags: [language],
+  }));
+  const app = mount(tracks);
+  try {
+    assert.deepEqual(Array.from(app.controller.getVisibleSongs(), song => song.slug), ['e', 'd', 'b', 'a', 'z', 'c']);
+    assert.deepEqual(tracks.map(song => song.slug), ['z', 'a', 'b', 'c', 'd', 'e'], 'source order belongs to shuffle');
+  } finally { app.root.ownerDocument.defaultView.close(); }
+});
+
 test('search and filter changes preserve catalogue row identity', () => {
   const app = mount();
   const original = app.list.cards.slice();
@@ -372,6 +390,48 @@ test('search and filter changes preserve catalogue row identity', () => {
   app.search.value = ''; app.search.listeners.input();
   assert.equal(app.list.cards.length, original.length);
   for (let i = 0; i < original.length; i++) assert.equal(app.list.cards[i], original[i]);
+});
+
+test('narrowing results leaves hidden rows and the relative order of surviving matches alone', () => {
+  // Browse order A–D. Relevance moves the full title before the partial
+  // matches. Narrowing, then clearing, must still show the correct rows.
+  const app = mount(['Lotus blooms', 'Light', 'Lotus', 'Lotus flower'].map((title, i) => ({
+    title, slug: String(i), singer: String.fromCharCode(65 + i),
+    languageTags: [i === 0 ? 'Hindi' : 'Punjabi'], subjectTags: [],
+  })));
+  const { defaultView } = app.root.ownerDocument;
+  const changes = new defaultView.MutationObserver(() => {});
+  changes.observe(app.list, { childList: true });
+  const rows = () => [...app.list.querySelectorAll('.song-card:not([hidden])')].map(card => card.dataset.songSlug);
+  const moved = () => changes.takeRecords().flatMap(change => [...change.addedNodes].map(node => node.dataset.songSlug));
+  const type = text => {
+    app.search.value = text;
+    app.search.dispatchEvent(new defaultView.Event('input'));
+  };
+  try {
+    type('lotus');
+    assert.deepEqual(rows(), ['2', '0', '3']);
+    assert.ok(!moved().includes('1'), 'no reason to move a hidden row');
+    const link = app.list.querySelector('[data-song-slug="3"] a');
+    link.focus();
+    app.click('language', 'Punjabi');
+    assert.deepEqual(rows(), ['2', '3']);
+    assert.deepEqual(moved(), [], 'a facet only hid a result, leaving the rest in order');
+    assert.equal(app.getFocused(), link);
+    type('lotus flower');
+    assert.deepEqual(rows(), ['3']);
+    assert.deepEqual(moved(), []);
+    type('missing entirely');
+    assert.deepEqual(rows(), []);
+    assert.deepEqual(moved(), []);
+    type('');
+    assert.deepEqual(rows(), ['1', '2', '3']);
+    app.click('all-languages', 'All');
+    assert.deepEqual(rows(), ['0', '1', '2', '3']);
+  } finally {
+    changes.disconnect();
+    defaultView.close();
+  }
 });
 
 test('one shared menu targets the selected row without multiplying hidden controls', () => {

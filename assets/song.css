@@ -600,6 +600,7 @@ html, body {
    enough for the whole verse to sit between the controls and the player. */
 .name-verse .line-source { margin-bottom: 14px; white-space: pre-line; }
 .name-row {
+  cursor: pointer;
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
   column-gap: 14px;
@@ -707,11 +708,11 @@ html, body {
   background: transparent;
   box-shadow: inset 0 0 0 1px rgba(244, 234, 208, 0.55);
 }
-@media (hover: hover) and (pointer: fine) {
-  .line .word-link:hover {
-    background: transparent;
-    box-shadow: inset 0 0 0 1px rgba(244, 234, 208, 0.55);
-  }
+/* Focus outlives a dismissed meaning. Only the selected or previewed
+   group gets a linked highlight, even when the pointer rests elsewhere. */
+.line .word-link:focus-visible {
+  outline: 1px solid var(--kh-ink);
+  outline-offset: 1px;
 }
 
 .line-english .we.is-hi {

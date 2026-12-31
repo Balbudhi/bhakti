@@ -16,11 +16,11 @@ function setup(){
   window.BHAKTI_ASSETS={'/songs/a/data.js':'/songs/a/data.js?v='+'ab'.repeat(32)};
   window.scrollTo=({top})=>{window.scrollY=top;};window.scrollY=345;
   window.BHAKTI_READER={snapshotGlobals:()=>snapshot,setSong:data=>{mounted.push(data.meta.slug);document.getElementById('songRoot').textContent=data.meta.title;},setVisible:value=>visibility.push(value)};
-  window.BHAKTI_LIBRARY={mount(){}};
+  window.BHAKTI_LIBRARY={mount(){return {selectFilter(){}};}};
   const context=vm.createContext({window,document,DOMParser:window.DOMParser,Promise,Map,console:{...console,error:(...args)=>errors.push(args)},URL,
     songDataCache:new Map(),pendingSongData:new Map(),dataLoadChain:Promise.resolve(),statusTimer:0,
     setTimeout(fn){timers.set(++nextTimer,fn);return nextTimer;},clearTimeout:id=>timers.delete(id),
-    visibleSongSlug:'a',readerScrollY:345,view:'song',viewRequest:0,sharedReplayRequest:null,
+    visibleSongSlug:'a',libraryPlace:{top:0,link:null},readerScrollY:345,view:'song',viewRequest:0,sharedReplayRequest:null,
     queueState:{items:[{slug:'a'}],currentIndex:0},currentSong:{slug:'a'},songRoot:document.querySelector('main'),libraryRoot:library,
     contentScrollY:()=>window.scrollY,scrollContentTo:top=>window.scrollTo({top}),
     appStage:document.querySelector('.app-stage'),bySlug:new Map(['a','b','c','d','e','f'].map(slug=>[slug,{slug}])),

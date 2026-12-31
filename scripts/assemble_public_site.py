@@ -93,6 +93,11 @@ def prepare_release(staged: Path) -> None:
 
     for page in [staged / 'index.html', *sorted((staged / 'songs').glob('*/index.html'))]:
         html = page.read_text()
+        # A reader opened before a deployment may fetch a newer library.
+        # Keep both inputs to its prerendered rows with the imported <main>.
+        if page == staged / 'index.html' and '/data/songs.js' in urls and '/assets/library.js' in urls:
+            inputs = f'{urls["/data/songs.js"]} {urls["/assets/library.js"]}'
+            html = html.replace('id="songList"', f'id="songList" data-library-inputs="{inputs}"', 1)
         # Give the canvas its ground before any network stylesheet can block paint.
         html = html.replace('<head>', '<head>\n  <style>html{background-color:#6b0e16}</style>', 1)
         # Historical source documents retain their reviewed identities. Apply

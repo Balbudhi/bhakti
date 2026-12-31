@@ -17,26 +17,20 @@
     .trim()
     .replace(/\s+/g, " ");
 
+  const iastLetters = new RegExp(`[${Object.keys(IAST_TO_COMMON).join("")}]`, "gu");
   const searchForms = value => {
     const source = String(value || "");
-    const common = [...source].map(character => IAST_TO_COMMON[character] || character).join("")
+    const common = source.replace(iastLetters, character => IAST_TO_COMMON[character])
       .replace(/ngg/g, "ng").replace(/Ngg/g, "Ng")
       .replace(/\b(?:krshna|krsna|krisna)\b/gi, "krishna");
     const unaccented = source.normalize("NFKD").replace(/(\p{Script=Latin})\p{M}+/gu, "$1");
-    return [...new Set([searchKey(source), searchKey(common), searchKey(unaccented)].filter(Boolean))];
+    const forms = [source];
+    if (common !== source) forms.push(common);
+    if (unaccented !== source && unaccented !== common) forms.push(unaccented);
+    return [...new Set(forms.map(searchKey).filter(Boolean))];
   };
 
   const sortKey = value => searchKey(value).normalize("NFKD").replace(/\p{M}/gu, "");
-  const singerSort = song => song.singer || song.writer || song.credit || song.title || song.slug;
-  const tagSort = values => (values || []).join(" ");
-  const sortSongs = list => [...list].sort((left, right) =>
-    sortKey(singerSort(left)).localeCompare(sortKey(singerSort(right)))
-    || sortKey(tagSort(left.subjectTags)).localeCompare(sortKey(tagSort(right.subjectTags)))
-    || sortKey(tagSort(left.languageTags)).localeCompare(sortKey(tagSort(right.languageTags)))
-    || sortKey(left.title).localeCompare(sortKey(right.title))
-    || sortKey(left.slug).localeCompare(sortKey(right.slug))
-  );
-
   // A loaded release owns immutable catalogue objects. Weak keys let a replaced
   // catalogue be collected without retaining another full set of search data.
   const songSearchFields = new WeakMap();
@@ -52,12 +46,25 @@
         [...(song.subjectTags || []), ...(song.languageTags || []),
           ...(song.subjectTags || []).flatMap(tag => TAG_SEARCH_NAMES[tag] || [])],
       ].map(values => values.filter(Boolean).flatMap(searchForms));
-      songSearchFields.set(song, { fields, all: fields.flat(), tie: [
-        sortKey(title), sortKey(singer || writer || credit || title || slug), sortKey(slug),
-      ] });
+      const tie = {
+        title: sortKey(title), person: sortKey(singer || writer || credit || title || slug), slug: sortKey(slug),
+      };
+      songSearchFields.set(song, { fields, all: fields.flat(), tie });
     }
     return songSearchFields.get(song);
   };
+  // Fold names and tag lists once outside the sort comparisons.
+  // Getting the tie keys also indexes every song before the first input.
+  const sortNames = names => Array.from(names, name => ({ name, key: sortKey(name) }))
+    .sort((a, b) => a.key.localeCompare(b.key)).map(row => row.name);
+  const sortSongs = songs => songs.map(song => ({
+    song, tie: fieldsForSong(song).tie,
+    subjects: sortKey(song.subjectTags?.join(" ")), languages: sortKey(song.languageTags?.join(" ")),
+  })).sort((a, b) => a.tie.person.localeCompare(b.tie.person)
+    || a.subjects.localeCompare(b.subjects)
+    || a.languages.localeCompare(b.languages)
+    || a.tie.title.localeCompare(b.tie.title)
+    || a.tie.slug.localeCompare(b.tie.slug)).map(row => row.song);
   const formsForSong = song => fieldsForSong(song).all;
   const matchesTerms = (song, queryTerms, lyricIndex = null) => {
     const songForms = formsForSong(song);
@@ -203,10 +210,12 @@
     // them, adding the best costs from unrelated passages is misleading.
     return corrected < 2 ? cost : (approximateQuality(forms, hits)?.[1] ?? Infinity);
   };
-  const hasWordPrefixMatch = (song, queryTerms, lyrics) => {
-    const forms = formsForSong(song).concat(lyrics?.[song.slug] || []);
-    return queryTerms.some(terms => terms.every(term => forms.some(form => form.startsWith(term) || form.includes(" " + term))));
-  };
+  const hasPrefixes = (terms, forms, lyrics = []) => terms.every(term => {
+    const startsWord = form => form.startsWith(term) || form.includes(" " + term);
+    return forms.some(startsWord) || lyrics.some(startsWord);
+  });
+  const hasWordPrefixMatch = (song, queryTerms, lyrics) =>
+    queryTerms.some(terms => hasPrefixes(terms, formsForSong(song), lyrics?.[song.slug]));
 
   const compareTuple = (left, right) => {
     for (let i = 0; i < left.length; i++) {
@@ -300,12 +309,11 @@
     }
     return best;
   };
-  const combinedQuality = (forms, variants) => {
-    // Field boundaries cannot manufacture a phrase or proximity bonus.
-    for (const { terms } of variants) if (terms.every(term => forms.some(form =>
-      form.startsWith(term) || form.includes(" " + term)))) return [4, 0, 0, 0, 0];
-    return null;
-  };
+  // Only a multiword match can span fields. Never join fields to
+  // manufacture a phrase or proximity bonus.
+  const combinedQuality = (forms, variants, lyrics) =>
+    variants.some(({ terms }) => terms.length > 1 && hasPrefixes(terms, forms, lyrics))
+      ? [4, 0, 0, 0, 0] : null;
   // The vocabulary pass already priced every corrected token. Reuse
   // those costs for field ranking, rather than recomputing edit distances.
   const approximateQuality = (forms, hits) => {
@@ -345,14 +353,15 @@
     const lyricForms = lyrics?.[song.slug] || [];
     const lyric = qualityForForms(lyricForms, variants);
     if (lyric) return [0, 5, ...lyric];
-    if (combinedQuality(all.concat(lyricForms), variants)) return [0, 6, 4, 0, 0, 0, 0];
+    if (combinedQuality(all, variants, lyricForms)) return [0, 6, 4, 0, 0, 0, 0];
     return [1, 7, 6, 0, 0, 0, 0]; // Existing interior-substring recall, last.
   };
   const rankSongs = (songs, queryForms, lyrics, approximations) => {
     const variants = queryForms.map(query => ({ query, terms: query.split(" ") }));
     return songs.map(song => ({ song, rank: relevance(song, variants, lyrics, approximations.get(song)),
       tie: fieldsForSong(song).tie })).sort((a, b) => compareTuple(a.rank, b.rank)
-        || a.tie[0].localeCompare(b.tie[0]) || a.tie[1].localeCompare(b.tie[1]) || a.tie[2].localeCompare(b.tie[2]))
+        || a.tie.title.localeCompare(b.tie.title) || a.tie.person.localeCompare(b.tie.person)
+        || a.tie.slug.localeCompare(b.tie.slug))
       .map(row => row.song);
   };
 
@@ -460,16 +469,14 @@
       for (const match of fallback) approximations.set(match.song, match);
       searchMatches = searchMatches.concat(fallback.map(match => match.song).filter(song => !exact.has(song)));
     }
-    if (queryForms.length) searchMatches = rankSongs(searchMatches, queryForms, lyricIndex, approximations);
-    return searchMatches.filter(song => {
-      const matchesLanguage = !selectedLanguages.size
-        || [...selectedLanguages].some(tag => song.languageTags.includes(tag));
-      const matchesSubject = !selectedSubjects.size
-        || [...selectedSubjects].some(tag => song.subjectTags.includes(tag));
-      const matchesSinger = !selectedSingers.size || singersFor(song).some(name => selectedSingers.has(name));
-      const matchesPoet = !selectedPoets.size || poetsFor(song).some(poet => selectedPoets.has(poet));
-      return matchesLanguage && matchesSubject && matchesPoet && matchesSinger;
-    });
+    // Names and typo eligibility were settled across the full catalogue.
+    // Ranking depends only on each song, so score only the survivors.
+    const visible = searchMatches.filter(song =>
+      (!selectedLanguages.size || song.languageTags.some(tag => selectedLanguages.has(tag)))
+      && (!selectedSubjects.size || song.subjectTags.some(tag => selectedSubjects.has(tag)))
+      && (!selectedSingers.size || singersFor(song).some(name => selectedSingers.has(name)))
+      && (!selectedPoets.size || poetsFor(song).some(poet => selectedPoets.has(poet))));
+    return queryForms.length ? rankSongs(visible, queryForms, lyricIndex, approximations) : visible;
   };
 
   const escapeHtml = value => String(value ?? "")
@@ -511,24 +518,33 @@
     const panel = root.querySelector("#aboutPanel");
     const close = root.querySelector("#aboutClose");
     if (!toggle || !panel || !close) return;
-    const setOpen = open => {
-      panel.hidden = !open;
-      toggle.setAttribute("aria-expanded", String(open));
-      if (open) document.dispatchEvent(new Event("bhakti:clear-preface"));
-      (open ? close : toggle).focus();
+    const dismiss = () => {
+      panel.hidden = true;
+      toggle.setAttribute("aria-expanded", "false");
     };
-    toggle.addEventListener("click", event => {
-      event.stopPropagation();
-      setOpen(panel.hidden);
+    const closeToToggle = () => {
+      dismiss();
+      toggle.focus();
+    };
+    toggle.addEventListener("click", () => {
+      if (!panel.hidden) return closeToToggle();
+      document.dispatchEvent(new Event("bhakti:clear-preface"));
+      panel.hidden = false;
+      toggle.setAttribute("aria-expanded", "true");
+      close.focus();
     });
-    close.addEventListener("click", () => setOpen(false));
-    panel.addEventListener("click", event => event.stopPropagation());
-    document.addEventListener("click", () => {
-      if (!panel.hidden) setOpen(false);
-    });
+    close.addEventListener("click", closeToToggle);
+    // The next control owns focus. Word taps can stop click propagation.
+    const dismissOutside = event => {
+      if (!panel.hidden && !panel.contains(event.target) && !toggle.contains(event.target)) dismiss();
+    };
+    document.addEventListener("click", dismissOutside, true);
+    document.addEventListener("focusin", dismissOutside);
     document.addEventListener("keydown", event => {
-      if (event.key === "Escape" && !panel.hidden) setOpen(false);
+      if (event.key === "Escape" && !panel.hidden) closeToToggle();
     });
+    window.addEventListener("popstate", dismiss);
+    window.addEventListener("bhakti:song-change", dismiss);
   };
 
   const wirePreface = root => {
@@ -629,44 +645,19 @@
     window.addEventListener("popstate", hide);
   };
 
-  const mount = (root = document) => {
-    if (controllers.has(root)) return controllers.get(root);
-    const listRoot = root.querySelector?.("#songList");
-    const filters = root.querySelector?.("#tagFilters");
-    const search = root.querySelector?.("#songSearch");
-    if (!listRoot || !filters || !search) return null;
-
-    const songs = window.BHAKTI_SONGS || [];
-    const selectedLanguages = new Set();
-    const selectedSubjects = new Set();
-    const selectedSingers = new Set();
-    const selectedPoets = new Set();
-    const { byKind } = shuffleFacets(songs);
-    const languages = [...byKind.language.keys()].sort();
-    const subjects = [...byKind.subject.keys()].sort();
-    const singers = [...byKind.singer.keys()]
-      .sort((left, right) => sortKey(left).localeCompare(sortKey(right)));
-    const poets = [...byKind.poet.keys()]
-      .sort((left, right) => sortKey(left).localeCompare(sortKey(right)));
-    const orderedSongs = sortSongs(songs);
-    const shuffleButton = root.querySelector("#shuffleVisible");
-    const filterToggle = root.querySelector("#filterToggle");
-    const filterCount = root.querySelector("#filterCount");
-    const aboutHeading = root.querySelector("#aboutHeading");
-    if (aboutHeading) aboutHeading.textContent = `About these ${songs.length} songs`;
-
-    let visibleSongs = [];
-    const filterButton = (tag, kind, selected, label = tag) => `<button type="button" class="tag-filter" aria-pressed="${selected}" data-kind="${kind}" data-tag="${escapeHtml(tag)}"><span>${escapeHtml(label)}</span></button>`;
-    const facets = [
-      { kind: "subject", all: "all-subjects", label: "Subjects", tags: subjects, selected: selectedSubjects },
-      { kind: "language", all: "all-languages", label: "Languages", tags: languages, selected: selectedLanguages },
-      { kind: "poet", all: "all-poets", label: "Poets", tags: poets, selected: selectedPoets },
-      { kind: "singer", all: "all-singers", label: "Singers", tags: singers, selected: selectedSingers },
-    ];
-    // Keep the actual controls mounted: replacing a scrolled row moves another
-    // tag underneath the finger and discards keyboard focus after selection.
-    filters.innerHTML = facets.map(facet => `
-      <div class="tag-row" role="group" aria-label="${facet.label}">${filterButton("All", facet.all, true, `All ${facet.label.toLowerCase()}`)}${facet.tags.map(tag => filterButton(tag, facet.kind, false)).join("")}</div>`).join("");
+  // Return one card for each song. An imported library may be newer than
+  // this reader. Matching slugs alone cannot establish its titles or controls.
+  const mountCards = (listRoot, orderedSongs) => {
+    const indexCards = () => new Map(Array.from(listRoot.querySelectorAll(".song-card"),
+      card => [card.dataset.songSlug, card]));
+    const catalogue = window.BHAKTI_ASSETS?.["/data/songs.js"];
+    const renderer = window.BHAKTI_ASSETS?.["/assets/library.js"];
+    if (catalogue && renderer && listRoot.dataset.libraryInputs === `${catalogue} ${renderer}`
+        && listRoot.childElementCount === orderedSongs.length + 2
+        && listRoot.querySelector(".library-empty") && listRoot.querySelector(".song-queue-actions")) {
+      const existing = indexCards();
+      if (orderedSongs.every(song => existing.has(song.slug))) return existing;
+    }
 
     listRoot.innerHTML = orderedSongs.map(song => {
       const names = catalogueNames(song);
@@ -692,8 +683,49 @@
             <button class="song-queue-choice" role="menuitem" tabindex="-1" type="button" data-add-to-queue="" data-queue-position="next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 5 10 7-10 7zM19 5v14"/></svg>Play next</button>
             <button class="song-queue-choice" role="menuitem" tabindex="-1" type="button" data-add-to-queue="" data-queue-position="end"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 11h12M4 16h7M17 14v7M13.5 17.5h7"/></svg>Add to end</button>
           </div>`;
-    const cards = [...listRoot.querySelectorAll(".song-card")];
-    const cardsBySlug = new Map(cards.map(card => [card.dataset.songSlug, card]));
+    return indexCards();
+  };
+
+  const mount = (root = document) => {
+    if (controllers.has(root)) return controllers.get(root);
+    const listRoot = root.querySelector?.("#songList");
+    const filters = root.querySelector?.("#tagFilters");
+    const search = root.querySelector?.("#songSearch");
+    if (!listRoot || !filters || !search) return null;
+
+    // If the data script failed, leave the static song links usable.
+    const songs = window.BHAKTI_SONGS;
+    if (!Array.isArray(songs)) return null;
+    const selectedLanguages = new Set();
+    const selectedSubjects = new Set();
+    const selectedSingers = new Set();
+    const selectedPoets = new Set();
+    const { byKind } = shuffleFacets(songs);
+    const languages = [...byKind.language.keys()].sort();
+    const subjects = [...byKind.subject.keys()].sort();
+    const singers = sortNames(byKind.singer.keys());
+    const poets = sortNames(byKind.poet.keys());
+    const orderedSongs = sortSongs(songs);
+    const shuffleButton = root.querySelector("#shuffleVisible");
+    const filterToggle = root.querySelector("#filterToggle");
+    const filterCount = root.querySelector("#filterCount");
+    const aboutHeading = root.querySelector("#aboutHeading");
+    if (aboutHeading) aboutHeading.textContent = `About these ${songs.length} songs`;
+
+    let visibleSongs = [];
+    const filterButton = (tag, kind, selected, label = tag) => `<button type="button" class="tag-filter" aria-pressed="${selected}" data-kind="${kind}" data-tag="${escapeHtml(tag)}"><span>${escapeHtml(label)}</span></button>`;
+    const facets = [
+      { kind: "subject", all: "all-subjects", label: "Subjects", tags: subjects, selected: selectedSubjects },
+      { kind: "language", all: "all-languages", label: "Languages", tags: languages, selected: selectedLanguages },
+      { kind: "poet", all: "all-poets", label: "Poets", tags: poets, selected: selectedPoets },
+      { kind: "singer", all: "all-singers", label: "Singers", tags: singers, selected: selectedSingers },
+    ];
+    // Keep the actual controls mounted: replacing a scrolled row moves another
+    // tag underneath the finger and discards keyboard focus after selection.
+    filters.innerHTML = facets.map(facet => `
+      <div class="tag-row" role="group" aria-label="${facet.label}">${filterButton("All", facet.all, true, `All ${facet.label.toLowerCase()}`)}${facet.tags.map(tag => filterButton(tag, facet.kind, false)).join("")}</div>`).join("");
+
+    const cardsBySlug = mountCards(listRoot, orderedSongs);
     // Keep the default row and its accessible label free of passage credits.
     // A filter or name search can explain the match without changing playback.
     const passages = orderedSongs.filter(song => song.passageCredits?.length).map(song => {
@@ -733,20 +765,9 @@
     const queueMenu = listRoot.querySelector(".song-queue-actions");
     const queueChoices = [...queueMenu.querySelectorAll("[role=menuitem]")];
     let menuTrigger = null;
-    // Index once on mount, before input starts; search never refolds the catalogue.
-    orderedSongs.forEach(formsForSong);
 
-    const render = () => {
-      const query = search.value.trim();
-      visibleSongs = filterSongs(orderedSongs, {
-        languages: selectedLanguages,
-        subjects: selectedSubjects,
-        singers: selectedSingers,
-        poets: selectedPoets,
-        query,
-        lyricIndex: lyricSearch.forms,
-      });
-
+    // Typing and the deferred lyric response never change the selected tags.
+    const renderFilters = () => {
       filters.querySelectorAll(".tag-filter").forEach(button => {
         const facet = facets.find(item => item.kind === button.dataset.kind || item.all === button.dataset.kind);
         const pressed = button.dataset.kind === facet.all ? !facet.selected.size : facet.selected.has(button.dataset.tag);
@@ -759,27 +780,42 @@
       }
       if (filterToggle) filterToggle.title = selections.length
         ? `Filters: ${selections.join(" · ")}` : "Filter by subject, language, poet or singer";
+    };
+
+    const render = () => {
+      const query = search.value.trim();
+      visibleSongs = filterSongs(orderedSongs, {
+        languages: selectedLanguages,
+        subjects: selectedSubjects,
+        singers: selectedSingers,
+        poets: selectedPoets,
+        query,
+        lyricIndex: lyricSearch.forms,
+      });
       closeQueueChoices();
 
       const phrases = searchForms(query);
       const terms = phrases.flatMap(form => form.split(" ")).filter(term => term.length >= 3);
       for (const update of passages) update(phrases, terms);
+      const focused = listRoot.contains(document.activeElement) ? document.activeElement : null;
       const visibleSlugs = new Set(visibleSongs.map(song => song.slug));
-      for (const card of cards) {
-        const hidden = !visibleSlugs.has(card.dataset.songSlug);
+      for (const [slug, card] of cardsBySlug) {
+        const hidden = !visibleSlugs.has(slug);
         if (card.hidden !== hidden) card.hidden = hidden;
       }
-      // Keep result order aligned with the search ranking without replacing
-      // controls. Moving a focused row must not discard keyboard focus.
-      const ranked = query ? visibleSongs.concat(orderedSongs.filter(song => !visibleSlugs.has(song.slug))) : orderedSongs;
-      const focused = listRoot.contains(document.activeElement) ? document.activeElement : null;
+      // Only visible rows have a required order. Leave hidden rows in place
+      // until they reappear, even when a search narrows to zero results.
       let position = listRoot.firstElementChild;
-      for (const song of ranked) {
+      for (const song of visibleSongs) {
+        while (position.hidden) position = position.nextElementSibling;
         const card = cardsBySlug.get(song.slug);
         if (card !== position) listRoot.insertBefore(card, position);
         position = card.nextElementSibling;
       }
-      if (focused && document.activeElement !== focused && !focused.closest(".song-card")?.hidden) {
+      if (focused?.closest(".song-card")?.hidden) {
+        // An exact lyric match can replace a focused spelling suggestion.
+        search.focus({preventScroll: true});
+      } else if (focused && document.activeElement !== focused) {
         focused.focus({preventScroll: true});
       }
       emptyMessage.hidden = visibleSongs.length > 0;
@@ -812,6 +848,7 @@
       if (!facet) return;
       if (kind === facet.all) facet.selected.clear();
       else facet.selected.has(tag) ? facet.selected.delete(tag) : facet.selected.add(tag);
+      renderFilters();
       render();
     });
     let awaitingLyrics = false;
@@ -930,6 +967,7 @@
         facet.selected.add(tag);
         filters.hidden = false;
         filterToggle?.setAttribute("aria-expanded", "true");
+        renderFilters();
         render();
         button.focus({preventScroll: true});
         const row = button.parentElement;
@@ -939,6 +977,7 @@
       getVisibleSongs: () => [...visibleSongs],
     });
     controllers.set(root, controller);
+    renderFilters();
     searchChanged();
     return controller;
   };

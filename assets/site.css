@@ -116,13 +116,6 @@ main {
   box-shadow: 0 0 0 1px rgba(244, 234, 208, 0.60);
   outline: none;
 }
-@media (hover: hover) and (pointer: fine) {
-  .preface-token:hover {
-    background: rgba(244, 234, 208, 0.08);
-    box-shadow: 0 0 0 1px rgba(244, 234, 208, 0.60);
-    outline: none;
-  }
-}
 
 .library-invocation-english {
   color: var(--muted);
@@ -249,6 +242,13 @@ main {
 }
 
 .song-search input::placeholder { color: var(--muted); }
+/* Reserve room for the clear button only when there is something to clear.
+   Keep its height so typing never shifts the list. */
+.song-search input:placeholder-shown::-webkit-search-cancel-button { width: 0; }
+@media (max-width: 359px) {
+  .song-search input { padding-inline: 9px; }
+  .filter-toggle svg { display: none; }
+}
 .song-search input:focus { border-color: rgba(244, 234, 208, 0.65); }
 .song-search input::-webkit-search-cancel-button {
   -webkit-appearance: none;
@@ -394,7 +394,7 @@ main {
   color: inherit;
   padding: 28px 10px;
   text-decoration: none;
-  transition: color 160ms ease, padding 160ms ease, opacity 120ms ease;
+  transition: color 160ms ease, opacity 120ms ease;
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -403,17 +403,12 @@ main {
 .song-card-link:focus-visible {
   color: var(--red-dark);
   outline: none;
-  padding-left: 14px;
+  box-shadow: inset 2px 0 var(--ink);
 }
 @media (hover: hover) and (pointer: fine) {
-  .song-card-link:hover {
-    color: var(--red-dark);
-    outline: none;
-    padding-left: 14px;
-  }
+  .song-card-link:hover { color: var(--red-dark); }
 }
 
-.song-card-link:focus-visible { box-shadow: inset 2px 0 var(--ink); }
 .song-card-link:active { opacity: 0.78; }
 
 .song-actions-trigger {
@@ -453,6 +448,7 @@ main {
 .song-actions-trigger:active { transform: scale(0.94); }
 
 .song-copy {
+  overflow-wrap: anywhere;
   display: grid;
   gap: 7px;
   min-width: 0;
@@ -531,10 +527,6 @@ main {
 
   .song-card { grid-template-columns: minmax(0, 1fr) 58px; }
   .song-card-link { gap: 48px; padding: 36px 20px; }
-  .song-card-link:focus-visible { padding-left: 28px; }
-  @media (hover: hover) and (pointer: fine) {
-    .song-card-link:hover { padding-left: 28px; }
-  }
   .song-actions-trigger { width: 52px; height: 52px; }
   .song-actions-trigger svg { width: 27px; height: 27px; }
   .song-copy { gap: 10px; }
@@ -572,15 +564,6 @@ main {
   .song-card-link {
     display: block;
     padding: 18px 2px;
-  }
-
-  .song-card-link:focus-visible {
-    padding-left: 10px;
-  }
-  @media (hover: hover) and (pointer: fine) {
-    .song-card-link:hover {
-      padding-left: 10px;
-    }
   }
 
   .song-actions-trigger { width: 42px; height: 42px; }

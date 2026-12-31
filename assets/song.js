@@ -63,8 +63,14 @@ function renderEnglishWithSpans(english, words) {
   return out;
 }
 
+// Keep a danda on the preceding line. Apply spacing only to displayed
+// text between words so it cannot change the offsets used for linking.
+function escapeVerseText(text) {
+  return escapeHtml(text).replace(/ (?=[।॥])/g, "\u00a0");
+}
+
 function renderRomanWithSpans(roman, words) {
-  if (!words || !words.length) return escapeHtml(roman);
+  if (!words?.length) return escapeVerseText(roman);
   let html = "";
   let cursor = 0;
   const lower = roman.toLowerCase();
@@ -72,32 +78,30 @@ function renderRomanWithSpans(roman, words) {
     const token = words[i].roman;
     const idx = lower.indexOf(token.toLowerCase(), cursor);
     if (idx === -1) {
-      html += escapeHtml(roman.slice(cursor));
-      cursor = roman.length;
-      break;
+      return html + escapeVerseText(roman.slice(cursor));
     }
-    if (idx > cursor) html += escapeHtml(roman.slice(cursor, idx));
+    if (idx > cursor) html += escapeVerseText(roman.slice(cursor, idx));
     const surface = roman.slice(idx, idx + token.length);
     html += linkedWord("w", surface, [i], words);
     cursor = idx + token.length;
   }
-  if (cursor < roman.length) html += escapeHtml(roman.slice(cursor));
+  if (cursor < roman.length) html += escapeVerseText(roman.slice(cursor));
   return html;
 }
 
 function renderSourceWithSpans(source, sourceWords, words) {
-  if (!sourceWords?.length) return escapeHtml(source);
+  if (!sourceWords?.length) return escapeVerseText(source);
   let html = "";
   let cursor = 0;
   for (const mapped of sourceWords) {
     const surface = String(mapped.text || "");
     const index = source.indexOf(surface, cursor);
-    if (index === -1) return escapeHtml(source);
-    if (index > cursor) html += escapeHtml(source.slice(cursor, index));
+    if (index === -1) return escapeVerseText(source);
+    if (index > cursor) html += escapeVerseText(source.slice(cursor, index));
     html += linkedWord("ws", surface, mapped.wordIndices || [], words);
     cursor = index + surface.length;
   }
-  if (cursor < source.length) html += escapeHtml(source.slice(cursor));
+  if (cursor < source.length) html += escapeVerseText(source.slice(cursor));
   return html;
 }
 
@@ -105,7 +109,6 @@ function renderSourceWithSpans(source, sourceWords, words) {
 // read as it passes. The row being sung is marked by the playback clock.
 function renderNameVerse(line, interactive = true) {
   const { words } = line;
-  const source = line.source.replace(/ (?=[।॥])/g, "\u00a0"); // a danda never starts a line
   const names = words.map(word => ({ gloss: nameDetail(word) }));
   const cell = (className, text, index) => interactive ? linkedWord(className, text, [index], names) : escapeHtml(text);
   const rows = words.map((word, index) => `
@@ -113,7 +116,7 @@ function renderNameVerse(line, interactive = true) {
       <div class="name-iast" role="cell" lang="sa-Latn">${cell("w", word.citationRoman || word.roman, index)}</div>
       <div class="name-meaning" role="cell">${cell("we", word.gloss, index)}</div>
     </div>`).join("");
-  return `<div class="line-source" lang="sa">${interactive ? renderSourceWithSpans(source, line.sourceWords, names) : escapeHtml(source)}</div>
+  return `<div class="line-source" lang="sa">${renderSourceWithSpans(line.source, interactive && line.sourceWords, names)}</div>
     <div class="name-list" role="table" aria-label="Names and meanings">${rows}
     </div>`;
 }
@@ -139,8 +142,8 @@ function renderLine(line, repeats, instanceId, defaultSourceLanguage, startSecon
       ${imageNote ? `<button type="button" class="word-link image-note" aria-label="Explain this image. ${escapeHtml(imageNote)}" data-gloss="${escapeHtml(imageNote)}">?</button>` : ""}
       ${label ? `<div class="line-label">${escapeHtml(label)}</div>` : ""}
       ${nameVerse ? renderNameVerse(line, interactive) : `
-        ${line.source ? `<div class="line-source" lang="${escapeHtml(line.sourceLanguage || defaultSourceLanguage || "")}">${interactive ? renderSourceWithSpans(line.source, line.sourceWords, line.words) : escapeHtml(line.source)}</div>` : ""}
-        <div class="line-roman">${interactive ? renderRomanWithSpans(line.roman, line.words) : escapeHtml(line.roman)}${repBadge}${adaptedBadge}</div>
+        ${line.source ? `<div class="line-source" lang="${escapeHtml(line.sourceLanguage?.trim() || defaultSourceLanguage || "")}">${renderSourceWithSpans(line.source, interactive && line.sourceWords, line.words)}</div>` : ""}
+        <div class="line-roman">${renderRomanWithSpans(line.roman, interactive && line.words)}${repBadge}${adaptedBadge}</div>
         <div class="line-english">${interactive ? renderEnglishWithSpans(line.english, line.words) : escapeHtml(line.english.replace(/\{[\d,\s]+:([^}]*)\}/g, "$1"))}</div>`}
     </article>
   `;
@@ -183,15 +186,21 @@ function renderStructuralMarker(label) {
 
 let selectedTextEdition = null;
 
+// The incoming reader mounts before the address changes. Keep the existing
+// per-song keys, including for pages opened directly without a release slug.
+function editionStorageKey(meta) {
+  const path = meta.slug ? `/songs/${meta.slug}/` : location.pathname;
+  return `bhakti:text-edition:${path}`;
+}
+
 function selectedEdition(meta) {
   const variants = meta?.editionVariants || {};
   const fallback = meta?.editionDefault || Object.keys(variants)[0] || "";
   if (!fallback) return "";
   if (selectedTextEdition && variants[selectedTextEdition]) return selectedTextEdition;
-  const storageKey = `bhakti:text-edition:${location.pathname}`;
   try {
-    const stored = localStorage.getItem(storageKey);
-    selectedTextEdition = variants[stored] ? stored : fallback;
+    const stored = localStorage.getItem(editionStorageKey(meta));
+    selectedTextEdition = Object.hasOwn(variants, stored) ? stored : fallback;
   } catch (_) {
     selectedTextEdition = fallback;
   }
@@ -219,16 +228,27 @@ function lineForEdition(line, lineId, meta) {
   return {...line, ...override, words};
 }
 
+// Older readers may omit the line code. Only a single reviewed language can
+// supply it. test_reader_context.js checks these labels against reader_languages.py.
+const SOURCE_LANGUAGE_CODES = Object.freeze({
+  Hindi: "hi", Marathi: "mr", Punjabi: "pa", Braj: "bra", Kannada: "kn",
+  Sanskrit: "sa", Telugu: "te", Tamil: "ta", Odia: "or", Gujarati: "gu",
+  Awadhi: "awa", Bengali: "bn", Rajasthani: "raj", Urdu: "ur", Maithili: "mai",
+  Pāli: "pi", Prakrit: "pra", Dogri: "doi", Malvi: "mup", English: "en",
+  Malayalam: "ml", Marwari: "mwr", Sahaskritī: "inc-x-sahaskri", Tulu: "tcy",
+  "Braj Bhasha": "bra", Hindustani: "hi", Haryanvi: "bgc", Bhojpuri: "bho",
+  Hindavi: "hi", Persian: "fa",
+});
+
 // Only these languages contrast long and short e/o. Elsewhere both are always
 // long and IAST leaves them plain, though some readers store ISO ē/ō.
 const CONTRASTIVE_E_O = new Set(["ta", "te", "kn", "ml", "tcy"]);
-const CONTRASTIVE_E_O_NAMES = new Set(["Tamil", "Telugu", "Kannada", "Malayalam", "Tulu"]);
 const PLAIN_E_O = { "ē": "e", "ō": "o", "Ē": "E", "Ō": "O" };
 
 function marksMacronEO(line, meta) {
-  const code = line.sourceLanguage;
+  const code = line.sourceLanguage?.trim();
   return code ? CONTRASTIVE_E_O.has(code)
-    : (meta?.languages || []).some(language => CONTRASTIVE_E_O_NAMES.has(language));
+    : (meta?.languages || []).some(language => CONTRASTIVE_E_O.has(SOURCE_LANGUAGE_CODES[language]));
 }
 
 // Compose letters with their marks, and write digraph-spanning marks on each
@@ -307,10 +327,33 @@ function renderSongMeta() {
   songMeta.innerHTML = `${credits ? `<dl class="song-credits">${credits}</dl>` : ""}${tags ? `<div class="song-meta-tags" aria-label="Tags">${tags}</div>` : ""}${note}${editionSwitch}`;
   songMeta.hidden = !songMeta.innerHTML;
   songMeta.querySelectorAll(".edition-select").forEach(select => select.addEventListener("change", () => {
-    selectedTextEdition = select.value || selectedEdition(meta);
-    try { localStorage.setItem(`bhakti:text-edition:${location.pathname}`, selectedTextEdition); } catch (_) {}
-    render();
+    const previous = selectedEdition(meta);
+    if (!Object.hasOwn(meta.editionVariants, select.value) || previous === select.value) return;
+    selectedTextEdition = select.value;
+    try { localStorage.setItem(editionStorageKey(meta), selectedTextEdition); } catch (_) {}
+    updateEditionLines(meta.editionVariants[previous], meta.editionVariants[selectedTextEdition]);
   }));
+}
+
+// An edition changes text only. Preserve the focused selector, the occurrence
+// nodes tracked by karaoke and every recording cue, including repeated lines.
+function updateEditionLines(previous, current) {
+  dismissReaderMeaning();
+  const template = document.createElement("template");
+  PAGE_SEQUENCE.forEach(({ ref }, index) => {
+    if (!previous?.lines?.[ref] && !current?.lines?.[ref]) return;
+    const article = document.getElementById(`ln-${index}-${ref}`);
+    if (!article) return;
+    const chunk = lineChunks[index];
+    const interactive = chunk.complete || Boolean(article.querySelector("[data-word-i]"));
+    template.innerHTML = renderLineRange(chunk.context, index, index + 1, interactive);
+    const replacement = template.content.querySelector(".line");
+    const button = article.querySelector(".line-seek");
+    const nextButton = replacement.querySelector(".line-seek");
+    button.setAttribute("aria-label", nextButton.getAttribute("aria-label"));
+    nextButton.replaceWith(button);
+    article.replaceChildren(...replacement.childNodes);
+  });
 }
 
 function lineRenderContext() {
@@ -319,8 +362,9 @@ function lineRenderContext() {
   const timings = PAGE_TIMINGS || [];
   const notices = new Map((PAGE_META?.sectionNotices || []).map(notice => [Number(notice.sequenceIndex), notice]));
   const adapted = new Set((PAGE_META?.adaptedSequenceIndices || []).map(Number));
-  const language = (PAGE_META?.languages || [])[0];
-  const defaultSourceLanguage = { Bengali: "bn", Hindi: "hi", Sanskrit: "sa", Punjabi: "pa", Kannada: "kn", Marathi: "mr", Odia: "or", Braj: "bra" }[language] || "";
+  const languages = PAGE_META?.languages;
+  const defaultSourceLanguage = languages?.length === 1 && Object.hasOwn(SOURCE_LANGUAGE_CODES, languages[0])
+    ? SOURCE_LANGUAGE_CODES[languages[0]] : "";
   // Resolve once in performance order. A later chunk can be visited first.
   const images = new Map();
   const notes = PAGE_META?.imageNotes;
@@ -464,7 +508,9 @@ function setVisible(visible) {
 
 /* ----- Tooltip (single, reused) ----- */
 let tooltipEl = null;
-let tooltipAnchor = null;
+// The only highlighted words belong to this anchor's line. A pinned meaning
+// survives pointer travel until another activation or explicit dismissal.
+let activeMeaning = null;
 function ensureTooltip() {
   if (tooltipEl) return tooltipEl;
   tooltipEl = document.createElement("div");
@@ -485,15 +531,33 @@ function highlightedWordRects(anchor) {
   );
 }
 
+// At a fixed horizontal position, the visible gaps are the intervals between
+// successive linked fragments. A tall verse can leave its largest gap inside it.
+function tooltipSpace(rects, left, right, top, bottom, gap) {
+  let best = { top, height: 0 };
+  const consider = end => {
+    if (end - top > best.height) best = { top, height: end - top };
+  };
+  const obstacles = rects.filter(rect => rect.right > left && rect.left < right);
+  for (const rect of obstacles.sort((a, b) => a.top - b.top)) {
+    consider(Math.min(bottom, rect.top - gap));
+    top = Math.max(top, rect.bottom + gap);
+  }
+  consider(bottom);
+  return best;
+}
+
 function placeTooltip(tip, anchor) {
   const anchorRect = anchor.getBoundingClientRect();
-  const viewportWidth = document.documentElement.clientWidth;
+  const playlist = document.querySelector("#queueSheet:not([hidden])")?.getBoundingClientRect();
+  const viewportWidth = Math.min(document.documentElement.clientWidth, playlist?.left > 0 ? playlist.left : Infinity);
   const viewportHeight = window.innerHeight;
   const margin = 8;
   const gap = 8;
   const rootTop = document.getElementById("songRoot")?.getBoundingClientRect().top;
   const image = anchor.classList.contains("image-note");
-  const safeTop = Math.max(margin, !image && Number.isFinite(rootTop) ? rootTop : margin);
+  const controls = document.getElementById("songSync")?.getBoundingClientRect();
+  const safeTop = controls?.height > 0 ? controls.bottom + margin : margin;
   const playerRect = document.querySelector(".audio-player")?.getBoundingClientRect();
   const playerVisible = playerRect && playerRect.width > 0 && playerRect.height > 0
     && playerRect.bottom > 0 && playerRect.top < viewportHeight;
@@ -545,18 +609,24 @@ function placeTooltip(tip, anchor) {
     { left: bounds.left - tipRect.width - gap, top: centeredTop },
     { left: bounds.right + gap, top: centeredTop },
   ];
-  let chosen = candidates.find(candidate => fitsViewport(candidate) && !overlapsProtected(candidate));
+  // Prefer to leave the heading clear. It can share space with a meaning
+  // when the first visible lyric runs right down to the fixed player.
+  const available = candidates.filter(candidate => fitsViewport(candidate) && !overlapsProtected(candidate));
+  let chosen = available.find(candidate => image || candidate.top >= rootTop) || available[0];
 
   if (!chosen) {
-    const topRoom = Math.max(0, bounds.top - gap - safeTop);
-    const bottomRoom = Math.max(0, safeBottom - bounds.bottom - gap);
-    const useBottom = bottomRoom >= topRoom;
-    const availableHeight = Math.max(1, useBottom ? bottomRoom : topRoom);
-    tip.style.maxHeight = `${Math.min(tipRect.height, availableHeight)}px`;
+    const roomFor = rects => tooltipSpace(rects, centeredLeft, centeredLeft + tipRect.width, safeTop, safeBottom, gap);
+    let room = roomFor(protectedRects);
+    // At extreme magnification even the linked fragments may fill the screen.
+    // Keep the touched word clear first and leave at least one line readable.
+    const style = window.getComputedStyle(tip);
+    const oneLine = parseFloat(style.paddingTop) + parseFloat(style.paddingBottom) + parseFloat(style.lineHeight);
+    if (room.height < Math.min(tipRect.height, oneLine)) room = roomFor([anchorRect]);
+    tip.style.maxHeight = `${Math.min(tipRect.height, room.height || safeBottom - safeTop)}px`;
     tipRect = tip.getBoundingClientRect();
     chosen = {
       left: clampLeft(anchorRect.left + anchorRect.width / 2 - tipRect.width / 2),
-      top: useBottom ? bounds.bottom + gap : bounds.top - gap - tipRect.height,
+      top: clampTop(room.top < anchorRect.top ? room.top + room.height - tipRect.height : room.top),
     };
   }
 
@@ -564,13 +634,18 @@ function placeTooltip(tip, anchor) {
   tip.style.top = `${chosen.top + window.scrollY}px`;
 }
 
-function showTooltip(span, text, interactive = false) {
-  if (!text) {
-    hideTooltip();
-    return;
-  }
+function activate(span, interactive = false) {
+  const article = span.closest(".line");
+  const text = span.dataset.gloss;
+  if (!article || !text) return;
+  if (activeMeaning && activeMeaning.anchor !== span) hideTooltip();
+  const selected = new Set(indicesFrom(span.dataset.wordI));
+  article.querySelectorAll(".word-link").forEach(element => {
+    const linked = indicesFrom(element.dataset.wordI);
+    element.classList.toggle("is-hi", element === span || linked.some(index => selected.has(index)));
+  });
   const tip = ensureTooltip();
-  tooltipAnchor = span;
+  activeMeaning = { anchor: span, pinned: interactive };
   tip.textContent = text;
   tip.scrollTop = 0;
   tip.tabIndex = -1;
@@ -580,52 +655,33 @@ function showTooltip(span, text, interactive = false) {
   if (interactive && tip.scrollHeight > tip.clientHeight) tip.tabIndex = 0;
 }
 function hideTooltip() {
-  if (tooltipEl) {
-    tooltipEl.hidden = true;
-    tooltipEl.tabIndex = -1;
-    tooltipEl.classList.remove("is-interactive");
-  }
-  tooltipAnchor = null;
-}
-
-function activate(span, interactive = false) {
-  const article = span.closest(".line");
-  if (!article) return;
-  const selected = new Set(indicesFrom(span.dataset.wordI));
-  article.querySelectorAll(".word-link").forEach(element => {
-    const linked = indicesFrom(element.dataset.wordI);
-    element.classList.toggle("is-hi", element === span || linked.some(index => selected.has(index)));
-  });
-  const tooltip = span.dataset.gloss || "";
-  if (tooltip) showTooltip(span, tooltip, interactive);
-  else hideTooltip();
-}
-function deactivate(span) {
-  const article = span.closest(".line");
-  if (!article) return;
-  article.querySelectorAll(".word-link.is-hi").forEach(element => element.classList.remove("is-hi"));
-  hideTooltip();
-}
-function deactivateAll(root) {
-  hideTooltip();
-  root.querySelectorAll(".word-link.is-hi").forEach(el => el.classList.remove("is-hi"));
+  if (!activeMeaning) return;
+  const article = activeMeaning.anchor.closest(".line");
+  activeMeaning = null;
+  article?.querySelectorAll(".word-link.is-hi").forEach(element => element.classList.remove("is-hi"));
+  tooltipEl.hidden = true;
+  tooltipEl.tabIndex = -1;
+  tooltipEl.classList.remove("is-interactive");
 }
 
 const WIRED_INTERACTION_ROOTS = new WeakSet();
 function wireInteractions(root) {
   if (WIRED_INTERACTION_ROOTS.has(root)) return;
   WIRED_INTERACTION_ROOTS.add(root);
-  let stickyWord = null;
-  let hoverWord  = null;
   let keyboardFocus = false;
   const tip = ensureTooltip();
+  const meaningHere = () => activeMeaning && root.contains(activeMeaning.anchor) ? activeMeaning : null;
+  const dismissMeaning = () => { if (meaningHere()) hideTooltip(); };
+  const ensureLinks = target => {
+    const element = target.closest(".lyric-chunk");
+    if (element) enhanceReaderChunk(readerChunks.find(chunk => chunk.element === element));
+  };
   tip.addEventListener("focusout", event => {
-    if (!stickyWord || tooltipAnchor !== stickyWord || tip.contains(event.relatedTarget)) return;
+    const meaning = meaningHere();
+    if (!meaning?.pinned || tip.contains(event.relatedTarget)) return;
     // Let a pointer click on the same word reach its existing toggle-off path.
-    if (!keyboardFocus && event.relatedTarget === stickyWord) return;
-    const previous = stickyWord;
-    stickyWord = null;
-    deactivate(previous);
+    if (!keyboardFocus && event.relatedTarget === meaning.anchor) return;
+    hideTooltip();
   });
 
   // Touch Safari may synthesize mouseover when karaoke scrolling moves a word
@@ -634,111 +690,99 @@ function wireInteractions(root) {
   const hasRealHover = window.matchMedia?.("(hover: hover) and (pointer: fine)").matches;
   if (hasRealHover) {
     root.addEventListener("pointerover", e => {
-      if (e.pointerType === "touch") return;
+      if (e.pointerType === "touch" || activeMeaning?.pinned) return;
       const w = e.target.closest(".word-link");
-      if (!w || w === hoverWord) return;
-      if (hoverWord && hoverWord !== stickyWord) deactivate(hoverWord);
-      hoverWord = w;
-      activate(w, w === stickyWord);
+      if (w && w !== activeMeaning?.anchor) activate(w);
     });
     root.addEventListener("pointerout", e => {
-      if (e.pointerType === "touch") return;
+      if (e.pointerType === "touch" || activeMeaning?.pinned) return;
       const w = e.target.closest(".word-link");
-      if (!w) return;
-      const to = e.relatedTarget;
-      if (to && w.contains(to)) return;
-      if (w !== stickyWord) deactivate(w);
-      if (hoverWord === w) hoverWord = null;
+      if (w && w === activeMeaning?.anchor && !w.contains(e.relatedTarget)) hideTooltip();
     });
   }
 
   root.addEventListener("pointerdown", e => {
     keyboardFocus = false;
-    if (e.target.closest(".word-link")) return;
-    if (stickyWord) { deactivate(stickyWord); stickyWord = null; }
+    if (!e.target.closest(".word-link") && !e.target.closest(".name-row")) dismissMeaning();
   }, true);
 
   root.addEventListener("click", e => {
-    const w = e.target.closest(".word-link");
+    let w = e.target.closest(".word-link");
+    if (!w) {
+      const row = e.target.closest(".name-row");
+      if (!row) return;
+      // The whole row is tappable, even before the observer adds word links.
+      ensureLinks(row);
+      w = row.querySelector(".word-link");
+    }
     if (!w) return;
     e.stopPropagation();
-    if (stickyWord === w) {
-      stickyWord = null;
-      deactivate(w);
+    if (activeMeaning?.pinned && activeMeaning.anchor === w) {
+      hideTooltip();
       return;
     }
-    if (stickyWord) deactivate(stickyWord);
-    stickyWord = w;
     activate(w, true);
     if (keyboardFocus && !tip.hidden && tip.tabIndex === 0) tip.focus({ preventScroll: true });
   });
   document.addEventListener("click", event => {
     if (event.target.closest?.(".word-link") || tip.contains(event.target)) return;
-    if (stickyWord) { deactivate(stickyWord); stickyWord = null; }
+    dismissMeaning();
   });
 
   root.addEventListener("focusin", e => {
-    const chunkElement = e.target.closest?.(".lyric-chunk");
-    if (chunkElement) enhanceReaderChunk(readerChunks.find(chunk => chunk.element === chunkElement));
+    ensureLinks(e.target);
     const w = e.target.closest(".word-link");
     if (!w || !keyboardFocus) return;
-    activate(w, w === stickyWord);
+    if (w !== activeMeaning?.anchor) activate(w);
   });
   root.addEventListener("focusout", e => {
     const w = e.target.closest(".word-link");
     if (!w || !keyboardFocus || tip.contains(e.relatedTarget)) return;
-    if (stickyWord === w) stickyWord = null;
-    deactivate(w);
+    if (w === activeMeaning?.anchor) hideTooltip();
   });
 
-  const dismissMeaning = () => {
-    if (!stickyWord && !hoverWord && !tooltipAnchor) return;
-    deactivateAll(root);
-    stickyWord = null;
-    hoverWord = null;
-  };
   dismissReaderMeaning = dismissMeaning;
   window.addEventListener("scroll", event => {
     if (event.target === window || !tip.contains(event.target)) dismissMeaning();
   }, { capture: true, passive: true });
   window.addEventListener("resize", dismissMeaning);
+  window.addEventListener("pagehide", dismissMeaning);
   document.addEventListener("selectionchange", () => {
     if (readerIsVisible()) observeReaderChunks();
   });
 
+  // Consume scroll keys on the focused definition before Space can reach
+  // the document playback shortcut, including at the bounds of the text.
+  tip.addEventListener("keydown", e => {
+    if (!meaningHere()?.pinned || !tip.contains(document.activeElement)) return;
+    const maxScroll = Math.max(0, tip.scrollHeight - tip.clientHeight);
+    const scrollTargets = {
+      " ": tip.scrollTop + (e.shiftKey ? -tip.clientHeight : tip.clientHeight),
+      PageDown: tip.scrollTop + tip.clientHeight,
+      PageUp: tip.scrollTop - tip.clientHeight,
+      ArrowDown: tip.scrollTop + 40,
+      ArrowUp: tip.scrollTop - 40,
+      Home: 0,
+      End: maxScroll,
+    };
+    if (!Object.hasOwn(scrollTargets, e.key)) return;
+    e.preventDefault();
+    tip.scrollTop = Math.max(0, Math.min(maxScroll, scrollTargets[e.key]));
+  });
   document.addEventListener("keydown", e => {
     if (e.key === "Tab") keyboardFocus = true;
-    const ownsSelection = stickyWord && tooltipAnchor === stickyWord;
-    if (ownsSelection && !tip.hidden && tip.contains(e.target) && tip.contains(document.activeElement)) {
-      const maxScroll = Math.max(0, tip.scrollHeight - tip.clientHeight);
-      const scrollTargets = {
-        PageDown: tip.scrollTop + tip.clientHeight,
-        PageUp: tip.scrollTop - tip.clientHeight,
-        ArrowDown: tip.scrollTop + 40,
-        ArrowUp: tip.scrollTop - 40,
-        Home: 0,
-        End: maxScroll,
-      };
-      if (Object.prototype.hasOwnProperty.call(scrollTargets, e.key)) {
-        // Keep scroll keys inside the selected popup, including at its bounds,
-        // so a second PageDown cannot scroll the page.
-        e.preventDefault();
-        tip.scrollTop = Math.max(0, Math.min(maxScroll, scrollTargets[e.key]));
-        return;
-      }
-    }
     const word = e.target.closest?.(".word-link");
     if (word && root.contains(word) && (e.key === "Enter" || e.key === " ")) {
       e.preventDefault();
+      if (e.repeat) return;
       keyboardFocus = true;
       word.click();
       return;
     }
-    if (e.key === "Escape") {
-      if (!root.contains(e.target) && !ownsSelection) return;
-      const restoreFocus = ownsSelection && tip.contains(document.activeElement) ? stickyWord : null;
-      if (stickyWord) { deactivate(stickyWord); stickyWord = null; }
-      else deactivateAll(root);
+    const meaning = meaningHere();
+    if (e.key === "Escape" && meaning) {
+      const restoreFocus = tip.contains(document.activeElement) ? meaning.anchor : null;
+      hideTooltip();
       if (restoreFocus) {
         keyboardFocus = false;
         restoreFocus.focus({ preventScroll: true });
@@ -817,15 +861,22 @@ function keepNameInView(row) {
     behavior: far || window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
 }
 
-function scrollReaderArticle(article, previous = null) {
+function scrollReaderArticle(article, previous = null, currentName = null) {
   cancelLyricGlide?.();
   if (!article) return;
   const { owner, start, height, top, limit } = readerView(article);
   const box = article.getBoundingClientRect();
   const center = rect => rect.top + rect.height / 2;
-  const tall = article.classList.contains("name-verse") && box.height > height - READER_CLEAR_TOP - READER_CLEAR_BOTTOM;
-  const target = Math.max(0, Math.min(limit - height,
-    start - top + (tall ? box.top - READER_CLEAR_TOP : center(box) - height / 2)));
+  const available = height - READER_CLEAR_TOP - READER_CLEAR_BOTTOM;
+  let offset = center(box) - height / 2;
+  if (article.classList.contains("name-verse") && box.height > available) {
+    // A seek or relink can land near the end of a tall verse. Show its top
+    // if possible, otherwise fit the current name and the remaining rows.
+    const row = currentName?.getBoundingClientRect();
+    const first = row && row.bottom > box.top + available ? Math.min(row.top, box.bottom - available) : box.top;
+    offset = first - READER_CLEAR_TOP;
+  }
+  const target = Math.max(0, Math.min(limit - height, start - top + offset));
   const move = y => owner.scrollTo({ top: y, behavior: "instant" });
   if (!box.height) return;
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -881,22 +932,24 @@ function setupKaraoke() {
   let singing = null;
   let followedIdx = -1;
   let highlighted = null;
+  let nameRows = null;
   let sungName = null;
   let running = false;
   // Within a verse of names, mark the one being sung.
   const markName = (timing, time) => {
     const starts = timing?.names;
     let row = null;
-    if (starts && singing) {
+    if (starts && nameRows) {
       let index = starts.length - 1;
       while (index > 0 && starts[index] > time) index--;
-      row = singing.querySelectorAll(".name-row")[index] || null;
+      row = nameRows[index] || null;
     }
     if (row === sungName) return;
     sungName?.classList.remove("is-sung");
     sungName = row;
     row?.classList.add("is-sung");
-    if (row && lyricsFollowPlayback && running && !cancelLyricGlide) keepNameInView(row);
+    // A verse transition computes a single destination in scrollReaderArticle.
+    if (row && lyricsFollowPlayback && activeIdx === followedIdx && !cancelLyricGlide) keepNameInView(row);
   };
   const updateKaraoke = () => {
     if (!readerIsVisible()) return;
@@ -908,6 +961,9 @@ function setupKaraoke() {
       singing?.classList.remove("is-singing");
       singing = ensureRenderedThrough(index);
       singing?.classList.add("is-singing");
+      // Enhancement replaces cell contents, never these rows. Reuse them
+      // until the next occurrence instead of scanning the DOM on every frame.
+      nameRows = timings[index]?.names ? singing?.querySelectorAll(".name-row") : null;
     }
     markName(timings[index], time);
     // Only the visual target leads. Never cut the last line short or
@@ -929,7 +985,7 @@ function setupKaraoke() {
     highlighted = article;
     followedIdx = target;
     article?.classList.add("is-highlighted");
-    if (lyricsFollowPlayback) scrollReaderArticle(article, previous);
+    if (lyricsFollowPlayback) scrollReaderArticle(article, previous, target === index ? sungName : null);
   };
   const tickKaraoke = () => {
     karaokeFrame = 0;
@@ -953,7 +1009,7 @@ function setupKaraoke() {
     singing?.classList.remove("is-singing");
     highlighted?.classList.remove("is-highlighted");
     sungName?.classList.remove("is-sung");
-    singing = highlighted = sungName = null;
+    singing = highlighted = nameRows = sungName = null;
     startKaraokeClock();
   };
   readerClock = { refresh() {
@@ -995,7 +1051,7 @@ function setupKaraoke() {
   });
   window.addEventListener("bhakti:lyrics-follow-change", event => {
     cancelLyricGlide?.();
-    if (event.detail?.enabled && readerIsVisible()) scrollReaderArticle(singing);
+    if (event.detail?.enabled && readerIsVisible()) scrollReaderArticle(singing, null, sungName);
     else updateKaraoke();
   });
 
@@ -1155,6 +1211,7 @@ function getPlaybackController(audio) {
   // first motion even if the listener switches apps during startup.
   let awaitingMotion = false;
   let checkingResume = false;
+  let awaitingUnpause = false;
   let backgrounded = false;
   let interrupted = false;
   let needsReload = false;
@@ -1164,7 +1221,12 @@ function getPlaybackController(audio) {
   let networkAttempts = 0;
   let networkRetryAt = null;
   let retryTimer = null;
+  let pausedBeforeRetry = false;
   let loadBeganAt = 0;
+  const resetNetworkRetries = () => {
+    networkAttempts = 0;
+    networkRetryAt = null;
+  };
   const stopRetry = () => {
     if (retryTimer !== null) host.clearTimeout(retryTimer);
     retryTimer = null;
@@ -1202,16 +1264,22 @@ function getPlaybackController(audio) {
   // Background verification does not turn a cancellable lyric seek into
   // a paused checkpoint. Only a real resume restores that checkpoint.
   const checkingStart = () => checkingResume || (awaitingMotion && backgrounded);
-  // Some embedded players leave a requested start paused without delivering
-  // any event. A native pause event, policy rejection or cancel clears intent.
+  // Some embedded players never unpause after play(). Once unpaused, a
+  // later pause takes precedence even if its event hasn't arrived yet.
   const canMonitor = () => host && intent && !audio.ended && !failed
-    && (!audio.paused || (checkingResume && awaitingMotion && !playing))
+    && (!audio.paused || awaitingUnpause)
     && !waitingForNetwork && retryTimer === null
     && audioSession?.state !== "interrupted"
     && (doc.visibilityState === "visible" || buffering() || checkingStart());
   const monitorProgress = () => {
     progressTimer = null;
+    // A pause event can stay queued until a later native resume supersedes it.
+    if (intent && audio.paused && !awaitingUnpause && !audio.ended && !audio.error) {
+      onNativePause();
+      return;
+    }
     if (!canMonitor()) return;
+    if (!audio.paused) awaitingUnpause = false;
     const now = host.performance.now();
     const loading = buffering() || (!checkingStart() && !playing && !recoveryAttempted);
     if (!audio.seeking && audio.currentTime > observedTime) {
@@ -1244,6 +1312,7 @@ function getPlaybackController(audio) {
   };
   const startMonitoring = () => {
     stopMonitoring();
+    if (!audio.paused) awaitingUnpause = false;
     observedTime = audio.currentTime;
     progressAt = host?.performance.now() || 0;
     if (canMonitor()) progressTimer = host.setTimeout(monitorProgress, 4000);
@@ -1289,6 +1358,7 @@ function getPlaybackController(audio) {
     intent = false;
     awaitingMotion = false;
     checkingResume = false;
+    awaitingUnpause = false;
     waitingForNetwork = false;
     stopRetry();
     playing = false;
@@ -1337,10 +1407,7 @@ function getPlaybackController(audio) {
     if (Number.isFinite(start) && retry && audioSession?.state !== "interrupted") interrupted = false;
     // A second system Play during loading must keep a pending lyric seek.
     if (start === null && intent) start = pendingSeek;
-    if (!intent && retry) {
-      networkRetryAt = null;
-      networkAttempts = 0;
-    }
+    if (!intent && retry) resetNetworkRetries();
     // A call can keep the reader visible and its clock moving without sound.
     // On the next explicit Play, renew the interrupted stream once. If iOS
     // reported no interruption, still seek in the gesture like a lyric tap.
@@ -1366,6 +1433,7 @@ function getPlaybackController(audio) {
     const token = ++request;
     awaitingMotion = true;
     checkingResume = fromSystem || resume || handoff;
+    awaitingUnpause = checkingResume && audio.paused;
     loadBeganAt = host?.performance.now() || 0;
     backgrounded = doc?.visibilityState === "hidden";
     waitingForNetwork = false;
@@ -1422,17 +1490,24 @@ function getPlaybackController(audio) {
     interrupted = false;
     failed = false;
     needsReload = false;
-    networkRetryAt = null;
-    networkAttempts = 0;
+    resetNetworkRetries();
     failedSources.clear();
   };
   const reconnect = () => {
+    const delayed = waitingForNetwork || retryTimer !== null;
     stopRetry();
     if (!intent || failed || audio.ended) return;
+    // Only a transition to paused during the wait cancels the retry. The
+    // failed source itself may already have stopped the element.
+    if (delayed && !pausedBeforeRetry && audio.paused) {
+      onNativePause();
+      return;
+    }
     if (offline() || audioSession?.state === "interrupted") {
       if (waitingForNetwork) return;
       request++;
       stopMonitoring();
+      pausedBeforeRetry = audio.paused;
       waitingForNetwork = true;
       playing = false;
       needsReload = true;
@@ -1472,6 +1547,7 @@ function getPlaybackController(audio) {
     playing = false;
     needsReload = true;
     pendingSeek ??= audio.currentTime;
+    pausedBeforeRetry = audio.paused;
     retryTimer = host.setTimeout(reconnect, retryDelays[networkAttempts]);
     notify();
   };
@@ -1492,8 +1568,7 @@ function getPlaybackController(audio) {
   });
   audio.addEventListener("timeupdate", () => {
     if (networkRetryAt !== null && playing && !audio.seeking && audio.currentTime > networkRetryAt + 1) {
-      networkRetryAt = null;
-      networkAttempts = 0;
+      resetNetworkRetries();
     }
   });
   audio.addEventListener("progress", () => {
@@ -1502,11 +1577,16 @@ function getPlaybackController(audio) {
   audio.addEventListener("play", () => {
     // Native interruption recovery may resume without controller.play().
     if (audio.paused || audio.ended || failed) return;
-    if (!intent) {
-      prepareAudioSession();
+    // A delayed pause may already have been superseded. Verify motion even
+    // then, keeping any existing transfer deadline and retry budget.
+    if (!awaitingMotion) {
       awaitingMotion = true;
       checkingResume = true;
-      networkRetryAt = null;
+      loadBeganAt = host?.performance.now() || 0;
+    }
+    if (!intent) {
+      prepareAudioSession();
+      resetNetworkRetries();
       if (!audio.readyState) pendingSeek = pausedAt;
       pausedAt = null;
     }
@@ -1555,7 +1635,7 @@ function getPlaybackController(audio) {
   audio.addEventListener("timeupdate", armContinuation);
   audio.addEventListener("playing", armContinuation);
   audio.addEventListener("seeked", armContinuation);
-  audio.addEventListener("pause", () => {
+  const onNativePause = () => {
     if (!audio.paused) return; // A queued pause may belong to the replaced recording.
     if (audio.ended) {
       // A terminal pause can precede ended. Claim completion once, before
@@ -1566,7 +1646,8 @@ function getPlaybackController(audio) {
     rememberPause();
     cancelRequest();
     notify();
-  });
+  };
+  audio.addEventListener("pause", onNativePause);
   audio.addEventListener("ended", finish);
   audio.addEventListener("emptied", () => {
     disarm();

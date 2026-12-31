@@ -79,6 +79,8 @@ Who is credited, and how names combine, is decided in
   opens its library filter, and a person with two roles can be chosen by either.
 - On the homepage and in filtered results, each name once in billing order, separated by a middle
   dot, with no role labels and no empty credit line.
+- Keep a spaced danda or double danda with the preceding word in the source
+  and IAST. The same line breaks should work before and after links appear.
 - At a change of work, a quiet left-aligned heading with its poet, at the first sung line and
   outside the timed lyrics. No parts menu, and no heading for an ordinary change of stanza.
 - No descriptive paragraph by default. A necessary clarification appears once, beside the credit
@@ -148,8 +150,16 @@ pressed/focus feedback. Small invisible hit areas must not overlap or be clipped
 - Escape, outside interaction and leaving the page clear transient state. Reposition
   or dismiss on resize. Scrolling inside a scrollable meaning preserves that meaning;
   scrolling the surrounding page dismisses it.
-- Preserve real filter/playlist state across navigation; do not preserve open menus
-  or orphaned word highlights in cached pages.
+- Keep the library and reader scroll positions separately during navigation.
+  On return, keep the focused song in view. If a late lyric match has replaced
+  that result, return to the search field. A failed library fetch keeps the
+  current reader and playback available for a retry.
+  A new filter from a reader credit starts at the top. Retain selections and
+  playlists, and dismiss transient menus and word highlights on departure.
+- Closing About with Escape or its close button returns focus to the toggle.
+  Moving to another control dismisses About without taking focus back.
+- Hover and keyboard focus must never change the available width of a song title
+  or its credits. Keyboard focus stays visible after a meaning closes.
 - Action feedback is short, does not move content, and does not cover the control
   needed next. Empty and failure states explain a useful next action in plain language.
 - Titles wrap, icon labels describe actions, and focus remains visible after
@@ -187,6 +197,9 @@ The full playlist is a listening view and keeps its existing responsive sheet /
 right-panel behavior. Do not apply one disclosure pattern to all three simply
 because it is easy to implement. Check both the closed and open compositions,
 including the space occupied and whether the song titles remain dominant.
+Keep titles aligned across the current song and its neighbours. Let credits
+wrap so that all names and roles remain readable. In the narrow side panel,
+give spare horizontal space to the text while keeping the control sizes.
 
 ## Motion
 

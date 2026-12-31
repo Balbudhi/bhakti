@@ -47,6 +47,15 @@ const bylines = rows().map(row => row.querySelector('.queue-credit').textContent
 assert.equal(bylines[0], 'Poet Svāmī Virajānanda · Singer Robin Ganguly');
 assert.equal(bylines[1], 'Poet Shakeel Badayuni · Singers Asha Bhosle and Mohammed Rafi · Composer Ravi');
 assert.ok(bylines[2].includes('Singers ' + new Intl.ListFormat('en-US').format(long.singers)));
+// Names must remain readable even when the credit is longer than the row.
+const style = document.createElement("style");
+style.textContent = fs.readFileSync(require.resolve("../assets/app.css"), "utf8");
+document.head.append(style);
+for (const row of rows()) {
+  const credit = dom.window.getComputedStyle(row.querySelector(".queue-credit"));
+  assert.notEqual(credit.whiteSpace, "nowrap", "wrap the full list of contributors");
+  assert.notEqual(credit.textOverflow, "ellipsis");
+}
 render(state);
 const originalRows = rows();
 const list = sheet.querySelector(".queue-list");

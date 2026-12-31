@@ -30,7 +30,7 @@ function setup({sourceAudio=false,staleAudio=false}={}) {
 function installNavigation(test) {
  const roots=new Map();
  Object.assign(test.context,{
-  viewRequest:0,readerScrollY:0,visibleSongSlug:'c',contentScrollY:()=>0,scrollContentTo(){},
+  viewRequest:0,libraryPlace:{top:0,link:null},readerScrollY:0,visibleSongSlug:'c',contentScrollY:()=>0,scrollContentTo(){},
   playback:{isPlaying:()=>false,isPending:()=>false},
   ensureSongRoot:slug=>new Promise(resolve=>roots.set(slug,resolve)),
   ensureLibraryRoot:()=>new Promise(resolve=>roots.set('library',resolve)),
@@ -38,7 +38,7 @@ function installNavigation(test) {
   route(){},
  });
  test.context.window.BHAKTI_READER={setSong(){},setVisible(){}};
- test.context.window.BHAKTI_LIBRARY={mount(){}};
+ test.context.window.BHAKTI_LIBRARY={mount(){return {selectFilter(){}};}};
  vm.runInContext(source.slice(source.indexOf('  const showLibrary ='),source.indexOf('  const addSongToPlaylist =')),test.context);
  return roots;
 }

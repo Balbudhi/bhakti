@@ -1,5 +1,6 @@
 "use strict";
 const assert = require("node:assert/strict");
+const { execFileSync } = require("node:child_process");
 const fs = require("node:fs");
 const path = require("node:path");
 const { JSDOM } = require("jsdom");
@@ -57,4 +58,50 @@ button.click();
 assert.equal(tip.textContent, note);
 window.dispatchEvent(new window.Event("scroll"));
 assert(tip.hidden);
+
+// A blank line code inherits the one known song language. The static reader
+// and its interactive replacement must agree, even after switching songs.
+const codes = JSON.parse(execFileSync("python3", ["-B", "-c",
+  "import json, reader_languages; print(json.dumps(reader_languages.CODES))"],
+  { cwd: __dirname, encoding: "utf8" }));
+const sample = JSON.parse(read("scripts/fixtures/recent-language-lines.json"))["koodarai-vellum-seer-govinda"];
+function checkLanguage(languages, sourceLanguage, expected) {
+  window.BHAKTI_READER.setSong({
+    meta: { title: "Test", languages }, lines: { a: { ...sample.line, sourceLanguage } },
+    sequence: [{ ref: "a", section: "verse" }], timings: [{ start: 0 }]
+  });
+  const message = JSON.stringify({ languages, sourceLanguage });
+  assert.equal(root.querySelector(".line-source").getAttribute("lang"), expected, message);
+  const page = doc.createElement("template");
+  page.innerHTML = renderLineRange(lineRenderContext(), 0, 1, false);
+  assert.equal(page.content.querySelector(".line-source").getAttribute("lang"), expected, message);
+}
+checkLanguage(sample.languages, sample.line.sourceLanguage, "ta");
+for (const [label, code] of Object.entries(codes)) checkLanguage([label], undefined, code);
+checkLanguage(["Tamil"], "  ", "ta");
+checkLanguage(["Hindi", "Tamil"], "", "");
+checkLanguage(["Hindi", "Tamil"], "ta", "ta");
+checkLanguage(["Hindi"], "ta", "ta");
+checkLanguage(["Devanagari"], "", "");
+checkLanguage([], "", "");
+// The verse mark must stay with the word before it, including in the
+// plain search-engine copy and when the mark separates two sung phrases.
+const verse = {
+  source: "राम नाम । राम ॥", roman: "rāma nāma । rāma ॥", english: "{0:Rāma's} {1:name}, {2:Rāma}",
+  words: ["rāma", "nāma", "rāma"].map(roman => ({ roman, gloss: roman })),
+  sourceWords: ["राम", "नाम", "राम"].map((text, i) => ({ text, wordIndices: [i] }))
+};
+window.BHAKTI_READER.setSong({
+  meta: { title: "Test", languages: ["Hindi"] }, lines: { a: verse },
+  sequence: [{ ref: "a", section: "verse" }], timings: [{ start: 0 }]
+});
+for (const rich of [false, true]) {
+  const page = doc.createElement("template");
+  page.innerHTML = renderLineRange(lineRenderContext(), 0, 1, rich);
+  const line = page.content;
+  assert.equal(line.querySelector(".line-source").textContent, "राम नाम\u00a0। राम\u00a0॥");
+  assert.equal(line.querySelector(".line-roman").textContent, "rāma nāma\u00a0। rāma\u00a0॥");
+  assert.equal(line.querySelectorAll(".line-source .word-link, .line-roman .word-link").length, rich ? 6 : 0);
+}
+assert.equal(verse.roman, "rāma nāma । rāma ॥", "spacing is for display only");
 window.close();

@@ -94,6 +94,24 @@ test('clearing a query during loading stays cleared',async()=>{
   finally{app.dom.window.close();}
 });
 
+test('a late lyric match that hides a focused spelling suggestion returns focus to search', async () => {
+  const pending = deferred();
+  const app = mount(() => pending.promise);
+  try {
+    app.input('lotuz');
+    assert.deepEqual(app.visible(), ['title']);
+    const suggestion = app.main.querySelector('[data-song-slug="title"] a');
+    suggestion.focus();
+    assert.equal(app.w.document.activeElement, suggestion);
+    pending.resolve({ok: true, json: async () => ({
+      schemaVersion: 1, songs: {title: [], lyrics: ['lotuz'], incidental: []},
+    })});
+    await tick();
+    assert.deepEqual(app.visible(), ['lyrics']);
+    assert.equal(app.w.document.activeElement, app.search);
+  } finally { app.dom.window.close(); }
+});
+
 test('fetch or malformed index failure retains metadata and retries on later input',async()=>{
   let attempts=0;const app=mount(async()=>{attempts++;if(attempts===1)throw Error('offline');if(attempts===2)return{ok:true,json:async()=>({schemaVersion:1,songs:{lyrics:[null]}})};if(attempts===3)return{ok:true,json:async()=>({schemaVersion:1,songs:{}})};return{ok:true,json:async()=>index};});
   try {

@@ -91,3 +91,82 @@ test('resize and browser navigation clear selection before reopening',()=>{
     selected(app);assert.equal(app.tooltip.hidden,false);
   }
 });
+
+// Outside clicks can move focus before the click bubbles. A word selection
+// can stop it from bubbling at all. Exercise the actual home page handlers.
+function home(t) {
+  const {JSDOM} = require('jsdom');
+  const dom = new JSDOM(fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8'), {
+    runScripts: 'outside-only', pretendToBeVisual: true,
+  });
+  t.after(() => dom.window.close());
+  const {window} = dom, {document} = window;
+  window.BHAKTI_SONGS = [];
+  window.eval(source);
+  window.BHAKTI_LIBRARY.mount(document.querySelector('main'));
+  const toggle = document.getElementById('aboutToggle');
+  toggle.click();
+  assert.equal(toggle.getAttribute('aria-expanded'), 'true');
+  return {window, document, toggle, panel: document.getElementById('aboutPanel')};
+}
+
+test('leaving About for search keeps the first click and keyboard destination', t => {
+  const {document, toggle, panel} = home(t);
+  const search = document.getElementById('songSearch');
+  search.focus();
+  search.click();
+  assert.equal(document.activeElement, search);
+  assert.equal(panel.hidden, true);
+  toggle.click();
+  search.focus(); // Tab without click.
+  assert.equal(panel.hidden, true);
+  assert.equal(toggle.getAttribute('aria-expanded'), 'false');
+});
+
+test('About dismisses on a preface selection and navigation but allows clicks inside', t => {
+  const {window, document, toggle, panel} = home(t);
+  document.getElementById('aboutHeading').click();
+  assert.equal(panel.hidden, false);
+  document.querySelector('.preface-token').click();
+  assert.equal(panel.hidden, true);
+  assert.equal(document.getElementById('prefaceTooltip').hidden, false);
+  toggle.click();
+  assert.equal(document.getElementById('prefaceTooltip').hidden, true);
+  window.dispatchEvent(new window.Event('popstate'));
+  assert.equal(panel.hidden, true);
+});
+
+test('explicit close and Escape return keyboard focus to About', t => {
+  const {window, document, toggle, panel} = home(t);
+  document.getElementById('aboutClose').click();
+  assert.equal(document.activeElement, toggle);
+  toggle.click();
+  document.dispatchEvent(new window.KeyboardEvent('keydown', {key:'Escape'}));
+  assert.equal(panel.hidden, true);
+  assert.equal(document.activeElement, toggle);
+});
+
+test('focus and preview cues leave the text measure and the selected word alone', t => {
+  const {document} = home(t);
+  const css = document.createElement('style');
+  css.textContent = ['site', 'song'].map(name =>
+    fs.readFileSync(path.join(__dirname, '../assets', name + '.css'), 'utf8')).join('\n');
+  document.head.append(css);
+  const rules = [];
+  function collect(list) {
+    for (const rule of list) {
+      if (rule.selectorText) rules.push(rule);
+      if (rule.cssRules) collect(rule.cssRules);
+    }
+  }
+  collect(css.sheet.cssRules);
+  for (const {selectorText, style} of rules) {
+    if (/\.song-card-link:(hover|focus-visible)/.test(selectorText)) {
+      assert.equal(style.paddingLeft, '', 'a highlight must not rewrap the title or credits');
+    }
+    assert.doesNotMatch(selectorText, /\.(?:preface-token|word-link):hover/,
+      'only the active meaning should highlight its linked words');
+  }
+  assert.ok(rules.some(rule => rule.selectorText.includes('.word-link:focus-visible')
+    && rule.style.outline && rule.style.outline !== 'none'), 'keep a keyboard cue after Escape');
+});

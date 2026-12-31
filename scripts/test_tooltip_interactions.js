@@ -100,6 +100,56 @@ test('hover-only tooltip remains noninteractive and closes on mouseout', () => {
   assert.equal(tip.hidden, true);
 });
 
+test('crossing another word cannot replace or reset a pinned meaning, but clicking it can', () => {
+  const app = setup({ hover: true });
+  const tip = app.tip();
+  app.other.dataset.gloss = 'Another meaning';
+  app.root.emit('pointerover', { target: app.word });
+  select(app);
+  tip.scrollTop = 30;
+  app.root.emit('pointerout', { target: app.word, relatedTarget: app.other });
+  app.root.emit('pointerover', { target: app.other });
+  assert.equal(tip.textContent, app.word.dataset.gloss);
+  assert.equal(app.other.classList.contains('is-hi'), false);
+  app.root.emit('pointerout', { target: app.other, relatedTarget: null });
+  app.root.emit('pointerover', { target: app.word });
+  assert.equal(tip.hidden, false);
+  assert.equal(tip.scrollTop, 30, 'moving back to the pinned word preserves reading position');
+  app.root.emit('pointerdown', { target: app.other });
+  app.other.click();
+  assert.equal(tip.textContent, app.other.dataset.gloss);
+  assert.equal(tip.scrollTop, 0);
+  assert.equal(app.linked.classList.contains('is-hi'), false);
+  app.other.click();
+  assert.equal(tip.hidden, true);
+});
+
+test('Escape away from the reader and page exit clear a hover preview before the next click', () => {
+  for (const event of ['Escape', 'pagehide']) {
+    const app = setup({ hover: true });
+    app.root.emit('pointerover', { target: app.word });
+    if (event === 'Escape') app.document.emit('keydown', { target: app.document.body, key: event });
+    else app.window.emit(event);
+    assert.equal(app.tip().hidden, true, event);
+    assert.equal(app.linked.classList.contains('is-hi'), false);
+    select(app);
+    assert.equal(app.tip().hidden, false);
+  }
+});
+
+test('holding Enter or Space activates a word once until the key is released', () => {
+  for (const key of ['Enter', ' ']) {
+    const app = setup({ overflow: false });
+    app.word.focus();
+    const press = repeat => app.document.emit('keydown', { target: app.word, key, repeat });
+    press(false);
+    press(true);
+    assert.equal(app.tip().hidden, false, key);
+    press(false);
+    assert.equal(app.tip().hidden, true);
+  }
+});
+
 test('short selected tooltip does not add a tab stop or move keyboard focus', () => {
   const app = setup({ overflow: false }); select(app, true);
   assert.equal(app.tip().tabIndex, -1);
@@ -134,7 +184,7 @@ test('focused overflow handles scroll keys itself, clamps edges, and prevents pa
   tip.clientHeight = 143;
   function press(key, expected) {
     let prevented = false;
-    app.document.emit('keydown', { target: tip, key, preventDefault() { prevented = true; } });
+    tip.emit('keydown', { target: tip, key, preventDefault() { prevented = true; } });
     assert.equal(prevented, true, key + ' prevents native page scroll');
     assert.equal(tip.scrollTop, expected, key + ' clamps popup scroll');
     assert.equal(tip.hidden, false);
@@ -154,7 +204,7 @@ test('another mounted reader cannot handle the selected tooltip scroll key a sec
   const app = setup();
   app.wireRoot({ addEventListener() {}, contains() { return false; }, querySelectorAll() { return []; } });
   select(app, true);
-  app.document.emit('keydown', { target: app.tip(), key: 'ArrowDown' });
+  app.tip().emit('keydown', { target: app.tip(), key: 'ArrowDown' });
   assert.equal(app.tip().scrollTop, 40);
 });
 
@@ -191,4 +241,15 @@ test('resize clears selected meaning and the next click opens immediately', () =
   assert.equal(app.tip().hidden,true);
   assert.equal(app.linked.classList.contains('is-hi'),false);
   select(app); assert.equal(app.tip().hidden,false);
+});
+
+test('Space scrolls a focused long definition before the document playback shortcut can run', () => {
+  const app = setup(); select(app, true);
+  const tip = app.tip();
+  for (const shiftKey of [false, true]) {
+    let handled = false;
+    tip.emit('keydown', { target: tip, key: ' ', shiftKey, preventDefault() { handled = true; } });
+    assert.equal(handled, true);
+    assert.equal(tip.scrollTop, shiftKey ? 0 : tip.clientHeight);
+  }
 });

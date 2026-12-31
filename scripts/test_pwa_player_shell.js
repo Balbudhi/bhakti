@@ -738,3 +738,103 @@ test('a rewind, pause or removed successor cannot become a playlist handoff',asy
     }finally{dom.window.close();}
   }
 });
+
+// A new credit filter, unlike a return, starts at the beginning of its results.
+for (const ios of [true, false]) {
+  test(`library and reader retain independent places, new filter starts fresh (ios=${ios})`, async () => {
+    const app = await boot({ios});
+    const {w,d,audio} = app;
+    try {
+      const scroller = ios ? d.querySelector('.app-scroll') : w;
+      const top = () => ios ? scroller.scrollTop : w.scrollY;
+      const {showLibrary, showSong} = w.BHAKTI_APP;
+      const slug = 'paluke-bangaramayena';
+      const loads = app.loads();
+      scroller.scrollTo({top:535});
+      await showLibrary();
+      assert.equal(top(), 0);
+      const link = d.querySelector('[data-song-slug="paluke-bangaramayena"] a');
+      link.focus();
+      scroller.scrollTo({top:6135});
+      await showSong(slug);
+      assert.equal(top(), 535);
+      await showLibrary({historyMode:'none'});
+      assert.equal(top(), 6135);
+      assert.equal(d.activeElement, link, 'keyboard users continue at the selected result');
+      await showSong(slug);
+      await showLibrary({filter:{kind:'language',tag:'Telugu'}});
+      assert.equal(top(), 0);
+      assert.equal(d.activeElement.dataset.tag, 'Telugu');
+      assert.equal(d.querySelector('audio'), audio);
+      assert.equal(app.loads(), loads);
+    } finally {app.dom.window.close();}
+  });
+}
+
+test('an incomplete library does not displace the reader or poison the retry', async () => {
+  const app = await boot();
+  const {dom,w,d,audio} = app;
+  try {
+    const fetch = w.fetch;
+    const reader = d.querySelector('main');
+    const title = d.title;
+    w.console.error = () => {};
+    w.fetch = async () => ({ok:true, text: async () => '<main class="library-page"></main>'});
+    const filter = {kind:'language',tag:'Telugu'};
+    audio.currentTime = 84;
+    await w.BHAKTI_APP.showLibrary({filter});
+    assert.deepEqual([...d.querySelectorAll('.app-stage > main')], [reader]);
+    assert.equal(d.title, title);
+    assert.equal(d.querySelector('.app-status a').pathname, '/');
+    w.fetch = fetch;
+    await w.BHAKTI_APP.showLibrary({filter});
+    assert.equal(d.querySelectorAll('.app-stage > main').length, 1);
+    assert.equal(d.activeElement.dataset.tag, 'Telugu');
+    assert.equal(d.querySelector('audio'), audio);
+    assert.equal(audio.currentTime, 84);
+  } finally { dom.window.close(); }
+});
+
+// Search first displays metadata. The index can replace a spelling suggestion
+// or push a prefix match far down the list while its reader is open.
+for (const hidden of [true, false]) {
+  test(`Back to results after a late index ${hidden ? 'hides' : 'moves'} the selected row`, async () => {
+    const {dom,w,d} = await boot({ios:hidden});
+    try {
+      const tick = () => new Promise(resolve => setImmediate(resolve));
+      const app = w.BHAKTI_APP;
+      await app.showLibrary();
+      const search = d.getElementById('songSearch');
+      const scroller = d.querySelector('.app-scroll') || w;
+      const pending = Promise.withResolvers();
+      w.fetch = () => pending.promise;
+      search.value = hidden ? 'spring' : 'rain';
+      search.dispatchEvent(new w.Event('input', {bubbles:true}));
+      const link = d.querySelector('.song-card:not([hidden]) a');
+      const slug = link.closest('.song-card').dataset.songSlug;
+      link.focus();
+      scroller.scrollTo({top:425});
+      const viewing = app.showSong(slug);
+      await tick();
+      const script = d.head.querySelector('script[src*="/songs/"]');
+      assert.ok(script.src.includes('/songs/'+slug+'/data.js'));
+      w.eval(read('songs/'+slug+'/data.js'));
+      script.dispatchEvent(new w.Event('load'));
+      await viewing;
+      const index = Object.fromEntries(w.BHAKTI_SONGS.map(song => [song.slug, []]));
+      index['paluke-bangaramayena'] = [search.value];
+      pending.resolve({ok:true,json:async()=>({schemaVersion:1,songs:index})});
+      await tick();
+      assert.equal(link.closest('.song-card').hidden, hidden);
+      link.getBoundingClientRect = () => ({top:1300, bottom:1420, height:120});
+      await app.showLibrary({historyMode:'none'});
+      if (hidden) {
+        assert.equal(d.activeElement, search);
+        assert.equal(scroller.scrollTop, 0);
+      } else {
+        assert.equal(d.activeElement, link);
+        assert.ok(link.nativeScrolls || w.scrollY > 425, 'the focused result remains on screen');
+      }
+    } finally {dom.window.close();}
+  });
+}

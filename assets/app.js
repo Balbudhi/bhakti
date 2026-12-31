@@ -226,6 +226,9 @@
   const scrollContentTo = top => (contentScroller || window).scrollTo({ top, behavior: "auto" });
   let visibleSongSlug = "";
   let readerScrollY = view === "song" ? contentScrollY() : 0;
+  // One cached library, one last place in its results. Keep this within the
+  // open document, like its search and filters, independent of the queue.
+  let libraryPlace = { top: 0, link: null };
   let queueState = null;
   let currentSong = null;
   let systemMedia = null;
@@ -676,11 +679,19 @@
     try {
       const root = await ensureLibraryRoot();
       if (request !== viewRequest) return;
+      // Validate the fetched page while detached. A partial response must
+      // leave the current reader usable and allow a fresh fetch on retry.
+      const library = window.BHAKTI_LIBRARY?.mount(root);
+      if (!library) {
+        libraryRoot = null;
+        throw new Error("Incomplete song library");
+      }
+      if (filter) libraryPlace = { top: 0, link: null };
+      const { top, link } = libraryPlace;
       await transitionTo(root, "right", () => {
         window.BHAKTI_READER.setVisible(false);
-        const library = window.BHAKTI_LIBRARY.mount(root);
         if (filter) library.selectFilter(filter.kind, filter.tag);
-      });
+      }, top);
       if (request !== viewRequest) return;
       view = "library";
       document.title = "Bhakti";
@@ -690,11 +701,26 @@
       }
       route(view, "", historyMode);
       updateViewToggle();
-      scrollContentTo(0);
+      // A late lyric index may have replaced a suggestion or moved a result
+      // while the reader was open. Keep the saved offset whenever it still fits.
+      if (link && (!link.isConnected || link.closest("[hidden]"))) {
+        scrollContentTo(0);
+        root.querySelector("#songSearch").focus({ preventScroll: true });
+        return;
+      }
+      scrollContentTo(top);
+      if (link) {
+        const rect = link.getBoundingClientRect();
+        const bottom = player.getBoundingClientRect().top || window.innerHeight;
+        if (rect.top < 0 || rect.bottom > bottom) {
+          scrollContentTo(Math.max(0, contentScrollY() + rect.top - (bottom - rect.height) / 2));
+        }
+        link.focus({ preventScroll: true });
+      }
     } catch (error) {
       if (request !== viewRequest) return;
       console.error("Bhakti library view failed", error);
-      showStatus("The song library could not be loaded");
+      showStatus("The song library could not be loaded", { label: "Reload library", href: playlistUrl("/") });
     }
   };
 
@@ -732,6 +758,9 @@
       if (request !== viewRequest) return;
       const sameSong = visibleSongSlug === slug;
       const scrollTop = sameSong ? (view === "song" ? contentScrollY() : readerScrollY) : 0;
+      if (view === "library") {
+        libraryPlace = { top: contentScrollY(), link: document.activeElement?.closest(".song-card-link") };
+      }
       await transitionTo(root, "left", () => {
         if (!sameSong) window.BHAKTI_READER.setSong(data);
         visibleSongSlug = slug;
@@ -853,12 +882,13 @@
     const row = (item, index) => {
       const current = index === queueState.currentIndex;
       const played = index < queueState.currentIndex;
+      const credit = creditFor(item);
       return `
       <div class="queue-row ${current ? "is-current" : played ? "is-played" : "is-upcoming"}" data-queue-index="${index}" data-queue-entry-id="${escapeHtml(item.entryId)}"${current ? ' aria-current="true"' : ""}>
         ${current
           ? `<span class="queue-position" aria-hidden="true">${index + 1}</span>`
           : `<button class="queue-drag-handle" type="button" data-queue-drag="${escapeHtml(item.entryId)}" aria-label="Reorder ${escapeHtml(item.title)}; drag or use arrow keys" title="Drag or use arrow keys to reorder"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 7h.01M16 7h.01M8 12h.01M16 12h.01M8 17h.01M16 17h.01"/></svg></button>`}
-        <div class="queue-copy"><div class="queue-song-title">${escapeHtml(item.title)}</div>${creditFor(item) ? `<div class="queue-credit">${escapeHtml(creditFor(item))}</div>` : ""}</div>
+        <div class="queue-copy"><div class="queue-song-title">${escapeHtml(item.title)}</div>${credit ? `<div class="queue-credit">${escapeHtml(credit)}</div>` : ""}</div>
         ${current
           ? ''
           : `<div class="queue-row-actions"><button class="queue-row-action" type="button" data-queue-action="${played ? "history" : "play"}" aria-label="Play ${escapeHtml(item.title)} ${played ? "again" : "now"}" title="${played ? "Play again" : "Play now"}">${playIcon}</button><button class="queue-row-action queue-row-remove" type="button" data-queue-action="remove" aria-label="Remove ${escapeHtml(item.title)} from playlist" title="Remove from playlist"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg></button></div>`}

@@ -36,7 +36,8 @@ try {
   const before=fs.readFileSync(path.join(fixture,'songs/example/index.html'),'utf8');
   const run=spawnSync('python3',['-c','import sys;from pathlib import Path;sys.path.insert(0,sys.argv[1]);from assemble_public_site import assemble_public_site;assemble_public_site(Path(sys.argv[2]))',path.join(root,'scripts'),fixture],{encoding:'utf8'});
   assert.equal(run.status,0,run.stderr);
-  home=new JSDOM(fs.readFileSync(path.join(fixture,'_site/index.html'),'utf8'),
+  const homeHtml=fs.readFileSync(path.join(fixture,'_site/index.html'),'utf8');
+  home=new JSDOM(homeHtml,
     {runScripts:'outside-only',url:'https://bhakti.eeshan.xyz/',pretendToBeVisual:true});
   assert.equal(home.window.document.querySelectorAll('#songList a[href="/songs/example/"]').length,1,'raw HTML must link every public song');
   assert.equal(home.window.document.querySelector('[data-song-slug="example"] .library-song-title').textContent,'Example <song>');
@@ -54,13 +55,38 @@ try {
   h.HTMLMediaElement.prototype.load=function(){};
   h.HTMLMediaElement.prototype.play=function(){return Promise.resolve();};
   h.HTMLMediaElement.prototype.pause=function(){};
-  h.eval(fs.readFileSync(path.join(fixture,'data/songs.js'),'utf8'));
-  h.eval(fs.readFileSync(path.join(root,'assets/library.js'),'utf8'));
   const main=doc.querySelector('#libraryView');
-  const controller=h.BHAKTI_LIBRARY.mount(main);
-  assert.equal(doc.querySelectorAll('.song-card').length,2,'mount replaces static cards without duplicating them');
-  assert.equal(h.BHAKTI_LIBRARY.mount(main),controller,'repeated mount uses the same controller');
   const cards=[...doc.querySelectorAll('.song-card')];
+  h.eval(fs.readFileSync(path.join(fixture,'_site/assets/release-map.js'),'utf8'));
+  h.eval(fs.readFileSync(path.join(fixture,'_site/data/songs.js'),'utf8'));
+  h.eval(fs.readFileSync(path.join(fixture,'_site/assets/library.js'),'utf8'));
+  const controller=h.BHAKTI_LIBRARY.mount(main);
+  assert.equal(doc.querySelectorAll('.song-card').length,2);
+  assert.ok(cards.every(card=>main.contains(card)), 'mount adopts the rows the browser already parsed');
+  assert.equal(h.BHAKTI_LIBRARY.mount(main),controller,'repeated mount uses the same controller');
+
+  // Opening the library from a reader imports only <main>, potentially from
+  // a different deployment with the same slugs but changed credits or markup.
+  const assets = h.BHAKTI_ASSETS, catalogue = h.BHAKTI_SONGS;
+  for (const scenario of ['same', '/data/songs.js', '/assets/library.js', 'missing row', 'wrong slug', 'no catalogue']) {
+    const parsed = new h.DOMParser().parseFromString(homeHtml, 'text/html');
+    const imported = doc.importNode(parsed.querySelector('main'), true);
+    const row = imported.querySelector('[data-song-slug="example"]');
+    const other = imported.querySelector('[data-song-slug="other"]');
+    if (scenario.startsWith('/')) {
+      h.BHAKTI_ASSETS = {...assets, [scenario]: scenario + '?v=' + 'f'.repeat(64)};
+      row.querySelector('.credit').textContent = 'Different release';
+    }
+    if (scenario === 'missing row') other.remove();
+    if (scenario === 'wrong slug') other.dataset.songSlug = 'example';
+    if (scenario === 'no catalogue') h.BHAKTI_SONGS = undefined;
+    h.BHAKTI_LIBRARY.mount(imported);
+    assert.equal(imported.contains(row), scenario === 'same' || scenario === 'no catalogue', scenario);
+    assert.equal(imported.querySelector('[data-song-slug="example"] .credit').textContent, 'Kabīr · Singer', scenario);
+    assert.ok(imported.querySelector('[data-song-slug="other"] a[href="/songs/other/"]'), scenario);
+    h.BHAKTI_ASSETS = assets;
+    h.BHAKTI_SONGS = catalogue;
+  }
   const visible=()=>[...controller.getVisibleSongs()].map(item=>item.slug);
   const search=doc.querySelector('#songSearch');
   const input=value=>{search.value=value;search.dispatchEvent(new h.Event('input',{bubbles:true}));};
