@@ -627,6 +627,45 @@ const flush = () => new Promise(resolve => setImmediate(resolve));
     assert.equal(app.requests.length, 3, "Only one recovery per stuck resume");
   }
 
+  // A long-paused session may signal readiness more than once. Neither
+  // a tiny decoder adjustment nor another notification proves that
+  // playback continued. The original four-second check still runs.
+  for (const path of ["tiny", "play", "playing", "promise", "buffer", "seek", "moving", "pause"]) {
+    app = pausedInBackground();
+    if (path === "promise") app.actions.play();
+    else app.audio.play();
+    app.audio.emit("playing");
+    app.tick(3200);
+    if (path === "buffer") { app.audio.readyState = 2; app.audio.emit("waiting"); }
+    app.tick(500);
+    if (path === "tiny" || path === "pause") app.audio.currentTime += 0.03125;
+    if (path === "pause") app.audio.paused = true;
+    if (path === "play" || path === "playing") app.audio.emit(path);
+    if (path === "promise") { app.requests[1].resolve(); await flush(); }
+    if (path === "buffer") { app.audio.readyState = 4; app.audio.emit("playing"); }
+    if (path === "seek") { app.audio.currentTime = 98; app.audio.emit("seeked"); }
+    if (path === "moving") {
+      for (let i = 0; i < 8; i++) {
+        app.audio.currentTime += 0.03125;
+        app.audio.emit("timeupdate");
+      }
+      app.audio.emit("playing");
+    }
+    app.tick(300);
+    const stalled = ["tiny", "play", "playing", "promise"].includes(path);
+    assert.equal(app.audio.loads, stalled ? 1 : 0, path + ": honour the ready deadline");
+    if (stalled) {
+      app.audio.readyState = 4; app.audio.emit("loadedmetadata");
+      assert.equal(app.audio.currentTime, path === "tiny" ? 83.28125 : 83.25);
+    } else {
+      if (path === "buffer" || path === "seek") app.audio.currentTime += 1;
+      app.tick(60000);
+      assert.equal(app.audio.loads, 0, path);
+      assert.equal(app.timers.size, 0, path + ": retire the check");
+    }
+    app.playback.pause();
+  }
+
   // The element may already have paused again before its pause event is
   // delivered, even when the preceding start never got as far as playing.
   for (const path of ["handler", "native"]) {

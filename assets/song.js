@@ -1250,6 +1250,7 @@ function getPlaybackController(audio) {
   // work when timers are throttled.
   const LOAD_STALL_MS = 32000;
   let progressTimer = null;
+  let monitoringBuffer = false;
   let observedTime = audio.currentTime;
   let progressAt = 0;
   let recoveryAttempted = false;
@@ -1282,7 +1283,11 @@ function getPlaybackController(audio) {
     if (!audio.paused) awaitingUnpause = false;
     const now = host.performance.now();
     const loading = buffering() || (!checkingStart() && !playing && !recoveryAttempted);
-    if (!audio.seeking && audio.currentTime > observedTime) {
+    if (buffering()) monitoringBuffer = true;
+    // One decoder tick on resume can precede a silent freeze. Compare
+    // accumulated motion with the original cue, never individual events.
+    const motion = audio.currentTime - observedTime;
+    if (!audio.seeking && (awaitingMotion ? motion >= 0.25 : motion > 0)) {
       observedTime = audio.currentTime;
       loadBeganAt = progressAt = now;
       recoveryAttempted = false;
@@ -1314,8 +1319,15 @@ function getPlaybackController(audio) {
     stopMonitoring();
     if (!audio.paused) awaitingUnpause = false;
     observedTime = audio.currentTime;
+    monitoringBuffer = buffering();
     progressAt = host?.performance.now() || 0;
     if (canMonitor()) progressTimer = host.setTimeout(monitorProgress, 4000);
+  };
+  // A play event, playing and the play promise can all confirm one
+  // request. Only the transition out of buffering earns a new interval.
+  const confirmStart = () => {
+    if (!audio.paused) awaitingUnpause = false;
+    if (progressTimer === null || (monitoringBuffer && !buffering())) startMonitoring();
   };
   const failedSources = new Set();
   const notify = () => audio.dispatchEvent(new CustomEvent("bhakti:playback-state"));
@@ -1456,7 +1468,7 @@ function getPlaybackController(audio) {
     Promise.resolve(attempt).then(() => {
       if (token !== request || !intent || audio.paused || failed) return;
       playing = true;
-      startMonitoring();
+      confirmStart();
       notify();
     }, error => {
       if (token !== request || !intent) return;
@@ -1472,7 +1484,7 @@ function getPlaybackController(audio) {
       if (error?.name === "AbortError" && activeRequest()) {
         // An interruption can reject play() while leaving native playback
         // unpaused. A later pause event still cancels this request.
-        startMonitoring();
+        confirmStart();
         return;
       }
       pause();
@@ -1579,7 +1591,8 @@ function getPlaybackController(audio) {
     if (audio.paused || audio.ended || failed) return;
     // A delayed pause may already have been superseded. Verify motion even
     // then, keeping any existing transfer deadline and retry budget.
-    if (!awaitingMotion) {
+    const freshStart = !awaitingMotion;
+    if (freshStart) {
       awaitingMotion = true;
       checkingResume = true;
       loadBeganAt = host?.performance.now() || 0;
@@ -1591,7 +1604,8 @@ function getPlaybackController(audio) {
       pausedAt = null;
     }
     intent = true;
-    startMonitoring();
+    if (freshStart) startMonitoring();
+    else confirmStart();
     notify();
   });
   audio.addEventListener("playing", () => {
@@ -1600,7 +1614,7 @@ function getPlaybackController(audio) {
     playing = true;
     waitingForNetwork = false;
     needsReload = false;
-    startMonitoring();
+    confirmStart();
     notify();
   });
   audio.addEventListener("waiting", () => {
@@ -1608,6 +1622,7 @@ function getPlaybackController(audio) {
     // underrun changes playback state; ignore stale events after recovery.
     if (!intent || audio.paused || audio.readyState >= 3) return;
     const wasPlaying = playing;
+    monitoringBuffer = true;
     awaitingMotion = true;
     playing = false;
     if (wasPlaying) loadBeganAt = host?.performance.now() || 0;

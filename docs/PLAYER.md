@@ -44,7 +44,11 @@ rules are in [DESIGN_STANDARD.md](DESIGN_STANDARD.md).
   replacement or denial and suspend during a system interruption.
 - **Stalls.** Allow 32 seconds for incoming data. Progress events alone cannot
   indefinitely postpone recovery. Bound the number of reloads without real
-  playback progress. Never poll healthy background playback.
+  playback progress. A ready resume gets four seconds to show sustained
+  motion. A decoder adjustment shorter than a quarter second alone does
+  not confirm it. Duplicate play notifications for one request must not
+  reset that clock. Allow fresh time after buffering or a completed seek.
+  Never poll healthy background playback.
 - **Lock Screen and Control Center.** In an installed Apple web app
   (`navigator.standalone === true`), let WebKit deliver Play and Pause directly
   to the persistent audio element. Leave the native playback state and clock
