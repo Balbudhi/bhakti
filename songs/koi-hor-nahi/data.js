@@ -1,8 +1,8 @@
 window.SONG_META = {
   "title": "Koī Hor Nahī̃ E Merā",
   "subtitle": "Jai Mātā Dī",
-  "credit": "Matesh Ji · Aman Ji",
-  "writer": "Matesh Ji",
+  "credit": "Aman Ji",
+  "writer": "",
   "singer": "Aman Ji",
   "composer": "",
   "searchAliases": [

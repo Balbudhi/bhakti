@@ -488,7 +488,7 @@ window.BHAKTI_SONGS = [
     "slug": "koi-hor-nahi",
     "queueId": "1b54ca76",
     "title": "Koī Hor Nahī̃ E Merā",
-    "credit": "Matesh Ji · Aman Ji",
+    "credit": "Aman Ji",
     "languageTags": [
       "Punjabi"
     ],
@@ -503,7 +503,7 @@ window.BHAKTI_SONGS = [
       "Vaishno Devi",
       "Koī Hor Nahī Hai Merā"
     ],
-    "writer": "Matesh Ji",
+    "writer": "",
     "singer": "Aman Ji",
     "composer": "",
     "audioSources": [
@@ -34782,12 +34782,6 @@ window.BHAKTI_SONGS = [
     ],
     "searchAliases": [
       "Rama",
-      "Tulsidas · Veena Sahasrabuddhe",
-      "Tulsidas",
-      "Tulasīdāsa",
-      "Tulasidas",
-      "Tulsi Das",
-      "Goswami Tulsidas",
       "Rama Ho Rama"
     ],
     "writer": "",
@@ -36010,4 +36004,4 @@ window.BHAKTI_SONGS = [
     "queueNumber": 431
   }
 ];
-window.BHAKTI_SHUFFLE_REVISION = "86557b5bc15ee7cf57298777c3f2b01f42c9ba24417f6955d6757b87a3500c15";
+window.BHAKTI_SHUFFLE_REVISION = "754297b302df849304c7a0ed57386db90f2a0eca245a488c2e1d51e7bca87ff2";

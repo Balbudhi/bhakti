@@ -14,12 +14,6 @@ window.SONG_META = {
   ],
   "searchAliases": [
     "Rama",
-    "Tulsidas · Veena Sahasrabuddhe",
-    "Tulsidas",
-    "Tulasīdāsa",
-    "Tulasidas",
-    "Tulsi Das",
-    "Goswami Tulsidas",
     "Rama Ho Rama"
   ],
   "audioSources": [

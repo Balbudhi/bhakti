@@ -155,6 +155,16 @@ assert.equal(matchesSearch(bySlug("ishwar-se-kuch-mangna-ho-to"), "Ishwar"), tru
 assert.equal(matchesSearch(bySlug("thanu-karagadavaralli"), "Akkamahadevi"), true);
 assert.equal(matchesSearch(bySlug("thanu-karagadavaralli"), "Sangeeta Katti"), true);
 assert.equal(matchesSearch(bySlug("jhoothe-jag-ne"), "Jhoothe"), true);
+// An unverified poet must not survive in an alias or a combined credit.
+for (const [slug, name, artist] of [
+  ["koi-hor-nahi", "Matesh Ji", "Aman Ji"],
+  ["rama-ho-rama", "Tulsidas", "Veena Sahasrabuddhe"],
+]) {
+  const song = bySlug(slug);
+  assert.equal(song.writer, "");
+  assert.equal(matchesSearch(song, name), false);
+  assert.equal(matchesSearch(song, artist), true);
+}
 for (const slug of ["koi-hor-nahi", "duniya-de-dukhan"]) {
   const vaishnoSong = bySlug(slug);
   assert.equal(vaishnoSong.subjectTags.includes("Śakti"), true);
