@@ -187,6 +187,31 @@ class AmendmentTests(unittest.TestCase):
     def snapshot(self):
         return {path.name: path.read_bytes() for path in (self.root / 'data').iterdir()}
 
+    def test_partitioned_receipts_only_read_and_write_the_selected_group(self):
+        self.checkout()
+        index = self.root / profiles.TEXT_REPAIRS
+        manifest = {'version': 2, 'groups': ['0-c', 'd-g', 'h-i', 'j-l', 'm-o', 'p-r', 's', 't-z']}
+        index.write_text(json.dumps(manifest))
+        target = self.root / 'data/translation-repair-reviews-d-g.json'
+        target.write_text('{"version":1,"songs":{}}')
+        # No other groups are available in this partial checkout.
+        packet = self.save(self.packet())
+        expected = {'data/translation-repair-reviews-d-g.json', profiles.REVIEWS}
+        self.assertEqual(set(self.cli(packet)['wouldWrite']), expected)
+        self.assertEqual(profiles.read_json(target)['songs'], {})
+        prior = target.rename(self.root / 'saved')
+        target.symlink_to(prior)
+        self.cli('--apply', packet, error='symlink')
+        target.unlink()
+        prior.rename(target)
+        self.assertEqual(set(self.cli('--apply', packet)['applied']), expected)
+        self.assertEqual(index.read_text(), json.dumps(manifest))
+        self.assertEqual(profiles.read_json(target)['songs']['example']['afterLines'], self.new['SONG_LINES'])
+        self.assertIn('semantic', profiles.require_song_profile(self.root, 'example', self.new))
+        index.write_text(json.dumps(dict(manifest, groups=['../saved'])))
+        with self.assertRaisesRegex(ValueError, 'registry'):
+            profiles.require_song_profile(self.root, 'example', self.new)
+
     def test_cli_rehearse_apply_and_extend(self):
         self.checkout()
         before = self.snapshot()

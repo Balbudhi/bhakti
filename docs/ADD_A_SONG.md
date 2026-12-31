@@ -521,6 +521,14 @@ Several slugs or files can go together. Every mode checks the selected
 readers against the song contract. A popup must explain its word. For
 example, “Hindu” alone only repeats *hindū*. Inspection and dry runs
 write nothing.
+
+The version 2 index in `data/translation-repair-reviews.json` groups receipts
+by the first character of the slug. A reference to `songs.SLUG` still means
+the complete receipt. In Python use `bhakti_shuffle_profiles.repair_songs(root, slug)[slug]`
+to read it in either version. For changes, use `song.py amend` and include the
+individual review files listed in its result. Older one-off scripts that expect
+a top-level `songs` map must be updated before use.
+
 Keep the JSON file outside the repository. Key it by slug. Each value needs
 the inspection's `binding`, a written `reason` and `lineEvidence` mapping
 every changed line ID to its witness and reason, even for link changes.

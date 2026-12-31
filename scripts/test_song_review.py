@@ -148,6 +148,10 @@ class Release(unittest.TestCase):
             path.unlink(missing_ok=True)
             path.write_text('{}')
         self.git('add', '--', *paths)
+        group = 'data/translation-repair-reviews-d-g.json'
+        (self.root / group).unlink(missing_ok=True)
+        (self.root / group).write_text('{}')
+        paths.append(group)
         self.assertTrue(set(paths) <= set(song.release_companions(self.root)))
         # Hosted intake has its own selection policy. Keep it isolated.
         for linked in (self.root/'data').glob('*.json'):

@@ -1,6 +1,7 @@
 """Source-reviewed text amendments preserve, rather than impersonate, model evidence."""
 import copy
 import json
+from pathlib import Path
 from unittest.mock import patch
 import unittest
 
@@ -47,6 +48,21 @@ class EditorialTextRevisionTests(unittest.TestCase):
         result['semantic']['editorialTextRevision'] = profiles.reviewed_editorial_text_revision(
             self.root, 'example', self.changed, self.record)
         return result
+
+    def test_frozen_quality_cases_resolve_through_the_registry(self):
+        root = Path(__file__).resolve().parents[1]
+        cases = profiles.read_json(root / 'data/translation-quality-cases.json')['cases']
+        resolved = 0
+        with profiles.reading_once():
+            for case in cases:
+                for ref in case['expectation']['provenance']['references']:
+                    if ref['file'] != profiles.TEXT_REPAIRS:
+                        continue
+                    songs, slug, evidence, line = ref['record'].split('.')
+                    self.assertEqual((songs, evidence), ('songs', 'lineEvidence'))
+                    self.assertTrue(profiles.repair_songs(root, slug)[slug][evidence][line].strip())
+                    resolved += 1
+        self.assertGreaterEqual(resolved, 4)
 
     def test_preserves_original_model_audio_and_tag_receipts(self):
         revised = self.prepare(tagged=True)

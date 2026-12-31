@@ -321,13 +321,22 @@ class PublicationProfileTests(unittest.TestCase):
         import assemble_public_site as assembly
         self.assembly_ready()
         receipt = self.root / profiles.TEXT_REPAIRS
-        receipt.write_text('{"version":1,"songs":{}}')
+        groups = ['0-c', 'd-g', 'h-i', 'j-l', 'm-o', 'p-r', 's', 't-z']
+        receipt.write_text(json.dumps({'version': 2, 'groups': groups}))
+        for group in groups:
+            (self.root / f'data/translation-repair-reviews-{group}.json').write_text('{"version":1,"songs":{}}')
+        table = self.root / 'data/translation-repair-reviews-s.json'
+        table.write_text('{"version":1,"songs":{"example":{}}}')
+        with self.assertRaisesRegex(ValueError, 'group'):
+            assembly.assemble_public_site(self.root)
+        table.write_text('{"version":1,"songs":{}}')
         assembly.assemble_public_site(self.root)
+        self.assertFalse((self.root / '_site/data' / table.name).exists())
         self.assertFalse((self.root / '_site' / profiles.TEXT_REPAIRS).exists())
         self.assertFalse((self.root / '_site/data/song_tag_overrides.json').exists())
         sentinel = self.root / '_site/retained'; sentinel.write_text('old valid site')
         validate = profiles.validate_public_profiles
-        for relative in (profiles.TEXT_REPAIRS, 'data/song_tag_overrides.json'):
+        for relative in (profiles.TEXT_REPAIRS, 'data/translation-repair-reviews-s.json', 'data/song_tag_overrides.json'):
             path = self.root / relative
             original = path.read_bytes()
             def change(*args, **kwargs):

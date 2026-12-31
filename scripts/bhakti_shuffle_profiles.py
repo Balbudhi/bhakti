@@ -25,6 +25,9 @@ REVIEWS = 'data/shuffle-profile-reviews.json'
 TAXONOMY = 'data/shuffle-taxonomy.json'
 PUBLIC = 'data/shuffle-profiles.js'
 TEXT_REPAIRS = 'data/translation-repair-reviews.json'
+# Inclusive ranges cover all accepted slug initials, including digits.
+REPAIR_GROUPS = ('0-c', 'd-g', 'h-i', 'j-l', 'm-o', 'p-r', 's', 't-z')
+REPAIR_TABLES = tuple(f'data/translation-repair-reviews-{group}.json' for group in REPAIR_GROUPS)
 LANGUAGE_REVISIONS = 'data/song-language-revisions.json'
 
 
@@ -406,12 +409,35 @@ def reviewed_retag_semantic(root, slug, reader, record, *, prior_tags):
     return part
 
 
+def _repair_table(value):
+    return (isinstance(value, dict) and type(value.get('version')) is int
+            and value['version'] == 1 and isinstance(value.get('songs'), dict))
+
+
+def repair_path(index, slug):
+    """Resolve a logical songs.<slug> receipt without accepting paths from the registry."""
+    if _repair_table(index):
+        return TEXT_REPAIRS
+    if index != {'version': 2, 'groups': list(REPAIR_GROUPS)} or type(index['version']) is not int:
+        raise ValueError('unsupported text repair registry')
+    if not re.fullmatch('[a-z0-9][a-z0-9-]*', slug):
+        raise ValueError('invalid text repair slug')
+    return next(path for group, path in zip(REPAIR_GROUPS, REPAIR_TABLES)
+                if group[0] <= slug[0] <= group[-1])
+
+
+def repair_songs(root, slug, registry_reader=read_json):
+    index = registry_reader(Path(root) / TEXT_REPAIRS)
+    path = repair_path(index, slug)
+    table = index if path == TEXT_REPAIRS else registry_reader(Path(root) / path)
+    if not _repair_table(table):
+        raise ValueError(f'invalid text repair table: {path}')
+    return table['songs']
+
+
 def _text_repair_evidence(root, slug, registry_reader=read_json):
     try:
-        registry = registry_reader(Path(root) / TEXT_REPAIRS)
-        if type(registry.get('version')) is not int or registry['version'] != 1:
-            raise ValueError('unsupported text repair registry version')
-        evidence = registry['songs'][slug]
+        evidence = repair_songs(root, slug, registry_reader)[slug]
     except (OSError, KeyError, TypeError) as exc:
         raise ValueError('text revision reviewed repair receipt missing') from exc
     return evidence
@@ -914,6 +940,13 @@ def build_public_profiles(root, catalogue):
     # A build validates every song against one immutable snapshot. Keep this
     # cache local so that a subsequent build always checks the current file.
     registry_reader = cache(read_json)
+    if (root / TEXT_REPAIRS).is_file():
+        index = registry_reader(root / TEXT_REPAIRS)
+        if not _repair_table(index):
+            for group, path in zip(REPAIR_GROUPS, REPAIR_TABLES):
+                songs = repair_songs(root, group[0], registry_reader)
+                if any(repair_path(index, slug) != path for slug in songs):
+                    raise ValueError(f'text repair in wrong group: {path}')
     projected, dependencies = {}, {}
     for row in catalogue:
         slug, queue_id = row['slug'], row['queueId']; reader = readers[slug]

@@ -901,7 +901,7 @@ def retag(slugs):
 
     for name in (profiles.POLICY, profiles.TAXONOMY, profiles.REVIEWS,
                  'data/song_tag_overrides.json', 'data/media.json', playback_levels.MANIFEST,
-                 profiles.TEXT_REPAIRS, profiles.LANGUAGE_REVISIONS):
+                 profiles.TEXT_REPAIRS, *profiles.REPAIR_TABLES, profiles.LANGUAGE_REVISIONS):
         snapshot(ROOT / name)
     policy, reviews, taxonomy = profiles._configuration(ROOT)
     updated_reviews = copy.deepcopy(reviews)
@@ -1052,7 +1052,7 @@ def credits():
 
 def release_companions(root):
     """Flag manual editorial changes without staging unrelated work in a shared registry."""
-    names = ["translation-repair-reviews.json", "subject-tag-review.json",
+    names = ["translation-repair-reviews.json", "translation-repair-reviews-*.json", "subject-tag-review.json",
              "shuffle-profile-policy.json", "song-language-revisions.json", "contextual_senses.tsv",
              "spoken-passages.json", "editorial_baselines.json", "song_tag_overrides.json",
              "song_language_overrides.json"]

@@ -131,6 +131,18 @@ class AssemblySnapshot(unittest.TestCase):
         (song / 'data.js').write_text('window.SONG_META={};window.SONG_LINES={};window.SONG_SEQUENCE=[];')
         return song
 
+    def test_failed_site_install_restores_previous_complete_build(self):
+        self.reader('sample')
+        replace = Path.replace
+        def fail_install(path, target):
+            if path.name == 'site' and target == self.previous.parent:
+                raise OSError('install failed')
+            return replace(path, target)
+        with mock.patch.object(Path, 'replace', fail_install), self.assertRaisesRegex(OSError, 'install failed'):
+            self.assembly.assemble_public_site(self.root)
+        self.assertEqual(self.previous.read_text(), 'previous release')
+        self.assertFalse((self.previous.parent / 'songs').exists())
+
     def test_catalogue_can_exceed_the_process_descriptor_limit(self):
         for i in range(1100):
             self.reader(f'song-{i}')

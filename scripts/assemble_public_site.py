@@ -217,7 +217,8 @@ def _assemble_locked(root: Path) -> None:
 
     profile_paths = [root / path for path in (shuffle_profiles.POLICY, shuffle_profiles.REVIEWS,
         shuffle_profiles.TAXONOMY, playback_levels.MANIFEST, 'data/media.json', 'data/song_tag_overrides.json',
-        shuffle_profiles.TEXT_REPAIRS, shuffle_profiles.LANGUAGE_REVISIONS, shuffle_editions.REGISTRY)
+        shuffle_profiles.TEXT_REPAIRS, *shuffle_profiles.REPAIR_TABLES,
+        shuffle_profiles.LANGUAGE_REVISIONS, shuffle_editions.REGISTRY)
         if (root / path).is_file()]
     profile_fingerprints = {path: hashlib.sha256(path.read_bytes()).hexdigest() for path in profile_paths}
     playback_inputs = None
@@ -293,9 +294,22 @@ def _assemble_locked(root: Path) -> None:
         destination = root / '_site'
         if destination.is_symlink():
             raise RuntimeError('public artifact destination must not be a symlink')
-        if destination.exists():
-            shutil.rmtree(destination)
-        staged.replace(destination)
+        # Move the old tree out of the way in one rename. Removing thousands
+        # of files in place exposes partial readers during a local rebuild.
+        # Keep the backup outside the temporary tree so a failed restore
+        # cannot erase the last good build during cleanup.
+        if not destination.exists():
+            staged.replace(destination)
+            return
+        previous = staged.parent.with_name(staged.parent.name + '-previous')
+        destination.rename(previous)
+        try:
+            staged.replace(destination)
+        except BaseException:
+            if previous.exists() and not destination.exists():
+                previous.rename(destination)
+            raise
+        shutil.rmtree(previous)
 
 
 if __name__ == '__main__':

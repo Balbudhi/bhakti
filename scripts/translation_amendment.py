@@ -21,8 +21,9 @@ from bhakti_boundary_timebase import boundary_transaction
 ROOT = Path(__file__).resolve().parents[1]
 SUBJECTS = 'data/subject-tag-review.json'
 BASELINES = 'data/editorial_baselines.json'
-WRITABLE = (p.TEXT_REPAIRS, SUBJECTS, p.POLICY, p.REVIEWS)
-INPUTS = (*WRITABLE, BASELINES, p.LANGUAGE_REVISIONS, p.TAXONOMY,
+COMMON = (p.TEXT_REPAIRS, SUBJECTS, p.POLICY, p.REVIEWS)
+WRITABLE = (*COMMON, *p.REPAIR_TABLES)
+INPUTS = (*COMMON, BASELINES, p.LANGUAGE_REVISIONS, p.TAXONOMY,
           'data/media.json', 'data/playback-levels.json', 'data/song_tag_overrides.json')
 
 
@@ -194,8 +195,9 @@ def review(slug, old, new, db, item=None):
                 'private evidence in public profile')
 
     validate(old)
-    prior = db[p.TEXT_REPAIRS]['songs'].get(slug)
-    require((slug in db[p.TEXT_REPAIRS]['songs']) == ('editorialTextRevision' in part), 'unbound prior receipt')
+    receipts = p.repair_songs(ROOT, slug, read_table)
+    prior = receipts.get(slug)
+    require((slug in receipts) == ('editorialTextRevision' in part), 'unbound prior receipt')
     target = policy['methods']['semantic'].get('languageSupplements', {}).get(part['inputHash'])
     require(target is None or target.get('slug') == slug, 'language supplement belongs to another reader')
     registry = db[SUBJECTS]
@@ -215,7 +217,7 @@ def review(slug, old, new, db, item=None):
     original = p._before_language_revision(ROOT, slug, old, part, read_table)
     corrected = p._before_language_revision(ROOT, slug, new, part, read_table)
     ev = merge(prior, original, corrected, diff, item)
-    db[p.TEXT_REPAIRS]['songs'][slug] = ev
+    receipts[slug] = ev
     update_tags(tags, candidates, new, item)
     if tags:
         registry['decisions'][slug] = tags
@@ -287,6 +289,12 @@ def run(slugs, evidence=None, apply=False):
     names = (*INPUTS, 'data/song_moves.json', 'data/preserved_terms.json', *paths.values())
     require(all((ROOT / name).resolve() == ROOT / name for name in names), 'symlink in amendment inputs')
     raw = {name: (ROOT / name).read_bytes() for name in names}
+    index = p.read_json(ROOT / p.TEXT_REPAIRS)
+    tables = sorted({p.repair_path(index, slug) for slug in slugs})
+    for name in tables:
+        if name not in raw:
+            require((ROOT / name).resolve() == ROOT / name, 'symlink in amendment inputs')
+            raw[name] = (ROOT / name).read_bytes()
     require(raw[BASELINES] == git('show', f'{head}:{BASELINES}').encode(),
             'editorial baseline registry changed since HEAD')
     editorial_baselines.load_baselines(ROOT)
@@ -296,8 +304,8 @@ def run(slugs, evidence=None, apply=False):
         report = audit_song(ROOT / 'songs' / slug)
         require(report['status'] == 'ready', f"{slug}: " + '\n'.join(report['problems']))
     policy, records, taxonomy = p._configuration(ROOT)
-    db = {p.POLICY: policy, p.REVIEWS: records, p.TAXONOMY: taxonomy}
-    db.update({name: p.read_json(ROOT / name) for name in INPUTS if name not in db})
+    db = {p.POLICY: policy, p.REVIEWS: records, p.TAXONOMY: taxonomy, p.TEXT_REPAIRS: index}
+    db.update({name: p.read_json(ROOT / name) for name in (*INPUTS, *tables) if name not in db})
     before = p.parse_javascript_sources({s: git('show', f'{head}:{path}') for s, path in paths.items()})
     after = p.parse_javascript_sources({s: raw[path].decode() for s, path in paths.items()})
     summary = {}
@@ -310,7 +318,7 @@ def run(slugs, evidence=None, apply=False):
             raise ValueError(f'{slug}: {exc}') from exc
     if evidence is None:
         return summary
-    changed = {p.TEXT_REPAIRS, p.REVIEWS}
+    changed = {*tables, p.REVIEWS}
     if any(row['subjects'] for row in summary.values()):
         changed.add(SUBJECTS)
     if any(row['languageReview'] for row in summary.values()):

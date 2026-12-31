@@ -32,6 +32,9 @@ def refresh(root, slugs, *, apply=False):
                  profiles.TEXT_REPAIRS, 'data/song_tag_overrides.json', 'data/media.json'):
         snapshot(root / name)
     with profiles.reading_once():
+        index = profiles.read_json(root / profiles.TEXT_REPAIRS)
+        for name in {profiles.repair_path(index, slug) for slug in slugs} - {profiles.TEXT_REPAIRS}:
+            snapshot(root / name)
         policy, reviews, taxonomy = profiles._configuration(root)
         updated = copy.deepcopy(reviews)
         for slug in slugs:
