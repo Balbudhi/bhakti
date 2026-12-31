@@ -75,6 +75,89 @@ class ProfileContractTests(unittest.TestCase):
         taxonomy = copy.deepcopy(self.taxonomy); taxonomy['concepts'][0]['definition'] = 'Different'
         self.assertNotEqual(initial, profiles.semantic_input_hash(self.reader, taxonomy))
 
+    def test_reviewed_immediate_repeats_keep_original_assessment_and_fail_on_drift(self):
+        original = copy.deepcopy(self.record)
+        expected = self.project()
+        changed = copy.deepcopy(self.reader)
+        changed['SONG_SEQUENCE'][0]['repeats'] = 3
+        queue = profiles.song_moves.queue_id('example')
+
+        def project(record, reader=changed, queue_id=queue, required=True):
+            return profiles.project_song_profile(queue_id, 'example', reader, self.taxonomy,
+                self.media_hash, record, required=required, qualification=self.qualification)
+
+        def bind(record, reader):
+            review = record['repeatReview']
+            fields = {k: v for k, v in review.items() if k != 'reviewHash'}
+            review['reviewHash'] = profiles.digest([fields, original,
+                profiles.semantic_input_hash(reader, self.taxonomy), reader['SONG_TIMINGS'][0]])
+
+        with self.assertRaises(ValueError):
+            project(original)
+        reviewed = dict(original, repeatReview={
+            'position': 0, 'ref': 'a', 'priorCount': 1, 'starts': [.05, 4, 8],
+            'reason': 'Each return concerns the same mind and retains the theme of inner search.'})
+        bind(reviewed, changed)
+        snapshot = copy.deepcopy((reviewed, changed))
+        self.assertEqual(project(reviewed), expected)
+        self.assertEqual((reviewed, changed), snapshot)
+        with self.assertRaises(ValueError):
+            project(reviewed, queue_id='bad-queue')
+
+        for field, value in [('position', -1), ('position', False), ('ref', 'b'),
+                ('priorCount', True), ('priorCount', 0), ('priorCount', 3),
+                ('starts', [.05, 4]), ('starts', [.05, 8, 8]), ('starts', [.05, 4, 12]),
+                ('starts', [-1, 4, 8]), ('starts', [.06, 4, 8]), ('starts', [False, 4, 8]),
+                ('reason', ' '), ('extra', True)]:
+            with self.subTest(field=field, value=value):
+                invalid = copy.deepcopy(reviewed)
+                invalid['repeatReview'][field] = value
+                bind(invalid, changed)
+                with self.assertRaises(ValueError):
+                    project(invalid, required=False)
+
+        for edit in [lambda r: r['SONG_TIMINGS'][0].update(end=11),
+                     lambda r: r['SONG_LINES']['a'].update(english='body'),
+                     lambda r: r['SONG_SEQUENCE'][0].update(repeats=4)]:
+            altered = copy.deepcopy(changed)
+            edit(altered)
+            with self.assertRaises(ValueError):
+                project(reviewed, altered, required=False)
+        # Even fresh evidence about a count cannot admit a different translation.
+        invalid = copy.deepcopy(reviewed)
+        altered = copy.deepcopy(changed)
+        altered['SONG_LINES']['a']['english'] = 'body'
+        bind(invalid, altered)
+        with self.assertRaises(ValueError):
+            project(invalid, altered, required=False)
+        for key in ('semantic', 'audio'):
+            invalid = copy.deepcopy(reviewed)
+            invalid[key]['inputHash'] = '0' * 64
+            with self.assertRaises(ValueError):
+                project(invalid, required=False)
+
+    def test_repeat_review_rejects_overlapping_returns_and_language_exceptions(self):
+        def check(reader, reason):
+            original = copy.deepcopy(self.record)
+            original['semantic']['inputHash'] = profiles.semantic_input_hash(reader, self.taxonomy)
+            changed = copy.deepcopy(reader)
+            changed['SONG_SEQUENCE'][0]['repeats'] = 3
+            row = dict(position=0, ref='a', priorCount=1, starts=[0, 4, 8],
+                       reason='The same line occurs three times with its original meaning.')
+            row['reviewHash'] = profiles.digest([row, original,
+                profiles.semantic_input_hash(changed, self.taxonomy), changed['SONG_TIMINGS'][0]])
+            with self.assertRaisesRegex(ValueError, reason):
+                profiles.project_song_profile(profiles.song_moves.queue_id('example'), 'example',
+                    changed, self.taxonomy, self.media_hash, dict(original, repeatReview=row),
+                    required=True, qualification=self.qualification)
+
+        overlapping = copy.deepcopy(self.reader)
+        overlapping['SONG_SEQUENCE'].append(dict(ref='a', section='verse', repeats=1))
+        overlapping['SONG_TIMINGS'].append(dict(start=6, end=12))
+        check(overlapping, 'overlap')
+        self.install_language_case()
+        check(self.reader, 'language')
+
     def test_source_bound_language_correction_keeps_assessment_and_fails_on_drift(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

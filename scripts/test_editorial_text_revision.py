@@ -212,6 +212,28 @@ class EditorialTextRevisionTests(unittest.TestCase):
             with self.assertRaises(SystemExit): song.assess('example')
         self.assertFalse((self.root/'work').exists())
 
+    def test_recorded_repeats_reuse_only_the_exact_reviewed_profile(self):
+        import song
+        self.changed = copy.deepcopy(self.reader)
+        self.changed['SONG_SEQUENCE'][0]['repeats'] = 2
+        self.write_reader()
+        review = dict(position=0, ref='a', priorCount=1, starts=[0, 6],
+                      reason='Both identical performances describe the same inner search.')
+        review['reviewHash'] = profiles.digest([review, self.record,
+            profiles.semantic_input_hash(self.changed, self.taxonomy), self.changed['SONG_TIMINGS'][0]])
+        self.store(dict(self.record, repeatReview=review))
+        expected = self.project(self.record, self.reader)
+        self.assertEqual(profiles.require_song_profile(self.root, 'example', self.changed), expected)
+        with patch.object(song, 'ROOT', self.root), patch.object(song, 'WORK', self.root / 'work'), \
+             patch('bhakti_shuffle_semantics.semantic_input_readiness',
+                   side_effect=AssertionError('must not start a new assessment')):
+            song.assess('example')
+            self.changed['SONG_SEQUENCE'][0]['repeats'] = 3
+            self.write_reader()
+            with self.assertRaisesRegex(SystemExit, 'stored assessment needs review'):
+                song.assess('example')
+        self.assertFalse((self.root / 'work').exists())
+
     def write_reader(self):
         folder=self.root/'songs/example'; folder.mkdir(parents=True,exist_ok=True)
         path=folder/'data.js'

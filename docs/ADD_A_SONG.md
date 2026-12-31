@@ -504,6 +504,30 @@ A changed input, witness, or cited sense requires a fresh template and reading.
 A held or stale decision stops the build. Release checks the batch before any
 audio upload and again after assembly. Neither command approves a translation.
 
+### Missed consecutive repeats in a published recording
+
+If one existing occurrence groups too few identical performances, verify every
+return against the recording. Keep the original first seek, correct the count
+and check the end against the next occurrence or the recording end. A different
+word or intervening line requires a separate occurrence. Recheck the whole
+passage and every shuffle feature in light of the additional performances.
+
+When that review supports the same features and weights, keep the full
+assessment and add a separate `repeatReview` to its record in
+`data/shuffle-profile-reviews.json`. See Viṣṇu Sahasranāma for an example.
+Record the zero-based `position`, exact `ref`, `priorCount`, ordered `starts`
+in seconds including the first, and the reason for keeping the classification.
+The first measured onset must be within 50 ms after the seek or at the seek.
+The interval must fit the recording without overlapping other entries.
+
+Use the digest function in `bhakti_shuffle_profiles`. The `reviewHash` covers
+an array of the review without that hash, the original record without the
+review, the current `semantic_input_hash(reader, taxonomy)` and the corrected
+timing entry. Verify the old and new projections are equal. Use
+`store_reviewed_profile` to validate and save. A stale binding calls for fresh
+review. Never change an old assessment or copy approval to another input.
+Complete the private passage review and run the ordinary release checks.
+
 ### Amending an assessed translation
 
 Edit only the published reader's translation, links, glosses, grammar notes

@@ -1705,7 +1705,7 @@ window.SONG_SEQUENCE = [
 
 window.SONG_TIMINGS = [
   {
-    "start": 0,
+    "start": 0.56,
     "end": 27
   },
   {

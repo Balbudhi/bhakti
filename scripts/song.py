@@ -820,7 +820,8 @@ def _assess(slug, *, prepare, store=True):
     stored = reviews["profiles"].get(queue_id, {})
     semantic = stored.get("semantic", {})
     key = profiles.semantic_input_hash(reader, taxonomy)
-    if semantic.get("inputHash") == key or "subjectTagRevision" in semantic or "editorialTextRevision" in semantic:
+    if (semantic.get("inputHash") == key or "subjectTagRevision" in semantic
+            or "editorialTextRevision" in semantic or "repeatReview" in stored):
         if prepare:
             fail("existing assessment requires review before any new preparation")
         try:

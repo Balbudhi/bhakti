@@ -442462,6 +442462,18 @@
         },
         "qualificationVersion": 1,
         "evidenceRevision": "physical-v2-complete-353-20261115:e5958360b22a71b9284c8a016623bf9b2c06422cf9dcf66622e2f2c9de6fea7a"
+      },
+      "repeatReview": {
+        "position": 153,
+        "ref": "protection",
+        "priorCount": 1,
+        "starts": [
+          1594.3,
+          1604.38,
+          1614.52
+        ],
+        "reason": "All twelve words of the closing prayer recur three times in the same order. Each performance asks the same bearer of Śārṅga and Nandaka for protection. This reinforces the refuge already asked about by Yudhiṣṭhira and taken in Kṛṣṇa in the meditation. The same Viṣṇu is praised through the thousand names. The invocation, the description of the cosmos and Bhīṣma’s answer still support the presence, liberation, name, meditation and praise readings. Retain all eight reviewed features and their weights.",
+        "reviewHash": "69e49c4743546dea41cb1fd9de6aa79dbc0f093c1c341cc6df25c52305b3e1d6"
       }
     },
     "231661a5": {

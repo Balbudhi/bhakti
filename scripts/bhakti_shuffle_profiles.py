@@ -821,11 +821,64 @@ def _method_domain(part, kind, reader, qualification):
         _number(domain.get('durationSeconds'), 'qualification duration',
                 rule.get('minDurationSeconds', 0.001), rule.get('maxDurationSeconds', 0))
 
+
+def _before_repeat_review(record, reader, taxonomy):
+    """Restore one undercounted occurrence for the original assessment only.
+
+    The reviewer checked all retained features against the extra performances.
+    The binding covers that disposition, the complete prior record (including
+    audio), today's semantic input and the measured interval. Neither a changed
+    line nor another occurrence can be reversed here.
+    """
+    review = record['repeatReview']
+    fields = {'position', 'ref', 'priorCount', 'starts', 'reason', 'reviewHash'}
+    if not isinstance(review, dict) or set(review) != fields:
+        raise ValueError('repeat review requires exact occurrence evidence')
+    i, prior, starts = review['position'], review['priorCount'], review['starts']
+    seq, times = reader['SONG_SEQUENCE'], reader['SONG_TIMINGS']
+    if (type(i) is not int or not 0 <= i < len(seq) or len(seq) != len(times)
+            or seq[i]['ref'] != review['ref'] or not reader['SONG_LINES'][review['ref']]['source'].strip()
+            or not isinstance(starts, list) or type(prior) is not int or not 0 < prior < len(starts)
+            or type(seq[i]['repeats']) is not int or seq[i]['repeats'] != len(starts)
+            or not isinstance(review['reason'], str) or not review['reason'].strip()):
+        raise ValueError('repeat review needs a single increased count and its reason')
+    cue = _number(times[i]['start'], 'repeat cue', 0)
+    duration = _number(record['audio']['domain']['durationSeconds'], 'recording duration', 0)
+    end = _number(times[i]['end'], 'repeat end', cue, duration)
+    if ((i > 0 and times[i - 1]['end'] > cue)
+            or (i + 1 < len(times) and times[i + 1]['start'] < end)):
+        raise ValueError('repeat interval overlaps another occurrence')
+    for start in starts:
+        _number(start, 'repeat onset', cue, end)
+    if (starts[0] - cue > .050001 or starts[-1] >= end
+            or any(a >= b for a, b in zip(starts, starts[1:]))):
+        raise ValueError('repeat starts must follow the cue in performance order')
+    evidence = {k: v for k, v in review.items() if k != 'reviewHash'}
+    original = {k: v for k, v in record.items() if k != 'repeatReview'}
+    if review['reviewHash'] != digest([evidence, original, semantic_input_hash(reader, taxonomy), times[i]]):
+        raise ValueError('repeat evidence, reader or assessment changed; review required')
+    restored = seq.copy()
+    restored[i] = dict(seq[i], repeats=prior)
+    return dict(reader, SONG_SEQUENCE=restored)
+
+
 def project_song_profile(queue_id, slug, reader, taxonomy, media_hash, record, *, required, qualification=None,
                          root=None, registry_reader=read_json):
     """Reject incomplete new intake; unavailable legacy dimensions remain neutral."""
     if record and record.get('slug') != slug:
         raise ValueError(f'{slug}: profile belongs to another song')
+    if record and 'repeatReview' in record:
+        # A stale review always blocks, even for a legacy profile.
+        if queue_id != song_moves.queue_id(slug):
+            raise ValueError('repeat review belongs to another song')
+        try:
+            # An exact-input language exception cannot transfer to a different count.
+            _qualified_reader(root, slug, reader, record['semantic'], qualification,
+                              taxonomy=taxonomy, registry_reader=registry_reader)
+            reader = _before_repeat_review(record, reader, taxonomy)
+        except (KeyError, TypeError, AttributeError) as exc:
+            raise ValueError(f'{slug}: incomplete repeat evidence') from exc
+        required = True
     output = {}
     for key in ('semantic', 'audio'):
         try:
