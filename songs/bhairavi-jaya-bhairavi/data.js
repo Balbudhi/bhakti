@@ -422,7 +422,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bhairavī jaya bhairavī",
-    "english": "{0:Bhairavī, }{1:victory, }{2:Bhairavī!}",
+    "english": "{0:Bhairavī, }{1:glory to you, }{2:Bhairavī!}",
     "words": [
       {
         "roman": "bhairavī",
@@ -432,7 +432,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -800,11 +800,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya bhairavī",
-    "english": "{0:Victory, }{1:Bhairavī!}",
+    "english": "{0:Glory to you, }{1:Bhairavī!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -191,6 +191,11 @@
             "kind": "assistant-source-review",
             "verdict": "accept-exact-input",
             "reason": "The Hindi refrain acclaims Rāma and the power of reciting his name. The verses narrate the incarnations of Viṣṇu, including Narasiṃha protecting Prahlāda and Kṛṣṇa slaying Kaṃsa. The three Pāli refuge responses belong to the Buddha episode, with a Hindi line on love and nonviolence overlapping them. They support the secondary refuge theme. The bow and marriage in Janaka’s court place Śiva and Sītā in that episode. All 28 distinct lines are accounted for."
+          },
+          "textReview": {
+            "inputHash": "aa1971999c55a684abeb41278317cfa7327a2956caaea2483cd5a231b538f6a8",
+            "evidenceHash": "f429c3db2d63b6f5da78e8b87c74088201005450c9b9ff6375c0d747a368c230",
+            "reason": "The Hindi invocation and sung refrain still acclaim Rāma. The Pāli refuge recitation in the Buddha episode is intact."
           }
         },
         "7b8b0accbcf430586732940c1c95de16019507be284a87c695568d98e3dc4a48": {
@@ -244,6 +249,11 @@
             "kind": "assistant-source-review",
             "verdict": "accept-exact-input",
             "reason": "Śiva is both the bridegroom throughout the Bhojpuri procession and the recipient of the Sanskrit offering and Hindi praise. Gaurī speaks in reply to her mother about her marriage. Viṣṇu accompanies the procession. The closing verse says no one reaches the far shore of the Lord’s glory, supporting the limits of knowing. All 31 definitions and both assessment exchanges were checked."
+          },
+          "textReview": {
+            "inputHash": "97f669b7361e23035b74592abd2f123bb78821fd965f9ff7239238205a961bcc",
+            "evidenceHash": "2fb46701e901f3de30dcb9d9c655db7838c732d2f9db224985f0ef37b3597b78",
+            "reason": "The Hindi quotation still acclaims Śiva within the Bhojpuri wedding narrative. The Sanskrit homage and the speakers remain distinct."
           }
         },
         "8022af3aaef68fd6e0630c99a0be89c1ec4c01a0c330435d9d4622b558bb36a0": {

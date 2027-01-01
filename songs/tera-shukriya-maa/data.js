@@ -97,7 +97,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaikārā merī śerā̃vālī maiyā jī dā",
-    "english": "{0:Raise a shout of victory }{6:for }{1:my }{5:revered }{4:Mother }{2,3:Śerā̃vālī!}",
+    "english": "{0:Raise a shout of victory }{6:for }{1:my }{5:dear }{4:Mother }{2,3:Śerā̃vālī!}",
     "words": [
       {
         "roman": "jaikārā",
@@ -131,7 +131,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jī",
-        "gloss": "honorific of respect",
+        "gloss": "dear, with affection and respect",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -193,7 +193,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaikārā merī śeroṃvālī maiyā jī kā",
-    "english": "{0:Raise a shout of victory }{6:for }{1:my }{5:revered }{4:Mother }{2,3:Śeroṃvālī!}",
+    "english": "{0:Raise a shout of victory }{6:for }{1:my }{5:dear }{4:Mother }{2,3:Śeroṃvālī!}",
     "words": [
       {
         "roman": "jaikārā",
@@ -227,7 +227,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jī",
-        "gloss": "honorific of respect",
+        "gloss": "dear, with affection and respect",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3419,13 +3419,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaykār",
-        "gloss": "shout of victory",
+        "gloss": "resounding cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3539,13 +3539,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaykār",
-        "gloss": "shout of victory",
+        "gloss": "resounding cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3671,13 +3671,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaykār",
-        "gloss": "shout of victory",
+        "gloss": "resounding cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -3803,13 +3803,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaykār",
-        "gloss": "shout of victory",
+        "gloss": "resounding cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3923,13 +3923,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaykār",
-        "gloss": "shout of victory",
+        "gloss": "resounding cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4043,13 +4043,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaykār",
-        "gloss": "shout of victory",
+        "gloss": "resounding cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4175,13 +4175,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaykār",
-        "gloss": "shout of victory",
+        "gloss": "resounding cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -4307,13 +4307,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaykār",
-        "gloss": "shout of victory",
+        "gloss": "resounding cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4439,13 +4439,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaykār",
-        "gloss": "shout of victory",
+        "gloss": "resounding cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -4583,13 +4583,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaykār",
-        "gloss": "shout of victory",
+        "gloss": "resounding cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5425,11 +5425,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay ambe jay jagadambe karnā tū itnā upakār",
-    "english": "{0:Hail }{1:Ambe, }{2:hail }{3,4:Jagadambe! }{6:Will you }{5:grant us }{7:this one }{8:favor?}",
+    "english": "{0:Glory to you, }{1:Ambe, }{2:glory to you, }{3,4:Jagadambe! }{6:Will you }{5:grant us }{7:this one }{8:favor?}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "glory to",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5441,7 +5441,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "glory to",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

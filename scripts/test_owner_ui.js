@@ -429,7 +429,8 @@ function collect(element) { return [element.textContent, ...element.children.map
     assert.deepEqual([chosen(), heights(), text('daily-max')], [['true', 'false'], ['0%', '0%', '100%'], '31']);
     assert.match(text('daily-readout'), /Busiest day.*November 22(, 2026)?, 31 songs\.$/);
     await f.elements['daily-chart'].children[0].emit('click');
-    assert.match(text('daily-readout'), /November 20: songs were not counted yet\.$/);
+    const year = new Date().getFullYear() === 2026 ? '' : ', 2026';
+    assert.equal(text('daily-readout'), `November 20${year}: songs were not counted yet.`);
     await f.elements['daily-chart'].children[2].emit('click');
     assert.match(text('daily-readout'), /31 songs, 4 visits\.$/);
     // Choosing the visitors number charts it, on its own scale.

@@ -717,7 +717,7 @@ window.SONG_LINES = {
   "l09": {
     "source": "सियावर रामचंद्र की जय।",
     "roman": "siyāvar rāmcandra kī jay",
-    "english": "{2,3:Hail} {1:Rāmacandra}, {0:Sītā’s husband}!",
+    "english": "{2,3:Glory to }{1:Rāmacandra, }{0:Sītā’s husband!}",
     "words": [
       {
         "roman": "siyāvar",
@@ -733,7 +733,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory; hail"
+        "gloss": "glory, a cry of praise"
       }
     ],
     "sourceWords": [
@@ -767,7 +767,7 @@ window.SONG_LINES = {
   "l10": {
     "source": "पवनसुत हनुमान की जय।",
     "roman": "pavansut hanumān kī jay",
-    "english": "{2,3:Hail} {1:Hanumān}, {0:son of the Wind}!",
+    "english": "{2,3:Glory to }{1:Hanumān, }{0:son of the Wind!}",
     "words": [
       {
         "roman": "pavansut",
@@ -783,7 +783,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory; hail"
+        "gloss": "glory, a cry of praise"
       }
     ],
     "sourceWords": [
@@ -817,7 +817,7 @@ window.SONG_LINES = {
   "l11": {
     "source": "उमापति महादेव की जय।",
     "roman": "umāpati mahādev kī jay",
-    "english": "{2,3:Hail} {1:Mahādeva}, {0:Umā’s husband}!",
+    "english": "{2,3:Glory to }{1:Mahādeva, }{0:Umā’s husband!}",
     "words": [
       {
         "roman": "umāpati",
@@ -833,7 +833,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory; hail"
+        "gloss": "glory, a cry of praise"
       }
     ],
     "sourceWords": [
@@ -867,11 +867,11 @@ window.SONG_LINES = {
   "l12": {
     "source": "बोलो भाई, सब संतन की जय।",
     "roman": "bolo bhāī sab santan kī jay",
-    "english": "{0:Say it, }{1:brothers: }{4,5:hail to }{2,3:all the saints!}",
+    "english": "{0:Call out, }{1:brothers, }{4,5:“Glory to }{2,3:all the saints!”}",
     "words": [
       {
         "roman": "bolo",
-        "gloss": "say"
+        "gloss": "call out"
       },
       {
         "roman": "bhāī",
@@ -891,7 +891,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory"
+        "gloss": "glory, a cry of praise"
       }
     ],
     "sourceWords": [
@@ -937,15 +937,15 @@ window.SONG_LINES = {
   "l13": {
     "source": "जय जय श्री राम।",
     "roman": "jay jay śrī rām",
-    "english": "{0:Hail}, {1:hail}, {2:revered} {3:Rāma}!",
+    "english": "{0:Glory, }{1:glory to }{2:revered }{3:Rāma!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "śrī",

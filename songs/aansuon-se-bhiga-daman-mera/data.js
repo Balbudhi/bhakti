@@ -784,7 +784,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "hāth sabhī ūpar",
-    "english": "{0:Hands }{2:up, }{1:everyone!}",
+    "english": "{1:Everyone, }{0:raise your hands }{2:high!}",
     "words": [
       {
         "roman": "hāth",
@@ -862,7 +862,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mā̃ bhagavatī āp bhaktoṃ kī hāzirī svīkār kareṃ",
-    "english": "{7:May }{0:Mother }{1:Bhagavatī }{6:accept }{5:the presence }{4:of }{2:you }{3:devotees,}",
+    "english": "{3:Devotees, }{7:may }{0:Mother }{1:Bhagavatī }{6:receive }{2:you }{4,5:as you come before her,}",
     "words": [
       {
         "roman": "mā̃",

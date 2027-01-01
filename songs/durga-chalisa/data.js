@@ -4110,7 +4110,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śaraṇāgata huī kīrti bakhānī | jaya jaya jaya jagadamba bhavānī ||\nbhaī prasanna ādi jagadambā | daī śakti nahiṁ kīna vilambā ||\nmōkō mātu kaṣṭa ati ghērō | tuma bina kauna harai duḥkha mērō ||\nāśā tṛṣṇā nipaṭa satāvai | mōha madādika saba vinaśāvai ||",
-    "english": "{0,1:Taking refuge, }{2,3:he sang your glory: }{4:“Victory, }{5:victory, }{6:victory to }{7:Jagadambā }{8:Bhavānī!” }{11:The primal }{12:Mother of the world }{9:was }{10:pleased }{13:and gave }{14:power }{15:without }{16:making }{17:delay. }{21:Harsh }{20:suffering }{22:has surrounded }{18:me, }{19:O Mother; }{24:without }{23:you, }{25:who }{26:will take away }{28:my }{27:sorrow? }{29:Hope }{30:and craving }{32:torment me }{31:no end; }{36:please destroy }{35:all }{33:delusion, }{34:pride and the rest!}",
+    "english": "{0,1:Taking refuge, }{2,3:he sang your glory: }{4:“Victory, }{5:victory, }{6:victory to }{7:Jagadambā }{8:Bhavānī!” }{11:The primal }{12:Mother of the world }{9:was }{10:pleased }{13:and gave }{14:power }{15,16:without }{17:delay. }{21:Harsh }{20:suffering }{22:has surrounded }{18:me, }{19:O Mother; }{24:without }{23:you, }{25:who }{26:will take away }{28:my }{27:sorrow? }{29:Hope }{30:and craving }{32:torment me }{31:no end; }{36:please destroy }{35:all }{33:delusion, }{34:pride and the rest!}",
     "words": [
       {
         "roman": "śaraṇāgata",

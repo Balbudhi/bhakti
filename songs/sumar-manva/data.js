@@ -1431,17 +1431,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jay jay Sāīnāth avatār",
-    "english": "{0:Hail, }{1:hail }{2:Sāīnāth, }{3:God incarnate!}",
+    "english": "{0:Glory, }{1:glory to you, }{2:Sāīnāth, }{3:God incarnate!}",
     "words": [
       {
         "roman": "Jay",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "victory, hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

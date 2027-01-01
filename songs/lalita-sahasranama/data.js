@@ -23360,7 +23360,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "vimarśarūpiṇī vidyā viyadādijagatprasūḥ",
-    "english": "{1:Her form }{0:self-awareness, }{2:knowledge, }{6:birth-giver }{5:of the world }{4:beginning with }{3:space,}",
+    "english": "{1:Her form }{0:self-awareness, }{2:knowledge, }{6:she who gives birth }{5:to the world }{4:beginning with }{3:space,}",
     "words": [
       {
         "roman": "vimarśa",
@@ -31916,7 +31916,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "viśṛṅkhalā viviktasthā vīramātā viyatprasūḥ",
-    "english": "{0:unchained, }{2:dwelling }{1:in solitude, }{4:mother }{3:of heroes, }{6:birth-giver }{5:of the sky.}",
+    "english": "{0:unchained, }{2:dwelling }{1:in solitude, }{4:mother }{3:of heroes, }{6:she who gives birth }{5:to the sky.}",
     "words": [
       {
         "roman": "viśṛṅkhalā",

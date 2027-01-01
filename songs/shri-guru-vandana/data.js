@@ -1469,11 +1469,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaẏ gurudeba laila śaraṇ",
-    "english": "{0:Hail, }{1,2:Gurudeva! }{3,4:Refuge has been taken.}",
+    "english": "{0:Glory to you, }{1,2:Gurudeva! }{3,4:Refuge has been taken.}",
     "words": [
       {
         "roman": "jaẏ",
-        "gloss": "victory",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1547,11 +1547,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaẏ prabhupāda prabhupāda prabhupāda jaẏ prabhupāda",
-    "english": "{0:Hail }{1:Prabhupāda, }{2:Prabhupāda, }{3:Prabhupāda, }{4:hail }{5:Prabhupāda!}",
+    "english": "{0:Glory to }{1:Prabhupāda, }{2:Prabhupāda, }{3:Prabhupāda, }{4:glory to }{5:Prabhupāda!}",
     "words": [
       {
         "roman": "jaẏ",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1575,7 +1575,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaẏ",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1637,17 +1637,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaẏ jaẏ prabhupāda prabhupāda prabhupāda jaẏ prabhupāda",
-    "english": "{0:Hail, }{1:hail }{2:Prabhupāda, }{3:Prabhupāda, }{4:Prabhupāda, }{5:hail }{6:Prabhupāda!}",
+    "english": "{0:Glory, }{1:glory to }{2:Prabhupāda, }{3:Prabhupāda, }{4:Prabhupāda, }{5:glory to }{6:Prabhupāda!}",
     "words": [
       {
         "roman": "jaẏ",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaẏ",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1671,7 +1671,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaẏ",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1727,17 +1727,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaẏ jaẏ prabhupāda prabhupāda prabhupāda prabhupāda",
-    "english": "{0:Hail, }{1:hail }{2:Prabhupāda, }{3:Prabhupāda, }{4:Prabhupāda, }{5:Prabhupāda!}",
+    "english": "{0:Glory, }{1:glory to }{2:Prabhupāda, }{3:Prabhupāda, }{4:Prabhupāda, }{5:Prabhupāda!}",
     "words": [
       {
         "roman": "jaẏ",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaẏ",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1817,17 +1817,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaẏ jaẏ gurudeba gurudeba gurudeba jaẏ gurudeba",
-    "english": "{0:Hail, }{1:hail }{2:Gurudeva, }{3:Gurudeva, }{4:Gurudeva, }{5:hail }{6:Gurudeva!}",
+    "english": "{0:Glory, }{1:glory to }{2:Gurudeva, }{3:Gurudeva, }{4:Gurudeva, }{5:glory to }{6:Gurudeva!}",
     "words": [
       {
         "roman": "jaẏ",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaẏ",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1851,7 +1851,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaẏ",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1907,17 +1907,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaẏ jaẏ gurudeba gurudeba gurudeba gurudeba",
-    "english": "{0:Hail, }{1:hail }{2:Gurudeva, }{3:Gurudeva, }{4:Gurudeva, }{5:Gurudeva!}",
+    "english": "{0:Glory, }{1:glory to }{2:Gurudeva, }{3:Gurudeva, }{4:Gurudeva, }{5:Gurudeva!}",
     "words": [
       {
         "roman": "jaẏ",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaẏ",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },

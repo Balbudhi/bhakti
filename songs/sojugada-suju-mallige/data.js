@@ -1246,7 +1246,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "heccāḷagāra mādayya mādayya nīnē",
-    "english": "{1,2:O Mahādeva, }{3:you }{0:are the greatest}",
+    "english": "{1:O Mādayya, }{2:Mādayya, }{3:you yourself }{0:are the greatest!}",
     "words": [
       {
         "roman": "heccāḷagāra",
@@ -1300,7 +1300,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "heccāḷagāra mādayya ēḷumaleya",
-    "english": "{1:O Mahādeva }{2:of seven hills, }{0:you are the greatest}",
+    "english": "{1:O Mādayya }{2:of the seven hills, }{0:you are the greatest!}",
     "words": [
       {
         "roman": "heccāḷagāra",

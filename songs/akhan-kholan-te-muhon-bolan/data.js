@@ -174,11 +174,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jai mā̃",
-    "english": "{0:Hail, }{1:Mother!}",
+    "english": "{0:Jai, }{1:Mother!}",
     "words": [
       {
         "roman": "jai",
-        "gloss": "hail, victory to",
+        "gloss": "glory! A joyful cry of victory and praise",
         "concept_key": "",
         "preserve_in_english": false
       },

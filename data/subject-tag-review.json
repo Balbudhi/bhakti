@@ -78,12 +78,12 @@
     "barayya-ba-ba-bhakutara-priya": {
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "4e0ded99700888b4af42d1497faf7dc977f84349d7784a4457b7fcc785e5f1cb",
+        "inputHash": "40537090c6480ae5a72a2905cbab2d6100f32f2b4238d3d762b3f66660a62a97",
         "reason": "The performed feminine Ramā/Rame name refers to Lakshmi or her consort relation; diacritic folding must not turn it into masculine Rāma."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "0c2e8d5f7947eca80d01f215d2a1e821539285460081a9badde7e3380036d800",
+        "inputHash": "eb7084697ccffa11f842c864b9c6cca85d87bd621f7a5a2aaef9c27a56ef7142",
         "reason": "These figures join a supporting cosmic dance/praise list; no distinct devotion is directed to them."
       },
       "Brahmā": {
@@ -118,7 +118,7 @@
       },
       "Lakṣmī": {
         "decision": "dismiss",
-        "inputHash": "1505960e7c6e5259c657dc35fda5319e21670e7e43391268b403fbf7999e17bd",
+        "inputHash": "e249109973a1bf749cf46a9bceea8f0ecea0b3dc0c9f048049294ef8effc48c5",
         "reason": "The recurring destination is Srinivasa on the serpent hill. Nanda’s son, Narasimha and Gopala Vitthala are inclusive addresses of that Lord; Ramā and Earth accompany him in one arrival clause. Collapse to Venkatesha with the established Vishnu umbrella. The companion invitation does not create independent goddess devotion."
       },
       "Śakti": {
@@ -128,12 +128,12 @@
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "7f54357969f0e8c709fbaebf40a112d9f9210a34c0a7e3bb2f01eae38b93fc9b",
+        "inputHash": "9da81b2cbd8336eef73fec15186abfff8abdf771034fbc3393bbb70b95ae3cb5",
         "reason": "The recurring destination is Srinivasa on the serpent hill. Nanda’s son, Narasimha and Gopala Vitthala are inclusive addresses of that Lord; Ramā and Earth accompany him in one arrival clause. Collapse to Venkatesha with the established Vishnu umbrella. The companion invitation does not create independent goddess devotion."
       },
       "Viṭṭhala": {
         "decision": "dismiss",
-        "inputHash": "c3d5aabcc2b29b125f8f3cbda0ffff3d9a15f085de41e4e3d8d2ecbfb06e0f73",
+        "inputHash": "2bf2e34b181a57841e590e4c46029252deb45502a5d3f63c262b74fe65c7ad92",
         "reason": "The recurring destination is Srinivasa on the serpent hill. Nanda’s son, Narasimha and Gopala Vitthala are inclusive addresses of that Lord; Ramā and Earth accompany him in one arrival clause. Collapse to Venkatesha with the established Vishnu umbrella. The companion invitation does not create independent goddess devotion."
       }
     },
@@ -218,17 +218,17 @@
     "doi-kar-teka-hei-matha": {
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "98a506a9915087d517eb759670009f20f1f7061cc32132973bc76636abf06ece",
+        "inputHash": "fc58ffef62f00957f5aa4addf0ca87b363297b718c97d4a9476ff9a7890ac1ae",
         "reason": "Ramākānta (line-32-uthakar-netra) and Ramādhava (line-50-utho-utho-he-bandhava) refer to the goddess Ramā/Lakṣmī as consort, not masculine Rāma. Rāma in line-45-garuda-hanumanta-thade occurs only in Hanumān’s explanatory popup; the source narrates Garuḍa and Hanumān waiting, without a separate Rāma invocation or action."
       },
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "4b6f1ec641202b53307b855d66f84cbf8a4ff21418f1d5d6e6a3d89485464ed7",
+        "inputHash": "a6ea5bf2ecbb211545d9643c61b69f339dd3716facd7c76d62cc852731295098",
         "reason": "Girijā occurs only in Girijā ke pati to identify the arriving Śiva; she does not herself arrive or receive an appeal. Whole-song review found no independent invocation, praise, appeal, or substantive narrative/liturgical role for this removed subject."
       },
       "Rādhā": {
         "decision": "dismiss",
-        "inputHash": "884ccafa6bd73df1666312ebf04f2b42ce07c215c5a1f10e3040cd3911d42e2e",
+        "inputHash": "c406d994fb59f6950cf094d16a276a3a808d772e7a5d566bf46e2968c8cef5c4",
         "reason": "The popup associates Rāī with Rādhā. The singers address Rāī alongside Rakhumābāī to wake their Lord. There is no independent prayer to Rādhā."
       },
       "Guru": {
@@ -238,12 +238,12 @@
       },
       "Hanumān": {
         "decision": "dismiss",
-        "inputHash": "66fc9cc601bd048a42ed1cfe51c62dc9e7d70356d0affb3a03e808b0a159fbe8",
+        "inputHash": "daa418300617e16845d3dd3368d15f97e4850ba1745046a0d17d2601b55f27c7",
         "reason": "Hanumān waits alongside Garuḍa at the door while the singers ask Pāṇḍuraṅga to rise. His attendance gives no separate hymn to Hanumān."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "d77e33b64c06d43c8e0b0f0f66e862c0d3bbecb71a5a3bed7c3973a01f0b1a8c",
+        "inputHash": "ee5aeecc5384e972aa5b3e54db2f607c8f26ca5ee5b7aed0203188368fb1b992",
         "reason": "Girijā’s husband arrives with trident and drum among the many assembled at dawn. The worshippers turn to Pāṇḍuraṅga and Sāīnātha."
       },
       "Garuḍa": {
@@ -293,7 +293,7 @@
       },
       "Lakṣmī": {
         "decision": "dismiss",
-        "inputHash": "08464dccc462209bc0cb6ea5ba71aa24d7ff46439fb27005c97567dca0acfdd6",
+        "inputHash": "f37b76e4005aebed46fb036d8d833e99b7b000e5c7255ed9bea4b83562b63256",
         "reason": "Rāī and Rakhumābāī are asked to wake the Lord and flank him in the scene of worship. Ramā also identifies her husband. These brief appearances serve the dawn worship of Viṭṭhala."
       },
       "Śakti": {
@@ -303,7 +303,7 @@
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "e85fb10e163ead449e16af6edcb07952dc175063970f7e576b20e0623a8d89ce",
+        "inputHash": "349e6156614c2349ab7c1c62755ccbb285e8a2881d3a3ceb302c5096093ddd14",
         "reason": "The appeal for Kṛṣṇa’s presence leads into waking Pāṇḍuraṅga. Kṛṣṇanātha occurs with Datta and Sāī in a single prayer to fix the mind on his feet. Neither is a separate devotion to browse for Kṛṣṇa."
       },
       "Dattātreya": {
@@ -468,29 +468,29 @@
     "jai-hanuman-hanuman-ansh": {
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "b5838353de95de1f621c91f7766466cd8b0842c6df4fe998adef2c96af9481fc",
+        "inputHash": "f6cc9c92c53d31e5a8e4d83c4edd0b5ae13db594c080729c8d18e116d0f99f7f",
         "reason": "The screened Sita name occurs in an explanatory gloss for Rama; the performed line does not itself name or narratively identify Sita. Do not derive family tags from an encyclopedic gloss."
       },
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "1f6d3d1bbb2400cda17deebe8d227cfca05ccf227c0a342bfa0461e7be9c0795",
+        "inputHash": "a5f3c077714f00f90ad51fda3b0b750664d2f36bb924ff2a318b4d11b7b2bb8c",
         "reason": "His name and friendship identify Hanumān’s devotion; the entire active prayer seeks Hanumān’s own aid. No prayer asks for Rāma as target."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "6a7179da36604b5d7512e124a5b9725a0292190cfa0a5b7282037bf00d775dbd",
+        "inputHash": "98fe695d2e874c8824a47721911fa8de9b0156cb18f671d70341ca9ad6a0063a",
         "reason": "The description of Hanumān as Śiva’s form/Mahārudra is not sustained worship of Śiva as a separate subject. Hanumān is the exclusive prayer addressee."
       }
     },
     "jai-jai-durge-aad-bhavani": {
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "c58801c4f20fceb4029cdcd3ab83a1c4dd0ab8d6641419aea59721326a62e5f9",
+        "inputHash": "2ca12c110a75ca26883d714608b2cd98a124104cf2b4c45bb36f7c94e67f5dc1",
         "reason": "Shiva occurs in the explanatory etymology of Bhavani; the lyric invokes the goddess and adds no separate Shiva name or narrated relationship."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "7366696b8e606dd09914847e2e26425ab4b98768d5cf819b572c6e7d3ce74aa8",
+        "inputHash": "43be39dc2d04935eccd29787737cce67eb62a4c35a510ae2f4306bf609998b29",
         "reason": "The Gods serve or praise Mother in her court, rather than receive the song’s devotion."
       },
       "Brahmā": {
@@ -507,12 +507,12 @@
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "da7c2921f6c7ef0f9665d6f05621243b7c08a965a7947f42a5a8341c2a0db7f6",
+        "inputHash": "379c23a7573263c4fec1e83e2c7265e07112494dd9151197298a3c569213d225",
         "reason": "The screened Sita name occurs in an explanatory gloss for Rama; the performed line does not itself name or narratively identify Sita. Do not derive family tags from an encyclopedic gloss."
       },
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "2e8efe6819f9ac4b362297a3a8d75b2e88c9f1f6d5520a1a7f662d9331595895",
+        "inputHash": "bb0d7c391366fb1af00bf3b753fb18c6ce35feb12445f30c502c7b9c3ce9a643",
         "reason": "Repeated Shiva praise and poison-bearing story; Rama only validates Shiva’s greatness in spoken introduction, not an independently prayed-to focus."
       }
     },
@@ -1371,27 +1371,27 @@
     "mahavir-hanuman-gosain": {
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "f4289e2329d7125ef6acd52dc6ca1a6e16ec91758c706c02e41d0f2b2ba4eb28",
+        "inputHash": "0236716180626a3f21ecd323a8fcd98df16f93ce96b702f62ffbd2346372d8da",
         "reason": "Viṣṇu occurs only in the general Rāma glossary description; Rāma alone does not add the parent-deity tag."
       },
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "30fcbd3a7c1c48db4e95913805c8504ebaf3f293bdb0eb6b31aad9c82020d4d6",
+        "inputHash": "84ee7be4ba2906ad4414bbdd85d12d0ec392105bea98af0f9c09166fbec3aef1",
         "reason": "Repeated direct praise and protection plea are for Hanuman. Rama service explains his devotion; Sita and Shiva/Śakti occur in a brief heart/flame passage, not separate prayed-to focuses."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "50ddcecab862578c2912470a946148c45a4488afecc8c7d93a74509ccb8f2046",
+        "inputHash": "d6c6518140f2fac65a63648d46877f793b79c2b14c9f0a6a14b75fb3d5c2d5a6",
         "reason": "Repeated direct praise and protection plea are for Hanuman. Rama service explains his devotion; Sita and Shiva/Śakti occur in a brief heart/flame passage, not separate prayed-to focuses."
       },
       "Śakti": {
         "decision": "dismiss",
-        "inputHash": "e1f67d2b37e64e5cc60c41134c99c5559509bc71fa70e0105d2d4484c9660ef8",
+        "inputHash": "61ef0494d5e31391ee0b90800dc41e1b4b8b7610e753d2b064263cec8550ccc9",
         "reason": "Repeated direct praise and protection plea are for Hanuman. Rama service explains his devotion; Sita and Shiva/Śakti occur in a brief heart/flame passage, not separate prayed-to focuses."
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "83dbd8fc36bbbb56e995b42a591efde985bc77d364f470435e45c1a14c0342b8",
+        "inputHash": "b49177500d82e17eb8b68ee96b3fb6b591659984e644c401fe4da619fc2523e8",
         "reason": "Repeated direct praise and protection plea are for Hanuman. Rama service explains his devotion; Sita and Shiva/Śakti occur in a brief heart/flame passage, not separate prayed-to focuses."
       }
     },
@@ -1597,12 +1597,12 @@
     "namacha-gajar-garje-bhimatir": {
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "31ca79ef2efa9ff41f62d53f606faa41af8981aef425286aca307faac2d92034",
+        "inputHash": "eb2a0706cbc7bc236aa6fafc5fbc48aacb01db18c22423adcdcabc6b107ba3cb",
         "reason": "Hari Viṭṭhal names Viṭṭhala; the gloss’s broad Kṛṣṇa equivalence does not add a separate form tag."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "66b06a811e277083688df46a612532f24cdc5d6cb5b5e13c117a39c5d2793bbd",
+        "inputHash": "cee1588aea12a5aa653f349014d42832dd500cb464be4fdee1d15abda513dbdd",
         "reason": "Śiva venerating the Lord’s foot-dust is one supporting praise motif, not a Śiva-focused invocation."
       }
     },
@@ -1701,42 +1701,42 @@
     "narayani-stuti": {
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "2b61ffefdbbaea9ac2b56c82d68300503e28420c793838daa4c065828c564047",
+        "inputHash": "0f0551950a1b26c108b9aaf8fd1290a9a00557e2c2b45881417630f3df687d4f",
         "reason": "The peacock belongs to Kaumārī’s iconography, and Yaśodā’s daughter is the Goddess herself; neither line names or describes Kṛṣṇa as its referent."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "594b49c886c94e40f45fe83764f16f216ac5e97a038bbaa49332b944927cf318",
+        "inputHash": "2f2a2b277dd735ace2f953a7b9d6cbab7f0bf83d87311a846e25bc7c66e877cb",
         "reason": "Śivā and Śivadūtī identify the Goddess addressed as Nārāyaṇī. Neither passage is a separate invocation of Śiva."
       },
       "Lakṣmī": {
         "decision": "dismiss",
-        "inputHash": "6397f4358b86a330854620427f8123c9e226f94cfe14965a2495fc8cc20b4706",
+        "inputHash": "87fc5f4ecc3b1a5df35f3effe2fa78a2654eb1b66b01920974366f02c01aaec2",
         "reason": "The object is the protecting Goddess Durgā/Nārāyaṇī, performed in the established Vaiṣṇo worship context. Her successive forms and future manifestation stories describe the same central Goddess; they do not make this a separate discovery result for each Mātṛkā, rare form or male deity. Gaṇeśa is a brief prefatory rite. Indra/Agni introduce the praising gods."
       },
       "Sarasvatī": {
         "decision": "dismiss",
-        "inputHash": "80f1e5c72c9a4d9fd27fd6b65d4e830d66eb1e0f759a2da75a4f9319197539bd",
+        "inputHash": "18631b740f4004cbfaa45681405d329b9ab920b0e3f080f1eb743956d2fefd6c",
         "reason": "The object is the protecting Goddess Durgā/Nārāyaṇī, performed in the established Vaiṣṇo worship context. Her successive forms and future manifestation stories describe the same central Goddess; they do not make this a separate discovery result for each Mātṛkā, rare form or male deity. Gaṇeśa is a brief prefatory rite. Indra/Agni introduce the praising gods."
       },
       "Gaṇeśa": {
         "decision": "dismiss",
-        "inputHash": "6941de88fd67aa5d2ff00342b77f2c1ecaf55ffed79b3f8238696f816b54e0ac",
+        "inputHash": "e6000265fef9006d71e15b2f492c5098067118ddd69e6eb1173adee71dd41e1b",
         "reason": "The object is the protecting Goddess Durgā/Nārāyaṇī, performed in the established Vaiṣṇo worship context. Her successive forms and future manifestation stories describe the same central Goddess; they do not make this a separate discovery result for each Mātṛkā, rare form or male deity. Gaṇeśa is a brief prefatory rite. Indra/Agni introduce the praising gods."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "4b854d4dcc8a1f15bcbb6e00f8b2b92db4499b4280712004dabb33fe504afc75",
+        "inputHash": "bc0f6bce0a0b81735ea6287b1b572cef26f70f9b853c674ea10bb91b4033b82f",
         "reason": "The object is the protecting Goddess Durgā/Nārāyaṇī, performed in the established Vaiṣṇo worship context. Her successive forms and future manifestation stories describe the same central Goddess; they do not make this a separate discovery result for each Mātṛkā, rare form or male deity. Gaṇeśa is a brief prefatory rite. Indra/Agni introduce the praising gods."
       },
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "b1d129615f182ee11792fedfe96fcfa8d917b57013f4aaf76bc319068838a454",
+        "inputHash": "4183948eff410ce95293e95ff7266bece73bae385c54561bbbd1371903f82694",
         "reason": "The object is the protecting Goddess Durgā/Nārāyaṇī, performed in the established Vaiṣṇo worship context. Her successive forms and future manifestation stories describe the same central Goddess; they do not make this a separate discovery result for each Mātṛkā, rare form or male deity. Gaṇeśa is a brief prefatory rite. Indra/Agni introduce the praising gods."
       },
       "Kālī": {
         "decision": "dismiss",
-        "inputHash": "48b383d5b7990e528343495f70febb9cbd3b48cc07bc6285965c9fee3be37124",
+        "inputHash": "11642bd38c0a4d6ef837cc31db73a95dffa4de37f539efa42b4a0f24c5271192",
         "reason": "The object is the protecting Goddess Durgā/Nārāyaṇī, performed in the established Vaiṣṇo worship context. Her successive forms and future manifestation stories describe the same central Goddess; they do not make this a separate discovery result for each Mātṛkā, rare form or male deity. Gaṇeśa is a brief prefatory rite. Indra/Agni introduce the praising gods."
       },
       "Indra": {
@@ -1916,7 +1916,7 @@
       },
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "79dad0413a80f789453e6d85f13506696a083dd3c6019e9ca5fbc18371cc3e79",
+        "inputHash": "1fbdf64b288dfbc87baf56eaf60ce26b3f4bad8f515b2bc1d66a2ff610855807",
         "reason": "The whole song stages Pārvatī’s determination to marry Śiva. Rāma occurs only as the name Śiva delights in, not a devotional focus of the song."
       }
     },
@@ -1928,7 +1928,7 @@
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "5ccc267fd01c23639fe3011d405d1bc86b8adaa48d9c3f6d4fd69e0512fca85d",
+        "inputHash": "0be778dced74cc290094adbd351f6c0097a9a38ce53c73d15aacd0c23a0059b4",
         "reason": "Jānakījīvana identifies Rāma as Jānakī’s life (shabari-pujita-janaki-jivana and repeated janaki-jivana). Other Sītā occurrences are explanatory Rāma popup background. The performed song has no separate Sītā invocation or action."
       },
       "Śakti": {
@@ -2417,12 +2417,12 @@
     "shej-aarti": {
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "391be672a2d0230f6dade8e41e435adf569da0e6985d018d6927d94fb56a5a5b",
+        "inputHash": "bee25a351becf5130209b73fc151dc483bbbeef277b53cb375dde30353f98c88",
         "reason": "Bhoḷā describes the compassionate master as guileless, not Śiva."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "cd1591828f01fb2525a5c26cd2e49a1d686d8c2d3d97a629d98c3bf1e1cb6445",
+        "inputHash": "964c35f4aa4b7332a99d63422e7ff3e151b31e00a9c02c5d713bc67bfbe6a97d",
         "reason": "Śeṣa means meal remnants here, not the cosmic serpent or Viṣṇu."
       },
       "Guru": {
@@ -2432,17 +2432,17 @@
       },
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "393f9f0853c7bf64250530f482fd071755a9ab0eaceb3c4019ddfab75b640305",
+        "inputHash": "5bc92f1762d5b511dd3389c8bbe04375c4ef6437e96f03d9df9a9c1da0f195a6",
         "reason": "The suite contains entire āratis addressed to Jñāneśvar and Tukārām as well as the sustained Sai bedtime worship, so the two rare saint categories are useful. Rama’s stone miracle is comparison, Panduranga supplies the saint’s incarnation identity, Narada/Tumburu are singers, Gopala is a brief name within Sai’s lullaby, and Datta is a brief closing invocation. Those do not supply separate discovery focuses."
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "7d3ba8aad7104d564017ddc8bcb9cefa7104a91cc852cac0393071f6eb937e7e",
+        "inputHash": "65fe8bfc2b9b8f428ad227dd486ff310645086bd82afe657623e644f53548032",
         "reason": "The suite contains entire āratis addressed to Jñāneśvar and Tukārām as well as the sustained Sai bedtime worship, so the two rare saint categories are useful. Rama’s stone miracle is comparison, Panduranga supplies the saint’s incarnation identity, Narada/Tumburu are singers, Gopala is a brief name within Sai’s lullaby, and Datta is a brief closing invocation. Those do not supply separate discovery focuses."
       },
       "Viṭṭhala": {
         "decision": "dismiss",
-        "inputHash": "99e173898d08f5eac15e8b547731f11e0840bb18f53006c514343462e0af91f8",
+        "inputHash": "9a7a1068971ce18b3c66e5a6b8749d22c8dc3500bf55a18306b3ab20a148e899",
         "reason": "The suite contains entire āratis addressed to Jñāneśvar and Tukārām as well as the sustained Sai bedtime worship, so the two rare saint categories are useful. Rama’s stone miracle is comparison, Panduranga supplies the saint’s incarnation identity, Narada/Tumburu are singers, Gopala is a brief name within Sai’s lullaby, and Datta is a brief closing invocation. Those do not supply separate discovery focuses."
       },
       "Dattātreya": {
@@ -2508,7 +2508,7 @@
     "shiva-manasa-puja-rameshbhai-oza": {
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "f4ac36843168db93e55e86bb2570b3f20a8caf3e9f4e022cf09395b06de2ca2c",
+        "inputHash": "7e805ccec696bc6ae34acf3cd52f93db3cc361337b94bcbb379e5015bc044524",
         "reason": "Girijā represents the worshipper’s understanding as Śiva’s household becomes the inner worship. The prayer addresses Śiva throughout."
       }
     },
@@ -2591,7 +2591,7 @@
     "shyamala-dandakam": {
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "2d18d489d07620f4b93b8dcfd99cc1c690be9da681d57d1512c4e258cfec147e",
+        "inputHash": "280b6d111d44153ce6c76e5b42a695fa8081d35f0e5dc97b4ad3d8c68b6fc96c",
         "reason": "Ramā is the goddess name in the feminine vocative, not Rāma."
       },
       "Sarasvatī": {
@@ -2601,37 +2601,37 @@
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "c7ac2f16ecd6853682aab654664f54016a196f7b84adee2f6ffa9900fe8aa420",
+        "inputHash": "34f8276923a16b491770385976cd1c7e0349cb4826bda8e1ec6f3c2e61409c1e",
         "reason": "The instrumental kṛṣṇena in l083 identifies the lover of music who worships Śyāmalā."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "c46dc91c531e2e0d514f68c1ef1848f2813c142ea61cc949d077d577ca0cb0c8",
+        "inputHash": "f827f5151fc685380c5936fe5707e648581b88c0ff57cb12b24bfb2459d238a5",
         "reason": "Śiva is her beloved in l014 and one of those bowing at her feet in l064. Śyāmalā receives the praise."
       },
       "Lakṣmī": {
         "decision": "dismiss",
-        "inputHash": "e0939fd895fc6b4df08f5bcf236a812f4892e761c54a1c7271b9cdb31edd48ec",
+        "inputHash": "d7b500e6f38e2600500bfc98501e1db485738620dbc751c200dcf1d780cd19e5",
         "reason": "Ramā in l021 addresses the same Mother. Lakṣmī later heads the powers accompanying her and Śrī obeys the successful meditator."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "20ff99dbff7c75faf03b38a2cb1089a93e7d14780a4767d2e9237eb396aecac3",
+        "inputHash": "b94b7f6d2bfae2ca093407b8a5cf11925cece239b1cbf6a8176d2a455c783a50",
         "reason": "Lakṣmī’s husband bows in the company whose crowns brush Śyāmalā’s feet in l064."
       },
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "31923d1efba49e0407f319f1d0a71387a9c2567ea16c65fb15a401a620426dcc",
+        "inputHash": "35890dee50f91e526431b369be64f3e5213ba3460d8c3d25a36dfadc84d09042",
         "reason": "Umā in l065 continues the chain of vocatives to Śyāmalā without a separate prayer to Pārvatī."
       },
       "Durgā": {
         "decision": "dismiss",
-        "inputHash": "c986008f9ca45e430bec91c657ae607649afcb100bc09456fcbbe644e4d3d54c",
+        "inputHash": "5009c49e3629954eca6ac6d5642c5c474fc32b1f77f8cdeabb351a6e335ed033",
         "reason": "Durgā is one of the company beside Śyāmalā in l069. The closing plea for protection continues the address to Śyāmalā."
       },
       "Gaṇeśa": {
         "decision": "dismiss",
-        "inputHash": "a7acad291b4287c28c1489b86a01fb2a68b86319ad163237b6eebadc29b50d2a",
+        "inputHash": "f0717abd4ed230299ad6d2fcc3940c761a37ef31671c7a26f9d06f5c1d470f93",
         "reason": "Vighneśa stands beside Śyāmalā with the other guardians in l069. She remains the addressee."
       },
       "Brahmā": {
@@ -3082,7 +3082,7 @@
     "aarti-kijiye-hanuman-lala-ki": {
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "02c321730da010e0dab3b21b497b58b350b52af4745ec810a6f636d57cd0d183",
+        "inputHash": "bc565a2d3878086dc374cfff2fb4121d65152453dd38c628385c952d97b62ec4",
         "reason": "Vaikuṇṭha is the promised destination, not an invoked deity; the performed Raghunātha identity is Rāma and does not itself require a newly inferred Viṣṇu tag here. Whole-song review found no independent invocation, praise, appeal, or substantive narrative/liturgical role for this removed subject."
       },
       "Lakṣmaṇa": {
@@ -3092,12 +3092,12 @@
       },
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "c52552ad2c67f4274eff310c589748179284b02af0dbdb30536be18c8ce6ac1b",
+        "inputHash": "dc1ae4f6356cd977cd4187c90561bad411d10d3c37d525bb5cd44059e87b57bd",
         "reason": "Rāma sends Hanumān and Rāma-Sītā benefit from his service; Sītā’s news forms part of the heroic deed catalogue. This āratī is offered to Hanumān, without a separate Rāma-Sītā prayer."
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "18bffc4efaf702d8bf06e801eb1136dade4497548b24c282c59b684a0de9543c",
+        "inputHash": "20e7422aaf9a6eaeadfc1cd47ac9f9ca2b5263798a6559967b2e745863efdacd",
         "reason": "Rāma sends Hanumān and Rāma-Sītā benefit from his service; Sītā’s news forms part of the heroic deed catalogue. This āratī is offered to Hanumān, without a separate Rāma-Sītā prayer."
       },
       "Śakti": {
@@ -3114,12 +3114,12 @@
     "hanuman-chalisa": {
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "9b58261756fa65ac441983f796ab749ea4979ca86aa0b7a006dde9c9e4db2e37",
+        "inputHash": "ac691b6534ee655fd35c464beaae55be0f3321cd0a3ec09775a404ebbdb08b6a",
         "reason": "Gaurīśa identifies Śiva as the witness; Gaurī herself has no independent role. Whole-song review found no independent invocation, praise, appeal, or substantive narrative/liturgical role for this removed subject."
       },
       "Sarasvatī": {
         "decision": "dismiss",
-        "inputHash": "603b0e0929a456d95cb9e51641c4f88b4f90f9cccb5dab80f4089f869eb46951",
+        "inputHash": "af6d9637751fd9dfb163048d5aeb530bc62cb809fd476834bc66511c6a3f4327",
         "reason": "Śāradā appears in the 14–15 enumeration of exalted speakers unable fully to describe Hanumān’s glory; it is a comparison of expressive powers rather than a performed prayer to her or an acted narrative scene. Whole-song review found no independent invocation, praise, appeal, or substantive narrative/liturgical role for this removed subject."
       },
       "Guru": {
@@ -3139,12 +3139,12 @@
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "d76ed60c8887a955ea4bb3226f6088c3a62b77f3d55c4e5eab19f2d253f3ae6f",
+        "inputHash": "895faa146ebd55dd6d2d52131a60c22915c20ff5812aebce064b6fb9aafdd8d0",
         "reason": "The Lord of Śrī embraces Hanumān as Rāma. Hari in the closing verses belongs to the same Rāma devotion. No distinct Viṣṇu hymn develops."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "7c022808fa3cccea96e28a14a69230b587a56d6e1223f75e79dfe1533a1360be",
+        "inputHash": "c6be9dd37d7f31b22a4b598b2f72c50734a310627a31158bfc9c7f19482ea05f",
         "reason": "Śaṅkara identifies Hanumān’s parent in the sung reading and Hanumān himself in the alternate reading. Gaurīśa witnesses the promise to readers. The hymn addresses Hanumān throughout."
       },
       "Lakṣmaṇa": {
@@ -3154,7 +3154,7 @@
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "3916c5e37044ec5e6337e86be1ab0a9db2b9ab2d15690126548fcfd6c5c38d60",
+        "inputHash": "358836fe64cd1b1a21a2cdeb39a260fa31fdaab6094481b3b23d5070a56117cb",
         "reason": "Sītā is a revered participant in Hanumān’s deeds and the closing requested company, including her past boon to him. As with Lakṣmaṇa, these supporting roles do not create independent Sītā devotion within the Cālīsā. Retain Hanumān and the sustained Rāma destination; remove the incidental Sītā filter and consequent Śakti umbrella consistently."
       },
       "Śakti": {
@@ -3251,12 +3251,12 @@
     "jai-jai-jai-giriraj-kishori": {
       "Gaṇeśa": {
         "decision": "dismiss",
-        "inputHash": "5a9e677eb26d951cd27835a443cda2a5a0baa484cd8a835865380742211822d7",
+        "inputHash": "5bb27cbc1ef2f67a2149e33e94df6d0f8e2c91f2c4b44133b048a90f0e30d7cc",
         "reason": "The elephant-faced son identifies Pārvatī as his mother. No independent Gaṇeśa invocation or role occurs anywhere else in the performed hymn."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "771c8c351639f4723b5af6ce1602560d9a97fb49f1ecaa9c83d04708bc69c955",
+        "inputHash": "8194e0a352889f7eda55287f54fd1452f2d891a17dc7614f27a714dbd395cd35",
         "reason": "Maheśa’s face supplies the moon in the recurring image praising the goddess as its cakora bird. This richer consort comparison still gives Śiva no independent praise, invocation or devotional action anywhere in the performed hymn. Under the adopted boundary, comparison alone does not warrant a separate subject tag."
       }
     },
@@ -3490,7 +3490,7 @@
     "jayati-jayati-shri-ganesh": {
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "e473be8480909fe4a4ea4dcbe078caa3e6dcb823d82ef3a5cb135b48c8edd40d",
+        "inputHash": "1a0ab9493fd71e53967fcf697575a8190acf599a9ece69ada3f5cef8937357bd",
         "reason": "Umā occurs only as Gaṇeśa’s mother in Umātanaya. Retain Gaṇeśa; retain Śiva conservatively because a separate performed salutation says Mahādeva, beyond the repeated father epithet."
       },
       "Śakti": {
@@ -3500,7 +3500,7 @@
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "2bee1de9d2fd98daf94d31e3702a8833fcc67b3d08edb0f664b9a903a559ed42",
+        "inputHash": "437381977d877e8f9cea49ce1b04343e85de453fc24a4db8956f0e437c3c3346",
         "reason": "The brief Mahādeva salutation sits among Gaṇeśa’s names and parentage; the hymn’s repeated worship is Gaṇeśa’s."
       }
     },
@@ -3538,22 +3538,22 @@
     "siyavar-ramchandra-ki-jai": {
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "9682b8eb41364e22fa7fa2d6fc719f4c394b6cd308b62ff8d9b671f7264249ab",
+        "inputHash": "8b5a23c924bacf0b25c6b98d0b0dcf8f12f9605493a1f74e2017c77c0ad7d9ac",
         "reason": "Umā occurs only in Umāpati, the directly hailed Mahādeva. Sītā is independently invoked in Sītārām, so Śakti remains; Umā has no stronger role elsewhere."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "9706e0a25aee858c5849dccc44f05d15a3e69fd8e3b738f8629893da89841673",
+        "inputHash": "cd6341315e8fa06ce109ce03d47de4ee630b33998a429788000a8f4d1d4ee858",
         "reason": "The whole song praises Rama’s name, conduct and beauty. Hanuman exemplifies reverence for Rama’s foot-dust and receives an ending acclamation; Shiva occurs only in the ending acclamation. Sita appears in Sitārām and Siyāvar names, with no independent focus. These framing names do not make separate devotional subjects."
       },
       "Hanumān": {
         "decision": "dismiss",
-        "inputHash": "93e96946b495120e2f46c055536bb9f5607def3e49f3fc62847eaa4439d1d929",
+        "inputHash": "2f12e53d9fb2bcbc14d28e7bcca5de4e171e2864b0c28e303c66e0c5d5cc72e6",
         "reason": "The whole song praises Rama’s name, conduct and beauty. Hanuman exemplifies reverence for Rama’s foot-dust and receives an ending acclamation; Shiva occurs only in the ending acclamation. Sita appears in Sitārām and Siyāvar names, with no independent focus. These framing names do not make separate devotional subjects."
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "a4fa0369f7a14519517bdc09ba83755db8e2fc86ededb2ebda1bc91074cb4543",
+        "inputHash": "305f8405de0c3ec772d49597892ea932fa06979bef71e2473f5ec60d235302c9",
         "reason": "The whole song praises Rama’s name, conduct and beauty. Hanuman exemplifies reverence for Rama’s foot-dust and receives an ending acclamation; Shiva occurs only in the ending acclamation. Sita appears in Sitārām and Siyāvar names, with no independent focus. These framing names do not make separate devotional subjects."
       },
       "Śakti": {
@@ -3681,7 +3681,7 @@
     "jai-shiva-shankar-jai-gangadhar": {
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "1d3981020c9da9df79b8bbeafafe04c159d9c61a1ba1de2388399009210e3c83",
+        "inputHash": "84e21753203b84911d8d1fa2771cb7dfeb0e3f6e4c6b0fa16ded70cb10b3bd57",
         "reason": "Rāmeśvara is a Śiva-form epithet, not an independent Rāma invocation. Whole-song check found no independent invocation, praise, appeal, or substantive action for this removed subject elsewhere."
       }
     },
@@ -3736,12 +3736,12 @@
     "kaise-lagaun-tumse-main-preet": {
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "11d8ec9f3a1dcbfb21ec438c2f7b14c47413f8318c83f9b54f423b1f64e50a51",
+        "inputHash": "3037ebe4b2225db98f6a0272b2a3cae8406a1475ec186bae0ead11621ffe830f",
         "reason": "The performed address is to Rāmakṛṣṇa Paramahaṃsa, identified also as Candramaṇi’s son. Rāma and Kṛṣṇa only explain his personal name in the popup; neither is independently invoked or portrayed in this song."
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "554619d540750efc514ab3a340bfad147ff0a3dfb65cb587f9e9f5a10389776e",
+        "inputHash": "12f42d2c495dcc08c440d5eb361e655e0184797c3104a7a14b94bd8e8fd9f39d",
         "reason": "The performed address is to Rāmakṛṣṇa Paramahaṃsa, identified also as Candramaṇi’s son. Rāma and Kṛṣṇa only explain his personal name in the popup; neither is independently invoked or portrayed in this song."
       },
       "Guru": {
@@ -4213,32 +4213,32 @@
       },
       "Kālī": {
         "decision": "dismiss",
-        "inputHash": "65e6f3c5455c356d185021fcfc1b5063d23762ea61a03b39a3c521564fa1cfc9",
+        "inputHash": "751a1d1eb91194bc1dcc8df22009b9f58996f8db35622cc75110e6269d08febf",
         "reason": "These are forms or episodes in Durgā’s inclusive praise. The hymn does not establish separate devotional focus for each form; selecting these filters would retrieve a Durgā Chālīsā on the strength of its catalogue."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "3d36b3134a38333d3c9537e87b10815538e016c72bc863754b85bffc40d8c010",
+        "inputHash": "3cd373dc575542ac0e9257733939658bee205edd7a9eb32a2d01435719a1f1b7",
         "reason": "The gods worship or identify relations to Durgā; Śiva also appears in Śaṅkarācārya’s cautionary episode. Their role supports the Mother’s glory rather than distinct devotion to them."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "e7d782c6d366939593bf5c871598c822d76c01cccf194f1a74d2705453c6269c",
+        "inputHash": "248492558c17eec12a51ceca4c659b323980edffe537a999009c1a9d95cc0a83",
         "reason": "The gods worship or identify relations to Durgā; Śiva also appears in Śaṅkarācārya’s cautionary episode. Their role supports the Mother’s glory rather than distinct devotion to them."
       },
       "Sarasvatī": {
         "decision": "dismiss",
-        "inputHash": "9ac7cd528181a503787eaab12b132258456dc33dc0d4aa79d444c9b7351c3275",
+        "inputHash": "766199d35641cf8fec36bf8bddc07e1ee364e86cb95e5c11c19ccbbdd2dee555",
         "reason": "These are forms or episodes in Durgā’s inclusive praise. The hymn does not establish separate devotional focus for each form; selecting these filters would retrieve a Durgā Chālīsā on the strength of its catalogue."
       },
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "020a83c33c5d632ac13bc634b26518203e75f7cc684fdbc4014cd61518ab2d56",
+        "inputHash": "ff54beae60cb3ced8061e974a592b3ce8028089b786898d2c2113a11035f9e96",
         "reason": "These are forms or episodes in Durgā’s inclusive praise. The hymn does not establish separate devotional focus for each form; selecting these filters would retrieve a Durgā Chālīsā on the strength of its catalogue."
       },
       "Lakṣmī": {
         "decision": "dismiss",
-        "inputHash": "4205a6b4d52e9156ffec665cd21643e869232ac4c037fdb67665ccfda70e3974",
+        "inputHash": "5dfbeba3a5af69b8b94b8d0910194252d14cfa46bb18078db642570fd5c0c394",
         "reason": "These are forms or episodes in Durgā’s inclusive praise. The hymn does not establish separate devotional focus for each form; selecting these filters would retrieve a Durgā Chālīsā on the strength of its catalogue."
       },
       "Hanumān": {
@@ -4366,72 +4366,72 @@
       },
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "b6e556d40320a2fbef308d19a5174da84b2ebdfd7da4d15d5223bf037f3530d9",
+        "inputHash": "2b02eb337c4bb82e453b05417a19b5cb8af470870459fb49f46bb6f42fd5ef70",
         "reason": "The complete performance returns to Sāī as its devotional destination. Its salutations, compound names and inclusive identifications do not develop independently useful devotions to every named figure. Collapse this roster to Śirḍī Sāī; retain all names and meanings in the lyrics and full-text search. This explicitly supersedes the earlier rule that each salutation alone justified a filter, and implements the owner’s requested removal of Allāh, Jesus and Mīrā categories where present."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "9a1fb809ecc22fbbd11e93d4532e69aa2835dee20d8dba4db97db8f79b02a3db",
+        "inputHash": "bd788b743254ba31ac688efc52da93435d91583841ba23f185bba5d93d8af1dd",
         "reason": "The complete performance returns to Sāī as its devotional destination. Its salutations, compound names and inclusive identifications do not develop independently useful devotions to every named figure. Collapse this roster to Śirḍī Sāī; retain all names and meanings in the lyrics and full-text search. This explicitly supersedes the earlier rule that each salutation alone justified a filter, and implements the owner’s requested removal of Allāh, Jesus and Mīrā categories where present."
       },
       "Gaṇeśa": {
         "decision": "dismiss",
-        "inputHash": "aff35d36172e2975093b02f2cb487a8a0c723b5f24bb1fe2a2c2be06874426ad",
+        "inputHash": "a850a9c79cce180ebc89c4961ecde611600f5506f0e7a3f0f5bf2dd1cee5fcbd",
         "reason": "The complete performance returns to Sāī as its devotional destination. Its salutations, compound names and inclusive identifications do not develop independently useful devotions to every named figure. Collapse this roster to Śirḍī Sāī; retain all names and meanings in the lyrics and full-text search. This explicitly supersedes the earlier rule that each salutation alone justified a filter, and implements the owner’s requested removal of Allāh, Jesus and Mīrā categories where present."
       },
       "Śakti": {
         "decision": "dismiss",
-        "inputHash": "8756dd352253e66cac0e523a21911bb534ab14f271c0dc985f7dae26ba5d1640",
+        "inputHash": "343185909485b44f38cde794b8c9fb6a6766a7a759fa4c7ac4b8ef56e155d2ea",
         "reason": "The complete performance returns to Sāī as its devotional destination. Its salutations, compound names and inclusive identifications do not develop independently useful devotions to every named figure. Collapse this roster to Śirḍī Sāī; retain all names and meanings in the lyrics and full-text search. This explicitly supersedes the earlier rule that each salutation alone justified a filter, and implements the owner’s requested removal of Allāh, Jesus and Mīrā categories where present."
       },
       "Kālī": {
         "decision": "dismiss",
-        "inputHash": "8fde77f0336fea58886ff416440e8760f13570447819ca51d82a05d36c5a5bd8",
+        "inputHash": "c5f50f0c690dd2644ae19fa63ad2af682d76679454aee75c866f28044784de1c",
         "reason": "The complete performance returns to Sāī as its devotional destination. Its salutations, compound names and inclusive identifications do not develop independently useful devotions to every named figure. Collapse this roster to Śirḍī Sāī; retain all names and meanings in the lyrics and full-text search. This explicitly supersedes the earlier rule that each salutation alone justified a filter, and implements the owner’s requested removal of Allāh, Jesus and Mīrā categories where present."
       },
       "Vaiṣṇo Devī": {
         "decision": "dismiss",
-        "inputHash": "82ca525bc69d3e7ad788f88126850362d854f62379097e20a28f917fefdf279e",
+        "inputHash": "31283435bd2acee48602940c60ab28588b556bb8ac97e10594b49c07c8eb5e09",
         "reason": "The complete performance returns to Sāī as its devotional destination. Its salutations, compound names and inclusive identifications do not develop independently useful devotions to every named figure. Collapse this roster to Śirḍī Sāī; retain all names and meanings in the lyrics and full-text search. This explicitly supersedes the earlier rule that each salutation alone justified a filter, and implements the owner’s requested removal of Allāh, Jesus and Mīrā categories where present."
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "14a72724ac58b8b3e1cb7e95e3832aaeca6f2767d70fc7bf07d55c364a747aa2",
+        "inputHash": "2239e7ccd7ef2696f898c9ed280d37639a704d9fc35fa0db8b8c9aea1ec9ead3",
         "reason": "The complete performance returns to Sāī as its devotional destination. Its salutations, compound names and inclusive identifications do not develop independently useful devotions to every named figure. Collapse this roster to Śirḍī Sāī; retain all names and meanings in the lyrics and full-text search. This explicitly supersedes the earlier rule that each salutation alone justified a filter, and implements the owner’s requested removal of Allāh, Jesus and Mīrā categories where present."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "dd3886df5c9badadcd0c61225a981f27aa73913b927174bcdbf8dc003b50b967",
+        "inputHash": "02c5659447139b9e2aa9086d586451aab70c6e589f763ac6165c02e1cef5e2b5",
         "reason": "The complete performance returns to Sāī as its devotional destination. Its salutations, compound names and inclusive identifications do not develop independently useful devotions to every named figure. Collapse this roster to Śirḍī Sāī; retain all names and meanings in the lyrics and full-text search. This explicitly supersedes the earlier rule that each salutation alone justified a filter, and implements the owner’s requested removal of Allāh, Jesus and Mīrā categories where present."
       },
       "Hanumān": {
         "decision": "dismiss",
-        "inputHash": "498f6a778a574cd82e58397cf79cb146dc56c4a240f5985e62a911df1caf1d9c",
+        "inputHash": "4c227601bb0d319f2875ea90d92e3e0e1c0a579061074c10e3a2e99ea97955d0",
         "reason": "The complete performance returns to Sāī as its devotional destination. Its salutations, compound names and inclusive identifications do not develop independently useful devotions to every named figure. Collapse this roster to Śirḍī Sāī; retain all names and meanings in the lyrics and full-text search. This explicitly supersedes the earlier rule that each salutation alone justified a filter, and implements the owner’s requested removal of Allāh, Jesus and Mīrā categories where present."
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "3f3b798adf264803ac8d75190ecd5b6018df931bf0a08a721c77e5532d4c19eb",
+        "inputHash": "10441a23744cc1b1312327ba87eb0651be27681b5760321579d682f813d554ee",
         "reason": "The complete performance returns to Sāī as its devotional destination. Its salutations, compound names and inclusive identifications do not develop independently useful devotions to every named figure. Collapse this roster to Śirḍī Sāī; retain all names and meanings in the lyrics and full-text search. This explicitly supersedes the earlier rule that each salutation alone justified a filter, and implements the owner’s requested removal of Allāh, Jesus and Mīrā categories where present."
       },
       "Lakṣmī": {
         "decision": "dismiss",
-        "inputHash": "7f60c636d9f68143fe6287a3027dfa3ad4d4a07fba4b8577c6f951a5bdb344ef",
+        "inputHash": "4ed1b117fc58d5edbe15f4d5316773b357f1528b569fd7236595dff5a79654b6",
         "reason": "The complete performance returns to Sāī as its devotional destination. Its salutations, compound names and inclusive identifications do not develop independently useful devotions to every named figure. Collapse this roster to Śirḍī Sāī; retain all names and meanings in the lyrics and full-text search. This explicitly supersedes the earlier rule that each salutation alone justified a filter, and implements the owner’s requested removal of Allāh, Jesus and Mīrā categories where present."
       },
       "Durgā": {
         "decision": "dismiss",
-        "inputHash": "af59e875374f92473767cd75de738e860a01c82038751436b502111a5538b9a6",
+        "inputHash": "5fc53213f200fefd32f2e5cca66bf0675953ec29ee760606e20c4d5c7a935940",
         "reason": "The complete performance returns to Sāī as its devotional destination. Its salutations, compound names and inclusive identifications do not develop independently useful devotions to every named figure. Collapse this roster to Śirḍī Sāī; retain all names and meanings in the lyrics and full-text search. This explicitly supersedes the earlier rule that each salutation alone justified a filter, and implements the owner’s requested removal of Allāh, Jesus and Mīrā categories where present."
       },
       "Viṭṭhala": {
         "decision": "dismiss",
-        "inputHash": "e5a4bbf602a63d5a527a3c1800c5fb86d542baa2a0658fdb1ca7c52ddd630de4",
+        "inputHash": "e99666d2b262c2470b14ad688094e2a11ba249cb2bf251cf31d1c1fb336001f4",
         "reason": "The complete performance returns to Sāī as its devotional destination. Its salutations, compound names and inclusive identifications do not develop independently useful devotions to every named figure. Collapse this roster to Śirḍī Sāī; retain all names and meanings in the lyrics and full-text search. This explicitly supersedes the earlier rule that each salutation alone justified a filter, and implements the owner’s requested removal of Allāh, Jesus and Mīrā categories where present."
       },
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "c5bd4fb7e84ff198fceb24e8aca39a9814ed571a18f98509d847990df66c4620",
+        "inputHash": "aa82432e1e5a4c08a8a3232b3ad9c58fab531bf4c963d9f400583a2ece895be1",
         "reason": "The complete performance returns to Sāī as its devotional destination. Its salutations, compound names and inclusive identifications do not develop independently useful devotions to every named figure. Collapse this roster to Śirḍī Sāī; retain all names and meanings in the lyrics and full-text search. This explicitly supersedes the earlier rule that each salutation alone justified a filter, and implements the owner’s requested removal of Allāh, Jesus and Mīrā categories where present."
       },
       "Dattātreya": {
@@ -4951,12 +4951,12 @@
     "meri-dati-daya-har-ik-te-kardi-ae": {
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "3bbc6147b40f7b567492f32dd3cfb993f4996001ce492e5694ffa502be14cc2f",
+        "inputHash": "f6455a098a84c56dee7ed25e6d3bcbb5060e8e2571c3903786704e85e48b75b8",
         "reason": "The performed names Śiva Śaṅkara, Indra and Viṣṇu occur only in the repeated statement that the Mother brought them forth. The whole song neither addresses them nor depicts their devotion or another developed role. This passing list magnifies the Mother’s creative power; under the user’s stronger rule it does not make each name a separate devotional subject. Śiva elsewhere in Bhavānī’s popup is only spouse explanation."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "c885e7a2fa15526f43656c8b3a04364c3bcfe95c08cee88b0c65fa78f87d8188",
+        "inputHash": "d748f1a0c3bdb3406853b8bb7cf14e1b71454af8421914ba22bf6154c25ebc60",
         "reason": "The performed names Śiva Śaṅkara, Indra and Viṣṇu occur only in the repeated statement that the Mother brought them forth. The whole song neither addresses them nor depicts their devotion or another developed role. This passing list magnifies the Mother’s creative power; under the user’s stronger rule it does not make each name a separate devotional subject. Śiva elsewhere in Bhavānī’s popup is only spouse explanation."
       },
       "Indra": {
@@ -4966,7 +4966,7 @@
       },
       "Kālī": {
         "decision": "dismiss",
-        "inputHash": "5a6a75259a425556402d1659277373b3469cdd7930dd8d72444aeec3cc135eec",
+        "inputHash": "f24d6ae6beae836058220286b573ecb48fc86489dff1f9df2962d89d089f4737",
         "reason": "The Mother’s compassionate giving is the refrain. Mahākālī and Bhavānī are forms/names of that same Mother, not distinct subsidiary devotions; Brahmā’s Vedas are an example of her glory."
       },
       "Brahmā": {
@@ -5332,12 +5332,12 @@
       },
       "Viṭṭhala": {
         "decision": "dismiss",
-        "inputHash": "2d0f760f0ab3cc262375e300cf85f6c6f95bc2ea3c4142624491d3c0e35e6e59",
+        "inputHash": "5e8b405e0d0d8ffd3ee0b1b3540c241c9afe48e018e73fda573fb0c4f0cc1872",
         "reason": "Vitthala occurs as what Tukaram and Namdev sang, within examples of loving the central Krishna name. Retain Radha/Krishna and their broad identities. The separate opening Ganesh petition is reviewed below."
       },
       "Gaṇeśa": {
         "decision": "dismiss",
-        "inputHash": "25ec3352670b6f181b111f7bee0627f6ec8e67db8136093c505d22f092197495",
+        "inputHash": "dbc3bebd6f47fa18a1ebe40fc8a6d5cd565cd37db0586a4389d35c622decb715",
         "reason": "The brief Gaṇeśa prayer opens an extended Rādhā-Kṛṣṇa devotion; it does not make this a Gaṇeśa-focused result. Hari/Mādhava name the central Kṛṣṇa rather than a second Viṣṇu devotion. Keep Rādhā, Kṛṣṇa and the Śakti grouping; preserve the preliminary prayer and all names."
       },
       "Viṣṇu": {
@@ -5347,14 +5347,14 @@
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "2be3955329881f5de1a569109c4084c10fb6e983fdc1cff49d18b3a03301efb1",
+        "inputHash": "9128a9408a948fedfb8d46ed136fafd299b1e159ed25b2c18aab176d2c600c12",
         "reason": "Śiva appears only in the popup for Gaṇeśa, lord of his hosts, in the opening call."
       }
     },
     "ambe-tu-hai-jagdambe-kali": {
       "Sarasvatī": {
         "decision": "dismiss",
-        "inputHash": "e9e0455f1b65be88188cca03b51e5a55f3c010663c8f4ca02b1282963d04528b",
+        "inputHash": "b2214c74a5d746416d69fb84aacee58eea26f6a5cd1f2887f2c6afec7ec19016",
         "reason": "Kali/Durga are the explicit central Mother in the recurring ārati; Bharati sings her praises, a supporting singer rather than a Sarasvati-focused prayer."
       }
     },
@@ -5368,7 +5368,7 @@
     "baishi-pahacha": {
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "b875ecc16dfa11bc04df738d5648992a857ee8b2c1fac50c26a6863e3c4f7a72",
+        "inputHash": "3c14d275ec732620ee8cc073b3ce44688f05f4b6a2ef30a09f258b45cb844a00",
         "reason": "Nīḷamādhaba names the central Jagannātha icon; the performed pilgrimage develops Jagannātha and Viṣṇu, not a distinct Kṛṣṇa devotion."
       },
       "Vimalā": {
@@ -5405,12 +5405,12 @@
     "bhagavati-stotram": {
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "653f82c10a045f417d1694f6c6f5e9d8573a5335166fa27e7825ba6d76533617",
+        "inputHash": "9f93ecba5fd344dcc4b2a9f7315209ab4a20f10d7d61e061fcadbec4bf38bd9b",
         "reason": "Bhagavatī/Mahiṣamardinī is the sustained praised subject in the reviewed shrine performance. Gods bowing or praising support her glory; sun/moon eyes are iconography, not worship directed to them."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "1eded5ca6cca3b5d4fa9d2d40d80116e7aa8e5d01faa92a3c4407e2b70fa4c9d",
+        "inputHash": "cccffa612273c24c08d3a4805c85dfd16ac2a1b43982d47134121d67c4630afb",
         "reason": "Bhagavatī/Mahiṣamardinī is the sustained praised subject in the reviewed shrine performance. Gods bowing or praising support her glory; sun/moon eyes are iconography, not worship directed to them."
       },
       "Brahmā": {
@@ -5538,7 +5538,7 @@
     "jai-bhole-nath": {
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "4b6fa24237a62a16550d8017ed28f323eb7c6c27afeb61262b63e333f9603428",
+        "inputHash": "658682917ce0f999058bf5a3fafdf39ce13d8ac13ca4a71f596554fc02d07319",
         "reason": "The singer longs to become Śiva’s ornaments and companions. Pārvatī appears only in the spoken introduction identifying the attained bridegroom; no independent Goddess devotion."
       },
       "Śakti": {
@@ -5572,22 +5572,22 @@
     "jai-mahakali-aarti": {
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "f7e3c5da3170f1fd81d982df209f2af791ab2c002625daf0b723fd1111630873",
+        "inputHash": "df37e55956276e1e384ae565ad36e3a06d63fa4e4ff5ed4f0095fb1d54dde108",
         "reason": "The subject throughout is Mahākālī’s worship and protective grace. Other Goddess forms appear in a brief identity list; gods meditating and Śiva beneath her feet compose her portrait, not independent devotions."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "595817d8cd0f541ad101cdca2ec5344173300104e4324089bbf0655d1ccceb3b",
+        "inputHash": "0a77ca96a21f634eeeba56325ece698f5bcbb6669c2fde29bb73f833864b030b",
         "reason": "The subject throughout is Mahākālī’s worship and protective grace. Other Goddess forms appear in a brief identity list; gods meditating and Śiva beneath her feet compose her portrait, not independent devotions."
       },
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "007efe4c91b041273d7b555a2b898530672e8317fef3f38ca7b3389480271db1",
+        "inputHash": "52a658a70d63c4b8c7910890709382c95cbefabe8eeb9e89e0736daecfbab616",
         "reason": "The subject throughout is Mahākālī’s worship and protective grace. Other Goddess forms appear in a brief identity list; gods meditating and Śiva beneath her feet compose her portrait, not independent devotions."
       },
       "Durgā": {
         "decision": "dismiss",
-        "inputHash": "eda300e65d4f1c2c4101c9a5d936e076f7649c8ad6a5cbf90a64fabf681b3a4e",
+        "inputHash": "8d79dcc7858922f5fd3b2e6dfe32380da050edbdd967449bb6131ed602414d69",
         "reason": "The subject throughout is Mahākālī’s worship and protective grace. Other Goddess forms appear in a brief identity list; gods meditating and Śiva beneath her feet compose her portrait, not independent devotions."
       },
       "Brahmā": {
@@ -5789,7 +5789,7 @@
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "34b63ff531e0b2efc83063d8d9a2b7171c966170a7953c5d4e60ec1309e28d8e",
+        "inputHash": "0855188b0276fc82bf08a274133a2f545dab2b8a656a51c57b514bdc80895def",
         "reason": "Śiva heads a single line of gods acclaiming Raṅganātha; supporting attendance is insufficient for a Śiva discovery filter."
       }
     },
@@ -5876,7 +5876,7 @@
     "tere-hawale-meri": {
       "Durgā": {
         "decision": "dismiss",
-        "inputHash": "38556ecea1c057625c69185c9f58cee97d3e20fa1d92b4aaf8811089f946e784",
+        "inputHash": "4fa4b16cba450e26624d7b9a05394194ff5befc68beca4d5d03449641dfb9ec4",
         "reason": "The source addresses Mother/Śerāṃvālī in the Vaiṣṇo Devī context; it does not identify an additional Durgā focus. A generic lion-rider title cannot multiply form filters."
       }
     },
@@ -5949,17 +5949,17 @@
     "ya-devi-sarvabhuteshu": {
       "Lakṣmī": {
         "decision": "dismiss",
-        "inputHash": "0ba28c2cd5c1497b26c4281421357eb160418fdbdbd8ca07e7f76642b1e334f1",
+        "inputHash": "b4005730f00710607b53f1ca7e5e34d3ca91c110ecab62849e3e72ec95567679",
         "reason": "Lakṣmī initially means prosperity among the Goddess’s universal qualities; the three named forms appear as short closing acclamations. They do not make separate form-focused devotional segments in this universal Goddess/Vaiṣṇo performance."
       },
       "Sarasvatī": {
         "decision": "dismiss",
-        "inputHash": "6123bf5567fbbc3b752d618459b7ed1e55f81ebe4007cb642a4beb9bdd89a8c1",
+        "inputHash": "9c8909fae02d16940c7389fc8fdde9e05c5ebf4df2eaadd2b90e92a83cb17449",
         "reason": "Lakṣmī initially means prosperity among the Goddess’s universal qualities; the three named forms appear as short closing acclamations. They do not make separate form-focused devotional segments in this universal Goddess/Vaiṣṇo performance."
       },
       "Kālī": {
         "decision": "dismiss",
-        "inputHash": "01a2d278c937405092930d1684b77977374ff31ba18842db4184451510c2ca29",
+        "inputHash": "b5d2dc45291c7f48c135ab3c8078324c68af79c0fb8c1df4809ccf7e9dbf32cb",
         "reason": "Lakṣmī initially means prosperity among the Goddess’s universal qualities; the three named forms appear as short closing acclamations. They do not make separate form-focused devotional segments in this universal Goddess/Vaiṣṇo performance."
       },
       "Oṃ": {
@@ -6049,7 +6049,7 @@
     "bajrang-baanka": {
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "d1d0d5b5a4cfa27c147d52ee664e092a938f7db3605ecf1c3ba82fa32bac8c25",
+        "inputHash": "4d1e89df727aa8af4e0ed4b954f49af0d8a002312f4cbe1e9ecd6a4860354a44",
         "reason": "The saving Rama name and invoked Bajrang are the two sustained subjects. Sita occurs only inside the Sitārām chant formula; no independent Sita portrait or prayer follows."
       },
       "Śakti": {
@@ -6080,19 +6080,19 @@
     "dukhiyon-ke-daata": {
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "0333dd89d84ce63d59488f064152678c7818c1257877d18efefeaabc38da6366",
+        "inputHash": "7d8efa94a79cda480de2adf73ce468c71bc24210b1670ad9c15ebf02bacdd833",
         "reason": "The arrow and the life-restoring herb recall Lakṣmaṇa’s rescue. The singer asks Sāī for help by comparing his ash to that remedy."
       },
       "Hanumān": {
         "decision": "dismiss",
-        "inputHash": "112f6bc24ba2509ac5e789bce878b0e5fa92513540c042bc1946fe1c003c8072",
+        "inputHash": "89adc458a81fff26a6f4b309eaef414c0abbfa5ce432a04bdc64055d4daf6249",
         "reason": "The arrow and the life-restoring herb recall Lakṣmaṇa’s rescue. The singer asks Sāī for help by comparing his ash to that remedy."
       }
     },
     "dum-dum-damaroo": {
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "398b327efe6f583e2a88bef0a174f7299bb3871ebc9c6d2eeea177493ca887e0",
+        "inputHash": "91480bc4f65409a457cc801dec0d47125c70055d45e4d6c0b52796f137c506e8",
         "reason": "Gaurī identifies her Lord in a song that addresses Śiva and Sāī. No passage turns to Gaurī."
       }
     },
@@ -6172,7 +6172,7 @@
     "sumar-manva": {
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "819a10cf619fa4e63b577b9609287c4ddb444a1fb78a0fc65fc6963fa99e99cc",
+        "inputHash": "c59cb694e46ca29788ce1f1e4758567fc31cadea1c3d886f65b600432ad598a6",
         "reason": "A crescent and a star accompany other symbols of faith in a prayer to Sāī. The crescent here does not invoke Śiva."
       }
     },
@@ -6277,7 +6277,7 @@
     "har-har-mahadev-shambhu": {
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "28bf1b73be8f6a618249219ba25ac50321e1082a9d157f4b27ad4f61e3696bc1",
+        "inputHash": "9ff231b722686dd0aa5d58c94d7243d9a102fe1f38ac6d1f34e023d57b143fb6",
         "reason": "The verse calls Śiva Pārvatī’s husband as it praises his unthinking generosity. The prayer and repeated call are to Śiva."
       }
     },
@@ -6524,31 +6524,31 @@
     "jai-ganesh-deva": {
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "1927a1d5ce6fe4c0f75d530f155b11a757fd707c5a056bc28708d6850a3fca3b",
+        "inputHash": "0dc93aaf2c79e9fca10b9cc04223c7f378cbc088166894451a45a16a2a222ffd",
         "reason": "Mahādeva identifies Gaṇeśa’s father in the ārati offered to the son."
       },
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "f37ae6dc353d0ed70d48ea67220d76e754028e228a8d4c29cd8af65acddc1dac",
+        "inputHash": "b6bee1af4fffe6650964845e5cf377ab589811f32d2433c360e1cae792ec7b0c",
         "reason": "Pārvatī is named as Gaṇeśa’s mother in the refrain praising the son."
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "7bac163c50664de184ce90f0fb0270c235db47a21d8c0991a35b62fc8c451436",
+        "inputHash": "71776a226c27f7308dcfe697aad99e1623e752da4afbed7bd7d52ef42b9cebb2",
         "reason": "Sūr Śyām is the supplicant in the signature at the close of this Gaṇeśa ārati."
       }
     },
     "janani-sivakamini": {
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "e762816e12fac8fdff7de2921ff0f20c3f3c76e332a3f1cbc5f92dbd7ae7b815",
+        "inputHash": "c36cae425bfe236b302e5e3d7ca4ced74b2022c18dc516fa33a1ba204de32b2a",
         "reason": "Śivakāminī addresses the Mother through her relationship to Śiva. The singers appeal to her for protection."
       }
     },
     "mangal-bhavan-amangal-hari-geet-gaata-chal": {
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "813c7866786041389e397f1b29b86d93d6b3c98901f1dcfe277aa1ff24fc6224",
+        "inputHash": "e76c5d0c52df3f3b19fb752470c1eada46ccf18c23daa4b0afe350559106ae61",
         "reason": "Hari here continues the story of Rāma framed by the repeated Sītā Rāma chant."
       }
     },
@@ -6572,7 +6572,7 @@
     "ram-jai-jai-ram-main-to-ram-hi-ram-pukarun": {
       "Hanumān": {
         "decision": "dismiss",
-        "inputHash": "cd3a85cdf0e8285bbbafe37277b2d20cf6459487fd2271255035b3643ea2e162",
+        "inputHash": "29457fdd76c9bd8480e9ea0caa9443d283fccb804a3a0c6454ba333326e3df02",
         "reason": "Hanumān appears in the sung narrative as the traveller. The song calls on Rāma throughout and does not offer a distinct prayer to Hanumān."
       }
     },
@@ -6586,17 +6586,17 @@
     "jai-jai-suranayak-jan-sukhadayak": {
       "Lakṣmī": {
         "decision": "dismiss",
-        "inputHash": "f4b19b6b5a308e427d513b5102d404bd4c7fa0aa8d9ac374507730e6b7db74f6",
+        "inputHash": "11cd076cbc2b1c499d363585d2034a1206c3894bc0878326d9d04b2faecc4d6c",
         "reason": "The daughter of the ocean identifies her beloved husband Viṣṇu, to whom the gods pray."
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "8ecf9b88aae3a988383512a1a5f1a3aae97b61bf7a1b9aff500e96ed853d27db",
+        "inputHash": "ce1215c817df4018ffb80bdc9b2dbff5c983188cbaed7f6ac0f99b6aa972eb52",
         "reason": "Mukunda and the other names praise Viṣṇu as the gods seek his help in the Bālakāṇḍa."
       },
       "Sarasvatī": {
         "decision": "dismiss",
-        "inputHash": "87f47bd6a02aaed75e8da1cb5c807fed14f457d2e958d39ff8e3d1c553bdbe55",
+        "inputHash": "b8cfe54a9740c05996f59aba00f2bc8065e9506f3230883d67c3bf7816fd7f6c",
         "reason": "Sāradā joins the Vedas, Śeṣa and the seers among those who cannot know Viṣṇu completely."
       }
     },
@@ -6660,17 +6660,17 @@
     "ramji-ki-nikli-savari": {
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "5199f813682d01bf3103ddc50c94fdb99eaaf88c3ee516ccf088fbe3f8e51077",
+        "inputHash": "cf9a20d9dcafd3083fc05d735293bc1226d744f2f0eccfea6994ae58fad2b609",
         "reason": "The invocation identifies Rāma as the incarnation of Viṣṇu. The procession and the longing to see Rāma carry the song."
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "2785628bc072019ab6cd8363760f919ae7720a9d61bd4d31194f61989084da7f",
+        "inputHash": "6c32dc4d8e5d83ade3144608ffc5ffc3dbabd53d63b7a34ada904de262b982f5",
         "reason": "Sītā accompanies Rāma in the procession and later figures in the account of his exile and her abduction."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "c6fb8c394ad0d3c61781374d214cbbf427dbc7cbff1f5313330680bd093512c9",
+        "inputHash": "e649bb1891d83e28717c4a45e9ba3e0aa302d422b16938208384703ccd6db6ab",
         "reason": "The innocent one is the charioteer being asked to slow down for the crowd. The word describes his guilelessness."
       }
     },
@@ -6696,32 +6696,32 @@
     "jaya-jaya-janani-jaya-shri-saradamani": {
       "Sarasvatī": {
         "decision": "dismiss",
-        "inputHash": "111cb32b6376ec161f654f6de789fde9661e62081f3e72af074b1c366897565d",
+        "inputHash": "a2fe68bb7efd7ff8cb6ee8b6796b9f4fadeb6a079f12074ebd189dbfe2b3e2b2",
         "reason": "Sāradāmaṇi and Sāradeśvarī refer to the mother Śāradā Devī celebrated throughout."
       },
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "993b48a624c2031d7e9737e4bf05a505678c100c227bf9e45bffc4f87c4586c5",
+        "inputHash": "3218458adc32109abf1c0516216b645bd7dfc7bf19c724a3847f77bad5adb7dc",
         "reason": "The final salutation names forms of the Mother without beginning a Rāma devotion."
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "1e63071f8eb9d6b65bf1180bf40ddcb26d7d74b734eb576e38d703d27821a6bb",
+        "inputHash": "0fc638e2bef971c546496a448c4d839b2f25281e45ff8396c9ea7745cd98ceda",
         "reason": "The hymn continues to praise Śāradā Devī and contains no independent address to Kṛṣṇa."
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "ad244aa45b16b9d70b3cc896de5e5269933d6888c48a67c439396ccb10ff3c63",
+        "inputHash": "1c66741e82ba68864fc25dc02b8d6866157ac23ad06656c143fc35ff11067b55",
         "reason": "Sītā appears among the women with whom the hymn identifies Śāradā Devī."
       },
       "Rādhā": {
         "decision": "dismiss",
-        "inputHash": "96b3c69c64c507b96abf16a3b8309ce782779b7ee5758682e72eb155fb58396d",
+        "inputHash": "6d97ef4b61f7ff44ac6cb9b38cbd7ef034165b5d2d788410730f7602b37cbe6c",
         "reason": "Rādhā belongs to the same identification of Śāradā Devī alongside Sītā, Mary and Yaśodharā."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "9e995e7155242f78bc41a18355f92e09a99ad11c31dd0f4e092e1e5694290d3b",
+        "inputHash": "b75746022dad0956be5cf323769cb17bb58329fa35c0a7c2582dc65b4f761236",
         "reason": "Viṣṇupriyā and Nārāyaṇī are used in praise of the Mother throughout this close."
       }
     },
@@ -7034,17 +7034,17 @@
     "bajrang-baan": {
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "1d6c83870bccbca07b2037a9c3f9993cb2bb5f05166931124b4c6e73207b2279",
+        "inputHash": "79c1c25f7162f67fb54a3d3bd77fb3f480c9d4c7b9d046d70dc122b84ab8c540",
         "reason": "The petitioner invokes Rāma’s authority to urge his messenger Hanumān to act. The prayer seeks protection from Hanumān throughout."
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "6c74c747df9cd982284e214654e63b2d6c5adadfd5d7000ede85113bf1b4e0e4",
+        "inputHash": "4a60c0fd730962e789bcd943cdd0a396c2987746211128c3766abf85b9f5a4b7",
         "reason": "Finding Sītā is one of Hanumān’s feats on the journey to Laṅkā."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "0848b21fd54fa7ed13f6eb9b7d1469a09e7220a427e634f55c6efcc2b697465e",
+        "inputHash": "916f027bddb5f7dd5926ef8f7ca693d40b1cc643663f4634f7158f9caf0f9747",
         "reason": "Calling Hanumān the son of Śaṅkara identifies him in this appeal."
       }
     },
@@ -7077,7 +7077,7 @@
     "shri-guru-vandana": {
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "27d94564c72a18cdc441c61e15d6bcaeb4ded65a237c780dea167e4f763e71a3",
+        "inputHash": "912dd297aee5e58bf9627b2b497e572cfa8129092aaf41d160e1e5b9691a67c2",
         "reason": "The guru’s gift is attainment of Kṛṣṇa. The hymn praises the teacher who gave that vision, then closes with the distinct acclamation of Prabhupāda."
       }
     },
@@ -7214,32 +7214,32 @@
     "jagdambike-jai-jai": {
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "43a42061012bd5ff80646caab3a8d9dc4719a7925a7e45bd2b1bd0d57dcd47f7",
+        "inputHash": "e291a488aed90893f50f24bcd8e82b3a0b0fadb68443960d55bbb493c91def4e",
         "reason": "Rāma opens the verse identifying the universal Mother with several forms of divinity."
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "3e4e3feadce4f3a1beb4553f842bf3a3ad5f99201335c4c4c8acf2acd33300f2",
+        "inputHash": "92ef44408b9bd3d38bda2ca57c66b3232193c8e97fa17c6306d06adb6571abac",
         "reason": "Kṛṣṇa follows Rāma among the identities of the universal Mother. The refrain worships Jagadambikā throughout."
       },
       "Rādhā": {
         "decision": "dismiss",
-        "inputHash": "6acd220ecd1607d682fda6f1332abc5c62ce28fe10c5a512f1aa4c214465b4a4",
+        "inputHash": "8e6ff94f95d92fbc6e8f52c0af735ea2b161a22c8880b60a1ec530cab1fc3fb6",
         "reason": "Rādhā completes the list of the Mother’s identities in the verse on her universal radiance."
       },
       "Durgā": {
         "decision": "dismiss",
-        "inputHash": "a4db91db7dfc7b45e069a58cb5f675e5faf23713540e93045285a7f6c5f6d4fe",
+        "inputHash": "0301beddf5962293470fda275ea3a9f811b94152a9c558e9e856c7004a531b0a",
         "reason": "Durgā occurs alongside Kālī and Rādhā in an inclusive identification. The Mother praised throughout is the primordial Śakti."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "5fc3eaaf5274feff1f229405d199686cde6dff2a517cb68262aae8177d7695da",
+        "inputHash": "5180f49e1fa7f4860c0fc5f64b28384ec85dbb08d97c599f16de0eff94f57933",
         "reason": "Viṣṇu is among the three in whom the worshipped Mother’s light dwells."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "88b0048799ee105594186f6135eaa53e4cc0b4706e6006aa19181656c3ca9983",
+        "inputHash": "61b9234efc9d6b7be5324b3b2ba94bff2af48766ae17d2f911e01484f810aa41",
         "reason": "Brahmā, Viṣṇu and Śiva bear the one radiance of the Mother to whom the singer bows."
       }
     },
@@ -7311,32 +7311,32 @@
     "japji-sahib": {
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "0fc7649f59a2829179dcc2c0c5b4019b4731c6d1ce1125a609391a6c77c9749f",
+        "inputHash": "05c3826e70ff46f3dc1538d04fb224a3fa2619b58fd84fd95bfc8e7827af7cc3",
         "reason": "Gorakh, read here in the triad with Śiva and Brahmā, is one of the identities ascribed to the Guru. The passage teaches the power of the Guru’s word."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "52eb98da2ae777746c627550018d7e7ad74781f931cc2b630c8fecab2a4160dc",
+        "inputHash": "4eb1a53ce39a166948be60b438b26c781b000cb1006046cc3444ce96d34e4600",
         "reason": "Śiva is identified with the Guru, figures among those whose rank listening confers and joins the voices praising the One. None of these passages develops into a separate hymn addressed to Śiva."
       },
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "e05750cf3c39cb20ede507ed4e8716849fbc966e5ff59758eee4ee9fa78ea89a",
+        "inputHash": "806e31f632b2ff6879aed1348d8f6af1a67a750edea4e29e88e37a88cb85ea08",
         "reason": "The description of the Guru culminates in Mother Pārvatī. The identification serves the teaching on the Guru’s word."
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "7b454d3b9a155f8cadc040a54fe7df5928d6f88e1cd43f6bfe0adc527a3ffaf1",
+        "inputHash": "ae47f796704174ebcd9df2ab09d62a0ce7b2849b19b6cafadb65ea9c98514143",
         "reason": "Govinda speaks among many voices. The later vision of countless Kṛṣṇas and Śivas conveys the measurelessness of creation."
       },
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "82d1635ae800e75ee2d5f1f6f338e724712e7accf22ac3ce40ef66fcd2433aae",
+        "inputHash": "b68001754944ff1d03b32691c5ad0c5e61521597104a6c324db777c20c33cb10",
         "reason": "In the account of the realm of grace Rāma pervades the hearts of its inhabitants. Here the name designates the indwelling One."
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "2dfaaf28a0a303dfc78b1f57f53b32bbece3174dfa86ccbd683b8c935945d795",
+        "inputHash": "3c2e27d1a55211f69b1efcbe3080335dc0a52e98b676a885e6e4039d6930fdd8",
         "reason": "The Punjabi ਸੀਤਾ describes being stitched through in the greatness of the One. It is a participle here."
       }
     },
@@ -7355,7 +7355,7 @@
     "anudini-anutape-ramaraya": {
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "3c66cdc36c2babb418d12d94d3c42f3ab7eb1ab2e5af730419e5e55c8690392c",
+        "inputHash": "6178830869f499aca4ac818dc494c3c389e38f65dce54d7ae2342d15fb3dc297",
         "reason": "Śeṣa and the Vedas cannot describe the Lord to whom the speaker prays. The prayer is to Rāma throughout. Śeṣa is a witness here, with no separate devotion to Viṣṇu."
       }
     },
@@ -7369,7 +7369,7 @@
     "maay-bhavani": {
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "5f3c7cc5bd78144a85828fa8bb6d0df83183d5bd69be68dc852144c1b47b3661",
+        "inputHash": "acd44f6dfe3131a88c604ed8dcdb7809cdb97ee4c995cf30c9d619c9fd1a84e2",
         "reason": "The singers address Bhavānī as Mother, Ambe and Jagadambe. Their swords, oath and resolve are offered to her. Śiva appears only in an explanatory gloss identifying Bhavānī."
       }
     },
@@ -7390,81 +7390,81 @@
     "tera-shukriya-maa": {
       "Sarasvatī": {
         "decision": "dismiss",
-        "inputHash": "8f9b958c65963b25903cbaa74b3e0425d0a1bb81e2e141244a16d650f5dc2b6c",
+        "inputHash": "867f80b59d5290fcf5513aa061c8e882158c6b97ffa8ffb4d9b728596408f1dc",
         "reason": "Sarasvatī is one of the three to whom the Mother in the cave is dear. The song praises the Mother throughout this stanza."
       },
       "Lakṣmī": {
         "decision": "dismiss",
-        "inputHash": "400d04e432423f47e52ef76c6fc942b9eac54032504cc3ec28c260df8a4fe8ac",
+        "inputHash": "046bda9dec65203ea81e0b178d5ceaa57dce4e83419ade543fe1b868c172bad8",
         "reason": "Mahālakṣmī belongs to the same three who hold Vaiṣṇo Devī dear. The singers direct their appeal to Vaiṣṇo Devī."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "4ce1c5cfc44e3c1c69586cb4bccc7eed155fdd840bb114c001a0fd67984f227a",
+        "inputHash": "d12e5d00d1f8a4ffe13137e33533b1ad3f6abbcc56c975a3f394618b505b965d",
         "reason": "The verse traces Gaṅgā from Śiva’s locks to the shelter of the Mother. Maheśa also bows before her with the other gods."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "d731456178f90c7eff41bfabbeb8f310e432ab11dce95bd69a94b1f332be36a6",
+        "inputHash": "fc81ced61c0c955939cffcf9772b0644e002a07eaf978a0205852b67b1283dd4",
         "reason": "Viṣṇu bows his head before the Mother with Brahmā and Maheśa. The prayer concerns her power and grace."
       }
     },
     "durga-amrit-bhakti": {
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "55e18f6bc3c91330bbb2105ba5daba445b6c76229811fe77698641704c54a440",
+        "inputHash": "9e703c4d2e60d1f71c7d46ddefb0a5eeefda9c0f468f6be765a3b837423135fb",
         "reason": "Nandī carries Mahāgaurī in the Navadurgā sequence. His association with Śiva explains the image."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "be4d6e219eaefb9c2adaf378c3eccafa1a6420b82c82303a1bdb0c5c44c13d49",
+        "inputHash": "5fe0e0dd008221eb58958e4e5d752341fb59a397535060cbc53249b1c93d7593",
         "reason": "Vaiṣṇo Devī is the Mother worshipped at Trikūṭa. The name explains her association with Viṣṇu."
       },
       "Sarasvatī": {
         "decision": "dismiss",
-        "inputHash": "a4139119e354baf586d7106463dee36a15956f77459a809446532f492f77bdbb",
+        "inputHash": "4d717483d9c350fa5f98734716d9317a483fb7ce552b1b94a9b9c8836d24807b",
         "reason": "The three names together describe the forms of Durgā in a single line."
       },
       "Lakṣmī": {
         "decision": "dismiss",
-        "inputHash": "354b702adcfd0ab07874299cc639af313ae390e4fa7454d9c149caea6effbb91",
+        "inputHash": "cb34e657c0cb5a2071be1f12ffb94f39498642053349d80f9700457072e73fa2",
         "reason": "Lakṣmī appears in the identification of three forms of Mother Durgā."
       },
       "Kālī": {
         "decision": "dismiss",
-        "inputHash": "f7e68de879f11c432a2345f5269933e182bf9104e21e28c7c80bdb8ffd717f2d",
+        "inputHash": "34268e2d4bafd63a046e0fab104d86cc5207c07545e40024903da5cd2645274e",
         "reason": "The hymn identifies Kālī among three forms of Durgā and Mahākālī with Kālarātri in its Navadurgā sequence."
       }
     },
     "ram-darbar-hai-jag-sara": {
       "Lakṣmī": {
         "decision": "dismiss",
-        "inputHash": "81a8e47b4283da6d3e7d1606135ee57a59d40a9d996406b50b1dbc51ca0ad968",
+        "inputHash": "602c689ca856d65d4a1c7483e9c9a46cc38e19072930b8bd48e4a08478334c85",
         "reason": "The invocations call Rāma the beloved and Lord of Ramā. They praise him through the relationship."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "ef490ad3dcd2d8dbdf0734151a7d79eedf410e386a81e3e7487554936062fb1a",
+        "inputHash": "17b88eec254f163fe6afb2c4f298ea7bb493684cb421bc0c5e3eabfb4309ac6d",
         "reason": "Śambhu holds Rāma’s name in his heart and is the voice of a praise of Rāma."
       },
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "24314b064f64b29ef66ef58ac6ac1771e13aeb381ff40d9c417d7e2dc96dd32c",
+        "inputHash": "a89fd26c1557b6c441089d801b39b1c416d582746f4a38f15edc98037024a463",
         "reason": "The title Umāpati identifies Śambhu in the verse about mutual remembrance."
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "52e1bd4b488cb157cb5c88c3d6784969bc4637659b946424dacab48479c968bf",
+        "inputHash": "e863031a1ec72956f101cbeed97df7f65c3996e929cfef4860e64ab1013ae9e4",
         "reason": "Sītā accompanies Rāma in the response and in the image of the cosmic Lord fitting inside Hanumān’s heart. The song develops Rāma’s omnipresence."
       },
       "Hanumān": {
         "decision": "dismiss",
-        "inputHash": "e336d3be95eb8430bebff25392cb25e9861f233a7cb9b44e0d12f04c36115f2e",
+        "inputHash": "bd69073837bfe519d88914a8b6399b65720418dec72ab30618af11c126eac8e2",
         "reason": "His heart is the small dwelling of the Lord who fills the worlds."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "ba9df5adaa8065003ff356d70315cd65bd650c51fc132b60c36179c1692be51e",
+        "inputHash": "fc942bc1ca7890fc7cef3603a69925b2c457a81c40b512ba1f35a77b9eee92b9",
         "reason": "Hari in the concluding couplet continues the account of the limitless Rāma."
       }
     },
@@ -7488,19 +7488,19 @@
     "jai-raghunandan-jai-sitaram": {
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "43bfc069dc346d834de17921e7a649ddeaf5529e5cc78f4b700b82f798f5db54",
+        "inputHash": "396c74bc434137f59f21cb503dab59a3711ea7e2e1973559cfdacf59316b8ed4",
         "reason": "The reference to Viṣṇu explains Rāmacandra’s identity. The invocation and petition address Rāma, and the returning refrain praises Siyā and Rāma together."
       }
     },
     "akhan-kholan-te-muhon-bolan": {
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "997acb5eb4c901161d2757f54202a7bcbe0997ec3d05f2c214598653f065a40e",
+        "inputHash": "4d1626f73b891aff61972135907b0c8a08c791f195fba9ca2e5b2b2c0c59d5af",
         "reason": "Bhavānī addresses the Mother. The reference to Śiva explains that name."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "d38be3f13a4f0de7806bf1ba96ef6d2e77ff17743d3b5bae6321239f0cbd56cc",
+        "inputHash": "43af3c497e82930a8c4b771cde96f838cd5735e0bff914e26a86ed104d816b4e",
         "reason": "Vaiṣṇo Devī is the Mother addressed. The relationship to Viṣṇu explains her title."
       }
     },
@@ -7719,17 +7719,17 @@
     "jai-jai-ram-jai-shri-ram-rafi": {
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "ae9ce1dcf2c535dcda89c7b38006ab2bfc504456cfcc009124e933f3fdebcd08",
+        "inputHash": "b4dcb442586ebf6baefe1e923fc13deb6385b5f1b22a5afa2d536f30c09cd8d4",
         "reason": "Śiva owns the bow that Rāma breaks at Janaka’s court. This episode praises Rāma."
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "7c37f94de8bbe586faabfa6bd55778ac480bd4c4953fd69db0e816eb60a044f4",
+        "inputHash": "b649f697a84025ce02d83de99e3ce995a8bd3a79fe58085aa3cadc8477bf78b3",
         "reason": "The marriage to Sītā follows the breaking of the bow in the brief survey of Rāma’s deeds."
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "7b069d0bc756dd660d6bf4d07b97fe08f3366f28e349230fe0de5393c60023df",
+        "inputHash": "e4717bc1fa0f17e01a549992fb3a98cd7b4b58cf50dbd15e640c385fc67ccd09",
         "reason": "The couplet on the defeat of Kaṃsa is one episode in the sequence of Viṣṇu’s ten manifestations. The refrain praises Rāma’s name."
       }
     },
@@ -7743,12 +7743,12 @@
     "jay-jay-kedara": {
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "5a4b173faa2446a5347e978b92712c728cd443547cc7915d7a2e4e642701e762",
+        "inputHash": "6829fee84385cd99c65680213a349a825a3887da41f0cfafe14e1acaaae707ae",
         "reason": "Bhavānī accompanies Bhava in the closing line of the opening prayer. The praise of the Lord of Kedāra addresses Śiva throughout."
       },
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "9be1499d68a705a792d425aa69188568b38328aee6d7bcc1102b7e2643b46bb1",
+        "inputHash": "474cc442e016a2423d06b4804e105bcd76b8fcc89302f7cf9bbed540a3c6a79a",
         "reason": "Ramā in bhasm ramā ke describes smearing ash on the body of Śiva."
       }
     },
@@ -7762,17 +7762,17 @@
     "bhagauti-astotar": {
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "3ae64f2ad3dc214edf23976e4982ef91dd5a7a19e97d0783717b49abd2fc7b58",
+        "inputHash": "fd4be58ec1d526ad44bbbee9fe1406687bb1960727a28ef119b8cc13e2eaef9b",
         "reason": "The conch sounds among battlefield instruments in the prelude."
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "3fadf6243ab6df4c7b86359753dac98dd5c97e8d44797b22d425d7eb3f962e15",
+        "inputHash": "46f0d16794b60ffb2f3a2ed528c6a60f95f4057fe7e80ba2c96838e0f77e08e4",
         "reason": "Gobind is part of the name Gurū Gobind Siṅgh in the spoken credit."
       },
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "5b6a1e515d153d3d724854413821e7f988bab9a0d1f361e196a27102cbf730d8",
+        "inputHash": "aae12b49f32f5ab3133e98bbc72959f47d1e63796f2848f30fd1c563d03859c1",
         "reason": "The sword bears a terrifying form in battle. Rudra expresses wrath and blood in these lines."
       }
     },
@@ -7889,12 +7889,12 @@
     "ram-bhajo-aaram-tajo": {
       "Hanumān": {
         "decision": "dismiss",
-        "inputHash": "cd6133a506fa05c88c32a4b7cb8ba0c57d4f0023f86806ac7ec89a28505ec4e0",
+        "inputHash": "2bb4e5c80389c9f7ec0914b767d7689f299689ba08e3b461d67f93aca852292a",
         "reason": "Rāma is praised as Hanumān’s very life breath, in parallel with Lakṣmaṇa’s goal."
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "a4b328a11b619f66bfe85e9a1a8cb24ae08e730e00d11a5435994a7648c8dd77",
+        "inputHash": "51957f0e8bbb6a45345c02123e283fc2681faaa5a992be46b11e28f9bf95ed82",
         "reason": "The closing chant jointly hails Siyā and Rāma. It continues a hymn teaching devotion to Rāma throughout, with no separately developed prayer to Siyā for browsing."
       }
     },
@@ -7930,14 +7930,14 @@
     "dhyana-mulam-jay-shri-gurudev": {
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "1340e732b64e44cd569400f96d3b0a3f07d1150acfa9b8cacc323857c57eb50b",
+        "inputHash": "f71f6d5322107ce672c7b5f6e1e7d2febe6c628ad18e6ba6cdd762972274639a",
         "reason": "The returning acclamation Sāī Rāma names Sāī in the Guru prayer."
       }
     },
     "har-har-deva": {
       "Gaṇeśa": {
         "decision": "dismiss",
-        "inputHash": "938ad3315b511659d7dd5b1b5b3e6c7ef9e06563d3e2e3ba83ce8960b8d7fe7b",
+        "inputHash": "7b1c6bb7384732d4cf5d324b0bac11284dd0aa18763f7a05091e1d6821c71fb9",
         "reason": "Lord of the Hosts addresses the three-eyed Hara in this refrain."
       }
     },
@@ -7968,12 +7968,12 @@
     "shivji-bihane-chale": {
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "309e71d99366e72fe986333870d052e7527602a313c598a61ffc122fbcad3f59",
+        "inputHash": "1ca5eab012ab9d08f32c633f8410d997bea1b3537b375f07f4135caafb359f47",
         "reason": "Viṣṇu accompanies Śiva in the wedding party with Brahmā."
       },
       "Pārvatī": {
         "decision": "dismiss",
-        "inputHash": "66637d83a8ec29657f51ef7c7b832702c644adbb93cdf5d38922978c7338fff6",
+        "inputHash": "2acf7b8b7481b942ac2a6d8a67aaa8e25dda89756fe34a27c9611e3bea003288",
         "reason": "Gaurī is the bride who speaks to her mother. The procession and ceremonial homage center on Śiva."
       }
     },
@@ -8050,7 +8050,7 @@
     "ji-ji-ra-gondhal": {
       "Rāma": {
         "decision": "dismiss",
-        "inputHash": "d5f73054dd043b35712abea1b32495b71c21fc617e04f79626e69c2e53e35290",
+        "inputHash": "8add049bad10bc0e97f0734d6fa48991c5234c6318053cf9e1f98ee141c32c31",
         "reason": "The Marathi refrain syllable raṃ (रं) is a vocative call. The chant praises Mahādeva, invokes the Goddess and identifies the singers as Gondhalis of Śambhu. No prayer to Rāma occurs."
       }
     },
@@ -8082,44 +8082,44 @@
       "Rāma": {
         "decision": "dismiss",
         "reason": "Rāma is one of many names and descents of Acyuta in a hymn centred on Kṛṣṇa and Viṣṇu.",
-        "inputHash": "f7c2b0ea0127e5ad833f756c21f6e6a8d84fe5acdfb4e9dd33695b6b284c8b01"
+        "inputHash": "2524fb3acdee4de128950323441de74bf5bb0b10139bbfa582422f6601c98b5b"
       },
       "Lakṣmī": {
         "decision": "dismiss",
         "reason": "Śrī, Indirā and Mādhava’s consort identify Acyuta; the Goddess is not addressed.",
-        "inputHash": "1736b5952b0d14f2954108a566f4f7d0025a5f508b3bb8662f3fd4c60558b067"
+        "inputHash": "84ee949b99cc4b34ac444648a3ca88f0ca42570976c76977c8d227a25e32c876"
       },
       "Sītā": {
         "decision": "dismiss",
         "reason": "Jānakī identifies Rāmacandra among Acyuta’s names; she has no prayer of her own.",
-        "inputHash": "0505e61a3a1c951a852e1539e4354be2c2475c583fab120db2e1231e87111982"
+        "inputHash": "eee6e519cc1f218fff39ed81d1760609a868d99a90128ea7364a33e00e9d6469"
       },
       "Rādhā": {
         "decision": "dismiss",
         "reason": "Rādhikā is named once as a worshipper of Mādhava.",
-        "inputHash": "780896d571dd7df2fe5e658f3f6b2be7474f44c84650c0bf2c7807e2a9d279ee"
+        "inputHash": "8bf69e0f5cfc77501f6ee67c030e4cc2b4d2a8a3601c59b58492ede324bdd62d"
       }
     },
     "achyutashtakam-sanjeev-abhyankar": {
       "Rāma": {
         "decision": "dismiss",
         "reason": "Rāma is one of many names and descents of Acyuta in a hymn centred on Kṛṣṇa and Viṣṇu.",
-        "inputHash": "2156293342f50c727dcb6a9f9ee489b217e8f3313ff6e27879ab727a21dd4dcc"
+        "inputHash": "67c1ffcd02db6ea937f7d7b2988f10d740f7f86826b3e726d608756db4ef6eba"
       },
       "Lakṣmī": {
         "decision": "dismiss",
         "reason": "Śrī, Indirā and Mādhava’s consort identify Acyuta; the Goddess is not addressed.",
-        "inputHash": "27db6b93faac5a92f6d8c52486419a986df46842894a140d82bb565cb8eccd7a"
+        "inputHash": "b5e1a1c1e6b098cb3dda8b40997d0b9d71fb67cb43186448e6170e49ba076da5"
       },
       "Sītā": {
         "decision": "dismiss",
         "reason": "Jānakī identifies Rāmacandra among Acyuta’s names; she has no prayer of her own.",
-        "inputHash": "62e3e3e19d1832f6d0fbb6f790d2f260383eded53f41e972e36b887c430e6463"
+        "inputHash": "3dcfea94d40c927a2b08f06aff7277a5002fc40e00827bc2da0da63899d2a13b"
       },
       "Rādhā": {
         "decision": "dismiss",
         "reason": "Rādhikā is named once as a worshipper of Mādhava.",
-        "inputHash": "56f70e0269f5cc3ccdfbb1440f9e7473e77d70e841814c6a501c249ed9cb1e20"
+        "inputHash": "884297a3fae241cb70ef9c6097bb783856280de4935f7d0094a7fe0d0b9acd32"
       }
     },
     "ajam-nirvikalpam": {
@@ -8279,32 +8279,32 @@
       "Viṣṇu": {
         "decision": "dismiss",
         "reason": "Nārāyaṇī and Vaiṣṇavī are forms of the Goddess praised in this hymn from the Devīmāhātmya.",
-        "inputHash": "89eeab2c92d383d2227cfceb5bf7a518e99682f88f523ceeb98b20c12c2de4ce"
+        "inputHash": "1dccbd59dd9492958b6047e870101ada57dae792c23e71c3485f85d6619d2314"
       },
       "Śiva": {
         "decision": "dismiss",
         "reason": "Śivā, the trident and the bull belong to the Goddess in her Māheśvarī form.",
-        "inputHash": "49a065c25d0306db8a659cde8b33e1bccbebebbd58fab7c47cc3e1c557924b28"
+        "inputHash": "2747f1117c782556271817a9cc8280f78e911bfafc943b8cff9c8d2dba7d484f"
       },
       "Pārvatī": {
         "decision": "dismiss",
         "reason": "Gaurī is one name of the Goddess whom every verse calls Nārāyaṇī.",
-        "inputHash": "28d8e2168a72cba194fee8331d235a90aa9adb3c4f249a6aad6a98669ee14af2"
+        "inputHash": "73b53f24e085c63d834ee5822f10a76da2e16b9442791a3118311fa88ede060d"
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
         "reason": "The peacock attends the Goddess as Kaumārī.",
-        "inputHash": "04a0590550aa19f7b1de87ad856098d3f653f484f48524fb2f0ed150aa140d94"
+        "inputHash": "19040859747aed31eaf24d03cf69f0292d0e46705a48b10e77cc9f3baac3fe73"
       },
       "Lakṣmī": {
         "decision": "dismiss",
         "reason": "Lakṣmī is one of the powers named in a line saying what Nārāyaṇī is.",
-        "inputHash": "7aee783fbc93daefb360dc3587b8afe9eeba428212fd5db921c6a22b48c826af"
+        "inputHash": "9e5dd13e3acf07f93bd98a8e6557911ba02498d02b9a75e3fda1f2e9dddbd6a7"
       },
       "Sarasvatī": {
         "decision": "dismiss",
         "reason": "Sarasvatī is one of the powers named in a line saying what Nārāyaṇī is.",
-        "inputHash": "a3fcbb8798debef22cfa378115db2f546cf0be4b40d51b03407b460a279c4ceb"
+        "inputHash": "462f5fdf06bf573094a23a154b5dae1c7b59c88cac24168241e3f6298d58432f"
       }
     },
     "durga-suktam": {
@@ -8482,57 +8482,57 @@
       "Śiva": {
         "decision": "dismiss",
         "reason": "Mahākāla, Bhairava and Śiva identify Kālī as consort and power across her thousand names.",
-        "inputHash": "22ef7ebb484ff8443f3875ddc99a62017268a566c606856f8ccacd14fda8b9d2"
+        "inputHash": "fa8f338be3833f7e2c5283c7e2ca1fa8a5e5149fb53dc60ecd53ec6d0d02db90"
       },
       "Durgā": {
         "decision": "dismiss",
         "reason": "Durgā and Kātyāyanī are among the thousand names of Kālī.",
-        "inputHash": "11a61a9e57d973e752d90c3c91a2c3f13e759ffe8d389bd7ed7ee1e8ae7ede7a"
+        "inputHash": "7e62dd4c23b240dd6cc0e5dbefdc8b0d07b601e9ca937b2a23e12b83f5f6e8a3"
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
-        "inputHash": "e434fbab39d6197cdf61209040dd91de2ce94123cfb84b100c5cfe99b26ffee3",
+        "inputHash": "585e671d5370d0ff6dca643fc72eb5079751a973e2a6f50bee6bb51387df3f14",
         "reason": "Kṛṣṇā and kṛṣṇadehā in v6-a describe Kālī’s dark body. The flute and emblems in v40-b to v43-b evoke the divine forms she encompasses. The worship remains directed to Kālī throughout."
       },
       "Lakṣmī": {
         "decision": "dismiss",
         "reason": "Kamalā and Lakṣmī are among the thousand names of Kālī.",
-        "inputHash": "91a27fbee5a34160d4c626b6d55f62cd7d92caf8bd187b20effcb3588fa31b4b"
+        "inputHash": "ab2ec875d0b2a7256fdb7b165542e36761c5f091274807956c4398d2b71f03e1"
       },
       "Viṣṇu": {
         "decision": "dismiss",
         "reason": "Nārāyaṇī, Vaiṣṇavī and similar names are powers contained in Kālī.",
-        "inputHash": "2cf85e6c97569ec0d4c83dffd248313f73f2076a94e1fb86fd10b0c000e0b4e6"
+        "inputHash": "5f0ff106c26375357edbd8d87e1b741a746adcbe5784a784f14aa98ef266728d"
       },
       "Pārvatī": {
         "decision": "dismiss",
         "reason": "Pārvatī, Aparṇā and Himavat’s daughter are among the thousand names of Kālī.",
-        "inputHash": "d48ab1728f8300725aa7a0388594309d787b7d28f05bad18537642fe18db6dfc"
+        "inputHash": "e1aa160f8288154e76828b20b9696d9c0420c224ab94b8950c35516f53e3c623"
       },
       "Rāma": {
         "decision": "dismiss",
         "reason": "Ramā, Rāmā and Sītā are feminine names of Kālī.",
-        "inputHash": "67844adfba0b485198f3f6572ef8c02e71bfe9ffaedbad4c2f45cd3fa9b3bbb1"
+        "inputHash": "a9ac7e6d7a9db7446b1f679bd37e7c90b7c864985370667f5bc971653cb50686"
       },
       "Sītā": {
         "decision": "dismiss",
         "reason": "Sītā is one of the thousand names of Kālī.",
-        "inputHash": "a26786511e45005181b374b73677871c40d7a9d3b36796a34ca47c6e1a6165e3"
+        "inputHash": "1be30762151abd816983c8641a7788ca9f0e7663f974f01c5fff01709260dd96"
       },
       "Sarasvatī": {
         "decision": "dismiss",
         "reason": "Speech, Śāradā and the blue Sarasvatī are among the thousand names of Kālī.",
-        "inputHash": "a07dd49680a26c7ddc088c130de7a54981b43a0b4c6869ea368802f69c4adc44"
+        "inputHash": "cfc3c88548611593f60d84a6519b529e183073509ee43de6bbd937ca9c026089"
       },
       "Nirguṇa": {
         "decision": "dismiss",
         "reason": "With and without qualities is a pair of names in the litany, not a teaching on the formless.",
-        "inputHash": "1ea8fbb72e68deb60e19eea0bed91344a61b020cbc6c095e33286f7f71fb5f23"
+        "inputHash": "183cc3f2c0a2f84326bf41b08f12850616f02d3e371bb623144274288357b4ed"
       },
       "Rādhā": {
         "decision": "dismiss",
         "reason": "Rādhā is one of the thousand names of Kālī.",
-        "inputHash": "1d2a4f47566be2b8bd5cce21a3dd38566e469e79b9702c0aec6484b43d8b9f9f"
+        "inputHash": "18cbf90c3ca453c526c0ebfec3d76c495775f72ae3cd5879ca3f2199828050b4"
       }
     },
     "krishnashtakam-anuradha-paudwal": {
@@ -8858,33 +8858,33 @@
       "Pārvatī": {
         "decision": "dismiss",
         "reason": "The mountain’s daughter is the understanding in the verse identifying the worshipper’s whole being with Śiva’s worship.",
-        "inputHash": "3f9304cac4a85ca0d634ab095167727f683bf829a79235eec34dd87238482c19"
+        "inputHash": "e4babbf3f19537cc97cda72ba60306af5ce8d82cdbdf5aed4e119b2443af95c8"
       }
     },
     "shiva-sahasranama": {
       "Viṣṇu": {
         "decision": "dismiss",
         "reason": "Viṣṇu recites these thousand names to Śiva, and names he shares are given here to Śiva.",
-        "inputHash": "1d0af583b077f8c41c45ff6e044b8fca3e8711848204ad6663ee44843c3d8675"
+        "inputHash": "861014389055dd1134e14cf81e53a18a30bdb043c8f12db2e84d6aff9f18cbb9"
       },
       "Pārvatī": {
         "decision": "dismiss",
         "reason": "Gaurī and Umā identify Śiva as their husband within his thousand names.",
-        "inputHash": "fe23ec2637da8c7ce5deba8d880b50d3e4307bd5b66d16fd70a8c57d8068196e"
+        "inputHash": "0fdc95aed04aa84d500d9f8be0b5a5be1b3e8b24e47dffe541a8daef72254c21"
       },
       "Hanumān": {
         "decision": "dismiss",
         "reason": "The servant monkey is a form Śiva took, given in one name.",
-        "inputHash": "dd8c1dcfcd375d3f29ba65908964917666d8f94cd7a832abae76f4966566a16a"
+        "inputHash": "25da57b90ef554f74b59386b59b35833481ee98dd2191ea53f76b8a206bf75bc"
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
         "reason": "Kṛṣṇa, Govinda and the peacock plume occur as names of Śiva.",
-        "inputHash": "04027e49212a444102c07e226529a267b808391b9e0b863d0477eefa303dda5f"
+        "inputHash": "749f73dea30ddd82548e014025899ad350b436030a1991f870a31ba454a15dca"
       },
       "Lakṣmī": {
         "decision": "dismiss",
-        "inputHash": "c318b9cb0b6b19e67ec390a2110f7aae0e76acb09c31ba525263b9ed43be1106",
+        "inputHash": "c82132bf7f48ae0233f03148c1130d196ff720e2ed634ea3d65182889164965d",
         "reason": "Lakṣmī in v60-a is the splendour of earth and sky. Tenderness to Śrī in v120-a is a single epithet of Śiva. Neither passage develops worship of Lakṣmī."
       }
     },
@@ -9423,57 +9423,57 @@
       "Śiva": {
         "decision": "dismiss",
         "reason": "Śiva appears as the husband and seat of Lalitā, whose thousand names these are.",
-        "inputHash": "8d08a89dc45ce2f7564ff1a16854c5a2ed08bc5e717cebabc844570fab15e067"
+        "inputHash": "0c41e08f7b06a1488d06ea1d47af28b4c48572a046b2e00994d25a830f99f7e2"
       },
       "Lakṣmī": {
         "decision": "dismiss",
         "reason": "Lakṣmī’s names here belong to Lalitā or to her attendants.",
-        "inputHash": "1e63c07a0dd6a5129ff2d1faa1502f3370ea8f3e0403c166f30b029f95200efc"
+        "inputHash": "236c96c52de2574501ce25698a1349628ab43d2bb39daa71fe36b741b7e799ea"
       },
       "Sarasvatī": {
         "decision": "dismiss",
         "reason": "Sarasvatī’s names here belong to Lalitā or to her attendants.",
-        "inputHash": "bba5e0144a97795358973cd42f6f5c07773b220a504f3efaf1e08f920d1c9099"
+        "inputHash": "e3776c00b1810db7f80178a9fb9588504b19693b72f980a6a61508722551a7ad"
       },
       "Viṣṇu": {
         "decision": "dismiss",
         "reason": "Viṣṇu’s descents spring from Lalitā’s fingernails; he is not worshipped separately.",
-        "inputHash": "943eca8ddaf8e7741ce5f882b53f3b90bf30f9b25f2ec4f346926b07abe5137b"
+        "inputHash": "28682f695ef935369789e0e8bed3e6729deb052e5effec9f89dac0d7d85ed4ca"
       },
       "Gaṇeśa": {
         "decision": "dismiss",
         "reason": "Gaṇeśa appears in the battle, born from the Goddess’s look.",
-        "inputHash": "84fe134b234f7e24a501e51b3d534e2b40d418b5ef4075922366162bb5091e7a"
+        "inputHash": "f0a27c128f9ec1ce33fe69bbbcc521ba53fb8bae7fd39d06055657dc9272e1a9"
       },
       "Nirguṇa": {
         "decision": "dismiss",
-        "inputHash": "e563b9e421634f43ae24d8c135553582142628535e92ae72fce3c9722025f461",
+        "inputHash": "d1b68d44896c6afa9b2538b530ca5286e7605665bc716701647cc86db33cd148",
         "reason": "The names beyond qualities and without parts describe Lalitā in the same litany that contemplates her bodily form. The sequence continues the one Goddess devotion."
       },
       "Durgā": {
         "decision": "dismiss",
         "reason": "Durgā is one of Lalitā’s thousand names.",
-        "inputHash": "c1da597476beef2455427aaad0af35118d92c923ea847ffbc9045b27d0a14ced"
+        "inputHash": "e7253d95be85f1895203bfa38bf6bdf926fed049f3b22f204fc693a914db5637"
       },
       "Pārvatī": {
         "decision": "dismiss",
         "reason": "Pārvatī and Umā are among Lalitā’s thousand names.",
-        "inputHash": "5671241be1dbb238140c77ee4d67f1b490363487d2a03a5cab9351c1b1ea36ae"
+        "inputHash": "5e83c7a0eeac07955e64887acbf83219a0e3e5e23dc72d177a63abffbe8d3ff5"
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
         "reason": "Govinda’s names appear only inside names of the Goddess.",
-        "inputHash": "5b52cc47d7bbb2d47e6be576d4db46002d6c6703d2d141d3818051bb3529d99b"
+        "inputHash": "45c188845252a365be1e6ead58dd2637b3a5a97d2d5779afae4bbe568163c51a"
       },
       "Rāma": {
         "decision": "dismiss",
         "reason": "The matching word is Ramā, a name of the Goddess.",
-        "inputHash": "23f9f8080e6c108d6463037be6dd43a5acc56d200432c9ed44a8fb467366b2e6"
+        "inputHash": "ad2ee9a6adbaf40397ef178daf4663f5bf41f426e9e602d0d384189c0db2872f"
       },
       "Kālī": {
         "decision": "dismiss",
         "reason": "Mahākālī is one of Lalitā’s thousand names.",
-        "inputHash": "a809e87c2c688aca1dd89cd27cc460c36878697bd03de51bc63754e5396efc2b"
+        "inputHash": "ca8a2d02b9e0b565b495107d1be58f9962c56ae89f890347183ca67eff8aa821"
       }
     },
     "maha-ganapatim": {
@@ -9979,7 +9979,7 @@
       "Sarasvatī": {
         "decision": "dismiss",
         "reason": "Śāradā here is Śāradā Devī, the Mother addressed throughout.",
-        "inputHash": "f21fb8c923224e9ef669b7f9aaf4f9bbfe0eb8a379c2cefd1c3979cad1a33dbd"
+        "inputHash": "cf30df9c475f164535f9d2aa2814044489d1114826e6c2a47ed6a9204df072b6"
       }
     },
     "vandana-trayi-chants-of-india": {
@@ -10042,12 +10042,12 @@
       "Śiva": {
         "decision": "dismiss",
         "reason": "Śiva’s names appear only inside the Goddess’s own titles.",
-        "inputHash": "51ba48e49589607715326d83106b4cab52098ab4bbe9fd18c30558791639c0f3"
+        "inputHash": "c8836d8363366ced3da8596d3b0b3a5b5a3ada21d68bfc30a0a1027d435df9e5"
       },
       "Kṛṣṇa": {
         "decision": "dismiss",
         "reason": "The matching word is an adjective for the dark liṅga whose form the Goddess bears.",
-        "inputHash": "aecc8c0d4dbca663a399262e7ec4831f299d6c110dde3a758617a310afe170ff"
+        "inputHash": "9eb89fd8498cba950784542a6fa659120befee555fe7efb7707e18f5d4f96b53"
       }
     },
     "bhavayami-raghuramam": {
@@ -10186,23 +10186,23 @@
     "shiva-aparadha-kshamapana-stotram": {
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "b9334fbe1394aabd57b5aaedb06ba535082e4d299a2de1e8c884eb782b551041",
+        "inputHash": "ab3083283f49af8d226adf392981930e9711d81c460a73c83148a4d821261f38",
         "reason": "The ingredient in v7-a is sugar among the offerings of milk, honey, ghee and curds for bathing the liṅga. The passage contains no invocation to Sītā."
       },
       "Pārvatī": {
         "decision": "dismiss",
         "reason": "She is named only to call Śiva her beloved.",
-        "inputHash": "e48d627aece2c0296d1275113a9c47176f26a3fe40dcaba154c7b19de98aaa3b"
+        "inputHash": "a912278a0577d34bf2c351ffc1aa1b322e21b26e1fe4cc6df249253caa7eb4ab"
       },
       "Lakṣmī": {
         "decision": "dismiss",
         "reason": "The word is fortune, said to be as fickle as a wave.",
-        "inputHash": "a69d20c8cd2c49e298d81741d8c01f210a21bc9d445403885d1fa12ec6673d3c"
+        "inputHash": "4afb47d248d60723bd8d12821c89ca6b222ce300a15137950254fd5dc706f0b4"
       },
       "Viṣṇu": {
         "decision": "dismiss",
         "reason": "Hariḥ Oṃ closes the prayer to Śiva. It is the only invocation of Hari.",
-        "inputHash": "9843714388b34518e8358b80c11459c7540f0b0b929edc23410e36dde5f47e5f"
+        "inputHash": "6479adf1c8659c20b74d91782b021a0e3dd11b001f89183f6dc2cb38351416ab"
       }
     },
     "shri-ganeshaya-dhimahi": {
@@ -10221,27 +10221,27 @@
       "Viṣṇu": {
         "decision": "dismiss",
         "reason": "Viṣṇu is named to say who Rāma is; the recording worships Hanumān and Rāma.",
-        "inputHash": "fb0fb7423760817932f8f63bce19d092331b3b5224d96a6698cf8f61030d2e9a"
+        "inputHash": "2be6653d3e8d07a8866c4f9ce6c1bd2223335adfd662c30f3b9b2695a1527307"
       },
       "Sītā": {
         "decision": "dismiss",
-        "inputHash": "b810164ed5bf6f65bde759ed3369953f7ee2415c05a513eb58421fcc28258ef2",
+        "inputHash": "655429dbfe5a0284db9279ce0afbecddcdb62cb509589e9a9dc9ab6a34dfc95b",
         "reason": "Sītā receives Hanumān and recounts the crow episode. The sustained addresses are to Hanumān and Rāma, with Sītā taking part in their story."
       },
       "Śiva": {
         "decision": "dismiss",
         "reason": "Śiva is named as the one whose son or form Hanumān is.",
-        "inputHash": "eb666473696b46adfd2dafd8095199491889191cb3b1fb568b38536caada722d"
+        "inputHash": "942adce72cc4cc9a5c981800e36072fc0a7dae807af73ab33f26974552242c56"
       },
       "Sarasvatī": {
         "decision": "dismiss",
         "reason": "Śāradā is one of those who sing Hanumān’s glory.",
-        "inputHash": "16568b4184d4104f3798cb4d5b8fc9ed2d7b62e45310f55eeaaab1143fd3b61f"
+        "inputHash": "b2755a7ab8011716c016bef11c3b02267ca19e79b6f8b3c7ea4027d76a83a01b"
       },
       "Pārvatī": {
         "decision": "dismiss",
         "reason": "Gaurī is named once, to identify Śiva as witness.",
-        "inputHash": "9f6c8b286a797c9d197fca1d91a294642c68cdb6d384a134257402b6a3f05653"
+        "inputHash": "9b2ab6d9eaf1b920b8bc0719187a2eeaa94f5ae31d6b57251636054d102f4a40"
       }
     },
     "sita-kalyana-vaibhogame": {
@@ -10325,12 +10325,12 @@
     "jai-ganesh-jai-ganesh-pyare": {
       "Śiva": {
         "decision": "dismiss",
-        "inputHash": "2b64287682e4bbcaf35b1712fbf4a38943640d54157bf6c09f6ba9dbe2ed86b4",
+        "inputHash": "b64a8d8b987572edc729b4fd85c7e065be1130d399dd434eb9d35151dce9a7fd",
         "reason": "Śiva appears only in the popup for Gaṇeśa, leader of his hosts."
       },
       "Viṣṇu": {
         "decision": "dismiss",
-        "inputHash": "8b6ecbdbacb44ecc0707ca8a2961d4c087673c7c87343bddb286c4519f16331e",
+        "inputHash": "ad2beb437ffb01928daf3e874ac2b5ff91029927edf41b74eacc1ae7e85f40b5",
         "reason": "Vaikuṇṭha names the destination associated with Viṣṇu. The name the worshippers take is Gaṇeśa’s, and all the praise addresses him."
       }
     },
@@ -10344,14 +10344,14 @@
     "aao-bhakton-maa-ki-aaj-murat-saja-lo": {
       "Durgā": {
         "decision": "dismiss",
-        "inputHash": "4b823fffe5766c8fcf6fb884631931b5bbddae72572aa31bc91340177b5bee4d",
+        "inputHash": "d8b53a2e75660b772c82f47979538881609008ce7f3bf9c128ea248f7ffd4402",
         "reason": "The brief cry to Śerāvālī at l015 belongs to the collective call in the Mother’s court. The surrounding prayer develops the bond of Mother and children without a separate Durgā hymn."
       }
     },
     "hamari-hai-jagdambe-maat": {
       "Durgā": {
         "decision": "dismiss",
-        "inputHash": "74b77be1b10bb5bdf7cd660d160423c5dc4d1a3ceed7a7a987966257d5260415",
+        "inputHash": "7ccc76ab08399c39ca0a2a3dc9d01113a0c9aa87fed5bda89bcfc71c76588e44",
         "reason": "The shout to the Lion-Rider is the pilgrims’ cry of the Mother’s shrine. The song keeps the subjects already reviewed."
       }
     },
@@ -10365,14 +10365,14 @@
     "kai-janmon-se-bula-rahi-hoon": {
       "Durgā": {
         "decision": "dismiss",
-        "inputHash": "1db1468b8158d1b372eb0b85d912e20ed9ef2758076701f772bb27b0c7400aec",
+        "inputHash": "ac4f58b1fa9438f475f29e0f1f7de5c60ca26f54be0b50f22bbf9dd20d204746",
         "reason": "The Lion-Rider is addressed as the Mother of the shrine. The song keeps the subjects already reviewed."
       }
     },
     "kyun-nahin-manegi-meri-maa": {
       "Durgā": {
         "decision": "dismiss",
-        "inputHash": "1253bb281a32669aea109ddb2dfe81579f01ab0a41a77eb6f2089e6b54b3ea15",
+        "inputHash": "7be8420fc7c79df2c89f4f0a9a1d264aa2c11d10a33828e7e8aed3e30dfec987",
         "reason": "The Lion-Rider is addressed as the Mother of the shrine. The song keeps the subjects already reviewed."
       }
     },

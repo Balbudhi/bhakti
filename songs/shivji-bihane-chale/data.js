@@ -3381,11 +3381,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay śiv śaṅkar dhyān lagāye inke tīnoṃ lok dikhāye",
-    "english": "{0:“Hail }{1:Śiv }{2:Śaṅkar! }{4:Deep }{3:in meditation, }{8:he shows }{5:him }{6:all three }{7:worlds,”}",
+    "english": "{0:“Glory to }{1:Śiv }{2:Śaṅkar! }{4:Deep }{3:in meditation, }{8:he shows }{5:him }{6:all three }{7:worlds,”}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },

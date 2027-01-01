@@ -1015,7 +1015,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Sāīnāth Sāīnāth jay jay Sāīnāth",
-    "english": "{0:Sāīnāth, }{1:Sāīnāth, }{2:hail, }{3:hail }{4:Sāīnāth!}",
+    "english": "{0:Sāīnāth, }{1:Sāīnāth, }{2:glory, }{3:glory to you, }{4:Sāīnāth!}",
     "words": [
       {
         "roman": "Sāīnāth",
@@ -1031,13 +1031,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail, victory",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "hail, victory",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

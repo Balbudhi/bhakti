@@ -100440,7 +100440,7 @@
             },
             {
               "roman": "jai",
-              "gloss": "victory, hail",
+              "gloss": "victory, a cry of acclaim",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -100500,7 +100500,7 @@
             },
             {
               "roman": "jai",
-              "gloss": "victory, hail",
+              "gloss": "victory, a cry of acclaim",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -100608,7 +100608,7 @@
             },
             {
               "roman": "jai",
-              "gloss": "victory, hail",
+              "gloss": "victory, a cry of acclaim",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -100668,7 +100668,7 @@
             },
             {
               "roman": "jai",
-              "gloss": "victory, hail",
+              "gloss": "victory, a cry of acclaim",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -101088,7 +101088,7 @@
             },
             {
               "roman": "jai",
-              "gloss": "victory, hail",
+              "gloss": "victory, a cry of acclaim",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -101098,11 +101098,11 @@
         }
       },
       "lineEvidence": {
-        "line_12": " Name-popup review 2026-12-06: 0 the Goddess of the Vaiṣṇo Devī shrine, addressed here as Mother → Mother of the Vaiṣṇo Devī shrine at Katra. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "line_14": " Name-popup review 2026-12-06: 0 the Goddess of speech and learning, Sarasvatī → possessing flowing waters; Goddess of speech and learning; Sarasvatī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "line_12": "Name-popup review 2026-12-06: 0 the Goddess of the Vaiṣṇo Devī shrine, addressed here as Mother → Mother of the Vaiṣṇo Devī shrine at Katra. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 27, “jai”. The lead voice cues a cry of victory and the company supplies it. Keep the named recipient and the audible handoff.",
+        "line_14": "Name-popup review 2026-12-06: 0 the Goddess of speech and learning, Sarasvatī → possessing flowing waters; Goddess of speech and learning; Sarasvatī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 29, “jai”. The lead voice cues a cry of victory and the company supplies it. Keep the named recipient and the audible handoff.",
         "line_08": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line_13": " Name-popup review 2026-12-06: 0 good fortune; here Lakṣmī, the Goddess of prosperity → good fortune; Goddess of prosperity; Lakṣmī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "line_11": " Name-popup review 2026-12-06: 0 the auspicious Black One; Bhadrakālī, a form of the Mother Goddess → auspicious dark one; Mother Goddess; Bhadrakālī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "line_13": "Name-popup review 2026-12-06: 0 good fortune; here Lakṣmī, the Goddess of prosperity → good fortune; Goddess of prosperity; Lakṣmī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 28, “jai”. The lead voice cues a cry of victory and the company supplies it. Keep the named recipient and the audible handoff.",
+        "line_11": "Name-popup review 2026-12-06: 0 the auspicious Black One; Bhadrakālī, a form of the Mother Goddess → auspicious dark one; Mother Goddess; Bhadrakālī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 26, “jai”. The lead voice cues a cry of victory and the company supplies it. Keep the named recipient and the audible handoff.",
         "line_01": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line_02": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line_03": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -101112,11 +101112,11 @@
         "line_07": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line_09": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line_10": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line_15": "Same sung words; clearer, more natural English from the checked word meanings."
+        "line_15": "Same sung words; clearer, more natural English from the checked word meanings. At 30, “jai”. The lead voice cues a cry of victory and the company supplies it. Keep the named recipient and the audible handoff."
       },
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. The lead voice cues a cry of victory and the company supplies it. Keep the named recipient and the audible handoff."
       },
       "featureDispositions": [
         {
@@ -107587,7 +107587,7 @@
     "tere-hawale-meri": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Read the full performed source and all ten recurring responsibility constructions, contextual word links and English cadence. I leave it to you; I leave the work to you preserves both responsibility clauses and work explicitly; first-person entrustment is grounded in the surrounding surrender, not a new narrative event. It avoids literal knowing work, conversational you know, and invented steering/hands imagery. Vehicle remains the concrete broad vehicle and Mother addresses stay in their sung positions. Idiom-primary popups agree with the sentence. Independent source/craft review and the final fresh whole-song review both accept this exact resolution. Source, IAST, word identities, order, timing, audio and successful adjacent English remain unchanged. Every retained semantic feature was checked against its named performed source lines; recording and audio assessment are unchanged. Checked the address to the Mother, the entrusted vehicle, the two forms of the promised crossing and the carefree ride that follows it. Kept the concrete vehicle and the Mother’s agency in both returns."
+        "reason": "Read the full performed source and all ten recurring responsibility constructions, contextual word links and English cadence. I leave it to you; I leave the work to you preserves both responsibility clauses and work explicitly; first-person entrustment is grounded in the surrounding surrender, not a new narrative event. It avoids literal knowing work, conversational you know, and invented steering/hands imagery. Vehicle remains the concrete broad vehicle and Mother addresses stay in their sung positions. Idiom-primary popups agree with the sentence. Independent source/craft review and the final fresh whole-song review both accept this exact resolution. Source, IAST, word identities, order, timing, audio and successful adjacent English remain unchanged. Every retained semantic feature was checked against its named performed source lines; recording and audio assessment are unchanged. Checked the address to the Mother, the entrusted vehicle, the two forms of the promised crossing and the carefree ride that follows it. Kept the concrete vehicle and the Mother’s agency in both returns. The lead voice cues a cry of victory and the company supplies it. Keep the named recipient and the audible handoff."
       },
       "beforeLines": {
         "ref-ho-tu-jaane-tera-kaam-jaane": {
@@ -108975,6 +108975,150 @@
             {
               "roman": "tum",
               "gloss": "you; addressing the Mother",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "inv-bol-sachche-darbar": {
+          "source": "बोल सच्चे दरबार की जय",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "बोल",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "सच्चे",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "दरबार",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "की",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "Bol sacce darbār kī jay",
+          "english": "{0:Call out: }{4:Hail }{3:to }{1:the true }{2:court!}",
+          "words": [
+            {
+              "roman": "Bol",
+              "gloss": "call out; proclaim",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sacce",
+              "gloss": "true",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "darbār",
+              "gloss": "court; the Divine Mother's sacred court",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kī",
+              "gloss": "of; linking the court to its acclamation",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "victory; hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "close-bol-sachche-darbar": {
+          "source": "बोल सच्चे दरबार की जय",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "बोल",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "सच्चे",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "दरबार",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "की",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "Bol sacce darbār kī jay",
+          "english": "{0:Call out: }{4:Hail }{3:to }{1:the true }{2:court!}",
+          "words": [
+            {
+              "roman": "Bol",
+              "gloss": "call out; proclaim",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sacce",
+              "gloss": "true",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "darbār",
+              "gloss": "court; the Divine Mother's sacred court",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kī",
+              "gloss": "of; linking the court to its acclamation",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "victory; hail",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -110375,6 +110519,150 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "inv-bol-sachche-darbar": {
+          "source": "बोल सच्चे दरबार की जय",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "बोल",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "सच्चे",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "दरबार",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "की",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "Bol sacce darbār kī jay",
+          "english": "{0:Call out: }{4:Glory }{3:to }{1:the true }{2:court!}",
+          "words": [
+            {
+              "roman": "Bol",
+              "gloss": "call out; proclaim",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sacce",
+              "gloss": "true",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "darbār",
+              "gloss": "court; the Divine Mother's sacred court",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kī",
+              "gloss": "of; linking the court to its acclamation",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "close-bol-sachche-darbar": {
+          "source": "बोल सच्चे दरबार की जय",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "बोल",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "सच्चे",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "दरबार",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "की",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "Bol sacce darbār kī jay",
+          "english": "{0:Call out: }{4:Glory }{3:to }{1:the true }{2:court!}",
+          "words": [
+            {
+              "roman": "Bol",
+              "gloss": "call out; proclaim",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sacce",
+              "gloss": "true",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "darbār",
+              "gloss": "court; the Divine Mother's sacred court",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kī",
+              "gloss": "of; linking the court to its acclamation",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
@@ -110389,7 +110677,9 @@
         "ref-maiya-tere-hawaale-maiya": "The responsibility idiom relinquishes the matter and work to Mother. Current English sounds like task assignment and narrows responsibility toward execution. Write natural trusting surrender while preserving both clauses and the work reference. Work does not literally know; repeated jane does not require personification. Avoid adding best, steering, hands or another new image for polish. Keep concise contextual idiom popups; explanatory claims about surrender belong in private rationale. Verified idiom source: https://www.rekhtadictionary.com/meaning-of-tum-jaano-aur-tumhaaraa-kaam-jaane?lang=hi. The vehicle entrusted to Mother, carefree ride, surrendered burden and victory/defeat settle trusting tone in this song, unlike the dictionary's possible everyday dismissiveness.",
         "ref-o-maiya-tere-hawaale": "The responsibility idiom relinquishes the matter and work to Mother. Current English sounds like task assignment and narrows responsibility toward execution. Write natural trusting surrender while preserving both clauses and the work reference. Work does not literally know; repeated jane does not require personification. Avoid adding best, steering, hands or another new image for polish. Keep concise contextual idiom popups; explanatory claims about surrender belong in private rationale. Verified idiom source: https://www.rekhtadictionary.com/meaning-of-tum-jaano-aur-tumhaaraa-kaam-jaane?lang=hi. The vehicle entrusted to Mother, carefree ride, surrendered burden and victory/defeat settle trusting tone in this song, unlike the dictionary's possible everyday dismissiveness.",
         "v2-bhav-se-paar-lagaaogi": "The finite feminine लगाओगी makes the Mother the one who will bring the riders across. Caturvedī भव and the destination in the preceding line support crossing beyond birth and death.",
-        "v2-o-bhav-se-paar-lagaaogi": "The cry ओ introduces the same भव से पार construction with तुम still addressing the Mother. Keep the far shore and her promise to bring the riders there."
+        "v2-o-bhav-se-paar-lagaaogi": "The cry ओ introduces the same भव से पार construction with तुम still addressing the Mother. Keep the far shore and her promise to bring the riders there.",
+        "inv-bol-sachche-darbar": "At 2, “jay”. The lead voice cues a cry of victory and the company supplies it. Keep the named recipient and the audible handoff.",
+        "close-bol-sachche-darbar": "At 47, “jay”. The lead voice cues a cry of victory and the company supplies it. Keep the named recipient and the audible handoff."
       },
       "featureDispositions": [
         {
@@ -112753,7 +113043,7 @@
     "tere-bhagat-karan-ardasan": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features."
+        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. The children who want water by the glassful now ask to be taken onto Mother’s lap. Keep the physical closeness and both requests."
       },
       "beforeLines": {
         "oh": {
@@ -113565,6 +113855,378 @@
             {
               "roman": "vālīe",
               "gloss": "Lady of the Flames; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "queen": {
+          "source": "ਇੱਕ ਵਾਰੀ ਤੂੰ ਰਾਣੀਏ ਸਾਨੂੰ ਗੋਦੀ ਵਿੱਚ ਬਿਠਾ ਲੈ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਇੱਕ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਵਾਰੀ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਤੂੰ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਰਾਣੀਏ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਸਾਨੂੰ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਗੋਦੀ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ਵਿੱਚ",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "ਬਿਠਾ",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "ਲੈ",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "ikk vārī tū̃ rāṇīe sānū̃ godī vicc biṭhā lai",
+          "english": "{0,1:Just once, }{3:Queen, }{2:will you }{7,8:seat }{4:us }{6:in your }{5:lap?}",
+          "words": [
+            {
+              "roman": "ikk",
+              "gloss": "one",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vārī",
+              "gloss": "time",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tū̃",
+              "gloss": "you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rāṇīe",
+              "gloss": "Queen; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sānū̃",
+              "gloss": "us",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "godī",
+              "gloss": "lap",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vicc",
+              "gloss": "in",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "biṭhā",
+              "gloss": "seat",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "lai",
+              "gloss": "please do",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "lap": {
+          "source": "ਗੋਦੀ ਵਿੱਚ ਬਿਠਾ ਲੈ ਦਾਤੀਏ ਗੋਦੀ ਵਿੱਚ ਬਿਠਾ ਲੈ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਗੋਦੀ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਵਿੱਚ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਬਿਠਾ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਲੈ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਦਾਤੀਏ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਗੋਦੀ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ਵਿੱਚ",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "ਬਿਠਾ",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "ਲੈ",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "godī vicc biṭhā lai dātīe godī vicc biṭhā lai",
+          "english": "{2,3:Seat us }{1:in your }{0:lap}{4:, Giver! }{7,8:Seat us }{6:in your }{5:lap}",
+          "words": [
+            {
+              "roman": "godī",
+              "gloss": "lap",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vicc",
+              "gloss": "in",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "biṭhā",
+              "gloss": "seat",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "lai",
+              "gloss": "please do",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dātīe",
+              "gloss": "Giver; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "godī",
+              "gloss": "lap",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vicc",
+              "gloss": "in",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "biṭhā",
+              "gloss": "seat",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "lai",
+              "gloss": "please do",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "once": {
+          "source": "ਹੋ ਇੱਕ ਵਾਰੀ ਤੂੰ ਦਾਤੀ ਸਾਨੂੰ ਗੋਦੀ ਵਿੱਚ ਬਿਠਾ ਲੈ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਹੋ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਇੱਕ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਵਾਰੀ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਤੂੰ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਦਾਤੀ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਸਾਨੂੰ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ਗੋਦੀ",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "ਵਿੱਚ",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "ਬਿਠਾ",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "ਲੈ",
+              "wordIndices": [
+                9
+              ]
+            }
+          ],
+          "roman": "ho ikk vārī tū̃ dātī sānū̃ godī vicc biṭhā lai",
+          "english": "{0:Oh, }{1,2:just once, }{4:Giver, }{3:will you }{8,9:seat }{5:us }{7:in your }{6:lap?}",
+          "words": [
+            {
+              "roman": "ho",
+              "gloss": "sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ikk",
+              "gloss": "one",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vārī",
+              "gloss": "time",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tū̃",
+              "gloss": "you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dātī",
+              "gloss": "Giver; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sānū̃",
+              "gloss": "us",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "godī",
+              "gloss": "lap",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vicc",
+              "gloss": "in",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "biṭhā",
+              "gloss": "seat",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "lai",
+              "gloss": "please do",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -114389,6 +115051,378 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "queen": {
+          "source": "ਇੱਕ ਵਾਰੀ ਤੂੰ ਰਾਣੀਏ ਸਾਨੂੰ ਗੋਦੀ ਵਿੱਚ ਬਿਠਾ ਲੈ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਇੱਕ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਵਾਰੀ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਤੂੰ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਰਾਣੀਏ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਸਾਨੂੰ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਗੋਦੀ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ਵਿੱਚ",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "ਬਿਠਾ",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "ਲੈ",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "ikk vārī tū̃ rāṇīe sānū̃ godī vicc biṭhā lai",
+          "english": "{0,1:Just once, }{3:Queen, }{2:will you }{7,8:take }{4:us }{6:onto your }{5:lap?}",
+          "words": [
+            {
+              "roman": "ikk",
+              "gloss": "one",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vārī",
+              "gloss": "time",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tū̃",
+              "gloss": "you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rāṇīe",
+              "gloss": "Queen; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sānū̃",
+              "gloss": "us",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "godī",
+              "gloss": "lap",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vicc",
+              "gloss": "in",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "biṭhā",
+              "gloss": "sit someone down",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "lai",
+              "gloss": "please do",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "lap": {
+          "source": "ਗੋਦੀ ਵਿੱਚ ਬਿਠਾ ਲੈ ਦਾਤੀਏ ਗੋਦੀ ਵਿੱਚ ਬਿਠਾ ਲੈ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਗੋਦੀ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਵਿੱਚ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਬਿਠਾ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਲੈ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਦਾਤੀਏ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਗੋਦੀ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ਵਿੱਚ",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "ਬਿਠਾ",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "ਲੈ",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "godī vicc biṭhā lai dātīe godī vicc biṭhā lai",
+          "english": "{2,3:Take us }{1:onto your }{0:lap}{4:, Giver! }{7,8:Take us }{6:onto your }{5:lap}",
+          "words": [
+            {
+              "roman": "godī",
+              "gloss": "lap",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vicc",
+              "gloss": "in",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "biṭhā",
+              "gloss": "sit someone down",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "lai",
+              "gloss": "please do",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dātīe",
+              "gloss": "Giver; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "godī",
+              "gloss": "lap",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vicc",
+              "gloss": "in",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "biṭhā",
+              "gloss": "sit someone down",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "lai",
+              "gloss": "please do",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "once": {
+          "source": "ਹੋ ਇੱਕ ਵਾਰੀ ਤੂੰ ਦਾਤੀ ਸਾਨੂੰ ਗੋਦੀ ਵਿੱਚ ਬਿਠਾ ਲੈ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਹੋ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਇੱਕ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਵਾਰੀ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਤੂੰ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਦਾਤੀ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਸਾਨੂੰ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ਗੋਦੀ",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "ਵਿੱਚ",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "ਬਿਠਾ",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "ਲੈ",
+              "wordIndices": [
+                9
+              ]
+            }
+          ],
+          "roman": "ho ikk vārī tū̃ dātī sānū̃ godī vicc biṭhā lai",
+          "english": "{0:Oh, }{1,2:just once, }{4:Giver, }{3:will you }{8,9:take }{5:us }{7:onto your }{6:lap?}",
+          "words": [
+            {
+              "roman": "ho",
+              "gloss": "sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ikk",
+              "gloss": "one",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vārī",
+              "gloss": "time",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tū̃",
+              "gloss": "you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dātī",
+              "gloss": "Giver; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sānū̃",
+              "gloss": "us",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "godī",
+              "gloss": "lap",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vicc",
+              "gloss": "in",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "biṭhā",
+              "gloss": "sit someone down",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "lai",
+              "gloss": "please do",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
@@ -114401,7 +115435,10 @@
         "hopes": "The alternating invocations are even sung as two lines on their own, ਲਾਟਾਂ ਵਾਲੀਏ then ਜੋਤਾਂ ਵਾਲੀਏ. The closing acclamation retains Śerā̃vālī. Keep the opening description of the true lights translated.",
         "fulfil": "The alternating invocations are even sung as two lines on their own, ਲਾਟਾਂ ਵਾਲੀਏ then ਜੋਤਾਂ ਵਾਲੀਏ. The closing acclamation retains Śerā̃vālī. Keep the opening description of the true lights translated.",
         "flame": "The alternating invocations are even sung as two lines on their own, ਲਾਟਾਂ ਵਾਲੀਏ then ਜੋਤਾਂ ਵਾਲੀਏ. The closing acclamation retains Śerā̃vālī. Keep the opening description of the true lights translated.",
-        "flames": "The alternating invocations are even sung as two lines on their own, ਲਾਟਾਂ ਵਾਲੀਏ then ਜੋਤਾਂ ਵਾਲੀਏ. The closing acclamation retains Śerā̃vālī. Keep the opening description of the true lights translated."
+        "flames": "The alternating invocations are even sung as two lines on their own, ਲਾਟਾਂ ਵਾਲੀਏ then ਜੋਤਾਂ ਵਾਲੀਏ. The closing acclamation retains Śerā̃vālī. Keep the opening description of the true lights translated.",
+        "queen": "At 47, “biṭhā”. The children who want water by the glassful now ask to be taken onto Mother’s lap. Keep the physical closeness and both requests.",
+        "lap": "At 48, “biṭhā biṭhā”. The children who want water by the glassful now ask to be taken onto Mother’s lap. Keep the physical closeness and both requests.",
+        "once": "At 49, “biṭhā”. The children who want water by the glassful now ask to be taken onto Mother’s lap. Keep the physical closeness and both requests."
       },
       "featureDispositions": [
         {
@@ -116809,7 +117846,7 @@
     "tripura-sundari-ma-sharada-devi": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features."
+        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Preserve Mother as both intimate address and title in the community, with each repetition intact."
       },
       "beforeLines": {
         "tripura": {
@@ -116835,6 +117872,102 @@
             {
               "roman": "tripurasundarī",
               "gloss": "beautiful one (sundarī) of the three cities (tripura); the Goddess Tripurasundarī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; Śāradā Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "world": {
+          "source": "जय जगजननी माँ",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जगजननी",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "roman": "jaya jagajananī mā̃",
+          "english": "{0:Glory, }{1:birth-giver of the world, }{2:Mother!}",
+          "words": [
+            {
+              "roman": "jaya",
+              "gloss": "victory, glory",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jagajananī",
+              "gloss": "mother (jananī) of the world (jagat)",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; Śāradā Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "order": {
+          "source": "अम्ब सङ्घजननी माँ",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "अम्ब",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "सङ्घजननी",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "roman": "amba saṅghajananī mā̃",
+          "english": "{0:O Mother, }{1:birth-giver of the Order, }{2:Mother!}",
+          "words": [
+            {
+              "roman": "amba",
+              "gloss": "O Mother; Śāradā Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "saṅghajananī",
+              "gloss": "mother (jananī) of the Order (saṅgha), Rāmakṛṣṇa’s community of monks and devotees",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -116885,10 +118018,108 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "world": {
+          "source": "जय जगजननी माँ",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जगजननी",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "roman": "jaya jagajananī mā̃",
+          "english": "{0:Glory to you, }{1:Mother of the world, }{2:Mother!}",
+          "words": [
+            {
+              "roman": "jaya",
+              "gloss": "glory to you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jagajananī",
+              "gloss": "mother (jananī) of the world (jagat)",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; Śāradā Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "order": {
+          "source": "अम्ब सङ्घजननी माँ",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "अम्ब",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "सङ्घजननी",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "roman": "amba saṅghajananī mā̃",
+          "english": "{0:O Mother, }{1:Mother of the Order, }{2:Mother!}",
+          "words": [
+            {
+              "roman": "amba",
+              "gloss": "O Mother; Śāradā Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "saṅghajananī",
+              "gloss": "mother (jananī) of the Order (saṅgha), Rāmakṛṣṇa’s community of monks and devotees",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; Śāradā Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
-        "tripura": "The opening invocation names Tripurasundarī. Her dwelling in the Śrīcakra confirms the identification, while the praise of her face and compassion remains descriptive."
+        "tripura": "The opening invocation names Tripurasundarī. Her dwelling in the Śrīcakra confirms the identification, while the praise of her face and compassion remains descriptive.",
+        "world": "At 9, “jaya”. Preserve Mother as both intimate address and title in the community, with each repetition intact.",
+        "order": "At 22, “amba saṅghajananī mā̃”. Preserve Mother as both intimate address and title in the community, with each repetition intact."
       },
       "featureDispositions": [
         {
@@ -131290,7 +132521,7 @@
     "tera-shukriya-maa": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Read the cry of victory, the prayer for the Mother’s protection and the later calls to Ambe and Jagadambe in their cave-shrine setting. Each part of the second call now points to the compound as a whole."
+        "reason": "Read the cry of victory, the prayer for the Mother’s protection and the later calls to Ambe and Jagadambe in their cave-shrine setting. Each part of the second call now points to the compound as a whole. The call to the company and the affection in maiyā jī coexist. Keep the repeated address and the cries echoing through the court."
       },
       "beforeLines": {
         "favor": {
@@ -131412,6 +132643,1482 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "opening": {
+          "source": "ਜੈਕਾਰਾ ਮੇਰੀ ਸ਼ੇਰਾਂਵਾਲੀ ਮਈਆ ਜੀ ਦਾ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਜੈਕਾਰਾ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਮੇਰੀ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਸ਼ੇਰਾਂ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਵਾਲੀ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਮਈਆ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਜੀ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ਦਾ",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "jaikārā merī śerā̃vālī maiyā jī dā",
+          "english": "{0:Raise a shout of victory }{6:for }{1:my }{5:revered }{4:Mother }{2,3:Śerā̃vālī!}",
+          "words": [
+            {
+              "roman": "jaikārā",
+              "gloss": "shout of victory",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "merī",
+              "gloss": "my",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śerā̃",
+              "gloss": "lions",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vālī",
+              "gloss": "She who rides a lion; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "maiyā",
+              "gloss": "Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jī",
+              "gloss": "honorific of respect",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dā",
+              "gloss": "for, in honor of",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "closing": {
+          "source": "जयकारा मेरी शेरोंवाली मैया जी का",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "जयकारा",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "मेरी",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "शेरों",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "वाली",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "मैया",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "जी",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "का",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "jaikārā merī śeroṃvālī maiyā jī kā",
+          "english": "{0:Raise a shout of victory }{6:for }{1:my }{5:revered }{4:Mother }{2,3:Śeroṃvālī!}",
+          "words": [
+            {
+              "roman": "jaikārā",
+              "gloss": "shout of victory",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "merī",
+              "gloss": "my",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śeroṃ",
+              "gloss": "lions",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vālī",
+              "gloss": "She who rides a lion; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "maiyā",
+              "gloss": "dear Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jī",
+              "gloss": "honorific of respect",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kā",
+              "gloss": "for, in honor of",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "earth": {
+          "source": "धरती गगन में होती है तेरी जय जयकार",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "धरती",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "गगन",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "होती",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जयकार",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "dhartī gagan meṃ hotī hai terī jay jaykār",
+          "english": "{2:On }{0:earth }{2:and in }{1:the sky }{3,4:rings out }{7:the cry }{6:“Glory }{5:to you!”}",
+          "words": [
+            {
+              "roman": "dhartī",
+              "gloss": "earth",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gagan",
+              "gloss": "sky, heaven",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in, on",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hotī",
+              "gloss": "takes place",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your, in your honor",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "victory, hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaykār",
+              "gloss": "shout of victory",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "earth-m": {
+          "source": "धरती गगन में होती है तेरी जय जयकार हो मैया",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "धरती",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "गगन",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "होती",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जयकार",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "मैया",
+              "wordIndices": [
+                9
+              ]
+            }
+          ],
+          "roman": "dhartī gagan meṃ hotī hai terī jay jaykār ho maiyā",
+          "english": "{2:On }{0:earth }{2:and in }{1:the sky }{3,4:rings out }{7:the cry }{6:“Glory }{5:to you!” }{8:O }{9:Mother!}",
+          "words": [
+            {
+              "roman": "dhartī",
+              "gloss": "earth",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gagan",
+              "gloss": "sky, heaven",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in, on",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hotī",
+              "gloss": "takes place",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your, in your honor",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "victory, hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaykār",
+              "gloss": "shout of victory",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "maiyā",
+              "gloss": "dear Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "o-earth": {
+          "source": "हो धरती गगन में होती है तेरी जय जयकार",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "हो",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "धरती",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "गगन",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "होती",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "जयकार",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "ho dhartī gagan meṃ hotī hai terī jay jaykār",
+          "english": "{0:Oh, }{3:on }{1:earth }{3:and in }{2:the sky }{4,5:rings out }{8:the cry }{7:“Glory }{6:to you!”}",
+          "words": [
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dhartī",
+              "gloss": "earth",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gagan",
+              "gloss": "sky, heaven",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in, on",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hotī",
+              "gloss": "takes place",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your, in your honor",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "victory, hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaykār",
+              "gloss": "shout of victory",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "o-earth-m": {
+          "source": "हो धरती गगन में होती है तेरी जय जयकार हो मैया",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "हो",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "धरती",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "गगन",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "होती",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "जयकार",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                9
+              ]
+            },
+            {
+              "text": "मैया",
+              "wordIndices": [
+                10
+              ]
+            }
+          ],
+          "roman": "ho dhartī gagan meṃ hotī hai terī jay jaykār ho maiyā",
+          "english": "{0:Oh, }{3:on }{1:earth }{3:and in }{2:the sky }{4,5:rings out }{8:the cry }{7:“Glory }{6:to you!” }{9:O }{10:Mother!}",
+          "words": [
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dhartī",
+              "gloss": "earth",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gagan",
+              "gloss": "sky, heaven",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in, on",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hotī",
+              "gloss": "takes place",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your, in your honor",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "victory, hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaykār",
+              "gloss": "shout of victory",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "maiyā",
+              "gloss": "dear Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "shrine": {
+          "source": "ऊँचे भवन में होती है तेरी जय जयकार",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "ऊँचे",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "भवन",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "होती",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जयकार",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "ū̃ce bhavan meṃ hotī hai terī jay jaykār",
+          "english": "{2:In }{0:the lofty }{1:shrine }{3,4:rings out }{7:the cry }{6:“Glory }{5:to you!”}",
+          "words": [
+            {
+              "roman": "ū̃ce",
+              "gloss": "high, lofty",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhavan",
+              "gloss": "sacred dwelling, shrine",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in, on",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hotī",
+              "gloss": "takes place",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your, in your honor",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "victory, hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaykār",
+              "gloss": "shout of victory",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "shrine-m": {
+          "source": "ऊँचे भवन में होती है तेरी जय जयकार हो मैया",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "ऊँचे",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "भवन",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "होती",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जयकार",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "मैया",
+              "wordIndices": [
+                9
+              ]
+            }
+          ],
+          "roman": "ū̃ce bhavan meṃ hotī hai terī jay jaykār ho maiyā",
+          "english": "{2:In }{0:the lofty }{1:shrine }{3,4:rings out }{7:the cry }{6:“Glory }{5:to you!” }{8:O }{9:Mother!}",
+          "words": [
+            {
+              "roman": "ū̃ce",
+              "gloss": "high, lofty",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhavan",
+              "gloss": "sacred dwelling, shrine",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in, on",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hotī",
+              "gloss": "takes place",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your, in your honor",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "victory, hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaykār",
+              "gloss": "shout of victory",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "maiyā",
+              "gloss": "dear Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "o-shrine": {
+          "source": "हो ऊँचे भवन में होती है तेरी जय जयकार",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "हो",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ऊँचे",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "भवन",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "होती",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "जयकार",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "ho ū̃ce bhavan meṃ hotī hai terī jay jaykār",
+          "english": "{0:Oh, }{3:in }{1:the lofty }{2:shrine }{4,5:rings out }{8:the cry }{7:“Glory }{6:to you!”}",
+          "words": [
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ū̃ce",
+              "gloss": "high, lofty",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhavan",
+              "gloss": "sacred dwelling, shrine",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in, on",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hotī",
+              "gloss": "takes place",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your, in your honor",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "victory, hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaykār",
+              "gloss": "shout of victory",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "o-shrine-m": {
+          "source": "हो ऊँचे भवन में होती है तेरी जय जयकार हो मैया",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "हो",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ऊँचे",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "भवन",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "होती",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "जयकार",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                9
+              ]
+            },
+            {
+              "text": "मैया",
+              "wordIndices": [
+                10
+              ]
+            }
+          ],
+          "roman": "ho ū̃ce bhavan meṃ hotī hai terī jay jaykār ho maiyā",
+          "english": "{0:Oh, }{3:in }{1:the lofty }{2:shrine }{4,5:rings out }{8:the cry }{7:“Glory }{6:to you!” }{9:O }{10:Mother!}",
+          "words": [
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ū̃ce",
+              "gloss": "high, lofty",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhavan",
+              "gloss": "sacred dwelling, shrine",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in, on",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hotī",
+              "gloss": "takes place",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your, in your honor",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "victory, hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaykār",
+              "gloss": "shout of victory",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "maiyā",
+              "gloss": "dear Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "shrine-ma": {
+          "source": "ऊँचे भवन में होती है तेरी जय जयकार हो माँ",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "ऊँचे",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "भवन",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "होती",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जयकार",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                9
+              ]
+            }
+          ],
+          "roman": "ū̃ce bhavan meṃ hotī hai terī jay jaykār ho mā̃",
+          "english": "{2:In }{0:the lofty }{1:shrine }{3,4:rings out }{7:the cry }{6:“Glory }{5:to you!” }{8:O }{9:Mother!}",
+          "words": [
+            {
+              "roman": "ū̃ce",
+              "gloss": "high, lofty",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhavan",
+              "gloss": "sacred dwelling, shrine",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in, on",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hotī",
+              "gloss": "takes place",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your, in your honor",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "victory, hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaykār",
+              "gloss": "shout of victory",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "o-shrine-ma": {
+          "source": "हो ऊँचे भवन में होती है तेरी जय जयकार हो माँ",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "हो",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ऊँचे",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "भवन",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "होती",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "जयकार",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                9
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                10
+              ]
+            }
+          ],
+          "roman": "ho ū̃ce bhavan meṃ hotī hai terī jay jaykār ho mā̃",
+          "english": "{0:Oh, }{3:in }{1:the lofty }{2:shrine }{4,5:rings out }{8:the cry }{7:“Glory }{6:to you!” }{9:O }{10:Mother!}",
+          "words": [
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ū̃ce",
+              "gloss": "high, lofty",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhavan",
+              "gloss": "sacred dwelling, shrine",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in, on",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hotī",
+              "gloss": "takes place",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your, in your honor",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "victory, hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaykār",
+              "gloss": "shout of victory",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "afterLines": {
@@ -131475,11 +134182,11 @@
             }
           ],
           "roman": "jay ambe jay jagadambe karnā tū itnā upakār",
-          "english": "{0:Hail }{1:Ambe, }{2:hail }{3,4:Jagadambe! }{6:Will you }{5:grant us }{7:this one }{8:favor?}",
+          "english": "{0:Glory to you, }{1:Ambe, }{2:glory to you, }{3,4:Jagadambe! }{6:Will you }{5:grant us }{7:this one }{8:favor?}",
           "words": [
             {
               "roman": "jay",
-              "gloss": "glory to",
+              "gloss": "glory to you",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -131491,7 +134198,7 @@
             },
             {
               "roman": "jay",
-              "gloss": "glory to",
+              "gloss": "glory to you",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -131534,10 +134241,1498 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "opening": {
+          "source": "ਜੈਕਾਰਾ ਮੇਰੀ ਸ਼ੇਰਾਂਵਾਲੀ ਮਈਆ ਜੀ ਦਾ",
+          "sourceLanguage": "pa",
+          "sourceWords": [
+            {
+              "text": "ਜੈਕਾਰਾ",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ਮੇਰੀ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ਸ਼ੇਰਾਂ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ਵਾਲੀ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "ਮਈਆ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "ਜੀ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "ਦਾ",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "jaikārā merī śerā̃vālī maiyā jī dā",
+          "english": "{0:Raise a shout of victory }{6:for }{1:my }{5:dear }{4:Mother }{2,3:Śerā̃vālī!}",
+          "words": [
+            {
+              "roman": "jaikārā",
+              "gloss": "shout of victory",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "merī",
+              "gloss": "my",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śerā̃",
+              "gloss": "lions",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vālī",
+              "gloss": "She who rides a lion; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "maiyā",
+              "gloss": "Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jī",
+              "gloss": "dear, with affection and respect",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dā",
+              "gloss": "for, in honor of",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "closing": {
+          "source": "जयकारा मेरी शेरोंवाली मैया जी का",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "जयकारा",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "मेरी",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "शेरों",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "वाली",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "मैया",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "जी",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "का",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "jaikārā merī śeroṃvālī maiyā jī kā",
+          "english": "{0:Raise a shout of victory }{6:for }{1:my }{5:dear }{4:Mother }{2,3:Śeroṃvālī!}",
+          "words": [
+            {
+              "roman": "jaikārā",
+              "gloss": "shout of victory",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "merī",
+              "gloss": "my",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śeroṃ",
+              "gloss": "lions",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vālī",
+              "gloss": "She who rides a lion; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "maiyā",
+              "gloss": "dear Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jī",
+              "gloss": "dear, with affection and respect",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kā",
+              "gloss": "for, in honor of",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "earth": {
+          "source": "धरती गगन में होती है तेरी जय जयकार",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "धरती",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "गगन",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "होती",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जयकार",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "dhartī gagan meṃ hotī hai terī jay jaykār",
+          "english": "{2:On }{0:earth }{2:and in }{1:the sky }{3,4:rings out }{7:the cry }{6:“Glory }{5:to you!”}",
+          "words": [
+            {
+              "roman": "dhartī",
+              "gloss": "earth",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gagan",
+              "gloss": "sky, heaven",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in, on",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hotī",
+              "gloss": "takes place",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your, in your honor",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaykār",
+              "gloss": "resounding cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "earth-m": {
+          "source": "धरती गगन में होती है तेरी जय जयकार हो मैया",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "धरती",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "गगन",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "होती",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जयकार",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "मैया",
+              "wordIndices": [
+                9
+              ]
+            }
+          ],
+          "roman": "dhartī gagan meṃ hotī hai terī jay jaykār ho maiyā",
+          "english": "{2:On }{0:earth }{2:and in }{1:the sky }{3,4:rings out }{7:the cry }{6:“Glory }{5:to you!” }{8:O }{9:Mother!}",
+          "words": [
+            {
+              "roman": "dhartī",
+              "gloss": "earth",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gagan",
+              "gloss": "sky, heaven",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in, on",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hotī",
+              "gloss": "takes place",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your, in your honor",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaykār",
+              "gloss": "resounding cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "maiyā",
+              "gloss": "dear Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "o-earth": {
+          "source": "हो धरती गगन में होती है तेरी जय जयकार",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "हो",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "धरती",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "गगन",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "होती",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "जयकार",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "ho dhartī gagan meṃ hotī hai terī jay jaykār",
+          "english": "{0:Oh, }{3:on }{1:earth }{3:and in }{2:the sky }{4,5:rings out }{8:the cry }{7:“Glory }{6:to you!”}",
+          "words": [
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dhartī",
+              "gloss": "earth",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gagan",
+              "gloss": "sky, heaven",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in, on",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hotī",
+              "gloss": "takes place",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your, in your honor",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaykār",
+              "gloss": "resounding cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "o-earth-m": {
+          "source": "हो धरती गगन में होती है तेरी जय जयकार हो मैया",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "हो",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "धरती",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "गगन",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "होती",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "जयकार",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                9
+              ]
+            },
+            {
+              "text": "मैया",
+              "wordIndices": [
+                10
+              ]
+            }
+          ],
+          "roman": "ho dhartī gagan meṃ hotī hai terī jay jaykār ho maiyā",
+          "english": "{0:Oh, }{3:on }{1:earth }{3:and in }{2:the sky }{4,5:rings out }{8:the cry }{7:“Glory }{6:to you!” }{9:O }{10:Mother!}",
+          "words": [
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dhartī",
+              "gloss": "earth",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gagan",
+              "gloss": "sky, heaven",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in, on",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hotī",
+              "gloss": "takes place",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your, in your honor",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaykār",
+              "gloss": "resounding cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "maiyā",
+              "gloss": "dear Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "shrine": {
+          "source": "ऊँचे भवन में होती है तेरी जय जयकार",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "ऊँचे",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "भवन",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "होती",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जयकार",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "ū̃ce bhavan meṃ hotī hai terī jay jaykār",
+          "english": "{2:In }{0:the lofty }{1:shrine }{3,4:rings out }{7:the cry }{6:“Glory }{5:to you!”}",
+          "words": [
+            {
+              "roman": "ū̃ce",
+              "gloss": "high, lofty",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhavan",
+              "gloss": "sacred dwelling, shrine",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in, on",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hotī",
+              "gloss": "takes place",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your, in your honor",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaykār",
+              "gloss": "resounding cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "shrine-m": {
+          "source": "ऊँचे भवन में होती है तेरी जय जयकार हो मैया",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "ऊँचे",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "भवन",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "होती",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जयकार",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "मैया",
+              "wordIndices": [
+                9
+              ]
+            }
+          ],
+          "roman": "ū̃ce bhavan meṃ hotī hai terī jay jaykār ho maiyā",
+          "english": "{2:In }{0:the lofty }{1:shrine }{3,4:rings out }{7:the cry }{6:“Glory }{5:to you!” }{8:O }{9:Mother!}",
+          "words": [
+            {
+              "roman": "ū̃ce",
+              "gloss": "high, lofty",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhavan",
+              "gloss": "sacred dwelling, shrine",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in, on",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hotī",
+              "gloss": "takes place",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your, in your honor",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaykār",
+              "gloss": "resounding cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "maiyā",
+              "gloss": "dear Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "o-shrine": {
+          "source": "हो ऊँचे भवन में होती है तेरी जय जयकार",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "हो",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ऊँचे",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "भवन",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "होती",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "जयकार",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "ho ū̃ce bhavan meṃ hotī hai terī jay jaykār",
+          "english": "{0:Oh, }{3:in }{1:the lofty }{2:shrine }{4,5:rings out }{8:the cry }{7:“Glory }{6:to you!”}",
+          "words": [
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ū̃ce",
+              "gloss": "high, lofty",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhavan",
+              "gloss": "sacred dwelling, shrine",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in, on",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hotī",
+              "gloss": "takes place",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your, in your honor",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaykār",
+              "gloss": "resounding cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "o-shrine-m": {
+          "source": "हो ऊँचे भवन में होती है तेरी जय जयकार हो मैया",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "हो",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ऊँचे",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "भवन",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "होती",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "जयकार",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                9
+              ]
+            },
+            {
+              "text": "मैया",
+              "wordIndices": [
+                10
+              ]
+            }
+          ],
+          "roman": "ho ū̃ce bhavan meṃ hotī hai terī jay jaykār ho maiyā",
+          "english": "{0:Oh, }{3:in }{1:the lofty }{2:shrine }{4,5:rings out }{8:the cry }{7:“Glory }{6:to you!” }{9:O }{10:Mother!}",
+          "words": [
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ū̃ce",
+              "gloss": "high, lofty",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhavan",
+              "gloss": "sacred dwelling, shrine",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in, on",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hotī",
+              "gloss": "takes place",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your, in your honor",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaykār",
+              "gloss": "resounding cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "maiyā",
+              "gloss": "dear Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "shrine-ma": {
+          "source": "ऊँचे भवन में होती है तेरी जय जयकार हो माँ",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "ऊँचे",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "भवन",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "होती",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जयकार",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                9
+              ]
+            }
+          ],
+          "roman": "ū̃ce bhavan meṃ hotī hai terī jay jaykār ho mā̃",
+          "english": "{2:In }{0:the lofty }{1:shrine }{3,4:rings out }{7:the cry }{6:“Glory }{5:to you!” }{8:O }{9:Mother!}",
+          "words": [
+            {
+              "roman": "ū̃ce",
+              "gloss": "high, lofty",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhavan",
+              "gloss": "sacred dwelling, shrine",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in, on",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hotī",
+              "gloss": "takes place",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your, in your honor",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaykār",
+              "gloss": "resounding cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "o-shrine-ma": {
+          "source": "हो ऊँचे भवन में होती है तेरी जय जयकार हो माँ",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "हो",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "ऊँचे",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "भवन",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "में",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "होती",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "है",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "तेरी",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "जयकार",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                9
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                10
+              ]
+            }
+          ],
+          "roman": "ho ū̃ce bhavan meṃ hotī hai terī jay jaykār ho mā̃",
+          "english": "{0:Oh, }{3:in }{1:the lofty }{2:shrine }{4,5:rings out }{8:the cry }{7:“Glory }{6:to you!” }{9:O }{10:Mother!}",
+          "words": [
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ū̃ce",
+              "gloss": "high, lofty",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "bhavan",
+              "gloss": "sacred dwelling, shrine",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "meṃ",
+              "gloss": "in, on",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hotī",
+              "gloss": "takes place",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hai",
+              "gloss": "is",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "terī",
+              "gloss": "your, in your honor",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaykār",
+              "gloss": "resounding cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ho",
+              "gloss": "O, a sung call",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
-        "favor": "Śabdasāgara जगदम्बा gives जगत् plus अम्बा. In the vocative जगदम्बे the voiced d belongs to jagad and ambe is the call to Mother. The two existing taps clarify this across the printed split, keeping both names and the same visible wording."
+        "favor": "Śabdasāgara जगदम्बा gives जगत् plus अम्बा. In the vocative जगदम्बे the voiced d belongs to jagad and ambe is the call to Mother. The two existing taps clarify this across the printed split, keeping both names and the same visible wording. At 113, “jay jay”. The call to the company and the affection in maiyā jī coexist. Keep the repeated address and the cries echoing through the court.",
+        "opening": "At 1, “jī”. The call to the company and the affection in maiyā jī coexist. Keep the repeated address and the cries echoing through the court.",
+        "closing": "At 87, “jī”. The call to the company and the affection in maiyā jī coexist. Keep the repeated address and the cries echoing through the court.",
+        "earth": "At 95, “jay jaykār”. The cry resounds through the shrine or the world. Preserve each location and each return to Mother.",
+        "earth-m": "At 94, “jay jaykār”. The cry resounds through the shrine or the world. Preserve each location and each return to Mother.",
+        "o-earth": "At 102, “jay jaykār”. The cry resounds through the shrine or the world. Preserve each location and each return to Mother.",
+        "o-earth-m": "At 136, “jay jaykār”. The cry resounds through the shrine or the world. Preserve each location and each return to Mother.",
+        "shrine": "At 97, “jay jaykār”. The cry resounds through the shrine or the world. Preserve each location and each return to Mother.",
+        "shrine-m": "At 96, “jay jaykār”. The cry resounds through the shrine or the world. Preserve each location and each return to Mother.",
+        "o-shrine": "At 104, “jay jaykār”. The cry resounds through the shrine or the world. Preserve each location and each return to Mother.",
+        "o-shrine-m": "At 138, “jay jaykār”. The cry resounds through the shrine or the world. Preserve each location and each return to Mother.",
+        "shrine-ma": "At 116, “jay jaykār”. The cry resounds through the shrine or the world. Preserve each location and each return to Mother.",
+        "o-shrine-ma": "At 145, “jay jaykār”. The cry resounds through the shrine or the world. Preserve each location and each return to Mother."
       },
       "featureDispositions": [
         {
@@ -132167,7 +136362,7 @@
     "tujhe-rup-chitti-raho": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "The singer wishes to keep the form in mind and the Name on the lips while doing daily work. The line on conduct retains its English and clarifies how to read both parts together."
+        "reason": "The singer wishes to keep the form in mind and the Name on the lips while doing daily work. The line on conduct retains its English and clarifies how to read both parts together. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return."
       },
       "beforeLines": {
         "law": {
@@ -132259,6 +136454,78 @@
             {
               "roman": "dharm",
               "gloss": "religious duty",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "hail": {
+          "source": "जय पांडुरंग पांडुरंग",
+          "sourceLanguage": "mr",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "पांडुरंग",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "पांडुरंग",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "roman": "jay pāṇḍuraṅg pāṇḍuraṅg",
+          "english": "{0:Hail }{1:Pāṇḍuraṅg, }{2:Pāṇḍuraṅg!}",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pāṇḍuraṅg",
+              "gloss": "Viṭṭhala, Lord of Paṇḍharpur",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pāṇḍuraṅg",
+              "gloss": "Viṭṭhala, Lord of Paṇḍharpur",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "cut": {
+          "source": "जय",
+          "sourceLanguage": "mr",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            }
+          ],
+          "roman": "jay",
+          "english": "{0:Hail…}",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "hail",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -132363,10 +136630,84 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "hail": {
+          "source": "जय पांडुरंग पांडुरंग",
+          "sourceLanguage": "mr",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "पांडुरंग",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "पांडुरंग",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "roman": "jay pāṇḍuraṅg pāṇḍuraṅg",
+          "english": "{0:Glory to you, }{1:Pāṇḍuraṅg, }{2:Pāṇḍuraṅg!}",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "glory to you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pāṇḍuraṅg",
+              "gloss": "Viṭṭhala, Lord of Paṇḍharpur",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "pāṇḍuraṅg",
+              "gloss": "Viṭṭhala, Lord of Paṇḍharpur",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "cut": {
+          "source": "जय",
+          "sourceLanguage": "mr",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            }
+          ],
+          "roman": "jay",
+          "english": "{0:Glory…}",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
-        "law": "Molesworth सदाचार gives good conduct. The whole form combines sat and ācāra, while standalone सदा means always. Both displayed parts now explain the same whole. The distinction from religious duty remains."
+        "law": "Molesworth सदाचार gives good conduct. The whole form combines sat and ācāra, while standalone सदा means always. Both displayed parts now explain the same whole. The distinction from religious duty remains.",
+        "hail": "At 44, “jay”. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return.",
+        "cut": "At 45, “jay”. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return."
       },
       "featureDispositions": [
         {

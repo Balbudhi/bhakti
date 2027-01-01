@@ -936,17 +936,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "udo udo āī",
-    "english": "{0:Hail, }{1:hail, }{2:Mother!}",
+    "english": "{0:Glory, }{1:glory to you, }{2:Mother!}",
     "words": [
       {
         "roman": "udo",
-        "gloss": "hail",
+        "gloss": "glory! A joyful cry to the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "udo",
-        "gloss": "hail",
+        "gloss": "glory! A joyful cry to the Goddess",
         "concept_key": "",
         "preserve_in_english": false
       },

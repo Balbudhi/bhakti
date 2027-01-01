@@ -724,11 +724,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay jaṭādhar abhayaṃkarā",
-    "english": "{0:Hail, }{1,2:Jaṭādhar, }{3,4:Abhayaṅkarā!}",
+    "english": "{0:Glory to you, }{1,2:Jaṭādhar, }{3,4:Abhayaṅkarā!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -904,11 +904,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay maheś trilocanāya",
-    "english": "{0:Hail }{1,2:Maheś, }{3,4:the Three-Eyed One,}",
+    "english": "{0:Glory to you, }{1,2:Maheś, }{3,4:the Three-Eyed One,}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

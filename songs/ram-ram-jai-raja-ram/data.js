@@ -75,7 +75,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rām rām jay rājā rām",
-    "english": "{0:Rāma, }{1:Rāma, }{2:hail }{3:King }{4:Rāma!}",
+    "english": "{0:Rāma, }{1:Rāma, }{2:glory to }{3:King }{4:Rāma!}",
     "words": [
       {
         "roman": "rām",
@@ -91,7 +91,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail, victory to",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -147,7 +147,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rām rām jay sītā rām",
-    "english": "{0:Rāma, }{1:Rāma, }{2:hail }{3:Sītā }{4:and Rāma!}",
+    "english": "{0:Rāma, }{1:Rāma, }{2:glory to }{3:Sītā }{4:and Rāma!}",
     "words": [
       {
         "roman": "rām",
@@ -163,7 +163,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail, victory to",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -225,7 +225,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rām rām jay jay śrī rām",
-    "english": "{0:Rāma, }{1:Rāma, }{2:hail, }{3:hail }{4:Śrī }{5:Rāma!}",
+    "english": "{0:Rāma, }{1:Rāma, }{2:glory, }{3:glory to }{4:Śrī }{5:Rāma!}",
     "words": [
       {
         "roman": "rām",
@@ -241,13 +241,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail, victory to",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "hail, victory to",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },

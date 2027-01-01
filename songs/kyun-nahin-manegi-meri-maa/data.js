@@ -1183,7 +1183,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tālī kī āvāj dhīmī hai, sabhī bhakt hāth ūpar uṭhākar apanī hājirī dẽge aur ū̃cā bolẽge mil kar, jay mātā dī!",
-    "english": "{1,2:The sound of }{0:the clapping }{4:is }{3:faint! }{5:All }{6:the devotees }{9:will raise }{7:their hands }{8:high }{12:and give }{10:their }{11:attendance, }{13:and }{14:loudly, }{16,17:together, }{15:call out: }{18:Victory }{19,20:to the Mother!}",
+    "english": "{1,2:The sound of }{0:the clapping }{4:is }{3:too faint! }{5:All }{6:you devotees, }{9:raise }{7:your hands }{8:high, }{12:make }{10:your }{11:presence }{12:known }{13:and }{15:call out }{16,17:together, }{14:loud and clear, }{18:“Glory }{19,20:to Mother!”}",
     "words": [
       {
         "roman": "tālī",
@@ -1253,13 +1253,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hājirī",
-        "gloss": "attendance",
+        "gloss": "presence before Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dẽge",
-        "gloss": "will give",
+        "gloss": "will make known, with hājirī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1295,7 +1295,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },

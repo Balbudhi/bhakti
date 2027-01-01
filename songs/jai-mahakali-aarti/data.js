@@ -112,17 +112,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jai Jai Kālī Jai Mahākālī Kar De Kṛpā Mā̃ Khappar Vālī",
-    "english": "{0:Hail, }{1:hail, }{2:Kālī! }{3:Hail, }{4:Mahākālī! }{5,6:Show us }{7:your grace, }{8:Mother }{10:who holds }{9:the skull-bowl!}",
+    "english": "{0:Glory, }{1:glory to you, }{2:Kālī! }{3:Glory to you, }{4:Mahākālī! }{5,6:Show us }{7:your grace, }{8:Mother }{10:who holds }{9:the skull-bowl!}",
     "words": [
       {
         "roman": "Jai",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Jai",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -134,7 +134,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "Jai",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -249,17 +249,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jai Bolo Mā̃ Kālī Kī Jai Bolo Kāl Karālī Kī",
-    "english": "{1:Say }{0:hail }{4:to }{2:Mother }{3:Kālī! }{6:Say }{5:hail }{9:to her, }{8:fearsome }{7:as Death!}",
+    "english": "{1:Call out, }{0:“Glory }{4:to }{2:Mother }{3:Kālī!” }{6:Call out, }{5:“Glory }{9:to her, }{8:fearsome }{7:as Death!”}",
     "words": [
       {
         "roman": "Jai",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bolo",
-        "gloss": "say",
+        "gloss": "call out",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -283,13 +283,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "Jai",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "Bolo",
-        "gloss": "say",
+        "gloss": "call out",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -311,5 +311,24 @@ class AmendmentTests(unittest.TestCase):
         self.assertIn('semantic', profiles.require_song_profile(self.root, 'example', readers['example']))
 
 
+    def test_separate_spoken_review(self):
+        import hashlib
+        for reader in self.old, self.new:
+            reader['SONG_SEQUENCE'][0]['section'] = 'spoken'
+        rows = [[r['ref'], r.get('repeats') or 1, self.new['SONG_LINES'][r['ref']]['source'],
+                 self.new['SONG_LINES'][r['ref']]['english']]
+                for r in self.new['SONG_SEQUENCE'] if r['section'] == 'spoken']
+        receipt = dict(reason='The answer completes the prayer.',
+                       sha256=hashlib.sha256(json.dumps(rows, ensure_ascii=False,
+                                                       separators=(',', ':')).encode()).hexdigest())
+        for invalid in (None, {}, dict(receipt, reason=''), dict(receipt, sha256='stale')):
+            with self.assertRaises(ValueError):
+                amend.changes(self.old, self.new, spoken_review=invalid)
+        self.assertIn('a', amend.changes(self.old, self.new, spoken_review=receipt))
+        self.new['SONG_LINES']['a']['english'] = '{0:heart}'
+        with self.assertRaises(ValueError):
+            amend.changes(self.old, self.new, spoken_review=receipt)
+
+
 if __name__ == '__main__':
     unittest.main()

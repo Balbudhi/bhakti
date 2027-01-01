@@ -828,11 +828,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya hanumāna jñāna guna sāgara । jaya kapīsa tihuṁ loka ujāgara ॥",
-    "english": "{0:Hail}{1: Hanumān,}{4: ocean}{2: of wisdom}{3: and virtue!}{5: Hail}{6: the Lord of Monkeys,}{9: whose light shines}{7: through the three}{8: worlds!}",
+    "english": "{0:Glory to you,}{1: Hanumān,}{4: ocean}{2: of wisdom}{3: and virtue!}{5: Glory to you,}{6: Lord of Monkeys,}{9: whose light shines}{7: through the three}{8: worlds!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -862,7 +862,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -891,7 +891,7 @@ window.SONG_LINES = {
         "preserve_in_english": false
       }
     ],
-    "grammarNote": "Jaya functions as an exclamatory hail or predicate noun. Kapīsa is a karmadhāraya/tatpuruṣa compound (kapi + īśa). Tihuṁ is an oblique plural numeral modifying loka."
+    "grammarNote": "Jaya functions as an acclamation of praise. Kapīsa is a karmadhāraya/tatpuruṣa compound (kapi + īśa). Tihuṁ is an oblique plural numeral modifying loka."
   },
   "chaupai-02": {
     "source": "राम दूत अतुलित बल धामा । अंजनि-पुत्र पवनसुत नामा ॥",
@@ -5244,23 +5244,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya jaya jaya hanumāna gosāīṁ । kṛpā karahu gurudeva kī nāīṁ ॥",
-    "english": "{0:Hail,}{1: hail,}{2: hail,}{4: Lord}{3: Hanumān!}{6: Show me}{5: kindness}{8,9: as}{7: a guru would.}",
+    "english": "{0:Glory,}{1: glory,}{2: glory to you,}{4: Lord}{3: Hanumān!}{6: Show me}{5: kindness}{8,9: as}{7: a guru would.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

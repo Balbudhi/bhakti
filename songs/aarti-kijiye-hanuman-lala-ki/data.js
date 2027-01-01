@@ -1343,19 +1343,19 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },

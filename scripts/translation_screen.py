@@ -4,16 +4,18 @@
   echo       a word the song repeats, rendered by unrelated English
   avoid      English that data/english_choices.tsv says spoils this expression
   idiom      a set phrase from the dictionaries that the stanza uses, possibly across two lines
+  association  first impressions in English, word popups and notes across editions and returns
   awkward    English shapes that come from copying the source's word order
 
 A hit asks for a reading. Most hits are fine as they are. Nothing here changes a song.
 Once read, a hit is settled with --settle and stays silent until its words or its English change,
-so each line of the library is read once.
+with association warnings also bound to each return, its neighbors and applicable advice.
 """
 from __future__ import annotations
 
 import argparse
 import hashlib
+import json
 import re
 from pathlib import Path
 
@@ -24,8 +26,8 @@ from meaning_lookup import edition_lines, marked, reader, readings
 from reader_languages import line_language
 
 SETTLED = Path(__file__).resolve().parents[1] / "data/screen_settled.txt"
-KINDS = ("wordplay", "echo", "avoid", "idiom", "awkward")
-QUICK = ("wordplay", "echo", "avoid", "awkward")  # idiom is slow and mostly finds phrases English already handled
+KINDS = ("wordplay", "echo", "avoid", "idiom", "awkward", "association")
+QUICK = ("wordplay", "echo", "avoid", "awkward", "association")  # idiom is slow and mostly finds phrases English already handled
 SMALL = set("a an the of to in on at by for with from and or but is are was be been am i you he she it we they my your his her its our "
             "their me him us them this that these those who whom whose which what not no do does did have has had will would shall may "
             "o oh as so then there here one all every each very own if when where how also too even just only up out into upon".split())
@@ -121,9 +123,78 @@ def awkward(line):
             yield why
 
 
+# Warnings, never substitutions. Read the original before deciding whether
+# a second meaning belongs to the song. Keep the weather sense of hail.
+HEARING = (
+    (r"(?<!\blike )\bhail\b(?!\s+(?:fell|falls|falling|and snow)\b)", "a salute in a cry of praise"),
+    (r"\b(?:cock|ass-demon)\b", "a distracting second sense for an animal"),
+    (r"\b(?:give (?:your|their) attendance|without making delay|accept (?:the presence of you|your presence,? devotees))\b", "copied idiom"),
+    (r"\bno\s*(?:…|\.{3}|—)\s*victory\b", "an answer may sound negated"),
+    (r"\bbirth-giver\b", "check whether the singer calls someone Mother"),
+)
+
+
+def associations(line, note):
+    for description, _, _ in _warnings(line, note):
+        yield description
+
+
+def _warnings(line, note):
+    fields = [("English", plain(line["english"])), ("note", note), ("grammar", line.get("grammarNote"))]
+    for number, word in enumerate(line.get("words", [])):
+        fields.append((f"popup {number}", word.get("gloss", "")))
+        for key in ("detail", "analysis"):
+            if word.get(key):
+                fields.append((f"{key} {number}", word[key]))
+    for field, text in fields:
+        for pattern, reason in HEARING:
+            if isinstance(text, str) and (match := re.search(pattern, text, re.I)):
+                yield f"{field} ‘{match[0]}’ — {reason}", pattern, reason
+
+
+def hearing_hits(meta, base, sequence):
+    """Bind each warning to the actual edition and all of its neighboring readings."""
+    notes, labels = meta.get("imageNotes", {}), meta.get("languages", [])
+    positions = {}
+    for at, row in enumerate(sequence):
+        positions.setdefault(row["ref"], []).append(at)
+    for edition in meta.get("editionVariants") or [None]:
+        lines, key = edition_lines(meta, base, edition)
+        for ref, starts in positions.items():
+            line = lines[ref]
+            warnings = list(_warnings(line, notes.get(ref, "")))
+            if not warnings:
+                continue
+            context, returns, advice = [], [], []
+            code = line_language(line, labels)
+            here = " | ".join(readings(line))
+            for at in starts:
+                window = sequence[max(0, at - 1):at + 2]
+                context.append([(r, lines[r["ref"]], notes.get(r["ref"])) for r in window])
+                if code:
+                    around = " | ".join(form for r in window
+                                        if line_language(lines[r["ref"]], labels) == code
+                                        for form in readings(lines[r["ref"]]))
+                    advice.extend(english_choices.matches(code, here, around))
+                left = sequence[at - 1]["ref"] if at else "—"
+                right = sequence[at + 1]["ref"] if at + 1 < len(sequence) else "—"
+                returns.append(f"#{at+1}×{sequence[at].get('repeats', 1)} ({left} › {right})")
+            payload = json.dumps([key, code, context, warnings, advice], ensure_ascii=False, sort_keys=True)
+            stamp = hashlib.sha256(payload.encode()).hexdigest()[:16]
+            what = " · ".join(w[0] for w in warnings)
+            where = f"{key} " if key else ""
+            view = f"\n   {line['roman']}\n   {plain(line['english'])}"
+            yield ref, "association", f"{where}{what} · {', '.join(returns)} [{stamp}]{view}"
+
+
 def screen(path: Path, kinds=KINDS):
     """Yield (ref, kind, reason) once for each distinct sung line, in performed order."""
     meta, lines, sequence = reader(path)
+    if "association" in kinds:
+        yield from hearing_hits(meta, lines, sequence)
+        kinds = tuple(k for k in kinds if k != "association")
+        if not kinds:
+            return
     lines, _ = edition_lines(meta, lines, None)
     labels, noted = meta.get("languages", []), meta.get("imageNotes", {})
     refs, seen = [row["ref"] for row in sequence], set()
@@ -145,7 +216,12 @@ def screen(path: Path, kinds=KINDS):
 
 def mark(slug: str, ref: str, kind: str, reason: str, line: dict) -> str:
     """Identify what was read: a new wording or a new meaning asks for a new reading."""
-    return hashlib.sha256("|".join((slug, ref, kind, reason, line["roman"], plain(line["english"]))).encode()).hexdigest()[:12]
+    # Association already carries the selected edition. Do not bind it a second
+    # time to the default edition, which may be unrelated.
+    parts = (slug, ref, kind, reason)
+    if kind != "association":
+        parts += (line["roman"], plain(line["english"]))
+    return hashlib.sha256("|".join(parts).encode()).hexdigest()[:12]
 
 
 def run(arguments, root: Path) -> None:
@@ -181,6 +257,9 @@ def run(arguments, root: Path) -> None:
                 if not shown:
                     print(f"== {slug}")
                     shown = True
+                if kind == "association":
+                    print(f"{ref} [{kind}] {reason}")
+                    continue
                 print(f"{ref} [{kind}] {reason}\n   {lines[ref]['roman']}\n   {plain(lines[ref]['english'])}")
     if options.settle:
         SETTLED.write_text("\n".join(sorted(settled)) + "\n")

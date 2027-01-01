@@ -73,23 +73,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya jaya girirāja kiśorī",
-    "english": "{0:Hail, }{1:hail, }{2:hail, }{4:young daughter }{3:of the mountain king!}",
+    "english": "{0:Glory, }{1:glory, }{2:glory to you, }{4:young daughter }{3:of the mountain king!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -144,11 +144,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya mahesa mukha canda cakorī",
-    "english": "{0:Hail, }{4:cakora bird }{3:to the moon }{1:of Maheśa’s }{2:face!}",
+    "english": "{0:Glory to you, }{4:cakora bird }{3:to the moon }{1:of Maheśa’s }{2:face!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -232,11 +232,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya gajabadana ṣaḍānana mātā",
-    "english": "{0:Hail, }{3:mother }{1:of the elephant-faced }{2:and the six-faced,}",
+    "english": "{0:Glory to you, }{3:mother }{1:of the elephant-faced }{2:and the six-faced,}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -522,23 +522,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya jaya girirāja, jaya girirāja kiśorī",
-    "english": "{0:Hail, }{1:hail, }{2:hail, }{3:mountain king; }{4:hail, }{6:young daughter }{5:of the mountain king!}",
+    "english": "{0:Glory, }{1:glory, }{2:glory! }{3:Mountain king… }{4:Glory to you, }{6:young daughter }{5:of the mountain king!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -550,7 +550,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -617,23 +617,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya jaya giri, jaya girirāja kiśorī",
-    "english": "{0:Hail, }{1:hail, }{2:hail, }{3:mountain; }{4:hail, }{6:young daughter }{5:of the mountain king!}",
+    "english": "{0:Glory, }{1:glory, }{2:glory! }{3:Mountain… }{4:Glory to you, }{6:young daughter }{5:of the mountain king!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -645,7 +645,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -860,23 +860,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya jaya girirāja kiśorī jaya mahesa mukha canda cakorī",
-    "english": "{0:Hail, }{1:hail, }{2:hail, }{4:young daughter }{3:of the mountain king; }{5:hail, }{9:cakora bird }{8:to the moon }{6:of Maheśa’s }{7:face!}",
+    "english": "{0:Glory, }{1:glory, }{2:glory to you, }{4:young daughter }{3:of the mountain king; }{5:glory to you, }{9:cakora bird }{8:to the moon }{6:of Maheśa’s }{7:face!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -894,7 +894,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -955,23 +955,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya jaya girirāja",
-    "english": "{0:Hail, }{1:hail, }{2:hail, }{3:mountain king!}",
+    "english": "{0:Glory, }{1:glory, }{2:glory! }{3:Mountain king…}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },

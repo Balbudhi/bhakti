@@ -1933,15 +1933,15 @@ window.SONG_LINES = {
   "l28": {
     "source": "जय जय शिव शम्भो",
     "roman": "jay jay śiva śambho",
-    "english": "{0:Hail}, {1:hail}, {2:Śiva}-{3:Śambhu}!",
+    "english": "{0:Glory, }{1:glory to }{2:Śiva-}{3:Śambhu!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "śiva",

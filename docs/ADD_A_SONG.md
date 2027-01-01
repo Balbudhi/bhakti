@@ -160,6 +160,31 @@ the current senses first. “Have a word” is listed for scolding, so it cannot
 talk. The dictionaries behind it are local. An old sense can support a choice when the line makes it
 plain. Go beyond them only when one word decides the line and they leave it open.
 
+**What else might a listener hear?** Read the English with the popups closed. Ask who
+speaks, what they want and what familiar expression, joke or allusion comes to mind.
+Read the refrain several times, including each different return. Compare those first
+impressions with the original. Keep discomfort, bodily images and play when they belong
+to the song. Repair distractions that English supplies. Try the rival in the same way.
+Check the popups, grammar notes and the question mark separately, in each edition.
+
+Repeated “Hail” before a person's name can evoke the Nazi salute for an English listener.
+Keep ordinary description and weather images such as “like hail in the monsoon”.
+For जय, decide whether the singer acclaims, greets, wishes victory, reports a triumph or
+invites others to speak. Try “Glory to you” in direct address. Keep each cry. In *jaya
+śubhakāriṇi vijayarūpiṇī* let victory sound twice. In *nā dunīā, jai ho* the answering
+cry interrupts the line. Never let “no” negate the response. In *jayati … jaya*,
+try “he triumphs … triumph!” to keep the common root. Preserve a short *Jai* when
+a tested English alternative loses the prayer’s essential sound. Explain the cry
+on tap and record the rival and independent check under the retention rule below.
+Distinguish names, genuine conquest, blessings and unrelated cries in their own languages.
+
+Use `song.py screen --kind association` to see English warnings, including popups and
+image notes, with return positions and repeat counts. Inspect each passage before
+settling it. Record the decision, what an English listener could hear and the strongest
+rival in the private reading. Review a hold when its evidence is available. A warning
+alone never licenses replacement. A change to an affected return, its neighbors,
+meanings, note or warning rules reopens this check.
+
 **Small words.** *Nī*, *go*, *re*, *to*, *zarā* carry the tone and seldom have an English word of their
 own. Let English show them through word order, stress, or a word such as just, even, anyway or ever,
 and link them there. “Come, O Mother, let us talk, just the two of us” is close because of “just the
@@ -194,8 +219,9 @@ used in two senses (*hār*, a defeat and a garland), a word heard inside another
 repeated word that lost its echo, and English the dictionary warns against. Read each hit in its
 verse. Most are fine. For a real play, check both meanings in that language's own dictionary, then
 choose between the line, the popup and the question mark. When every hit has been read, run
-`song.py screen SLUG --settle`. A settled hit returns only if its words or its English change, so no
-line is read twice.
+`song.py screen SLUG --settle`. A change to the words or English reopens the hit.
+The association check also reopens it for changes in the surrounding passage,
+returns, notes or applicable English choices.
 
 **Read what is known first.** The song's earlier private reviews are listed for Bhakti in the Vidyā
 research index. Then use the closest original in the local library. Look further only if both are
@@ -540,6 +566,13 @@ python3 scripts/song.py amend --inspect SLUG
 python3 scripts/song.py amend /private/review.json
 python3 scripts/song.py amend --apply /private/review.json
 ```
+
+For a spoken correction first [review the recording boundary](#recording-boundaries),
+including every cue and answer, and record the reason and current fingerprint in
+`data/spoken-passages.json`. Run the three commands above for these songs separately,
+adding `--spoken-review` to each. Inspection binds the separate decision and the
+whole reader, including gloss-only changes. Supply line evidence for the speech too.
+An ordinary amendment still rejects spoken edits.
 
 Several slugs or files can go together. Every mode checks the selected
 readers against the song contract. A popup must explain its word. For

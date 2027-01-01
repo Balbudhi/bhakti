@@ -11996,7 +11996,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "janano janajanmādiḥ prītimān nītimān dhavaḥ",
-    "english": "{0:the birth-giver, }{3:origin }{2:of the birth }{1:of creatures, }{4:full of love, }{5:full of right counsel, }{6:the husband,}",
+    "english": "{0:he who gives birth, }{3:origin }{2:of the birth }{1:of creatures, }{4:full of love, }{5:full of right counsel, }{6:the husband,}",
     "words": [
       {
         "roman": "janano",

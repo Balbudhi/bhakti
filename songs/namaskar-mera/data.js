@@ -848,11 +848,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya tryambakeśvara jaya ho mahākāla",
-    "english": "{0:hail }{1:Tryambakeśvara, }{2:hail }{3:to }{4:Mahākāla,}",
+    "english": "{0:glory to }{1:Tryambakeśvara, }{2:glory }{3:to }{4:Mahākāla,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -864,7 +864,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -996,11 +996,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya sūrya candrā jaya navagrahoṃ kī",
-    "english": "{0:hail }{1:Sun }{2:and Moon, }{3:hail }{4,5:to the nine planets,}",
+    "english": "{0:glory to }{1:Sun }{2:and Moon, }{3:glory }{4,5:to the nine planets,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1018,7 +1018,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1144,11 +1144,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya vaiṣṇo devī jaya bhadrakālī",
-    "english": "{0:hail }{1:Vaiṣṇo }{2:Devī, }{3:hail }{4:Bhadrakālī,}",
+    "english": "{0:glory to }{1:Vaiṣṇo }{2:Devī, }{3:glory to }{4:Bhadrakālī,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1166,7 +1166,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1215,11 +1215,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya lakṣmī mātā he dīnanāthā",
-    "english": "{0:hail }{2:Mother }{1:Lakṣmī, }{3:O }{4:Lord of the poor,}",
+    "english": "{0:glory to }{2:Mother }{1:Lakṣmī, }{3:O }{4:Lord of the poor,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1292,11 +1292,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya ho bhavānī jaya kālī mātā",
-    "english": "{0:hail }{1:to }{2:Bhavānī, }{3:hail }{5:Mother }{4:Kālī,}",
+    "english": "{0:glory }{1:to }{2:Bhavānī, }{3:glory to }{5:Mother }{4:Kālī,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1314,7 +1314,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1369,11 +1369,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya durge mātā he dīnanāthā",
-    "english": "{0:hail }{2:Mother }{1:Durgā, }{3:O }{4:Lord of the poor,}",
+    "english": "{0:glory to }{2:Mother }{1:Durgā, }{3:O }{4:Lord of the poor,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1428,11 +1428,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya jñānarājā nivṛttināthā",
-    "english": "{0:hail }{1:Jñānarāja }{2:and Nivṛttinātha,}",
+    "english": "{0:glory to }{1:Jñānarāja }{2:and Nivṛttinātha,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1599,11 +1599,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya rāmadāsā he dīnanāthā",
-    "english": "{0:hail }{1:Rāmadāsa, }{2:O }{3:Lord of the poor,}",
+    "english": "{0:glory to }{1:Rāmadāsa, }{2:O }{3:Lord of the poor,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1670,11 +1670,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya ho jalārāma jaya ho tukārāma",
-    "english": "{0:hail }{1:to }{2:Jalārāma, }{3:hail }{4:to }{5:Tukārāma,}",
+    "english": "{0:glory }{1:to }{2:Jalārāma, }{3:glory }{4:to }{5:Tukārāma,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1692,7 +1692,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1741,11 +1741,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya dhūnīvāle he dīnanāthā",
-    "english": "{0:hail }{1:Dhūnīvāle, }{2:O }{3:Lord of the poor,}",
+    "english": "{0:glory to }{1:Dhūnīvāle, }{2:O }{3:Lord of the poor,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1812,11 +1812,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya santa mīrā jaya ho kabīrā",
-    "english": "{0:hail }{1:the saint }{2:Mīrā, }{3:hail }{4:to }{5:Kabīra,}",
+    "english": "{0:glory to }{1:the saint }{2:Mīrā, }{3:glory }{4:to }{5:Kabīra,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1834,7 +1834,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1883,11 +1883,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya tulasīdāsā he ekanāthā",
-    "english": "{0:hail }{1:Tulasīdāsa, }{2:O }{3:Ekanātha,}",
+    "english": "{0:glory to }{1:Tulasīdāsa, }{2:O }{3:Ekanātha,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2001,11 +2001,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya puṇḍalīkā he dīnanāthā",
-    "english": "{0:hail }{1:Puṇḍalīka, }{2:O }{3:Lord of the poor.}",
+    "english": "{0:glory to }{1:Puṇḍalīka, }{2:O }{3:Lord of the poor.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2236,7 +2236,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya!",
-        "gloss": "victory, hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       }

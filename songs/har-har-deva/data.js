@@ -173,11 +173,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya trinaina jaga vandana gaṇeśa",
-    "english": "{0:Hail, }{1:Three-Eyed One, }{2,3:revered by the world, }{4:Gaṇeśa!}",
+    "english": "{0:Glory to you, }{1:Three-Eyed One, }{2,3:revered by the world, }{4:Gaṇeśa!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail, victory to",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

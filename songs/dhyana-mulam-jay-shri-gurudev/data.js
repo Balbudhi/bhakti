@@ -344,11 +344,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay śrī gurudev āe āpkī śaraṇ meṃ",
-    "english": "{0:Hail, }{1:Śrī }{2:Gurudev! }{3:We have come }{6:to }{4:you }{5:for refuge.}",
+    "english": "{0:Glory to you, }{1:Śrī }{2:Gurudev! }{3:We have come }{6:to }{4:you }{5:for refuge.}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -440,11 +440,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay śrī gurudev āe āpke śaraṇ meṃ",
-    "english": "{0:Hail, }{1:Śrī }{2:Gurudev! }{3:We have come }{6:to }{4:you }{5:for refuge.}",
+    "english": "{0:Glory to you, }{1:Śrī }{2:Gurudev! }{3:We have come }{6:to }{4:you }{5:for refuge.}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -986,17 +986,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay jay sāīṃ rām",
-    "english": "{0:Hail, }{1:hail }{2:Sāī }{3:Rāma!}",
+    "english": "{0:Glory, }{1:glory to you, }{2:Sāī }{3:Rāma!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -151,7 +151,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail!",
+        "gloss": "victory, a cry of acclaim",
         "sourceTokenIndex": 4
       }
     ],
@@ -1448,7 +1448,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Rūp kaī, jai ho, rūp kaī, jai ho, rūp kaī dhardī e",
-    "english": "{1:Many }{0:forms, }{2,3:victory! }{5:Many }{4:forms, }{6,7:victory! }{9:Many }{8:forms }{10,11:she takes.}",
+    "english": "{1:Many }{0:forms—}{2,3:“Glory to her!”—}{5:many }{4:forms—}{6,7:“Glory to her!”—}{9:many }{8:forms }{10,11:she takes.}",
     "words": [
       {
         "roman": "Rūp",
@@ -1462,7 +1462,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail!",
+        "gloss": "glory, a cry of praise",
         "sourceTokenIndex": 2
       },
       {
@@ -1482,7 +1482,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail!",
+        "gloss": "glory, a cry of praise",
         "sourceTokenIndex": 2
       },
       {
@@ -2147,7 +2147,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Ho rakṣā, jai ho, ho rakṣā, jai ho, ho rakṣā kardī e",
-    "english": "{0:Oh, }{1:protection, }{2,3:victory! }{4:Oh, }{5:protection, }{6,7:victory! }{8:Oh, }{10,11:she gives }{9:protection.}",
+    "english": "{0:Oh, }{1:protection—}{2,3:“Glory to her!”—}{4:oh, }{5:protection—}{6,7:“Glory to her!”—}{8:oh, }{10,11:she gives }{9:protection.}",
     "words": [
       {
         "roman": "Ho",
@@ -2161,7 +2161,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail!",
+        "gloss": "glory, a cry of praise",
         "sourceTokenIndex": 2
       },
       {
@@ -2181,7 +2181,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail!",
+        "gloss": "glory, a cry of praise",
         "sourceTokenIndex": 2
       },
       {
@@ -2525,12 +2525,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail!",
+        "gloss": "victory, a cry of acclaim",
         "sourceTokenIndex": 5
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail!",
+        "gloss": "victory, a cry of acclaim",
         "sourceTokenIndex": 5
       },
       {
@@ -2658,12 +2658,12 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail!",
+        "gloss": "victory, a cry of acclaim",
         "sourceTokenIndex": 5
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail!",
+        "gloss": "victory, a cry of acclaim",
         "sourceTokenIndex": 5
       },
       {
@@ -3156,7 +3156,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Nā dunīā, jai ho, nā dunīā, jai ho, nā dunīā ḍardī e",
-    "english": "{1:the world }{0:has no… }{2,3:victory! }{5:The world }{4:has no… }{6,7:victory! }{9:The world }{8,11:has no }{10:fear.}",
+    "english": "{1:the world }{0:is not—}{2,3:“Glory to her!”—}{5:the world }{4:is not—}{6,7:“Glory to her!”—}{9:the world }{8,11:is not }{10:afraid.}",
     "words": [
       {
         "roman": "Nā",
@@ -3170,7 +3170,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail!",
+        "gloss": "glory, a cry of praise",
         "sourceTokenIndex": 2
       },
       {
@@ -3190,7 +3190,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail!",
+        "gloss": "glory, a cry of praise",
         "sourceTokenIndex": 2
       },
       {
@@ -3744,7 +3744,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jadõ ih, jai ho, jadõ ih, jai ho, jadõ ih laṛdī e",
-    "english": "{0:when }{1:she… }{2,3:victory! }{4:When }{5:she… }{6,7:victory! }{8:When }{9:she }{10,11:fights.}",
+    "english": "{0:when }{1:she—}{2,3:“Victory to her!”—}{4:when }{5:she—}{6,7:“Victory to her!”—}{8:when }{9:she }{10,11:fights.}",
     "words": [
       {
         "roman": "Jadõ",
@@ -3758,7 +3758,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail!",
+        "gloss": "victory, a cry of acclaim",
         "sourceTokenIndex": 2
       },
       {
@@ -3778,7 +3778,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail!",
+        "gloss": "victory, a cry of acclaim",
         "sourceTokenIndex": 2
       },
       {
@@ -4354,7 +4354,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Caman nā, jai ho, Caman nā, jai ho, Caman nā ḍardī e",
-    "english": "{0:Caman, }{1:no… }{2,3:victory! }{4:Caman, }{5:no… }{6,7:victory! }{8:Caman, }{11:she has }{9:no }{10:fear.}",
+    "english": "{0:Caman, }{1:no—}{2,3:“Glory to her!”—}{4:Caman, }{5:no—}{6,7:“Glory to her!”—}{8:Caman, }{11:she has }{9:no }{10:fear.}",
     "words": [
       {
         "roman": "Caman",
@@ -4368,7 +4368,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail!",
+        "gloss": "glory, a cry of praise",
         "sourceTokenIndex": 2
       },
       {
@@ -4388,7 +4388,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail!",
+        "gloss": "glory, a cry of praise",
         "sourceTokenIndex": 2
       },
       {

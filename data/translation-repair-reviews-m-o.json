@@ -57917,7 +57917,7 @@
     "namaskar-mera": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Lyrics, audio and timing preserved; English limited to separately recorded owner-requested compound-name corrections. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English changes limited to the exact owner-requested compound-name corrections recorded in the dated name review; semantic features retained after passage comparison. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. The repeated salutation to Sāī frames the Nātha teachers and other named figures. Preserve each call and the flower offering. The praise leaves the nature of ultimate liberation and the origin of the Nātha invocation unspecified."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Lyrics, audio and timing preserved; English limited to separately recorded owner-requested compound-name corrections. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English changes limited to the exact owner-requested compound-name corrections recorded in the dated name review; semantic features retained after passage comparison. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. The repeated salutation to Sāī frames the Nātha teachers and other named figures. Preserve each call and the flower offering. The praise leaves the nature of ultimate liberation and the origin of the Nātha invocation unspecified. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return."
       },
       "beforeLines": {
         "yogeshvara": {
@@ -60393,11 +60393,11 @@
             }
           ],
           "roman": "jaya durge mātā he dīnanāthā",
-          "english": "{0:hail }{2:Mother }{1:Durgā, }{3:O }{4:Lord of the poor,}",
+          "english": "{0:glory to }{2:Mother }{1:Durgā, }{3:O }{4:Lord of the poor,}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -60523,11 +60523,11 @@
             }
           ],
           "roman": "jaya lakṣmī mātā he dīnanāthā",
-          "english": "{0:hail }{2:Mother }{1:Lakṣmī, }{3:O }{4:Lord of the poor,}",
+          "english": "{0:glory to }{2:Mother }{1:Lakṣmī, }{3:O }{4:Lord of the poor,}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -60634,7 +60634,7 @@
             },
             {
               "roman": "jaya!",
-              "gloss": "victory, hail",
+              "gloss": "victory, a cry of acclaim",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -60665,11 +60665,11 @@
             }
           ],
           "roman": "jaya jñānarājā nivṛttināthā",
-          "english": "{0:hail }{1:Jñānarāja }{2:and Nivṛttinātha,}",
+          "english": "{0:glory to }{1:Jñānarāja }{2:and Nivṛttinātha,}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -60777,11 +60777,11 @@
             }
           ],
           "roman": "jaya puṇḍalīkā he dīnanāthā",
-          "english": "{0:hail }{1:Puṇḍalīka, }{2:O }{3:Lord of the poor.}",
+          "english": "{0:glory to }{1:Puṇḍalīka, }{2:O }{3:Lord of the poor.}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -60913,11 +60913,11 @@
             }
           ],
           "roman": "jaya vaiṣṇo devī jaya bhadrakālī",
-          "english": "{0:hail }{1:Vaiṣṇo }{2:Devī, }{3:hail }{4:Bhadrakālī,}",
+          "english": "{0:glory to }{1:Vaiṣṇo }{2:Devī, }{3:glory to }{4:Bhadrakālī,}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -60935,7 +60935,7 @@
             },
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -61156,11 +61156,11 @@
             }
           ],
           "roman": "jaya ho bhavānī jaya kālī mātā",
-          "english": "{0:hail }{1:to }{2:Bhavānī, }{3:hail }{5:Mother }{4:Kālī,}",
+          "english": "{0:glory }{1:to }{2:Bhavānī, }{3:glory to }{5:Mother }{4:Kālī,}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -61178,7 +61178,7 @@
             },
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -61233,11 +61233,11 @@
             }
           ],
           "roman": "jaya tryambakeśvara jaya ho mahākāla",
-          "english": "{0:hail }{1:Tryambakeśvara, }{2:hail }{3:to }{4:Mahākāla,}",
+          "english": "{0:glory to }{1:Tryambakeśvara, }{2:glory }{3:to }{4:Mahākāla,}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -61249,7 +61249,7 @@
             },
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -61369,11 +61369,11 @@
             }
           ],
           "roman": "jaya dhūnīvāle he dīnanāthā",
-          "english": "{0:hail }{1:Dhūnīvāle, }{2:O }{3:Lord of the poor,}",
+          "english": "{0:glory to }{1:Dhūnīvāle, }{2:O }{3:Lord of the poor,}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -61605,11 +61605,11 @@
             }
           ],
           "roman": "jaya rāmadāsā he dīnanāthā",
-          "english": "{0:hail }{1:Rāmadāsa, }{2:O }{3:Lord of the poor,}",
+          "english": "{0:glory to }{1:Rāmadāsa, }{2:O }{3:Lord of the poor,}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -61723,11 +61723,11 @@
             }
           ],
           "roman": "jaya tulasīdāsā he ekanāthā",
-          "english": "{0:hail }{1:Tulasīdāsa, }{2:O }{3:Ekanātha,}",
+          "english": "{0:glory to }{1:Tulasīdāsa, }{2:O }{3:Ekanātha,}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -61912,11 +61912,11 @@
             }
           ],
           "roman": "jaya sūrya candrā jaya navagrahoṃ kī",
-          "english": "{0:hail }{1:Sun }{2:and Moon, }{3:hail }{4,5:to the nine planets,}",
+          "english": "{0:glory to }{1:Sun }{2:and Moon, }{3:glory }{4,5:to the nine planets,}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -61934,7 +61934,7 @@
             },
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -62113,11 +62113,11 @@
             }
           ],
           "roman": "jaya ho jalārāma jaya ho tukārāma",
-          "english": "{0:hail }{1:to }{2:Jalārāma, }{3:hail }{4:to }{5:Tukārāma,}",
+          "english": "{0:glory }{1:to }{2:Jalārāma, }{3:glory }{4:to }{5:Tukārāma,}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -62135,7 +62135,7 @@
             },
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -62196,11 +62196,11 @@
             }
           ],
           "roman": "jaya santa mīrā jaya ho kabīrā",
-          "english": "{0:hail }{1:the saint }{2:Mīrā, }{3:hail }{4:to }{5:Kabīra,}",
+          "english": "{0:glory to }{1:the saint }{2:Mīrā, }{3:glory }{4:to }{5:Kabīra,}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -62218,7 +62218,7 @@
             },
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -62302,34 +62302,34 @@
         "he-bhakta-vatsala-dinanatha": "Current whole-song reading: Repair literal syntax or collocation while preserving the image and source sense. Same sung words; clearer, more natural English from the checked word meanings.",
         "he-bhakta-vatsala-onkara": "Current whole-song reading: Repair literal syntax or collocation while preserving the image and source sense. Same sung words; clearer, more natural English from the checked word meanings.",
         "hanuman-rakshak": " Name-popup review 2026-12-06: 0 Lord Hanumān, the one with prominent jaws and devoted helper of Rāma → having prominent jaws; devoted helper of Rāma; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "jai-durge-mata": " Name-popup review 2026-12-06: 1 Durga (the unassailable mother, vocative) → O inaccessible one; protective Goddess; Durgā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "jai-durge-mata": "Name-popup review 2026-12-06: 1 Durga (the unassailable mother, vocative) → O inaccessible one; protective Goddess; Durgā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 27, “jaya”. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return.",
         "datta-digambar": " Name-popup review 2026-12-06: 0 “the given one”; Dattātreya, revered teacher-deity → given one; Divine Teacher; Dattātreya; 2 Śrīpāda Vallabha, revered as an incarnation of Dattātreya → auspicious feet; Śrīpāda Vallabha, Dattātreya’s incarnation. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "jai-lakshmi-mata": " Name-popup review 2026-12-06: 1 goddess of flourishing and fortune → good fortune; Goddess of prosperity; Lakṣmī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "closing-jaikara": " Name-popup review 2026-12-06: 2 Lord Sai → master and protector; Śirḍī Sāī Bābā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "jai-jnanaraja": " Name-popup review 2026-12-06: 1 King of Knowledge (Sant Dnyaneshwar) → King of Knowledge; saint Jñāneśvara. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Follow-up contextual name review: Sant Nivruttinath (Jnaneshwar's elder brother and guru) → O Master of Renunciation; Jñāneśvara’s elder brother and guru; Nivṛttinātha. MW निवृत्ति p560.2 entry121613: ceasing from worldly acts; नाथ p534.3 entry116030: master/lord. Compound nivṛtti+nātha; vocative -ā. Existing brother/guru identity retained; the following Sopānadeva invocation confirms the Marathi saint group. Local witness: Monier-Williams, Sanskrit-English Dictionary (mw.json) Explicit owner follow-up: Source ज्ञानराजा निवृत्तिनाथा and existing IAST word map; repairs English misspellings Jnānarāja/Nivruttinatha without altering meaning. Same sung words; clearer, more natural English from the checked word meanings.",
+        "jai-lakshmi-mata": "Name-popup review 2026-12-06: 1 goddess of flourishing and fortune → good fortune; Goddess of prosperity; Lakṣmī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 24, “jaya”. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return.",
+        "closing-jaikara": "Name-popup review 2026-12-06: 2 Lord Sai → master and protector; Śirḍī Sāī Bābā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 47, “jaya!”. Responsive victory calls and invocations belong to the worship itself.",
+        "jai-jnanaraja": "Name-popup review 2026-12-06: 1 King of Knowledge (Sant Dnyaneshwar) → King of Knowledge; saint Jñāneśvara. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Follow-up contextual name review: Sant Nivruttinath (Jnaneshwar's elder brother and guru) → O Master of Renunciation; Jñāneśvara’s elder brother and guru; Nivṛttinātha. MW निवृत्ति p560.2 entry121613: ceasing from worldly acts; नाथ p534.3 entry116030: master/lord. Compound nivṛtti+nātha; vocative -ā. Existing brother/guru identity retained; the following Sopānadeva invocation confirms the Marathi saint group. Local witness: Monier-Williams, Sanskrit-English Dictionary (mw.json) Explicit owner follow-up: Source ज्ञानराजा निवृत्तिनाथा and existing IAST word map; repairs English misspellings Jnānarāja/Nivruttinatha without altering meaning. Same sung words; clearer, more natural English from the checked word meanings. At 29, “jaya”. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return.",
         "omkara-rupi": " Name-popup review 2026-12-06: 3 Lord Sai (vocative) → O master and protector; Śirḍī Sāī Bābā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The refrain calls on Śrī Sāīnātha by name as does the final acclamation of this hymn.",
-        "jai-pundalika": " Name-popup review 2026-12-06: 1 Bhakta Pundalika (the foremost devotee of Lord Vithoba) → devotee of Viṭṭhala; Puṇḍalīka. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "jai-pundalika": "Name-popup review 2026-12-06: 1 Bhakta Pundalika (the foremost devotee of Lord Vithoba) → devotee of Viṭṭhala; Puṇḍalīka. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 42, “jaya”. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return.",
         "mata-pita-tum": " Name-popup review 2026-12-06: 4 Lord of Pandharpur (Lord Vitthala / Vithoba) → Lord of Paṇḍharpur; Viṭṭhala, Kṛṣṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The prayer to Viṭṭhala alternates Paṇḍharīnātha with Sāīnātha. Compare doi-kar-teka-hei-matha, the lamp offered to each in immediate succession, and namaskar-mera, just after Puṇḍalīka.",
-        "jai-vaishno-devi": " Name-popup review 2026-12-06: 1 mountain goddess worshipped at Katra → Goddess of the Vaiṣṇo Devī shrine at Katra; 4 auspicious, protective Kali → auspicious dark one; protective Goddess; Bhadrakālī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "jai-vaishno-devi": "Name-popup review 2026-12-06: 1 mountain goddess worshipped at Katra → Goddess of the Vaiṣṇo Devī shrine at Katra; 4 auspicious, protective Kali → auspicious dark one; protective Goddess; Bhadrakālī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 23, “jaya jaya”. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return.",
         "hari-om-ganesha": " Name-popup review 2026-12-06: 0 Hari, a name of Viṣṇu/Kṛṣṇa, the Lord who removes evil and sin → remover of evil and suffering; Viṣṇu/Kṛṣṇa; 3 Hari, a name of Viṣṇu/Kṛṣṇa, the Lord who removes evil and sin → remover of evil and suffering; Viṣṇu/Kṛṣṇa; 5 Śiva as the auspicious maker of good → giver of well-being; Śiva; 2 O Gaṇeśa, lord of Śiva’s attendant hosts and remover of obstacles → O Lord of the attendant hosts; remover of obstacles; Gaṇeśa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "hari-om-brahma": " Name-popup review 2026-12-06: 0 Hari, a name of Viṣṇu/Kṛṣṇa, the Lord who removes evil and sin → remover of evil and suffering; Viṣṇu/Kṛṣṇa; 3 Hari, a name of Viṣṇu/Kṛṣṇa, the Lord who removes evil and sin → remover of evil and suffering; Viṣṇu/Kṛṣṇa; 5 deity who preserves cosmic order → all-pervading one; preserver of cosmic order; Viṣṇu. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "jai-ho-bhavani": " Name-popup review 2026-12-06: 2 she who belongs to Bhava (Śiva); epithet of Pārvatī → consort of Bhava (Śiva); Pārvatī; 4 the dark one; fierce form of the Goddess → dark one; fierce Goddess; Kālī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "jai-tryambakeshvar": " Name-popup review 2026-12-06: 1 Trimbakeshwar (the three-eyed Lord Shiva jyotirlinga) → three-eyed Lord; Śiva of Tryambakeśvara; 4 the Great Time / Lord Shiva at Ujjain → Great Time; Śiva of Ujjayinī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "jai-ho-bhavani": "Name-popup review 2026-12-06: 2 she who belongs to Bhava (Śiva); epithet of Pārvatī → consort of Bhava (Śiva); Pārvatī; 4 the dark one; fierce form of the Goddess → dark one; fierce Goddess; Kālī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 26, “jaya jaya”. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return.",
+        "jai-tryambakeshvar": "Name-popup review 2026-12-06: 1 Trimbakeshwar (the three-eyed Lord Shiva jyotirlinga) → three-eyed Lord; Śiva of Tryambakeśvara; 4 the Great Time / Lord Shiva at Ujjain → Great Time; Śiva of Ujjayinī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 17, “jaya jaya”. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return.",
         "om-guru-nanak": " Name-popup review 2026-12-06: 4 the saint of Shegaon → elephant-faced; saint Gajānana of Śegā̃v. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "jai-dhunivale": " Name-popup review 2026-12-06: 1 Dhuniwale (Dhuniwale Dadaji / keeper of the sacred fire) → keeper of the sacred fire; Dhūnīvāle Dādājī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "jai-dhunivale": "Name-popup review 2026-12-06: 1 Dhuniwale (Dhuniwale Dadaji / keeper of the sacred fire) → keeper of the sacred fire; Dhūnīvāle Dādājī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 36, “jaya”. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return.",
         "namaskar-mera": " Name-popup review 2026-12-06: 3 Lord Sai (vocative/dative target of salutation) → O master and protector; Śirḍī Sāī Bābā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The refrain calls on Śrī Sāīnātha by name as does the final acclamation of this hymn.",
         "shri-ram-sita": " Name-popup review 2026-12-06: 1 Rāma, the delightful one; Viṣṇu’s avatāra and husband of Sītā → delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra; 2 Sītā, Rāma’s consort; furrow, recalling her emergence from the ploughed earth → furrow; Rāma’s wife; Sītā; 4 O Kṛṣṇa, the dark-hued lord → O dark-hued one; Cowherd Lord; Kṛṣṇa; 3 protector of cows; epithet of Kṛṣṇa → protector of cows; Kṛṣṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "maya-machhindar": "Follow-up contextual name review: Matsyendranath (Machhindranath) → Lord of Fishes; Nātha teacher Matsyendranātha. Regional Machindara/Macchindra corresponds to Matsyendra, already identified in gloss. MW मत्स्य p776.3 entry170215: fish; मत्स्येन्द्र pp776–777 entries170301–2: yoga teacher; indra as compound lord/chief. Paired with Gorakṣanātha in exact source. Local witness: Monier-Williams, Sanskrit-English Dictionary (mw.json) Follow-up contextual name review: Lord Gorakshanatha (Gorakhnath) → O cow-protecting Lord; Nātha teacher Gorakṣanātha. MW गोरक्ष p366.2 entries75057–61: tending/protecting cattle, cowherd, author; गोरक्षनाथ entry75078 author of Gorakṣaśataka; नाथ lord. Preserve vocative and existing teacher identity paired with Matsyendra. Local witness: Monier-Williams, Sanskrit-English Dictionary (mw.json) Same sung words; clearer, more natural English from the checked word meanings. The sequence of teachers gives the full name Gorakṣanātha alongside Matsyendra. Hindi Śabdasāgara, गोरखनाथ, gives the Sanskrit form गोरक्षनाथ. Māyā Machindara is an invocation paired with Gorakṣanātha. The Gorakhpanthi performer account Ramta Jogi, Behta Paani likewise invokes Jai Maya Machindar after identifying Gorakhnath’s teacher. Preserve the regional call, the established Matsyendranātha identity and the following name. No tale is specified.",
-        "jai-ramdasa": " Follow-up contextual name review: Sant Ramdasa (Samarth Ramdas) → O servant of Rāma; saint Samartha Rāmadāsa. Rāma+dāsa; MW दास p477.1 entry101304 servant. Existing Samarth Ramdas identity preserved, independently invoked in jaya line among saints. Local witness: Monier-Williams, Sanskrit-English Dictionary (mw.json) Same sung words; clearer, more natural English from the checked word meanings.",
+        "jai-ramdasa": "Follow-up contextual name review: Sant Ramdasa (Samarth Ramdas) → O servant of Rāma; saint Samartha Rāmadāsa. Rāma+dāsa; MW दास p477.1 entry101304 servant. Existing Samarth Ramdas identity preserved, independently invoked in jaya line among saints. Local witness: Monier-Williams, Sanskrit-English Dictionary (mw.json) Same sung words; clearer, more natural English from the checked word meanings. At 33, “jaya”. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return.",
         "guru-nityananda": " Follow-up contextual name review: Bhagavan Nityananda (of Ganeshpuri) → O eternal bliss; teacher Nityānanda of Gaṇeśpurī. MW नित्यानन्द p547.3 entry119349 explicitly eternal happiness. Existing Ganeshpuri identity retained in the independently invoked Guru Nityananda line; no deity inference. Local witness: Monier-Williams, Sanskrit-English Dictionary (mw.json) Same sung words; clearer, more natural English from the checked word meanings.",
-        "jai-tulsidasa": " Follow-up contextual name review: Sant Eknath (or Lord of Oneness) → having one master; saint Ekanātha. MW एकनाथ p228.2 entry44998 explicitly having one master, name of an author. Replaces unsupported alternative Lord of Oneness. Preceding he supplies O separately; saint invocation sequence establishes personal-name reading. Local witness: Monier-Williams, Sanskrit-English Dictionary (mw.json) Follow-up contextual name review: Sant Tulsidas (author of the Ramcharitmanas) → O servant of Tulasī, the holy basil; saint Tulasīdāsa. Transparent Tulasī+dāsa: MW तुलसी p451.3 entry95084 holy basil venerated by Vaiṣṇavas; दास p477.1 entry101304 servant. Existing poet identity retained; exact source below verifies signature/named devotion. No source/English/grammatical role changed. Local witness: Monier-Williams, Sanskrit-English Dictionary (mw.json) Same sung words; clearer, more natural English from the checked word meanings.",
+        "jai-tulsidasa": "Follow-up contextual name review: Sant Eknath (or Lord of Oneness) → having one master; saint Ekanātha. MW एकनाथ p228.2 entry44998 explicitly having one master, name of an author. Replaces unsupported alternative Lord of Oneness. Preceding he supplies O separately; saint invocation sequence establishes personal-name reading. Local witness: Monier-Williams, Sanskrit-English Dictionary (mw.json) Follow-up contextual name review: Sant Tulsidas (author of the Ramcharitmanas) → O servant of Tulasī, the holy basil; saint Tulasīdāsa. Transparent Tulasī+dāsa: MW तुलसी p451.3 entry95084 holy basil venerated by Vaiṣṇavas; दास p477.1 entry101304 servant. Existing poet identity retained; exact source below verifies signature/named devotion. No source/English/grammatical role changed. Local witness: Monier-Williams, Sanskrit-English Dictionary (mw.json) Same sung words; clearer, more natural English from the checked word meanings. At 39, “jaya”. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return.",
         "kaivalya-data": "Same sung words; clearer, more natural English from the checked word meanings. दाता makes कैवल्य a gift in this litany of praise. Caturvedī कैवल्य and Śabdasāgara sense 2 support final liberation. No further description of the Self appears here.",
         "namo-namastu": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "jai-surya-chandra": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "jai-surya-chandra": "Same sung words; clearer, more natural English from the checked word meanings. At 20, “jaya jaya”. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return.",
         "shri-ganga-jamuna": "Same sung words; clearer, more natural English from the checked word meanings.",
         "sopandeva": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "jai-ho-jalaram": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "jai-sant-mira": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "jai-ho-jalaram": "Same sung words; clearer, more natural English from the checked word meanings. At 35, “jaya jaya”. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return.",
+        "jai-sant-mira": "Same sung words; clearer, more natural English from the checked word meanings. At 38, “jaya jaya”. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return.",
         "pushpanjali-charanon-men": "Same sung words; clearer, more natural English from the checked word meanings."
       },
       "featureDispositions": [
@@ -91935,7 +91935,7 @@
     "maa-ne-raunkan-lagaiyan-kamaal-ho-gaya": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. The lead voice cues a cry of victory and the company supplies it. Keep the named recipient and the audible handoff."
       },
       "beforeLines": {
         "ral-ke-khushiyan-manaiyan-kamaal-ho-gaya": {
@@ -98520,7 +98520,7 @@
             },
             {
               "roman": "jai",
-              "gloss": "victory; hail!",
+              "gloss": "victory, a cry of acclaim",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -98550,7 +98550,7 @@
           "words": [
             {
               "roman": "jai",
-              "gloss": "victory; hail!",
+              "gloss": "victory, a cry of acclaim",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -99173,8 +99173,8 @@
         "maa-ne-raunkan": " Name-popup review 2026-12-06: 0 Mother; the Goddess addressed as mother → Mother; Goddess. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "maa-de-dar-te-o-nihal-ho-gaya": " Name-popup review 2026-12-06: 0 Mother; the Goddess addressed as mother → Mother; Goddess. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "jaikara-jagdiyan-jotan-wali-da": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "bol-saache-darbar-ki-jai": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "jai-ho": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "bol-saache-darbar-ki-jai": "Same sung words; clearer, more natural English from the checked word meanings. At 2, “jai”. The lead voice cues a cry of victory and the company supplies it. Keep the named recipient and the audible handoff.",
+        "jai-ho": "Same sung words; clearer, more natural English from the checked word meanings. At 8, “jai”. The lead voice cues a cry of victory and the company supplies it. Keep the named recipient and the audible handoff.",
         "laal-rang-de-ban-ke-pakke-aaye-bhagat-pyaare": "Same sung words; clearer, more natural English from the checked word meanings.",
         "aaye-bhagat-pyaare-aaye-bhagat-pyaare": "Same sung words; clearer, more natural English from the checked word meanings.",
         "dhol-de-agge-bhangre-pa-ke-khushiyan-manaunde-saare": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -100678,7 +100678,7 @@
     "mahavir-hanuman-gosain": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Correct the English tap links while keeping the words, their meanings and the visible translation intact."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Correct the English tap links while keeping the words, their meanings and the visible translation intact. Praise turns into an urgent personal plea. Keep the hearer present through the turn to mercy."
       },
       "beforeLines": {
         "refrain-tumhari-yaad": {
@@ -102454,23 +102454,23 @@
             }
           ],
           "roman": "jaya jaya jaya bajaraṅga balī",
-          "english": "{0:Hail, }{1:hail, }{2:hail, }{3:Bajaraṅga }{4:Balī!}",
+          "english": "{0:Glory, }{1:glory, }{2:glory to you, }{3:Bajaraṅga }{4:Balī!}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "jaya",
-              "gloss": "hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "jaya",
-              "gloss": "hail",
+              "gloss": "glory to you",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -102525,23 +102525,23 @@
             }
           ],
           "roman": "jaya jaya jaya hanumāna gusāī̃",
-          "english": "{0:Hail, }{1:hail, }{2:hail, }{4:Master }{3:Hanumān!}",
+          "english": "{0:Glory, }{1:glory, }{2:glory to you, }{4:Master }{3:Hanumān!}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "jaya",
-              "gloss": "hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "jaya",
-              "gloss": "hail",
+              "gloss": "glory to you",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -102584,11 +102584,11 @@
             }
           ],
           "roman": "jaya śrī hanumāna,",
-          "english": "{0:Hail, }{1:Śrī }{2:Hanumān,}",
+          "english": "{0:Glory to you, }{1:Śrī }{2:Hanumān,}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "hail",
+              "gloss": "glory to you",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -102755,17 +102755,17 @@
             }
           ],
           "roman": "jaya jaya śrī hanumāna",
-          "english": "{0:Hail, }{1:hail, }{2:Śrī }{3:Hanumān!}",
+          "english": "{0:Glory, }{1:glory to you, }{2:Śrī }{3:Hanumān!}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "jaya",
-              "gloss": "hail",
+              "gloss": "glory to you",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -103171,12 +103171,12 @@
         "verse1-line-1": " Name-popup review 2026-12-06: 3 Hanumān; Rāma’s monkey devotee; Hanumān means “having prominent jaws” → having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "verse1-line-3": " Name-popup review 2026-12-06: 0 Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful” → delightful; Sītā’s husband; Rāma, Viṣṇu’s avatāra. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "verse1-line-5": " Name-popup review 2026-12-06: 3 Hanumān; Rāma’s monkey devotee; Hanumān means “having prominent jaws” → having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "refrain-jai-bajarang": " Name-popup review 2026-12-06: 3 one with adamantine limbs → having adamantine limbs; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Three cries of victory acclaim Bajaraṅga Balī. Hindi Śabdasāgara, बजरंगबली, Hanumān. Retain the meaning of both words in their popups.",
-        "verse2-line-2": " Name-popup review 2026-12-06: 3 monkey-god; son of the Wind; Hanumān means “having prominent jaws” → having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "invoc-lead-1": " Name-popup review 2026-12-06: 2 monkey-god; son of the Wind; Hanumān means “having prominent jaws” → having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "refrain-jai-bajarang": "Name-popup review 2026-12-06: 3 one with adamantine limbs → having adamantine limbs; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Three cries of victory acclaim Bajaraṅga Balī. Hindi Śabdasāgara, बजरंगबली, Hanumān. Retain the meaning of both words in their popups. At 6, “jaya jaya jaya”. Praise turns into an urgent personal plea. Keep the hearer present through the turn to mercy.",
+        "verse2-line-2": "Name-popup review 2026-12-06: 3 monkey-god; son of the Wind; Hanumān means “having prominent jaws” → having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 28, “jaya jaya jaya”. Praise turns into an urgent personal plea. Keep the hearer present through the turn to mercy.",
+        "invoc-lead-1": "Name-popup review 2026-12-06: 2 monkey-god; son of the Wind; Hanumān means “having prominent jaws” → having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 1, “jaya”. Praise turns into an urgent personal plea. Keep the hearer present through the turn to mercy.",
         "verse2-line-5": " Name-popup review 2026-12-06: 0 the auspicious one; deity of transformation → auspicious one; Śiva. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "verse2-line-4": " Name-popup review 2026-12-06: 1 Rāma's consort; Sītā means “furrow” → furrow; Rāma’s wife; Sītā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "chant-jai-jai-shree": " Name-popup review 2026-12-06: 3 monkey-god; son of the Wind; Hanumān means “having prominent jaws” → having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "chant-jai-jai-shree": "Name-popup review 2026-12-06: 3 monkey-god; son of the Wind; Hanumān means “having prominent jaws” → having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 25, “jaya jaya”. Praise turns into an urgent personal plea. Keep the hearer present through the turn to mercy.",
         "intro-doha-chorus-3": " Name-popup review 2026-12-06: 0 son of the wind god → son of the Wind; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "intro-doha-chorus-4": " Name-popup review 2026-12-06: 3 the one who delights / sports (Rāma) → one who delights; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. As in he-dukhbhanjan, Avadh Bihārī names Rāma. The following stanza explicitly calls Hanumān Rāma’s darling.",
         "intro-doha-chorus-1": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -131799,7 +131799,7 @@
     "meri-maa-jagdambe-man-jaye": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. In the Punjabi verse on the cost of love, the obligations of endurance contrast with the description of those who trust Mother. Read the plural opening of the question against the singular opening of the answer and both repetitions of the final clause."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. In the Punjabi verse on the cost of love, the obligations of endurance contrast with the description of those who trust Mother. Read the plural opening of the question against the singular opening of the answer and both repetitions of the final clause. The call to the company and the affection in maiyā jī coexist. Keep the repeated address and the cries echoing through the court."
       },
       "beforeLines": {
         "v1-l4": {
@@ -140553,7 +140553,7 @@
             }
           ],
           "roman": "Jaikārā merī Śerā̃vālī Maiyā jī dā, bol sacce darabār kī jay!",
-          "english": "{0:Raise the cry of victory }{1,5:for my }{2,3,4:revered Mother Śerā̃vālī; }{6:call out: }{9,10:victory to }{7,8:the true court!}",
+          "english": "{0:Raise the cry of victory }{1,5:for my }{2,3,4:dear Mother Śerā̃vālī; }{6:call out: }{9,10:victory to }{7,8:the true court!}",
           "words": [
             {
               "roman": "Jaikārā",
@@ -140581,7 +140581,7 @@
             },
             {
               "roman": "jī",
-              "gloss": "honorable",
+              "gloss": "dear, with affection and respect",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -140696,7 +140696,7 @@
             }
           ],
           "roman": "Jaikārā merī Śerā̃vālī Maiyā jī dā, bol sacce darabār kī jay!",
-          "english": "{0:Raise the cry of victory }{1,5:for my }{2,3,4:revered Mother Śerā̃vālī; }{6:call out: }{9,10:victory to }{7,8:the true court!}",
+          "english": "{0:Raise the cry of victory }{1,5:for my }{2,3,4:dear Mother Śerā̃vālī; }{6:call out: }{9,10:victory to }{7,8:the true court!}",
           "words": [
             {
               "roman": "Jaikārā",
@@ -140724,7 +140724,7 @@
             },
             {
               "roman": "jī",
-              "gloss": "honorable",
+              "gloss": "dear, with affection and respect",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -147546,8 +147546,8 @@
         "v3-l2-rep": "Current whole-song reading: Apply the same idiom to the repeat. Same sung words; clearer, more natural English from the checked word meanings.",
         "v4-l4": "Current whole-song reading: Repair forgotten from the heart while preserving replacement of world by Mother. Same sung words; clearer, more natural English from the checked word meanings.",
         "v4-l4-rep": "Current whole-song reading: Retain the same first-person plural speaker in the repeated line. Same sung words; clearer, more natural English from the checked word meanings.",
-        "jaikara-outro": " Name-popup review 2026-12-06: 2 Lion-Riding → lion-riding Mother; Durgā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Follow-up contextual name review: lion-riding Mother; Durgā → lion-riding Mother; Vaiṣṇo Devī. Use the source-reviewed contextual goddess identity; Ambā/lion-riding alone does not establish a narrower Durgā subject. Same sung words; clearer, more natural English from the checked word meanings. The opening and closing jaikārā name Śerā̃vālī alongside maiyā jī. Preserve the distinct description of Mother riding lions in the middle verse.",
-        "jaikara-intro": " Name-popup review 2026-12-06: 2 Lion-Riding → lion-riding Mother; Durgā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Follow-up contextual name review: lion-riding Mother; Durgā → lion-riding Mother; Vaiṣṇo Devī. Use the source-reviewed contextual goddess identity; Ambā/lion-riding alone does not establish a narrower Durgā subject. Same sung words; clearer, more natural English from the checked word meanings. The opening and closing jaikārā name Śerā̃vālī alongside maiyā jī. Preserve the distinct description of Mother riding lions in the middle verse.",
+        "jaikara-outro": "Name-popup review 2026-12-06: 2 Lion-Riding → lion-riding Mother; Durgā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Follow-up contextual name review: lion-riding Mother; Durgā → lion-riding Mother; Vaiṣṇo Devī. Use the source-reviewed contextual goddess identity; Ambā/lion-riding alone does not establish a narrower Durgā subject. Same sung words; clearer, more natural English from the checked word meanings. The opening and closing jaikārā name Śerā̃vālī alongside maiyā jī. Preserve the distinct description of Mother riding lions in the middle verse. At 80, “jī jay!”. The call to the company and the affection in maiyā jī coexist. Keep the repeated address and the cries echoing through the court.",
+        "jaikara-intro": "Name-popup review 2026-12-06: 2 Lion-Riding → lion-riding Mother; Durgā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Follow-up contextual name review: lion-riding Mother; Durgā → lion-riding Mother; Vaiṣṇo Devī. Use the source-reviewed contextual goddess identity; Ambā/lion-riding alone does not establish a narrower Durgā subject. Same sung words; clearer, more natural English from the checked word meanings. The opening and closing jaikārā name Śerā̃vālī alongside maiyā jī. Preserve the distinct description of Mother riding lions in the middle verse. At 1, “jī jay!”. The call to the company and the affection in maiyā jī coexist. Keep the repeated address and the cries echoing through the court.",
         "refrain-1": "Same sung words; clearer, more natural English from the checked word meanings.",
         "refrain-1-var": "Same sung words; clearer, more natural English from the checked word meanings.",
         "refrain-2": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -147662,7 +147662,7 @@
     "meri-vinti-yahi-hai-maa": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Read complete English; repaired the specific problems recorded below. Every retained semantic feature was reread against its cited source lines; previous reductions are preserved. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines."
+        "reason": "Read complete English; repaired the specific problems recorded below. Every retained semantic feature was reread against its cited source lines; previous reductions are preserved. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Keep the invitation to call out separate from the words acclaimed. The company must still be able to answer."
       },
       "beforeLines": {
         "l015": {
@@ -149570,6 +149570,746 @@
               "text": "बसे",
               "wordIndices": [
                 12
+              ]
+            }
+          ],
+          "sourceLanguage": "hi"
+        },
+        "l025": {
+          "source": "जय जय माँ जय जय माँ मेरी माँ जय जय माँ",
+          "roman": "jay jay mā̃ jay jay mā̃ merī mā̃ jay jay mā̃",
+          "english": "{0:Hail}, {1:hail}, {2:Mother}! {3:Hail}, {4:hail}, {5:Mother}! {6:My} {7:Mother}! {8:Hail}, {9:hail}, {10:Mother}!",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "merī",
+              "gloss": "my"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "मेरी",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                9
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                10
+              ]
+            }
+          ],
+          "sourceLanguage": "hi"
+        },
+        "l026": {
+          "source": "जय जय माँ जय जय माँ मेरी माँ मेरी माँ",
+          "roman": "jay jay mā̃ jay jay mā̃ merī mā̃ merī mā̃",
+          "english": "{0:Hail}, {1:hail}, {2:Mother}! {3:Hail}, {4:hail}, {5:Mother}! {6:My} {7:Mother}! {8:My} {9:Mother}!",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "merī",
+              "gloss": "my"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "merī",
+              "gloss": "my"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "मेरी",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "मेरी",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                9
+              ]
+            }
+          ],
+          "sourceLanguage": "hi"
+        },
+        "l027": {
+          "source": "हो जय जय माँ जय जय माँ मेरी माँ जय जय माँ",
+          "roman": "ho jay jay mā̃ jay jay mā̃ merī mā̃ jay jay mā̃",
+          "english": "{0:O}, {1:hail}, {2:hail}, {3:Mother}! {4:Hail}, {5:hail}, {6:Mother}! {7:My} {8:Mother}! {9:Hail}, {10:hail}, {11:Mother}!",
+          "words": [
+            {
+              "roman": "ho",
+              "gloss": "O; sung exclamation"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "merī",
+              "gloss": "my"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "हो",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "मेरी",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                9
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                10
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                11
+              ]
+            }
+          ],
+          "sourceLanguage": "hi"
+        },
+        "l028": {
+          "source": "हो जय जय माँ",
+          "roman": "ho jay jay mā̃",
+          "english": "{0:O}, {1:hail}, {2:hail}, {3:Mother}!",
+          "words": [
+            {
+              "roman": "ho",
+              "gloss": "O; sung exclamation"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "हो",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "sourceLanguage": "hi"
+        },
+        "l029": {
+          "source": "जय जय माँ",
+          "roman": "jay jay mā̃",
+          "english": "{0:Hail}, {1:hail}, {2:Mother}!",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "sourceLanguage": "hi"
+        },
+        "l030": {
+          "source": "ए बोलो ना जय जय माँ जय जय माँ मेरी माँ जय जय माँ माँ माँ",
+          "roman": "e bolo nā jay jay mā̃ jay jay mā̃ merī mā̃ jay jay mā̃ mā̃ mā̃",
+          "english": "{0:Hey}, {2:do }{1:say}: {3:Hail}, {4:hail}, {5:Mother}! {6:Hail}, {7:hail}, {8:Mother}! {9:My} {10:Mother}! {11:Hail}, {12:hail}, {13:Mother}! {14:Mother}! {15:Mother}!",
+          "words": [
+            {
+              "roman": "e",
+              "gloss": "hey; call for attention"
+            },
+            {
+              "roman": "bolo",
+              "gloss": "say; imperative"
+            },
+            {
+              "roman": "nā",
+              "gloss": "urging particle: do; please"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "merī",
+              "gloss": "my"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "ए",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "बोलो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ना",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "मेरी",
+              "wordIndices": [
+                9
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                10
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                11
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                12
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                13
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                14
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                15
+              ]
+            }
+          ],
+          "sourceLanguage": "hi"
+        },
+        "l031": {
+          "source": "जय जय माँ जय जय माँ जय जय माँ मेरी माँ",
+          "roman": "jay jay mā̃ jay jay mā̃ jay jay mā̃ merī mā̃",
+          "english": "{0:Hail}, {1:hail}, {2:Mother}! {3:Hail}, {4:hail}, {5:Mother}! {6:Hail}, {7:hail}, {8:Mother}! {9:My} {10:Mother}!",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail; victory"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "merī",
+              "gloss": "my"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "मेरी",
+              "wordIndices": [
+                9
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                10
               ]
             }
           ],
@@ -151486,6 +152226,746 @@
             }
           ],
           "sourceLanguage": "hi"
+        },
+        "l025": {
+          "source": "जय जय माँ जय जय माँ मेरी माँ जय जय माँ",
+          "roman": "jay jay mā̃ jay jay mā̃ merī mā̃ jay jay mā̃",
+          "english": "{0:Glory, }{1:glory to you, }{2:Mother! }{3:Glory, }{4:glory to you, }{5:Mother! }{6:My }{7:Mother! }{8:Glory, }{9:glory to you, }{10:Mother!}",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory to you"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory to you"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "merī",
+              "gloss": "my"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory to you"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "मेरी",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                9
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                10
+              ]
+            }
+          ],
+          "sourceLanguage": "hi"
+        },
+        "l026": {
+          "source": "जय जय माँ जय जय माँ मेरी माँ मेरी माँ",
+          "roman": "jay jay mā̃ jay jay mā̃ merī mā̃ merī mā̃",
+          "english": "{0:Glory, }{1:glory to you, }{2:Mother! }{3:Glory, }{4:glory to you, }{5:Mother! }{6:My }{7:Mother! }{8:My }{9:Mother!}",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory to you"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory to you"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "merī",
+              "gloss": "my"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "merī",
+              "gloss": "my"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "मेरी",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "मेरी",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                9
+              ]
+            }
+          ],
+          "sourceLanguage": "hi"
+        },
+        "l027": {
+          "source": "हो जय जय माँ जय जय माँ मेरी माँ जय जय माँ",
+          "roman": "ho jay jay mā̃ jay jay mā̃ merī mā̃ jay jay mā̃",
+          "english": "{0:Oh, }{1:glory, }{2:glory to you, }{3:Mother! }{4:Glory, }{5:glory to you, }{6:Mother! }{7:My }{8:Mother! }{9:Glory, }{10:glory to you, }{11:Mother!}",
+          "words": [
+            {
+              "roman": "ho",
+              "gloss": "O; sung exclamation"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory to you"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory to you"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "merī",
+              "gloss": "my"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory to you"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "हो",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "मेरी",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                9
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                10
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                11
+              ]
+            }
+          ],
+          "sourceLanguage": "hi"
+        },
+        "l028": {
+          "source": "हो जय जय माँ",
+          "roman": "ho jay jay mā̃",
+          "english": "{0:Oh, }{1:glory, }{2:glory to you, }{3:Mother!}",
+          "words": [
+            {
+              "roman": "ho",
+              "gloss": "O; sung exclamation"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory to you"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "हो",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "sourceLanguage": "hi"
+        },
+        "l029": {
+          "source": "जय जय माँ",
+          "roman": "jay jay mā̃",
+          "english": "{0:Glory, }{1:glory to you, }{2:Mother!}",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory to you"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "sourceLanguage": "hi"
+        },
+        "l030": {
+          "source": "ए बोलो ना जय जय माँ जय जय माँ मेरी माँ जय जय माँ माँ माँ",
+          "roman": "e bolo nā jay jay mā̃ jay jay mā̃ merī mā̃ jay jay mā̃ mā̃ mā̃",
+          "english": "{0:Come }{2:on, }{1:call out, }{3:“Glory, }{4:glory to you, }{5:Mother! }{6:Glory, }{7:glory to you, }{8:Mother! }{9:My }{10:Mother! }{11:Glory, }{12:glory to you, }{13:Mother! }{14:Mother! }{15:Mother!”}",
+          "words": [
+            {
+              "roman": "e",
+              "gloss": "a call for attention"
+            },
+            {
+              "roman": "bolo",
+              "gloss": "say; imperative"
+            },
+            {
+              "roman": "nā",
+              "gloss": "urging the others on"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory to you"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory to you"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "merī",
+              "gloss": "my"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory to you"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "ए",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "बोलो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ना",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "मेरी",
+              "wordIndices": [
+                9
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                10
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                11
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                12
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                13
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                14
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                15
+              ]
+            }
+          ],
+          "sourceLanguage": "hi"
+        },
+        "l031": {
+          "source": "जय जय माँ जय जय माँ जय जय माँ मेरी माँ",
+          "roman": "jay jay mā̃ jay jay mā̃ jay jay mā̃ merī mā̃",
+          "english": "{0:Glory, }{1:glory to you, }{2:Mother! }{3:Glory, }{4:glory to you, }{5:Mother! }{6:Glory, }{7:glory to you, }{8:Mother! }{9:My }{10:Mother!}",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory to you"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory to you"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise"
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory to you"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            },
+            {
+              "roman": "merī",
+              "gloss": "my"
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; address to the goddess"
+            }
+          ],
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "मेरी",
+              "wordIndices": [
+                9
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                10
+              ]
+            }
+          ],
+          "sourceLanguage": "hi"
         }
       },
       "lineEvidence": {
@@ -151510,7 +152990,14 @@
         "l020": "Same sung words; clearer, more natural English from the checked word meanings.",
         "l021": "Same sung words; clearer, more natural English from the checked word meanings.",
         "l023": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "l024": "Same sung words; clearer, more natural English from the checked word meanings."
+        "l024": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "l025": "At 42, “jay jay jay jay jay jay”. Keep the invitation to call out separate from the words acclaimed. The company must still be able to answer.",
+        "l026": "At 43, “jay jay jay jay”. Keep the invitation to call out separate from the words acclaimed. The company must still be able to answer.",
+        "l027": "At 44, “jay jay jay jay jay jay”. Keep the invitation to call out separate from the words acclaimed. The company must still be able to answer.",
+        "l028": "At 46, “jay jay”. Keep the invitation to call out separate from the words acclaimed. The company must still be able to answer.",
+        "l029": "At 47, “jay jay”. Keep the invitation to call out separate from the words acclaimed. The company must still be able to answer.",
+        "l030": "At 50, “e nā jay jay jay jay jay jay”. Keep the invitation to call out separate from the words acclaimed. The company must still be able to answer.",
+        "l031": "At 52, “jay jay jay jay jay jay”. Keep the invitation to call out separate from the words acclaimed. The company must still be able to answer."
       },
       "featureDispositions": [
         {
@@ -160708,7 +162195,7 @@
     "narayani-stuti": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. Sanskrit wording, word meanings and English were rechecked on 2026-12-24 against grammar, dictionaries and the commentaries named in the line evidence; every retained feature was read against the corrected lines. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. Sanskrit wording, word meanings and English were rechecked on 2026-12-24 against grammar, dictionaries and the commentaries named in the line evidence; every retained feature was read against the corrected lines. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. The peacock and rooster are the two birds attending Kaumārī. Keep both concrete images."
       },
       "beforeLines": {
         "danshtrakaralavadane": {
@@ -174441,7 +175928,7 @@
             }
           ],
           "roman": "mayūrakukkuṭavṛte mahāśaktidhare'naghe |\nkaumārīrūpasaṃsthāne nārāyaṇi namo'stu te ||",
-          "english": "{2:Attended by} {0:peacock} {1:and cock,}{5: bearing} {3:the great} {4:spear,} {6:stainless}{9: in} {7:Kaumārī’s} {8:form—}{10:Nārāyaṇī,}{11: homage}{12: to you.}",
+          "english": "{2:Attended by} {0:peacock} {1:and rooster,}{5: bearing} {3:the great} {4:spear,} {6:stainless}{9: in} {7:Kaumārī’s} {8:form—}{10:Nārāyaṇī,}{11: homage}{12: to you.}",
           "words": [
             {
               "roman": "mayūra",
@@ -174451,7 +175938,7 @@
             },
             {
               "roman": "kukkuṭa",
-              "gloss": "cock",
+              "gloss": "rooster",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -179245,7 +180732,7 @@
         "om-sri-durgayai-namah": "Name-popup review 2026-12-06: 2 to the hard-to-approach Goddess, Durgā → to the inaccessible one; protective Goddess; Durgā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "kiritini-mahavajre": "Same sung words; clearer, more natural English from the checked word meanings.",
         "kalakashtadirupena": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "mayurakukkutavrite": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "mayurakukkutavrite": "Same sung words; clearer, more natural English from the checked word meanings. At 19, “kukkuṭa”. The peacock and rooster are the two birds attending Kaumārī. Keep both concrete images.",
         "lakshmi-lajje-mahavidye": "Name-popup review 2026-12-06: 8 O universal Goddess related in name to Nārāyaṇa/Viṣṇu; Nārāyaṇī → O power of Nārāyaṇa; Universal Goddess; Nārāyaṇī; 0 O prosperity embodied, Lakṣmī → O prosperity; Goddess Lakṣmī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. The second mahāvidye is mahā + avidye by 6.1.101: Nāgojī 'mahatī avidyā sarvāvaraṇasamartho mahāmohaḥ', Caturdharī 'mahatī avidyā'. The vocative Svadhā beside nourishment also occurs in the shorter Durgā Devī Stuti. The offering to the ancestors is explained in the popup.",
         "dhyanam-balaravidyuti": "Same sung words; clearer, more natural English from the checked word meanings.",
         "adharabhuta-jagatastvameka": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -233546,7 +235033,7 @@
             }
           ],
           "roman": "Caman nā, jai ho, Caman nā, jai ho, Caman nā ḍardī e",
-          "english": "{0:Caman, }{1:no… }{2,3:victory! }{4:Caman, }{5:no… }{6,7:victory! }{8:Caman, }{11:she has }{9:no }{10:fear.}",
+          "english": "{0:Caman, }{1:no—}{2,3:“Glory to her!”—}{4:Caman, }{5:no—}{6,7:“Glory to her!”—}{8:Caman, }{11:she has }{9:no }{10:fear.}",
           "words": [
             {
               "roman": "Caman",
@@ -233560,7 +235047,7 @@
             },
             {
               "roman": "jai",
-              "gloss": "victory; hail!",
+              "gloss": "glory, a cry of praise",
               "sourceTokenIndex": 2
             },
             {
@@ -233580,7 +235067,7 @@
             },
             {
               "roman": "jai",
-              "gloss": "victory; hail!",
+              "gloss": "glory, a cry of praise",
               "sourceTokenIndex": 2
             },
             {
@@ -233772,7 +235259,7 @@
             },
             {
               "roman": "jai",
-              "gloss": "victory; hail!",
+              "gloss": "victory, a cry of acclaim",
               "sourceTokenIndex": 4
             }
           ],
@@ -234635,7 +236122,7 @@
             }
           ],
           "roman": "Rūp kaī, jai ho, rūp kaī, jai ho, rūp kaī dhardī e",
-          "english": "{1:Many }{0:forms, }{2,3:victory! }{5:Many }{4:forms, }{6,7:victory! }{9:Many }{8:forms }{10,11:she takes.}",
+          "english": "{1:Many }{0:forms—}{2,3:“Glory to her!”—}{5:many }{4:forms—}{6,7:“Glory to her!”—}{9:many }{8:forms }{10,11:she takes.}",
           "words": [
             {
               "roman": "Rūp",
@@ -234649,7 +236136,7 @@
             },
             {
               "roman": "jai",
-              "gloss": "victory; hail!",
+              "gloss": "glory, a cry of praise",
               "sourceTokenIndex": 2
             },
             {
@@ -234669,7 +236156,7 @@
             },
             {
               "roman": "jai",
-              "gloss": "victory; hail!",
+              "gloss": "glory, a cry of praise",
               "sourceTokenIndex": 2
             },
             {
@@ -235123,7 +236610,7 @@
             }
           ],
           "roman": "Ho rakṣā, jai ho, ho rakṣā, jai ho, ho rakṣā kardī e",
-          "english": "{0:Oh, }{1:protection, }{2,3:victory! }{4:Oh, }{5:protection, }{6,7:victory! }{8:Oh, }{10,11:she gives }{9:protection.}",
+          "english": "{0:Oh, }{1:protection—}{2,3:“Glory to her!”—}{4:oh, }{5:protection—}{6,7:“Glory to her!”—}{8:oh, }{10,11:she gives }{9:protection.}",
           "words": [
             {
               "roman": "Ho",
@@ -235137,7 +236624,7 @@
             },
             {
               "roman": "jai",
-              "gloss": "victory; hail!",
+              "gloss": "glory, a cry of praise",
               "sourceTokenIndex": 2
             },
             {
@@ -235157,7 +236644,7 @@
             },
             {
               "roman": "jai",
-              "gloss": "victory; hail!",
+              "gloss": "glory, a cry of praise",
               "sourceTokenIndex": 2
             },
             {
@@ -235501,12 +236988,12 @@
             },
             {
               "roman": "jai",
-              "gloss": "victory; hail!",
+              "gloss": "victory, a cry of acclaim",
               "sourceTokenIndex": 5
             },
             {
               "roman": "jai",
-              "gloss": "victory; hail!",
+              "gloss": "victory, a cry of acclaim",
               "sourceTokenIndex": 5
             },
             {
@@ -235634,12 +237121,12 @@
             },
             {
               "roman": "jai",
-              "gloss": "victory; hail!",
+              "gloss": "victory, a cry of acclaim",
               "sourceTokenIndex": 5
             },
             {
               "roman": "jai",
-              "gloss": "victory; hail!",
+              "gloss": "victory, a cry of acclaim",
               "sourceTokenIndex": 5
             },
             {
@@ -236132,7 +237619,7 @@
             }
           ],
           "roman": "Nā dunīā, jai ho, nā dunīā, jai ho, nā dunīā ḍardī e",
-          "english": "{1:the world }{0:has no… }{2,3:victory! }{5:The world }{4:has no… }{6,7:victory! }{9:The world }{8,11:has no }{10:fear.}",
+          "english": "{1:the world }{0:is not—}{2,3:“Glory to her!”—}{5:the world }{4:is not—}{6,7:“Glory to her!”—}{9:the world }{8,11:is not }{10:afraid.}",
           "words": [
             {
               "roman": "Nā",
@@ -236146,7 +237633,7 @@
             },
             {
               "roman": "jai",
-              "gloss": "victory; hail!",
+              "gloss": "glory, a cry of praise",
               "sourceTokenIndex": 2
             },
             {
@@ -236166,7 +237653,7 @@
             },
             {
               "roman": "jai",
-              "gloss": "victory; hail!",
+              "gloss": "glory, a cry of praise",
               "sourceTokenIndex": 2
             },
             {
@@ -236720,7 +238207,7 @@
             }
           ],
           "roman": "Jadõ ih, jai ho, jadõ ih, jai ho, jadõ ih laṛdī e",
-          "english": "{0:when }{1:she… }{2,3:victory! }{4:When }{5:she… }{6,7:victory! }{8:When }{9:she }{10,11:fights.}",
+          "english": "{0:when }{1:she—}{2,3:“Victory to her!”—}{4:when }{5:she—}{6,7:“Victory to her!”—}{8:when }{9:she }{10,11:fights.}",
           "words": [
             {
               "roman": "Jadõ",
@@ -236734,7 +238221,7 @@
             },
             {
               "roman": "jai",
-              "gloss": "victory; hail!",
+              "gloss": "victory, a cry of acclaim",
               "sourceTokenIndex": 2
             },
             {
@@ -236754,7 +238241,7 @@
             },
             {
               "roman": "jai",
-              "gloss": "victory; hail!",
+              "gloss": "victory, a cry of acclaim",
               "sourceTokenIndex": 2
             },
             {
@@ -237263,9 +238750,9 @@
         "v2-lead-2": " Name-popup review 2026-12-06: 1 bringer of well-being; Śaṅkara, a name of Śiva → giver of well-being; Śiva. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "refrain-lead-full-2": " Name-popup review 2026-12-06: 3 consort of Bhava (Śiva); Bhavānī, the Mother Goddess → consort of Bhava (Śiva); Mother Goddess, Pārvatī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "v1-lead-2": " Name-popup review 2026-12-06: 3 maiden; unmarried girl, here the Goddess’s epithet → maiden; Mother Goddess; 6 flame; here the Goddess in her flame form → flame; Mother Goddess; 7 the Great Dark One; Mahākālī, the Goddess → great dark one; Mahākālī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The paired declarations eh maiyā ... eh ... identify forms of the Goddess alongside Ambā and Mahākālī. The following line confirms that she takes many forms.",
-        "v5-bridge-lead": " Name-popup review 2026-12-06: 0 a name used in address here; the name literally means garden → garden; Caman, the name addressed; 4 a name used in address here; the name literally means garden → garden; Caman, the name addressed; 8 a name used in address here; the name literally means garden → garden; Caman, the name addressed. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "v5-bridge-lead": "Name-popup review 2026-12-06: 0 a name used in address here; the name literally means garden → garden; Caman, the name addressed; 4 a name used in address here; the name literally means garden → garden; Caman, the name addressed; 8 a name used in address here; the name literally means garden → garden; Caman, the name addressed. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 109, “jai jai”. The answer interrupts a sentence which then starts over. Set the voices apart and keep victory when she fights.",
         "v1-chorus-2": " Name-popup review 2026-12-06: 3 maiden; unmarried girl, here the Goddess’s epithet → maiden; Mother Goddess; 6 flame; here the Goddess in her flame form → flame; Mother Goddess; 7 the Great Dark One; Mahākālī, the Goddess → great dark one; Mahākālī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The paired declarations eh maiyā ... eh ... identify forms of the Goddess alongside Ambā and Mahākālī. The following line confirms that she takes many forms.",
-        "jaikara-response": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "jaikara-response": "Same sung words; clearer, more natural English from the checked word meanings. At 2, “jai”. The company proclaims victory. The singer does not issue a greeting.",
         "refrain-lead-half": "Same sung words; clearer, more natural English from the checked word meanings.",
         "refrain-lead-full-1": "Same sung words; clearer, more natural English from the checked word meanings.",
         "refrain-chorus-1": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -237274,24 +238761,24 @@
         "v1-chorus-1": "Same sung words; clearer, more natural English from the checked word meanings.",
         "v1-lead-3": "Same sung words; clearer, more natural English from the checked word meanings.",
         "v1-chorus-3": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "v1-bridge-lead": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "v1-bridge-lead": "Same sung words; clearer, more natural English from the checked word meanings. At 24, “jai jai”. The answer interrupts a sentence which then starts over. Set the voices apart and keep victory when she fights.",
         "v2-lead-1": "Same sung words; clearer, more natural English from the checked word meanings.",
         "v2-chorus-1": "Same sung words; clearer, more natural English from the checked word meanings.",
         "v2-chorus-1b": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "v2-bridge-lead": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "v2-bridge-lead": "Same sung words; clearer, more natural English from the checked word meanings. At 43, “jai jai”. The answer interrupts a sentence which then starts over. Set the voices apart and keep victory when she fights.",
         "refrain-lead-plain-1": "Same sung words; clearer, more natural English from the checked word meanings.",
         "refrain-lead-aa-1": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "v3-lead-1": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "v3-chorus-1": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "v3-lead-1": "Same sung words; clearer, more natural English from the checked word meanings. At 57, “jai jai”. The company proclaims victory. The singer does not issue a greeting.",
+        "v3-chorus-1": "Same sung words; clearer, more natural English from the checked word meanings. At 58, “jai jai”. The company proclaims victory. The singer does not issue a greeting.",
         "v3-lead-2": "Same sung words; clearer, more natural English from the checked word meanings.",
         "v3-chorus-2": "Same sung words; clearer, more natural English from the checked word meanings.",
         "v3-lead-2b": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "v3-bridge-lead": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "v3-bridge-lead": "Same sung words; clearer, more natural English from the checked word meanings. At 65, “jai jai”. The answer interrupts a sentence which then starts over. Set the voices apart and keep victory when she fights.",
         "v4-lead-1": "Same sung words; clearer, more natural English from the checked word meanings.",
         "v4-chorus-1": "Same sung words; clearer, more natural English from the checked word meanings.",
         "v4-lead-2": "Same sung words; clearer, more natural English from the checked word meanings.",
         "v4-chorus-2": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "v4-bridge-lead": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "v4-bridge-lead": "Same sung words; clearer, more natural English from the checked word meanings. At 87, “jai jai”. The answer interrupts a sentence which then starts over. Set the voices apart and keep victory when she fights.",
         "v5-lead-1": "Same sung words; clearer, more natural English from the checked word meanings.",
         "v5-chorus-1": "Same sung words; clearer, more natural English from the checked word meanings.",
         "v5-lead-2": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -237299,7 +238786,7 @@
       },
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. The answer interrupts a sentence which then starts over. Set the voices apart and keep victory when she fights."
       },
       "featureDispositions": [
         {
@@ -254545,11 +256032,11 @@
             }
           ],
           "roman": "Jaya mā̃ bhavatāriṇī",
-          "english": "{0:hail, }{1:Mother }{2:Bhavatāriṇī!}",
+          "english": "{0:glory to you, }{1:Mother }{2:Bhavatāriṇī!}",
           "words": [
             {
               "roman": "Jaya",
-              "gloss": "hail",
+              "gloss": "glory to you",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -254577,11 +256064,11 @@
         "mahashaktishali-maa-maa": "Same sung words; clearer, more natural English from the checked word meanings.",
         "bhayankari-vinashini": "Same sung words; clearer, more natural English from the checked word meanings.",
         "bhaktajana-rakshadayini": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "jaya-maa-bhavatarini": "Same sung words; clearer, more natural English from the checked word meanings. The acclamation names Bhavatāriṇī. Śabdasāgara तारिणी gives the feminine deliverer, तारण the act of carrying another across. Caturvedī भव supplies the cycle of birth and death. The calls of Kālī around this line settle the identity."
+        "jaya-maa-bhavatarini": "Same sung words; clearer, more natural English from the checked word meanings. The acclamation names Bhavatāriṇī. Śabdasāgara तारिणी gives the feminine deliverer, तारण the act of carrying another across. Caturvedī भव supplies the cycle of birth and death. The calls of Kālī around this line settle the identity. At 7, “Jaya”. The singer turns directly to Mother by name. Keep the warmth of address and the accumulating divine forms."
       },
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Mother Kālī is first described as fearsome, destructive to the wicked and protective of devotees. The change to जय माँ makes the last epithet a direct acclamation of her by a distinctive name."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Mother Kālī is first described as fearsome, destructive to the wicked and protective of devotees. The change to जय माँ makes the last epithet a direct acclamation of her by a distinctive name. The singer turns directly to Mother by name. Keep the warmth of address and the accumulating divine forms."
       },
       "featureDispositions": [
         {
@@ -264713,15 +266200,15 @@
             }
           ],
           "roman": "jay jay viṭṭhal jay harī viṭṭhal",
-          "english": "{0:Hail,}{1: hail,}{2: Viṭṭhal!}{3: Hail,}{4: Hari}{5: Viṭṭhal!}",
+          "english": "{0:Glory,}{1: glory to}{2: Viṭṭhal!}{3: Glory to}{4: Hari}{5: Viṭṭhal!}",
           "words": [
             {
               "roman": "jay",
-              "gloss": "hail; an acclamation of victory"
+              "gloss": "glory, a cry of praise"
             },
             {
               "roman": "jay",
-              "gloss": "hail"
+              "gloss": "glory, a cry of praise"
             },
             {
               "roman": "viṭṭhal",
@@ -264729,7 +266216,7 @@
             },
             {
               "roman": "jay",
-              "gloss": "hail; an acclamation of victory"
+              "gloss": "glory, a cry of praise"
             },
             {
               "roman": "harī",
@@ -266044,7 +267531,7 @@
       },
       "lineEvidence": {
         "g018": " Name-popup review 2026-12-06: 2 the great god who here venerates the dust of Viṭṭhal’s feet; Śiva means “auspicious” or “beneficent”. → auspicious one; devotee of Viṭṭhala’s feet; Śiva. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "g001": " Name-popup review 2026-12-06: 4 Viṣṇu/Kṛṣṇa, here identified with Viṭṭhal; Hari is the remover of evil and sin. → remover of evil and sin; Viṭṭhala; Viṣṇu/Kṛṣṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "g001": "Name-popup review 2026-12-06: 4 Viṣṇu/Kṛṣṇa, here identified with Viṭṭhal; Hari is the remover of evil and sin. → remover of evil and sin; Viṭṭhala; Viṣṇu/Kṛṣṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 1, “jay jay jay”. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return.",
         "g019": " Name-popup review 2026-12-06: 0 the great god who here venerates the dust of Viṭṭhal’s feet; Śiva means “auspicious” or “beneficent”. → auspicious one; devotee of Viṭṭhala’s feet; Śiva. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "g002": "Same sung words; clearer, more natural English from the checked word meanings.",
         "g003": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -266072,7 +267559,7 @@
       },
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return."
       },
       "featureDispositions": [
         {
@@ -308387,7 +309874,7 @@
     "namo-namo-kedarnath": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Read the address to Śiva with the names on either side and the churning narrative with its closing contrast of nectar and poison. Clarified the parts behind the written joins while preserving the performed words and the existing English."
+        "reason": "Read the address to Śiva with the names on either side and the churning narrative with its closing contrast of nectar and poison. Clarified the parts behind the written joins while preserving the performed words and the existing English. Keep Śiva’s titles distinct from the repeated praise. Preserve the wish where ho makes it audible."
       },
       "beforeLines": {
         "l14": {
@@ -308527,6 +310014,150 @@
             {
               "roman": "chiṛā",
               "gloss": "broken out",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "l1": {
+          "source": "जय हो जय हो शंकरा",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "शंकरा",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "jay ho jay ho śaṅkarā",
+          "english": "{0,1:Hail, }{2,3:hail, }{4:Śaṅkarā!}",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "victory",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ho",
+              "gloss": "may there be",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "victory",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ho",
+              "gloss": "may there be",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śaṅkarā",
+              "gloss": "giver of well-being; Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "l13a": {
+          "source": "जय त्रिलोकनाथ शम्भू",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "त्रि",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "लोक",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "नाथ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "शम्भू",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "jay triloknāth śambhū",
+          "english": "{0:Hail, }{1,2,3:Triloknāth, }{4:Śambhū!}",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tri",
+              "gloss": "three",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "lok",
+              "gloss": "worlds",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "nāth",
+              "gloss": "Lord of the three worlds; Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śambhū",
+              "gloss": "source of well-being; Śiva",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -308679,11 +310310,157 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "l1": {
+          "source": "जय हो जय हो शंकरा",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "हो",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "शंकरा",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "jay ho jay ho śaṅkarā",
+          "english": "{0,1:May you triumph, }{2,3:may you triumph, }{4:Śaṅkarā!}",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "triumph, victory",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ho",
+              "gloss": "may there be",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "triumph, victory",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ho",
+              "gloss": "may there be",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śaṅkarā",
+              "gloss": "giver of well-being; Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "l13a": {
+          "source": "जय त्रिलोकनाथ शम्भू",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "त्रि",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "लोक",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "नाथ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "शम्भू",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "jay triloknāth śambhū",
+          "english": "{0:Glory to you, }{1,2,3:Triloknāth, }{4:Śambhū!}",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "glory to you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tri",
+              "gloss": "three",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "lok",
+              "gloss": "worlds",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "nāth",
+              "gloss": "Lord of the three worlds; Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śambhū",
+              "gloss": "source of well-being; Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
         "l14": "हे introduces the whole name महेश्वरा. The e joins mahā and īśvara. Śabdasāgara महेश्वर identifies Śiva. Each popup identifies the restored part in that one address.",
-        "l44b": "विषामृत brings विष and अमृत together. The final and initial a merge into ā. The next two lines distinguish the distributed nectar from the poison Śiva himself drank. Compare Śabdasāgara अमृत 1 and विष."
+        "l44b": "विषामृत brings विष and अमृत together. The final and initial a merge into ā. The next two lines distinguish the distributed nectar from the poison Śiva himself drank. Compare Śabdasāgara अमृत 1 and विष.",
+        "l1": "At 1, “jay jay”. Keep Śiva’s titles distinct from the repeated praise. Preserve the wish where ho makes it audible.",
+        "l13a": "At 17, “jay”. Keep Śiva’s titles distinct from the repeated praise. Preserve the wish where ho makes it audible."
       },
       "featureDispositions": [
         {
@@ -317216,7 +318993,7 @@
     "mere-matthe-pe-likh-de-naam-apna": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "ਅੜੀਆਂ is obstinacy, and she is teasing the Mother out of it. ਮੈਂ ਤਾਂ … ਕਰਾਂ asks only to be allowed."
+        "reason": "ਅੜੀਆਂ is obstinacy, and she is teasing the Mother out of it. ਮੈਂ ਤਾਂ … ਕਰਾਂ asks only to be allowed. The address to Mother interrupts the account of taunts and leads back to worship."
       },
       "beforeLines": {
         "part": {
@@ -317512,6 +319289,42 @@
             {
               "roman": "ve",
               "gloss": "intimate call",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "salute": {
+          "source": "जय माँ",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                1
+              ]
+            }
+          ],
+          "roman": "jay mā̃",
+          "english": "{0:Hail, }{1:Mother!}",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; Vaiṣṇo Devī",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -317820,12 +319633,49 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "salute": {
+          "source": "जय माँ",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                1
+              ]
+            }
+          ],
+          "roman": "jay mā̃",
+          "english": "{0:Glory to you, }{1:Mother!}",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "glory to you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother; Vaiṣṇo Devī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
         "part": "ਅੜੀਆਂ is obstinacy, and she is teasing the Mother out of it. ਮੈਂ ਤਾਂ … ਕਰਾਂ asks only to be allowed.",
         "pray": "ਅੜੀਆਂ is obstinacy, and she is teasing the Mother out of it. ਮੈਂ ਤਾਂ … ਕਰਾਂ asks only to be allowed.",
-        "worship": "ਅੜੀਆਂ is obstinacy, and she is teasing the Mother out of it. ਮੈਂ ਤਾਂ … ਕਰਾਂ asks only to be allowed."
+        "worship": "ਅੜੀਆਂ is obstinacy, and she is teasing the Mother out of it. ਮੈਂ ਤਾਂ … ਕਰਾਂ asks only to be allowed.",
+        "salute": "At 33, “jay”. The cry to Mother comes between the taunts and the plea to worship her. The repeated jay ho calls join the sung prayer."
       },
       "featureDispositions": [
         {
@@ -317891,6 +319741,497 @@
           ],
           "reason": "The Mother is addressed throughout.",
           "role": "worship_focus"
+        }
+      ]
+    },
+    "maay-bhavani": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "The singer turns directly to Mother by name. Keep the warmth of address and the accumulating divine forms."
+      },
+      "beforeLines": {
+        "hail": {
+          "source": "उदो उदो आई",
+          "sourceLanguage": "mr",
+          "sourceWords": [
+            {
+              "text": "उदो",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "उदो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "आई",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "roman": "udo udo āī",
+          "english": "{0:Hail, }{1:hail, }{2:Mother!}",
+          "words": [
+            {
+              "roman": "udo",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "udo",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "āī",
+              "gloss": "Mother; Bhavānī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "afterLines": {
+        "hail": {
+          "source": "उदो उदो आई",
+          "sourceLanguage": "mr",
+          "sourceWords": [
+            {
+              "text": "उदो",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "उदो",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "आई",
+              "wordIndices": [
+                2
+              ]
+            }
+          ],
+          "roman": "udo udo āī",
+          "english": "{0:Glory, }{1:glory to you, }{2:Mother!}",
+          "words": [
+            {
+              "roman": "udo",
+              "gloss": "glory! A joyful cry to the Goddess",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "udo",
+              "gloss": "glory! A joyful cry to the Goddess",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "āī",
+              "gloss": "Mother; Bhavānī",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "lineEvidence": {
+        "hail": "At 9, “udo udo”. The singer turns directly to Mother by name. Keep the warmth of address and the accumulating divine forms."
+      },
+      "featureDispositions": [
+        {
+          "id": "theme.grace",
+          "facet": "themes",
+          "reason": "The praise of Mother Bhavānī and Ambe gives thanks for the gifts of light, strength and devotion.",
+          "sourceLineIds": [
+            "hail",
+            "mother",
+            "light",
+            "gifts",
+            "joy"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "theme.gratitude",
+          "facet": "themes",
+          "reason": "The praise of Mother Bhavānī and Ambe gives thanks for the gifts of light, strength and devotion.",
+          "sourceLineIds": [
+            "hail",
+            "mother",
+            "light",
+            "gifts",
+            "joy"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "action.praise",
+          "facet": "actions",
+          "reason": "The praise of Mother Bhavānī and Ambe gives thanks for the gifts of light, strength and devotion.",
+          "sourceLineIds": [
+            "hail",
+            "mother",
+            "light",
+            "gifts",
+            "joy"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "subject.durga",
+          "role": "worship_focus",
+          "facet": "subjects",
+          "reason": "The praise of Mother Bhavānī and Ambe gives thanks for the gifts of light, strength and devotion.",
+          "sourceLineIds": [
+            "hail",
+            "mother",
+            "light",
+            "gifts",
+            "joy"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        }
+      ]
+    },
+    "mangal-bhavan-amangal-hari-geet-gaata-chal": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "Keep each sounding of Rāma and the distinct invocations of Sītā or the king. The voices proclaim the names together."
+      },
+      "beforeLines": {
+        "refrain": {
+          "source": "राम सिया राम सिया राम जय जय राम",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "राम",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "सिया",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "सिया",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "rām siyā rām siyā rām jay jay rām",
+          "english": "{0:Rāma, }{1:Sītā }{2:Rāma, }{3:Sītā }{4:Rāma, }{5:hail, }{6:hail }{7:Rāma!}",
+          "words": [
+            {
+              "roman": "rām",
+              "gloss": "delight; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "siyā",
+              "gloss": "Sītā, daughter of Janaka",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "Rāma, Sītā’s beloved",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "siyā",
+              "gloss": "Sītā, daughter of Janaka",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "Rāma, Sītā’s beloved",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delight; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "afterLines": {
+        "refrain": {
+          "source": "राम सिया राम सिया राम जय जय राम",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "राम",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "सिया",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "सिया",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "rām siyā rām siyā rām jay jay rām",
+          "english": "{0:Rāma, }{1:Sītā }{2:Rāma, }{3:Sītā }{4:Rāma, }{5:glory, }{6:glory to }{7:Rāma!}",
+          "words": [
+            {
+              "roman": "rām",
+              "gloss": "delight; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "siyā",
+              "gloss": "Sītā, daughter of Janaka",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "Rāma, Sītā’s beloved",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "siyā",
+              "gloss": "Sītā, daughter of Janaka",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "Rāma, Sītā’s beloved",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delight; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "lineEvidence": {
+        "refrain": "At 4, “jay jay”. Keep each sounding of Rāma and the distinct invocations of Sītā or the king. The voices proclaim the names together."
+      },
+      "featureDispositions": [
+        {
+          "id": "theme.ethical_conduct",
+          "facet": "themes",
+          "reason": "Praise of Rāma and Sītā surrounds the plea for mercy, assent to Rāma’s will and the test of fortitude and right conduct.",
+          "sourceLineIds": [
+            "abode",
+            "courtyard",
+            "refrain",
+            "decree",
+            "four",
+            "test"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "theme.surrender",
+          "facet": "themes",
+          "reason": "Praise of Rāma and Sītā surrounds the plea for mercy, assent to Rāma’s will and the test of fortitude and right conduct.",
+          "sourceLineIds": [
+            "abode",
+            "courtyard",
+            "refrain",
+            "decree",
+            "four",
+            "test"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "action.petition",
+          "facet": "actions",
+          "reason": "Praise of Rāma and Sītā surrounds the plea for mercy, assent to Rāma’s will and the test of fortitude and right conduct.",
+          "sourceLineIds": [
+            "abode",
+            "courtyard",
+            "refrain",
+            "decree",
+            "four",
+            "test"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "action.praise",
+          "facet": "actions",
+          "reason": "Praise of Rāma and Sītā surrounds the plea for mercy, assent to Rāma’s will and the test of fortitude and right conduct.",
+          "sourceLineIds": [
+            "abode",
+            "courtyard",
+            "refrain",
+            "decree",
+            "four",
+            "test"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "subject.rama",
+          "role": "worship_focus",
+          "facet": "subjects",
+          "reason": "Praise of Rāma and Sītā surrounds the plea for mercy, assent to Rāma’s will and the test of fortitude and right conduct.",
+          "sourceLineIds": [
+            "abode",
+            "courtyard",
+            "refrain",
+            "decree",
+            "four",
+            "test"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "subject.sita",
+          "role": "worship_focus",
+          "facet": "subjects",
+          "reason": "Praise of Rāma and Sītā surrounds the plea for mercy, assent to Rāma’s will and the test of fortitude and right conduct.",
+          "sourceLineIds": [
+            "abode",
+            "courtyard",
+            "refrain",
+            "decree",
+            "four",
+            "test"
+          ],
+          "disposition": "retain",
+          "factor": 1
         }
       ]
     }

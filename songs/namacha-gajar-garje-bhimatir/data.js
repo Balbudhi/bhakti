@@ -96,15 +96,15 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay jay viṭṭhal jay harī viṭṭhal",
-    "english": "{0:Hail,}{1: hail,}{2: Viṭṭhal!}{3: Hail,}{4: Hari}{5: Viṭṭhal!}",
+    "english": "{0:Glory,}{1: glory to}{2: Viṭṭhal!}{3: Glory to}{4: Hari}{5: Viṭṭhal!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail; an acclamation of victory"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "viṭṭhal",
@@ -112,7 +112,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail; an acclamation of victory"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "harī",

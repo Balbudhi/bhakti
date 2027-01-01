@@ -2368,17 +2368,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya Sāīnātha ātā pahuḍāvē mandirī hō",
-    "english": "{0:Hail, }{1:hail }{2:Sāīnātha! }{3:Now }{4,6:come and rest }{5:in your temple.}",
+    "english": "{0:Glory, }{1:glory to you, }{2:Sāīnātha! }{3:Now }{4,6:come and rest }{5:in your temple.}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "victory",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -74,11 +74,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay rādhāramaṇ hari bol",
-    "english": "{0:Hail }{1,2:Rādhāramaṇ! }{4:Call out }{3:“Hari!”}",
+    "english": "{0:Glory to }{1,2:Rādhāramaṇ! }{4:Call out }{3:“Hari!”}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail, glory to",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -152,17 +152,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay jay rādhāramaṇ hari bol",
-    "english": "{0:Hail, }{1:hail }{2,3:Rādhāramaṇ! }{5:Call out }{4:“Hari!”}",
+    "english": "{0:Glory, }{1:glory to }{2,3:Rādhāramaṇ! }{5:Call out }{4:“Hari!”}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "hail, glory to",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -403,7 +403,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati jayati jayati jayati śrī gaṇeśa",
-    "english": "{0:Victory, }{1:victory, }{2:victory, }{3:victory to }{4:Śrī }{5:Gaṇeśa!}",
+    "english": "{0:He triumphs, }{1:he triumphs, }{2:he triumphs, }{4:Śrī }{5:Gaṇeśa }{3:triumphs!}",
     "words": [
       {
         "roman": "jayati",
@@ -475,7 +475,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati jayati śrī gaṇeśa",
-    "english": "{0:Victory, }{1:victory to }{2:Śrī }{3:Gaṇeśa,}",
+    "english": "{0:He triumphs, }{2:Śrī }{3:Gaṇeśa }{1:triumphs,}",
     "words": [
       {
         "roman": "jayati",
@@ -577,7 +577,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati jayati gaṇādhīśa",
-    "english": "{0:Victory, }{1:victory to }{2:Gaṇādhīśa,}",
+    "english": "{0:He triumphs, }{2:Gaṇādhīśa }{1:triumphs,}",
     "words": [
       {
         "roman": "jayati",
@@ -883,7 +883,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati jayati śrī gaṇeśa śrī gaṇeśa",
-    "english": "{0:Victory, }{1:victory to }{2:Śrī }{3:Gaṇeśa, }{4:Śrī }{5:Gaṇeśa!}",
+    "english": "{0:He triumphs, }{2:Śrī }{3:Gaṇeśa }{1:triumphs, }{4:Śrī }{5:Gaṇeśa!}",
     "words": [
       {
         "roman": "jayati",
@@ -973,7 +973,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati jayati jayati jayati jayati jayati jayati",
-    "english": "{0:Victory, }{1:victory, }{2:victory, }{3:victory, }{4:victory, }{5:victory, }{6:victory!}",
+    "english": "{0:He triumphs, }{1:he triumphs, }{2:he triumphs, }{3:he triumphs, }{4:he triumphs, }{5:he triumphs, }{6:he triumphs!}",
     "words": [
       {
         "roman": "jayati",
@@ -1099,7 +1099,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati śrī gaṇeśa śaṅkara suta jaya jayati śrī gaṇeśa śaṅkara suta lambodara",
-    "english": "{0:Victory to }{1:Śrī }{2:Gaṇeśa, }{3:Śaṅkara’s }{4:son! }{5:Hail, }{6:victory to }{7:Śrī }{8:Gaṇeśa, }{9:Śaṅkara’s }{10:son, }{11:Lambodara!}",
+    "english": "{1:Śrī }{2:Gaṇeśa }{0:triumphs, }{3:Śaṅkara’s }{4:son! }{5:Triumph! }{7:Śrī }{8:Gaṇeśa }{6:triumphs, }{9:Śaṅkara’s }{10:son, }{11:Lambodara!}",
     "words": [
       {
         "roman": "jayati",
@@ -1133,7 +1133,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory",
+        "gloss": "triumph! A cry of victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1285,7 +1285,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati jayati jaya jaya jayati śrī gaṇeśa śaṅkara suta lambodara jaya jaya jaya jaya jayati śrī gaṇeśa",
-    "english": "{0:Victory, }{1:victory, }{2:hail, }{3:hail, }{4:victory to }{5:Śrī }{6:Gaṇeśa, }{7:Śaṅkara’s }{8:son, }{9:Lambodara! }{10:Hail, }{11:hail, }{12:hail, }{13:hail, }{14:victory to }{15:Śrī }{16:Gaṇeśa!}",
+    "english": "{0:He triumphs, }{1:he triumphs! }{2:Triumph, }{3:triumph! }{5:Śrī }{6:Gaṇeśa }{4:triumphs, }{7:Śaṅkara’s }{8:son, }{9:Lambodara! }{10:Triumph, }{11:triumph, }{12:triumph, }{13:triumph! }{15:Śrī }{16:Gaṇeśa }{14:triumphs!}",
     "words": [
       {
         "roman": "jayati",
@@ -1301,13 +1301,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory",
+        "gloss": "triumph! A cry of victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory",
+        "gloss": "triumph! A cry of victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1349,25 +1349,25 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory",
+        "gloss": "triumph! A cry of victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory",
+        "gloss": "triumph! A cry of victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory",
+        "gloss": "triumph! A cry of victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory",
+        "gloss": "triumph! A cry of victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1525,7 +1525,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "gaṇeśa śaṅkara suta lambodara lambodara lambodara jaya jayati śrī gaṇeśa śaṅkara suta lambodara lambodara lambo jayati śrī gaṇeśa śaṅkara suta lambodara",
-    "english": "{0:Gaṇeśa, }{1:Śaṅkara’s }{2:son, }{3:Lambodara, }{4:Lambodara, }{5:Lambodara! }{6:Hail, }{7:victory to }{8:Śrī }{9:Gaṇeśa, }{10:Śaṅkara’s }{11:son, }{12:Lambodara, }{13:Lambodara, }{14:Lambo… }{15:Victory to }{16:Śrī }{17:Gaṇeśa, }{18:Śaṅkara’s }{19:son, }{20:Lambodara!}",
+    "english": "{0:Gaṇeśa, }{1:Śaṅkara’s }{2:son, }{3:Lambodara, }{4:Lambodara, }{5:Lambodara! }{6:Triumph! }{8:Śrī }{9:Gaṇeśa }{7:triumphs, }{10:Śaṅkara’s }{11:son, }{12:Lambodara, }{13:Lambodara, }{14:Lambo… }{16:Śrī }{17:Gaṇeśa }{15:triumphs, }{18:Śaṅkara’s }{19:son, }{20:Lambodara!}",
     "words": [
       {
         "roman": "gaṇeśa",
@@ -1565,7 +1565,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory",
+        "gloss": "triumph! A cry of victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1711,7 +1711,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati jayati jaya jaya jaya jaya jaya jayati",
-    "english": "{0:Victory, }{1:victory, }{2:hail, }{3:hail, }{4:hail, }{5:hail, }{6:hail, }{7:victory!}",
+    "english": "{0:He triumphs, }{1:he triumphs! }{2:Triumph, }{3:triumph, }{4:triumph, }{5:triumph, }{6:triumph! }{7:He triumphs!}",
     "words": [
       {
         "roman": "jayati",
@@ -1727,31 +1727,31 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory",
+        "gloss": "triumph! A cry of victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory",
+        "gloss": "triumph! A cry of victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory",
+        "gloss": "triumph! A cry of victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory",
+        "gloss": "triumph! A cry of victory",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory",
+        "gloss": "triumph! A cry of victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1801,7 +1801,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jayati jayati śrī gaṇeśa jayati",
-    "english": "{0:Victory, }{1:victory to }{2:Śrī }{3:Gaṇeśa, }{4:victory!}",
+    "english": "{0:He triumphs, }{2:Śrī }{3:Gaṇeśa }{1:triumphs, }{4:he triumphs!}",
     "words": [
       {
         "roman": "jayati",

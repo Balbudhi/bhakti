@@ -1396,11 +1396,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "udaṃ gaṃ devī udaṃ",
-    "english": "{0:Hail, }{1,2:O Goddess, }{3:hail!}",
+    "english": "{0:Udaṃ, }{1,2:O Goddess, }{3:udaṃ!}",
     "words": [
       {
         "roman": "udaṃ",
-        "gloss": "hail",
+        "gloss": "joyful cry of praise to the Goddess in the Gondhaḷ",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1418,7 +1418,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "udaṃ",
-        "gloss": "hail",
+        "gloss": "joyful cry of praise to the Goddess in the Gondhaḷ",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -1468,11 +1468,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "udaṃ gaṃ devī udaṃ udaṃ udaṃ",
-    "english": "{0:Hail, }{1,2:O Goddess, }{3:hail! }{4:Hail! }{5:Hail!}",
+    "english": "{0:Udaṃ, }{1,2:O Goddess, }{3:udaṃ! }{4:Udaṃ! }{5:Udaṃ!}",
     "words": [
       {
         "roman": "udaṃ",
-        "gloss": "hail",
+        "gloss": "joyful cry of praise to the Goddess in the Gondhaḷ",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1490,19 +1490,19 @@ window.SONG_LINES = {
       },
       {
         "roman": "udaṃ",
-        "gloss": "hail",
+        "gloss": "joyful cry of praise to the Goddess in the Gondhaḷ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "udaṃ",
-        "gloss": "hail",
+        "gloss": "joyful cry of praise to the Goddess in the Gondhaḷ",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "udaṃ",
-        "gloss": "hail",
+        "gloss": "joyful cry of praise to the Goddess in the Gondhaḷ",
         "concept_key": "",
         "preserve_in_english": false
       }

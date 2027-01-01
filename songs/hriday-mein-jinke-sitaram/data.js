@@ -105,7 +105,7 @@ window.SONG_LINES = {
   "l02": {
     "source": "सीताराम जय सीताराम",
     "roman": "Sītārām jai Sītārām",
-    "english": "{0:Sītā and Rāma! }{1:Hail }{2:Sītā and Rāma!}",
+    "english": "{0:Sītā and Rāma! }{1:Glory to }{2:Sītā and Rāma!}",
     "words": [
       {
         "roman": "Sītārām",
@@ -113,7 +113,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "hail; victory as an acclamation"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "Sītārām",

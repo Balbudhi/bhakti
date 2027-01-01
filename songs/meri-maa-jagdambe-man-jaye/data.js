@@ -394,7 +394,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaikārā merī Śerā̃vālī Maiyā jī dā, bol sacce darabār kī jay!",
-    "english": "{0:Raise the cry of victory }{1,5:for my }{2,3,4:revered Mother Śerā̃vālī; }{6:call out: }{9,10:victory to }{7,8:the true court!}",
+    "english": "{0:Raise the cry of victory }{1,5:for my }{2,3,4:dear Mother Śerā̃vālī; }{6:call out: }{9,10:victory to }{7,8:the true court!}",
     "words": [
       {
         "roman": "Jaikārā",
@@ -422,7 +422,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jī",
-        "gloss": "honorable",
+        "gloss": "dear, with affection and respect",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -8428,7 +8428,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaikārā merī Śerā̃vālī Maiyā jī dā, bol sacce darabār kī jay!",
-    "english": "{0:Raise the cry of victory }{1,5:for my }{2,3,4:revered Mother Śerā̃vālī; }{6:call out: }{9,10:victory to }{7,8:the true court!}",
+    "english": "{0:Raise the cry of victory }{1,5:for my }{2,3,4:dear Mother Śerā̃vālī; }{6:call out: }{9,10:victory to }{7,8:the true court!}",
     "words": [
       {
         "roman": "Jaikārā",
@@ -8456,7 +8456,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jī",
-        "gloss": "honorable",
+        "gloss": "dear, with affection and respect",
         "concept_key": "",
         "preserve_in_english": false
       },

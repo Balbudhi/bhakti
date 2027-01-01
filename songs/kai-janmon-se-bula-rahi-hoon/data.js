@@ -1651,7 +1651,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tālī sabhī hāth ūpar karake lagāie, ḍhīlī tālī nahīṁ. Tālī kī āvāz māṁ ke darabār tak pahuñce. Ek bār sabhī bhaktajan apne-apne hāth ūpar uṭhākar sabhī māṁ ke caraṇoṁ meṁ apnī-apnī hāzirī dījie. Yeh māṁ ke darabār kī hāzirī hai. Hāth ūpar karne se māṁ ke darabār kī hāzirī hotī hai, to hāth sabhī ūpar. Māṁ bhagvatī āp bhaktoṁ kī hāzirī svīkār kareṁ, āpkī jholiyāṁ bhareṁ, āpkī murādeṁ pūrī kareṁ, āpkā jīvan k͟huśiyoṁ se bhar de. Bolie sacce...",
-    "english": "{1:Everyone, }{2:hands }{4:held }{3:high, }{0,5:clap! }{8:No }{6:half-hearted }{7:clapping. }{16:Let }{10,11:the sound of }{9:the clapping }{16:reach }{15:as far as }{12,13:the Mother’s }{14:court. }{17,18:One time, }{19:all }{20:you devotees, }{24:raise }{21:your }{22:hands }{23:high, }{25:and all of you }{32:give }{30:your }{31:attendance }{29:at }{26,27:the Mother’s }{28:feet. }{33:This }{39:is }{37,38:attendance at }{34,35:the Mother’s }{36:court. }{43:By }{42:raising }{40,41:your hands }{48:your attendance }{47:at }{44,45:the Mother’s }{46:court }{49,50:is marked, }{51:so }{52:hands }{54:up, }{53:everyone. }{61,62:May }{55:Mother }{56:Bhagavatī }{61,62:accept }{57,59:your }{60:attendance, }{58:devotees, }{65:fill }{63:your }{64:outstretched laps, }{68,69:grant }{66:your }{67:wishes, }{74,75:and fill }{70:your }{71:life }{73:with }{72:joy. }{76:Call out: }{77:to the true…}",
+    "english": "{1:Everyone, }{2:hands }{4:held }{3:high, }{0,5:clap! }{8:No }{6:half-hearted }{7:clapping. }{16:Let }{10,11:the sound of }{9:the clapping }{16:reach }{15:as far as }{12,13:the Mother’s }{14:court. }{17,18:Just once, }{19:all }{20:you devotees, }{24:raise }{21:your }{22:hands }{23:high }{25:and each of you }{31,32:present }{30:yourself }{29:at }{26,27:Mother’s }{28:feet. }{33:This }{39:is how }{37,38:you make your presence known at }{34,35:Mother’s }{36:court. }{43:By }{42:raising }{40,41:your hands }{49,50:you show }{48:you are here }{47:at }{44,45:Mother’s }{46:court, }{51:so }{53:everyone, }{52:raise your hands }{54:high! }{58:Devotees, }{62:may }{55:Mother }{56:Bhagavatī }{61:receive }{57:you }{59,60:as you come before her, }{65:fill }{63:your }{64:outstretched laps, }{68,69:grant }{66:your }{67:wishes, }{74,75:and fill }{70:your }{71:life }{73:with }{72:joy. }{76:Call out: }{77:to the true…}",
     "words": [
       {
         "roman": "Tālī",
@@ -1841,13 +1841,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāzirī",
-        "gloss": "attendance",
+        "gloss": "presence before Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dījie.",
-        "gloss": "please give",
+        "gloss": "please make known, with hāzirī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1883,7 +1883,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāzirī",
-        "gloss": "attendance",
+        "gloss": "presence before Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1943,7 +1943,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāzirī",
-        "gloss": "attendance",
+        "gloss": "presence before Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2015,7 +2015,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāzirī",
-        "gloss": "attendance",
+        "gloss": "presence before Mother",
         "concept_key": "",
         "preserve_in_english": false
       },

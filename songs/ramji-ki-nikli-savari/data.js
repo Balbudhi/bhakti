@@ -533,7 +533,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bolo jay viṣṇu ke avatārī",
-    "english": "{0:Cry out, “}{1:Hail the }{4:incarnation }{3:of }{2:Viṣṇu!”}",
+    "english": "{0:Cry out, “}{1:Glory to the }{4:incarnation }{3:of }{2:Viṣṇu!”}",
     "words": [
       {
         "roman": "bolo",
@@ -543,7 +543,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -347,11 +347,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay raghunandan jay siyārām",
-    "english": "{0:Hail }{1:Raghunandana! }{2:Hail }{3:Siyā }{4:and Rāma!}",
+    "english": "{0:Glory to }{1:Raghunandana! }{2:Glory to }{3:Siyā }{4:and Rāma!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail, victory to",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -363,7 +363,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail, victory to",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },

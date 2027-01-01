@@ -1641,11 +1641,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay mā̃",
-    "english": "{0:Hail, }{1:Mother!}",
+    "english": "{0:Glory to you, }{1:Mother!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

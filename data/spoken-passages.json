@@ -5,12 +5,12 @@
       "sha256": "3414eabc287a3a653f7b69567b035b71b97bc182e1eee0ae66f6648774020b29"
     },
     "aansuon-se-bhiga-daman-mera": {
-      "reason": "These calls invite the congregation to clap or raise hands in worship, an integral part of this live performance.",
-      "sha256": "4fc45c27af53fc43127d5af5e1274a509f77e1f90788e6a6535e3c61c559486b"
+      "reason": "The leader calls for clapping, asks everyone to lift their hands at Mother’s feet and prays that she receive them and fill their outstretched hems. The last call returns to clapping.",
+      "sha256": "4179ff17f5e49f22954ff36ea3a22a56b7cc1f15edd65aa2bf66fca1d89a8d9a"
     },
     "aao-bhakton-maa-ki-aaj-murat-saja-lo": {
-      "reason": "The congregation is invited to clap, raise hands in worship and acclaim Śerāvālī. The victory cry is part of the prayer.",
-      "sha256": "e21a54c5d91daa2ee65152d093332b11455a361f170ff79757faa6e7b48635f9"
+      "reason": "The invitation to clap and present oneself at Mother’s feet leads into a blessing on this auspicious occasion and a cry for Śerāvālī. The recurring responses are part of the worship.",
+      "sha256": "f104c48e4717b5175f3a9d15e46f514ba92c694a2bac7685971d300f4dc6288b"
     },
     "aaye-hain-sharan-teri-maiya-ji": {
       "reason": "These calls invite the congregation to clap or raise hands in worship, an integral part of this live performance.",
@@ -85,12 +85,12 @@
       "sha256": "73de45293d6de5c44a8337472eb904aa8fe082450d8d6fbbbd8f23497ab995c9"
     },
     "jai-jai-durge-aad-bhavani": {
-      "reason": "The congregation is invited to clap, raise hands in worship and acclaim Śerāvālī. The victory cry is part of the prayer.",
-      "sha256": "29cf8cd373f9efd2a2ab3c2938880771179af3e1b2ae8318fe768344b8f60f58"
+      "reason": "The call for Śerāvālī and the answer acclaiming her court frame the prayer. Between them the speaker asks everyone to clap and raise their hands and asks Mother to receive them.",
+      "sha256": "47a1f9ff8f735cbbbfee43018babcdbf4338bf7af4a34f01eeee08f8a018710e"
     },
     "jai-jai-ram-jai-shri-ram-rafi": {
-      "reason": "Responsive victory calls and invocations belong to the worship itself.",
-      "sha256": "3bb0cc2be2163e968924e83a3fd19223c24b73cf66f2cca43fd7a98295d5cee9"
+      "reason": "The opening cry of praise addresses Śrī Rāma and leads straight into the sung repetition of his name.",
+      "sha256": "cb4c03b08ca5b0735255f90eec1ffb08c49015a24c5d94ba9b7cd301997ffeac"
     },
     "jai-jai-sai-mahantam": {
       "reason": "The Hindi introduction explains Sāī’s avadhūta form and compassion, the subject of the mantra that follows.",
@@ -113,16 +113,16 @@
       "sha256": "5bb737657f3f7b2b5abd642f7455bd42c9840f82493b56c169b394556fe5a657"
     },
     "kai-janmon-se-bula-rahi-hoon": {
-      "reason": "These calls invite the congregation to clap or raise hands in worship, an integral part of this live performance.",
-      "sha256": "d3428b411b0c22bf7951ac00c978fa9d65b212a173dbea9d59b7b68844c69eba"
+      "reason": "The singer asks for clapping to reach Mother’s court and repeats what it means to raise one’s hands there. The blessing and unfinished cue belong to this address to the devotees.",
+      "sha256": "18fc632ea0004fd23d54e322c62b59fbd36d7b302a4cc752d5dbbc328d5be121"
     },
     "ksirabdhisayana-sribhasya-mangala": {
       "reason": "The recited verses address or praise the object of worship.",
       "sha256": "46ed8f08cc6c63fa7a395ac4d6ee57d7fbfb13b9f9e302b357c2b56ab6e4faa1"
     },
     "kyun-nahin-manegi-meri-maa": {
-      "reason": "These calls invite the congregation to clap or raise hands in worship, an integral part of this live performance.",
-      "sha256": "926c10d0d1ccb62212da5a606631d87580e4cc81135f3756ec1b38547ae16173"
+      "reason": "The leader hears faint clapping, invites everyone to lift their hands and asks them to acclaim Mother together. The call answers the refrain’s plea to Mother.",
+      "sha256": "f6d661bc40880356e07ef550d6ade51555cca2d7a78112b8222a2f3965768337"
     },
     "maa-jag-janani-jai-jai": {
       "reason": "Responsive victory calls and invocations belong to the worship itself.",
@@ -149,8 +149,8 @@
       "sha256": "2cd4f9d797e105f82be86a180415c433daea8330e022b95b0c5400b312afaad1"
     },
     "mere-matthe-pe-likh-de-naam-apna": {
-      "reason": "Responsive victory calls and invocations belong to the worship itself.",
-      "sha256": "e8de9dd5f920810ba7a14c763f467142f0639d9647a9c3be36a0652017f15024"
+      "reason": "The cry to Mother comes between the taunts and the plea to worship her. The repeated jay ho calls join the sung prayer.",
+      "sha256": "8900c0cd405319f8b83eab573cfd564c808ffbf4e9c877885350e8c352b8aabb"
     },
     "meri-bigdi-banane-ko-meri-jagdambe-aayegi": {
       "reason": "Responsive victory calls and invocations belong to the worship itself.",

@@ -1270,7 +1270,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "taḍamāḍabēḍavo hē nalla vākulālisennoḍeya śrī gōpālaviṭhṭhala",
-    "english": "{1:make}{2: no}{0: delay,}{3: O}{4: beloved;}{6: listen to}{5: my words,}{7: my}{8: Lord,}{9: Śrī}{10: Gopāla Viṭṭhala.}",
+    "english": "{2:do not}{0,1: delay,}{3: O}{4: beloved;}{6: listen to}{5: my words,}{7: my}{8: Lord,}{9: Śrī}{10: Gopāla Viṭṭhala.}",
     "words": [
       {
         "roman": "taḍa",
@@ -1278,7 +1278,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "māḍa",
-        "gloss": "make"
+        "gloss": "with taḍa, delay"
       },
       {
         "roman": "bēḍavo",
@@ -1368,7 +1368,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "dēva parāku aḍigaḷa nīḍu bhaktavatsala hē lakuminalla",
-    "english": "{0:Divine Lord,}{1: hail!}{3: Give me}{2: your feet,}{4: you who love your devotees,}{5: O}{6: Lakṣmī’s beloved.}",
+    "english": "{0:Divine Lord,}{1: hear me!}{3: Give me}{2: your feet,}{4: you who love your devotees,}{5: O}{6: Lakṣmī’s beloved.}",
     "words": [
       {
         "roman": "dēva",
@@ -1376,7 +1376,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "parāku",
-        "gloss": "hail; cry of praise or acclamation"
+        "gloss": "hear me! A call for attention"
       },
       {
         "roman": "aḍigaḷa",

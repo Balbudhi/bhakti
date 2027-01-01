@@ -305,11 +305,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya hanumanta santa hitakārī",
-    "english": "{0:Hail, }{1:Hanumant, }{3,4:benefactor }{2:of saints!}",
+    "english": "{0:Glory to you, }{1:Hanumant, }{3,4:benefactor }{2:of saints!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1607,17 +1607,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya jaya lakhana prāna ke dātā",
-    "english": "{0:Hail, }{1:hail, }{5:Giver }{4,3:of life }{2:to Lakhan!}",
+    "english": "{0:Glory, }{1:glory to you, }{5:Giver }{4,3:of life }{2:to Lakhan!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1685,7 +1685,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ātura hvai dukha karahu nipātā",
-    "english": "{0,1:Make haste }{3,4:and put an end to }{2:sorrow.}",
+    "english": "{0,1:Hurry }{3,4:and put an end to }{2:sorrow.}",
     "words": [
       {
         "roman": "ātura",
@@ -1757,11 +1757,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya hanumāna jayati bala sāgara",
-    "english": "{0:Hail }{1:Hanumān! }{2:Victory to You, }{4:ocean }{3:of strength,}",
+    "english": "{0:Glory to you, }{1:Hanumān! }{2:You triumph, }{4:ocean }{3:of strength,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1773,7 +1773,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jayati",
-        "gloss": "victory",
+        "gloss": "you triumph",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2255,11 +2255,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya añjani kumāra balavantā",
-    "english": "{0:Hail, }{3:mighty }{2:son }{1:of Añjanī,}",
+    "english": "{0:Glory to you, }{3:mighty }{2:son }{1:of Añjanī,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2969,23 +2969,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya jaya jaya hanumanta agādhā",
-    "english": "{0:Hail, }{1:hail, }{2:hail, }{4:unfathomable }{3:Hanumant!}",
+    "english": "{0:Glory, }{1:glory, }{2:glory to you, }{4:unfathomable }{3:Hanumant!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -177,5 +177,16 @@ class Senses(unittest.TestCase):
             sensebank.digest('lead.test')
 
 
+    def test_acclamation_context(self):
+        for lang, word, key in [('hi', 'जय', 'hi.jay.praise'), ('hi', 'जय', 'hi.jay.win'),
+                                ('hi', 'हाज़री', 'hi.haziri'), ('hi', 'hāzrī', 'hi.haziri'),
+                                ('pa', 'ਜੈ', 'pa.jai.praise'), ('bn', 'জয়', 'bn.jay.praise'),
+                                ('sa', 'jayati', 'sa.jayati'), ('kn', 'ಪರಾಕು', 'kn.paraku.listen'),
+                                ('mr', 'उदो', 'mr.udo'), ('ta', 'வாழி', 'ta.vali.bless')]:
+            self.assertIn(key, {r.id for r in sensebank.matches(lang, [word])})
+        for form in ('जया', 'जैसा', 'जयति', 'jāy', 'vijaya'):
+            self.assertNotIn('hi.jay.praise', {r.id for r in sensebank.matches('hi', [form])})
+
+
 if __name__=='__main__':
     unittest.main()

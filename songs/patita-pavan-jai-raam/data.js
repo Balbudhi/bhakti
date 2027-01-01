@@ -67,7 +67,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Patita pāvana jaya rāmābhirāma",
-    "english": "{1:Purifier }{0:of the fallen, }{2:hail, }{3:Rāmābhirāma!}",
+    "english": "{1:Purifier }{0:of the fallen, }{2:glory to you, }{3:Rāmābhirāma!}",
     "words": [
       {
         "roman": "Patita",
@@ -83,7 +83,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -197,17 +197,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya saguṇa svarūpa sāīṁ rāma",
-    "english": "{0:Hail, }{1:hail, }{4:Sāī }{5:Rām, }{3:in a form }{2:endowed with qualities!}",
+    "english": "{0:Glory, }{1:glory to you, }{4:Sāī }{5:Rām, }{3:in a form }{2:endowed with qualities!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail, victory",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -280,17 +280,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya prema svarūpa sāīṁ rāma",
-    "english": "{0:Hail, }{1:hail, }{2:love }{3:in form, }{4:Sāī }{5:Rām!}",
+    "english": "{0:Glory, }{1:glory to you, }{2:love }{3:in form, }{4:Sāī }{5:Rām!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail, victory",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -486,11 +486,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya sāīṁ rāma",
-    "english": "{0:Hail }{1:Sāī }{2:Rām!}",
+    "english": "{0:Glory to you, }{1:Sāī }{2:Rām!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail, victory",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

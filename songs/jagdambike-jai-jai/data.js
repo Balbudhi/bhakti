@@ -640,7 +640,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jagadambike jai jai jag jananī mā̃",
-    "english": "{0:O Jagadambikā, }{1:hail, }{2:hail, }{5:Mother }{4:who gave birth to }{3:the world!}",
+    "english": "{0:O Jagadambikā, }{1:glory, }{2:glory to you, }{5:Mother }{4:who gave birth to }{3:the world!}",
     "words": [
       {
         "roman": "jagadambike",
@@ -650,13 +650,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "hail, victory to You",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1072,11 +1072,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jai mā̃",
-    "english": "{0:Hail, }{1:Mother!}",
+    "english": "{0:Glory to you, }{1:Mother!}",
     "words": [
       {
         "roman": "jai",
-        "gloss": "hail, victory to You",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2482,17 +2482,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jai jai mā̃",
-    "english": "{0:Hail, }{1:hail, }{2:Mother!}",
+    "english": "{0:Glory, }{1:glory to you, }{2:Mother!}",
     "words": [
       {
         "roman": "jai",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

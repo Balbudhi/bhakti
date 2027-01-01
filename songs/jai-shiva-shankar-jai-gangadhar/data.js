@@ -88,11 +88,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Śiva Śaṅkara jaya Gaṅgādhara",
-    "english": "{0:Hail }{1:Śiva }{2:Śaṅkara, }{3:hail }{4:Gaṅgādhara,}",
+    "english": "{0:Glory to }{1:Śiva }{2:Śaṅkara, }{3:glory to }{4:Gaṅgādhara,}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -110,7 +110,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -200,11 +200,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Kailāśī jaya Avināśī",
-    "english": "{0:Hail }{1:Kailāśī, }{2:hail }{3:Avināśī,}",
+    "english": "{0:Glory to }{1:Kailāśī, }{2:glory to }{3:Avināśī,}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -216,7 +216,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -306,11 +306,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Śaśiśēkhara jaya Ḍamarūdhara",
-    "english": "{0:Hail }{1:Śaśiśekhara, }{2:hail }{3:Ḍamarūdhara,}",
+    "english": "{0:Glory to }{1:Śaśiśekhara, }{2:glory to }{3:Ḍamarūdhara,}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -322,7 +322,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -365,17 +365,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya jaya prēmāgāra hare",
-    "english": "{0:hail, }{1:hail, }{2:house of love, }{3:Hara!}",
+    "english": "{0:glory, }{1:glory to you, }{2:house of love, }{3:Hara!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -424,11 +424,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Tripurārī jaya Madahārī",
-    "english": "{0:Hail }{1:Tripurārī, }{2:hail }{3:Madahārī,}",
+    "english": "{0:Glory to }{1:Tripurārī, }{2:glory to }{3:Madahārī,}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -440,7 +440,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -542,11 +542,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Rāmēśvara jaya Nāgēśvara",
-    "english": "{0:Hail }{1:Rāmeśvara, }{2:hail }{3:Nāgeśvara,}",
+    "english": "{0:Glory to }{1:Rāmeśvara, }{2:glory to }{3:Nāgeśvara,}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -558,7 +558,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -648,7 +648,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Kāśīpati Śrī Viśvanātha jaya",
-    "english": "{0:Lord of Kāśī, }{1:holy }{2:Viśvanātha, }{3:hail!}",
+    "english": "{0:Lord of Kāśī, }{1:holy }{2:Viśvanātha, }{3:glory to you!}",
     "words": [
       {
         "roman": "Kāśīpati",
@@ -670,7 +670,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -844,7 +844,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Hē jaya Śiva Śaṅkara jaya Śiva Śaṅkara jaya Śiva Śaṅkara jaya Śiva Śaṅkara jaya Śiva Śaṅkara jaya Śiva Śaṅkara",
-    "english": "{0:O, }{1:hail }{2:Śiva }{3:Śaṅkara, }{4:hail }{5:Śiva }{6:Śaṅkara, }{7:hail }{8:Śiva }{9:Śaṅkara, }{10:hail }{11:Śiva }{12:Śaṅkara, }{13:hail }{14:Śiva }{15:Śaṅkara, }{16:hail }{17:Śiva }{18:Śaṅkara!}",
+    "english": "{0:Oh, }{1:glory to }{2:Śiva }{3:Śaṅkara, }{4:glory to }{5:Śiva }{6:Śaṅkara, }{7:glory to }{8:Śiva }{9:Śaṅkara, }{10:glory to }{11:Śiva }{12:Śaṅkara, }{13:glory to }{14:Śiva }{15:Śaṅkara, }{16:glory to }{17:Śiva }{18:Śaṅkara!}",
     "words": [
       {
         "roman": "Hē",
@@ -854,7 +854,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -872,7 +872,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -890,7 +890,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -908,7 +908,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -926,7 +926,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -944,7 +944,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -987,11 +987,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Śiva Śaṅkara",
-    "english": "{0:Hail }{1:Śiva }{2:Śaṅkara}",
+    "english": "{0:Glory to }{1:Śiva }{2:Śaṅkara}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },

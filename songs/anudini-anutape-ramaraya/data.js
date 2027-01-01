@@ -4560,17 +4560,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay jay raghuvīr samartha",
-    "english": "{0:Hail, }{1:hail, }{3:mighty }{2:Raghuvīra!}",
+    "english": "{0:Glory, }{1:glory to you, }{3:mighty }{2:Raghuvīra!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -914,11 +914,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya hanumāna jñāna guna sāgara jaya kapīsa tihuṃ loka ujāgara",
-    "english": "{0:Hail }{1:Hanumān, }{4:ocean }{2:of wisdom }{3:and virtues! }{5:Hail }{6:the Lord of Monkeys, }{9:who illuminates }{7:the three }{8:worlds!}",
+    "english": "{0:Glory to you, }{1:Hanumān, }{4:ocean }{2:of wisdom }{3:and virtues! }{5:Glory to you, }{6:Lord of Monkeys, }{9:who illuminates }{7:the three }{8:worlds!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -948,7 +948,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5366,23 +5366,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya jaya jaya hanumāna gosāīṃ kṛpā karahu gurudeva kī nāīṃ",
-    "english": "{0:Hail, }{1:hail, }{2:hail, }{4:O Lord }{3:Hanumān! }{6:Bestow }{5:your grace }{9:in the manner }{8:of }{7:a spiritual master.}",
+    "english": "{0:Glory, }{1:glory, }{2:glory to you, }{4:O Lord }{3:Hanumān! }{6:Bestow }{5:your grace }{8,9:as }{7:a guru would.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "victory; hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5412,7 +5412,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "gurudeva",
-        "gloss": "the spiritual master",
+        "gloss": "revered teacher",
         "concept_key": "",
         "preserve_in_english": false
       },

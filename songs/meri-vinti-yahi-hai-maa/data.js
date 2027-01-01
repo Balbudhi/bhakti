@@ -1980,15 +1980,15 @@ window.SONG_LINES = {
   "l025": {
     "source": "जय जय माँ जय जय माँ मेरी माँ जय जय माँ",
     "roman": "jay jay mā̃ jay jay mā̃ merī mā̃ jay jay mā̃",
-    "english": "{0:Hail}, {1:hail}, {2:Mother}! {3:Hail}, {4:hail}, {5:Mother}! {6:My} {7:Mother}! {8:Hail}, {9:hail}, {10:Mother}!",
+    "english": "{0:Glory, }{1:glory to you, }{2:Mother! }{3:Glory, }{4:glory to you, }{5:Mother! }{6:My }{7:Mother! }{8:Glory, }{9:glory to you, }{10:Mother!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory to you"
       },
       {
         "roman": "mā̃",
@@ -1996,11 +1996,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory to you"
       },
       {
         "roman": "mā̃",
@@ -2016,11 +2016,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory to you"
       },
       {
         "roman": "mā̃",
@@ -2100,15 +2100,15 @@ window.SONG_LINES = {
   "l026": {
     "source": "जय जय माँ जय जय माँ मेरी माँ मेरी माँ",
     "roman": "jay jay mā̃ jay jay mā̃ merī mā̃ merī mā̃",
-    "english": "{0:Hail}, {1:hail}, {2:Mother}! {3:Hail}, {4:hail}, {5:Mother}! {6:My} {7:Mother}! {8:My} {9:Mother}!",
+    "english": "{0:Glory, }{1:glory to you, }{2:Mother! }{3:Glory, }{4:glory to you, }{5:Mother! }{6:My }{7:Mother! }{8:My }{9:Mother!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory to you"
       },
       {
         "roman": "mā̃",
@@ -2116,11 +2116,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory to you"
       },
       {
         "roman": "mā̃",
@@ -2210,7 +2210,7 @@ window.SONG_LINES = {
   "l027": {
     "source": "हो जय जय माँ जय जय माँ मेरी माँ जय जय माँ",
     "roman": "ho jay jay mā̃ jay jay mā̃ merī mā̃ jay jay mā̃",
-    "english": "{0:O}, {1:hail}, {2:hail}, {3:Mother}! {4:Hail}, {5:hail}, {6:Mother}! {7:My} {8:Mother}! {9:Hail}, {10:hail}, {11:Mother}!",
+    "english": "{0:Oh, }{1:glory, }{2:glory to you, }{3:Mother! }{4:Glory, }{5:glory to you, }{6:Mother! }{7:My }{8:Mother! }{9:Glory, }{10:glory to you, }{11:Mother!}",
     "words": [
       {
         "roman": "ho",
@@ -2218,11 +2218,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory to you"
       },
       {
         "roman": "mā̃",
@@ -2230,11 +2230,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory to you"
       },
       {
         "roman": "mā̃",
@@ -2250,11 +2250,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory to you"
       },
       {
         "roman": "mā̃",
@@ -2340,7 +2340,7 @@ window.SONG_LINES = {
   "l028": {
     "source": "हो जय जय माँ",
     "roman": "ho jay jay mā̃",
-    "english": "{0:O}, {1:hail}, {2:hail}, {3:Mother}!",
+    "english": "{0:Oh, }{1:glory, }{2:glory to you, }{3:Mother!}",
     "words": [
       {
         "roman": "ho",
@@ -2348,11 +2348,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory to you"
       },
       {
         "roman": "mā̃",
@@ -2390,15 +2390,15 @@ window.SONG_LINES = {
   "l029": {
     "source": "जय जय माँ",
     "roman": "jay jay mā̃",
-    "english": "{0:Hail}, {1:hail}, {2:Mother}!",
+    "english": "{0:Glory, }{1:glory to you, }{2:Mother!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory to you"
       },
       {
         "roman": "mā̃",
@@ -2430,11 +2430,11 @@ window.SONG_LINES = {
   "l030": {
     "source": "ए बोलो ना जय जय माँ जय जय माँ मेरी माँ जय जय माँ माँ माँ",
     "roman": "e bolo nā jay jay mā̃ jay jay mā̃ merī mā̃ jay jay mā̃ mā̃ mā̃",
-    "english": "{0:Hey}, {2:do }{1:say}: {3:Hail}, {4:hail}, {5:Mother}! {6:Hail}, {7:hail}, {8:Mother}! {9:My} {10:Mother}! {11:Hail}, {12:hail}, {13:Mother}! {14:Mother}! {15:Mother}!",
+    "english": "{0:Come }{2:on, }{1:call out, }{3:“Glory, }{4:glory to you, }{5:Mother! }{6:Glory, }{7:glory to you, }{8:Mother! }{9:My }{10:Mother! }{11:Glory, }{12:glory to you, }{13:Mother! }{14:Mother! }{15:Mother!”}",
     "words": [
       {
         "roman": "e",
-        "gloss": "hey; call for attention"
+        "gloss": "a call for attention"
       },
       {
         "roman": "bolo",
@@ -2442,15 +2442,15 @@ window.SONG_LINES = {
       },
       {
         "roman": "nā",
-        "gloss": "urging particle: do; please"
+        "gloss": "urging the others on"
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory to you"
       },
       {
         "roman": "mā̃",
@@ -2458,11 +2458,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory to you"
       },
       {
         "roman": "mā̃",
@@ -2478,11 +2478,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory to you"
       },
       {
         "roman": "mā̃",
@@ -2600,15 +2600,15 @@ window.SONG_LINES = {
   "l031": {
     "source": "जय जय माँ जय जय माँ जय जय माँ मेरी माँ",
     "roman": "jay jay mā̃ jay jay mā̃ jay jay mā̃ merī mā̃",
-    "english": "{0:Hail}, {1:hail}, {2:Mother}! {3:Hail}, {4:hail}, {5:Mother}! {6:Hail}, {7:hail}, {8:Mother}! {9:My} {10:Mother}!",
+    "english": "{0:Glory, }{1:glory to you, }{2:Mother! }{3:Glory, }{4:glory to you, }{5:Mother! }{6:Glory, }{7:glory to you, }{8:Mother! }{9:My }{10:Mother!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory to you"
       },
       {
         "roman": "mā̃",
@@ -2616,11 +2616,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory to you"
       },
       {
         "roman": "mā̃",
@@ -2628,11 +2628,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail; victory"
+        "gloss": "glory to you"
       },
       {
         "roman": "mā̃",

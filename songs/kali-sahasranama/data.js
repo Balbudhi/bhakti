@@ -11435,7 +11435,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "trailokyajananī hṛṣṭā nirmāṃsā manorūpiṇī",
-    "english": "{1:birth-giver }{0:of the three worlds, }{2:the joy-thrilled, }{3:she without }{4:flesh, }{6:whose form }{5:is mind.}",
+    "english": "{1:mother }{0:of the three worlds, }{2:thrilled with joy, }{3:she without }{4:flesh, }{6:whose form }{5:is mind.}",
     "words": [
       {
         "roman": "trailokya",
@@ -14567,7 +14567,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ugracaṇḍeśvarī vīrajananī vīrasundarī",
-    "english": "{0:Fierce }{2:sovereign }{1:of wrath, }{4:birth-giver }{3:of heroes, }{5:the heroes’ }{6:beauty,}",
+    "english": "{0:Fierce }{2:sovereign }{1:of wrath, }{4:mother }{3:of heroes, }{5:the heroes’ }{6:beauty,}",
     "words": [
       {
         "roman": "ugra",

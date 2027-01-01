@@ -1145,7 +1145,7 @@ window.SONG_LINES = {
     "source": "मेरी जीत में होगी तेरी जीत",
     "sourceLanguage": "hi",
     "roman": "Merī jīta mẽ hogī terī jīta",
-    "english": "{2:In }{0:my }{1:victory }{4:Your }{5:victory }{3:will be.}",
+    "english": "{0:My }{1:victory }{2,3:will be }{4:Your }{5:victory.}",
     "words": [
       {
         "roman": "Merī",

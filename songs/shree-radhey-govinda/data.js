@@ -79,11 +79,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Gaṇēśa gaṇanāthā dayānidhi",
-    "english": "{0:Hail, }{1:Gaṇeśa, }{2:lord of the hosts, }{3:treasury of compassion!}",
+    "english": "{0:Glory to }{1:Gaṇeśa, }{2:lord of the hosts, }{3:treasury of compassion!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -351,11 +351,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Nandalālā jaya Gōpālā",
-    "english": "{0:Hail }{1:Nandalālā, }{2:hail }{3:Gopāla!}",
+    "english": "{0:Glory to }{1:Nandalālā, }{2:glory to }{3:Gopāla!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -367,7 +367,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -410,11 +410,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Nandalālā jaya jaya",
-    "english": "{0:Hail }{1:Nandalālā, }{2:hail, }{3:hail!}",
+    "english": "{0:Glory to }{1:Nandalālā, }{2:glory, }{3:glory!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -426,13 +426,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       }

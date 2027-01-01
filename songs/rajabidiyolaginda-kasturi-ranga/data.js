@@ -848,7 +848,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "śambhumukha nirjararella svāmi parākennuta",
-    "english": "{0:with Śiva at their head,}{1: all the deathless gods}{3: cried,}{2: “Lord,}{3: hail!”}",
+    "english": "{0:with Śiva at their head,}{1: all the deathless gods}{3: cried,}{3: “Glory to you, }{2:Lord!”}",
     "words": [
       {
         "roman": "śambhumukha",

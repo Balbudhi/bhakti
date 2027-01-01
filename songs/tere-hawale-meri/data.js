@@ -121,7 +121,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bol sacce darbār kī jay",
-    "english": "{0:Call out: }{4:Hail }{3:to }{1:the true }{2:court!}",
+    "english": "{0:Call out: }{4:Glory }{3:to }{1:the true }{2:court!}",
     "words": [
       {
         "roman": "Bol",
@@ -149,7 +149,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory; hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -2557,7 +2557,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Bol sacce darbār kī jay",
-    "english": "{0:Call out: }{4:Hail }{3:to }{1:the true }{2:court!}",
+    "english": "{0:Call out: }{4:Glory }{3:to }{1:the true }{2:court!}",
     "words": [
       {
         "roman": "Bol",
@@ -2585,7 +2585,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory; hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       }

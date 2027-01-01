@@ -3036,17 +3036,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jai jai jag kāraṇ srisaṭi ubāraṇ",
-    "english": "{0:Hail, }{1:hail, }{3:cause }{2:of the world, }{5:rescuer }{4:of creation!}",
+    "english": "{0:Victory, }{1:victory to you, }{3:cause }{2:of the world, }{5:rescuer }{4:of creation!}",
     "words": [
       {
         "roman": "jai",
-        "gloss": "hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3108,7 +3108,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mam pratipāraṇ jai tegaṃ",
-    "english": "{0:My }{1:protector, }{2:hail }{3:to you, O sword!}",
+    "english": "{0:My }{1:protector, }{2:victory to you, }{3:O sword!}",
     "words": [
       {
         "roman": "mam",
@@ -3124,7 +3124,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -3156,11 +3156,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jai tegaṃ",
-    "english": "{0:Hail }{1:to the sword!}",
+    "english": "{0:Victory }{1:to the sword!}",
     "words": [
       {
         "roman": "jai",
-        "gloss": "hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },

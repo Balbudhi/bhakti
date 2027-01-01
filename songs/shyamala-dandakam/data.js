@@ -621,11 +621,11 @@ window.SONG_LINES = {
   "l010": {
     "source": "जय मातङ्गतनये",
     "roman": "jaya mātaṅgatanaye",
-    "english": "{0:Hail, }{1:daughter of Mataṅga!}",
+    "english": "{0:Glory to you, }{1:daughter of Mataṅga!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail"
+        "gloss": "glory to you"
       },
       {
         "roman": "mātaṅgatanaye",
@@ -651,11 +651,11 @@ window.SONG_LINES = {
   "l011": {
     "source": "जय नीलोत्पलद्युते",
     "roman": "jaya nīlotpaladyute",
-    "english": "{0:Hail, }{3:you who glow like }{1:the blue }{2:water-lily!}",
+    "english": "{0:Glory to }{3:you who glow like }{1:the blue }{2:water-lily!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "nīl",
@@ -708,11 +708,11 @@ window.SONG_LINES = {
   "l012": {
     "source": "जय सङ्गीतरसिके",
     "roman": "jaya saṅgītarasike",
-    "english": "{0:Hail, }{1:lover of music!}",
+    "english": "{0:Glory to you, }{1:lover of music!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail"
+        "gloss": "glory to you"
       },
       {
         "roman": "saṅgītarasike",
@@ -738,11 +738,11 @@ window.SONG_LINES = {
   "l013": {
     "source": "जय लीलाशुकप्रिये",
     "roman": "jaya līlāśukapriye",
-    "english": "{0:Hail, }{1:you who love your playful parrot!}",
+    "english": "{0:Glory to }{1:you who love your playful parrot!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "līlāśukapriye",
@@ -768,11 +768,11 @@ window.SONG_LINES = {
   "l014": {
     "source": "जय जननि सुधासमुद्रान्तरुद्यन्मणिद्वीपसंरूढबिल्वाटवीमध्यकल्पद्रुमाकल्पकादम्बकान्तारवासप्रिये कृत्तिवासःप्रिये सर्वलोकप्रिये",
     "roman": "jaya janani sudhāsamudrāntarudyanmaṇidvīpasaṃrūḍhabilvāṭavīmadhyakalpadrumākalpakādambakāntāravāsapriye kṛttivāsaḥpriye sarvalokapriye",
-    "english": "{0:Hail, }{1:Mother! }{6:On the jewel }{7:island }{5:that rises }{4:in }{3:the ocean }{2:of nectar, }{11:deep within }{10:groves }{9:of bilva }{8:grown tall, }{14:in the kadamba }{15:forest }{13:adorned }{12:with wish-granting trees, }{17:you love }{16:to live, }{19:beloved }{18:of Śiva who wears the hide, }{22:beloved }{20:of all }{21:the worlds!}",
+    "english": "{0:Glory to you, }{1:Mother! }{6:On the jewel }{7:island }{5:that rises }{4:in }{3:the ocean }{2:of nectar, }{11:deep within }{10:groves }{9:of bilva }{8:grown tall, }{14:in the kadamba }{15:forest }{13:adorned }{12:with wish-granting trees, }{17:you love }{16:to live, }{19:beloved }{18:of Śiva who wears the hide, }{22:beloved }{20:of all }{21:the worlds!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail"
+        "gloss": "glory to you"
       },
       {
         "roman": "janani",

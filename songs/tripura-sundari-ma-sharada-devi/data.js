@@ -234,11 +234,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya jagajananī mā̃",
-    "english": "{0:Glory, }{1:birth-giver of the world, }{2:Mother!}",
+    "english": "{0:Glory to you, }{1:Mother of the world, }{2:Mother!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory, glory",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -534,7 +534,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "amba saṅghajananī mā̃",
-    "english": "{0:O Mother, }{1:birth-giver of the Order, }{2:Mother!}",
+    "english": "{0:O Mother, }{1:Mother of the Order, }{2:Mother!}",
     "words": [
       {
         "roman": "amba",

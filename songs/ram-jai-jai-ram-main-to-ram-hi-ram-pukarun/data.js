@@ -102,7 +102,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rām jay jay rām śrī rām jay jay rām",
-    "english": "{0:Rām, }{1:hail, }{2:hail }{3:Rām! }{4:Śrī }{5:Rām, }{6:hail, }{7:hail }{8:Rām!}",
+    "english": "{0:Rām, }{1:Jai }{2:Jai }{3:Rām! }{4:Śrī }{5:Rām, }{6:Jai }{7:Jai }{8:Rām!}",
     "words": [
       {
         "roman": "rām",
@@ -112,13 +112,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory! A joyful cry of victory and praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory! A joyful cry of victory and praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -142,13 +142,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory! A joyful cry of victory and praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory! A joyful cry of victory and praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -780,7 +780,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "rām rām jay rām",
-    "english": "{0:“Rām, }{1:Rām, }{2:hail }{3:Rām!”}",
+    "english": "{0:“Rām, }{1:Rām, }{2:Jai }{3:Rām!”}",
     "words": [
       {
         "roman": "rām",
@@ -796,7 +796,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory! A joyful cry of victory and praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2520,17 +2520,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay jay rām śrī rām jay jay rām",
-    "english": "{0:Hail, }{1:hail }{2:Rām! }{3:Śrī }{4:Rām, }{5:hail, }{6:hail }{7:Rām!}",
+    "english": "{0:Jai }{1:Jai }{2:Rām! }{3:Śrī }{4:Rām, }{5:Jai }{6:Jai }{7:Rām!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory! A joyful cry of victory and praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory! A joyful cry of victory and praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2554,13 +2554,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory! A joyful cry of victory and praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory! A joyful cry of victory and praise",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -84,11 +84,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jai gaṇeś jai gaṇeś jai gaṇeś devā",
-    "english": "{0:Hail, }{1:Gaṇeś! }{2:Hail, }{3:Gaṇeś! }{4:Hail, }{5:Gaṇeś }{6:Devā!}",
+    "english": "{0:Glory to }{1:Gaṇeś! }{2:Glory to }{3:Gaṇeś! }{4:Glory to }{5:Gaṇeś }{6:Devā!}",
     "words": [
       {
         "roman": "jai",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -100,7 +100,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -112,7 +112,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },

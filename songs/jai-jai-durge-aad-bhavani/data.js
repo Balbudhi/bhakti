@@ -184,7 +184,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai!",
-        "gloss": "victory; hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       }
@@ -232,13 +232,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -304,13 +304,13 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -388,13 +388,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1512,7 +1512,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "lagātār sabhī hāth khol kar ke, ḍhīlī tālī nahī̃, tālī kī āvāz mā̃ ke darbār tak pahũce, ek bār sabhī bhaktajan apne-apne hāth ūpar uṭhā kar ke sabhī mā̃ ke caraṇõ mẽ apnī-apnī hāzirī dījie, hāth sabhī ūpar, mā̃ bhagavatī āp bhaktõ kī hāzirī svīkār karẽ, āpkī jholiyā̃ bharẽ, āpkī murādẽ pūrī karẽ, āpkā jīvan khuśiyõ se bhar de.",
-    "english": "{0:Keep it going}{1:, everyone}{2:, with your hands }{3,4,5:open}{8:—no}{6: weak}{7: clapping}{11:; let the sound}{9,10: of your clapping}{15,16: reach}{12,13: Mother’s}{14: court}{19,20:. All you devotees}{24,25,26:, raise}{21: your own}{22,23: hands}{17,18: once}{27:; all of you}{33,34:, present }{32:yourselves}{31: at}{28,29: Mother’s}{30: feet}{36:. Everyone’s}{35: hands}{37: up}{38:. May Mother}{39: Bhagavatī}{44,45: accept}{42,43: the presence}{40,41: of you devotees}{48:, fill}{46: your}{47: outstretched laps}{51,52:, fulfill}{49: your}{50: wishes}{57,58:, and fill}{53: your}{54: life}{56: with}{55: joy.}",
+    "english": "{0:Keep it going}{1:, everyone}{2:, with your hands }{3,4,5:open}{8:—no}{6: weak}{7: clapping}{11:; let the sound}{9,10: of your clapping}{15,16: reach}{12,13: Mother’s}{14: court}{19,20:. All you devotees}{24,25,26:, raise}{21: your own}{22,23: hands}{17,18: once}{27:; all of you}{33,34:, present }{32:yourselves}{31: at}{28,29: Mother’s}{30: feet}{36:. Everyone,}{35: raise your hands}{37: high!}{41: Devotees,}{45: may}{38: Mother}{39: Bhagavatī}{44: receive}{40: you}{42,43: as you come before her}{48:, fill}{46: your}{47: outstretched laps}{51,52:, fulfill}{49: your}{50: wishes}{57,58:, and fill}{53: your}{54: life}{56: with}{55: joy.}",
     "words": [
       {
         "roman": "lagātār",
@@ -1714,13 +1714,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāzirī",
-        "gloss": "presence; attendance",
+        "gloss": "presence before Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "dījie,",
-        "gloss": "please give; respectfully offer",
+        "gloss": "please present yourselves, with hāzirī",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1774,7 +1774,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāzirī",
-        "gloss": "presence; attendance",
+        "gloss": "presence before Mother",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5682,7 +5682,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o jai jai durge ād bhavānī",
-    "english": "{0:O}{1:, victory}{2:, victory}{3: to you, Durgā}{4:, primordial}{5: Bhavānī!}",
+    "english": "{0:Oh, }{1:victory, }{2:victory to you, }{3:Durgā, }{4:primordial }{5:Bhavānī!}",
     "words": [
       {
         "roman": "o",
@@ -5692,13 +5692,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -5766,7 +5766,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "o jai jai durge ād bhavānī",
-    "english": "{0:O}{1:, victory}{2:, victory}{3: to you, Durgā}{4:, primordial}{5: Bhavānī!}",
+    "english": "{0:Oh, }{1:victory, }{2:victory to you, }{3:Durgā, }{4:primordial }{5:Bhavānī!}",
     "words": [
       {
         "roman": "o",
@@ -5776,13 +5776,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },

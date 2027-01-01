@@ -1384,7 +1384,7 @@ window.SONG_LINES = {
     "words": [
       {
         "roman": "dhenuk",
-        "gloss": "the ass-demon Dhenuka",
+        "gloss": "demon in donkey form; foe of Kṛṣṇa; Dhenuka",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -7,6 +7,7 @@ only. Passage review and release remain separate.
 from __future__ import annotations
 import argparse
 import copy
+import hashlib
 import json
 import re
 import subprocess
@@ -19,6 +20,7 @@ import song_moves
 from bhakti_boundary_timebase import boundary_transaction
 
 ROOT = Path(__file__).resolve().parents[1]
+SPOKEN = 'data/spoken-passages.json'
 SUBJECTS = 'data/subject-tag-review.json'
 BASELINES = 'data/editorial_baselines.json'
 COMMON = (p.TEXT_REPAIRS, SUBJECTS, p.POLICY, p.REVIEWS)
@@ -52,8 +54,16 @@ def git(*args):
     return result.stdout.decode()
 
 
-def changes(old, new):
-    """Only named translation fields on performed, sung lines may differ.
+def spoken_hash(reader):
+    """Same ordered performance and word links checked by test_all_line_seeks.js."""
+    rows = [[row['ref'], row.get('repeats') or 1, line['source'], line['english']]
+            for row in reader['SONG_SEQUENCE'] if row['section'] == 'spoken'
+            for line in [reader['SONG_LINES'][row['ref']]]]
+    return hashlib.sha256(json.dumps(rows, ensure_ascii=False, separators=(',', ':')).encode()).hexdigest()
+
+
+def changes(old, new, *, spoken_review=None):
+    """Only named translation fields on performed lines with the required reviews may differ.
 
     A line's question mark explains its English, so the two are corrected in one review.
     """
@@ -65,7 +75,14 @@ def changes(old, new):
     require(p.digest(stable(old)) == p.digest(stable(new)), 'metadata, sequence or timings changed')
     a, b = old['SONG_LINES'], new['SONG_LINES']
     require(a.keys() == b.keys(), 'line ids changed')
-    blocked = {x['ref'] for x in old['SONG_SEQUENCE'] if x['section'] in ('spoken', 'instrumental')}
+    blocked = {x['ref'] for x in old['SONG_SEQUENCE'] if x['section'] == 'instrumental'}
+    spoken = {x['ref'] for x in old['SONG_SEQUENCE'] if x['section'] == 'spoken'}
+    if spoken_review is None:
+        blocked.update(spoken)
+    else:
+        require(isinstance(spoken_review, dict) and spoken_review.get('sha256') == spoken_hash(new),
+                'missing or stale separate spoken review')
+        reason(spoken_review.get('reason'))
     performed = {x['ref'] for x in old['SONG_SEQUENCE']}
     out = {}
     for key, line in b.items():
@@ -112,6 +129,8 @@ def changes(old, new):
             continue
         require(key in out, f'{key}: a question mark changes here only together with its line')
         out[key]['imageNote'] = [was.get(key), now.get(key)]
+    if spoken_review is not None:
+        require(spoken.intersection(out), 'use ordinary amendment for changes outside speech')
     require(out, 'no changed lines since HEAD')
     return out
 
@@ -177,7 +196,8 @@ def update_tags(tags, candidates, reader, item):
 
 def review(slug, old, new, db, item=None):
     require(slug not in db[BASELINES]['songs'], 'protected editorial baseline')
-    diff = changes(old, new)
+    receipt = db[SPOKEN]['songs'].get(slug, {}) if SPOKEN in db else None
+    diff = changes(old, new, spoken_review=receipt)
     queue = song_moves.queue_id(slug)
     record = db[p.REVIEWS]['profiles'].get(queue)
     require(record and 'semantic' in record, 'existing semantic assessment required')
@@ -205,6 +225,8 @@ def review(slug, old, new, db, item=None):
     candidates = {row['candidateTag']: row['problem'] for row in
                   subjects.check_candidates({slug: new}, registry)['unresolved']}
     binding = p.digest([old, new, record, prior, tags, target])
+    if receipt is not None:
+        binding = p.digest([binding, receipt])
     if item is None:
         return {'binding': binding, 'changes': diff, 'features': part['features'],
                 'priorDispositions': prior['featureDispositions'] if prior else [],
@@ -277,7 +299,7 @@ def install(root, inputs, outputs):
         raise
 
 
-def run(slugs, evidence=None, apply=False):
+def run(slugs, evidence=None, apply=False, *, spoken_review=False):
     require(slugs and len(set(slugs)) == len(slugs) and
             all(re.fullmatch(r'[a-z0-9][a-z0-9-]*', x) for x in slugs), 'invalid or duplicate slugs')
     require(not apply or evidence is not None, 'apply requires review files')
@@ -287,6 +309,8 @@ def run(slugs, evidence=None, apply=False):
     paths = {slug: f'songs/{slug}/data.js' for slug in slugs}
     head = git('rev-parse', 'HEAD').strip()
     names = (*INPUTS, 'data/song_moves.json', 'data/preserved_terms.json', *paths.values())
+    if spoken_review:
+        names += (SPOKEN,)
     require(all((ROOT / name).resolve() == ROOT / name for name in names), 'symlink in amendment inputs')
     raw = {name: (ROOT / name).read_bytes() for name in names}
     index = p.read_json(ROOT / p.TEXT_REPAIRS)
@@ -306,6 +330,8 @@ def run(slugs, evidence=None, apply=False):
     policy, records, taxonomy = p._configuration(ROOT)
     db = {p.POLICY: policy, p.REVIEWS: records, p.TAXONOMY: taxonomy, p.TEXT_REPAIRS: index}
     db.update({name: p.read_json(ROOT / name) for name in (*INPUTS, *tables) if name not in db})
+    if spoken_review:
+        db[SPOKEN] = json.loads(raw[SPOKEN])
     before = p.parse_javascript_sources({s: git('show', f'{head}:{path}') for s, path in paths.items()})
     after = p.parse_javascript_sources({s: raw[path].decode() for s, path in paths.items()})
     summary = {}
@@ -337,6 +363,8 @@ def run(slugs, evidence=None, apply=False):
 def main(arguments):
     parser = argparse.ArgumentParser(prog='song.py amend', description=__doc__, allow_abbrev=False,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument('--spoken-review', action='store_true',
+                        help='require a separate current spoken decision for each selected reader')
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--inspect', action='store_true', help='list changes and needed decisions for SLUG ...')
     mode.add_argument('--apply', action='store_true', help='install the reviewed batch (default is dry run)')
@@ -344,7 +372,7 @@ def main(arguments):
     options = parser.parse_args(arguments)
     try:
         if options.inspect:
-            print(encode(run(options.inputs)), end='')
+            print(encode(run(options.inputs, spoken_review=options.spoken_review)), end='')
             return
         reviews = {}
         for path in options.inputs:
@@ -352,7 +380,7 @@ def main(arguments):
             require(isinstance(entries, dict) and entries and not reviews.keys() & entries.keys(),
                     f'empty or duplicate song reviews in {path}')
             reviews.update(entries)
-        print(encode(run(list(reviews), reviews, options.apply)), end='')
+        print(encode(run(list(reviews), reviews, options.apply, spoken_review=options.spoken_review)), end='')
     except (ValueError, RuntimeError, OSError, KeyError, TypeError, AttributeError,
             subprocess.CalledProcessError) as exc:
         parser.error(str(exc))

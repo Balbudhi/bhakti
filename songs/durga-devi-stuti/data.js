@@ -1425,7 +1425,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mayūrakukkuṭavṛte mahāśaktidhare 'naghe",
-    "english": "{2:Attended }{0:by peacock }{1:and cock, }{5:bearing }{3:the great }{4:spear, }{6:sinless one,}",
+    "english": "{2:Attended }{0:by peacock }{1:and rooster, }{5:bearing }{3:the great }{4:spear, }{6:sinless one,}",
     "words": [
       {
         "roman": "mayūra",
@@ -1435,7 +1435,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kukkuṭa",
-        "gloss": "cock",
+        "gloss": "rooster",
         "concept_key": "",
         "preserve_in_english": false
       },

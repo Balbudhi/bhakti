@@ -1789,17 +1789,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay jay durge",
-    "english": "{0:Hail, }{1:hail, }{2:Durge!}",
+    "english": "{0:Glory, }{1:glory to you, }{2:Durge!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1831,11 +1831,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay durge",
-    "english": "{0:Hail, }{1:Durge!}",
+    "english": "{0:Glory to you, }{1:Durge!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1873,17 +1873,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay jay ambe",
-    "english": "{0:Hail, }{1:hail, }{2:Ambe!}",
+    "english": "{0:Glory, }{1:glory to you, }{2:Ambe!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1915,11 +1915,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay ambe",
-    "english": "{0:Hail, }{1:Ambe!}",
+    "english": "{0:Glory to you, }{1:Ambe!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

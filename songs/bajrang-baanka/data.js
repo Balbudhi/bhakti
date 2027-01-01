@@ -356,15 +356,15 @@ window.SONG_LINES = {
   "l008": {
     "source": "जय जय राम",
     "roman": "jay jay rām",
-    "english": "{0:Hail, }{1:hail, }{2:Rāma.}",
+    "english": "{0:Glory, }{1:glory to }{2:Rāma.}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "rām",
@@ -396,7 +396,7 @@ window.SONG_LINES = {
   "l009": {
     "source": "सीताराम जय जय राम जय जय राम सीताराम",
     "roman": "sītārām jay jay rām jay jay rām sītārām",
-    "english": "{0:Sītā-Rāma}, {1:hail, }{2:hail, }{3:Rāma.} {4:Hail, }{5:hail, }{6:Rāma}, {7:Sītā-Rāma.}",
+    "english": "{0:Sītā-Rāma, }{1:glory, }{2:glory to }{3:Rāma. }{4:Glory, }{5:glory to }{6:Rāma, }{7:Sītā-Rāma.}",
     "words": [
       {
         "roman": "sītārām",
@@ -404,11 +404,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "rām",
@@ -416,11 +416,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jay",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "rām",
@@ -486,11 +486,11 @@ window.SONG_LINES = {
   "l010": {
     "source": "जय हो बजरंग बांका घेर ल्यो चारों नाका",
     "roman": "jay ho bajraṅg bāṃkā gher lyo cāroṃ nākā",
-    "english": "{0,1:Hail, }{3:valiant }{2:Bajraṅg! }{4,5:Block }{6:all four }{7:roads in.}",
+    "english": "{0,1:Victory to you, }{3:valiant }{2:Bajraṅg! }{4,5:Block }{6:all four }{7:roads in.}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "victory; hail"
+        "gloss": "victory, a cry of acclaim"
       },
       {
         "roman": "ho",
@@ -906,7 +906,7 @@ window.SONG_LINES = {
   "l016": {
     "source": "जप ले जय राम",
     "roman": "jap le jay rām",
-    "english": "{0,1:chant }{2:“Hail, }{3:Rāma.”}",
+    "english": "{0,1:chant }{2:“Glory to }{3:Rāma.”}",
     "words": [
       {
         "roman": "jap",
@@ -918,7 +918,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "rām",

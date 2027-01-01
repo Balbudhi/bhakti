@@ -3316,7 +3316,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "mayūrakukkuṭavṛte mahāśaktidhare'naghe |\nkaumārīrūpasaṃsthāne nārāyaṇi namo'stu te ||",
-    "english": "{2:Attended by} {0:peacock} {1:and cock,}{5: bearing} {3:the great} {4:spear,} {6:stainless}{9: in} {7:Kaumārī’s} {8:form—}{10:Nārāyaṇī,}{11: homage}{12: to you.}",
+    "english": "{2:Attended by} {0:peacock} {1:and rooster,}{5: bearing} {3:the great} {4:spear,} {6:stainless}{9: in} {7:Kaumārī’s} {8:form—}{10:Nārāyaṇī,}{11: homage}{12: to you.}",
     "words": [
       {
         "roman": "mayūra",
@@ -3326,7 +3326,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kukkuṭa",
-        "gloss": "cock",
+        "gloss": "rooster",
         "concept_key": "",
         "preserve_in_english": false
       },

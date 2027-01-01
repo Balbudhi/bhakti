@@ -105,7 +105,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ambe tū hai jagadambe kālī, jaya durge khappara vālī",
-    "english": "{0:Ambā, }{1:you }{2:are }{3:Jagadambā, }{4:Kālī! }{5:Hail, }{6:Durgā, }{8:bearer of }{7:the skull-cup!}",
+    "english": "{0:Ambā, }{1:you }{2:are }{3:Jagadambā, }{4:Kālī! }{5:Glory to you, }{6:Durgā, }{8:bearer of }{7:the skull-cup!}",
     "words": [
       {
         "roman": "ambe",
@@ -139,7 +139,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory to; hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

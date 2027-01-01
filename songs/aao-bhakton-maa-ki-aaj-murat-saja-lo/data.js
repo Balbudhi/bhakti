@@ -500,7 +500,7 @@ window.SONG_LINES = {
   "l008": {
     "source": "हो जय जय बिगड़ी बना लो आज बिगड़ी बना लो",
     "roman": "ho jai jai bigṛī banā lo āj bigṛī banā lo",
-    "english": "{0:Oh, }{1:hail, }{2:hail! }{4,5:Set right }{3:what has gone wrong, }{6:today }{8,9:set right }{7:what has gone wrong.}",
+    "english": "{0:Oh, }{1:glory, }{2:glory! }{4,5:Set right }{3:what has gone wrong, }{6:today }{8,9:set right }{7:what has gone wrong.}",
     "words": [
       {
         "roman": "ho",
@@ -508,11 +508,11 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jai",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "bigṛī",
@@ -1000,7 +1000,7 @@ window.SONG_LINES = {
   "l012": {
     "source": "आज शुभ अवसर माँ भगवती आप भक्तो की हाज़री स्वीकार करें।",
     "roman": "āj śubh avsar māṃ bhagvatī āp bhakto kī hāzrī svīkār kareṃ",
-    "english": "{0:Today, }{1:on this holy }{2:occasion, }{10:may }{3:Mother }{4:Bhagavatī }{9:accept }{5,7:your }{8:presence, }{6:devotees.}",
+    "english": "{6:Devotees, }{0:today, }{1:on this auspicious }{2:occasion, }{10:may }{3:Mother }{4:Bhagavatī }{9:receive }{5:you }{7,8:as you come before her.}",
     "words": [
       {
         "roman": "āj",
@@ -1036,7 +1036,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "hāzrī",
-        "gloss": "presence"
+        "gloss": "presence before Mother"
       },
       {
         "roman": "svīkār",
@@ -1650,15 +1650,15 @@ window.SONG_LINES = {
   "l021": {
     "source": "जय जय बिगड़ी बना लो आज बिगड़ी बना लो",
     "roman": "jai jai bigṛī banā lo āj bigṛī banā lo",
-    "english": "{0:Hail, }{1:hail! }{3,4:Set right }{2:what has gone wrong, }{5:today }{7,8:set right }{6:what has gone wrong.}",
+    "english": "{0:Glory, }{1:glory! }{3,4:Set right }{2:what has gone wrong, }{5:today }{7,8:set right }{6:what has gone wrong.}",
     "words": [
       {
         "roman": "jai",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jai",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "bigṛī",
@@ -2220,11 +2220,11 @@ window.SONG_LINES = {
   "l028": {
     "source": "अरे बिगड़ी बना लो आज बिगड़ी बना लो",
     "roman": "are bigṛī banā lo āj bigṛī banā lo",
-    "english": "{0:Hey, }{2,3:set right }{1:what has gone wrong, }{4:today }{6,7:set right }{5:what has gone wrong.}",
+    "english": "{0:Oh, }{2,3:set right }{1:what has gone wrong, }{4:today }{6,7:set right }{5:what has gone wrong.}",
     "words": [
       {
         "roman": "are",
-        "gloss": "hey"
+        "gloss": "a call of encouragement"
       },
       {
         "roman": "bigṛī",
@@ -3120,23 +3120,23 @@ window.SONG_LINES = {
   "l039": {
     "source": "जय जय जय जय बिगड़ी बना लो आज बिगड़ी बना लो",
     "roman": "jai jai jai jai bigṛī banā lo āj bigṛī banā lo",
-    "english": "{0:Hail, }{1:hail, }{2:hail, }{3:hail! }{5,6:Set right }{4:what has gone wrong, }{7:today }{9,10:set right }{8:what has gone wrong.}",
+    "english": "{0:Glory, }{1:glory, }{2:glory, }{3:glory! }{5,6:Set right }{4:what has gone wrong, }{7:today }{9,10:set right }{8:what has gone wrong.}",
     "words": [
       {
         "roman": "jai",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jai",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jai",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "jai",
-        "gloss": "hail"
+        "gloss": "glory, a cry of praise"
       },
       {
         "roman": "bigṛī",

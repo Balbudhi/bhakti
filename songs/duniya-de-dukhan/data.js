@@ -34,7 +34,7 @@ window.SONG_META = {
 window.SONG_LINES = {
   "invocation": {
     "roman": "Jai karā sherān wālī maiyā jī dā... Bol sache darbār kī jai",
-    "english": "{0:Raise the cry of victory }{5:for }{3,4:revered Mother }{1:Śerā̃}{2:vālī! }{6:Call out: }{10:victory }{9:to }{7:the true }{8:court!}",
+    "english": "{0:Raise the cry of victory }{5:for }{3,4:dear Mother }{1:Śerā̃}{2:vālī! }{6:Call out: }{10:victory }{9:to }{7:the true }{8:court!}",
     "words": [
       {
         "roman": "Jai karā",
@@ -54,7 +54,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jī",
-        "gloss": "revered one"
+        "gloss": "dear, with affection and respect"
       },
       {
         "roman": "dā",

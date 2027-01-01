@@ -1157,11 +1157,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay pāṇḍuraṅg pāṇḍuraṅg",
-    "english": "{0:Hail }{1:Pāṇḍuraṅg, }{2:Pāṇḍuraṅg!}",
+    "english": "{0:Glory to you, }{1:Pāṇḍuraṅg, }{2:Pāṇḍuraṅg!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1193,11 +1193,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay",
-    "english": "{0:Hail…}",
+    "english": "{0:Glory…}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       }

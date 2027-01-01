@@ -126,11 +126,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya bhagavati devi namo varade",
-    "english": "{0:Hail, }{1:Bhagavatī, }{2:Goddess! }{3:Homage to you, }{4:giver of boons.}",
+    "english": "{0:Glory to you, }{1:Bhagavatī, }{2:Goddess! }{3:Homage to you, }{4:giver of boons.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail; victory",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -160,7 +160,7 @@ window.SONG_LINES = {
       }
     ],
     "nameTable": false,
-    "grammarNote": "Bhagavati, devi and varade are feminine singular vocatives; jaya is the acclamation hail, and namo represents namaḥ, homage."
+    "grammarNote": "Bhagavati, devi and varade are feminine singular vocatives; jaya is a cry of praise, and namo represents namaḥ, homage."
   },
   "jaya-papa-vinasini-bahuphalade": {
     "source": "जय पापविनाशिनि बहुफलदे",
@@ -186,11 +186,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya pāpavināśini bahuphalade",
-    "english": "{0:Hail, }{1:destroyer of wrongdoing, }{2:giver of many fruits.}",
+    "english": "{0:Glory to you, }{1:destroyer of wrongdoing, }{2:giver of many fruits.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -246,11 +246,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya śumbhaniśumbhakapāladhare",
-    "english": "{0:Hail, }{4:bearer }{3:of the skulls }{1:of Śumbha }{2:and Niśumbha.}",
+    "english": "{0:Glory to you, }{4:bearer }{3:of the skulls }{1:of Śumbha }{2:and Niśumbha.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -378,11 +378,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya candradivākaranetradhare",
-    "english": "{0:Hail, }{4:you whose }{3:eyes are }{1:the moon }{2:and sun.}",
+    "english": "{0:Glory to }{4:you whose }{3:eyes are }{1:the moon }{2:and sun.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -450,11 +450,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya pāvakabhūṣitavaktravare",
-    "english": "{0:Hail, }{4:you whose splendid }{3:face }{2:is jewelled }{1:with fire.}",
+    "english": "{0:Glory to }{4:you whose splendid }{3:face }{2:is jewelled }{1:with fire.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -522,11 +522,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya bhairavadehanilīnapare",
-    "english": "{0:Hail, }{4:supreme one }{3:dwelling hidden }{2:within }{1:Bhairava’s }{2:body.}",
+    "english": "{0:Glory to you, }{4:supreme one }{3:dwelling hidden }{2:within }{1:Bhairava’s }{2:body.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -594,11 +594,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya andhakadaityaviśoṣakare",
-    "english": "{0:Hail, }{4:you who make }{2:the demon }{1:Andhaka }{3:wither away.}",
+    "english": "{0:Glory to }{4:you who make }{2:the demon }{1:Andhaka }{3:wither away.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -666,11 +666,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya mahiṣavimardini śūlakare",
-    "english": "{0:Hail, }{2:crusher }{1:of Mahiṣa, }{3:trident }{4:in hand.}",
+    "english": "{0:Glory to you, }{2:crusher }{1:of Mahiṣa, }{3:trident }{4:in hand.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -738,11 +738,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya lokasamastakapāpahare",
-    "english": "{0:Hail,}{4: remover}{3: of}{2: the whole}{1: world’s}{3: wrongdoing.}",
+    "english": "{0:Glory to you,}{4: remover}{3: of}{2: the whole}{1: world’s}{3: wrongdoing.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -810,11 +810,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya devi pitāmahaviṣṇunute",
-    "english": "{0:Hail,}{1: Goddess,}{4: praised}{2: by Pitāmaha}{3: and Viṣṇu.}",
+    "english": "{0:Glory to you,}{1: Goddess,}{4: praised}{2: by Pitāmaha}{3: and Viṣṇu.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -882,11 +882,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya bhāskaraśakraśironamate",
-    "english": "{0:Hail,}{4: you before whom}{1: Bhāskara}{2: and Śakra}{4: bow}{3: their heads.}",
+    "english": "{0:Glory to}{4: you before whom}{1: Bhāskara}{2: and Śakra}{4: bow}{3: their heads.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -954,11 +954,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya ṣaṇmukhasāyudha īśanute",
-    "english": "{0:Hail,}{4: praised by}{1: six-faced Skanda}{2: and the armed}{3: Lord Śiva.}",
+    "english": "{0:Glory to you,}{4: praised by}{1: six-faced Skanda}{2: and the armed}{3: Lord Śiva.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1014,11 +1014,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya sāgaragāmini śambhunute",
-    "english": "{0:Hail,}{1: you who flow to the ocean,}{2: praised by Śambhu.}",
+    "english": "{0:Glory to}{1: you who flow to the ocean,}{2: praised by Śambhu.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1068,11 +1068,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya duḥkhadaridravināśakare",
-    "english": "{0:Hail,}{3: destroyer}{1: of suffering}{2: and poverty.}",
+    "english": "{0:Glory to you,}{3: destroyer}{1: of suffering}{2: and poverty.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1134,11 +1134,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya putrakalatravivṛddhikare",
-    "english": "{0:Hail,}{4: you who bring}{3: prosperity}{1: to sons}{2: and wives.}",
+    "english": "{0:Glory to}{4: you who bring}{3: prosperity}{1: to sons}{2: and wives.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1206,11 +1206,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya devi samastaśarīradhare",
-    "english": "{0:Hail,}{1: Goddess,}{4: bearer}{3: of}{2: every}{3: body.}",
+    "english": "{0:Glory to you,}{1: Goddess,}{4: bearer}{3: of}{2: every}{3: body.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1266,11 +1266,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya nākavidarśini duḥkhahare",
-    "english": "{0:Hail,}{1: revealer of heaven,}{2: remover of suffering.}",
+    "english": "{0:Glory to you,}{1: revealer of heaven,}{2: remover of suffering.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1326,11 +1326,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya vyādhivināśini mokṣakare",
-    "english": "{0:Hail,}{2: destroyer}{1: of illness,}{4: giver}{3: of liberation.}",
+    "english": "{0:Glory to you,}{2: destroyer}{1: of illness,}{4: giver}{3: of liberation.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1398,11 +1398,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya vāñchitadāyini siddhikare",
-    "english": "{0:Hail, }{2:giver }{1:of what is desired, }{4:giver }{3:of accomplishment.}",
+    "english": "{0:Glory to you, }{2:giver }{1:of what is desired, }{4:giver }{3:of accomplishment.}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

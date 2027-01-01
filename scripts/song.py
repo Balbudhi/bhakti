@@ -9,8 +9,8 @@
   screen [SLUG ...]        lines that may have lost wordplay, an echo, an idiom or their tone (free)
   english [--full] WORD ...   what an English word or "phrase" suggests to a reader
   review SLUG [--draft] [--template | --record FILE]   check or record a private passage review
-  amend --inspect SLUG ...       inspect existing reader translation changes against HEAD
-  amend [--apply] REVIEW.json ...   check or install reviewed translation amendments
+  amend --inspect [--spoken-review] SLUG ...       inspect existing reader translation changes against HEAD
+  amend [--apply] [--spoken-review] REVIEW.json ...   check or install reviewed translation amendments
   align SLUG               line starts from the recording, with a score per line
   build SLUG               check song.txt and write songs/SLUG
   assess SLUG              shuffle assessment (about $0.03, capped at $0.50 and four calls per input)
@@ -750,11 +750,9 @@ def unrecorded_reviews(slug):
     needs = [f"why {row['candidateTag']} is not a subject, or add it to subjects: (data/subject-tag-review.json)"
              for row in subjects.check_candidates(readers, decided)["unresolved"]]
     reader = readers[slug]
-    spoken = [[row["ref"], row.get("repeats") or 1, line["source"], line["english"]]
-              for row in reader["SONG_SEQUENCE"] if row["section"] == "spoken"
-              for line in [reader["SONG_LINES"][row["ref"]]]]
-    if spoken:
-        sha = hashlib.sha256(json.dumps(spoken, ensure_ascii=False, separators=(",", ":")).encode()).hexdigest()
+    if any(row["section"] == "spoken" for row in reader["SONG_SEQUENCE"]):
+        from translation_amendment import spoken_hash
+        sha = spoken_hash(reader)
         kept = json.loads((ROOT / "data/spoken-passages.json").read_text())["songs"].get(slug, {})
         if kept.get("sha256") != sha:
             needs.append(f"why the spoken passages belong (data/spoken-passages.json, sha256 {sha})")

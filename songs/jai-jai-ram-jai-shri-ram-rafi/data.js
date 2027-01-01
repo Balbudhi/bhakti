@@ -87,11 +87,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jai śrī rām",
-    "english": "{0:Hail }{1:Śrī }{2:Rāma!}",
+    "english": "{0:Glory to }{1:Śrī }{2:Rāma!}",
     "words": [
       {
         "roman": "jai",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -219,17 +219,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jai jai rām jai śrī rām do akṣar kā pyārā nām",
-    "english": "{0:Hail, }{1:hail }{2:Rāma! }{3:Hail }{4:Śrī }{5:Rāma! }{9:The beloved }{10:Name }{8:of }{6:two }{7:letters.}",
+    "english": "{0:Glory, }{1:glory to }{2:Rāma! }{3:Glory to }{4:Śrī }{5:Rāma! }{9:The beloved }{10:Name }{8:of }{6:two }{7:letters.}",
     "words": [
       {
         "roman": "jai",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jai",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -241,7 +241,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },

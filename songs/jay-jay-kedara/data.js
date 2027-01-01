@@ -1101,7 +1101,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "har har śiv śambhū jay jay kedārā",
-    "english": "{0:Hara, }{1:Hara, }{2:Śiva, }{3:Śambhu! }{4:Hail, }{5:hail, }{6:Kedāra!}",
+    "english": "{0:Hara, }{1:Hara, }{2:Śiva, }{3:Śambhu! }{4:Glory, }{5:glory to you, }{6:Kedāra!}",
     "words": [
       {
         "roman": "har",
@@ -1129,13 +1129,13 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2835,23 +2835,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay jay ho bhole bhaṇḍārī jayakārā",
-    "english": "{0:Hail, }{1:hail, }{3:Bhole }{4:Bhaṇḍārī! }{2:Let there be }{5:a shout of victory!}",
+    "english": "{0:Victory, }{1,2:victory to you, }{3:Bhole }{4:Bhaṇḍārī! }{5:A shout of victory!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "ho",
-        "gloss": "let there be",
+        "gloss": "may there be, with jay",
         "concept_key": "",
         "preserve_in_english": false
       },

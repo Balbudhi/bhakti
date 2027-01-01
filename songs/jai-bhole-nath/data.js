@@ -788,11 +788,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay bhole nāth jay mahādev",
-    "english": "{0:Hail, }{1,2:Bholenāth! }{3:Hail, }{4:Mahādev!}",
+    "english": "{0:Glory to }{1,2:Bholenāth! }{3:Glory to }{4:Mahādev!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -810,7 +810,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1037,7 +1037,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "bam bam bhole... jay bhole nāth, bam bam bhole... jay mahādev",
-    "english": "{0:Bam, }{1:bam, }{2:Bhole... }{3:Hail, }{4,5:Bholenāth! }{6:Bam, }{7:bam, }{8:Bhole... }{9:Hail, }{10:Mahādev!}",
+    "english": "{0:Bam, }{1:bam, }{2:Bhole... }{3:Glory to }{4,5:Bholenāth! }{6:Bam, }{7:bam, }{8:Bhole... }{9:Glory to }{10:Mahādev!}",
     "words": [
       {
         "roman": "bam",
@@ -1059,7 +1059,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1095,7 +1095,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },

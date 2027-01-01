@@ -102291,7 +102291,7 @@
     "hanuman-chalisa": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. I checked the sun episode against the four ages in 29 and read the promises in 33–36 together. I also compared the parallel performance and Mahāvīrī. The sung text and the four alternate readings remain distinct. The hymn still praises Hanumān and recounts his service to Rāma and Sītā. Correct the English tap links while keeping the words, their meanings and the visible translation intact."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. I checked the sun episode against the four ages in 29 and read the promises in 33–36 together. I also compared the parallel performance and Mahāvīrī. The sung text and the four alternate readings remain distinct. The hymn still praises Hanumān and recounts his service to Rāma and Sītā. Correct the English tap links while keeping the words, their meanings and the visible translation intact. The opening acclaims Hanumān twice. Three cries return in 37 before the appeal for a guru’s kindness."
       },
       "beforeLines": {
         "chaupai-21": {
@@ -109026,11 +109026,11 @@
             }
           ],
           "roman": "jaya hanumāna jñāna guna sāgara । jaya kapīsa tihuṁ loka ujāgara ॥",
-          "english": "{0:Hail}{1: Hanumān,}{4: ocean}{2: of wisdom}{3: and virtue!}{5: Hail}{6: the Lord of Monkeys,}{9: whose light shines}{7: through the three}{8: worlds!}",
+          "english": "{0:Glory to you,}{1: Hanumān,}{4: ocean}{2: of wisdom}{3: and virtue!}{5: Glory to you,}{6: Lord of Monkeys,}{9: whose light shines}{7: through the three}{8: worlds!}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory to you",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -109060,7 +109060,7 @@
             },
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory to you",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -109089,7 +109089,7 @@
               "preserve_in_english": false
             }
           ],
-          "grammarNote": "Jaya functions as an exclamatory hail or predicate noun. Kapīsa is a karmadhāraya/tatpuruṣa compound (kapi + īśa). Tihuṁ is an oblique plural numeral modifying loka."
+          "grammarNote": "Jaya functions as an acclamation of praise. Kapīsa is a karmadhāraya/tatpuruṣa compound (kapi + īśa). Tihuṁ is an oblique plural numeral modifying loka."
         },
         "chaupai-08": {
           "source": "प्रभु चरित्र सुनिबे को रसिया । राम लखन सीता मन बसिया ॥",
@@ -111382,23 +111382,23 @@
             }
           ],
           "roman": "jaya jaya jaya hanumāna gosāīṁ । kṛpā karahu gurudeva kī nāīṁ ॥",
-          "english": "{0:Hail,}{1: hail,}{2: hail,}{4: Lord}{3: Hanumān!}{6: Show me}{5: kindness}{8,9: as}{7: a guru would.}",
+          "english": "{0:Glory,}{1: glory,}{2: glory to you,}{4: Lord}{3: Hanumān!}{6: Show me}{5: kindness}{8,9: as}{7: a guru would.}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "jaya",
-              "gloss": "victory, hail",
+              "gloss": "glory to you",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -113469,7 +113469,7 @@
         "chaupai-14": " Name-popup review 2026-12-06: 4 Śāradā, Sarasvatī, the goddess of speech and learning → Goddess of speech and learning; Śāradā, Sarasvatī; 6 King of Serpents (Shesha) → King of Serpents; Śeṣa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "chaupai-30": " Name-popup review 2026-12-06: 7 Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”. → delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "chaupai-31": " Name-popup review 2026-12-06: 9 Sita; Jānakī means “daughter of Janaka”, a name of Sītā. → daughter of Janaka; Sītā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "chaupai-01": " Name-popup review 2026-12-06: 1 monkey-god; son of the Wind; Hanumān means “having prominent jaws”. → prominent-jawed one; son of the Wind; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "chaupai-01": "Name-popup review 2026-12-06: 1 monkey-god; son of the Wind; Hanumān means “having prominent jaws”. → prominent-jawed one; son of the Wind; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 5, “jaya jaya”. The opening acclaims Hanumān twice. Three cries return in 37 before the appeal for a guru’s kindness.",
         "chaupai-08": " Name-popup review 2026-12-06: 5 Viṣṇu's avatāra; husband of Sītā; Rāma means “pleasing” or “delightful”. → delightful one; Sītā’s husband; Rāma, Viṣṇu’s avatāra; 6 Lakshmana, Rāma’s younger brother; Lakṣmaṇa means “endowed with auspicious marks”. → endowed with auspicious marks; Rāma’s younger brother; Lakṣmaṇa; 7 Rāma's consort; Sītā means “furrow”, the line made by a plough. → furrow; Rāma’s wife; Sītā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "doha-2a": " Name-popup review 2026-12-06: 4 Son of the Wind (Hanuman) → Son of the Wind; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The opening prayer calls Pavanakumāra to mind by name. Compare Pavanasuta nāmā and the closing call Pavanatanaya.",
         "chaupai-11": " Name-popup review 2026-12-06: 2 Lakshmana, Rāma’s younger brother; Lakṣmaṇa means “endowed with auspicious marks”. → endowed with auspicious marks; Rāma’s younger brother; Lakṣmaṇa; 4 the hero of the Raghus (Rama) → revered hero of Raghu’s lineage; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The transition between Śrī Raghuvīra’s embrace and Raghupati’s own speech deliberately varies the names. Preserve śrī too.",
@@ -113489,7 +113489,7 @@
         "chaupai-24": " Name-popup review 2026-12-06: 5 of Mahavira (Hanuman); Mahāvīra means “great hero”. → of the Great Hero; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The verse speaks directly about the power of pronouncing Mahāvīra’s name. The next verse says Hanumat.",
         "chaupai-10": " Name-popup review 2026-12-06: 5 of Ramachandra; Rāmacandra means “Rāma-moon”, comparing Rāma to the moon. → of moonlike Rāma; Rāmacandra. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "chaupai-15": " Name-popup review 2026-12-06: 0 Yama (lord of death) → Lord of death; Yama. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Follow-up contextual name review: Lord of death; Yama → restrainer; lord and judge of the dead; Yama. Monier-Williams, yama, sources/raw/upstream_data/kosha/mw.json#186860: post-Vedic Judge and Restrainer of the dead; Dharmaraja/Dharma. Local entry directly read; contextual roles retained from full source. Same sung words; clearer, more natural English from the checked word meanings.",
-        "chaupai-37": " Name-popup review 2026-12-06: 3 monkey-god; son of the Wind; Hanumān means “having prominent jaws”. → prominent-jawed one; son of the Wind; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "chaupai-37": "Name-popup review 2026-12-06: 3 monkey-god; son of the Wind; Hanumān means “having prominent jaws”. → prominent-jawed one; son of the Wind; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 41, “jaya jaya jaya”. Three cries turn directly into the plea for the kindness of a guru. Both readings retain them.",
         "chaupai-09": " Name-popup review 2026-12-06: 3 to Sita, Rāma’s consort; Sītā means “furrow”, the line made by a plough. → to the furrow-born one; Rāma’s wife; Sītā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "doha-1a": "Same sung words; clearer, more natural English from the checked word meanings.",
         "doha-2b": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -138108,7 +138108,7 @@
         "l02": {
           "source": "सीताराम जय सीताराम",
           "roman": "Sītārām jai Sītārām",
-          "english": "{0:Sītā and Rāma! }{1:Hail }{2:Sītā and Rāma!}",
+          "english": "{0:Sītā and Rāma! }{1:Glory to }{2:Sītā and Rāma!}",
           "words": [
             {
               "roman": "Sītārām",
@@ -138116,7 +138116,7 @@
             },
             {
               "roman": "jai",
-              "gloss": "hail; victory as an acclamation"
+              "gloss": "glory, a cry of praise"
             },
             {
               "roman": "Sītārām",
@@ -138207,12 +138207,12 @@
         }
       },
       "lineEvidence": {
-        "l02": " Name-popup review 2026-12-06: 0 Sītā and Rāma, the divine couple: the furrow-born goddess and the delightful lord → furrow-born and delightful; Divine Couple; Sītā and Rāma; 2 Sītā and Rāma, the divine couple: the furrow-born goddess and the delightful lord → furrow-born and delightful; Divine Couple; Sītā and Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json.",
+        "l02": "Name-popup review 2026-12-06: 0 Sītā and Rāma, the divine couple: the furrow-born goddess and the delightful lord → furrow-born and delightful; Divine Couple; Sītā and Rāma; 2 Sītā and Rāma, the divine couple: the furrow-born goddess and the delightful lord → furrow-born and delightful; Divine Couple; Sītā and Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. At 2, “jai”. Keep each sounding of Rāma and the distinct invocations of Sītā or the king. The voices proclaim the names together.",
         "l01": " Name-popup review 2026-12-06: 3 Sītā, Rāma's consort → furrow; Rāma’s wife; Sītā; 4 Rāma; Sītā-Rām, the divine couple → delightful; Sītā’s husband; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings."
       },
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Keep each sounding of Rāma and the distinct invocations of Sītā or the king. The voices proclaim the names together."
       },
       "featureDispositions": [
         {
@@ -145453,7 +145453,7 @@
             },
             {
               "roman": "jay",
-              "gloss": "victory; hail",
+              "gloss": "victory, a cry of acclaim",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -146678,7 +146678,7 @@
         "jaikara-sherawali-lead": " Name-popup review 2026-12-06: 2 the lion-riding Goddess; literally she associated with lions → lion-rider; Mother Goddess. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The independent jaikārā names the Mother, as in the matching call in aansuon-se-bhiga-daman-mera and the sung responses in mujhe-tera-hi-sahara-sheranwali-maa. The lion remains in the popup.",
         "hamari-hai-jagdambe-maat": " Name-popup review 2026-12-06: 2 Mother of the world; Jagadambā, the Mother Goddess → Mother of the World; Goddess. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "bhagat-surath-samadhi-ko": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "bol-sanche-darbar-chorus": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "bol-sanche-darbar-chorus": "Same sung words; clearer, more natural English from the checked word meanings. At 2, “jay”. The lead voice cues a cry of victory and the company supplies it. Keep the named recipient and the audible handoff.",
         "sharan-mein-rakh-diya-jab-maath": "Same sung words; clearer, more natural English from the checked word meanings.",
         "kiya-karte-ho-tum-lead": "Same sung words; clearer, more natural English from the checked word meanings.",
         "kiya-karte-ho-tum-chorus": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -146691,7 +146691,7 @@
       },
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. The lead voice cues a cry of victory and the company supplies it. Keep the named recipient and the audible handoff."
       },
       "featureDispositions": [
         {
@@ -154378,6 +154378,498 @@
           ],
           "reason": "Sāīnāth is named in the acclaim of the singer’s True Guru.",
           "role": "worship_focus"
+        }
+      ]
+    },
+    "har-har-deva": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "The three eyes and the refrain identify Śiva as Lord of Hosts here. The praise belongs to that address."
+      },
+      "beforeLines": {
+        "eyes": {
+          "source": "जय त्रिनैन जग वंदन गणेश",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "त्रिनैन",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "जग",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "वंदन",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "गणेश",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "jaya trinaina jaga vandana gaṇeśa",
+          "english": "{0:Hail, }{1:Three-Eyed One, }{2,3:revered by the world, }{4:Gaṇeśa!}",
+          "words": [
+            {
+              "roman": "jaya",
+              "gloss": "hail, victory to",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "trinaina",
+              "gloss": "three-eyed one; Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaga",
+              "gloss": "world",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vandana",
+              "gloss": "object of reverence",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gaṇeśa",
+              "gloss": "Lord of the Hosts; title in praise of Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "afterLines": {
+        "eyes": {
+          "source": "जय त्रिनैन जग वंदन गणेश",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "त्रिनैन",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "जग",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "वंदन",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "गणेश",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "jaya trinaina jaga vandana gaṇeśa",
+          "english": "{0:Glory to you, }{1:Three-Eyed One, }{2,3:revered by the world, }{4:Gaṇeśa!}",
+          "words": [
+            {
+              "roman": "jaya",
+              "gloss": "glory to you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "trinaina",
+              "gloss": "three-eyed one; Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaga",
+              "gloss": "world",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "vandana",
+              "gloss": "object of reverence",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gaṇeśa",
+              "gloss": "Lord of the Hosts; title in praise of Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "lineEvidence": {
+        "eyes": "At 4, “jaya”. The three eyes and the refrain identify Śiva as Lord of Hosts here. The praise belongs to that address."
+      },
+      "featureDispositions": [
+        {
+          "id": "theme.refuge",
+          "facet": "themes",
+          "reason": "The three eyes and repeated prayer for shelter address Śiva. Lord of the Hosts is his title in this praise.",
+          "sourceLineIds": [
+            "call",
+            "eyes",
+            "sky",
+            "shelter"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "action.praise",
+          "facet": "actions",
+          "reason": "The three eyes and repeated prayer for shelter address Śiva. Lord of the Hosts is his title in this praise.",
+          "sourceLineIds": [
+            "call",
+            "eyes",
+            "sky",
+            "shelter"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "subject.shiva",
+          "role": "worship_focus",
+          "facet": "subjects",
+          "reason": "The three eyes and repeated prayer for shelter address Śiva. Lord of the Hosts is his title in this praise.",
+          "sourceLineIds": [
+            "call",
+            "eyes",
+            "sky",
+            "shelter"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        }
+      ]
+    },
+    "har-har-mahadev-shambhu": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "Har, Har echoes the call to Śiva as Gaṅgā descends. Jay then gives her a separate cry of victory."
+      },
+      "beforeLines": {
+        "mother": {
+          "source": "हर हर गंगे जय माँ गंगे",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "हर",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "हर",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "गंगे",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "गंगे",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "har har gaṅge jay mā̃ gaṅge",
+          "english": "{0:Hail, }{1:hail, }{2:Gaṅgā! }{3:Victory to you, }{4:Mother }{5:Gaṅgā!}",
+          "words": [
+            {
+              "roman": "har",
+              "gloss": "cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "har",
+              "gloss": "repeated acclamation",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gaṅge",
+              "gloss": "sacred river and Mother; addressing Gaṅgā",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "victory, hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother, addressing the river goddess",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gaṅge",
+              "gloss": "sacred river and Mother; addressing Gaṅgā",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "afterLines": {
+        "mother": {
+          "source": "हर हर गंगे जय माँ गंगे",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "हर",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "हर",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "गंगे",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "माँ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "गंगे",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "har har gaṅge jay mā̃ gaṅge",
+          "english": "{0:Har, }{1:Har, }{2:Gaṅgā! }{3:Victory to you, }{4:Mother }{5:Gaṅgā!}",
+          "words": [
+            {
+              "roman": "har",
+              "gloss": "cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "har",
+              "gloss": "repeated acclamation",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gaṅge",
+              "gloss": "sacred river and Mother; addressing Gaṅgā",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "victory, a cry of acclaim",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mā̃",
+              "gloss": "Mother, addressing the river goddess",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gaṅge",
+              "gloss": "sacred river and Mother; addressing Gaṅgā",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "lineEvidence": {
+        "mother": "At 32, “har har jay”. Har, Har echoes the call to Śiva as Gaṅgā descends. Jay then gives her a separate cry of victory."
+      },
+      "featureDispositions": [
+        {
+          "id": "theme.divine_presence",
+          "facet": "themes",
+          "reason": "Śiva brings the river down, receives water and bael leaves and dwells in the mind. Devotion frees the mind of anguish. The repeated cry joins the river story to his praise.",
+          "sourceLineIds": [
+            "chant",
+            "locks",
+            "earth",
+            "mother",
+            "leaves",
+            "worship",
+            "devotion",
+            "anguish",
+            "moon"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "theme.liberation",
+          "facet": "themes",
+          "reason": "Śiva brings the river down, receives water and bael leaves and dwells in the mind. Devotion frees the mind of anguish. The repeated cry joins the river story to his praise.",
+          "sourceLineIds": [
+            "chant",
+            "locks",
+            "earth",
+            "mother",
+            "leaves",
+            "worship",
+            "devotion",
+            "anguish",
+            "moon"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "action.offering",
+          "facet": "actions",
+          "reason": "Śiva brings the river down, receives water and bael leaves and dwells in the mind. Devotion frees the mind of anguish. The repeated cry joins the river story to his praise.",
+          "sourceLineIds": [
+            "chant",
+            "locks",
+            "earth",
+            "mother",
+            "leaves",
+            "worship",
+            "devotion",
+            "anguish",
+            "moon"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "action.praise",
+          "facet": "actions",
+          "reason": "Śiva brings the river down, receives water and bael leaves and dwells in the mind. Devotion frees the mind of anguish. The repeated cry joins the river story to his praise.",
+          "sourceLineIds": [
+            "chant",
+            "locks",
+            "earth",
+            "mother",
+            "leaves",
+            "worship",
+            "devotion",
+            "anguish",
+            "moon"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "subject.shiva",
+          "role": "worship_focus",
+          "facet": "subjects",
+          "reason": "Śiva brings the river down, receives water and bael leaves and dwells in the mind. Devotion frees the mind of anguish. The repeated cry joins the river story to his praise.",
+          "sourceLineIds": [
+            "chant",
+            "locks",
+            "earth",
+            "mother",
+            "leaves",
+            "worship",
+            "devotion",
+            "anguish",
+            "moon"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "subject.shiva",
+          "role": "narrative_subject",
+          "facet": "subjects",
+          "reason": "Śiva brings the river down, receives water and bael leaves and dwells in the mind. Devotion frees the mind of anguish. The repeated cry joins the river story to his praise.",
+          "sourceLineIds": [
+            "chant",
+            "locks",
+            "earth",
+            "mother",
+            "leaves",
+            "worship",
+            "devotion",
+            "anguish",
+            "moon"
+          ],
+          "disposition": "retain",
+          "factor": 1
         }
       ]
     }

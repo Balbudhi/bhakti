@@ -3716,17 +3716,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya jaya jagannātha anāthara nātha / agatira gati prabhu ati kṛpābanta",
-    "english": "{0:Hail, }{1:hail, }{2:Jagannātha, }{4:protector }{3:of the unprotected, }{6:way }{5:for those who have no way, }{7:Lord }{8:so full }{9:of mercy!}",
+    "english": "{0:Glory, }{1:glory to you, }{2:Jagannātha, }{4:protector }{3:of the unprotected, }{6:way }{5:for those who have no way, }{7:Lord }{8:so full }{9:of mercy!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail; victory",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail; victory",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -1053,11 +1053,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "denā mujhko sthān kṛpayā caraṇ meṃ",
-    "english": "{3:Kindly }{0:give }{1:me }{2:a place }{5:at }{4:your feet.}",
+    "english": "{3:Please }{0:give }{1:me }{2:a place }{5:at }{4:your feet.}",
     "words": [
       {
         "roman": "denā",
-        "gloss": "please give",
+        "gloss": "give",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1075,7 +1075,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "kṛpayā",
-        "gloss": "kindly",
+        "gloss": "please, an appeal for kindness",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -79,11 +79,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Gaṇēśa jaya Gaṇēśa jaya Gaṇēśa pyārē",
-    "english": "{0:Hail }{1:Gaṇeśa, }{2:hail }{3:Gaṇeśa, }{4:hail }{6:beloved }{5:Gaṇeśa!}",
+    "english": "{0:Glory to }{1:Gaṇeśa, }{2:glory to }{3:Gaṇeśa, }{4:glory to }{6:beloved }{5:Gaṇeśa!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail, victory",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -95,7 +95,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -107,7 +107,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1232,11 +1232,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya Gaṇēśa jaya Gaṇēśa... ā...",
-    "english": "{0:Hail }{1:Gaṇeśa, }{2:hail }{3:Gaṇeśa… }{4:ā…}",
+    "english": "{0:Glory to }{1:Gaṇeśa, }{2:glory to }{3:Gaṇeśa… }{4:ā…}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail, victory",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1248,7 +1248,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },

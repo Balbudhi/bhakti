@@ -5729,17 +5729,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya jaya karuṇābdhe śrīmahādeva śambho",
-    "english": "{0:Hail, }{1:hail, }{3:Ocean }{2:of Compassion, }{4:glorious }{5,6:Mahādeva, }{7:Śambhu!}",
+    "english": "{0:Glory, }{1:glory to you, }{3:Ocean }{2:of Compassion, }{4:glorious }{5,6:Mahādeva, }{7:Śambhu!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail, victory to you",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory to you",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

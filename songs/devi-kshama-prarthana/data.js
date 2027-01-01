@@ -1822,7 +1822,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory, hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       }

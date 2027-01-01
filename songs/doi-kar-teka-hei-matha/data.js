@@ -2288,7 +2288,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Tumhī haṭā kara mukha dikhalānā jana tāro rāyā",
-    "english": "{0:you alone }{1,2:can take it away. }{4:Show }{3:your face }{6:and carry }{5:your people }{6:across, }{7:O King!}",
+    "english": "{0:you alone }{1,2:can take it away. }{4:Let us see }{3:your face }{6:and carry }{5:your people }{6:across, }{7:O King!}",
     "words": [
       {
         "roman": "Tumhī",

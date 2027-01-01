@@ -142022,7 +142022,7 @@
     "shej-aarti": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Lyrics, audio and timing preserved; English limited to separately recorded owner-requested compound-name corrections. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English changes limited to the exact owner-requested compound-name corrections recorded in the dated name review; semantic features retained after passage comparison. Sanskrit wording, word meanings and English were rechecked on 2026-12-24 against grammar, dictionaries and the commentaries named in the line evidence; every retained feature was read against the corrected lines. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Read the qualities in the opening worship together with their emergence from Māyā. Followed the devotees’ plural leave-taking, the bed prepared from inner gifts and the closing verse about sharing the Master’s meal."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Lyrics, audio and timing preserved; English limited to separately recorded owner-requested compound-name corrections. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English changes limited to the exact owner-requested compound-name corrections recorded in the dated name review; semantic features retained after passage comparison. Sanskrit wording, word meanings and English were rechecked on 2026-12-24 against grammar, dictionaries and the commentaries named in the line evidence; every retained feature was read against the corrected lines. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Read the qualities in the opening worship together with their emergence from Māyā. Followed the devotees’ plural leave-taking, the bed prepared from inner gifts and the closing verse about sharing the Master’s meal. The address to the Guru or Sāī keeps the invocation audible alongside the description of his qualities."
       },
       "beforeLines": {
         "line-000": {
@@ -151353,17 +151353,17 @@
             }
           ],
           "roman": "Jaya jaya Sāīnātha ātā pahuḍāvē mandirī hō",
-          "english": "{0:Hail, }{1:hail }{2:Sāīnātha! }{3:Now }{4,6:come and rest }{5:in your temple.}",
+          "english": "{0:Glory, }{1:glory to you, }{2:Sāīnātha! }{3:Now }{4,6:come and rest }{5:in your temple.}",
           "words": [
             {
               "roman": "Jaya",
-              "gloss": "victory",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "jaya",
-              "gloss": "victory",
+              "gloss": "glory to you",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -154741,7 +154741,7 @@
         "line-065": "Name-popup review 2026-12-06: 5 O Baba → O revered Father; Sāī Bābā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-007": "Name-popup review 2026-12-06: 5 O Baba → O revered Father; Sāī Bābā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-053": "Name-popup review 2026-12-06: 6 O Baba → O revered Father; Sāī Bābā; 8 O Lord Sai → O Lord and spiritual master; Sāī Bābā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-036": "Name-popup review 2026-12-06: 2 O Lord Sai → O Lord and spiritual master; Sāī Bābā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-036": "Name-popup review 2026-12-06: 2 O Lord Sai → O Lord and spiritual master; Sāī Bābā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 64, “Jaya jaya”. The address to the Guru or Sāī keeps the invocation audible alongside the description of his qualities.",
         "line-055": "Name-popup review 2026-12-06: 5 O Baba → O revered Father; Sāī Bābā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-009": "Name-popup review 2026-12-06: 5 O Baba → O revered Father; Sāī Bābā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "line-012": "Follow-up contextual name review: the wise one; Jnanadev → the wise one; saint Jñāneśvara. MW ज्ञानिन् p426.2 entry88907: knowing, wise. https://shirdisaisamajusa.blogspot.com/p/sai-arathis-with-commentary.html (JNANESWAR ARATI, printed pp.73–74, web lines2823–2890) identifies this name with Jñāneśvara/Jñānadeva, not an unrelated person. Existing identity retained with IAST. Same sung words; clearer, more natural English from the checked word meanings.",
@@ -265750,7 +265750,7 @@
     "shree-radhey-govinda": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return."
       },
       "beforeLines": {
         "vrindavan-ki-kunj": {
@@ -268107,11 +268107,11 @@
             }
           ],
           "roman": "Jaya Nandalālā jaya Gōpālā",
-          "english": "{0:Hail }{1:Nandalālā, }{2:hail }{3:Gopāla!}",
+          "english": "{0:Glory to }{1:Nandalālā, }{2:glory to }{3:Gopāla!}",
           "words": [
             {
               "roman": "Jaya",
-              "gloss": "hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -268123,7 +268123,7 @@
             },
             {
               "roman": "jaya",
-              "gloss": "hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -268711,11 +268711,11 @@
             }
           ],
           "roman": "Jaya Gaṇēśa gaṇanāthā dayānidhi",
-          "english": "{0:Hail, }{1:Gaṇeśa, }{2:lord of the hosts, }{3:treasury of compassion!}",
+          "english": "{0:Glory to }{1:Gaṇeśa, }{2:lord of the hosts, }{3:treasury of compassion!}",
           "words": [
             {
               "roman": "Jaya",
-              "gloss": "hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -268984,11 +268984,11 @@
             }
           ],
           "roman": "Jaya Nandalālā jaya jaya",
-          "english": "{0:Hail }{1:Nandalālā, }{2:hail, }{3:hail!}",
+          "english": "{0:Glory to }{1:Nandalālā, }{2:glory, }{3:glory!}",
           "words": [
             {
               "roman": "Jaya",
-              "gloss": "hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
@@ -269000,13 +269000,13 @@
             },
             {
               "roman": "jaya",
-              "gloss": "hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             },
             {
               "roman": "jaya",
-              "gloss": "hail",
+              "gloss": "glory, a cry of praise",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -269624,7 +269624,7 @@
         "shyamal-darshan-pave": " Name-popup review 2026-12-06: 0 the dark Lord (Krishna) → dark-hued Lord; Kṛṣṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Repeat Sūr’s name for Kṛṣṇa from the line naming Mīrā’s Giridhara Nāgara.",
         "oh-vitthal-vitthal-gaya": " Name-popup review 2026-12-06: 1 Viṭṭhala, Kṛṣṇa worshipped at Pandharpur; the name is repeated → Lord of Paṇḍharpur; Kṛṣṇa; repeated Viṭṭhala. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "madhav-madan-murari": " Name-popup review 2026-12-06: 0 Kṛṣṇa; the name also means “descendant of Madhu”, referring to his lineage. → descendant of Madhu; Kṛṣṇa; 2 enemy/slayer of the demon Mura → slayer of the demon Mura; Kṛṣṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "jai-nandlala-1": " Name-popup review 2026-12-06: 1 darling son of Nanda, Krishna → darling son of Nanda; Kṛṣṇa; 3 protector of cows, Krishna → protector of cows; Kṛṣṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Nandalālā pairs with Gopāla, and the song explicitly calls each Hari’s dear name.",
+        "jai-nandlala-1": "Name-popup review 2026-12-06: 1 darling son of Nanda, Krishna → darling son of Nanda; Kṛṣṇa; 3 protector of cows, Krishna → protector of cows; Kṛṣṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Nandalālā pairs with Gopāla, and the song explicitly calls each Hari’s dear name. At 6, “Jaya jaya”. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return.",
         "gopala-hari-ka": " Name-popup review 2026-12-06: 1 Lord Viṣṇu; remover of suffering → remover of suffering; Viṣṇu; 0 protector of cows → protector of cows; Kṛṣṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "nandlala-hari-ka": " Name-popup review 2026-12-06: 1 Lord Viṣṇu; remover of suffering → remover of suffering; Viṣṇu. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Nandalālā pairs with Gopāla, and the song explicitly calls each Hari’s dear name.",
         "soor-ko-shyamal-bhaya": " Name-popup review 2026-12-06: 2 the dark one (Krishna) → dark-hued one; Kṛṣṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Repeat Sūr’s name for Kṛṣṇa from the line naming Mīrā’s Giridhara Nāgara.",
@@ -269632,10 +269632,10 @@
         "tukaram-aur-namdev": " Name-popup review 2026-12-06: 4 Viṭṭhala, Kṛṣṇa worshipped at Pandharpur; the name is repeated → Lord of Paṇḍharpur; Kṛṣṇa; repeated Viṭṭhala. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "oh-kanha-bhage-aave": " Name-popup review 2026-12-06: 1 Krishna; An affectionate name of Kṛṣṇa, whose name means “dark” or “black”. → Beloved Dark-Hued One; Kṛṣṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "aaradhan-kar-radhe-radhe": " Name-popup review 2026-12-06: 2 chanting the name of Rādhā, Kṛṣṇa’s beloved; Rādhā means “prosperity” or “success”. → prosperity; Kṛṣṇa’s Beloved; repeated invocation of Rādhā; 3 Krishna; An affectionate name of Kṛṣṇa, whose name means “dark” or “black”. → Beloved Dark-Hued One; Kṛṣṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "jai-ganesh-1": " Name-popup review 2026-12-06: 1 lord of the gaṇas (attendant hosts); elephant-headed remover of obstacles → Lord of the divine attendants; elephant-headed remover of obstacles; Gaṇeśa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
+        "jai-ganesh-1": "Name-popup review 2026-12-06: 1 lord of the gaṇas (attendant hosts); elephant-headed remover of obstacles → Lord of the divine attendants; elephant-headed remover of obstacles; Gaṇeśa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. At 1, “Jaya”. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return.",
         "radha-shakti-shyamal-darshan": " Name-popup review 2026-12-06: 0 Kṛṣṇa's beloved and devotee; Rādhā means “prosperity” or “success”. → prosperity; Kṛṣṇa’s Beloved and devotee; Rādhā; 5 the dark Lord (Krishna) → dark-hued Lord; Kṛṣṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Repeat Sūr’s name for Kṛṣṇa from the line naming Mīrā’s Giridhara Nāgara.",
         "girdhar-nagar-meera-soor": " Name-popup review 2026-12-06: 0 Girdhar (lifter of the Govardhan mountain, Krishna) → lifter of Govardhana mountain; Kṛṣṇa; 6 the dark-complexioned one (Krishna) → dark-complexioned one; Kṛṣṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. The song quotes Mīrā’s Giridhara Nāgara, then names Sūr’s Śyāmala, then Tukārām and Nāmdev’s Viṭṭhala. Compare Mīrā’s own Giridhar Nāgar in Pag Ghuṅgharū.",
-        "jai-nandlala-jai-jai": " Name-popup review 2026-12-06: 1 son of Nanda, Krishna → son of Nanda; Kṛṣṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Nandalālā pairs with Gopāla, and the song explicitly calls each Hari’s dear name.",
+        "jai-nandlala-jai-jai": "Name-popup review 2026-12-06: 1 son of Nanda, Krishna → son of Nanda; Kṛṣṇa. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings. Nandalālā pairs with Gopāla, and the song explicitly calls each Hari’s dear name. At 7, “Jaya jaya jaya”. The gathering acclaims successive names and titles. Preserve each separate call, including a cut-short return.",
         "sakal-vighna": "Same sung words; clearer, more natural English from the checked word meanings.",
         "mama-vandana": "Same sung words; clearer, more natural English from the checked word meanings.",
         "charan-sharan": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -269724,7 +269724,7 @@
     "shyamala-dandakam": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. Sanskrit wording, word meanings and English were rechecked on 2026-12-24 against grammar, dictionaries and the commentaries named in the line evidence; every retained feature was read against the corrected lines. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Checked the closing vocatives from the holy places and mantras through sound, words, letters and the universe. The parallel identifications culminate in a request for the Mother’s protection. Earlier worshippers and companions remain distinct from Śyāmalā herself."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. Sanskrit wording, word meanings and English were rechecked on 2026-12-24 against grammar, dictionaries and the commentaries named in the line evidence; every retained feature was read against the corrected lines. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Checked the closing vocatives from the holy places and mantras through sound, words, letters and the universe. The parallel identifications culminate in a request for the Mother’s protection. Earlier worshippers and companions remain distinct from Śyāmalā herself. The accumulating vocatives address one Goddess through successive images. Keep praise distinct from bowing."
       },
       "beforeLines": {
         "l012": {
@@ -279538,11 +279538,11 @@
         "l012": {
           "source": "जय सङ्गीतरसिके",
           "roman": "jaya saṅgītarasike",
-          "english": "{0:Hail, }{1:lover of music!}",
+          "english": "{0:Glory to you, }{1:lover of music!}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "hail"
+              "gloss": "glory to you"
             },
             {
               "roman": "saṅgītarasike",
@@ -280685,11 +280685,11 @@
         "l014": {
           "source": "जय जननि सुधासमुद्रान्तरुद्यन्मणिद्वीपसंरूढबिल्वाटवीमध्यकल्पद्रुमाकल्पकादम्बकान्तारवासप्रिये कृत्तिवासःप्रिये सर्वलोकप्रिये",
           "roman": "jaya janani sudhāsamudrāntarudyanmaṇidvīpasaṃrūḍhabilvāṭavīmadhyakalpadrumākalpakādambakāntāravāsapriye kṛttivāsaḥpriye sarvalokapriye",
-          "english": "{0:Hail, }{1:Mother! }{6:On the jewel }{7:island }{5:that rises }{4:in }{3:the ocean }{2:of nectar, }{11:deep within }{10:groves }{9:of bilva }{8:grown tall, }{14:in the kadamba }{15:forest }{13:adorned }{12:with wish-granting trees, }{17:you love }{16:to live, }{19:beloved }{18:of Śiva who wears the hide, }{22:beloved }{20:of all }{21:the worlds!}",
+          "english": "{0:Glory to you, }{1:Mother! }{6:On the jewel }{7:island }{5:that rises }{4:in }{3:the ocean }{2:of nectar, }{11:deep within }{10:groves }{9:of bilva }{8:grown tall, }{14:in the kadamba }{15:forest }{13:adorned }{12:with wish-granting trees, }{17:you love }{16:to live, }{19:beloved }{18:of Śiva who wears the hide, }{22:beloved }{20:of all }{21:the worlds!}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "hail"
+              "gloss": "glory to you"
             },
             {
               "roman": "janani",
@@ -283421,11 +283421,11 @@
         "l010": {
           "source": "जय मातङ्गतनये",
           "roman": "jaya mātaṅgatanaye",
-          "english": "{0:Hail, }{1:daughter of Mataṅga!}",
+          "english": "{0:Glory to you, }{1:daughter of Mataṅga!}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "hail"
+              "gloss": "glory to you"
             },
             {
               "roman": "mātaṅgatanaye",
@@ -283451,11 +283451,11 @@
         "l011": {
           "source": "जय नीलोत्पलद्युते",
           "roman": "jaya nīlotpaladyute",
-          "english": "{0:Hail, }{3:you who glow like }{1:the blue }{2:water-lily!}",
+          "english": "{0:Glory to }{3:you who glow like }{1:the blue }{2:water-lily!}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "hail"
+              "gloss": "glory, a cry of praise"
             },
             {
               "roman": "nīl",
@@ -283508,11 +283508,11 @@
         "l013": {
           "source": "जय लीलाशुकप्रिये",
           "roman": "jaya līlāśukapriye",
-          "english": "{0:Hail, }{1:you who love your playful parrot!}",
+          "english": "{0:Glory to }{1:you who love your playful parrot!}",
           "words": [
             {
               "roman": "jaya",
-              "gloss": "hail"
+              "gloss": "glory, a cry of praise"
             },
             {
               "roman": "līlāśukapriye",
@@ -289348,7 +289348,7 @@
         }
       },
       "lineEvidence": {
-        "l012": "Current whole-song reading: Read all 116 lines and full long compounds; repaired appreciator-of-flavour, arm-creepers, finger-shoots, nail-moons, unbarred-splendour and endowed-with-devotion calques while preserving the dense bodily and botanical imagery. Same sung words; clearer, more natural English from the checked word meanings.",
+        "l012": "Current whole-song reading: Read all 116 lines and full long compounds; repaired appreciator-of-flavour, arm-creepers, finger-shoots, nail-moons, unbarred-splendour and endowed-with-devotion calques while preserving the dense bodily and botanical imagery. Same sung words; clearer, more natural English from the checked word meanings. At 12, “jaya”. The accumulating vocatives address one Goddess through successive images. Keep praise distinct from bowing.",
         "l028": "Same sung words; clearer, more natural English from the checked word meanings.",
         "l038": "Same sung words; clearer, more natural English from the checked word meanings.",
         "l043": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -289358,7 +289358,7 @@
         "l064": "Same sung words; clearer, more natural English from the checked word meanings.",
         "l075": "Same sung words; clearer, more natural English from the checked word meanings.",
         "l105": "Name-popup review 2026-12-06: 2 Prosperity personified, the goddess Śrī → prosperity personified; Goddess; Śrī. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "l014": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "l014": "Same sung words; clearer, more natural English from the checked word meanings. At 14, “jaya”. The accumulating vocatives address one Goddess through successive images. Keep praise distinct from bowing.",
         "l029": "Same sung words; clearer, more natural English from the checked word meanings.",
         "l069": "Name-popup review 2026-12-06: 1 Vighneśa, lord of obstacles → Lord of Obstacles; Gaṇeśa; 2 Durgā, the unassailable goddess → unassailable one; Goddess; Durgā; 3 Vaṭu, Śiva in youthful form → youth; youthful Śiva. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. The name was left without its identity; the 1956 Vadhyar translation gives Vaṭuka Bhairava. Same sung words; clearer, more natural English from the checked word meanings.",
         "l065": "Name-popup review 2026-12-06: 0 O lovely lotus; a metaphorical epithet of the goddess → O lovely lotus; Goddess; 1 O Umā, the goddess and Śiva’s consort → O consort of Śiva; Goddess; Umā. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. padma is not feminine, so the vocative supadme is from the bahuvrīhi supadmā, 'she whose lotus is lovely'. Same sung words; clearer, more natural English from the checked word meanings.",
@@ -289389,9 +289389,9 @@
         "l007": "Same sung words; clearer, more natural English from the checked word meanings.",
         "l008": "Same sung words; clearer, more natural English from the checked word meanings.",
         "l009": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "l010": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "l011": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "l013": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "l010": "Same sung words; clearer, more natural English from the checked word meanings. At 10, “jaya”. The accumulating vocatives address one Goddess through successive images. Keep praise distinct from bowing.",
+        "l011": "Same sung words; clearer, more natural English from the checked word meanings. At 11, “jaya”. The accumulating vocatives address one Goddess through successive images. Keep praise distinct from bowing.",
+        "l013": "Same sung words; clearer, more natural English from the checked word meanings. At 13, “jaya”. The accumulating vocatives address one Goddess through successive images. Keep praise distinct from bowing.",
         "l016": "Same sung words; clearer, more natural English from the checked word meanings.",
         "l017": "Same sung words; clearer, more natural English from the checked word meanings.",
         "l019": "Same sung words; clearer, more natural English from the checked word meanings.",
@@ -343985,7 +343985,7 @@
         "l10": {
           "source": "पवनसुत हनुमान की जय।",
           "roman": "pavansut hanumān kī jay",
-          "english": "{2,3:Hail} {1:Hanumān}, {0:son of the Wind}!",
+          "english": "{2,3:Glory to }{1:Hanumān, }{0:son of the Wind!}",
           "words": [
             {
               "roman": "pavansut",
@@ -344001,7 +344001,7 @@
             },
             {
               "roman": "jay",
-              "gloss": "victory; hail"
+              "gloss": "glory, a cry of praise"
             }
           ],
           "sourceWords": [
@@ -344035,15 +344035,15 @@
         "l13": {
           "source": "जय जय श्री राम।",
           "roman": "jay jay śrī rām",
-          "english": "{0:Hail}, {1:hail}, {2:revered} {3:Rāma}!",
+          "english": "{0:Glory, }{1:glory to }{2:revered }{3:Rāma!}",
           "words": [
             {
               "roman": "jay",
-              "gloss": "hail"
+              "gloss": "glory, a cry of praise"
             },
             {
               "roman": "jay",
-              "gloss": "hail"
+              "gloss": "glory, a cry of praise"
             },
             {
               "roman": "śrī",
@@ -344375,7 +344375,7 @@
         "l09": {
           "source": "सियावर रामचंद्र की जय।",
           "roman": "siyāvar rāmcandra kī jay",
-          "english": "{2,3:Hail} {1:Rāmacandra}, {0:Sītā’s husband}!",
+          "english": "{2,3:Glory to }{1:Rāmacandra, }{0:Sītā’s husband!}",
           "words": [
             {
               "roman": "siyāvar",
@@ -344391,7 +344391,7 @@
             },
             {
               "roman": "jay",
-              "gloss": "victory; hail"
+              "gloss": "glory, a cry of praise"
             }
           ],
           "sourceWords": [
@@ -344425,7 +344425,7 @@
         "l11": {
           "source": "उमापति महादेव की जय।",
           "roman": "umāpati mahādev kī jay",
-          "english": "{2,3:Hail} {1:Mahādeva}, {0:Umā’s husband}!",
+          "english": "{2,3:Glory to }{1:Mahādeva, }{0:Umā’s husband!}",
           "words": [
             {
               "roman": "umāpati",
@@ -344441,7 +344441,7 @@
             },
             {
               "roman": "jay",
-              "gloss": "victory; hail"
+              "gloss": "glory, a cry of praise"
             }
           ],
           "sourceWords": [
@@ -344825,11 +344825,11 @@
         "l12": {
           "source": "बोलो भाई, सब संतन की जय।",
           "roman": "bolo bhāī sab santan kī jay",
-          "english": "{0:Say it, }{1:brothers: }{4,5:hail to }{2,3:all the saints!}",
+          "english": "{0:Call out, }{1:brothers, }{4,5:“Glory to }{2,3:all the saints!”}",
           "words": [
             {
               "roman": "bolo",
-              "gloss": "say"
+              "gloss": "call out"
             },
             {
               "roman": "bhāī",
@@ -344849,7 +344849,7 @@
             },
             {
               "roman": "jay",
-              "gloss": "victory"
+              "gloss": "glory, a cry of praise"
             }
           ],
           "sourceWords": [
@@ -344895,22 +344895,22 @@
       },
       "lineEvidence": {
         "l01": " Name-popup review 2026-12-06: 0 paired invocation of Sītā and Rāma; The paired names mean “furrow” (Sītā) and “delightful” (Rāma). → furrow-born and delightful; Divine Couple; Sītā and Rāma; 1 paired invocation of Sītā and Rāma; The paired names mean “furrow” (Sītā) and “delightful” (Rāma). → furrow-born and delightful; Divine Couple; Sītā and Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json.",
-        "l10": " Name-popup review 2026-12-06: 1 devotee of Rāma and son of the Wind; Hanumān means “having prominent jaws”. → having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān; 0 son of the Wind, an epithet of Hanumān → son of the Wind; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json.",
-        "l13": " Name-popup review 2026-12-06: 3 king of Ayodhyā and husband of Sītā; Rāma means “pleasing” or “delightful”. → delightful; king of Ayodhyā, Sītā’s husband; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json.",
+        "l10": "Name-popup review 2026-12-06: 1 devotee of Rāma and son of the Wind; Hanumān means “having prominent jaws”. → having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān; 0 son of the Wind, an epithet of Hanumān → son of the Wind; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. At 10, “jay”. Keep the invitation to call out separate from the words acclaimed. The company must still be able to answer.",
+        "l13": "Name-popup review 2026-12-06: 3 king of Ayodhyā and husband of Sītā; Rāma means “pleasing” or “delightful”. → delightful; king of Ayodhyā, Sītā’s husband; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. At 14, “jay jay”. Keep the invitation to call out separate from the words acclaimed. The company must still be able to answer.",
         "l08": " Name-popup review 2026-12-06: 3 king of Ayodhyā and husband of Sītā; Rāma means “pleasing” or “delightful”. → delightful; king of Ayodhyā, Sītā’s husband; Rāma; 4 husband of Sītā; an epithet of Rāma → husband of Sītā; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "l07": " Name-popup review 2026-12-06: 0 devotee of Rāma and son of the Wind; Hanumān means “having prominent jaws”. → having prominent jaws; son of the Wind, Rāma’s devotee; Hanumān. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
         "l05": " Name-popup review 2026-12-06: 7 king of Ayodhyā and husband of Sītā; Rāma means “pleasing” or “delightful”. → delightful; king of Ayodhyā, Sītā’s husband; Rāma; 6 husband of Sītā; an epithet of Rāma → husband of Sītā; Rāma. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. Same sung words; clearer, more natural English from the checked word meanings.",
-        "l09": " Name-popup review 2026-12-06: 0 husband of Sītā; an epithet of Rāma → husband of Sītā; Rāma; 1 revered king of Ayodhyā, husband of Sītā; Rāmacandra means “Rāma-moon”, comparing Rāma to the moon. → moon-like, delightful one; king of Ayodhyā, Sītā’s husband; Rāmacandra. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json.",
-        "l11": " Name-popup review 2026-12-06: 0 husband of Umā; an epithet of Śiva → husband of Umā (Pārvatī); Śiva; 1 great god; an epithet of Śiva → Great God; Śiva. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json.",
+        "l09": "Name-popup review 2026-12-06: 0 husband of Sītā; an epithet of Rāma → husband of Sītā; Rāma; 1 revered king of Ayodhyā, husband of Sītā; Rāmacandra means “Rāma-moon”, comparing Rāma to the moon. → moon-like, delightful one; king of Ayodhyā, Sītā’s husband; Rāmacandra. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. At 9, “jay”. Keep the invitation to call out separate from the words acclaimed. The company must still be able to answer.",
+        "l11": "Name-popup review 2026-12-06: 0 husband of Umā; an epithet of Śiva → husband of Umā (Pārvatī); Śiva; 1 great god; an epithet of Śiva → Great God; Śiva. Exact-source context and lexical evidence: data/name-popup-review-2026-12-06.json. At 11, “jay”. Keep the invitation to call out separate from the words acclaimed. The company must still be able to answer.",
         "l02": "Same sung words; clearer, more natural English from the checked word meanings.",
         "l03": "Same sung words; clearer, more natural English from the checked word meanings.",
         "l04": "Same sung words; clearer, more natural English from the checked word meanings.",
         "l06": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "l12": "Same sung words; clearer, more natural English from the checked word meanings."
+        "l12": "Same sung words; clearer, more natural English from the checked word meanings. At 12, “bolo jay”. Keep the invitation to call out separate from the words acclaimed. The company must still be able to answer."
       },
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines."
+        "reason": "Performed source and name meanings reviewed in context; concise meaning; role; identity order. Original English, lyrics, audio and timing preserved. Source questions and exact changes are in data/name-popup-review-2026-12-06.json. Original semantic features individually checked against current passages; prior reductions retained. English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Keep the invitation to call out separate from the words acclaimed. The company must still be able to answer."
       },
       "featureDispositions": [
         {
@@ -384934,7 +384934,7 @@
     "sojugada-suju-mallige": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines."
+        "reason": "English and word meanings revised on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. Mādayya is called twice before the emphatic nīnē, then once before the seven hills. Keep the local name and each call."
       },
       "beforeLines": {
         "line-1": {
@@ -386289,7 +386289,7 @@
             }
           ],
           "roman": "heccāḷagāra mādayya mādayya nīnē",
-          "english": "{1,2:O Mahādeva, }{3:you }{0:are the greatest}",
+          "english": "{1:O Mādayya, }{2:Mādayya, }{3:you yourself }{0:are the greatest!}",
           "words": [
             {
               "roman": "heccāḷagāra",
@@ -386343,7 +386343,7 @@
             }
           ],
           "roman": "heccāḷagāra mādayya ēḷumaleya",
-          "english": "{1:O Mahādeva }{2:of seven hills, }{0:you are the greatest}",
+          "english": "{1:O Mādayya }{2:of the seven hills, }{0:you are the greatest!}",
           "words": [
             {
               "roman": "heccāḷagāra",
@@ -386534,8 +386534,8 @@
         "line-13": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-17": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-24": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-21": "Same sung words; clearer, more natural English from the checked word meanings.",
-        "line-22": "Same sung words; clearer, more natural English from the checked word meanings.",
+        "line-21": "Same sung words; clearer, more natural English from the checked word meanings. At 24, “heccāḷagāra mādayya mādayya nīnē”. Mādayya is called twice before the emphatic nīnē, then once before the seven hills. Keep the local name and each call.",
+        "line-22": "Same sung words; clearer, more natural English from the checked word meanings. At 25, “heccāḷagāra mādayya ēḷumaleya”. Mādayya is called twice before the emphatic nīnē, then once before the seven hills. Keep the local name and each call.",
         "line-23": "Same sung words; clearer, more natural English from the checked word meanings.",
         "line-5": "Same sung words; clearer, more natural English from the checked word meanings."
       },
@@ -386861,7 +386861,7 @@
     "shiva-aparadha-kshamapana-stotram": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. In infancy, youth and old age the speaker describes successive obstacles to remembering Śiva. The repeated prayer for forgiveness culminates in an appeal to the Ocean of Compassion. The two repairs concern the creatures that sting the infant and the direction of the young man’s thought."
+        "reason": "Sanskrit forms restored and doubtful readings settled on 2026-12-25 under the current standard and checked in the dictionaries of the sung language; retained features were read against the revised lines. In infancy, youth and old age the speaker describes successive obstacles to remembering Śiva. The repeated prayer for forgiveness culminates in an appeal to the Ocean of Compassion. The two repairs concern the creatures that sting the infant and the direction of the young man’s thought. Keep Śiva’s titles distinct from the repeated praise. Preserve the wish where ho makes it audible."
       },
       "beforeLines": {
         "v7-b": {
@@ -387217,6 +387217,114 @@
             {
               "roman": "ādhirūḍhaṃ",
               "gloss": "mounted high upon",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v14-d": {
+          "source": "जय जय करुणाब्धे श्रीमहादेव शम्भो",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "करुणा",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ब्धे",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "श्री",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "महा",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "देव",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "शम्भो",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "jaya jaya karuṇābdhe śrīmahādeva śambho",
+          "english": "{0:Hail, }{1:hail, }{3:Ocean }{2:of Compassion, }{4:glorious }{5,6:Mahādeva, }{7:Śambhu!}",
+          "words": [
+            {
+              "roman": "jaya",
+              "gloss": "hail, victory to you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaya",
+              "gloss": "hail, victory to you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "karuṇ",
+              "gloss": "compassion",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ābdhe",
+              "gloss": "O ocean, holder of waters",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śrī",
+              "gloss": "glorious",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mahā",
+              "gloss": "great",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "deva",
+              "gloss": "O God; Mahādeva, the great God; Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śambho",
+              "gloss": "source of happiness; Śiva: vocative",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -387585,12 +387693,121 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "v14-d": {
+          "source": "जय जय करुणाब्धे श्रीमहादेव शम्भो",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "करुणा",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ब्धे",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "श्री",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "महा",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "देव",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "शम्भो",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "jaya jaya karuṇābdhe śrīmahādeva śambho",
+          "english": "{0:Glory, }{1:glory to you, }{3:Ocean }{2:of Compassion, }{4:glorious }{5,6:Mahādeva, }{7:Śambhu!}",
+          "words": [
+            {
+              "roman": "jaya",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaya",
+              "gloss": "glory to you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "karuṇ",
+              "gloss": "compassion",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ābdhe",
+              "gloss": "O ocean, holder of waters",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śrī",
+              "gloss": "glorious",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mahā",
+              "gloss": "great",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "deva",
+              "gloss": "O God; Mahādeva, the great God; Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śambho",
+              "gloss": "source of happiness; Śiva: vocative",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
         "v7-b": "Same sung words; clearer, more natural English from the checked word meanings.",
         "v2-b": "Bṛhatstotraratnākara, Śivāparādhakṣamāpaṇa 2, supports bhava-guṇa-janitā, qualifying jantavaḥ. The creatures arise from the strands of embodied life in the account of birth and infancy. Keep guṇa as sung despite the variant mala. Ca in cendriyebhyo carries the conjunction, no the negation.",
-        "v3-c": "Bṛhatstotraratnākara 3 has śaivī-cintā-vihīnam qualifying mama hṛdayam. The speaker’s own heart lacks thought of Śiva. Compare śaṅkaraṃ na smarāmi in childhood and dhūrjaṭer dhyānaśūnyam in old age."
+        "v3-c": "Bṛhatstotraratnākara 3 has śaivī-cintā-vihīnam qualifying mama hṛdayam. The speaker’s own heart lacks thought of Śiva. Compare śaṅkaraṃ na smarāmi in childhood and dhūrjaṭer dhyānaśūnyam in old age.",
+        "v14-d": "At 57, “jaya jaya”. Keep Śiva’s titles distinct from the repeated praise. Preserve the wish where ho makes it audible."
       },
       "featureDispositions": [
         {
@@ -396715,7 +396932,7 @@
     "shiva-sahasranama": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Checked the disputed names against Śivamahāpurāṇa chapter 35 and the Sanskrit compounds. The speaker is still Viṣṇu. The recitation praises Śiva as all-pervading and a refuge. The rebirth wheel, freedom from birth and traditional Mothers are distinct predicates in that litany. Correct the English tap links while keeping the words, their meanings and the visible translation intact."
+        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Checked the disputed names against Śivamahāpurāṇa chapter 35 and the Sanskrit compounds. The speaker is still Viṣṇu. The recitation praises Śiva as all-pervading and a refuge. The rebirth wheel, freedom from birth and traditional Mothers are distinct predicates in that litany. Correct the English tap links while keeping the words, their meanings and the visible translation intact. Keep the birth image in the succession of names, observing who gives birth and to what."
       },
       "beforeLines": {
         "o2-a": {
@@ -397947,6 +398164,102 @@
             {
               "roman": "sārathiḥ",
               "gloss": "charioteer",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "v61-a": {
+          "source": "जननो जनजन्मादिः प्रीतिमान्नीतिमान्धवः",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "जननो",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जन",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "जन्मा",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "दिः",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "प्रीतिमा",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "न्नीतिमा",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "न्धवः",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "janano janajanmādiḥ prītimān nītimān dhavaḥ",
+          "english": "{0:the birth-giver, }{3:origin }{2:of the birth }{1:of creatures, }{4:full of love, }{5:full of right counsel, }{6:the husband,}",
+          "words": [
+            {
+              "roman": "janano",
+              "gloss": "who gives birth",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jana",
+              "gloss": "creatures",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "janm",
+              "gloss": "birth",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ādiḥ",
+              "gloss": "beginning, origin",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prītimān",
+              "gloss": "full of love",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "nītimān",
+              "gloss": "full of right guidance",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dhavaḥ",
+              "gloss": "lord, husband",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -399191,6 +399504,102 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "v61-a": {
+          "source": "जननो जनजन्मादिः प्रीतिमान्नीतिमान्धवः",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "जननो",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जन",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "जन्मा",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "दिः",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "प्रीतिमा",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "न्नीतिमा",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "न्धवः",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "janano janajanmādiḥ prītimān nītimān dhavaḥ",
+          "english": "{0:he who gives birth, }{3:origin }{2:of the birth }{1:of creatures, }{4:full of love, }{5:full of right counsel, }{6:the husband,}",
+          "words": [
+            {
+              "roman": "janano",
+              "gloss": "who gives birth",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jana",
+              "gloss": "creatures",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "janm",
+              "gloss": "birth",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ādiḥ",
+              "gloss": "beginning, origin",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prītimān",
+              "gloss": "full of love",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "nītimān",
+              "gloss": "full of right guidance",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dhavaḥ",
+              "gloss": "lord, husband",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
@@ -399206,7 +399615,8 @@
         "v59-b": "The avagraha hides the initial a of abhavaḥ. Name 475 gives अजन्मा alongside freedom from the bonds of rebirth. The opening uttāraṇa names the one who carries others across that ocean. The last epithet describes his own freedom from birth.",
         "v60-a": "Amarakośa 1.1.13 groups tridaśāḥ with devāḥ. Name 479 gives देवताओंके स्वामी. Restore tridaśa and adhipa across the long ā. The title supplies no headcount.",
         "v74-b": "The interpretation of name 583 explicitly gives मातृकाओंके जन्मदाता. The Mothers are divine figures here. The everyday family sense of maternal grandfather would obscure that reading.",
-        "v20-a": "Apte under विजित gives the compound with ātman. The self is what has been conquered. Link self to ātmā and conquered to vijita, as the following vidheyātmā also distinguishes the self from its qualification."
+        "v20-a": "Apte under विजित gives the compound with ātman. The self is what has been conquered. Link self to ātmā and conquered to vijita, as the following vidheyātmā also distinguishes the self from its qualification.",
+        "v61-a": "At 124, “janano jana janm ādiḥ prītimān nītimān dhavaḥ”. Keep the birth image in the succession of names, observing who gives birth and to what."
       },
       "featureDispositions": [
         {
@@ -400235,7 +400645,7 @@
     "shri-ramanjaneya": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Checked both returns of the dawn comparison and distinguished the named adversaries and the cause of their deaths from the next epithet about ten-faced Rāvaṇa. Read the closing sequence on liberation against the earlier divine names. Rāma receives direct praise and acts in the story of Hanumān, whose protection the singer seeks."
+        "reason": "On 2026-12-27 reviewed how names function in the sung passage, their linked meanings and the evidence for the retained features. Checked both returns of the dawn comparison and distinguished the named adversaries and the cause of their deaths from the next epithet about ten-faced Rāvaṇa. Read the closing sequence on liberation against the earlier divine names. Rāma receives direct praise and acts in the story of Hanumān, whose protection the singer seeks. The opening acclaims Hanumān twice. Three cries return in 37 before the appeal for a guru’s kindness."
       },
       "beforeLines": {
         "n9b": {
@@ -402007,6 +402417,270 @@
             {
               "roman": "rām",
               "gloss": "delightful one; Sītā’s husband and Viṣṇu’s avatāra; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "c01": {
+          "source": "जय हनुमान ज्ञान गुन सागर जय कपीस तिहुँ लोक उजागर",
+          "sourceLanguage": "awa",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "हनुमान",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ज्ञान",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "गुन",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "सागर",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "कपीस",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "तिहुँ",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "लोक",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "उजागर",
+              "wordIndices": [
+                9
+              ]
+            }
+          ],
+          "roman": "jaya hanumāna jñāna guna sāgara jaya kapīsa tihuṃ loka ujāgara",
+          "english": "{0:Hail }{1:Hanumān, }{4:ocean }{2:of wisdom }{3:and virtues! }{5:Hail }{6:the Lord of Monkeys, }{9:who illuminates }{7:the three }{8:worlds!}",
+          "words": [
+            {
+              "roman": "jaya",
+              "gloss": "victory; hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hanumāna",
+              "gloss": "prominent-jawed one; son of the Wind; Hanumān",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jñāna",
+              "gloss": "knowledge; wisdom",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "guna",
+              "gloss": "virtues; good qualities",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sāgara",
+              "gloss": "ocean",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaya",
+              "gloss": "victory; hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kapīsa",
+              "gloss": "Lord of Monkeys",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tihuṃ",
+              "gloss": "in the three",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "loka",
+              "gloss": "worlds; realms",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ujāgara",
+              "gloss": "illuminator; radiant one",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "c37": {
+          "source": "जय जय जय हनुमान गोसाईं कृपा करहु गुरुदेव की नाईं",
+          "sourceLanguage": "awa",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "हनुमान",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "गोसाईं",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "कृपा",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "करहु",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "गुरुदेव",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "की",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "नाईं",
+              "wordIndices": [
+                9
+              ]
+            }
+          ],
+          "roman": "jaya jaya jaya hanumāna gosāīṃ kṛpā karahu gurudeva kī nāīṃ",
+          "english": "{0:Hail, }{1:hail, }{2:hail, }{4:O Lord }{3:Hanumān! }{6:Bestow }{5:your grace }{9:in the manner }{8:of }{7:a spiritual master.}",
+          "words": [
+            {
+              "roman": "jaya",
+              "gloss": "victory; hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaya",
+              "gloss": "victory; hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaya",
+              "gloss": "victory; hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hanumāna",
+              "gloss": "prominent-jawed one; son of the Wind; Hanumān",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gosāīṃ",
+              "gloss": "O Lord; O Master",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kṛpā",
+              "gloss": "grace; compassion",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "karahu",
+              "gloss": "bestow; do",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gurudeva",
+              "gloss": "the spiritual master",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kī",
+              "gloss": "of",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "nāīṃ",
+              "gloss": "in the manner of; like",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -403791,6 +404465,270 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "c01": {
+          "source": "जय हनुमान ज्ञान गुन सागर जय कपीस तिहुँ लोक उजागर",
+          "sourceLanguage": "awa",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "हनुमान",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "ज्ञान",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "गुन",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "सागर",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "कपीस",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "तिहुँ",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "लोक",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "उजागर",
+              "wordIndices": [
+                9
+              ]
+            }
+          ],
+          "roman": "jaya hanumāna jñāna guna sāgara jaya kapīsa tihuṃ loka ujāgara",
+          "english": "{0:Glory to you, }{1:Hanumān, }{4:ocean }{2:of wisdom }{3:and virtues! }{5:Glory to you, }{6:Lord of Monkeys, }{9:who illuminates }{7:the three }{8:worlds!}",
+          "words": [
+            {
+              "roman": "jaya",
+              "gloss": "glory to you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hanumāna",
+              "gloss": "prominent-jawed one; son of the Wind; Hanumān",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jñāna",
+              "gloss": "knowledge; wisdom",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "guna",
+              "gloss": "virtues; good qualities",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "sāgara",
+              "gloss": "ocean",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaya",
+              "gloss": "glory to you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kapīsa",
+              "gloss": "Lord of Monkeys",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tihuṃ",
+              "gloss": "in the three",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "loka",
+              "gloss": "worlds; realms",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ujāgara",
+              "gloss": "illuminator; radiant one",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "c37": {
+          "source": "जय जय जय हनुमान गोसाईं कृपा करहु गुरुदेव की नाईं",
+          "sourceLanguage": "awa",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "हनुमान",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "गोसाईं",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "कृपा",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "करहु",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "गुरुदेव",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "की",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "नाईं",
+              "wordIndices": [
+                9
+              ]
+            }
+          ],
+          "roman": "jaya jaya jaya hanumāna gosāīṃ kṛpā karahu gurudeva kī nāīṃ",
+          "english": "{0:Glory, }{1:glory, }{2:glory to you, }{4:O Lord }{3:Hanumān! }{6:Bestow }{5:your grace }{8,9:as }{7:a guru would.}",
+          "words": [
+            {
+              "roman": "jaya",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaya",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaya",
+              "gloss": "glory to you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "hanumāna",
+              "gloss": "prominent-jawed one; son of the Wind; Hanumān",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gosāīṃ",
+              "gloss": "O Lord; O Master",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kṛpā",
+              "gloss": "grace; compassion",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "karahu",
+              "gloss": "bestow; do",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gurudeva",
+              "gloss": "revered teacher",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "kī",
+              "gloss": "of",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "nāīṃ",
+              "gloss": "in the manner of; like",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
@@ -403815,7 +404753,9 @@
         "t3c": "The address echoes Pavanatanaya at the close of the Cālīsā.",
         "s9a": "In both morning hymns the neuter accusative परमाणुतुल्यम् agrees with सिन्धुसलिलं, the object of उल्लङ्घ्य. The ocean’s waters look as small as the finest particle. Recover parama and aṇu under the long ā, as in Śabdakalpadruma परमाणु.",
         "n35b": "अहिमहिरावणमारण shares the final rāvaṇa between two names. The Kannada Stutipuṣpāñjali has the māraṇa reading. Śabdakalpadruma मारण gives वध from causative मृ. In the Bhāvārtha Rāmāyaṇa, Yuddha 51–54, the two are allies and Hanumān acts at Rāma’s command. The English leaves the immediate agent open and links both names to their shared ending.",
-        "n53b": "Read भव and आमय under the long ā. Śabdakalpadruma gives birth and sickness respectively. Bondage to rebirth in n51b, release in n52b and eternal bliss in n54b identify the condition whose ills Rāma wards off. Bhava in the company of Vidhi in n36b is Śiva."
+        "n53b": "Read भव and आमय under the long ā. Śabdakalpadruma gives birth and sickness respectively. Bondage to rebirth in n51b, release in n52b and eternal bliss in n54b identify the condition whose ills Rāma wards off. Bhava in the company of Vidhi in n36b is Śiva.",
+        "c01": "At 9, “jaya jaya”. The opening acclaims Hanumān twice. Three cries return in 37 before the appeal for a guru’s kindness.",
+        "c37": "At 45, “jaya jaya jaya gurudeva”. The opening acclaims Hanumān twice. Three cries return in 37 before the appeal for a guru’s kindness."
       },
       "featureDispositions": [
         {
@@ -403900,6 +404840,18 @@
         },
         {
           "facet": "subjects",
+          "id": "subject.sita",
+          "sourceLineIds": [
+            "c09",
+            "n30b"
+          ],
+          "reason": "Hanumān appears before Sītā in a tiny form and she tells of Rāma sparing the crow.",
+          "disposition": "retain",
+          "factor": 1,
+          "role": "narrative_subject"
+        },
+        {
+          "facet": "subjects",
           "id": "subject.rama",
           "sourceLineIds": [
             "n1a",
@@ -403920,18 +404872,6 @@
             "n36a"
           ],
           "reason": "Rāma speaks to Hanumān and later brings about the fall of the two adversaries before destroying ten-faced Rāvaṇa.",
-          "disposition": "retain",
-          "factor": 1,
-          "role": "narrative_subject"
-        },
-        {
-          "facet": "subjects",
-          "id": "subject.sita",
-          "sourceLineIds": [
-            "c09",
-            "n30b"
-          ],
-          "reason": "Hanumān appears before Sītā in a tiny form and she tells of Rāma sparing the crow.",
           "disposition": "retain",
           "factor": 1,
           "role": "narrative_subject"
@@ -409755,7 +410695,7 @@
     "shri-guru-vandana": {
       "reviewer": {
         "kind": "assistant-source-review",
-        "reason": "The teacher’s grace makes crossing possible. The praise proceeds to the giver of sight, the direct request for shelter, and the closing acclamations. The teacher remains the object of devotion."
+        "reason": "The teacher’s grace makes crossing possible. The praise proceeds to the giver of sight, the direct request for shelter, and the closing acclamations. The teacher remains the object of devotion. The public acclamation alternates the names of the teacher. Keep the taking of shelter without supplying an unstated person."
       },
       "beforeLines": {
         "l3": {
@@ -409847,6 +410787,522 @@
             {
               "roman": "yāi",
               "gloss": "I go",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "l18": {
+          "source": "জয় গুরুদেব লইল শরণ",
+          "sourceLanguage": "bn",
+          "sourceWords": [
+            {
+              "text": "জয়",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "গুরু",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "দেব",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "লইল",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "শরণ",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "jaẏ gurudeba laila śaraṇ",
+          "english": "{0:Hail, }{1,2:Gurudeva! }{3,4:Refuge has been taken.}",
+          "words": [
+            {
+              "roman": "jaẏ",
+              "gloss": "victory",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "guru",
+              "gloss": "teacher",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "deba",
+              "gloss": "revered master; Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "laila",
+              "gloss": "took",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śaraṇ",
+              "gloss": "shelter",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "l19": {
+          "source": "জয় প্রভুপাদ প্রভুপাদ প্রভুপাদ জয় প্রভুপাদ",
+          "sourceLanguage": "bn",
+          "sourceWords": [
+            {
+              "text": "জয়",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "জয়",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "jaẏ prabhupāda prabhupāda prabhupāda jaẏ prabhupāda",
+          "english": "{0:Hail }{1:Prabhupāda, }{2:Prabhupāda, }{3:Prabhupāda, }{4:hail }{5:Prabhupāda!}",
+          "words": [
+            {
+              "roman": "jaẏ",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaẏ",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "l20": {
+          "source": "জয় জয় প্রভুপাদ প্রভুপাদ প্রভুপাদ জয় প্রভুপাদ",
+          "sourceLanguage": "bn",
+          "sourceWords": [
+            {
+              "text": "জয়",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "জয়",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "জয়",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "jaẏ jaẏ prabhupāda prabhupāda prabhupāda jaẏ prabhupāda",
+          "english": "{0:Hail, }{1:hail }{2:Prabhupāda, }{3:Prabhupāda, }{4:Prabhupāda, }{5:hail }{6:Prabhupāda!}",
+          "words": [
+            {
+              "roman": "jaẏ",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaẏ",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaẏ",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "l21": {
+          "source": "জয় জয় প্রভুপাদ প্রভুপাদ প্রভুপাদ প্রভুপাদ",
+          "sourceLanguage": "bn",
+          "sourceWords": [
+            {
+              "text": "জয়",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "জয়",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "jaẏ jaẏ prabhupāda prabhupāda prabhupāda prabhupāda",
+          "english": "{0:Hail, }{1:hail }{2:Prabhupāda, }{3:Prabhupāda, }{4:Prabhupāda, }{5:Prabhupāda!}",
+          "words": [
+            {
+              "roman": "jaẏ",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaẏ",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "l22": {
+          "source": "জয় জয় গুরুদেব গুরুদেব গুরুদেব জয় গুরুদেব",
+          "sourceLanguage": "bn",
+          "sourceWords": [
+            {
+              "text": "জয়",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "জয়",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "গুরুদেব",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "গুরুদেব",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "গুরুদেব",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "জয়",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "গুরুদেব",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "jaẏ jaẏ gurudeba gurudeba gurudeba jaẏ gurudeba",
+          "english": "{0:Hail, }{1:hail }{2:Gurudeva, }{3:Gurudeva, }{4:Gurudeva, }{5:hail }{6:Gurudeva!}",
+          "words": [
+            {
+              "roman": "jaẏ",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaẏ",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gurudeba",
+              "gloss": "revered teacher; Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gurudeba",
+              "gloss": "revered teacher; Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gurudeba",
+              "gloss": "revered teacher; Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaẏ",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gurudeba",
+              "gloss": "revered teacher; Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "l23": {
+          "source": "জয় জয় গুরুদেব গুরুদেব গুরুদেব গুরুদেব",
+          "sourceLanguage": "bn",
+          "sourceWords": [
+            {
+              "text": "জয়",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "জয়",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "গুরুদেব",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "গুরুদেব",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "গুরুদেব",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "গুরুদেব",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "jaẏ jaẏ gurudeba gurudeba gurudeba gurudeba",
+          "english": "{0:Hail, }{1:hail }{2:Gurudeva, }{3:Gurudeva, }{4:Gurudeva, }{5:Gurudeva!}",
+          "words": [
+            {
+              "roman": "jaẏ",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaẏ",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gurudeba",
+              "gloss": "revered teacher; Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gurudeba",
+              "gloss": "revered teacher; Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gurudeba",
+              "gloss": "revered teacher; Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gurudeba",
+              "gloss": "revered teacher; Prabhupāda",
               "concept_key": "",
               "preserve_in_english": false
             }
@@ -409951,10 +411407,532 @@
           ],
           "nameTable": false,
           "grammarNote": ""
+        },
+        "l18": {
+          "source": "জয় গুরুদেব লইল শরণ",
+          "sourceLanguage": "bn",
+          "sourceWords": [
+            {
+              "text": "জয়",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "গুরু",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "দেব",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "লইল",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "শরণ",
+              "wordIndices": [
+                4
+              ]
+            }
+          ],
+          "roman": "jaẏ gurudeba laila śaraṇ",
+          "english": "{0:Glory to you, }{1,2:Gurudeva! }{3,4:Refuge has been taken.}",
+          "words": [
+            {
+              "roman": "jaẏ",
+              "gloss": "glory to you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "guru",
+              "gloss": "teacher",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "deba",
+              "gloss": "revered master; Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "laila",
+              "gloss": "took",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śaraṇ",
+              "gloss": "shelter",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "l19": {
+          "source": "জয় প্রভুপাদ প্রভুপাদ প্রভুপাদ জয় প্রভুপাদ",
+          "sourceLanguage": "bn",
+          "sourceWords": [
+            {
+              "text": "জয়",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "জয়",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "jaẏ prabhupāda prabhupāda prabhupāda jaẏ prabhupāda",
+          "english": "{0:Glory to }{1:Prabhupāda, }{2:Prabhupāda, }{3:Prabhupāda, }{4:glory to }{5:Prabhupāda!}",
+          "words": [
+            {
+              "roman": "jaẏ",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaẏ",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "l20": {
+          "source": "জয় জয় প্রভুপাদ প্রভুপাদ প্রভুপাদ জয় প্রভুপাদ",
+          "sourceLanguage": "bn",
+          "sourceWords": [
+            {
+              "text": "জয়",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "জয়",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "জয়",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "jaẏ jaẏ prabhupāda prabhupāda prabhupāda jaẏ prabhupāda",
+          "english": "{0:Glory, }{1:glory to }{2:Prabhupāda, }{3:Prabhupāda, }{4:Prabhupāda, }{5:glory to }{6:Prabhupāda!}",
+          "words": [
+            {
+              "roman": "jaẏ",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaẏ",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaẏ",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "l21": {
+          "source": "জয় জয় প্রভুপাদ প্রভুপাদ প্রভুপাদ প্রভুপাদ",
+          "sourceLanguage": "bn",
+          "sourceWords": [
+            {
+              "text": "জয়",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "জয়",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "প্রভুপাদ",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "jaẏ jaẏ prabhupāda prabhupāda prabhupāda prabhupāda",
+          "english": "{0:Glory, }{1:glory to }{2:Prabhupāda, }{3:Prabhupāda, }{4:Prabhupāda, }{5:Prabhupāda!}",
+          "words": [
+            {
+              "roman": "jaẏ",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaẏ",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "prabhupāda",
+              "gloss": "revered teacher; A. C. Bhaktivedanta Swami Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "l22": {
+          "source": "জয় জয় গুরুদেব গুরুদেব গুরুদেব জয় গুরুদেব",
+          "sourceLanguage": "bn",
+          "sourceWords": [
+            {
+              "text": "জয়",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "জয়",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "গুরুদেব",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "গুরুদেব",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "গুরুদেব",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "জয়",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "গুরুদেব",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "jaẏ jaẏ gurudeba gurudeba gurudeba jaẏ gurudeba",
+          "english": "{0:Glory, }{1:glory to }{2:Gurudeva, }{3:Gurudeva, }{4:Gurudeva, }{5:glory to }{6:Gurudeva!}",
+          "words": [
+            {
+              "roman": "jaẏ",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaẏ",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gurudeba",
+              "gloss": "revered teacher; Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gurudeba",
+              "gloss": "revered teacher; Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gurudeba",
+              "gloss": "revered teacher; Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaẏ",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gurudeba",
+              "gloss": "revered teacher; Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "l23": {
+          "source": "জয় জয় গুরুদেব গুরুদেব গুরুদেব গুরুদেব",
+          "sourceLanguage": "bn",
+          "sourceWords": [
+            {
+              "text": "জয়",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "জয়",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "গুরুদেব",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "গুরুদেব",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "গুরুদেব",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "গুরুদেব",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "jaẏ jaẏ gurudeba gurudeba gurudeba gurudeba",
+          "english": "{0:Glory, }{1:glory to }{2:Gurudeva, }{3:Gurudeva, }{4:Gurudeva, }{5:Gurudeva!}",
+          "words": [
+            {
+              "roman": "jaẏ",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaẏ",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gurudeba",
+              "gloss": "revered teacher; Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gurudeba",
+              "gloss": "revered teacher; Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gurudeba",
+              "gloss": "revered teacher; Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "gurudeba",
+              "gloss": "revered teacher; Prabhupāda",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
         }
       },
       "lineEvidence": {
-        "l3": "তরিয়া যাই gives the crossing, প্রসাদে the teacher’s grace. The explicit জন্মে জন্মে in l9 confirms the world of recurring birth and death, in keeping with Samsad ভব under পার."
+        "l3": "তরিয়া যাই gives the crossing, প্রসাদে the teacher’s grace. The explicit জন্মে জন্মে in l9 confirms the world of recurring birth and death, in keeping with Samsad ভব under পার.",
+        "l18": "At 20, “jaẏ”. The public acclamation alternates the names of the teacher. Keep the taking of shelter without supplying an unstated person.",
+        "l19": "At 21, “jaẏ jaẏ”. The public acclamation alternates the names of the teacher. Keep the taking of shelter without supplying an unstated person.",
+        "l20": "At 22, “jaẏ jaẏ jaẏ”. The public acclamation alternates the names of the teacher. Keep the taking of shelter without supplying an unstated person.",
+        "l21": "At 23, “jaẏ jaẏ”. The public acclamation alternates the names of the teacher. Keep the taking of shelter without supplying an unstated person.",
+        "l22": "At 24, “jaẏ jaẏ jaẏ”. The public acclamation alternates the names of the teacher. Keep the taking of shelter without supplying an unstated person.",
+        "l23": "At 25, “jaẏ jaẏ”. The public acclamation alternates the names of the teacher. Keep the taking of shelter without supplying an unstated person."
       },
       "featureDispositions": [
         {
@@ -418857,6 +420835,2425 @@
           ],
           "reason": "Hari offers his own eye among the lotuses. His devotion takes the form of the discus.",
           "role": "narrative_subject"
+        }
+      ]
+    },
+    "shiva-manasa-puja": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "Keep Śiva’s titles distinct from the repeated praise. Preserve the wish where ho makes it audible."
+      },
+      "beforeLines": {
+        "v5-d": {
+          "source": "जय जय करुणाब्धे श्रीमहादेव शम्भो",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "करुणा",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ब्धे",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "श्री",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "महा",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "देव",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "शम्भो",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "jaya jaya karuṇābdhe śrīmahādeva śambho",
+          "english": "{0:Hail, }{1:hail, }{3:Ocean }{2:of Compassion, }{4:glorious }{5,6:Mahādeva, }{7:Śambhu!}",
+          "words": [
+            {
+              "roman": "jaya",
+              "gloss": "hail, victory to you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaya",
+              "gloss": "hail, victory to you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "karuṇ",
+              "gloss": "compassion",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ābdhe",
+              "gloss": "O ocean, holder of waters",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śrī",
+              "gloss": "glorious",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mahā",
+              "gloss": "great",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "deva",
+              "gloss": "O God; Mahādeva, the great God; Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śambho",
+              "gloss": "source of happiness; Śiva: vocative",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "afterLines": {
+        "v5-d": {
+          "source": "जय जय करुणाब्धे श्रीमहादेव शम्भो",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "करुणा",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ब्धे",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "श्री",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "महा",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "देव",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "शम्भो",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "jaya jaya karuṇābdhe śrīmahādeva śambho",
+          "english": "{0:Glory, }{1:glory to you, }{3:Ocean }{2:of Compassion, }{4:glorious }{5,6:Mahādeva, }{7:Śambhu!}",
+          "words": [
+            {
+              "roman": "jaya",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaya",
+              "gloss": "glory to you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "karuṇ",
+              "gloss": "compassion",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ābdhe",
+              "gloss": "O ocean, holder of waters",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śrī",
+              "gloss": "glorious",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mahā",
+              "gloss": "great",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "deva",
+              "gloss": "O God; Mahādeva, the great God; Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śambho",
+              "gloss": "source of happiness; Śiva: vocative",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "lineEvidence": {
+        "v5-d": "At 20, “jaya jaya”. Keep Śiva’s titles distinct from the repeated praise. Preserve the wish where ho makes it audible."
+      },
+      "featureDispositions": [
+        {
+          "id": "theme.compassion",
+          "facet": "themes",
+          "reason": "The inward offering of flowers and light opens into Śiva as the self and the closing plea for forgiveness from the Ocean of Compassion.",
+          "sourceLineIds": [
+            "v1-a",
+            "v1-c",
+            "v1-d",
+            "v3-d",
+            "v4-a",
+            "v4-d",
+            "v5-c",
+            "v5-d",
+            "v5-e"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "theme.divine_presence",
+          "facet": "themes",
+          "reason": "The inward offering of flowers and light opens into Śiva as the self and the closing plea for forgiveness from the Ocean of Compassion.",
+          "sourceLineIds": [
+            "v1-a",
+            "v1-c",
+            "v1-d",
+            "v3-d",
+            "v4-a",
+            "v4-d",
+            "v5-c",
+            "v5-d",
+            "v5-e"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "action.meditation",
+          "facet": "actions",
+          "reason": "The inward offering of flowers and light opens into Śiva as the self and the closing plea for forgiveness from the Ocean of Compassion.",
+          "sourceLineIds": [
+            "v1-a",
+            "v1-c",
+            "v1-d",
+            "v3-d",
+            "v4-a",
+            "v4-d",
+            "v5-c",
+            "v5-d",
+            "v5-e"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "action.offering",
+          "facet": "actions",
+          "reason": "The inward offering of flowers and light opens into Śiva as the self and the closing plea for forgiveness from the Ocean of Compassion.",
+          "sourceLineIds": [
+            "v1-a",
+            "v1-c",
+            "v1-d",
+            "v3-d",
+            "v4-a",
+            "v4-d",
+            "v5-c",
+            "v5-d",
+            "v5-e"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "action.petition",
+          "facet": "actions",
+          "reason": "The inward offering of flowers and light opens into Śiva as the self and the closing plea for forgiveness from the Ocean of Compassion.",
+          "sourceLineIds": [
+            "v1-a",
+            "v1-c",
+            "v1-d",
+            "v3-d",
+            "v4-a",
+            "v4-d",
+            "v5-c",
+            "v5-d",
+            "v5-e"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "action.praise",
+          "facet": "actions",
+          "reason": "The inward offering of flowers and light opens into Śiva as the self and the closing plea for forgiveness from the Ocean of Compassion.",
+          "sourceLineIds": [
+            "v1-a",
+            "v1-c",
+            "v1-d",
+            "v3-d",
+            "v4-a",
+            "v4-d",
+            "v5-c",
+            "v5-d",
+            "v5-e"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "subject.shiva",
+          "role": "worship_focus",
+          "facet": "subjects",
+          "reason": "The inward offering of flowers and light opens into Śiva as the self and the closing plea for forgiveness from the Ocean of Compassion.",
+          "sourceLineIds": [
+            "v1-a",
+            "v1-c",
+            "v1-d",
+            "v3-d",
+            "v4-a",
+            "v4-d",
+            "v5-c",
+            "v5-d",
+            "v5-e"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        }
+      ]
+    },
+    "shiva-manasa-puja-rameshbhai-oza": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "Keep Śiva’s titles distinct from the repeated praise. Preserve the wish where ho makes it audible."
+      },
+      "beforeLines": {
+        "v5-d": {
+          "source": "जय जय करुणाब्धे श्रीमहादेव शम्भो",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "करुणा",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ब्धे",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "श्री",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "महा",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "देव",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "शम्भो",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "jaya jaya karuṇābdhe śrīmahādeva śambho",
+          "english": "{0:Hail, }{1:hail, }{3:Ocean }{2:of Compassion, }{4:glorious }{5,6:Mahādeva, }{7:Śambhu!}",
+          "words": [
+            {
+              "roman": "jaya",
+              "gloss": "hail, victory to you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaya",
+              "gloss": "hail, victory to you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "karuṇ",
+              "gloss": "compassion, karuṇā",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ābdhe",
+              "gloss": "O Ocean, abdhi in the vocative",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śrī",
+              "gloss": "glorious, august",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mahā",
+              "gloss": "great",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "deva",
+              "gloss": "O God; the Great God; Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śambho",
+              "gloss": "source of happiness; Śiva, vocative",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "afterLines": {
+        "v5-d": {
+          "source": "जय जय करुणाब्धे श्रीमहादेव शम्भो",
+          "sourceLanguage": "sa",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "करुणा",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ब्धे",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "श्री",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "महा",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "देव",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "शम्भो",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "jaya jaya karuṇābdhe śrīmahādeva śambho",
+          "english": "{0:Glory, }{1:glory to you, }{3:Ocean }{2:of Compassion, }{4:glorious }{5,6:Mahādeva, }{7:Śambhu!}",
+          "words": [
+            {
+              "roman": "jaya",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jaya",
+              "gloss": "glory to you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "karuṇ",
+              "gloss": "compassion, karuṇā",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "ābdhe",
+              "gloss": "O Ocean, abdhi in the vocative",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śrī",
+              "gloss": "glorious, august",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "mahā",
+              "gloss": "great",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "deva",
+              "gloss": "O God; the Great God; Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śambho",
+              "gloss": "source of happiness; Śiva, vocative",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "lineEvidence": {
+        "v5-d": "At 21, “jaya jaya”. Keep Śiva’s titles distinct from the repeated praise. Preserve the wish where ho makes it audible."
+      },
+      "featureDispositions": [
+        {
+          "id": "theme.compassion",
+          "facet": "themes",
+          "reason": "The devotee offers flowers and light, sees Śiva as the self and asks the compassionate Lord to forgive offenses.",
+          "sourceLineIds": [
+            "v1-a",
+            "v1-c",
+            "v1-d",
+            "v3-d",
+            "v4-a",
+            "v4-d",
+            "v5-c",
+            "v5-d"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "theme.divine_presence",
+          "facet": "themes",
+          "reason": "The devotee offers flowers and light, sees Śiva as the self and asks the compassionate Lord to forgive offenses.",
+          "sourceLineIds": [
+            "v1-a",
+            "v1-c",
+            "v1-d",
+            "v3-d",
+            "v4-a",
+            "v4-d",
+            "v5-c",
+            "v5-d"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "action.offering",
+          "facet": "actions",
+          "reason": "The devotee offers flowers and light, sees Śiva as the self and asks the compassionate Lord to forgive offenses.",
+          "sourceLineIds": [
+            "v1-a",
+            "v1-c",
+            "v1-d",
+            "v3-d",
+            "v4-a",
+            "v4-d",
+            "v5-c",
+            "v5-d"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "action.petition",
+          "facet": "actions",
+          "reason": "The devotee offers flowers and light, sees Śiva as the self and asks the compassionate Lord to forgive offenses.",
+          "sourceLineIds": [
+            "v1-a",
+            "v1-c",
+            "v1-d",
+            "v3-d",
+            "v4-a",
+            "v4-d",
+            "v5-c",
+            "v5-d"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "action.praise",
+          "facet": "actions",
+          "reason": "The devotee offers flowers and light, sees Śiva as the self and asks the compassionate Lord to forgive offenses.",
+          "sourceLineIds": [
+            "v1-a",
+            "v1-c",
+            "v1-d",
+            "v3-d",
+            "v4-a",
+            "v4-d",
+            "v5-c",
+            "v5-d"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "subject.shiva",
+          "role": "worship_focus",
+          "facet": "subjects",
+          "reason": "The devotee offers flowers and light, sees Śiva as the self and asks the compassionate Lord to forgive offenses.",
+          "sourceLineIds": [
+            "v1-a",
+            "v1-c",
+            "v1-d",
+            "v3-d",
+            "v4-a",
+            "v4-d",
+            "v5-c",
+            "v5-d"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        }
+      ]
+    },
+    "shivji-bihane-chale": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "The closing voice quotes praise of Śiva and then tells what he shows in meditation."
+      },
+      "beforeLines": {
+        "v4-l5": {
+          "source": "जय शिव शंकर ध्यान लगाये इनके तीनों लोक दिखाये",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "शिव",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "शंकर",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ध्यान",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "लगाये",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "इनके",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "तीनों",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "लोक",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "दिखाये",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "jay śiv śaṅkar dhyān lagāye inke tīnoṃ lok dikhāye",
+          "english": "{0:“Hail }{1:Śiv }{2:Śaṅkar! }{4:Deep }{3:in meditation, }{8:he shows }{5:him }{6:all three }{7:worlds,”}",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "victory, hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śiv",
+              "gloss": "the Auspicious One; Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śaṅkar",
+              "gloss": "Giver of Well-Being; Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dhyān",
+              "gloss": "meditative attention",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "lagāye",
+              "gloss": "absorbed in",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "inke",
+              "gloss": "to him",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tīnoṃ",
+              "gloss": "all three",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "lok",
+              "gloss": "worlds",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dikhāye",
+              "gloss": "shows",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "afterLines": {
+        "v4-l5": {
+          "source": "जय शिव शंकर ध्यान लगाये इनके तीनों लोक दिखाये",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "शिव",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "शंकर",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "ध्यान",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "लगाये",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "इनके",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "तीनों",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "लोक",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "दिखाये",
+              "wordIndices": [
+                8
+              ]
+            }
+          ],
+          "roman": "jay śiv śaṅkar dhyān lagāye inke tīnoṃ lok dikhāye",
+          "english": "{0:“Glory to }{1:Śiv }{2:Śaṅkar! }{4:Deep }{3:in meditation, }{8:he shows }{5:him }{6:all three }{7:worlds,”}",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śiv",
+              "gloss": "the Auspicious One; Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "śaṅkar",
+              "gloss": "Giver of Well-Being; Śiva",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dhyān",
+              "gloss": "meditative attention",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "lagāye",
+              "gloss": "absorbed in",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "inke",
+              "gloss": "to him",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "tīnoṃ",
+              "gloss": "all three",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "lok",
+              "gloss": "worlds",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "dikhāye",
+              "gloss": "shows",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "lineEvidence": {
+        "v4-l5": "At 36, “jay”. The closing voice quotes praise of Śiva and then tells what he shows in meditation."
+      },
+      "featureDispositions": [
+        {
+          "id": "theme.limits_of_knowing",
+          "facet": "themes",
+          "reason": "Śiva’s wedding to Pārvatī remains the story. The close praises Śiva whose far shore no one reaches.",
+          "sourceLineIds": [
+            "refrain-lead",
+            "v2-l5",
+            "v4-l1",
+            "v4-l2",
+            "v4-l3",
+            "v4-l4",
+            "v4-l5"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "action.praise",
+          "facet": "actions",
+          "reason": "Śiva’s wedding to Pārvatī remains the story. The close praises Śiva whose far shore no one reaches.",
+          "sourceLineIds": [
+            "refrain-lead",
+            "v2-l5",
+            "v4-l1",
+            "v4-l2",
+            "v4-l3",
+            "v4-l4",
+            "v4-l5"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "subject.parvati",
+          "role": "narrative_subject",
+          "facet": "subjects",
+          "reason": "Śiva’s wedding to Pārvatī remains the story. The close praises Śiva whose far shore no one reaches.",
+          "sourceLineIds": [
+            "refrain-lead",
+            "v2-l5",
+            "v4-l1",
+            "v4-l2",
+            "v4-l3",
+            "v4-l4",
+            "v4-l5"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "subject.shiva",
+          "role": "narrative_subject",
+          "facet": "subjects",
+          "reason": "Śiva’s wedding to Pārvatī remains the story. The close praises Śiva whose far shore no one reaches.",
+          "sourceLineIds": [
+            "refrain-lead",
+            "v2-l5",
+            "v4-l1",
+            "v4-l2",
+            "v4-l3",
+            "v4-l4",
+            "v4-l5"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "subject.shiva",
+          "role": "worship_focus",
+          "facet": "subjects",
+          "reason": "Śiva’s wedding to Pārvatī remains the story. The close praises Śiva whose far shore no one reaches.",
+          "sourceLineIds": [
+            "refrain-lead",
+            "v2-l5",
+            "v4-l1",
+            "v4-l2",
+            "v4-l3",
+            "v4-l4",
+            "v4-l5"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        }
+      ]
+    },
+    "shri-ram-jai-ram-jai-jai-ram": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "The three Jai beats between the names are the shape of this whole repeated prayer."
+      },
+      "beforeLines": {
+        "chant": {
+          "source": "श्री राम जय राम जय जय राम",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "श्री",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "śrī rām jai rām jai jai rām",
+          "english": "{0:Śrī }{1:Rāma, }{2:hail }{3:Rāma, }{4:hail, }{5:hail }{6:Rāma!}",
+          "words": [
+            {
+              "roman": "śrī",
+              "gloss": "glorious, revered",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "giver of delight; prince of Ayodhyā; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jai",
+              "gloss": "hail, victory to",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "giver of delight; prince of Ayodhyā; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jai",
+              "gloss": "hail, victory to",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jai",
+              "gloss": "hail, victory to",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "giver of delight; prince of Ayodhyā; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "afterLines": {
+        "chant": {
+          "source": "श्री राम जय राम जय जय राम",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "श्री",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                6
+              ]
+            }
+          ],
+          "roman": "śrī rām jai rām jai jai rām",
+          "english": "{0:Śrī }{1:Rāma, }{2:Jai }{3:Rāma, }{4:Jai }{5:Jai }{6:Rāma!}",
+          "words": [
+            {
+              "roman": "śrī",
+              "gloss": "glorious, revered",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "giver of delight; prince of Ayodhyā; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jai",
+              "gloss": "glory! A joyful cry of victory and praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "giver of delight; prince of Ayodhyā; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jai",
+              "gloss": "glory! A joyful cry of victory and praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jai",
+              "gloss": "glory! A joyful cry of victory and praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "giver of delight; prince of Ayodhyā; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "lineEvidence": {
+        "chant": "At 1, “jai jai jai”. The three Jai beats between the names are the shape of this whole repeated prayer."
+      },
+      "featureDispositions": [
+        {
+          "id": "action.praise",
+          "facet": "actions",
+          "reason": "The entire prayer is rhythmic repetition of the name of Śrī Rāma with three cries of acclaim.",
+          "sourceLineIds": [
+            "chant"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "action.remembrance",
+          "facet": "actions",
+          "reason": "The entire prayer is rhythmic repetition of the name of Śrī Rāma with three cries of acclaim.",
+          "sourceLineIds": [
+            "chant"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "subject.rama",
+          "role": "worship_focus",
+          "facet": "subjects",
+          "reason": "The entire prayer is rhythmic repetition of the name of Śrī Rāma with three cries of acclaim.",
+          "sourceLineIds": [
+            "chant"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        }
+      ]
+    },
+    "sita-ram-kahiye": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "The singer teaches the very words to say, varying the groups of names around the short Jai."
+      },
+      "beforeLines": {
+        "shri": {
+          "source": "श्री राम जय राम",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "श्री",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "roman": "śrī rām jay rām",
+          "english": "{0:Śrī }{1:Rām, }{2:hail }{3:Rām!}",
+          "words": [
+            {
+              "roman": "śrī",
+              "gloss": "glorious",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "chant": {
+          "source": "जय राम राम राम राम जय राम राम जय राम राम",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                9
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                10
+              ]
+            }
+          ],
+          "roman": "jay rām rām rām rām jay rām rām jay rām rām",
+          "english": "{0:Hail }{1:Rām, }{2:Rām, }{3:Rām, }{4:Rām! }{5:Hail }{6:Rām, }{7:Rām! }{8:Hail }{9:Rām, }{10:Rām!}",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "short": {
+          "source": "श्री राम राम जय राम राम",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "श्री",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "śrī rām rām jay rām rām",
+          "english": "{0:Śrī }{1:Rām, }{2:Rām, }{3:hail }{4:Rām, }{5:Rām!}",
+          "words": [
+            {
+              "roman": "śrī",
+              "gloss": "glorious",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "long": {
+          "source": "श्री राम राम जय राम राम जय राम",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "श्री",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "śrī rām rām jay rām rām jay rām",
+          "english": "{0:Śrī }{1:Rām, }{2:Rām, }{3:hail }{4:Rām, }{5:Rām, }{6:hail }{7:Rām!}",
+          "words": [
+            {
+              "roman": "śrī",
+              "gloss": "glorious",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "afterLines": {
+        "shri": {
+          "source": "श्री राम जय राम",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "श्री",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "roman": "śrī rām jay rām",
+          "english": "{0:Śrī }{1:Rām, }{2:Jai }{3:Rām!}",
+          "words": [
+            {
+              "roman": "śrī",
+              "gloss": "glorious",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory! A joyful cry of victory and praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "chant": {
+          "source": "जय राम राम राम राम जय राम राम जय राम राम",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                7
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                8
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                9
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                10
+              ]
+            }
+          ],
+          "roman": "jay rām rām rām rām jay rām rām jay rām rām",
+          "english": "{0:Jai }{1:Rām, }{2:Rām, }{3:Rām, }{4:Rām! }{5:Jai }{6:Rām, }{7:Rām! }{8:Jai }{9:Rām, }{10:Rām!}",
+          "words": [
+            {
+              "roman": "jay",
+              "gloss": "glory! A joyful cry of victory and praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory! A joyful cry of victory and praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory! A joyful cry of victory and praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "short": {
+          "source": "श्री राम राम जय राम राम",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "श्री",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                5
+              ]
+            }
+          ],
+          "roman": "śrī rām rām jay rām rām",
+          "english": "{0:Śrī }{1:Rām, }{2:Rām, }{3:Jai }{4:Rām, }{5:Rām!}",
+          "words": [
+            {
+              "roman": "śrī",
+              "gloss": "glorious",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory! A joyful cry of victory and praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        },
+        "long": {
+          "source": "श्री राम राम जय राम राम जय राम",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "श्री",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                3
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                4
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                5
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                6
+              ]
+            },
+            {
+              "text": "राम",
+              "wordIndices": [
+                7
+              ]
+            }
+          ],
+          "roman": "śrī rām rām jay rām rām jay rām",
+          "english": "{0:Śrī }{1:Rām, }{2:Rām, }{3:Jai }{4:Rām, }{5:Rām, }{6:Jai }{7:Rām!}",
+          "words": [
+            {
+              "roman": "śrī",
+              "gloss": "glorious",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory! A joyful cry of victory and praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory! A joyful cry of victory and praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "rām",
+              "gloss": "delightful one; Sītā’s beloved; Rāma",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "lineEvidence": {
+        "shri": "At 1, “jay”. The singer teaches the very words to say, varying the groups of names around the short Jai.",
+        "chant": "At 2, “jay jay jay”. The singer teaches the very words to say, varying the groups of names around the short Jai.",
+        "short": "At 3, “jay”. The singer teaches the very words to say, varying the groups of names around the short Jai.",
+        "long": "At 4, “jay jay”. The singer teaches the very words to say, varying the groups of names around the short Jai."
+      },
+      "featureDispositions": [
+        {
+          "id": "theme.detachment",
+          "facet": "themes",
+          "reason": "The changing chant leads into saying Sītārām, serving Rām, relinquishing the fruit and entrusting one’s life to him with thanks.",
+          "sourceLineIds": [
+            "shri",
+            "sita",
+            "way",
+            "mouth",
+            "fruit",
+            "life",
+            "thanks"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "theme.gratitude",
+          "facet": "themes",
+          "reason": "The changing chant leads into saying Sītārām, serving Rām, relinquishing the fruit and entrusting one’s life to him with thanks.",
+          "sourceLineIds": [
+            "shri",
+            "sita",
+            "way",
+            "mouth",
+            "fruit",
+            "life",
+            "thanks"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "theme.service",
+          "facet": "themes",
+          "reason": "The changing chant leads into saying Sītārām, serving Rām, relinquishing the fruit and entrusting one’s life to him with thanks.",
+          "sourceLineIds": [
+            "shri",
+            "sita",
+            "way",
+            "mouth",
+            "fruit",
+            "life",
+            "thanks"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "theme.surrender",
+          "facet": "themes",
+          "reason": "The changing chant leads into saying Sītārām, serving Rām, relinquishing the fruit and entrusting one’s life to him with thanks.",
+          "sourceLineIds": [
+            "shri",
+            "sita",
+            "way",
+            "mouth",
+            "fruit",
+            "life",
+            "thanks"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "action.praise",
+          "facet": "actions",
+          "reason": "The changing chant leads into saying Sītārām, serving Rām, relinquishing the fruit and entrusting one’s life to him with thanks.",
+          "sourceLineIds": [
+            "shri",
+            "sita",
+            "way",
+            "mouth",
+            "fruit",
+            "life",
+            "thanks"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "action.remembrance",
+          "facet": "actions",
+          "reason": "The changing chant leads into saying Sītārām, serving Rām, relinquishing the fruit and entrusting one’s life to him with thanks.",
+          "sourceLineIds": [
+            "shri",
+            "sita",
+            "way",
+            "mouth",
+            "fruit",
+            "life",
+            "thanks"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "subject.rama",
+          "role": "worship_focus",
+          "facet": "subjects",
+          "reason": "The changing chant leads into saying Sītārām, serving Rām, relinquishing the fruit and entrusting one’s life to him with thanks.",
+          "sourceLineIds": [
+            "shri",
+            "sita",
+            "way",
+            "mouth",
+            "fruit",
+            "life",
+            "thanks"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "subject.sita",
+          "role": "worship_focus",
+          "facet": "subjects",
+          "reason": "The changing chant leads into saying Sītārām, serving Rām, relinquishing the fruit and entrusting one’s life to him with thanks.",
+          "sourceLineIds": [
+            "shri",
+            "sita",
+            "way",
+            "mouth",
+            "fruit",
+            "life",
+            "thanks"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        }
+      ]
+    },
+    "sumar-manva": {
+      "reviewer": {
+        "kind": "assistant-source-review",
+        "reason": "The address to the Guru or Sāī keeps the invocation audible alongside the description of his qualities."
+      },
+      "beforeLines": {
+        "hail": {
+          "source": "जय जय साईनाथ अवतार",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "साईनाथ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "अवतार",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "roman": "Jay jay Sāīnāth avatār",
+          "english": "{0:Hail, }{1:hail }{2:Sāīnāth, }{3:God incarnate!}",
+          "words": [
+            {
+              "roman": "Jay",
+              "gloss": "victory, hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "victory, hail",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "Sāīnāth",
+              "gloss": "Sāī the Lord; Sāī Bābā of Śirḍī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "avatār",
+              "gloss": "divine incarnation; Sāīnāth",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "afterLines": {
+        "hail": {
+          "source": "जय जय साईनाथ अवतार",
+          "sourceLanguage": "hi",
+          "sourceWords": [
+            {
+              "text": "जय",
+              "wordIndices": [
+                0
+              ]
+            },
+            {
+              "text": "जय",
+              "wordIndices": [
+                1
+              ]
+            },
+            {
+              "text": "साईनाथ",
+              "wordIndices": [
+                2
+              ]
+            },
+            {
+              "text": "अवतार",
+              "wordIndices": [
+                3
+              ]
+            }
+          ],
+          "roman": "Jay jay Sāīnāth avatār",
+          "english": "{0:Glory, }{1:glory to you, }{2:Sāīnāth, }{3:God incarnate!}",
+          "words": [
+            {
+              "roman": "Jay",
+              "gloss": "glory, a cry of praise",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "jay",
+              "gloss": "glory to you",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "Sāīnāth",
+              "gloss": "Sāī the Lord; Sāī Bābā of Śirḍī",
+              "concept_key": "",
+              "preserve_in_english": false
+            },
+            {
+              "roman": "avatār",
+              "gloss": "divine incarnation; Sāīnāth",
+              "concept_key": "",
+              "preserve_in_english": false
+            }
+          ],
+          "nameTable": false,
+          "grammarNote": ""
+        }
+      },
+      "lineEvidence": {
+        "hail": "At 33, “Jay jay”. The address to the Guru or Sāī keeps the invocation audible alongside the description of his qualities."
+      },
+      "featureDispositions": [
+        {
+          "id": "theme.detachment",
+          "facet": "themes",
+          "reason": "The mind is called back from possessiveness to the sound in every vessel and the praise of Sāīnāth.",
+          "sourceLineIds": [
+            "sumar",
+            "sound",
+            "mine",
+            "ego",
+            "deed",
+            "hail"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "theme.divine_presence",
+          "facet": "themes",
+          "reason": "The mind is called back from possessiveness to the sound in every vessel and the praise of Sāīnāth.",
+          "sourceLineIds": [
+            "sumar",
+            "sound",
+            "mine",
+            "ego",
+            "deed",
+            "hail"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "action.praise",
+          "facet": "actions",
+          "reason": "The mind is called back from possessiveness to the sound in every vessel and the praise of Sāīnāth.",
+          "sourceLineIds": [
+            "sumar",
+            "sound",
+            "mine",
+            "ego",
+            "deed",
+            "hail"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "action.remembrance",
+          "facet": "actions",
+          "reason": "The mind is called back from possessiveness to the sound in every vessel and the praise of Sāīnāth.",
+          "sourceLineIds": [
+            "sumar",
+            "sound",
+            "mine",
+            "ego",
+            "deed",
+            "hail"
+          ],
+          "disposition": "retain",
+          "factor": 1
+        },
+        {
+          "id": "subject.sai",
+          "role": "worship_focus",
+          "facet": "subjects",
+          "reason": "The mind is called back from possessiveness to the sound in every vessel and the praise of Sāīnāth.",
+          "sourceLineIds": [
+            "sumar",
+            "sound",
+            "mine",
+            "ego",
+            "deed",
+            "hail"
+          ],
+          "disposition": "retain",
+          "factor": 1
         }
       ]
     }

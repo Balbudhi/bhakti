@@ -250,7 +250,7 @@ window.SONG_LINES = {
   "l04": {
     "source": "अब ना देर लगाओ देर",
     "roman": "ab nā der lagāo der",
-    "english": "{0:Now }{3:make }{1:no }{2:delay, }{4:no delay;}",
+    "english": "{0:Now }{1:do not }{2,3:delay, }{4:do not delay;}",
     "words": [
       {
         "roman": "ab",
@@ -266,7 +266,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "lagāo",
-        "gloss": "make"
+        "gloss": "with der, delay"
       },
       {
         "roman": "der",

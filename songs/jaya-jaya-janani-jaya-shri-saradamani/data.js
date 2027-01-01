@@ -90,17 +90,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaẏ jaẏ jananī jaẏ śrīsāradāmaṇi",
-    "english": "{0:Hail, }{1:hail, }{2:Mother! }{3:Hail }{4:Śrī }{5,6:Sāradāmaṇi!}",
+    "english": "{0:Glory, }{1:glory to you, }{2:Mother! }{3:Glory to }{4:Śrī }{5,6:Sāradāmaṇi!}",
     "words": [
       {
         "roman": "jaẏ",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaẏ",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -112,7 +112,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaẏ",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -168,7 +168,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "karuṇārūpiṇī jaẏ mā",
-    "english": "{1:Embodiment of }{0:compassion, }{2:hail, }{3:Mother!}",
+    "english": "{1:Embodiment of }{0:compassion, }{2:glory to you, }{3:Mother!}",
     "words": [
       {
         "roman": "karuṇā",
@@ -184,7 +184,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaẏ",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -372,11 +372,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaẏ jagattāriṇī bhababhaẏahāriṇī",
-    "english": "{0:Hail, }{2:You who ferry }{1:the world across, }{5:who take away }{4:the fear }{3:of worldly existence,}",
+    "english": "{0:Glory to }{2:You who ferry }{1:the world across, }{5:who take away }{4:the fear }{3:of worldly existence,}",
     "words": [
       {
         "roman": "jaẏ",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -870,11 +870,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaẏ sāradeśvarī sītā rādhā",
-    "english": "{0:Hail, }{1,2:Sāradeśvarī, }{3:Sītā, }{4:Rādhā,}",
+    "english": "{0:Glory to you, }{1,2:Sāradeśvarī, }{3:Sītā, }{4:Rādhā,}",
     "words": [
       {
         "roman": "jaẏ",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

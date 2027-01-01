@@ -477,11 +477,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jai śiv śaṅkar",
-    "english": "{0:Hail }{1:Śiva }{2:Śaṅkara!}",
+    "english": "{0:Glory to }{1:Śiva }{2:Śaṅkara!}",
     "words": [
       {
         "roman": "jai",
-        "gloss": "victory to, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },

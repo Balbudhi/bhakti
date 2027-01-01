@@ -745,11 +745,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya śaṅkara bhole",
-    "english": "{0:Hail }{1:Śaṅkara }{2:Bhole!}",
+    "english": "{0:Glory to }{1:Śaṅkara }{2:Bhole!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -905,11 +905,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya śiva śaṅkara jaya śiva śaṅkara jaya śaṅkara bhole\nsaba devõ mẽ deva nirāle jaya bama bama bhole",
-    "english": "{0:Hail }{1:Śiva }{2:Śaṅkara, }{3:hail }{4:Śiva }{5:Śaṅkara, }{6:hail }{7:Śaṅkara }{8:Bhole! }{11:Among }{9:all }{10:the gods, }{12:a god }{13:like no other: }{14:hail, }{15:bam }{16:bam }{17:Bhole!}",
+    "english": "{0:Glory to }{1:Śiva }{2:Śaṅkara, }{3:glory to }{4:Śiva }{5:Śaṅkara, }{6:glory to }{7:Śaṅkara }{8:Bhole! }{11:Among }{9:all }{10:the gods, }{12:a god }{13:like no other: }{14:glory to you, }{15:bam }{16:bam }{17:Bhole!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -927,7 +927,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -945,7 +945,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -993,7 +993,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1364,7 +1364,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "isīlie hara prāṇī tujhako nīlakaṇṭha bole\nsaba devõ mẽ deva nirāle jaya bama bama bhole",
-    "english": "{0:That is why }{1:every }{2:living thing }{5:calls }{3:You }{4:Nīlakaṇṭha. }{8:Among }{6:all }{7:the gods, }{9:a god }{10:like no other: }{11:hail, }{12:bam }{13:bam }{14:Bhole!}",
+    "english": "{0:That is why }{1:every }{2:living thing }{5:calls }{3:You }{4:Nīlakaṇṭha. }{8:Among }{6:all }{7:the gods, }{9:a god }{10:like no other: }{11:glory to you, }{12:bam }{13:bam }{14:Bhole!}",
     "words": [
       {
         "roman": "isīlie",
@@ -1434,7 +1434,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1752,7 +1752,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "tū hī hai kailāśa pati tū parvata para dole\nsaba devõ mẽ deva nirāle jaya bama bama bhole",
-    "english": "{0:You }{1:alone }{2:are }{4:the Lord }{3:of Kailāśa, }{5:You }{8:roam }{7:upon }{6:the mountain. }{11:Among }{9:all }{10:the gods, }{12:a god }{13:like no other: }{14:hail, }{15:bam }{16:bam }{17:Bhole!}",
+    "english": "{0:You }{1:alone }{2:are }{4:the Lord }{3:of Kailāśa, }{5:You }{8:roam }{7:upon }{6:the mountain. }{11:Among }{9:all }{10:the gods, }{12:a god }{13:like no other: }{14:glory to you, }{15:bam }{16:bam }{17:Bhole!}",
     "words": [
       {
         "roman": "tū",
@@ -1840,7 +1840,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2194,7 +2194,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "usako kaisā kaṣṭa jagata mẽ nāma terā jo le\nsaba devõ mẽ deva nirāle jaya bama bama bhole",
-    "english": "{1:What }{2:trouble }{4:in }{3:the world }{0:could touch one }{7:who }{8:takes }{6:Your }{5:name? }{11:Among }{9:all }{10:the gods, }{12:a god }{13:like no other: }{14:hail, }{15:bam }{16:bam }{17:Bhole!}",
+    "english": "{1:What }{2:trouble }{4:in }{3:the world }{0:could touch one }{7:who }{8:takes }{6:Your }{5:name? }{11:Among }{9:all }{10:the gods, }{12:a god }{13:like no other: }{14:glory to you, }{15:bam }{16:bam }{17:Bhole!}",
     "words": [
       {
         "roman": "usako",
@@ -2282,7 +2282,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jaya",
-        "gloss": "victory",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2337,11 +2337,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya bama bama bhole",
-    "english": "{0:Hail, }{1:bam }{2:bam }{3:Bhole!}",
+    "english": "{0:Glory to you, }{1:bam }{2:bam }{3:Bhole!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "victory",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

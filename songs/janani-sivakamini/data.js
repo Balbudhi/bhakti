@@ -124,11 +124,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya śubhakāriṇi vijayarūpiṇī",
-    "english": "{0:Hail, }{1:bringer of good fortune, }{2:victory itself in bodily form!}",
+    "english": "{0:Victory to you, }{1:bringer of good fortune, }{2:victory itself in bodily form!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail, victory",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },

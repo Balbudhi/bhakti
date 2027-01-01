@@ -379,17 +379,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya jaya karuṇābdhe",
-    "english": "{0:Hail, }{1:hail, }{3:O Ocean }{2:of Compassion,}",
+    "english": "{0:Glory, }{1:glory to you, }{3:O Ocean }{2:of Compassion,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail, victory to you",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail, victory to you",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -90,17 +90,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay jay suranāyak jan sukhadāyak pranatapāl bhagavaṃtā",
-    "english": "{0:Hail, }{1:hail, }{2:Lord of the gods, }{4:giver of joy }{3:to your servants, }{5:protector of those who bow, }{6:blessed Lord!}",
+    "english": "{0:Glory, }{1:glory to you, }{2:Lord of the gods, }{4:giver of joy }{3:to your servants, }{5:protector of those who bow, }{6:blessed Lord!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "victory, hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -192,7 +192,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "go dvij hitakārī jay asurārī siṃdhusutā priya kaṃtā",
-    "english": "{2:Benefactor of }{0:cows and }{1:Brahmins, }{3:hail, }{4:foe of demons, }{6:beloved }{7:husband }{5:of the Daughter of the Ocean!}",
+    "english": "{2:Benefactor of }{0:cows and }{1:Brahmins, }{3:glory to you, }{4:foe of demons, }{6:beloved }{7:husband }{5:of the Daughter of the Ocean!}",
     "words": [
       {
         "roman": "go",
@@ -214,7 +214,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -270,11 +270,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay pranatapāl bhagavaṃtā",
-    "english": "{0:Hail, }{1:protector of those who bow, }{2:blessed Lord!}",
+    "english": "{0:Glory to you, }{1:protector of those who bow, }{2:blessed Lord!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -564,17 +564,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay jay abināsī sab ghaṭ bāsī byāpak paramānaṃdā",
-    "english": "{0:Hail, }{1:hail, }{2:imperishable one, }{5:dwelling in }{3:every }{4:heart, }{6:pervading all, }{7:supreme bliss!}",
+    "english": "{0:Glory, }{1:glory to you, }{2:imperishable one, }{5:dwelling in }{3:every }{4:heart, }{6:pervading all, }{7:supreme bliss!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

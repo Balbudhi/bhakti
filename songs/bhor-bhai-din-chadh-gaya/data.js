@@ -204,7 +204,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho rahī jai jaikār mandar vic āratī jai mā̃",
-    "english": "{2,3:Cries of victory }{0,1:ring out }{6:as the lamps are waved }{5:in }{4:the temple: }{7:hail, }{8:Mother!}",
+    "english": "{2,3:Cries of victory }{0,1:ring out }{6:as the lamps are waved }{5:in }{4:the temple—}{7:Glory to you, }{8:Mother!}",
     "words": [
       {
         "roman": "ho",
@@ -220,7 +220,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -250,7 +250,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -306,7 +306,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he darabārā̃ vālī āratī jai mā̃",
-    "english": "{0:O }{2:Lady of }{1:the great court, }{3:we wave the lamps for you: }{4:hail, }{5:Mother!}",
+    "english": "{0:O }{2:Lady of }{1:the great court, }{3:we wave the lamps for you—}{4:Glory to you, }{5:Mother!}",
     "words": [
       {
         "roman": "he",
@@ -334,7 +334,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -498,7 +498,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "kāhe dī pāvā̃ vic bātī mandar vic āratī jai mā̃",
-    "english": "{0,1:What }{2:shall I set }{3:in it }{4:for a wick? }{7:The lamps are waved }{6:in }{5:the temple: }{8:hail, }{9:Mother!}",
+    "english": "{0,1:What }{2:shall I set }{3:in it }{4:for a wick? }{7:The lamps are waved }{6:in }{5:the temple—}{8:Glory to you, }{9:Mother!}",
     "words": [
       {
         "roman": "kāhe",
@@ -550,7 +550,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -606,7 +606,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "sūhe coliyā̃ vālī āratī jai mā̃",
-    "english": "{2:Lady }{0:in crimson }{1:robes, }{3:we wave the lamps for you: }{4:hail, }{5:Mother!}",
+    "english": "{2:Lady }{0:in crimson }{1:robes, }{3:we wave the lamps for you—}{4:Glory to you, }{5:Mother!}",
     "words": [
       {
         "roman": "sūhe",
@@ -634,7 +634,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -792,7 +792,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "agar kapūr pāvā̃ bātī mandar vic āratī jai mā̃",
-    "english": "{2:I shall set in it }{3:a wick }{0:of agarwood }{1:and camphor. }{6:The lamps are waved }{5:in }{4:the temple: }{7:hail, }{8:Mother!}",
+    "english": "{2:I shall set in it }{3:a wick }{0:of agarwood }{1:and camphor. }{6:The lamps are waved }{5:in }{4:the temple—}{7:Glory to you, }{8:Mother!}",
     "words": [
       {
         "roman": "agar",
@@ -838,7 +838,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -900,7 +900,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he mā̃ piṇḍī rānī āratī jai mā̃",
-    "english": "{0:O }{1:Mother, }{3:Queen }{2:in the sacred stone, }{4:we wave the lamps for you: }{5:hail, }{6:Mother!}",
+    "english": "{0:O }{1:Mother, }{3:Queen }{2:in the sacred stone, }{4:we wave the lamps for you—}{5:Glory to you, }{6:Mother!}",
     "words": [
       {
         "roman": "he",
@@ -934,7 +934,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -990,7 +990,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he pahāṛā̃ vālī āratī jai mā̃",
-    "english": "{0:O }{2:Lady of }{1:the mountains, }{3:we wave the lamps for you: }{4:hail, }{5:Mother!}",
+    "english": "{0:O }{2:Lady of }{1:the mountains, }{3:we wave the lamps for you—}{4:Glory to you, }{5:Mother!}",
     "words": [
       {
         "roman": "he",
@@ -1018,7 +1018,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1080,7 +1080,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "he mā̃ ambe rānī āratī jai mā̃",
-    "english": "{0:O }{1:Mother }{2:Ambā, }{3:Queen, }{4:we wave the lamps for you: }{5:hail, }{6:Mother!}",
+    "english": "{0:O }{1:Mother }{2:Ambā, }{3:Queen, }{4:we wave the lamps for you—}{5:Glory to you, }{6:Mother!}",
     "words": [
       {
         "roman": "he",
@@ -1114,7 +1114,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1182,7 +1182,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho rahī jai jaikār mandar vic āratī jai",
-    "english": "{2,3:Cries of victory }{0,1:ring out }{6:as the lamps are waved }{5:in }{4:the temple: }{7:hail!}",
+    "english": "{2,3:Cries of victory }{0,1:ring out }{6:as the lamps are waved }{5:in }{4:the temple—}{7:Glory!}",
     "words": [
       {
         "roman": "ho",
@@ -1198,7 +1198,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1228,7 +1228,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "victory; hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       }

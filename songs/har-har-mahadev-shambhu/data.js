@@ -1195,7 +1195,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "har har gaṅge jay mā̃ gaṅge",
-    "english": "{0:Hail, }{1:hail, }{2:Gaṅgā! }{3:Victory to you, }{4:Mother }{5:Gaṅgā!}",
+    "english": "{0:Har, }{1:Har, }{2:Gaṅgā! }{3:Victory to you, }{4:Mother }{5:Gaṅgā!}",
     "words": [
       {
         "roman": "har",
@@ -1217,7 +1217,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory, hail",
+        "gloss": "victory, a cry of acclaim",
         "concept_key": "",
         "preserve_in_english": false
       },

@@ -12638,11 +12638,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "suasati āthi bāṇī baramāu",
-    "english": "{0:Hail to You! }{1,2,3:You are }{1:abundance, }{2:sacred speech }{3:and Brahmā.}",
+    "english": "{0:Everlasting glory to You! }{1,2,3:You are }{1:abundance, }{2:sacred speech }{3:and Brahmā.}",
     "words": [
       {
         "roman": "suasati",
-        "gloss": "hail",
+        "gloss": "glory to You, may You ever stand firm",
         "concept_key": "",
         "preserve_in_english": false
       },

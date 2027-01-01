@@ -2477,7 +2477,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ikk vārī tū̃ rāṇīe sānū̃ godī vicc biṭhā lai",
-    "english": "{0,1:Just once, }{3:Queen, }{2:will you }{7,8:seat }{4:us }{6:in your }{5:lap?}",
+    "english": "{0,1:Just once, }{3:Queen, }{2:will you }{7,8:take }{4:us }{6:onto your }{5:lap?}",
     "words": [
       {
         "roman": "ikk",
@@ -2523,7 +2523,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "biṭhā",
-        "gloss": "seat",
+        "gloss": "sit someone down",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2597,7 +2597,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "godī vicc biṭhā lai dātīe godī vicc biṭhā lai",
-    "english": "{2,3:Seat us }{1:in your }{0:lap}{4:, Giver! }{7,8:Seat us }{6:in your }{5:lap}",
+    "english": "{2,3:Take us }{1:onto your }{0:lap}{4:, Giver! }{7,8:Take us }{6:onto your }{5:lap}",
     "words": [
       {
         "roman": "godī",
@@ -2613,7 +2613,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "biṭhā",
-        "gloss": "seat",
+        "gloss": "sit someone down",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2643,7 +2643,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "biṭhā",
-        "gloss": "seat",
+        "gloss": "sit someone down",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -2723,7 +2723,7 @@ window.SONG_LINES = {
       }
     ],
     "roman": "ho ikk vārī tū̃ dātī sānū̃ godī vicc biṭhā lai",
-    "english": "{0:Oh, }{1,2:just once, }{4:Giver, }{3:will you }{8,9:seat }{5:us }{7:in your }{6:lap?}",
+    "english": "{0:Oh, }{1,2:just once, }{4:Giver, }{3:will you }{8,9:take }{5:us }{7:onto your }{6:lap?}",
     "words": [
       {
         "roman": "ho",
@@ -2775,7 +2775,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "biṭhā",
-        "gloss": "seat",
+        "gloss": "sit someone down",
         "concept_key": "",
         "preserve_in_english": false
       },

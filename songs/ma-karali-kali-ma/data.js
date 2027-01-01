@@ -368,11 +368,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "Jaya mā̃ bhavatāriṇī",
-    "english": "{0:hail, }{1:Mother }{2:Bhavatāriṇī!}",
+    "english": "{0:glory to you, }{1:Mother }{2:Bhavatāriṇī!}",
     "words": [
       {
         "roman": "Jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

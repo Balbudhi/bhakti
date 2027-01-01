@@ -73,11 +73,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya śrī hanumāna,",
-    "english": "{0:Hail, }{1:Śrī }{2:Hanumān,}",
+    "english": "{0:Glory to you, }{1:Śrī }{2:Hanumān,}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -356,23 +356,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya jaya jaya bajaraṅga balī",
-    "english": "{0:Hail, }{1:hail, }{2:hail, }{3:Bajaraṅga }{4:Balī!}",
+    "english": "{0:Glory, }{1:glory, }{2:glory to you, }{3:Bajaraṅga }{4:Balī!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -905,17 +905,17 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya jaya śrī hanumāna",
-    "english": "{0:Hail, }{1:hail, }{2:Śrī }{3:Hanumān!}",
+    "english": "{0:Glory, }{1:glory to you, }{2:Śrī }{3:Hanumān!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -1029,23 +1029,23 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jaya jaya jaya hanumāna gusāī̃",
-    "english": "{0:Hail, }{1:hail, }{2:hail, }{4:Master }{3:Hanumān!}",
+    "english": "{0:Glory, }{1:glory, }{2:glory to you, }{4:Master }{3:Hanumān!}",
     "words": [
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory, a cry of praise",
         "concept_key": "",
         "preserve_in_english": false
       },
       {
         "roman": "jaya",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },

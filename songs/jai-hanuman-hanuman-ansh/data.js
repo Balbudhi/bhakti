@@ -841,11 +841,11 @@ window.SONG_LINES = {
   "l15": {
     "source": "जय हनुमान जय हनुमान कष्टों से दो निदान",
     "roman": "Jai Hanumān jai Hanumān Kaṣṭoṃ se do nidān",
-    "english": "{0:Hail, }{1:Hanumān! }{2:Hail, }{3:Hanumān! }{6:Give us }{7:release }{5:from }{4:hardship.}",
+    "english": "{0:Glory to you, }{1:Hanumān! }{2:Glory to you, }{3:Hanumān! }{6:Give us }{7:release }{5:from }{4:hardship.}",
     "words": [
       {
         "roman": "Jai",
-        "gloss": "hail"
+        "gloss": "glory to you"
       },
       {
         "roman": "Hanumān",
@@ -853,7 +853,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "hail"
+        "gloss": "glory to you"
       },
       {
         "roman": "Hanumān",
@@ -931,11 +931,11 @@ window.SONG_LINES = {
   "l16": {
     "source": "जय हनुमान जय हनुमान स्वीकारो ये प्रणाम",
     "roman": "Jai Hanumān jai Hanumān Svīkāro ye praṇām",
-    "english": "{0:Hail, }{1:Hanumān! }{2:Hail, }{3:Hanumān! }{4:Accept }{5:this }{6:bow.}",
+    "english": "{0:Glory to you, }{1:Hanumān! }{2:Glory to you, }{3:Hanumān! }{4:Accept }{5:this }{6:bow.}",
     "words": [
       {
         "roman": "Jai",
-        "gloss": "hail"
+        "gloss": "glory to you"
       },
       {
         "roman": "Hanumān",
@@ -943,7 +943,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jai",
-        "gloss": "hail"
+        "gloss": "glory to you"
       },
       {
         "roman": "Hanumān",

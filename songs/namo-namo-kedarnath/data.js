@@ -71,11 +71,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay ho jay ho śaṅkarā",
-    "english": "{0,1:Hail, }{2,3:hail, }{4:Śaṅkarā!}",
+    "english": "{0,1:May you triumph, }{2,3:may you triumph, }{4:Śaṅkarā!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "victory",
+        "gloss": "triumph, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -87,7 +87,7 @@ window.SONG_LINES = {
       },
       {
         "roman": "jay",
-        "gloss": "victory",
+        "gloss": "triumph, victory",
         "concept_key": "",
         "preserve_in_english": false
       },
@@ -899,11 +899,11 @@ window.SONG_LINES = {
       }
     ],
     "roman": "jay triloknāth śambhū",
-    "english": "{0:Hail, }{1,2,3:Triloknāth, }{4:Śambhū!}",
+    "english": "{0:Glory to you, }{1,2,3:Triloknāth, }{4:Śambhū!}",
     "words": [
       {
         "roman": "jay",
-        "gloss": "hail",
+        "gloss": "glory to you",
         "concept_key": "",
         "preserve_in_english": false
       },
